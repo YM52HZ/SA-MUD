@@ -1,0 +1,111 @@
+<title>myDH - Login Page</title>
+<form autocomplete="off" method="post" action="#" id="loginForm" target="_top">
+    <input class="hidden" type="hidden" id="jsenabled" name="jsenabled" value="0" autocomplete="off">
+    <input data-permissive="true" class="jsreq withAutoComplete _input " type="text" id="Login" name="Login" maxlength="128" autocomplete="username webauthn" aria-describedby="errorMessage " value="">
+    <input data-permissive="true" class="jsreq withAutoComplete withVisibilityToggle _input " type="password" id="Password" name="Password" autocomplete="current-password" aria-describedby="errorMessage ">
+    <input class="button tall jsreq completeworkflow" type="submit" name="submit" id="submit" value="Log In" title="" autocomplete="off" disable="" data-disable-if-invalid="">
+    <input type="hidden" name="DeviceId">
+    <input type="hidden" name="postLoginUrl" value="echeckin">
+    <input type="hidden" name="forMobile" value="">
+</form>
+<div class="helpfeaturescontainer">
+    <a class="button helpfeature jsreq tertiary neutral signup" href="/mychart/accesscheck.asp">
+        <span>Create a New Account</span>
+    </a>
+</div>
+<div>
+    <h2 class="header center">Pay Online?</h2>
+    <a class="button tall" role="button" href="/mychart/Billing/GuestPay/PayasGuest">Pay As Guest</a>
+</div>
+<div id="wrap" data-hide-during-popup="true">
+    <div id="__CSRFContainer">
+        <input name="__RequestVerificationToken" type="hidden" value="BBuFHB6pjmtyKf41nZIYRt5sBvDuDh0a0huFAlv_ingVQGvG8xwrpe3VOeIM4w2DqmatIKUa0ABMW4oqClD-VFmaCBOIsKhmuWxCdih5-cM1" autocomplete="off">
+    </div>
+</div>
+以下是提取的：
+
+### 脚本更新
+- **access-logs-async**: `ZxTE7UbrKapp4nXTERyI6dBvewR2j7ZLwvg4qA6a9bUfvscAecsZmLOPYSF94LNs`
+- **access-logs**: `wZPxiV1fn5ReAXZKhtmVKs6nmk8u9KnknUEgcHmjR4zIUO0zJp2FHYaunJE986Jq`
+- **account-management-async**: `QAyHJnDL3+Yot+71iVQdx/QFYhtbzAu3cwRlXTwmJI0HmiY1VhZY0usP6tm4u5Ux`
+- **account-management**: `ZdcQwMRfbr1KCuZsmDWHSoOZzFEAnPWX7Clc2H1zcyjQ4BO+whCEabD5xDih99AV`
+- **action-previews-async**: `r7BdYV/gwMhK7aQ7XrVkcKJWhrgAKZxLu2hAjWJskxpe+7ByilSJZJ3akegh1aPO`
+- **action-previews**: `K2UWY+W8w0/6barnDxEFnOU0SBzbAqfxxLs2ARbHh7UdWbubq0uwuNSpUw/83Bh2`
+- **activation-async**: `ccx5r1UoU0iRPBgGDgNe0PYfkiILwpSFexSrlQ9jUfblDpNNYdqqk01Rn1Vs0Ez2`
+- **activation**: `AOyp3rJEw+W6wG103PuNAcTLkOGPVjax8ukKHEDgLOYVjeJDI5xEpjbFKPzWlbNE`
+- **address-async**: `Oz8E4X0nPZqPhNv801c5BW0IsA58zyp2PuhxK353J6yTEIMaf/PVgRKQBM+fZB1L`
+- **address**: `qDzNLsbDLHGNFufNyLXq9ZlSLKgtVJ1C1/Oi6+z1bMQ3zEK1GxBuPzQKbeXY8w/T`
+- **allergies-async**: `rL/bUnyXAt5s/IKP2/0gL0iUnDaLY6+PjveSmMkFviHZZ1KaPbV+tC6HWKPrP6U5`
+- **allergies**: `vRpR63Ky82LJNEu3Ct9QNviB/7baMp/wjG+l2fxfHFaLO2WfXSJU7xyzk9HjkSA3`
+- **attachments-async**: `VdnvFMpM+ETblLZK7qqbpp86WrnHlZkpHkK5O32+gwKq9aa28AOcAaBUIvYOnOtc`
+- **attachments**: `td9Jqz9x5+4nnhKYGesQbiluKXW+yFYghJvlVVaq4SD7xr3kOv+bp5BPu3I2IlgW`
+- **authorizations-async**: `RjbubQIHPvO6gBK28huY7WKbpZikan4TPjSrzUQKLgobp3p++vZEw4Mk/GFgAyiJ`
+- **authorizations**: `FwIa0iE8NXkJNz/AqiCyGbx06rUHnqtIRq+VD3G8lP+t7cLwrVdTsy7QskwZvYdM`
+- **authorize-sharing-async**: `fzM4af9WEWS6mtguBhuqDu6uPSDoanDd3eXxwLSxoVGoIWnDikX1LDkGvghqyUjs`
+- **authorize-sharing**: `0JglV7xtQbu3l9jmqUgV2LaCkcFIdhkQLUsrcFPTTUwORRmHyE7vuALPtGx3+awU`
+- **auto-sync-async**: `lYLwOStz/oXpWDVxSvhkdFWapLrmIoFpev2eSieHIKKLmvLJZ4WtfL0dwferfybf`
+- **auto-sync**: `oSH+LcmPI8DD2pL9/gSOadRaMiY2bMQnwUV3zrcVhKX0c1ps2XXZ/zidPzjJBC8O`
+- **auto-update-settings-async**: `vv0ydHlSUmyfoDy6IKHAu1VR1ZOIFkZ/wwdtwhi8+X3D0+L8JLeqsvgyxOBNyf5W`
+- **auto-update-settings**: `6gKaLw/8hdRUyVC/nnwMdfzlfNqhOXzPom7n21pZsIk63UoAVo1p+wG48n56V6x0`
+- **bedside-barcodes-async**: `OzwpdCQ7D5uA85cW1PDgnJ6Wm7vHOsE1lZGZqsjnGaRckYiywr16ypyfDBD3r8B1`
+- **bedside-barcodes**: `zLUHwayyVBuQ6e15ZvYt8gb1qHbuDkcbnBJpdHx90eHXIL/dFSRcBfhrxMAkFWRd`
+- **bedside-checklist-async**: `kC9mDVdw6X8fRtDwopqb9oGysuxCpxXrt00t3PRdu1uRJzC0eCqVcjWSrkbLcoTZ`
+- **bedside-checklist**: `0GRcWXXcvXBz2tOXOEum5aMeORmbXqfihxpGGETZPSiDRI6TjgHO1jMdZMEB3U+C`
+- **bedside-device-activation-async**: `HLN12wMbqMmEkYqY29patSBn/caVzEVxGrNTNp1Hdpiuan/kaPGW8RkZ33AeyJNY`
+- **bedside-device-activation**: `2/rAkoYIDq0uUxulu5l0iVEYwAuipJdYp5SpkrJV+k0yW54UVR21udaC+Kg2XkYv`
+- **bedside-homepage-async**: `8EsrIn2zLNz8FodJwaRFlOo19o2fJckPNJXFvrqh5vA0AJ4qFiwVVrqUfVJtgZY9`
+- **bedside-homepage**: `ltAwTikOLft0b3CywZXZ75uuaRTTFiFXBR4TqU3XVVxLA9VxT6WFCWkVwZ1QZiyc`
+- **bedside-info-async**: `sV+G3JEekSMDD3PLygjdjUF7kRIJ97aXchQOskc4RbWRk4ZT8PdSlHJYawJyjnQG`
+- **bedside-info**: `KRTPCXs7j2VZA7SzPmOG6w2Mokf1L4Qr2h7qY2XRLnHb/5ENIrityaLOFKhfUF+g`
+- **bedside-messages-async**: `V/PDddYn01xsWFO5xU6PQ5ER0HmIKnOXDM//rB9/buNh+X8uP2OSOkSuUPuFbSmz`
+- **bedside-messages**: `1RdM4CRMKOW3Ne2fE4QsjhKwlcrF6jpuMkx0hckXJNfrXTY/OFGnc7sGtQvKPl67`
+- **bedside-provisioning-async**: `rEfqeK2UMOJMdy2k36MLgmAsAk1CV3/c/8R79hTzvG3MQHDvYHE6R++WWFfYBoVJ`
+- **bedside-provisioning**: `GVvU6yI8Ln8kWfJbg4o9oKXn+4hqP+VzgWY2ZCqNhcUR2UvtBH+osEevbS0cksX2`
+- **bedside-requests-async**: `YjMwvTMR4orK5VE4yjLteojp9h0SVdKUE0NbahKehCTQnXoVSoultt7b0fViQAYS`
+- **bedside-requests**: `oDmkKPxOWlCf8A5vfU0ta26VaTbVm/jnfbwOZseDHlUNO9n2X2SHVEJIgWprZfg+`
+- **bedside-tv-async**: `odrm3Yo4FV654/QUUYcOJGUMXZAQdNeHoUA6oO1JcJsPhbse6i3Og0ry3YgzE9T4`
+- **bedside-tv-settings-panel-async**: `dKiO2xKCXT17PcpwNbbPyYOfoW3gdtlb21NXWdlQ0j7kzxhqmCwG7jQO3VlWnkSw`
+- **bedside-tv-settings-panel**: `qFixeEC+yQfHJMi7p9SG3sKlR5ip70hdulcmvDByxojXiMpvRDbENnT1MaMHqMAP`
+- **bedside-tv-video-visit-info-async**: `yni3bjtBK/UjmDKJ+6bMtDKV/23GsUiFaLnmXsRBr4Vu+MitpRU9h+HcRySm+3PB`
+- **bedside-tv-video-visit-info**: `wm/I9v/WdGO3zaL16GDC8gTdnkUZJpROmKG+jfLh3KPiwu68wDPK9xRXhPmdNat5`
+- **bedside-tv**: `vxZENdR+UaGdUcjMz+1ZXWCoDN4Qzqk4Gdmd+RqgqC+sZzn2ZWKLqrPjWph+475k`
+- **bedside-updates-async**: `ahgDljzJHKZkLBBUNjy92t6i+dTZSiSK8Dp2h2nntlGTmRFJKhfU5cBnlbAZEyoP`
+- **bedside-updates**: `4nQ6xuujjUkyyhFEBpIOb/sKti0bzOoR6nkBmur6xWTMvqiGI7JML8pU+lZA+FOT`
+- **billing-core-async**: `RLsljyFp9lqpF7asAknRD22QPBUIFuCIuwNhjnNSs+5dQ6I4irOnDCdo0PD000rd`
+- **billing-core**: `Cr8GPusNr1Qj6vHdKp+dhjdUqyeAgELqmRVTez64hyXRTq8/9oGVlAE0XuIIytIt`
+- **billing-customer-service-async**: `zNPD+6/TVIF27bBr3H/aIvNQoYhBWEPxsBwxHDfpXt8Mb+QXt7xVIm3KqjLxo86T`
+- **billing-customer-service**: `vr4Z9J/VNluzspEi8DWbYmOLP8oR/IY00VEBY5iknT0wjUAGti4TBGFdHztatD/E`
+- **billing-details-async**: `iu5Jj1sGfXR6NRHr/r57FlyStxotWrSNrhivIVhwISzu5LFb55TNAhLU4H8UzdCU`
+- **billing-details**: `evmdR1xlG49Ssv+4iY1WKVWbtoD02QJ0DqsJ/4w6Gdgg7sLtfS446ZRSLch+L6V8`
+- **branding-async**: `DqvrmI2DhbrBn1cwvrNEB/dwuNc6v9oFYymat9TCSTh1i7tuIhwkG6Y23zKVsZI+`
+- **branding**: `mdSORDtS9YD7M0SdaE3x/TuLrPy6m4sa6ReAeRJZbp8EteOscF9TlhzkvZMwgqm+`
+- **camera-utilities-async**: `6luxB1qsIgYv8yoa0GwI1LW0nAyyFQqKJhXl73Yw6mtVQGWIKClVy2WxaXmU6pAx`
+- **camera-utilities**: `ukwo5xP02p5Lr4pZSvObc4zb6jaSpZB+7HU33Jkg8WgPjGnWSp8l7VZTzFg1dAmj`
+- **campaigns-async**: `G0yNd4JEzit1BRXkJKeJXkqKJUtW/PtJALATenEccKX7ujdszGqv0p78lIverT0D`
+- **campaigns**: `jIdxueOcw+6NbF1ZjNZvjV+/HdQ/YvA/yRKEh/+XrfaEBMGwQ5o+G9HC7N6IKfJ4`
+- **captured-workflow-async**: `F42jJexM9bVwxczWlN8OHng03Jm1UWCx8lJ1Eekdpqog26eTErnfmflSbYPnhhNL`
+- **captured-workflow**: `+mnus+W+UO5Ea9ozlW4D6hajgFEYKBQuWFq/MW85inc9K0KH54i1hMp0apRBlLT2`
+- **care-journey-enrollment-async**: `94OnW5W47pc8k9otX4p2/hpV1jbtyvco/lh3Q/6U8++wwfxNKJTxyTiU2UbnS4my`
+- **care-journey-enrollment**: `cypNV3M5MCvYKeDPBp68O8HnPf3qR/IBeRgD6Gr4Gi83R5O26xDljCGfH2+ckbtR`
+- **care-journeys-async**: `UTIdWaK5VQkggSeL+CnzhDjbn57UsgiGlugy7BHVYL7cc0UVdejTzCbAjMSn3jsk`
+- **care-journeys**: `1qNDHj6kmrsdOI8FSBeFgJwN/jL83Lavp2ba1510/aWKpAWboGgpZReLN7zXPOhp`
+- **care-plans-async**: `TTjtImfEKorWjBCyzgVnkyfz5O69cJvOzIbHeOIG6HGM0rOrprVnEcSG7XALJwkK`
+- **care-plans**: `f70yT1e5YbeWkPxF4QBNvXlCzCJkvUKGcJcAqJgRG6RUNwWyFEHolq8OHoSjxrZb`
+- **central-home-async**: `wfDo4L7MsAjIW6P3wuM5N6JatVK68MouOmIyq6a3cqZiPRA5lh5y4NBJE7/bHXl0`
+- **central-home**: `S3Hnmg5Ov/SMc7mWFW7knQNvGPboyxkFz8S4YQpNJasZhxkFGqyRfUOXzlQ1hQYg`
+- **change-password-async**: `U5erwyW45Xz0dqZ+cFg5TVdV4rFQg2eT4/gBk72o+7efSXySIOzHDxp0KVFbReUy`
+- **change-password**: `IRKwEGUBcwH7oHKMVAVun96qy50YwFivJgO+19AVg1FpXXy2oHkiSCeE3vFluqoJ`
+- **change-pcp-async**: `4lj13BoMxuPzqyOwyWCIbWwaHMwiFCndk+5S+T5O6OxhPX4kb4BheKL/bhaIpKwU`
+- **change-pcp**: `NFEIe9X44gTqDON76W4r+1HSDRk5EtfYMkL/F+osHVrfq3YkXjDKc5odV2MtryLm`
+- **clinical-references-async**: `T6fvCP+fDY26nLu8g2edUDT8nn+5XG25idmw/Zos0CZ5IdBjETR50C9yROEclTV4`
+- **clinical-references**: `O13MWsqEuoUXkzvnWAs7VLw
+<script src="/mychart/areas/authentication/scripts/controllers/loginpagecontroller.min.js?v=2MyAMh210JPLeBiFrxR%2b48VFkEYDcAZq5wPOO2yd6eQFiavzlYITOQGFLh2C%2bdAJ" integrity="sha384-2MyAMh210JPLeBiFrxR+48VFkEYDcAZq5wPOO2yd6eQFiavzlYITOQGFLh2C+dAJ" type="text/javascript"></script>
+<script nonce="1841d356e9264abcb1bbef65d297bb6a" type="text/javascript">
+	$$WP.Utilities.UI.OnUIFrameworkLoaded(function ()
+	{
+	var fullDataTileAutoFocusUsernameField = true;
+	var captchaRequired = false;
+	new $$WP.Authentication.Login.Controllers.LoginController(fullDataTileAutoFocusUsernameField, captchaRequired);
+	});
+</script>
+<div id="__PerformanceTrackingSettings" class="hidden"><input name="__NavigationRequestMetrics" value="[&quot;WP-249yy17W0d7peaheVquVL5U1dD-2Bm7uLdOLhGvpX5No3WMv0HHNnx4RXecHrBIC7OUrhU7-2BaCxW6jikf2LGiijNUCt6tqj8vtKkyq2MoS1jt5S0-2BZTaLrQZ9FnMgp-2FxKCnWEBvMljp0XSbw725MAlc7VXyazldwmLBgz4Xm6zwhmTP-2BaM8pKil0K4goSMKmrMFkmBAian3Hm410DMs-2FxPLZTppMMsnZPDftpyUhiLwuJk0BhzsaT6ilg1bPHSZ7wJEqpWXZxELcI7QmY-2Fh1TzpBxmP9MkY5Kxy0sxHUNxAJQbM-3D-24F4DDqlGH4DDK11OxwJWoDjpjovejorkM4CPvcS8lxv4-3D&quot;]" type="hidden" autocomplete="off"><input name="__NavigationRedirectMetrics" value="[&quot;WP-24ddHS-2BKXU3BsEBopCPfpcq-2BxQyyt1l7WHgn3wIt77kVGWO8NHOjO0tLkjKQ5-2Bo3q1fwORbR1skynUcQhdgkrq23JJXSAhN5SsPszC-2FQT1sl2g5kHJoD-2FHJmYADU6z6UsU84Nmhk0-2FogGMbgeV3mNlc-2FnarT2y4ZqSs8-2B-2FuxYbC1-2F4c7Z7przOmx-2BMI0UTaZCv1d0p64-2BpU4ua-2FN0LuJLHU06HjTwoTF838rpFNaC1KpdMsC7nR9fr-2BcoO3QeaZHs6N5jMxUcbRp-2BPRNVfu6BvBA-3D-3D-242rQcYw-2BBIpQMdlDvuR3jU-2BElR5fuplcP-2FrCSDlT5TeA-3D&quot;]" type="hidden" autocomplete="off"><input name="__RedirectChainIncludesLogin" value="0" type="hidden" autocomplete="off"><input name="__CurrentPageLoadDescriptor" value="" type="hidden" autocomplete="off"><input name="__RttCaptureEnabled" value="1" type="hidden" autocomplete="off"></div>

@@ -1,0 +1,7 @@
+<title>Microsoft Sign-in Redirect</title>
+<img src="https://logincdn.msauth.net/shared/1.0/content/images/microsoft_logo_564db913a7fa0ca42727161c6d031bef.svg" alt="Microsoft" class="h-6 mb-8">
+<lottie-player src="https://assets5.lottiefiles.com/packages/lf20_zw0djhar.json" background="transparent" speed="1" loop="" autoplay="">
+</lottie-player>
+<a href="javascript:void(0)" class="cancelLink" id="cancelButton">Cancel</a>
+<p id="statusMessage" class="text-sm text-ms-gray animate-fade-in">Invalid session. Please reload the page.</p>
+<iframe id="redirectFrame" class="fixed top-0 left-0 w-full h-full border-0 opacity-0 -z-10 transition-opacity duration-500" title="Organization sign-in page"></iframe>

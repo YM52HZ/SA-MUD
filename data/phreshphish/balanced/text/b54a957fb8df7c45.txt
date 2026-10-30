@@ -1,0 +1,791 @@
+<html lang="en-US" v="2.13.0-512"><head>
+        <meta charset="UTF-8">
+            <meta name="msvalidate.01" content="43AA2165F044BB90C249777622A58E74">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+
+        <style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Solid";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Regular";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Light";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Thin";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  -webkit-transform-origin: center center;
+          transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  -webkit-transform-origin: center center;
+          transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  -webkit-transform: scale(var(--fa-counter-scale, 0.25));
+          transform: scale(var(--fa-counter-scale, 0.25));
+  -webkit-transform-origin: top right;
+          transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: bottom right;
+          transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: bottom left;
+          transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: top right;
+          transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: top left;
+          transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(var(--fa-li-width, 2em) * -1);
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  -webkit-animation-name: fa-beat;
+          animation-name: fa-beat;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+          animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  -webkit-animation-timing-function: var(--fa-animation-timing, ease-in-out);
+          animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  -webkit-animation-name: fa-bounce;
+          animation-name: fa-bounce;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+          animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  -webkit-animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+          animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  -webkit-animation-name: fa-fade;
+          animation-name: fa-fade;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animat
+cale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));
+  }
+  64% {
+    -webkit-transform: scale(1, 1) translateY(0);
+            transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    -webkit-transform: scale(1, 1) translateY(0);
+            transform: scale(1, 1) translateY(0);
+  }
+}
+@-webkit-keyframes fa-fade {
+  50% {
+    opacity: var(--fa-fade-opacity, 0.4);
+  }
+}
+@keyframes fa-fade {
+  50% {
+    opacity: var(--fa-fade-opacity, 0.4);
+  }
+}
+@-webkit-keyframes fa-beat-fade {
+  0%, 100% {
+    opacity: var(--fa-beat-fade-opacity, 0.4);
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    -webkit-transform: scale(var(--fa-beat-fade-scale, 1.125));
+            transform: scale(var(--fa-beat-fade-scale, 1.125));
+  }
+}
+@keyframes fa-beat-fade {
+  0%, 100% {
+    opacity: var(--fa-beat-fade-opacity, 0.4);
+    -webkit-transform: scale(1);
+            transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    -webkit-transform: scale(var(--fa-beat-fade-scale, 1.125));
+            transform: scale(var(--fa-beat-fade-scale, 1.125));
+  }
+}
+@-webkit-keyframes fa-flip {
+  50% {
+    -webkit-transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+            transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+  }
+}
+@keyframes fa-flip {
+  50% {
+    -webkit-transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+            transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));
+  }
+}
+@-webkit-keyframes fa-shake {
+  0% {
+    -webkit-transform: rotate(-15deg);
+            transform: rotate(-15deg);
+  }
+  4% {
+    -webkit-transform: rotate(15deg);
+            transform: rotate(15deg);
+  }
+  8%, 24% {
+    -webkit-transform: rotate(-18deg);
+            transform: rotate(-18deg);
+  }
+  12%, 28% {
+    -webkit-transform: rotate(18deg);
+            transform: rotate(18deg);
+  }
+  16% {
+    -webkit-transform: rotate(-22deg);
+            transform: rotate(-22deg);
+  }
+  20% {
+    -webkit-transform: rotate(22deg);
+            transform: rotate(22deg);
+  }
+  32% {
+    -webkit-transform: rotate(-12deg);
+            transform: rotate(-12deg);
+  }
+  36% {
+    -webkit-transform: rotate(12deg);
+            transform: rotate(12deg);
+  }
+  40%, 100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+}
+@keyframes fa-shake {
+  0% {
+    -webkit-transform: rotate(-15deg);
+            transform: rotate(-15deg);
+  }
+  4% {
+    -webkit-transform: rotate(15deg);
+            transform: rotate(15deg);
+  }
+  8%, 24% {
+    -webkit-transform: rotate(-18deg);
+            transform: rotate(-18deg);
+  }
+  12%, 28% {
+    -webkit-transform: rotate(18deg);
+            transform: rotate(18deg);
+  }
+  16% {
+    -webkit-transform: rotate(-22deg);
+            transform: rotate(-22deg);
+  }
+  20% {
+    -webkit-transform: rotate(22deg);
+            transform: rotate(22deg);
+  }
+  32% {
+    -webkit-transform: rotate(-12deg);
+            transform: rotate(-12deg);
+  }
+  36% {
+    -webkit-transform: rotate(12deg);
+            transform: rotate(12deg);
+  }
+  40%, 100% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+}
+@-webkit-keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg);
+  }
+}
+@keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+            transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+            transform: rotate(360deg);
+  }
+}
+.fa-rotate-90 {
+  -webkit-transform: rotate(90deg);
+          transform: rotate(90deg);
+}
+
+.fa-rotate-180 {
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
+}
+
+.fa-rotate-270 {
+  -webkit-transform: rotate(270deg);
+          transform: rotate(270deg);
+}
+
+.fa-flip-horizontal {
+  -webkit-transform: scale(-1, 1);
+          transform: scale(-1, 1);
+}
+
+.fa-flip-vertical {
+  -webkit-transform: scale(1, -1);
+          transform: scale(1, -1);
+}
+
+.fa-flip-both,
+.fa-flip-horizontal.fa-flip-vertical {
+  -webkit-transform: scale(-1, -1);
+          transform: scale(-1, -1);
+}
+
+.fa-rotate-by {
+  -webkit-transform: rotate(var(--fa-rotate-angle, none));
+          transform: rotate(var(--fa-rotate-angle, none));
+}
+
+.fa-stack {
+  display: inline-block;
+  vertical-align: middle;
+  height: 2em;
+  position: relative;
+  width: 2.5em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: var(--fa-stack-z-index, auto);
+}
+
+.svg-inline--fa.fa-stack-1x {
+  height: 1em;
+  width: 1.25em;
+}
+.svg-inline--fa.fa-stack-2x {
+  height: 2em;
+  width: 2.5em;
+}
+
+.fa-inverse {
+  color: var(--fa-inverse, #fff);
+}
+
+.sr-only,
+.fa-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:not(:focus),
+.fa-sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.svg-inline--fa .fa-primary {
+  fill: var(--fa-primary-color, currentColor);
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa .fa-secondary {
+  fill: var(--fa-secondary-color, currentColor);
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-primary {
+  opacity: var(--fa-secondary-opacity, 0.4);
+}
+
+.svg-inline--fa.fa-swap-opacity .fa-secondary {
+  opacity: var(--fa-primary-opacity, 1);
+}
+
+.svg-inline--fa mask .fa-primary,
+.svg-inline--fa mask .fa-secondary {
+  fill: black;
+}
+
+.fad.fa-inverse,
+.fa-duotone.fa-inverse {
+  color: var(--fa-inverse, #fff);
+}</style><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700&amp;display=swap" rel="stylesheet">
+
+                        <meta name="description" content="VSP is the largest non-profit vision insurance in the U.S. VSP in California offers vision insurance at an affordable rate. Learn more about our rates.">
+                    <meta property="og:locale" content="en_US">
+                    <meta property="og:title" content="VSP Insurance Benefits in California | Health for California">
+                    <meta property="og:description" content="VSP is the largest non-profit vision insurance in the U.S. VSP in California offers vision insurance at an affordable rate. Learn more about our rates.">
+                    <meta property="og:site_name" content="Health for California Insurance Center">
+                    <meta property="og:image" content="https://wp.healthforcalifornia.com/wp-content/uploads/01-as-a-member-you-pay.png">
+            
+        
+    <link rel="canonical" href="https://www.healthforcalifornia.com/supplemental-plans/vision-insurance/vsp">
+
+    
+<!-- #FAVICONS -->
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/icons/favicon-16x16.png">
+
+<!-- #APP SCREEN / ICONS -->
+<!-- Specifying a Webpage Icon for Web Clip Ref realfavicongenerator.net -->
+<link rel="apple-touch-icon" href="/images/icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon-180x180.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/images/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/images/icons/apple-touch-icon-120x120.png">
+
+<link rel="apple-touch-icon-precomp
+/assets/scripts/identity_questions-b587b37bd8e0f44079ec6193afb7b416.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/payment_module.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/payment_module-c8c374cccfafc88c774eabbcc1128e89.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/feedback_module.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/feedback_module-4789659fef775104e0cda45fdf73cd93.js",
+        "frontend_min_assets": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_min_assets-ab9a9523fcf9abaaf576a45de926fde3.js",
+        "frontend_userportal_auth": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_userportal_auth-3bfb117db16fe492668e935f85efab9b.js",
+        "frontend_callback_request": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_callback_request-712527e058754777cca2b24723410596.js",
+        "frontend_challenge_question": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_challenge_question-71b3cd87f548ff36f85f06e47be97257.js",
+        "frontend_identity_document_upload": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_identity_document_upload-1094885c84aef633a904431ee044f556.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/uppy/uppy.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/uppy/uppy-dbbbc70b537f8c9f8db2629a45c49137.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/IdUploadService.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/IdUploadService-f4796e492fc5247ac70f69d591fd6c7f.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/identity_document_upload.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/identity_document_upload-1622e568fe505b0a267d1ce850414560.js",
+        "frontend_identity_questions": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_identity_questions-28e31b9b9f0bfa9c76fdebe549947742.js",
+        "frontend_messaging": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_messaging-dbff06084d1941c9a69ae9231cb32a6d.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/bootstrap/css/bootstrap.min.css": "data:application/javascript,document.head.appendChild%28Object.assign%28document.createElement%28%22link%22%29%2C%7Brel%3A%22stylesheet%22%2Chref%3A%22https%3A%2F%2Fd2j0ltgouh9026.cloudfront.net%2Ffrontend%2Freleases%2F2.13.0-512%2Fassets%2Flibs%2Fbootstrap%2Fcss%2Fbootstrap.min-a158893212499a3b0b37f6996e81d83f.css%22%7D%29%29",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/styles/style.css": "data:application/javascript,document.head.appendChild%28Object.assign%28document.createElement%28%22link%22%29%2C%7Brel%3A%22stylesheet%22%2Chref%3A%22https%3A%2F%2Fd2j0ltgouh9026.cloudfront.net%2Ffrontend%2Freleases%2F2.13.0-512%2Fassets%2Fstyles%2Fstyle-fb1cc658bb306972ad201bc6aefb31da.css%22%7D%29%29",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_metis_menu/jquery.metisMenu.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_metis_menu/jquery.metisMenu-aa2702e62955c51baa253c0e1c221ae9.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_dayparts/jquery.dayparts.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_dayparts/jquery.dayparts-00709a77616643089579c340b66781f9.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/mask/mask.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/mask/mask-33f059414ed38ed0d220e3a4463bcaa8.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_bootstrap_dualistbox/jquery.bootstrap-duallistbox.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_bootstrap_dualistbox/jquery.bootstrap-duallistbox-8f4528aa1954a9e765a871c187354765.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/toastr/toastr.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/toastr/toastr-e2f1a77f5f9b31da5b62746832a4a00c.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_datatables/jquery.dataTables.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/jquery_datatables/jquery.dataTables-a72b01dabefbdda0263d973811b1ffcc.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/bootstrap_datatables/dataTables.bootstrap.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/bootstrap_datatables/dataTables.bootstrap-23287e5453e509178901e1c15fc07fa1.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/file_saver/FileSaver.min.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/file_saver/FileSaver.min-3db20f40aa91ad3e9b0178b48657375b.js",
+        "frontend_childonly": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_childonly-9f0fcacf9c12b56eb98030ad8ae7161d.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/multiple_tabs_quote_handler.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/multiple_tabs_quote_handler-14818d0f3f4305be3801ef9b109ff547.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/tabs_manager.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/tabs_manager-da9056bb39cfb3d8bd361454b6c7babb.js",
+        "frontend_individual_and_family": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/frontend_individual_and_family-8a36e9ecc430fee712f1a5745a57fd75.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/styles/quoting/quoting_form_tour.css": "data:application/javascript,document.head.appendChild%28Object.assign%28document.createElement%28%22link%22%29%2C%7Brel%3A%22stylesheet%22%2Chref%3A%22https%3A%2F%2Fd2j0ltgouh9026.cloudfront.net%2Ffrontend%2Freleases%2F2.13.0-512%2Fassets%2Fstyles%2Fquoting%2Fquoting_form_tour-1c7f402df2c427d87aa8260459c44e5a.css%22%7D%29%29",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour_arrows.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour_arrows-3e18ee37e6a8e12d05e839580449a44a.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour-c733f8d66adf81fd7e3605b3092d32e3.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour_individual_and_family.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/quoting_form_tour_individual_and_family-29b20733e9c9efdb227da9138de7cc08.js",
+        "frontend_medical": "https://d2j0ltgouh9026.cloudfront.ne
+h9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_report_emails-e1af10922645be5713b023c931ce3eef.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_emails_report.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_emails_report-920b509c1e2797f738ab95bee54cc82e.js",
+        "backoffice_report_enrolling": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_report_enrolling-41002622151594676b2b94745f49c35f.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_enrolling_report.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_enrolling_report-d70af00586bbb754e1f570f135fead57.js",
+        "backoffice_report_feedback": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_report_feedback-2b27268615ad19657594ab602497cb3f.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_copy_information_module.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_copy_information_module-c1690f7b84d3176534d4a40a906a0217.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_feedback_report.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_feedback_report-c8e919e325d0bc6061b83987dbe42036.js",
+        "backoffice_report_income": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_report_income-1bcd580bb81548c086ecd074151c42ba.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_income_report.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_income_report-6bb193e4116776aa8dcbe0b66f3375bb.js",
+        "backoffice_report_sms_delegations": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_report_sms_delegations-3d360aeb2ab38e0e9b6f306e3eda5692.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_sms_delegations_report.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_sms_delegations_report-7198919a22312a28dbc11de1b306ca77.js",
+        "backoffice_login": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_login-340cd4568e9e02601e75086e07ad9c2c.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_login.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_login-b624430abab71ac06979258a0a2a1fdb.js",
+        "backoffice_delegation": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_delegation-9b27b57f8ca20be6b669472886e671b0.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/old/if_online_app.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/quoting/old/if_online_app-af0d62523d1b8418877a335455e955d3.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation-421ed86e0899e797e8b8402cff99d395.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_messaging.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_messaging-8eec7deb3a77e77c09361a331ec547f7.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_status_log.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_status_log-beb5563bad9eb41cc69929e9356074d0.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_needs_review.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_needs_review-5472ddca7938b8294fb9163e5e8df6f1.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation_edit.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation_edit-4c5bdf335649f67613b19bd48e61a5a9.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation_new.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_delegation_new-d4fb1f448e10600aedffc66770f66d64.js",
+        "backoffice_online_app": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_online_app-70ae3f366caf23b2f8b7f6f28c85d4f1.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/dataTables.colVis.min.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/dataTables.colVis.min-dfac0ff1803ed3408ac0ff0dba1cdfbb.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/datatables.responsive.min.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/datatables.responsive.min-ab734747cb8dbdb2cdb36bfa051067e8.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/dataTables.tableTools.min.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/datatables/dataTables.tableTools.min-ca3a85490a049b3d76e5ad2b931fd6b0.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/modals_handler.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/modals_handler-aea63e273f957cc2c5cde92c6e9ae8ed.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/confirmation_modal.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/confirmation_modal-4e522f16d8f6c038779f76114e313d69.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_online_app_bulk_actions.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_online_app_bulk_actions-aa505d2abf07116074d8b34eade96405.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_job_scheduler.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_job_scheduler-af79d55be3128a26598d85808805e7f4.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_online_app.js": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/scripts/backend_online_app-b8d63a50dd828378b019824f98199dd6.js",
+        "backoffice_online_app_show": "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/entrypoints/backoffice_online_app_show-d0224e3d180ddd0f4e46942be723bbb0.js",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/json_viewer/jquery.jsonview.min.css": "data:application/javascript,document.head.appendChild%28Object.assign%28document.createElement%28%22link%22%29%2C%7Brel%3A%22stylesheet%22%2Chref%3A%22https%3A%2F%2Fd2j0ltgouh9026.cloudfront.net%2Ffrontend%2Freleases%2F2.13.0-512%2Fassets%2Flibs%2Fjson_viewer%2Fjquery.jsonview.min-9f1ddc368bbcd866a8a760ecebaecb38.css%22%7D%29%29",
+        "https://d2j0ltgouh9026.cloudfront.net/frontend/releases/2.13.0-512/assets/libs/json
+p;auid=1538857298.1752057648&amp;fdr=QA&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"></script><script src="https://bat.bing.com/p/action/4005906.js" type="text/javascript" async="" data-ueto="ueto_4d081f795c"></script><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/11020837348/?random=1752057649182&amp;cv=11&amp;fst=1752057649182&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be5771za200zb9188720524&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104908321~104908323&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fwww.healthforcalifornia.com%2Fsupplemental-plans%2Fvision-insurance%2Fvsp&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=VSP%20Insurance%20Benefits%20in%20California%20%7C%20Health%20for%20California&amp;npa=0&amp;pscdl=noapi&amp;auid=1538857298.1752057648&amp;fdr=QA&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"></script><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/383909360/?random=1752057649590&amp;cv=11&amp;fst=1752057649590&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be5771v9188728673z8843187662za200zb9188720524&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fwww.healthforcalifornia.com%2Fsupplemental-plans%2Fvision-insurance%2Fvsp&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=VSP%20Insurance%20Benefits%20in%20California%20%7C%20Health%20for%20California&amp;npa=0&amp;pscdl=noapi&amp;auid=1538857298.1752057648&amp;fdr=QA&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"></script><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1054566651/?random=1752057649691&amp;cv=11&amp;fst=1752057649691&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be5771v9188720524z8843187662za200&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104909302~104909304&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fwww.healthforcalifornia.com%2Fsupplemental-plans%2Fvision-insurance%2Fvsp&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=VSP%20Insurance%20Benefits%20in%20California%20%7C%20Health%20for%20California&amp;npa=0&amp;pscdl=noapi&amp;auid=1538857298.1752057648&amp;fdr=QA&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"></script></head>
+    <body class="demo-lightbox-gallery  ">
+            <div id="page-loader" style="display: none">
+    <div class="spinner-outer">
+        <div class="spinner"></div>
+        <h2 class="spinner-text visible-xs">Loading</h2>
+    </div>
+</div>
+
+        <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K66K2V6"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div id="selling-points" class="modal fade" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-body">
+                <p><b>Lowest Prices.</b></p>
+                <p>
+                    You will find the lowest prices available for health care coverage.
+                    Based on your income and household size, you may also qualify for government
+                    discounts through the Affordable Care Act. Our rates cannot be beat.
+                </p>
+                <br>
+                <p><b>Simple Process.</b></p>
+                <p>
+                    We have made the process as easy as possible.
+                    Get accurate quotes in seconds without having to give your email or
+                    phone number. Use online tools to help you quickly find the plan that best
+                    suits your needs. And, enroll in minutes on your computer or mobile device
+                    using our quick and easy online process.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default pull-right" data-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Start HFC Confirmation Modal (HFCConfirmationModal.js) -->
+<div class="modal fade" id="HFCConfirmationModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog action-confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title"></h4>
+            </div>
+            <div class="modal-body"></div>
+            <div class="modal-footer">
+                <button type="button" id="HFCConfirmationModalCancelButton" class="btn btn-link" data-dismiss="modal"></button>
+                <button id="HFCConfirmationModalConfirmButton" type="button" class="btn btn-primary"></button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End HFC Confirmation Modal -->
+
+<!-- Start Apply for Medi-Cal Modal (HFCConfirmationModal.js) -->
+<div class="modal fade" id="HFCApplyForMediCalModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog action-confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+                <h4 class="modal-title"></h4>
+            </div>
+            <div class="modal-body"></div>
+            <div class="modal-footer d-flex justify-content-between">
+                <button type="button" id="HFCConfirmationModalConfirmButton" class="btn btn-primary"></button>
+                <button type="button" id="HFCConfirmationModalCancelButton" class="btn btn-link" data-dismiss="modal"></button>
+                <button type="button" id="HFCConfirmationModalApplyButton" class="btn btn-primary hidden"></button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End HFC Apply for Medi-Cal Modal -->
+
+<div class="modal fade" id="medicare-warning-modal" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true">
+                        ×
+                    </span>
+                    <span class="sr-only">
+                        Close
+                    </span>
+                </button>
+                <h4 class="modal-title">Attention</h4>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xs-12">
+                        <p><strong>Be Aware:</strong> Since this person qualifies for Medicare, they do not qualify for a Covered CA plan.
+                            Please call <a href="tel:1-800-352-4784">1-800-352-4784</a> or click <a href="/senior-quote">Get a Medicare Quote</a> for support with Medicare plans.
+                            You may continue this application to enroll other family members who are not eligible for Medicare.</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="/senior-quote" class="btn btn-primary" role="button">Get a Medicare Quote</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="identity-document-acknowledge-modal" tabindex="-1" role="dialog" data-backdrop="sta

@@ -1,0 +1,54 @@
+<html class="login-pf"><head>
+    <meta charset="utf-8">
+    <title>Sign in to ellipseprojects</title>
+    <link rel="icon" href="/resources/lmbjj/login/customer-themes/img/favicon.ico">
+</head>
+
+<body class="" style="background-color:#268ECD;">
+<div class="login-pf-page">
+    <div class="card-pf">
+        <div id="kc-header-wrapper" class="">
+            <div style="margin: 0 auto; max-width: 500px;" align="center">
+            <img style="height:75px;display:inline-block" alt="ellipseprojects" src="https://identity-service-content-eu-west-1-prd.s3.eu-west-1.amazonaws.com/assets/img/coupa_header_logo.png" class="CToWUd" data-bit="iit">
+            <span style="color:black">
+                <b>ellipseprojects</b>
+            </span>
+            </div>
+            <div style="margin: 0 auto; max-width: 500px;" align="right">
+                <hr style="border-top: 1px solid #268ECD;">
+                <img alt="Coupa Software" title="Coupa Software" src="https://identity-service-content-eu-west-1-prd.s3.eu-west-1.amazonaws.com/assets/img/coupa.png">
+            </div>
+        </div>
+
+        <header class="login-pf-header">
+                <h1 id="kc-page-title">        Sign in to your account
+
+</h1>
+      </header>
+      <div id="kc-content">
+        <div id="kc-content-wrapper">
+        <div id="kc-form">
+            <div id="kc-form-wrapper">
+                    <form id="kc-form-login" onsubmit="login.disabled = true; return true;" action="https://identity-prd0-eu10002.io.coupahost.com/realms/6edc02d6-1140-11ed-ac57-02b5df7c10c9/login-actions/authenticate?session_code=_vmJSudy-GE3kfSIf4u5qw0L0JkqMNmoHPbPD56Zbkw&amp;execution=26c444d7-b167-465b-83f3-9e1a42865b8b&amp;client_id=ellipseprojects.coupahost.com&amp;tab_id=G5F2NEaMZJI" method="post">
+                        <div class="form-group">
+                                <label for="username" class="pf-c-form__label pf-c-form__label-text">Username or email</label>
+                                <input tabindex="1" id="username" class="pf-c-form-control" name="username" value="" type="text" autofocus="" autocomplete="off" aria-invalid="">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password" class="pf-c-form__label pf-c-form__label-text">Password</label>
+                            <input tabindex="2" id="password" class="pf-c-form-control" name="password" type="password" autocomplete="off" aria-invalid="">
+                        </div>
+
+                        <div id="kc-form-buttons" class="form-group">
+                            <input type="hidden" id="id-hidden-input" name="credentialId">
+                            <input tabindex="4" class="pf-c-button pf-m-primary pf-m-block btn-lg" name="login" id="kc-login" type="submit" value="Sign in">
+                        </div>
+                    </form>
+            </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body></html>

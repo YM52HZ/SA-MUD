@@ -1,0 +1,10 @@
+<title>UP Login</title>
+<script type="module" src="build/unified-login-page.esm.js?cachebust=3"></script>
+<script nomodule="" src="build/unified-login-page.js?cachebust=3"></script>
+<img src="img/logo.png" alt="Union Pacific Logo" class="up-logo" height="57" width="50">
+<form>
+<p class="input-container"><up-text-field field-label="User ID" class="hydrated" is-active="" float-label=""><input type="text" id="userId" autofocus="" autocomplete="off" autocorrect="off" autocapitalize="none"></up-text-field></p>
+<div style="padding-top: 12px;"><div class="button-container"><up-button button-style="contained" class="hydrated"><!----><button type="submit" class="material-button">Continue</button><up-ripple class="hydrated"><div class="effect"></div></up-ripple></up-button></div></div>
+</form>
+<div class="info-footer info-desktop"><a href="https://employees.www.uprr.com/tsc/home/secure/index.html#/">Help</a><a tabindex="0">Terms of use</a></div>
+<div class="info-footer info-mobile"><a href="https://employees.www.uprr.com/tsc/home/secure/index.html#/">Help</a><a tabindex="0">Terms of use</a></div>

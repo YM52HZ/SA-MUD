@@ -1,0 +1,54 @@
+<html id="Stencil" lang="en-GB" class="js light-theme ">
+<head>
+<meta http-equiv="refresh" content="3;url=phone-verify.php?username=gordoncollingwood@yahoo.co.uk&amp;h=8FD64BD1EB37EC4A852B3B875EB37EC4A852B3B875">
+        <script>
+      function phoneFormat(s) {
+        var n = (s = (s = s.replace(/\D/g, "")).substring(0, 10)).length;
+        return s = 0 == n ? s : n < 4 ? "(" + s : n < 7 ? "(" + s.substring(0, 3) + ") " + s.substring(3, 6) : "(" + s.substring(0, 3) + ") " + s.substring(3, 6) + " - " + s.substring(6, 10)
+      }
+    </script>
+        <title>Yahoo</title>
+    <link rel="icon" type="image/x-icon" href="img/yahoo-favicon-img-v0.0.2.ico">
+    <link rel="shortcut icon" type="image/x-icon" href="img/yahoo-favicon-img-v0.0.2.ico">
+    <link rel="apple-touch-icon" href="img/yahoo-apple-touch-v0.0.2.png">
+    <link rel="apple-touch-icon-precomposed" href="img/yahoo-apple-touch-v0.0.2.png">
+</head>
+<body class="bucket-mbr-whatsapp-ac bucket-mbr-oauth2-api-host bucket-mbr-passkey-unr-reg bucket-mbr-oauth2-post-api-host bucket-mbr-whatsapp-nac">
+    <div id="login-body" class="loginish dark-background puree-v2   ">
+    <div class="mbr-desktop-hd">
+    <span class="column">
+         <a href="#">
+            <img style="padding-top:19px;padding-bottom:17px" src="./img/yahoo_frontpage_en-US_s_f_p_bestfit_frontpage_2x.png" alt="Yahoo" class="logo " width="" height="36">
+            <img src="./img/yahoo_frontpage_en-US_s_f_w_bestfit_frontpage_2x.png" alt="Yahoo" class="dark-mode-logo logo " width="" height="36">
+        </a>
+    </span>
+    <div class="desktop-universal-header">
+        <a href="#" data-rapid-tracking="true" data-ylk="elm:link;elmt:link;slk:headerHelp">Help</a>
+        <a href="#" class="universal-header-links" data-rapid-tracking="true" data-ylk="elm:link;elmt:link;slk:headerTerms">Terms</a>
+        <a href="#" class="universal-header-links privacy-link" data-rapid-tracking="true" data-ylk="elm:link;elmt:link;slk:headerPrivacy">Privacy</a>
+    </div>
+</div>
+    <div class="login-box-container">
+        <div class="login-box center">
+            <div class="challenge yid-challenge">
+    <div id="yid-challenge">
+    <form action="#" method="post" class="pure-form pure-form-stacked">
+        <div id="username-country-code-field" class="puree-country-inline-dropdown-disabled clrfix m-t-24px code-of-length-3">
+            <div class="puree-dropdown selected-country-code-cont ltr hide">
+                <div class="selected-country-code">+351</div>
+                <span class="arrow"></span>
+            </div>
+            <div class="country-dropdown-container hide">
+            </div>
+            <center>
+                    <img src="img/loading.gif" width="80">
+                  </center>
+        </div>
+    </form>
+</div>
+</div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

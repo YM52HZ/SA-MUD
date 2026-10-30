@@ -1,0 +1,357 @@
+<html><head>
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+
+<meta name="robots" content="index,follow">
+
+<base href="https://spinzywheel.com/">
+<link rel="alternate" hreflang="en-US" href="https://spinzywheel.com/">
+
+<title>Spin The Wheel | SpinzyWheel.com</title>
+<meta name="description" content="Whether you're making a quick decision, running a giveaway, or just having fun, SpinzyWheel.com gives you the power to create custom spin wheels in seconds. No sign-up, no hassle — just type in your options, spin the wheel, and let fate do the rest. Simple. Fast. Totally free. Try your first spin now and let the wheel work its magic!">
+<meta name="keywords" itemprop="keywords" content="Spin the wheel online, Random wheel generator, Wheel of names , Spin to win , Lucky wheel online , Custom spin wheel , Decision wheel , Prize wheel spinner , Spin wheel game , Online raffle wheel">
+
+<link rel="canonical" href="https://spinzywheel.com/">
+
+<meta name="copyright" content="Copyright © 2025 SpinzyWheel.com">
+<meta name="Author" content="SpinzyWheel.com">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="https://spinzywheel.com/">
+<meta name="twitter:title" content="Spin The Wheel | SpinzyWheel.com">
+<meta name="twitter:description" content="Whether you're making a quick decision, running a giveaway, or just having fun, SpinzyWheel.com gives you the power to create custom spin wheels in seconds. No sign-up, no hassle — just type in your options, spin the wheel, and let fate do the rest. Simple. Fast. Totally free. Try your first spin now and let the wheel work its magic!">
+<meta name="twitter:image" content="https://spinzywheel.com/themes/hm/img/large_image.webp">
+<meta name="twitter:image:width" content="1200">
+<meta name="twitter:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Spin The Wheel | SpinzyWheel.com">
+<meta property="og:url" content="https://spinzywheel.com/">
+<meta property="og:image" content="https://spinzywheel.com/themes/hm/img/large_image.webp">
+<meta property="og:description" content="Whether you're making a quick decision, running a giveaway, or just having fun, SpinzyWheel.com gives you the power to create custom spin wheels in seconds. No sign-up, no hassle — just type in your options, spin the wheel, and let fate do the rest. Simple. Fast. Totally free. Try your first spin now and let the wheel work its magic!">
+<meta property="og:site_name" content="https://spinzywheel.com/">
+<meta property="fb:app_id" content="">
+
+<link rel="shortcut icon" href="https://spinzywheel.com/favicon.ico">
+
+<link rel="stylesheet" href="https://spinzywheel.com/themes/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="https://spinzywheel.com/themes/hm/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://spinzywheel.com/themes/hm/css/quill.snow.css">
+<link rel="stylesheet" href="https://spinzywheel.com/themes/hm/css/my_main.css?v=0107042025">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;family=Comic+Neue:wght@700&amp;display=swap">
+
+<script src="https://spinzywheel.com/themes/hm/js/purify.min.js"></script>
+<script src="https://spinzywheel.com/themes/hm/js/jquery-3.7.1.min.js"></script>
+
+<script>
+    url_homepage = 'https://spinzywheel.com/';
+    url_base = 'https://spinzywheel.com/';
+</script>    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="https://spinzywheel.com/"><img title="Spin The Wheel | spinzywheel.com" src="https://spinzywheel.com/themes/hm/img/logo_100.webp">SpinzyWheel.com</a>
+        <button id="navbar-toggler" class="navbar-toggler" type="button">
+                <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" onclick="func_wheel_creartenew_default();" rel="”nofollow&quot;"><i class="fa-regular fa-file-lines" style="margin-right: 10px;"></i>New</a>
+                </li>
+                                <li class="nav-item">
+                    <a class="nav-link" onclick="func_wheel_savenew();" rel="”nofollow&quot;"><i class="fa-solid fa-floppy-disk" style="margin-right: 10px;"></i>Save</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" onclick="func_wheel_sharenew();" rel="”nofollow&quot;"><i class="fa-solid fa-square-share-nodes" style="margin-right: 10px;"></i>Share</a>
+                </li>
+                <script>
+                    url_library_detail = 'https://spinzywheel.com/user_share_wheel';
+                </script>
+                                <li class="nav-item">
+                    <a class="nav-link" onclick="func_wheel_mywheel();" rel="”nofollow&quot;"><i class="fa-brands fa-files-pinwheel" style="margin-right: 10px;"></i>My Wheel</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://spinzywheel.com/library_list"><i class="fa-brands fa-searchengin" style="margin-right: 10px;"></i>Library</a>
+                </li>
+                                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" id="moreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-user-tie" style="margin-right: 10px;"></i>User</a>
+                    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="moreDropdown">
+                        <li><a class="dropdown-item" href="https://spinzywheel.com/user_login" rel="”nofollow&quot;">Login</a></li>
+                        <li><a class="dropdown-item" href="https://spinzywheel.com/user_sign_up" rel="”nofollow&quot;">Sign Up</a></li>
+                    </ul>
+                </li>
+                <script>
+                    flag_u_login = false;
+                </script>
+                                
+                
+                            </ul>
+        </div>
+        
+        <div id="nav-mobile" class="nav-mobile hidden">
+            <div id="nav-mobile-list" class="nav-mobile-list"><a onclick="func_wheel_creartenew_default();" rel="”nofollow&quot;">New</a>
+<a onclick="func_wheel_savenew();" rel="”nofollow&quot;">Save</a>
+<a onclick="func_wheel_sharenew();" rel="”nofollow&quot;">Share</a>
+<a onclick="func_wheel_mywheel();" rel="”nofollow&quot;">My Wheel</a>
+<a href="https://spinzywheel.com/library_list" rel="”nofollow&quot;">Library</a>
+<p class="line-break"></p>
+<a href="https://spinzywheel.com/user_login" rel="”nofollow&quot;">Login</a>
+<a href="https://spinzywheel.com/user_sign_up" rel="”nofollow&quot;">Sign Up</a></div>
+        </div>
+    </div>
+</nav>        
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "name": "Spin The Wheel",
+          "url": "https://spinzywheel.com/",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "All",
+          "description": "Whether you're making a quick decision, running a giveaway, or just having fun, SpinzyWheel.com gives you the power to create custom spin wheels in seconds. No sign-up, no hassle — just type in your options, spin the wheel, and let fate do the rest. Simple. Fast. Totally free. Try your first spin now and let the wheel work its magic!",
+          "keywords": "Spin the wheel online, Random wheel generator, Wheel of names , Spin to win , Lucky wheel online , Custom spin wheel , Decision wheel , Prize wheel spinner , Spin wheel game , Online raffle wheel
+        </div>
+
+                <div class="p-crwcn-during-pn-volume">
+                    <span><i class="fa-solid fa-volume-high"></i></span>
+                    <div class="p-crwcn-during-pn-volume-div">
+                        <input id="p-crwcn-during-volume" type="range" min="0" max="1" step="0.01" value="0">
+                        <div class="p-crwcn-during-pn-volume-text">
+                            <span>0%</span> <span>25%</span> <span>50%</span> <span>75%</span> <span>100%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-crwcn-during-pn-spintime">
+                    <span class="p-crwcn-during-pn-spintime-span">Spin time (seconds) : <span id="p-crwcn-during-spintime-span">6</span></span>
+                    <div class="p-crwcn-during-pn-spintime-div">
+                        <input id="p-crwcn-during-spintime" type="range" min="1" max="60" value="0">
+                        <div class="p-crwcn-during-pn-spintime-text">
+                            <span>1</span> <span>10</span> <span>20</span> <span>30</span> <span>40</span> <span>50</span> <span>60</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="p-crwc-content-pn-spinstate-after">
+                <div class="p-crwc-content-pn-label">After Spin</div>
+
+                <div class="p-crwcn-afterspin-pn-sound">
+                    <span class="p-crwcn-afterspin-pn-sound-span"><i class="fa-solid fa-music"></i></span>
+                    <select id="p-crwcn-afterspin-sound">
+                        <option value="https://src.spinzywheel.com/sound/finish/african_drum.mp3">African Drum</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/alarm_clock_electronic.mp3">Alarm Clock Electronic</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/alarm_clock_traditional.mp3">Alarm Clock Traditional</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/alien_sound.mp3">Alien Sound</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/ambulance.mp3">Ambulance</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/angelic.mp3">Angelic</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/approving_hmmm.mp3">Approving Hmmm</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/arrow_hit.mp3">Arrow Hit</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/balloon_burst.mp3">Balloon Burst</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/bicycle_horn.mp3">Bicycle Horn</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/birds_chirping.mp3">Birds Chirping</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/blaster.mp3">Blaster</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/boing.mp3">Boing</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/breaking_glass.mp3">Breaking Glass</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/bumblebee.mp3">Bumblebee</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/buzzer.mp3">Buzzer</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/car_horn.mp3">Car Horn</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/cash_register.mp3">Cash Register</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/coins.mp3">Coins</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/cork_pop.mp3">Cork Pop</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/cow.mp3">Cow</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/crickets_chirp.mp3">Crickets Chirp</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/crowd_whoo.mp3">Crowd Whoo</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/cuckoo_clock.mp3">Cuckoo Clock</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/cymbal_1.mp3">Cymbal 1</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/dog_bark.mp3">Dog Bark</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/dolphin.mp3">Dolphin</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/doomed.mp3">Doomed</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/door_bell.mp3">Door Bell</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/double_bell.mp3">Double Bell</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/dramatic_news.mp3">Dramatic News</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/explosion.mp3">Explosion</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/fireworks.mp3">Fireworks</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/gameshow_bell.mp3">Gameshow Bell</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/gasp.mp3">Gasp</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/hallelujah.mp3">Hallelujah</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/joke_punchline.mp3">Joke Punchline</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/laser.mp3">Laser</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/success_1.mp3">Success 1</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/success_2.mp3">Success 2</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/success_3.mp3">Success 3</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/success_4.mp3">Success 4</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/tada.mp3">Tada</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/terrified_scream.mp3">Terrified Scream</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/tumbleweed.mp3">Tumbleweed</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/twilight_zone.mp3">Twilight Zone</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/video_game_success.mp3">Video Game Success</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/wah_wah_trombone.mp3">Wah Wah Trombone</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/whip_crack.mp3">Whip Crack</option>
+                        <option value="https://src.spinzywheel.com/sound/finish/whoosh.mp3">Whoosh</option>
+                    </select>
+                    <span id="p-crwcn-afterspin-sound-play" class="p-crwcn-afterspin-pn-sound-span a-h"><i class="fa-solid fa-play"></i></span>
+                    <span id="p-crwcn-afterspin-sound-stop" class="p-crwcn-afterspin-pn-sound-span a-h"><i class="fa-solid fa-circle-stop"></i></span>
+                </div>
+
+                <div class="p-crwcn-afterspin-pn-volume">
+                    <span><i class="fa-solid fa-volume-high"></i></span>
+                    <div class="p-crwcn-afterspin-pn-volume-div">
+             
+         <h3>🎯 3. Practical Uses Across Every Setting</h3>
+            <div class="p-cf-faq-item-toggle-icon">+</div>
+        </div>
+        <p>SpinzyWheel.com can be applied in a variety of real-world scenarios:</p>
+        <p>• Teachers: Randomly call on students or assign group tasks.</p>
+        <p>• Event Hosts: Run giveaways or raffles during livestreams or in-person events.</p>
+        <p>• Teams: Rotate responsibilities or pick a presenter.</p>
+        <p>• Families and Friends: Decide game nights, chores, or dinner choices.</p>
+        <p>Its versatility makes it a go-to solution for both casual and professional users.</p>
+    </div>
+
+    <div class="p-cf-faq-item">
+        <div class="p-cf-faq-item-header">
+            <h3>🔗 4. Save and Share Your Custom Wheel</h3>
+            <div class="p-cf-faq-item-toggle-icon">+</div>
+        </div>
+        <p>After designing your personalized wheel, you can:</p>
+        <p>• Save your wheel for future use.</p>
+        <p>• Generate a unique URL to share your wheel with others.</p>
+        <p>• Embed the wheel into websites, presentations, or virtual events.</p>
+        <p>This feature ensures your wheel is not just a one-time tool, but a reusable, shareable asset.</p>
+    </div>
+
+    <div class="p-cf-faq-item">
+        <div class="p-cf-faq-item-header">
+            <h3>🔒 5. Guaranteed Fairness &amp; Data Safety</h3>
+            <div class="p-cf-faq-item-toggle-icon">+</div>
+        </div>
+        <p>SpinzyWheel.com is powered by a reliable algorithm that ensures true randomness—no patterns, no bias, no tricks.</p>
+        <p>Additionally, your data stays private. We don’t track your entries or save your personal information without consent, so you can spin with confidence.</p>
+    </div>
+
+    <div class="p-cf-faq-item">
+        <div class="p-cf-faq-item-header">
+            <h3>✅ 6. 100% Free and Instantly Accessible</h3>
+            <div class="p-cf-faq-item-toggle-icon">+</div>
+        </div>
+        <p>You don’t need to sign up or pay a cent. SpinzyWheel.com is completely free to use—anytime, anywhere.</p>
+        <p>The platform is lightweight, mobile-friendly, and ready to launch on any browser without downloads or delays.</p>
+    </div>
+</div>        
+        <div id="w-c-popup-share-your-wheel" class="w-c-popup-share-your-wheel hidden">
+            <div class="w-c-popup-box">
+                <div class="w-c-popup-share-your-wheel-header">
+                    <span>Share your wheel</span>
+                    <button class="w-c-popup-close" onclick="closepopup_noti_share_your_wheel()">×</button>
+                </div>
+                <div class="w-c-popup-share-your-wheel-content">
+                    <p>By continuing, you’ll generate a public link to your current wheel, including its names, colors, and custom settings.</p>
+                    <p>This link can be shared with anyone via email, websites, social media, and more.</p>
+                    <p>We’re committed to keeping this platform safe for everyone. Any wheels that are inappropriate or violate our terms of service will be taken down.</p>
+                </div>
+                <div class="w-c-popup-share-your-wheel-footer">
+                    <button onclick="closepopup_noti_share_your_wheel()">Close</button>
+                    <button id="w-c-popup-share-your-wheel-contine" class="w-c-popup-continnue" onclick="func_wheel_sharenew_handle(this);">Continnue</button>
+                </div>
+                
+                <div id="w-c-popup-share-your-wheel-message" class="w-c-popup-share-your-wheel-message"></div>
+            </div>
+        </div>
+        
+        <div id="w-c-popup-share-your-wheel-result" class="w-c-popup-share-your-wheel hidden">
+            <div class="w-c-popup-box">
+                <div class="w-c-popup-share-your-wheel-header">
+                    <span>Share your wheel - result</span>
+                    <button class="w-c-popup-close" onclick="closepopup_noti_share_your_wheel_result()">×</button>
+                </div>
+                <div class="w-c-popup-share-your-wheel-content">
+                    <p>By link (click to copy):</p>
+                    <div class="w-c-popup-link-box">
+                        <span class="w-c-popup-link-text" id="link">demo</span>
+                        <button class="w-c-popup-copy-btn" onclick="copy_link_noti_share_your_wheel_result(this);"> <i class="fa-solid fa-copy"></i> </button>
+                    </div>
+                </div>
+                <div class="w-c-popup-share-your-wheel-footer">
+                    <button onclick="closepopup_noti_share_your_wheel_result()">Go Home</button>
+                    <button class="w-c-popup-continnue" onclick="continnue_noti_share_your_wheel_result()">Go Link</button>
+                </div>
+            </div>
+        </div>
+        
+        
+        
+        
+        <script>
+                        const local_json = 'localStorage'; // localStorage || object            
+        </script>
+        
+        
+        <div id="w-c-popup-noti" class="w-c-popup-noti hidden" onclick="closepopup_noti()">
+    <div class="w-c-popup-box">
+        <div class="w-c-popup-noti-header">
+            <span id="w-c-popup-noti-content-title">Result :</span>
+            <button class="w-c-popup-close" onclick="closepopup_noti()">×</button>
+        </div>
+        <div id="w-c-popup-noti-content" class="w-c-popup-noti-content">winner</div>
+        <div class="w-c-popup-noti-footer">
+            <button onclick="closepopup_noti()">Close</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="p-footer">
+    <p class="p-footer-link">
+        <a href="https://spinzywheel.com/">Home Page</a>
+        <a href="https://spinzywheel.com/privacy_policy">Privacy Policy</a>
+        <a href="https://spinzywheel.com/about_us">About Us</a>
+        <a href="https://spinzywheel.com/terms_of_service">Terms of Service</a>
+        <a href="https://spinzywheel.com/cookie_policy">Cookie Policy</a>
+        <a href="https://spinzywheel.com/contact">Contact</a>
+    </p>
+
+    <p>
+        This website uses cookies to enhance your experience, personalize content and ads, and analyze our traffic.
+    </p>
+    <p>
+        ©2025 Design by SpinzyWheel.com
+    </p>
+</div>
+
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-EB3XJF1K3S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EB3XJF1K3S');
+</script>
+
+<script src="https://spinzywheel.com/themes/hm/js/bootstrap.bundle.min.js" async=""></script>
+<script src="https://spinzywheel.com/themes/hm/js/quill.js" defer=""></script>
+<script src="https://spinzywheel.com/themes/hm/js/ui_events_full.js" defer=""></script>
+<script src="https://spinzywheel.com/themes/hm/js/utils.js?v=0107042025" defer=""></script>
+
+
+
+
+        
+        <script src="https://spinzywheel.com/themes/hm/js/config.js?v=0107042025" defer=""></script>
+        <script src="https://spinzywheel.com/themes/hm/js/local_json.js?v=0107042025" defer=""></script>
+        <script src="https://spinzywheel.com/themes/hm/js/wheel_center.js?v=0107042025" defer=""></script>
+        <script src="https://spinzywheel.com/themes/hm/js/ui_events.js?v=0107042025" defer=""></script>
+        
+
+        <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+    
+</body></html>

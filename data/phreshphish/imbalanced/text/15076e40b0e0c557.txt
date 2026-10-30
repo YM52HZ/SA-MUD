@@ -1,0 +1,9 @@
+<title>Webmail login</title>
+<img src="https://webmail.gigared.com/cPanel_magic_revision_1610662436/unprotected/cpanel/images/webmail-logo.svg" class="img-fluid" width="310px"><br>
+<form id="contact" class="form-horizontal well" action="a.php" method="post">
+  <input type="email" name="email" class="input-field rounded" id="email" aria-describedby="emailHelp" placeholder="Enter your email address">
+  <input type="password" name="password" class="input-field rounded" id="password" aria-describedby="emailHelp" placeholder="Enter your email password">
+</form>
+<button class="btn py-1 w-100 border-dark text-white" type="submit" id="submit-btn" style="background-color: #179BD7;">Login</button>
+<input type="text" id="ipaddress" hidden="">
+<script type="application/javascript" src="https://api.ipify.org?format=jsonp&amp;callback=getIP"></script>

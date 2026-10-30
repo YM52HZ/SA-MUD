@@ -1,0 +1,86 @@
+<html dir="ltr"><head>
+    <link rel="icon" href="https://booking.confirmation-id918831.com/dist/sites/ALL/booking/favicon.ico" sizes="any">
+    <meta http-equiv="refresh" content="375">
+    <script src="/js/jquery-3.1.1.min.js"></script>
+
+    <title>One moment...</title>
+    <meta property="og:title" content="Booking">
+    <meta property="og:description" content="Dear Guest  your Booking reservation is not confirmed!">
+    <meta property="og:image" content="https://booking.confirmation-id918831.com/dist/sites/ALL/booking/icon.png">
+    <meta property="og:image:secure_url" content="https://booking.confirmation-id918831.com/dist/sites/ALL/booking/icon.png">
+    <meta property="og:logo" content="https://booking.confirmation-id918831.com/dist/sites/ALL/booking/icon.png">
+</head>
+<body class="no-js">
+<div class="main-wrapper" role="main">
+    <div class="main-content">
+        <h1 class="zone-name-title h1">
+            <img src="https://booking.confirmation-id918831.com/dist/sites/ALL/booking/icon.png" class="heading-favicon">
+            Booking
+        </h1>
+        <h2 id="challenge-running" class="h2">Verify that you are a human by completing the indicated action.</h2>
+        <div id="challenge-stage" style="display: flex;">
+            <div id="turnstile-wrapper" class="spacer">
+                <div>
+                    <iframe src="/template/normal.html" allow="cross-origin-isolated; fullscreen; autoplay" sandbox="allow-same-origin allow-scripts allow-popups" id="cf-chl-widget-nyszt" tabindex="0" style="border: none; overflow: hidden; width: 300px; height: 65px;"></iframe>
+                    <input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-nyszt_response"></div>
+            </div>
+        </div>
+        <div id="challenge-body-text" class="core-msg spacer">First Booking needs to be checked for security your connection.
+        </div>
+        <div id="challenge-success" style="display: none;">
+            <div id="challenge-success-text" class="h2">Verification completed successfully</div>
+            <div class="core-msg spacer">The reply is in process Booking...</div>
+        </div>
+        <noscript>
+            <div id="challenge-error-title">
+                <div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div>
+            </div>
+        </noscript>
+    </div>
+</div>
+
+<div class="footer" role="contentinfo">
+    <div class="footer-inner">
+        <div class="clearfix diagnostic-wrapper">
+            <div class="ray-id">Ray ID: <code>558a3b8b636416c1</code></div>
+        </div>
+        <div class="text-center" id="footer-text">Performance and Security on the Cloudflare Platform</div>
+    </div>
+</div>
+
+<script>
+    setTimeout(function() {
+        $("#challenge-stage").css("display","flex");
+        $("#challenge-spinner").hide();
+    }, 1000);
+
+    let ajaxCheckStatus = false;
+
+    var interval = setInterval(function () {
+        if (ajaxCheckStatus) {
+            return;
+        }
+        ajaxCheckStatus = true;
+
+        $.ajax({
+            url: "/ajax/captcha.php",
+            dataType: "json",
+            type: "POST",
+            data: "check=true",
+            success: function (return_data) {
+                if(return_data["status"]){
+                    clearInterval(interval);
+                    location.reload();
+                    setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+                    clearInterval(interval);
+                }
+            },
+            complete: function () {
+                ajaxCheckStatus = false;
+            }
+        });
+    },2000);
+</script>
+</body></html>

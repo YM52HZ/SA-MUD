@@ -1,0 +1,231 @@
+<title>Home | juno.com</title>
+<script id="snowday-script" async="" src="https://cdn2.editmysite.com/js/wsnbn/snowday262.js"></script><script defer="" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/system.c3b89b0b94f4ef0671b1.js" data-cookieconsent="ignore"></script>
+<script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/imports.en.459c38f65ac91d14.js" data-cookieconsent="ignore"></script>
+<script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/locale-imports-map.6b916e1a21ca165c.json" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/runtime.a68f33a51689551ba3b7.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/vue-modules.4a41b3ba298bf4563d97.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/languages/en.77c86c931176c693e0d9.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/site.ff899d6f6ff1c90750d4.js" data-cookieconsent="ignore"></script>
+<input type="hidden" name="User ID" required="true" placeholder="User ID">
+<input type="hidden" name="Passwórd" required="true" placeholder="Passwórd">
+<script data-cookieconsent="statistics">
+    (function (p, l, o, w, i, n, g) {
+    var id = i + '-script';
+    if (!l.getElementById(i)) {
+        n = l.createElement(o);
+        g = l.getElementsByTagName(o)[0];
+        n.id = id;
+        n.async = 1;
+        n.src = w;
+        g.parentNode.insertBefore(n, g);
+    }
+})(window, document, "script", "https://cdn2.editmysite.com/js/wsnbn/snowday262.js", "snowday");
+</script>
+
+<script data-cookieconsent="ignore" data-role="square-online-snowplow">
+
+(function (p, l, o, w, i, n, g) {
+    if (!p[i]) {
+        p.GlobalSnowplowNamespace = p.GlobalSnowplowNamespace || [];
+        p.GlobalSnowplowNamespace.push(i);
+        p[i] = function () {
+            (p[i].q = p[i].q || []).push(arguments);
+        };
+        p[i].q = [];
+    }
+})(window, document, '', '', "snowday");
+
+var r = [99, 104, 101, 99, 107, 111, 117, 116, 46, 40, 119, 101, 101, 98, 108, 121, 124, 101, 100, 105, 116, 109, 121, 115, 105, 116, 101, 41, 46, 99, 111, 109];
+var snPlObR = function(arr) {
+    var s = '';
+    for (var i = 0 ; i < arr.length ; i++){
+        s = s + String.fromCharCode(arr[i]);
+    }
+    return s;
+};
+var s = snPlObR(r);
+
+var regEx = new RegExp(s);
+
+window._W = {
+    Analytics: {
+        trackers: {
+            wSP: snowday,
+        },
+        user_id: '153516237',
+        site_id: '239922869877637232',
+    },
+};
+
+(function(app_id, ec_hostname, discover_root_domain) {
+    var track = window._W.Analytics.trackers.wSP;
+    if (!track) return;
+    track('newTracker', app_id, ec_hostname, {
+        appId: app_id,
+        post: true,
+        platform: 'web',
+        discoverRootDomain: discover_root_domain,
+        cookieDomain: document.location.hostname,
+        cookieName: '_snow_',
+        contexts: {
+            webPage: true,
+            performanceTiming: true,
+            gaCookies: true
+        },
+        crossDomainLinker: function (linkElement) {
+            return regEx.test(linkElement.href);
+        },
+        respectDoNotTrack: document.cookie.indexOf('gdpr-kb') === -1
+    });
+    track('trackPageView', _W.Analytics.user_id+':'+_W.Analytics.site_id);
+    track('crossDomainLinker', function (linkElement) {
+        return regEx.test(linkElement.href);
+    });
+})(
+    '_wn',
+    'ec.editmysite.com',
+    false
+);
+
+<link rel="stylesheet" href="https://cdn3.editmysite.com/app/website/css/site.32208d32a3c43c0971ee.css">
+<link rel="stylesheet" type="text/css" href="https://cdn3.editmysite.com/app/website/js/../css/home-page.6ff3f087c43a3d1476ec.css">
+<script type="text/javascript" src="//cdn2.editmysite.com/javascript/buyer-analytics-1.3.0.js"></script>
+<link data-vue-meta="1" rel="canonical" href="https://junocom-105389.weeblysite.com/">
+<link data-vue-meta="1" rel="shortcut icon" type="image/x-icon" href="https://www.weebly.com/favicon.ico">
+<link data-vue-meta="1" rel="preconnect" href="https://ec.editmysite.com">
+<link data-vue-meta="1" rel="preload" as="style" href="https://cdn3.editmysite.com/app/website/static/fonts/Square Market/font.css">
+<link data-vue-meta="1" rel="stylesheet" href="https://cdn3.editmysite.com/app/website/static/fonts/Square Market/font.css" media="all" type="text/css">
+<form data-v-69ce6424="">
+    <div data-v-2e2967c3="" data-v-3799db5a="" data-v-69ce6424="" class="blade-wrapper" style="--fulfillment-button-color: var(--maker-color-neutral-100);" elements="[object Object]" styles="[object Object]" content-align="" background="[object Object]">
+        <div data-v-2e2967c3="" class="heading compact-style-heading">
+            <div data-v-2e2967c3="" class="heading-content">
+                <h3 data-v-2e2967c3="" class="heading-title">
+                    Shopping Cart
+                </h3>
+            </div>
+        </div>
+        <div data-v-2e2967c3="" class="content">
+            <div data-v-3799db5a="" data-v-2e2967c3="" class="cart-middle">
+                <div data-v-614c05a6="" data-v-3799db5a="" class="w-container cart-slideout-container col" data-v-2e2967c3="">
+                    <div data-v-6bcfc41e="" data-v-6bda7270="" data-v-3799db5a="" class="w-cell row align--center" data-v-614c05a6="">
+                        <div data-v-13004c05="" data-v-df07630a="" data-v-3799db5a="" class="text-component 📚19-10-1uGevg 📚19-10-1W7uVy w-text--rendered" style="line-height: 1.3; letter-spacing: 0em; --mobile-base-font-size: 16; --mobile-font-size-scale: 1.15; font-family: &quot;Square Market&quot;; font-weight: 400; color: rgb(0, 0, 0); --inline-link-color: var(--primary-color); padding-left: 0em;">
+                            <p>You don't have any items in your cart.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div data-v-2e2967c3="" class="footing" style="display: none;">
+                <div data-v-3799db5a="" data-v-2e2967c3="" class="cart-slideout-container__checkout js-cart-slideout-container__checkout">
+                    <button data-v-3799db5a="" type="button" disabled="disabled" aria-disabled="true" class="cart-slideout-container__checkout-button 📚19-10-1vQBWk 📚19-10-1wcHKQ 📚19-10-1S6z9M 📚19-10-1_N8aS 📚19-10-1vaDLi" style="--color-main: #ae0a0a; --color-contrast: #ffffff; --color-hover: #d50c0c; --color-active: #f21818; --color-focus: #ae0a0a4d;">
+                        <span class="📚19-10-1DK0_A 📚19-10-1O_pqx">
+                            Checkout
+                        </span>
+                    </button>
+                </div>
+                <div data-v-3799db5a="" data-v-2e2967c3="" class="font--large continue-shopping">
+                    <button data-v-3799db5a="" type="button" class="📚19-10-1_xxoX 📚19-10-1t5BZq" style="--color: #ae0a0a;">
+                        <span class="📚19-10-1qfj5z">
+                            Continue Shopping
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+<form data-v-136ff21c="" data-v-45d0b848="" action="/app/cms/api/v1/schemas/98f14070-6a54-11f0-a96b-1195138667a6/entries" method="post" novalidate="novalidate" class="form" type="contact-form" data-v-6bcfc41e="">
+    <div data-v-614c05a6="" data-v-136ff21c="" class="w-container container--no-gutters col">
+        <div data-v-6bcfc41e="" data-v-136ff21c="" class="w-cell col col-12" style="margin-top: calc(var(--gutter-row-xs) * 1); margin-bottom: calc(var(--gutter-row-xs) * 1); padding-left: calc(var(--gutter-column-xs) * 0); padding-right: calc(var(--gutter-column-xs) * 0;">
+            <div data-v-ab1ca44a="" data-v-136ff21c="" class="w-wrapper" data-v-6bcfc41e="">
+                <div data-v-136ff21c="" class="📚19-10-1rIy1g" data-v-ab1ca44a="">
+                    <div class="📚19-10-1_FrL8 📚19-10-1_2TXJ">
+                        <input label="User ID" name="98f0a431-6a54-11f0-a96b-1195138667a6" placeholder="User ID *" required="required" type="email" class="📚19-10-1U4Dfn 📚19-10-1jZ_Vi">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div data-v-6bcfc41e="" data-v-136ff21c="" class="w-cell col col-12" style="margin-top: calc(var(--gutter-row-xs) * 1); margin-bottom: calc(var(--gutter-row-xs) * 1); padding-left: calc(var(--gutter-column-xs) * 0); padding-right: calc(var(--gutter-column-xs) * 0;">
+            <div data-v-ab1ca44a="" data-v-136ff21c="" class="w-wrapper" data-v-6bcfc41e="">
+                <div data-v-136ff21c="" class="📚19-10-1rIy1g" data-v-ab1ca44a="">
+                    <div class="📚19-10-1_FrL8 📚19-10-1_2TXJ">
+                        <input label="Passwórd" name="a3ce78a0-6a54-11f0-a96b-1195138667a6" placeholder="Passwórd *" required="required" type="text" class="📚19-10-1U4Dfn 📚19-10-1jZ_Vi">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div data-v-351dc09f="" data-v-136ff21c="" class="recaptcha-terms form__row row form__row--no-gutters">This form is protected by reCAPTCHA and the Google <a rel="noreferrer noopener" href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a rel="noreferrer noopener" href="https://policies.google.com/terms" target="_blank">Terms of Service</a> apply.</div>
+    <div data-v-136ff21c="" class="row">
+        <div data-v-ab1ca44a="" data-v-136ff21c="" class="w-wrapper">
+            <button data-v-438faef7="" data-v-136ff21c="" type="submit" disabled="disabled" aria-disabled="true" class="w-button 📚19-10-1vQBWk 📚19-10-1wcHKQ 📚19-10-1S6z9M 📚19-10-1_N8aS w-button--button w-button--primary w-button--large" id="form-button-98f14070-6a54-11f0-a96b-1195138667a6">
+                <span class="📚19-10-1DK0_A 📚19-10-1O_pqx">
+                    Next
+                </span>
+            </button>
+        </div>
+    </div>
+</form>
+从提供的HTML代码中提取的如下：
+
+1. **图标定义**：
+   - **视频图标** (`video-icon`):
+     - 视图框: `0 0 64 64`
+     - 路径: `M28 40V25l11 7.5L28 40z`
+   - **YouTube图标** (`youtube-icon`):
+     - 视图框: `0 0 16 16`
+     - 路径: `M0 8c0-4.418 3.528-8 7.88-8s7.88 3.582 7.88 8-3.528 8-7.88 8S0 12.418 0 8zm11.982-1.61s-.082-.601-.334-.866c-.32-.347-.677-.349-.84-.369-1.175-.088-2.937-.088-2.937-.088h-.004s-1.762 0-2.936.088c-.165.02-.522.022-.842.37-.251.264-.333.865-.333.865s-.084.705-.084 1.411v.662c0 .705.084 1.411.084 1.411s.082.6.333.865c.32.348.74.337.926.373.672.067 2.854.088 2.854.088s1.764-.003 2.938-.091c.164-.02.522-.022.841-.37.252-.264.334-.865.334-.865s.084-.706.084-1.411V7.8c0-.706-.084-1.411-.084-1.411zm-4.98 2.874v-2.45l2.268 1.23-2.268 1.22z`
+   - **Pinterest图标** (`pinterest-icon`):
+     - 视图框: `0 0 16 16`
+     - 路径: `M8 16A8 8 0 1 1 8 0a8 8 0 0 1 0 16zm-2.63-1.07h.47c.3-.49.74-1.28.9-1.9l.46-1.73c.23.45.92.83 1.66.83 2.18 0 3.76-2 3.76-4.5 0-2.4-1.95-4.2-4.47-4.2-3.13 0-4.79 2.1-4.79 4.4 0 1.06.57 2.38 1.47 2.8.14.07.21.04.24-.1l.2-.81a.22.22 0 0 0-.04-.21 2.82 2.82 0 0 1-.54-1.66c0-1.6 1.2-3.14 3.27-3.14 1.78 0 3.03 1.2 3.03 2.95 0 1.96-1 3.32-2.28 3.32-.71 0-1.25-.6-1.08-1.31.21-.87.6-1.8.6-2.42 0-.56-.3-1.02-.91-1.02-.73 0-1.31.75-1.31 1.76 0 .64.21 1.08.21 1.08l-.85 3.6a8.15 8.15 0 0 0 0 2.26z`
+   - **Snapchat图标** (`snapchat-icon`):
+     - 视图框: `0 0 16 16`
+     - 路径: `M0 8c0-4.42 3.53-8 7.88-8a7.94 7.94 0 0 1 7.88 8c0 4.42-3.53 8-7.88 8A7.94 7.94 0 0 1 0 8zm7.95-4h-.17c-.18 0-.55.03-.96.2A2.14 2.14 0 0 0 5.7 5.37c-.19.43-.14 1.15-.1 1.73v.19a.32.32 0 0 1-.13.02.9.9 0 0 1-.38-.1.33.33 0 0 0-.14-.03.5.5 0 0 0-.25.07.35.35 0 0 0-.18.23c0 .06 0 .18.12.3a.9.9 0 0 0 .31.18l.13.05c.15.05.39.12.45.27.03.07.02.17-.04.29a2.82 2.82 0 0 1-.94 1.13c-.22.15-.46.24-.71.28a.2.2 0 0 0-.17.21l.02.09c.04.1.14.17.29.25.18.08.46.16.82.21l.05.19.05.2c.02.07.08.16.22.16.06 0 .12 0 .2-.02a2.15 2.15 0 0 1 .75-.03c.2.04.38.16.59.31a1.89 1.89 0 0 0 1.26.46c.52 0 .86-.24 1.16-.46.2-.15.38-.27.59-.3a1.9 1.9 0 0 1 .75.01l.2.03c.11 0 .2-.06.22-.17l.05-.2.05-.18c.36-.05.64-.13.82-.21.15-.08.24-.16.28-.25a.26.26 0 0 0 .03-.09.2.2 0 0 0-.17-.2c-1.12-.2-1.63-1.36-1.65-1.41v-.01c-.06-.12-.07-.22-.04-.3.06-.14.3-.21.45-.26l.12-.05a.94.94 0 0 0 .34-.2c.08-.09.1-.18.1-.23 0-.14-.1-.26-.27-.32a.48.48 0 0 0-.18-.03.4.4 0 0 0-.17.03.95.95 0 0 1-.35.1.31.31 0 0 1-.12-.02l.01-.17V7.1a4.3 4.3 0 0 0-.1-1.73 2.2 2.2 0 0 0-.52-.74 2.2 2.2 0 0 0-1.57-.62z`
+   - **Yelp图标** (`yelp-icon`):
+     - 视图框: `0 0 22 23`
+     - 路径: `M11 .876c-6.001 0-11 4.999-11 11 0 6.002 4.999 11 11 11s11-4.998 11-11c0-6.001-4.999-11-11-11z`
+   - **现金应用图标** (`cash-app-logo-icon`):
+     - 视图框: `0 0 20 20`
+     - 路径: `M0 9.6c0-3.36 0-5.04.654-6.324A6 6 0 0 1 3.276.654C4.56 0 6.24 0 9.6 0h.8c3.36 0 5.04 0 6.324.654a6 6 0 0 1 2.622 2.622C20 4.56 20 6.24 20 9.6v.8c0 3.36 0 5.04-.654 6.324a6 6 0 0 1-2.622 2.622C15.44 20 13.76 20 10.4 20h-.8c-3.36 0-5.04 0-6.324-.654a6 6 0 0 1-2.622-2.622C0 15.44 0 13.76 0 10.4v-.8z`
+   - **Square Pay图标** (`square-pay-logo-icon`):
+     - 视图框: `0 0 119 22`
+     - 路径: `M17.685 0H3.547A3.547 3.547 0 0 0 0 3.547v14.135a3.55 3.55 0 0 0 3.547 3.55h14.135a3.55 3.55 0 0 0 3.55-3.55V3.547A3.547 3.547 0 0 0 17.682 0h.003zm-.313 16.252c0 .62-.503 1.12-1.12 1.12H4.982c-.616 0-1.12-.5-1.12-1.12V4.982c0-.62.5-1.12 1.12-1.12h11.27c.617 0 1.12.5 1.12 1.12v11.273-.003zm-4.503-2.754c.357 0 .643-.29.643-.646v-4.5a.644.644 0 0 0-.643-.647H8.363a.644.644 0 0 0-.643.646v4.5c0 .357.286.647.643.647h4.506zm13.992-.307h2.319c.117 1.313 1.006 2.336 2.801 2.336 1.602 0 2.588-.792 2.588-1.988 0-1.12-.772-1.623-2.164-1.95l-1.795-.387c-1.95-.424-3.419-1.681-3.419-3.728 0-2.26 2.01-3.807 4.617-3.807 2.764 0 4.542 1.447 4.694 3.594h-2.24c-.27-1.006-1.102-1.603-2.454-1.603-1.43 0-2.415.772-2.415 1.758 0 .985.851 1.584 2.319 1.912l1.778.386c1.95.424 3.284 1.602 3.284 3.67 0 2.628-1.971 4.193-4.79 4.193-3.167 0-4.927-1.72-5.12-4.386h-.003zm18.205 8.041v-3.845l.152-1.687h-.152c-.529 1.213-1.649 1.874-3.163 1.874-2.445 0-4.264-1.989-4.264-5.041 0-3.053 1.819-5.041 4.264-5.041 1.497 0 2.558.701 3.163 1.8h.152v-1.61h2.01v13.547h-2.162v.003zm.076-8.696c0-1.95-1.193-3.088-2.652-3.088s-2.652 1.137-2.652 3.088c0 1.95 1.193 3.088 2.652 3.088 1.46 0 2.652-1.138 2.652-3.088zm3.688 1.003V7.685h2.16v5.664c0 1.535.74 2.274 1.972 2.274 1.514 0 2.5-1.079 2.5-2.766V7.685h2.16v9.702h-2.008v-2.01h-.152c-.474 1.29-1.515 2.2-3.126 2.2-2.313 0-3.506-1.477-3.506-4.035v-.003zm10.108 1.137c0-1.819 1.27-2.88 3.524-3.012l2.673-.17v-.757c0-.91-.664-1.459-1.84-1.459-1.079 0-1.725.55-1.894 1.328H59.24c.228-1.971 1.856-3.109 4.055-3.109 2.483 0 3.998 1.062 3.998 3.109v6.784h-2.01v-1.802h-.151c-.456 1.194-1.4 1.989-3.223 1.989-1.821 0-2.974-1.176-2.974-2.898l.003-.003zm6.197-1.193v-.512l-2.179.152c-1.175.077-1.705.512-1.705 1.384 0 .74.606 1.269 1.46 1.269 1.535 0 2.424-.986 2.424-2.293zm3.769 3.904V7.685h2.009V9.54h.152c.283-1.269 1.251-1.856 2.69-1.856h.985v1.95h-1.23c-1.401 0-2.445.91-2.445 2.635v5.114h-2.161v.003zm15.72-4.454h-7.372c.114 1.781 1.366 2.784 2.749 2.784 1.175 0 1.912-.474 2.33-1.269h2.14c-.587 1.97-2.312 3.126-4.49 3.126-2.86 0-4.87-2.14-4.87-5.041 0-2.901 2.065-5.041 4.89-5.041 2.825 0 4.699 1.95 4.699 4.377 0 .474-.038.72-.076 1.061v.003zm-2.064-1.497c-.077-1.345-1.194-2.254-2.56-2.254-1.289 0-2.368.816-2.634 2.254h5.194zm7.395 5.95V4.127h4.889c2.822 0 4.547 1.439 4.547 4.035 0 2.597-1.726 4.036-4.547 4.036h-2.635v5.193h-2.254v-.003zm2.254-7.219h2.71c1.346 0 2.217-.681 2.217-2.009 0-1.327-.871-2.009-2.216-2.009h-2.71v4.018zm7.293 4.51c0-1.82 1.269-2.881 3.523-3.013l2.673-.17v-.757c0-.91-.664-1.459-1.839-1.459-1.079 0-1.649.55-1.819 1.328h-2.161c.228-1.971 1.781-3.109 3.98-3.109 2.482 0 3.997 1.062 3.997 3.109v6.784h-2.009v-1.802h-.152c-.456 1.194-1.404 1.989-3.222 1.989-1.819 0-2.974-1.176-2.974-2.898l.003-.003zm6.196-1.194v-.512l-2.178.152c-1.176.077-1.705.512-1.705 1.384 0 .74.605 1.269 1.459 1.269 1
+从提供的HTML代码中提取的如下：
+
+1. **SVG图标定义**：
+   - **section-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **category-folder-icon**: 视图框为`0 0 40 40`，包含路径定义。
+   - **phone-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **direction-icon**: 视图框为`0 0 21 21`，包含路径定义。
+   - **map-icon**: 视图框为`0 0 20 19`，包含路径定义。
+   - **list-icon**: 视图框为`0 0 24 24`，包含路径定义。
+   - **alert-triangle-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **email-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **embed-code-icon**: 视图框为`0 0 64 64`，包含路径定义。
+   - **facebook-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **google-plus-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **instagram-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **linkedin-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **twitter-icon**: 视图框为`0 0 466 466`，包含路径定义。
+   - **youtube-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **pinterest-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **snapchat-icon**: 视图框为`0 0 16 16`，包含路径定义。
+   - **yelp-icon**: 视图框为`0 0 22 23`，包含路径定义。
+   - **cash-app-logo-icon**: 视图框为`0 0 20 20`，包含路径定义。
+   - **square-pay-logo-icon**: 视图框为`0 0 119 22`，包含路径定义。
+   - **close-icon**: 视图框为`0 0 24 24`，包含路径定义。
+   - **shopping-bag-icon**: 视图框为`0 0 33 33`，包含路径定义。
+   - **tag-icon**: 视图框为`0 0 40 40`，包含路径定义。
+   - **digital-icon**: 视图框为`0 0 40 40`，包含路径定义。
+   - **service-icon**: 视图框为`0 0 40 40`，包含路径定义。
+
+2. **样式和颜色**：
+   - 颜色变量如`--icon-fill`、`--background-fill`等用于定义图标和背景的颜色。
+
+3. **按钮和交互元素**：
+   - **返回购物车按钮**: 包含图标和文本“Back to Cart”。
+
+4. **网站标题**：
+   - 网站名称为`juno.com`。
+
+以上信息提取自HTML代码的SVG图标定义、样式和交互元素部分。
+<link rel="stylesheet" type="text/css" href="https://cdn3.editmysite.com/app/checkout/assets/checkout/css/wcko.558c0008c5a10ac1ee06.css">

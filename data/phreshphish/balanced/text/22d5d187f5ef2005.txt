@@ -1,0 +1,88 @@
+<script type="text/javascript" async="" src="https://www.google-analytics.com/gtm/js?id=GTM-5L36BP&amp;cid=272568829.1757073621"></script>
+<script type="text/javascript" async="" src="https://sgtm2.flyeralarm.com/gtag/js?id=DC-8186036&amp;cx=c&amp;gtm=4e5931&amp;sign=158f5ca66b88a6709e2c62d5043e8eb1b8cbbd1a24f69de33f7a26f0b1e30512_20250905"></script>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-971216354&amp;cx=c&amp;gtm=4e5931&amp;sign=158f5ca66b88a6709e2c62d5043e8eb1b8cbbd1a24f69de33f7a26f0b1e30512_20250905"></script>
+<script type="text/javascript" async="" src="https://sgtm2.flyeralarm.com/gtag/js?id=G-J1Z7PV9TM6&amp;cx=c&amp;gtm=4e5931&amp;sign=158f5ca66b88a6709e2c62d5043e8eb1b8cbbd1a24f69de33f7a26f0b1e30512_20250905"></script>
+<script async="" src="https://sgtm2.flyeralarm.com/gtm.js?id=GTM-MBLBPG"></script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+<title>FLYERALARM Login</title>
+<header class="header header--minimal">
+    <a href="https://www.flyeralarm.com/de">
+        <img class="header--minimal__logo" src="/auth/resources/hg0w5/login/flyeralarm/img/flyeralarm-logo.svg" alt="Flyeralarm Logo">
+    </a>
+</header>
+<form id="kc-form-login" class="gtm-login-form" action="https://login.flyeralarm.com/auth/realms/FLYERALARM_DE/login-actions/authenticate?session_code=o_uSSCC4cMGbnw4eNs-Ke3xjilxdw5N3JWk2mBAksR8&amp;execution=51261e3e-31f8-4967-acf0-c2718ef5dc91&amp;client_id=customer-account&amp;tab_id=_dttvVgBNjM&amp;client_data=eyJydSI6Imh0dHBzOi8vd3d3LmZseWVyYWxhcm0uY29tL2RlL2N1c3RvbWVyLWFjY291bnQvYXV0aCIsInJ0IjoiY29kZSJ9" method="post">
+    <div class="tabs-panel is-active" id="panel1">
+
+        <label for="username">Meine E-Mail-Adresse
+            <input type="text" name="username" id="username" class="gtm-email" value="" required="">
+        </label>
+
+        <label for="password">Mein Passwort
+            <div class="grid-x">
+                <div class="cell auto">
+                    <input type="password" name="password" id="password" class="gtm-password" required="">
+                </div>
+
+                <div class="cell shrink u-margin-left-half u-margin-bottom-1 align-self-middle">
+                    <a data-tooltip="" tabindex="1" title="" data-position="bottom" data-alignment="center" data-show-on="large" toggle="#password-field" id="togglePassword" class="fa fa-fw fa-eye-slash field_icon toggle-password -text-light has-tip" aria-describedby="wsx2qc-tooltip" data-yeti-box="wsx2qc-tooltip" data-toggle="wsx2qc-tooltip" data-resize="wsx2qc-tooltip" data-n="x2jrhi-n"></a>
+                </div>
+            </div>
+        </label>
+
+        <div class="form-check form-group">
+            <input id="checkbox1" type="checkbox" name="rememberMe"><label for="checkbox1">Angemeldet bleiben</label>
+        </div>
+
+        <button type="submit" id="kc-login" class="button expanded u-margin-top-1 gtm-login" data-da-click-event="Interaction|Login">Jetzt einloggen</button>
+
+        <div class="grid-x">
+            <div class="cell auto"><a href="https://www.flyeralarm.com/de" class="gtm-cancel">Zurück</a></div>
+
+            <div class="cell shrink">
+                <a href="/auth/realms/FLYERALARM_DE/login-actions/reset-credentials?client_id=customer-account&amp;tab_id=_dttvVgBNjM&amp;client_data=eyJydSI6Imh0dHBzOi8vd3d3LmZseWVyYWxhcm0uY29tL2RlL2N1c3RvbWVyLWFjY291bnQvYXV0aCIsInJ0IjoiY29kZSJ9" data-da-click-event="Interaction|Forgot Password">Passwort vergessen?</a>
+            </div>
+        </div>
+    </div>
+</form>
+<script>
+    $(document).foundation();
+
+    function showPassword(){
+        let el = document.getElementById("password");
+        let tooltip = document.getElementById(document.getElementById("togglePassword").dataset.toggle);
+        if (el.type == "text") {
+            el.type = "password";
+            tooltip.innerHTML = "Passwort einblenden";
+
+        } else {
+            el.type = "text";
+            tooltip.innerHTML = "Passwort ausblenden";
+        }
+
+        let toggle = document.getElementById("togglePassword");
+        if (toggle.classList.contains("fa-eye-slash")) {
+            toggle.classList.remove("fa-eye-slash");
+            toggle.classList.add("fa-eye");
+        } else {
+            toggle.classList.remove("fa-eye");
+            toggle.classList.add("fa-eye-slash");
+        }
+    }
+
+    document.getElementById("togglePassword").addEventListener("click", showPassword);
+
+    function setPasswordForgottenReferrer() {
+        let el = document.getElementById('password-forgotten-link');
+        let href = el.getAttribute('href');
+        let referrer = encodeURIComponent(window.location.href);
+
+        el.setAttribute('href', href + '/referrer/' + referrer);
+    }
+
+    setPasswordForgottenReferrer();
+</script>
+<div class="tooltip" role="tooltip" aria-hidden="true" data-is-active="false" data-is-focus="false" id="wsx2qc-tooltip" style="display: none;">Passwort einblenden</div>
+<script type="text/javascript" id="" charset="">(function(){var a="contextmenu";document.addEventListener?document.addEventListener(a,celConMen,!1):document.attachEvent&&document.attachEvent("on"+a,celConMen)})();
+function celConMen(a){dataLayer.push({event:"event."+a.type,"gtm.element":a.target,"Click Text":a.target.innerText||"","gtm.elementClasses":a.target.className||"","gtm.elementId":a.target.id||"","gtm.elementTarget":a.target.target||"","gtm.elementUrl":a.target.href||a.target.src||a.target.action||"","gtm.originalEvent":a,"gtm.elementDataset":a.target.dataset||""})};</script>
+<script type="text/javascript" id="" charset="">var unloadId=Math.random().toString(36).substring(2,9);window.trkknUnloadEvent=window.trkknUnloadEvent||{};window.trkknUnloadEvent[unloadId]=!1;function unloadEvent(a){window.trkknUnloadEvent[unloadId]||(window.trkknUnloadEvent[unloadId]=!0,window.dataLayer.push({event:"event."+a.type,event_name:a.type,hit_source:"gtm_dl_helper_event"}))}window.addEventListener("pagehide",unloadEvent);window.addEventListener("beforeunload",unloadEvent);</script>
+<iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe>

@@ -1,0 +1,1174 @@
+<html data-run-jobs="" class="has-js template-forum_list  uix_page--fluid uix_hasWelcomeSection uix_hasSectionLinks  uix_hasPageAction has-no-touchevents has-passiveeventlisteners has-no-hiddenscroll has-overflowanchor has-no-displaymodestandalone has-flexgap has-os-windows has-browser-mozilla" data-csrf="1756801846,82edba62a8fd38d74ec45e478d1c71e2" data-cookie-prefix="xf_" data-logged-in="false" data-content-key="" data-container-key="" data-template="forum_list" data-app="public" style="font-size: 62.5%;" dir="LTR" lang="en-US" id="XF"><head><meta name="apple-mobile-web-app-title" content="The Depot Forum">
+	
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+		
+
+		<title>The Depot Forum</title>
+		<link rel="manifest" href="/forums/webmanifest.php">
+		
+			<meta name="theme-color" content="#2196f3">
+			<meta name="msapplication-TileColor" content="#2196F3">
+		
+		<meta name="apple-mobile-web-app-title" content="The Depot Forum">
+		
+
+		
+			
+		<meta name="description" content="A Run 8 Train Simulator Community">
+		<meta property="og:description" content="A Run 8 Train Simulator Community">
+		<meta property="twitter:description" content="A Run 8 Train Simulator Community">
+	
+		
+			<link rel="canonical" href="https://www.thedepotserver.com/forums/">
+		
+			<link rel="alternate" type="application/rss+xml" title="RSS feed for The Depot Forum" href="/forums/forums/-/index.rss">
+		
+
+		
+			
+	
+	
+	<meta property="og:site_name" content="The Depot Forum">
+
+
+		
+		
+			
+	
+	
+	<meta property="og:type" content="website">
+
+
+		
+		
+			
+	
+	
+	
+		<meta property="og:title" content="The Depot Forum">
+		<meta property="twitter:title" content="The Depot Forum">
+	
+
+
+		
+		
+		
+			
+	
+	
+	<meta property="og:url" content="https://www.thedepotserver.com/forums/">
+
+
+		
+		
+
+		
+	
+	
+	
+	
+	
+		
+	
+	
+	
+	
+	<link rel="stylesheet" href="/forums/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=11&amp;l=1&amp;d=1755178673&amp;k=6cefc7e046f2f3a2351a954121637bd98938d95f">
+	
+	
+
+	
+	
+	
+
+	<link rel="stylesheet" href="/forums/css.php?css=public%3Anode_list.less%2Cpublic%3Anotices.less%2Cpublic%3Auix.less%2Cpublic%3Auix_socialMedia.less%2Cpublic%3Auix_welcomeSection.less%2Cpublic%3Aextra.less&amp;s=11&amp;l=1&amp;d=1755178673&amp;k=811034cbbc339dd786422f8d0a1a737ed8a489be">
+
+	
+	
+		<script src="/forums/js/xf/preamble.min.js?_v=d8e7ce93"></script>
+	
+	
+	<script src="/forums/js/vendor/vendor-compiled.js?_v=d8e7ce93" defer=""></script>
+	<script src="/forums/js/xf/core-compiled.js?_v=d8e7ce93" defer=""></script>
+	<script src="/forums/js/themehouse/uix/ripple.min.js?_v=d8e7ce93" defer=""></script>
+<script src="/forums/js/themehouse/global/20210125.min.js?_v=d8e7ce93" defer=""></script>
+<script src="/forums/js/themehouse/uix/index.min.js?_v=d8e7ce93" defer=""></script>
+<script src="/forums/js/themehouse/uix/vendor/hover-intent/hoverintent.min.js?_v=d8e7ce93" defer=""></script>
+<script>
+XF.ready(() =>
+{
+
+	// detect android device. Added to fix the dark pixel bug https://github.com/Audentio/xf2theme-issues/issues/1055
+
+	var ua = navigator.userAgent.toLowerCase();
+	var isAndroid = ua.indexOf("android") > -1; //&& ua.indexOf("mobile");
+
+	if(isAndroid) {
+	document.querySelector("html").classList.add("device--isAndroid");
+	}	
+
+})
+</script>
+<script>
+XF.ready(() =>
+{
+
+		
+			var sidebar = document.querySelector('.p-body-sidebar');
+			var backdrop = document.querySelector('.p-body-sidebar [data-ocm-class="offCanvasMenu-backdrop"]');
+		
+			var hasSidebar = document.querySelector('.p-body-sidebar') !== null;
+			var hasBackdrop = document.querySelector('.p-body-sidebar [data-ocm-class="offCanvasMenu-backdrop"]') !== null;
+			var sidebarTrigger = document.querySelector('.uix_sidebarCanvasTrigger') !== null;
+			var sidebarInner = document.querySelector('.uix_sidebarCanvasTrigger') !== null;
+			
+			if (sidebarTrigger) {
+				document.querySelector('.uix_sidebarCanvasTrigger').addEventListener("click", (e) => {
+					e.preventDefault();
+
+					sidebar.style.display = "block";;
+					window.setTimeout(function() {
+						sidebar.classList.add('offCanvasMenu');
+						sidebar.classList.add('offCanvasMenu--blocks');
+						sidebar.classList.add('is-active');
+						sidebar.classList.add('is-transitioning');
+						document.querySelector('body').classList.add('sideNav--open');
+					}, 50);
+		
+					if (hasSidebar) {
+						window.setTimeout(function() {
+							sidebar.classList.remove('is-transitioning');
+						}, 250);
+					}
+		
+					if (sidebarInner) {
+						document.querySelector('.uix_sidebarInner').classList.add('offCanvasMenu-content');
+						backdrop.classList.add('offCanvasMenu-backdrop');
+						document.querySelector('body').classList.add('is-modalOpen');
+					}
+				})
+			}
+			if (hasBackdrop) {
+				backdrop.addEventListener("click", (e) => {
+					sidebar.classList.add('is-transitioning');
+					sidebar.classList.remove('is-active');
+
+					window.setTimeout(function() {
+						sidebar.classList.remove('offCanvasMenu');
+						sidebar.classList.remove('offCanvasMenu--blocks');
+						sidebar.classList.remove('is-transitioning');
+						document.querySelector('.uix_sidebarInner').classList.remove('offCanvasMenu-content');
+						backdrop.classList.remove('offCanvasMenu-backdrop');
+						document.querySelector('body').classList.remove('is-modalOpen');
+						sidebar.style.display="";
+					}, 250);
+				});
+			}
+		
+	
+})
+</script>
+<script>
+XF.ready(() =>
+{
+
+	/****** OFF CANVAS ******/
+
+    var panels = {
+        navigation: {
+            position: 1,
+        },
+        account: {
+            position: 2,
+        },
+        inbox: {
+            position: 3,
+        },
+        alerts: {
+            position: 4,
+        },
+    };
+
+    var tabsContainer = document.querySelector(".sidePanel__tabs");
+
+    var activeTab = "navigation";
+
+    var activeTabPosition = panels[activeTab].position;
+
+    function generateDirections() {
+        var tabPanels = document.querySelectorAll(".sidePanel__tabPanel");
+        tabPanels.forEach(function (tabPanel) {
+            var tabPosition = tabPanel.getAttribute("data-content");
+            var activeTabPosition = panels[activeTab].position;
+
+            if (tabPosition != activeTab) {
+                if (panels[tabPosition].position < activeTabPosition) {
+                    tabPanel.classList.add("is-left");
+                }
+
+                if (panels[tabPosition].position > activeTabPosition) {
+                    tabPanel.classList.add("is-right");
+                }
+            }
+        });
+    }
+
+    generateDirections();
+
+	if (tabsContainer) {
+		var sidePanelTabs = tabsContainer.querySelectorAll(".sidePanel__tab");
+	}
+	
+	if (sidePanelTabs && sidePanelTabs.length > 0) {
+		sidePanelTabs.forEach(function (tab) {
+			tab.addEventListener("click", function () {
+				sidePanelTabs.forEach(function (tab) {
+					tab.classList.remove("sidePanel__tab--active");
+				});
+				this.classList.add("sidePanel__tab--active");
+
+				activeTab = this.getAttribute("data-attr");
+
+				var tabPanels = document.querySelectorAll(".sidePanel__tabPanel");
+				tabPanels.forEach(function (tabPanel) {
+					tabPanel.classList.remove("is-active");
+				});
+
+				var activeTabPanel = document.querySelector(
+					'.sidePanel__tabPanel[data-content="' + activeTab + '"]'
+				);
+				activeTabPanel.classList.add("is-active");
+
+				var tabPanels = document.querySelectorAll(".sidePanel__tabPanel");
+				tabPanels.forEach(function (tabPanel) {
+					tabPanel.classList.remove("is-left", "is-right");
+				});
+
+				generateDirections();
+			});
+		});
+	}
+	
+})
+</script>
+<script>
+XF.ready(() =>
+{
+
+
+	/******** extra info post toggle ***********/
+	
+    XF.thThreadsUserExtraTrigger = {
+       
+croller-scroll is-calculated" style="margin-bottom: -47px;">
+										<ul class="p-sectionLinks-list">
+											
+												<li>
+													
+	<div class="p-navEl u-ripple  rippleButton">
+		
+			
+				
+	
+	<a href="/forums/search/?type=post" class="p-navEl-link  " data-xf-key="alt+1" data-nav-id="searchForums"><span>Search forums</span></a>
+
+				
+				
+			
+			
+			
+		
+			
+	
+</div>
+
+												</li>
+											
+												<li>
+													
+	<div class="p-navEl u-ripple  rippleButton">
+		
+			
+				
+	
+	<a href="/forums/whats-new/posts/" class="p-navEl-link  " data-xf-key="alt+2" data-nav-id="newPosts"><span>New posts</span></a>
+
+				
+				
+			
+			
+			
+		
+			
+	
+</div>
+
+												</li>
+											
+										</ul>
+									</div><i class="hScroller-action hScroller-action--end" aria-hidden="true"></i><i class="hScroller-action hScroller-action--start" aria-hidden="true"></i>
+								</div>
+							
+							
+								<div class="p-nav-opposite">
+									
+										
+										
+	
+		
+	
+		
+		
+			<a aria-label="Toggle sidebar" href="javascript:;" class="uix_sidebarCanvasTrigger uix_sidebarTrigger__component p-navgroup-link" data-xf-init="tooltip" data-original-title="Sidebar" id="js-XFUniqueId2">
+				<i class="fa--xf far fa-ellipsis-v  mdi mdi-dots-vertical"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#ellipsis-v"></use></svg></i>
+				<span class="uix_sidebarTrigger--phrase">Toggle sidebar</span>
+			</a>
+		
+	
+
+	
+
+									
+								</div>
+							
+						
+					
+				</div>
+			</div>
+			
+	
+						</div>
+						
+
+					
+
+					
+	
+		
+			
+
+			<div class="uix_welcomeSection">
+				<div class="uix_welcomeSection__inner">
+
+					<div class="media__container">
+
+						
+
+						<div class="media__body">
+							<div class="uix_welcomeSection__title">Welcome To The Depot Forums</div>
+
+							<div class="uix_welcomeSection__text">Wanting to join the rest of our members? Feel free to sign up today.</div>
+
+							<a href="/forums/register/" class="button button--cta rippleButton"><span class="button-text">Sign up</span></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		
+	
+
+					
+	
+
+					
+	
+
+					
+	
+
+					
+				
+
+				
+				<div class="offCanvasMenu offCanvasMenu--nav js-headerOffCanvasMenu" data-menu="menu" aria-hidden="true" data-ocm-builder="navigation">
+					<div class="offCanvasMenu-backdrop" data-menu-close="true"></div>
+					<div class="offCanvasMenu-content">
+						
+						<div class="sidePanel sidePanel--nav sidePanel--visitor">
+	<div class="sidePanel__tabPanels">
+		
+		<div data-content="navigation" class="is-active sidePanel__tabPanel js-navigationTabPanel">
+			
+							<div class="offCanvasMenu-header">
+								Menu
+								<a class="offCanvasMenu-closer" data-menu-close="true" role="button" tabindex="0" aria-label="Close"></a>
+							</div>
+							
+							<div class="js-offCanvasNavTarget"></div>
+							
+							
+						
+		</div>
+		
+		
+		
+	</div>
+</div>
+
+						
+						<div class="offCanvasMenu-installBanner js-installPromptContainer" style="display: none;" data-xf-init="install-prompt">
+							<div class="offCanvasMenu-installBanner-header">Install the app</div>
+							<button type="button" class="button js-installPromptButton rippleButton"><span class="button-text">Install</span></button>
+						</div>
+					</div>
+				</div>
+
+				
+	
+
+
+				<div class="p-body">
+
+					
+
+					<div class="p-body-inner ">
+						
+						<!--XF:EXTRA_OUTPUT-->
+
+						
+	
+		
+	
+		
+
+		
+	
+
+	
+
+
+						
+	
+		
+	
+		
+			<div class="p-body-header">
+				<div class="pageContent">
+					
+						
+							<div class="uix_headerInner">
+								
+									
+										<div class="p-title ">
+											
+												
+													<h1 class="p-title-value">Forum list</h1>
+												
+											
+										</div>
+									
+
+									
+								
+							</div>
+						
+						
+							<div class="uix_headerInner--opposite">
+								
+									
+										
+											<div class="p-title-pageAction">
+	
+		
+			<a href="/forums/whats-new/posts/" class="button button--icon button--icon--bolt button--primary rippleButton"><i class="fa--xf far fa-bolt "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#bolt"></use></svg></i><span class="button-text">
+				New posts
+			</span></a>
+		
+	
+	
+</div>
+										
+									
+									
+	
+
+								
+							</div>
+						
+					
+				</div>
+			</div>
+		
+	
+
+	
+
+
+						
+	
+		
+	
+
+
+						
+	
+		
+	
+	
+	
+
+	
+
+	
+
+
+						
+	
+
+
+						
+	
+
+						
+	
+
+
+
+						<div uix_component="MainContainer" class="uix_contentWrapper">
+
+							
+	
+
+
+							
+							
+	
+		
+	
+
+							
+	
+
+							
+	
+
+							
+	
+
+
+							<div class="p-body-main p-body-main--withSidebar ">
+								
+								
+
+								
+	
+
+								<div uix_component="MainContent" class="p-body-content">
+									<!-- ABOVE MAIN CONTENT -->
+									
+	
+
+									
+	
+
+									
+	
+		
+	
+
+									
+	
+
+									
+	
+
+									<div class="p-body-pageContent">
+										
+	
+
+										
+	
+		
+	
+
+										
+	
+
+										
+	
+
+										
+	
+
+										
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+	
+	
+	
+		
+	
+	
+	
+
+
+	
+	
+	
+	
+		
+	
+	
+	
+
+
+	
+	
+
+
+
+
+
+
+	
+
+
+
+
+<div class="uix_nodeList block">
+	
+	
+	
+		
+	
+	
+	
+		
+	<div class="block block--category block--category1 ">
+		<span class="u-anchorTarget" id="run-8-train-simulator.1"></span>
+		
+			<h2 class="block-header js-nodeMain">
+				
+				<div class="uix_categoryStrip-content">
+					
+					
+					
+					<a href="/forums/#run-8-train-simulator.1" class="uix_categoryTitle" data-xf-init="" data-shortcut="node-description">Run 8 Train Simulator</a>
+					
+				</div>
+				
+					<a href="javascript:;" class="u-ripple categoryCollapse--trigger rippleButton" rel="nofollow"><i class="fa--xf far fa-chevron-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#chevron-up"></use></svg></i></a>
+				
+			</h2>
+		
+		<div class="block-container">
+			
+			<div class="uix_block-body--outer">
+				<div class="block-body">
+					
+	
+	
+		
+	
+	
+	
+		
+	
+
+	<div class="node node--id46 node--depth2 node--forum node--unread">
+		<div class="node-body">
+			<span class="node-icon" aria-hidden="true">
+				<i class="fa--xf far fa-comments "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#comments"></use></svg></i>
+			</span>
+			<div class="node-main js-nodeMain">
+				
+				
+				<h3 class="node-title">
+					<a href="/forums/forums/run-8-v3-discussions.46/" data-xf-init="" data-shortcut="node-description">Run 8 V3 Discussions</a>
+					<span class="uix_newIndicator">New</span>
+				</h3>
+				
+					<div class="node-description ">General discussions about Run 8 Train Simulator Version 3</div>
+				
+
+				<div class="node-meta">
+					
+						<div class="node-statsMeta">
+							<dl class="pairs pairs--inline">
+								
+									<dt><i class="fa--xf far fa-comment "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#comment"></use></svg></i></dt>
+									
+								<dd>1.2K</dd>
+							</dl>
+							<dl class="pairs pairs--inline">
+								
+									<dt><i class="fa--xf far fa-comments "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#comments"></use></svg></i></dt>
+									
+								<dd>10.5K</dd>
+							</dl>
+						</div>
+					
+
+					
+				</div>
+
+				
+					
+	
+	
+
+				
+
+				
+			</div>
+
+			
+				<div class="node-stats">
+					<dl class="pairs pairs--rows">
+						<dt>Threads</dt>
+						<dd>1.2K</dd>
+					</dl>
+					<dl class="pairs pairs--rows">
+						<dt>Messages</dt>
+						<dd>10.5K</dd>
+					</dl>
+				</div>
+			
+
+			<div class="node-extra">
+				
+					<div class="node-extra-icon">
+						
+							<a href="/forums/members/solecito.4764/" class="avatar avatar--xs avatar--default avatar--default--dynamic" data-user-id="4764" data-xf-init="member-tooltip" style="background-color: #29b6f6; color: 
+i>
+			</span>
+			<div class="node-main js-nodeMain">
+				
+				
+				<h3 class="node-title">
+					<a href="/forums/forums/thedepotserver-com.50/" data-xf-init="" data-shortcut="node-description">TheDepotServer.com</a>
+					<span class="uix_newIndicator">New</span>
+				</h3>
+				
+					<div class="node-description ">Report issues with the account access, the website, maps, and other Depot related items.</div>
+				
+
+				<div class="node-meta">
+					
+						<div class="node-statsMeta">
+							<dl class="pairs pairs--inline">
+								
+									<dt><i class="fa--xf far fa-comment "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#comment"></use></svg></i></dt>
+									
+								<dd>157</dd>
+							</dl>
+							<dl class="pairs pairs--inline">
+								
+									<dt><i class="fa--xf far fa-comments "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/forums/data/local/icons/regular.svg?v=1755178674#comments"></use></svg></i></dt>
+									
+								<dd>619</dd>
+							</dl>
+						</div>
+					
+
+					
+				</div>
+
+				
+					
+	
+	
+
+				
+
+				
+			</div>
+
+			
+				<div class="node-stats">
+					<dl class="pairs pairs--rows">
+						<dt>Threads</dt>
+						<dd>157</dd>
+					</dl>
+					<dl class="pairs pairs--rows">
+						<dt>Messages</dt>
+						<dd>619</dd>
+					</dl>
+				</div>
+			
+
+			<div class="node-extra">
+				
+					<div class="node-extra-icon">
+						
+							<a href="/forums/members/sinistar.3016/" class="avatar avatar--xs" data-user-id="3016" data-xf-init="member-tooltip" id="js-XFUniqueId21">
+			<img src="/forums/data/avatars/s/3/3016.jpg?1686339787" srcset="/forums/data/avatars/m/3/3016.jpg?1686339787 2x" alt="Sinistar" class="avatar-u3016-s" width="48" height="48" loading="lazy"> 
+		</a>
+						
+					</div>
+					<div class="uix_nodeExtra__rows">
+						<div class="node-extra-row">
+							
+								<a href="/forums/threads/madera-industry-georgia-pacific-corrugated-corporation-inconsistent-industry-name-on-map.16528/post-102913" class="node-extra-title" title="Madera industry Georgia Pacific Corrugated / Corporation inconsistent industry name on map">Madera industry Georgia Pacific Corrugated / Corporation inconsistent industry name on map</a>
+							
+						</div>
+						<div class="node-extra-row">
+							<ul class="listInline listInline--bullet">
+								<li><time class="node-extra-date u-dt" dir="auto" datetime="2025-08-03T13:31:01-0400" data-timestamp="1754242261" data-date="Aug 3, 2025" data-time="1:31 PM" data-short="29d" title="Aug 3, 2025 at 1:31 PM">Aug 3, 2025</time></li>
+								
+									<li class="node-extra-user"><a href="/forums/members/sinistar.3016/" class="username " dir="auto" data-user-id="3016" data-xf-init="member-tooltip" id="js-XFUniqueId22">Sinistar</a></li>
+								
+							</ul>
+						</div>
+					</div>
+					
+			</div>
+
+
+		</div>
+	</div>
+
+	
+
+
+	
+
+	
+
+				</div>
+			</div>
+		</div>
+	</div>
+
+	
+
+	
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+										
+	
+
+									</div>
+									<!-- BELOW MAIN CONTENT -->
+									
+									
+	
+
+								</div>
+
+								
+	
+		
+	
+		<div uix_component="MainSidebar" class="p-body-sidebar">
+			<div data-ocm-class="offCanvasMenu-backdrop"></div>
+			<div class="uix_sidebarInner ">
+				<div class="uix_sidebar--scroller">
+					
+					
+	
+		
+	
+
+					
+						<div class="block" data-widget-section="onlineNow" data-widget-id="6" data-widget-key="forum_overview_members_online" data-widget-definition="members_online">
+	<div class="block-container">
+		<h3 class="block-minorHeader"><a href="/forums/online/">Members online</a></h3>
+		<div class="block-body">
+			
+				<div class="block-row block-row--minor">
+			
+
+				
+					<ul class="listInline listInline--comma">
+						<li><a href="/forums/members/kegzy37.3542/" class="username " dir="auto" data-user-id="3542" data-xf-init="member-tooltip" id="js-XFUniqueId23">Kegzy37</a></li>
+					</ul>
+					
+				
+			</div>
+		</div>
+		<div class="block-footer">
+			<span class="block-footer-counter">Total:&nbsp;26 (members:&nbsp;1, guests:&nbsp;25)</span>
+		</div>
+	</div>
+</div>
+
+
+	<div class="block" data-widget-id="9" data-widget-key="forum_overview_new_posts" data-widget-definition="new_posts">
+		<div class="block-container">
+			
+				<h3 class="block-minorHeader">
+					<a href="/forums/whats-new/posts/?skip=1" rel="nofollow">Latest posts</a>
+				</h3>
+				<ul class="block-body">
+					
+						
+							<li class="block-row">
+								
+	<div class="contentRow">
+		<div class="contentRow-figure">
+			<a href="/forums/members/solecito.4764/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="4764" data-xf-init="member-tooltip" style="background-color: #29b6f6; color: #80d8ff" id="js-XFUniqueId24">
+			<span class="avatar-u4764-s" role="img" aria-label="Solecito">S</span> 
+		</a>
+		</div>
+		<div class="contentRow-main contentRow-main--close">
+			
+				<a href="/forums/threads/otto-shafter-on-the-bakersfield-sub.16611/post-103406">Otto &amp; Shafter on the Bakersfield Sub</a>
+			
+
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<ul class="listInline listInline--bullet">
+					<li>Latest: Solecito</li>
+					<li><time class="u-dt" dir="auto" datetime="2025-09-02T03:24:53-0400" data-timestamp="1756797893" data-date="Sep 2, 2025" data-time="3:24 AM" data-short="1h" title="Sep 2, 2025 at 3:24 AM">Today at 3:24 AM</time></li>
+				</ul>
+			</div>
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<a href="/forums/forums/run-8-v3-discussions.46/">Run 8 V3 Discussions</a>
+			</div>
+		</div>
+	</div>
+
+							</li>
+						
+							<li class="block-row">
+								
+	<div class="contentRow">
+		<div class="contentRow-figure">
+			<a href="/forums/members/spen_cer.4645/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="4645" data-xf-init="member-tooltip" style="background-color: #f57f17; color: #ffff8d" id="js-XFUniqueId25">
+			<span class="avatar-u4645-s" role="img" aria-label="Spen_cer">S</span> 
+		</a>
+		</div>
+		<div class="contentRow-main contentRow-main--close">
+			
+				<a href="/forums/threads/udp-white-paper.16595/post-103405">UDP white paper?</a>
+			
+
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<ul class="listInline listInline--bullet">
+					<li>Latest: Spen_cer</li>
+					<li><time class="u-dt" dir="auto" datetime="2025-09-02T00:36:55-0400" data-timestamp="1756787815" data-date="Sep 2, 2025" data-time="12:36 AM" data-short="3h" title="Sep 2, 2025 at 12:36 AM">Today at 12:36 AM</time></li>
+				</ul>
+			</div>
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<a href="/forums/forums/run-8-v3-support.47/">Run 8 V3 Support</a>
+			</div>
+		</div>
+	</div>
+
+							</li>
+						
+							<li class="block-row">
+								
+	<div class="contentRow">
+		<div class="contentRow-figure">
+			<a href="/forums/members/azbob.4846/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="4846" data-xf-init="member-tooltip" style="background-color: #827717; color: #f4ff81" id="js-XFUniqueId26">
+			<span class="avatar-u4846-s" role="img" aria-label="AZbob">A</span> 
+		</a>
+		</div>
+		<div class="contentRow-main contentRow-main--close">
+			
+				<a href="/forums/threads/rolling-stock-at-kingman-industrial-park.16614/post-103403">Rolling stock at Kingman Industrial Park</a>
+			
+
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<ul class="listInline listInline--bullet">
+					<li>Latest: AZbob</li>
+					<li><time class="u-dt" dir="auto" datetime="2025-09-01T18:30:21-0400" data-timestamp="1756765821" data-date="Sep 1, 2025" data-time="6:30 PM" data-short="10h" title="Sep 1, 2025 at 6:30 PM">Yesterday at 6:30 PM</time></li>
+				</ul>
+			</div>
+			<div class="contentRow-minor contentRow-minor--hideLinks">
+				<a href="/forums/forums/train-operations.3/">Train Operations</a>
+			</div>
+		</div>
+	</div>
+
+							</li>
+						
+							<li class="block-row">
+								
+	<div class="contentRow">
+		<div clas

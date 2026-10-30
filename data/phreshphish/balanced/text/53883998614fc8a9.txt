@@ -1,0 +1,64 @@
+<title>IT Glue</title>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"90fafeebaa","applicationID":"3787234","transactionName":"IgxYTBALDg5RRhYRRwQRRRcRARERXVtXFxsPBkE=","queueTime":0,"applicationTime":19,"agent":""}</script>
+<script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={xpid:"UQYEVFVQGwAHXFZQBAU=",licenseKey:"90fafeebaa",applicationID:"3787234"};;</script>
+从提供的HTML代码中提取的如下：
+
+1. **Meta信息**:
+   - **viewport**: `width=device-width, initial-scale=1.0`
+   - **description**: `""`
+   - **robots**: `noindex, nofollow`
+   - **author**: `ITG Software Inc`
+   - **csrf-param**: `authenticity_token`
+   - **csrf-token**: `HbTeqB04ccxOOUQVRY78h0sAp4dYBbbN8WUZRSwXxvQyA290kvbXcLmND4itOPoaKMg9tW43ZpXKViACAopagw`
+
+2. **脚本和样式表**:
+   - **脚本**:
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/vendor.bundle.js`
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/login.bundle.js`
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/forgotPassword.bundle.js`
+     - `https://s.adroll.com/j/roundtrip.js`
+     - `https://s.adroll.com/j/pre/AVKKV65S3NAC5NIOGJ4IGW/NQB7TXJ2LNEH3EZ7DZL5XX/fpconsent.js`
+     - `https://s.adroll.com/j/pre/AVKKV65S3NAC5NIOGJ4IGW/NQB7TXJ2LNEH3EZ7DZL5XX/index.js`
+   - **样式表**:
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/vendor.css`
+     - `/assets/application-4d49b3efa2c6e063425b85aaa5b85467c681e02dc7f5e843604af4a378fa9729.css`
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/main.css`
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/login.css`
+     - `https://itglue-cdn-prod.itglue.com/react/ui-1.11.48/forgotPassword.css`
+
+3. **页面结构**:
+   - **body class**: `public sessions new users-sessions ui-theme-dark devise`
+   - **div id**: `sessions`
+   - **data-testid**: `loginForm`
+
+4. **样式变量**:
+   - 主要颜色、背景色、文本色等CSS变量定义（如`--primary-accent-color`, `--primary-background-color`等）。
+
+以上信息涵盖了页面的基本元数据、脚本和样式表链接，以及页面的结构和样式变量。
+<title>Kaseya</title>
+<img class="public__company-logo" src="/img/login/logo_itg_white.svg">
+<input tabindex="1" class="kaseya-ui-input-text" name="username">
+<input type="password" tabindex="1" class="kaseya-ui-input-text" name="password">
+<button class="kaseya-ui-button button--accent button--large login__button" type="submit">Log in</button>
+<a class="login__forgot-password" href="/password/new">Forgot password?</a>
+<a class="public__footer-link" target="_blank" href="https://helpdesk.kaseya.com/hc/en-gb/articles/4407466151441-Log-in-and-out-of-your-account">Help &amp; Support</a>
+<script type="text/javascript">
+    adroll_adv_id = "AVKKV65S3NAC5NIOGJ4IGW";
+    adroll_pix_id = "NQB7TXJ2LNEH3EZ7DZL5XX";
+
+    (function () {
+        var _onload = function(){
+            if (document.readyState && !/loaded|complete/.test(document.readyState)){setTimeout(_onload, 10);return}
+            if (!window.__adroll_loaded){__adroll_loaded=true;setTimeout(_onload, 50);return}
+            var scr = document.createElement("script");
+            var host = (("https:" == document.location.protocol) ? "https://s.adroll.com" : "http://a.adroll.com");
+            scr.setAttribute('async', 'true');
+            scr.type = "text/javascript";
+            scr.src = host + "/j/roundtrip.js";
+            ((document.getElementsByTagName('head') || [null])[0] ||
+                document.getElementsByTagName('script')[0].parentNode).appendChild(scr);
+        };
+        if (window.addEventListener) {window.addEventListener('load', _onload, false);}
+        else {window.attachEvent('onload', _onload)}
+    }());
+</script>

@@ -1,0 +1,45 @@
+<title>dealerlogix</title>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-7Y0Q95MWP7&amp;cx=c&amp;_slc=1"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.7.0/underscore-min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.0/moment.min.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.10.1/polyfill.min.js"></script>
+<script type="text/javascript" src="/assets/9199/bundles/js/login.bundle.min.js"></script>
+<img src="https://menu.flathatsystems.com/assets/9199/images/dl_logo.png">
+<img src="https://menu.flathatsystems.com/assets/9199/images/dl_logo.png">
+<form class="auth-form js-login-form" method="POST" action="/login/do-login">
+                <div style="display: none" class="js-error-message js-status-label alert alert-danger" role="alert"></div>
+
+                <div class="form-group">
+                    <label for="dealerId">Dealer ID</label>
+                    <input type="text" tabindex="1" class="form-control js-dealerId" id="dealerId" name="dealerId" placeholder="Dealer number" value="2468">
+                </div>
+                <div class="form-group">
+                    <label for="loginName">User name</label>
+                    <input type="text" tabindex="2" class="form-control js-loginName" id="loginName" name="loginName" placeholder="User name">
+                </div>
+                <div class="form-group">
+
+                    <label for="password" style="width: 100%">
+                        Password
+
+                        <small class="form-text float-right">
+                            <a href="#" class="js-forgot-password">Forgot Password?</a>
+                        </small>
+                    </label>
+                    <input type="password" tabindex="3" class="form-control js-password" id="password" name="password" placeholder="Password">
+                </div>
+
+                <button type="submit" class="btn btn-login">Sign in</button>
+
+                <div class="helper-buttons">
+                    <a href="https://dealerlogix.wufoo.com/forms/support-request/" target="_blank" class="btn btn-primary">Support</a>
+                    <a href="http://faq.dealerlogix.com/collection/1-training-videos" target="_blank" class="btn btn-primary">Training Videos</a>
+                </div>
+            </form>
+<script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+            window.app = new LoginApp({ data: {} });
+        })
+    </script>

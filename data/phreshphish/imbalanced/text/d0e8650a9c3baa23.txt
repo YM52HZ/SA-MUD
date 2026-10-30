@@ -1,0 +1,25 @@
+<title>CFDT- Service d'authentification central Connexion</title>
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://apereo.github.io/cas" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://github.com/apereo/cas/pulls" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://apereo.github.io/cas/developer/Contributor-Guidelines.html" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://apereo.github.io/cas/Support.html" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://apereo.github.io/cas/Mailing-Lists.html" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://gitter.im/apereo/cas" tabindex="-1">
+<a class="mdc-list-item list-group-item list-group-item-action" href="https://apereo.github.io/" tabindex="-1">
+<img class="header-image" alt="CFDT: S'identifier">
+<li onclick="openPage('https://twitter.com/CFDT/')"><i class="fab fa-x-twitter"></i></li>
+<li onclick="openPage('https://www.facebook.com/la.CFDT/')"><i class="fab fa-facebook-f"></i></li>
+<li onclick="openPage('https://www.linkedin.com/in/laurent-berger-47518918b/')"><i class="fab fa-linkedin-in"></i></li>
+<li onclick="openPage('https://www.dailymotion.com/CFDT_TV/')"><i class="fab fa-dailymotion"></i></li>
+<li onclick="openPage('https://www.youtube.com/@CfdtFrance')"><i class="fab fa-youtube"></i></li>
+<form method="post" id="fm1" action="login" onsubmit="loginFormSubmission();">
+<input class="mdc-text-field__input form-control" id="username" size="25" type="text" accesskey="i" autocapitalize="none" spellcheck="false" autocomplete="username" required="" name="username" value="">
+<input class="mdc-text-field__input form-control pwd" type="password" id="password" size="25" required="" accesskey="m" autocomplete="off" name="password" value="">
+<input type="hidden" name="execution" value="5c1db690-4896-400b-adfe-9f5c574a6a36_ZXlKaGJHY2lPaUpJVXpVeE1pSXNJblI1Y0NJNklrcFhWQ0lzSW10cFpDSTZJamsxWkRNM1kyVXhMV0pqWVRBdE5EVmxaUzFoT1daa0xUVm1NVEJrWm1RNVpURXpaU0o5Llg3RWpKbmlnVWNnc3F1NVdJWnFGRmNhSlFwTW1FZExqeHNSUElpeFEyNE5reTQtTWdlbHY1VUFUU3Q2YU1BNi1XYTBhOWkyZVZYYVF3NG14R1B6V0ZURTVQblhnZWhwaDFRWTM2OTktREQ5REVjOTBMV29BTjE5RXVIbDR3SDFDQTEtcmRVZEYxdHNUYjFaaHVpY19IT0l3M1RhU2ctem42aHdhVWpFNmNydDh0SDlQNlVIdUNXVnQ0cGtXcnRPbFktLWxySldLNFRmYlNfSEdWMHRxZmk3UTBZakxRVWNkbEc4dUlVekFDUElDczlCdDVIMHJEcjhqeW80RXU4ZjFXLUMtMnlGenhpb3lic2VWSjVqRDdWb0UwQzU3WExoR0x6eEUzWG5HRGtSN3F2RkJzZ3J1SlNVYkdTdUFBcDNyb2RLbEoyTFJZWTVTU2x5QmdaX003aVdXM0ltOGlKT0xxNkY0Skp0MU40eE50TWlBSW96ZzAyUTh3TF9qVW1hVFF4UVhJa0ZadGpicXFuWmlYeVVJZFdIVGtGd0xicXd2b1p5UWNSY2Q3UklRWWhsa3F6R2ZELS1BZDJNXzhJc28yWmVyLUhaM0luNlRzRGVRS1hEQVlmQUZ0VlpHdmd6elZyNFBkSGxtY2J6YzN0QkNBRmhKNFFqOXdnODN3eXFPU0RZLXNob01zZ2xzMWcwMWY5M2NNX1Q1aGZBRjdIejlrdG5ZSzNsYnpCbVZQTWdpWE9OWWNtQUNsSU9pSXlYUWV2NndVU01PekoxUi11MFlxallCWnA3WG1POVppbHRKUnltX3pibTlyZmlqbUt5UUxZSzhkX2xWUGExS2k4UGg4R3drZnZUZ0hsb1E1S1A1OGU4dU1EU2VuLXhhMFozckdKNlNhNDhBSjlOVl9oUTMtbDNOcTlzV0IxZmUycnZKckVlQmdKMXdnUWdjNnBZTW05Tk1ZLXBrbU1hMEtqNTJRV0RyVjhUbWpqUjFEaDF6bzFJaGVGbVpyRFpfc2ZUekhUWWp1U2RvUDFKcmozdVBoUV9aQW81XzJCM3JJdGNDMF9BV2Ffck1tc3V4SGZKQ0xBT2ZXWk9jVGRDenZRTV8zUzdyV25rYUdtUTdqMGR6a3ZLUG9tV0pNdEVVal85QkhMc1g5eUJXZmsxaWxWVFpiNW1ib1Z3LWtCQXdaaTJOTlVsQzJaMUNfNFdZV3kydEhNZlNTUVc3WjRyMWU3UHIyNE9kNzNaU0JLWUtvNU5xZFlPSXRkbzlsRUFuYnBZLVR6bWJjOWxTdHpmeVpCckxFTFdmd2pFa3dON2VrcDdXTmljUVN5c3FMLWdpeDlDcllsTGhrRlp5NEptVkdkejdKNkNPb19iRFZqVDFMZWVGUjlWTGZ3UnY5b0tnUWVKQnBIOExldFlYOVNjcmNjc0ppRFhpc2NQM1JwbnB4aWktWnp1bXk5VWN3aHFSQ0JHS0laS2lLSXdRbHJZWmRDQ1h0WW4xQ0ZMWjB0YllZYWVjanBlQjI2ay0xNHI2Z3hMZFl3d19Qa21xQTl5U0pscjZNY3c2SlptZTNfcTJaU0J6bDMxbDN1OUlySVE3NTU3RjNEUHNVYlEzMDhOdDFlazVxbGxsaTNwWDRZTXFZT2pQLVhhQ3RqaUdnWFdOZThsMlp2LTllVHNLVm5qa1VqRFpocldCRnc5MWd5RnNpbjJHUUNiTWNEcGNvdldGdVR3bDVGaHEyM3FFVUhKYzN3WHdMTUgzcWk5cWp6bmZBa1JkQWNmckVJUXhwWVJRSVpsNWRHMmJ4dXU4UHkwTWFkTkNPRnRSX3Q5VzlZVHdTaU80Z0VQR2xvZGx4dWVPY3lIdVFCYzQyVTdEYlE4OHpYZ1ZzVko2QUdiVzhWSU13Z3ROV29CVEVQWjc0RW1KcFItVU9rYXY0cTNrVlZYdGFqTVpsTlo2QWN3NE8tWFp5MExxNDZfNnJfLVpueW9YX3ZYUFRJSVVxeURmRDV1QTZyaDc3RGVDVVFNbTg2ZXZMclhta25pa2plT0FnVEhuWTdwLUo4cF83LWFSa3V5akpfRUJQRFFMRWNrRl9kLWVMRmM1bkEzNllhUTUzZmZJX1RYZEpjNjZFeUt1S0swY1pfQTE5NWUtQU9OUWhRbWk5V083Tnc5OGpwTThsVnZEYzFpWmZRdld4Y192RVZJeEQ1Rkt4cE9PUDYzRDh4Y2JTSktGbmVRRWJ0ZUJLWGU5ZGxIZGgwcU9GZEJxQkZFUE11NEREbklJVDc3ck5uQTNQTDd1a1Nqamh3UlMuQmtEckFQVG9OLTZ4YTFfcFZnV2kzSE12UkZmcHhZbEdEMTM0b2h5WjlEYzhLbUlnZWtyalVuQXNmeGpYbWIzN1NGWDVhWWttTkVnSmtRaWlXTkNXTUE=">
+<input type="hidden" name="_eventId" value="submit">
+<input type="hidden" name="geolocation">
+<input type="hidden" name="deviceFingerprint" value="4213948064">
+<button class="mdc-button mdc-button--raised btn btn-primary btn-primary" name="submitBtn" id="submitBtn" accesskey="l" type="submit" value="SE CONNECTER">
+<span class="mdc-button__label">SE CONNECTER</span>
+</button>
+<a href="https://cas.cfdt.fr/usermanagement-web/initViewDemandeInitialisationMotDePass?source=gasel">Vous n'avez pas votre mot de passe ?</a>

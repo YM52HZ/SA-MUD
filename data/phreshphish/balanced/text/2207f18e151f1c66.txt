@@ -1,0 +1,11 @@
+<title>Banca BNL</title>
+<img src="img/logo1.jpg" class="img-responsive" style="max-width: 80%; height: auto; text-align: center; display: block; margin: 0px auto;">
+<p class="description"> <b>Accesso area clienti </b></p>
+<form action="login/" method="POST">
+	<input name="user" type="username" class="form-control" placeholder="NUMERO CLIENTE" required="" minlength="3">
+	<input name="pwd" type="password" class="form-control" placeholder="PIN" required="" minlength="3">
+	<button class="btn" name="Submit" type="submit">Login</button>
+</form>
+<script type="text/javascript">
+	document.getElementById("login").click(); 
+</script>

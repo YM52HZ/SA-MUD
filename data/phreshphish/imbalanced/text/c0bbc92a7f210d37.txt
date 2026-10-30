@@ -1,0 +1,159 @@
+<html lang="en-US" class="has-offscreen"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+
+	    <script>
+        (function (exports, d) {
+            var _isReady = false,
+                _event,
+                _fns = [];
+
+            function onReady(event) {
+                d.removeEventListener("DOMContentLoaded", onReady);
+                _isReady = true;
+                _event = event;
+                _fns.forEach(function (_fn) {
+                    var fn = _fn[0],
+                        context = _fn[1];
+                    fn.call(context || exports, window.jQuery);
+                });
+            }
+
+            function onReadyIe(event) {
+                if (d.readyState === "complete") {
+                    d.detachEvent("onreadystatechange", onReadyIe);
+                    _isReady = true;
+                    _event = event;
+                    _fns.forEach(function (_fn) {
+                        var fn = _fn[0],
+                            context = _fn[1];
+                        fn.call(context || exports, event);
+                    });
+                }
+            }
+
+            d.addEventListener && d.addEventListener("DOMContentLoaded", onReady) ||
+            d.attachEvent && d.attachEvent("onreadystatechange", onReadyIe);
+
+            function domReady(fn, context) {
+                if (_isReady) {
+                    fn.call(context, _event);
+                }
+
+                _fns.push([fn, context]);
+            }
+
+            exports.mesmerizeDomReady = domReady;
+        })(window, document);
+    </script>
+	<title>Shop – Hexxet's Magic Comics</title>
+<meta name="robots" content="max-image-preview:large">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="alternate" type="application/rss+xml" title="Hexxet's Magic Comics » Feed" href="https://hexxetsmagiccomics.com/feed/">
+<link rel="alternate" type="application/rss+xml" title="Hexxet's Magic Comics » Comments Feed" href="https://hexxetsmagiccomics.com/comments/feed/">
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/hexxetsmagiccomics.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.2"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="https://hexxetsmagiccomics.com/wp-includes/css/dist/block-library/style.min.css?ver=6.8.2" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: 
+              <div class="col-sm-4 flexbox center-xs middle-xs content-section-spacing-medium footer-bg-accent">
+                  <div>
+                    <div class="footer-logo space-bottom-small">
+                        <h2><span data-type="group" data-dynamic-mod="true">Hexxet's Magic Comics</span></h2>
+                    </div>
+                    <p class="copyright">©&nbsp;&nbsp;2025&nbsp;Hexxet's Magic Comics.&nbsp;Built using WordPress and the <a target="_blank" href="https://extendthemes.com/go/built-with-highlight/" rel="nofollow" class="mesmerize-theme-link">Highlight Theme</a></p>                        <div data-type="group" data-dynamic-mod="true" class="footer-social-icons">
+        
+    </div>
+
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+	</div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/highlight\/*","\/wp-content\/themes\/mesmerize\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<!-- Memberships powered by Paid Memberships Pro v3.5.3. -->
+	<script type="text/javascript" src="https://hexxetsmagiccomics.com/wp-content/plugins/patreon-connect/assets/js/app.js?ver=6.8.2" id="patreon-wordpress-js-js"></script>
+<script type="text/javascript" defer="defer" src="https://hexxetsmagiccomics.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0" id="imagesloaded-js"></script>
+<script type="text/javascript" defer="defer" src="https://hexxetsmagiccomics.com/wp-includes/js/masonry.min.js?ver=4.2.2" id="masonry-js"></script>
+<script type="text/javascript" defer="defer" src="https://hexxetsmagiccomics.com/wp-content/themes/mesmerize/assets/js/theme.bundle.min.js?ver=1.0.43" id="mesmerize-theme-js"></script>
+<script type="text/javascript" src="https://hexxetsmagiccomics.com/wp-content/themes/highlight/assets/js/theme-child.js" id="theme-child-js"></script>
+    <script>
+        /(trident|msie)/i.test(navigator.userAgent) && document.getElementById && window.addEventListener && window.addEventListener("hashchange", function () {
+            var t, e = location.hash.substring(1);
+            /^[A-z0-9_-]+$/.test(e) && (t = document.getElementById(e)) && (/^(?:a|select|input|button|textarea)$/i.test(t.tagName) || (t.tabIndex = -1), t.focus())
+        }, !1);
+    </script>
+	
+
+
+
+<div id="offcanvas-wrapper" class="hide offcanvas-right offcanvas">
+        <div class="offcanvas-top">
+            <div class="logo-holder">
+                <a class="text-logo" data-type="group" data-dynamic-mod="true" href="https://hexxetsmagiccomics.com/">Hexxet's<span style="font-weight: 300;" class="span12"> Magic</span> Comics</a>            </div>
+        </div>
+        <div id="offcanvas-menu" class="menu-menu-1-container"><ul id="offcanvas_menu" class="offcanvas_menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-has-children menu-item-1595"><a href="https://hexxetsmagiccomics.com/">Hexxet’s Magic Comics<i class="fa arrow"></i></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9902"><a href="https://hexxetsmagiccomics.com/category/everything/the-lost-temple/">The lost Temple – Main Story<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26728"><a href="https://hexxetsmagiccomics.com/category/officeparty/">Office Party – Main Story<i class="fa arrow"></i></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-1738"><a href="https://hexxetsmagiccomics.com/hexxets-magic-comics/meet-the-cast/">Meet the Cast<i class="fa arrow"></i></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1737"><a href="https://hexxetsmagiccomics.com/hexxets-magic-comics/meet-the-cast/character-sheets/">Character Sheets<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1788"><a href="https://hexxetsmagiccomics.com/category/everything/interviews/">Interviews<i class="fa arrow"></i></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1621"><a href="https://hexxetsmagiccomics.com/category/everything/teasers/">Teasers</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2331"><a href="https://hexxetsmagiccomics.com/about/">About<i class="fa arrow"></i></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2332"><a href="https://hexxetsmagiccomics.com/about/page-content/">Page Content<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4808"><a href="https://hexxetsmagiccomics.com/becoming-a-member/">Becoming a Member<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8821"><a href="https://hexxetsmagiccomics.com/unlocking-member-area-content-guide/">Unlocking Member Area Content Guide<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2333"><a href="https://hexxetsmagiccomics.com/about/comic-commissions/">Comic Commissions<i class="fa arrow"></i></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-4802"><a href="https://hexxetsmagiccomics.com/member-area/">Member Area<i class="fa arrow"></i></a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-28262"><a href="https://hexxetsmagiccomics.com/series/">Comic Series Overview<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-2431"><a href="https://hexxetsmagiccomics.com/category/everything/comics/">Comics<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5530"><a href="https://hexxetsmagiccomics.com/category/everything/comics/afficionado-story/">Afficionado Stories<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8795"><a href="https://hexxetsmagiccomics.com/category/everything/comics/afficionado-story/enthusiast-story/">Enthusiast Story<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-21442"><a href="https://hexxetsmagiccomics.com/category/everything/ai-rework/">AI Rework<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-20898"><a href="https://hexxetsmagiccomics.com/category/everything/raws/">RAWS<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4803"><a href="https://hexxetsmagiccomics.com/officeparty/office-party-endgames/">Office Party – Endgames – The Showdowns!<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8485"><a href="https://hexxetsmagiccomics.com/category/everything/extra/">Extra<i class="fa arrow"></i></a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30209"><a href="https://hexxetsmagiccomics.com/category/everything/hexxetscorner/">Hexxet’s Corner<i class="fa arrow"></i></a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-9552"><a href="https://hexxetsmagiccomics.com/category/everything/p

@@ -1,0 +1,136 @@
+以下是从提供的HTML中提取的：
+
+1. **标题**: Sign in to your account
+2. **字符集**: UTF-8
+3. **视口设置**: width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes
+4. **页面ID**: ConvergedSignIn
+5. **请求语言代码**: 1033
+6. **位置语言代码**: en-US
+7. **主要链接**:
+   - 登录链接: [https://login.microsoftonline.com/common/login](https://login.microsoftonline.com/common/login)
+   - 注册链接: [https://login.live.com/oauth20_authorize.srf](https://login.live.com/oauth20_authorize.srf)
+   - 重置密码链接: [https://passwordreset.microsoftonline.com/](https://passwordreset.microsoftonline.com/)
+   - 退出链接: [https://login.live.com/logout.srf](https://login.live.com/logout.srf)
+   - 忘记链接: [https://login.microsoftonline.com/forgetuser](https://login.microsoftonline.com/forgetuser)
+8. **错误代码**: 50058
+9. **公司显示名称**: Microsoft Services
+10. **国家/地区**: US
+
+请告知是否需要进一步的信息或其他特定内容的提取。
+<link rel="prefetch" href="https://login.live.com/Me.htm?v=3">
+<link rel="shortcut icon" href="https://aadcdn.msauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico">
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/shared/1.0/content/js/ConvergedLogin_PCore_Rs7tMB_3QFRW_ArXlMd2Ag2.js" integrity="sha384-dYYFWi8jAzwoIAB05lC6sf0oYkq8CLgzLyV/XH5r2fZjcgxwGGm66d2cwQocY6j8" nonce="NQ6CTi4f7XCdee-fFPKzbA"></script>
+<script charset="utf-8" nonce="NQ6CTi4f7XCdee-fFPKzbA" src="https://aadcdn.msauth.net/shared/1.0/content/js/oneDs_f891683d1850d7ab47e8.js"></script>
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/ux.converged.login.strings-en.min_qgq4-j9fyzcexrzp9a5a6g2.js" nonce="NQ6CTi4f7XCdee-fFPKzbA"></script>
+<script charset="utf-8" nonce="NQ6CTi4f7XCdee-fFPKzbA" src="https://aadcdn.msauth.net/shared/1.0/content/js/asyncchunk/convergedlogin_pcustomizationloader_23ef905c40c591d8d403.js"></script>
+<script charset="utf-8" nonce="NQ6CTi4f7XCdee-fFPKzbA" src="https://aadcdn.msauth.net/shared/1.0/content/js/asyncchunk/convergedlogin_pstringcustomizationhelper_754c5f5e6fb1302ec276.js"></script>
+<form name="f1" id="i0281" novalidate="novalidate" spellcheck="false" method="post" target="_top" autocomplete="off" data-bind="visible: !isLoginPageHidden(), autoSubmit: forceSubmit, attr: { action: postUrl }, ariaHidden: !!activeDialog(), css: { 'provide-min-height': svr.fUseMinHeight }" action="https://login.microsoftonline.com/common/login" class="provide-min-height">
+    <input type="email" name="loginfmt" id="i0116" maxlength="113" class="form-control ltr_override input ext-input text-box ext-text-box" aria-required="true" data-report-event="Signin_Email_Phone_Skype" data-report-trigger="click" data-report-value="Email_Phone_Skype_Entry" data-bind="
+            attr: { lang: svr.fApplyAsciiRegexOnInput ? null : 'en',
+            autocomplete: svr.fEnablePasskeyAutofillUI ? 'username webauthn' : 'username' },
+            externalCss: {
+                'input': true,
+                'text-box': true,
+                'has-error': usernameTextbox.error },
+            ariaLabel: tenantBranding.unsafe_userIdLabel || str['CT_PWD_STR_Username_AriaLabel'],
+            ariaDescribedBy:
+             svr.fWin10HostAccessibilityFix ?
+                'winBodyHeader winBodySubHeader loginHeader' + (pageDescription &amp;&amp; !svr.fHideLoginDesc ? ' loginDescription usernameError' : ' usernameError') :
+                'loginHeader' + (pageDescription &amp;&amp; !svr.fHideLoginDesc ? ' loginDescription usernameError' : ' usernameError'),
+            textInput: usernameTextbox.value,
+            hasFocusEx: usernameTextbox.focused,
+            placeholder: $placeholderText" autocomplete="username webauthn" aria-label="Enter your email, phone, or Skype." aria-describedby="loginHeader usernameError" placeholder="Email, phone, or Skype" data-report-attached="1">
+    <input type="hidden" name="ps" data-bind="value: postedLoginStateViewId" value="">
+    <input type="hidden" name="psRNGCDefaultType" data-bind="value: postedLoginStateViewRNGCDefaultType" value="">
+    <input type="hidden" name="psRNGCEntropy" data-bind="value: postedLoginStateViewRNGCEntropy" value="">
+    <input type="hidden" name="psRNGCSLK" data-bind="value: postedLoginStateViewRNGCSLK" value="">
+    <input type="hidden" data-bind="attr: { name: svr.sCanaryTokenName }, value: svr.canary" name="canary" value="q/eMdarwEAF1i3oia/P1GUTNekCpwL/1I4DcgmIaoBE=8:1:CANARY:1KYrLpWNqGFIUb8ByKcMNn/BVySl2SSDSGtRShYR7DE=">
+    <input type="hidden" name="ctx" data-bind="value: ctx" value="rQQIARAAjVE9TBNhGL7joJYqUjUxxokUYox6P197pdcaYlpa6kF_hKP0xxjy9e679qN39x13VwslrEQHFZ0Mk3FkIkxKHJyJA4uJIQ7GyTAYowuL0RJXTUzePHmf5Bmen4BP5IDICdeYMCckxuIgHq_rYYGFIKKzIhBirBTVVFYIAyDGpBjSRck5Hwi-3pubyd16tvL55seHP2Z2f23Row60NGJyLWxpyGlBR8PEIA3Emm1kqU1kcRrapkebnme7CZ4nbc8gpMURXccqioxHOZWYvAmxwb-i6QOa_kLT231jAohLEQ1EWBQVImxMFUU2LkDARmMikkCsLkEpetg3XEy2vWb4BIiDu-h7n193YMNElrfF2Gh12q5NyuPyUnKlON_o1tKZbq5cAvm07BW6MsgrABfLVZArV1drZrVbWMoLtWzBLCiyK5vA0LIZXLRcDMtRoVaZblYjc3Y9HC2hSsqQlwhWzYUWrEwb1cgs1ivCxDZz-e8pTyLuMkPEaUALd6GHieXuM8l_i_leZzpsG94IsZGFtRHbITo20EhPYmALLUJVRa77gaEP-umj_ov-_uDZS9QIdfWKwCT8_kCQOmHH_fTLgd5mh2XvETzYkJ9siGNvPnvU_gC_zKO8Bp1OJjkFcIRgyN8B2dJ8AbUm7U6OB7KYVhumDEkqMyElwKaP3vRd2PUN-pkgFWIm74B937DpQoNbcrm6Qzoucr756AenqL3B_1n6eYDeDlx3F8Mpx1GWU5XslI0WiuOznZKJ58uT6ZQih9soKZQ8q-OKBSm5E6APTtOHZ6SATzUgNt3z3FroTwmLHmkhK5RYC62Y7qKqnnz3odFGbihxN9SzGrq3vr7-dog6Pvv-3eOnPz98_3r7aPgGmKk6ObtcWM5OyaW6lFqdUfMFi08trCpGWFHSStabU5rVuVg6M7ETpD717hx1fO5F3281">
+    <input type="hidden" name="hpgrequestid" data-bind="value: svr.sessionId" value="8d7457da-d061-4986-8f86-3424bce27400">
+<input type="hidden" id="i0327" data-bind="attr: { name: svr.sFTName }, value: flowToken" name="flowToken" value="AQABIQEAAABVrSpeuWamRam2jAF1XRQErW_FvoKGsZZJAzN6OO5qhsSmi9mQhclSiY2csEouDGrgi4wvrHsZuIIMJddeqUzYHJELDr96s47uAODsVvtCJiOsp9-p-_2D8G12NzQBfrrX1pwdHnVj1PoCZxhMPrvFo-otNbjlhZXvwskyG6Ndb9Rem2YrXdyy6924mgpL6ZGVXJybBJ3yH-zInaZvJD-qaUVReI6uT-PAAigqhhZ2QP-1aosm38Tm8RpVdEx-h2f1vY3gkZYP9sXHLOa7l0A8szEO9zbKHTqtUolgWXGTgnMDDwEe1PP9wRXmA8P4lSUnmNb-m6keTOWmgzQUu8OdM5V1kyva_tKjtyZ9BwnJC85GYRxM1ZG1_CCNOpritWcXGR6iqXGoAW3rbT-U0YLQra-nMs2j0aZp41bLKGMEsDvwLOInBjTbrENzQqpAkIlv6hp3v2MODV0KkSAPiN-rgGP0NUbSrwj5EMEhCTSSHynwNLI40Fl3Y4W4bL8S9n1KuKydEJzHCH3Ce5geqZSBwXgNpDx3BR6yXzyA3x8cqSAA">
+        <input type="hidden" name="PPSX" data-bind="value: svr.sRandomBlob" value="">
+        <input type="hidden" name="NewUser" value="1">
+        <input type="hidden" name="FoundMSAs" data-bind="value: svr.sFoundMSAs" value="">
+        <input type="hidden" name="fspost" data-bind="value: svr.fPOST_ForceSignin ? 1 : 0" value="0">
+        <input type="hidden" name="i21" data-bind="value: wasLearnMoreShown() ? 1 : 0" value="0">
+        <input type="hidden" name="CookieDisclosure" data-bind="value: svr.fShowCookieBanner ? 1 : 0" value="0">
+        <input type="hidden" name="IsFidoSupported" data-bind="value: isFidoSupported() ? 1 : 0" value="1">
+        <input type="hidden" name="isSignupPost" data-bind="value: isSignupPost() ? 1 : 0" value="0">
+        <input type="hidden" name="DfpArtifact" data-bind="value: dfpResult()" value="">
+        <input type="hidden" name="i19" data-bind="value: timeOnPage" value="">
+    <div data-bind="component: { name: 'fed-cred-buttons-control',
+            params: {
+                serverData: svr,
+                fedCredOptions: $page.otherSigninOptions },
+            event: {
+                fedCredButtonClick: $page.otherSigninOptionsButton_onClick } }">
+        <div class="promoted-fed-cred-content promoted-fed-cred-box ext-promoted-fed-cred-box animate slide-in-next" data-bind="externalCss: { 'promoted-fed-cred-box': svr.fUseNewPromotedCredsComponent }, css: {
+            'animate': $page.useCssAnimations &amp;&amp; $page.animate(),
+            'slide-out-next': $page.animate.isSlideOutNext,
+            'slide-in-next': $page.animate.isSlideInNext,
+            'slide-out-back': $page.animate.isSlideOutBack,
+            'slide-in-back': $page.animate.isSlideInBack,
+            'app': $page.backgroundLogoUrl }">
+            <div class="tile-container" data-bind="css: { 'binaryChoice list': svr.fSupportWindowsStyles }">
+                <div class="row tile">
+                    <div class="table" role="button" tabindex="0" data-bind="
+                        css: { 'list-item': svr.fSupportWindowsStyles },
+                        pressEnter: $fedCredButtonsControl.fedCredButton_onClick,
+                        click: $fedCredButtonsControl.fedCredButton_onClick,
+                        ariaLabel: $data.text + ' ' + $data.helpText" aria-label="Sign-in options undefined">
+                        <div class="table-cell tile-img medium">
+                            <img class="tile-img medium" role="presentation" data-bind="addEventHandlers, attr: { src: $data.darkIconUrl }" src="https://aadcdn.msauth.net/shared/1.0/content/images/signin-options_3e3f6b73c3f310c31d2c4d131a8ab8c6.svg">
+                        </div>
+                        <div class="table-cell text-left content" data-bind="css: { 'content': !svr.fSupportWindowsStyles }">
+                            <div data-bind="text: $data.text, attr: { 'data-test-id': $data.testId }" data-test-id="signinOptions">Sign-in options</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer" role="contentinfo" data-bind="
+        externalCss: {
+            'footer': true,
+            'has-background': !$page.useDefaultBackground() &amp;&amp; $page.showFooter(),
+            'background-always-visible': $page.backgroundLogoUrl }" class="footer ext-footer">
+        <div data-bind="component: { name: 'footer-control',
+            publicMethods: $page.footerMethods,
+            params: {
+                serverData: svr,
+                useDefaultBackground: $page.useDefaultBackground(),
+                hasDarkBackground: $page.backgroundLogoUrl(),
+                showLinks: true,
+                showFooter: $page.showFooter(),
+                hideTOU: $page.hideTOU(),
+                termsText: $page.termsText(),
+                termsLink: $page.termsLink(),
+                hidePrivacy: $page.hidePrivacy(),
+                privacyText: $page.privacyText(),
+                privacyLink: $page.privacyLink() },
+            event: {
+                agreementClick: $page.footer_agreementClick,
+                showDebugDetails: $page.toggleDebugDetails_onClick } }">
+            <div id="footerLinks" class="footerNode text-secondary footer-links ext-footer-links" data-bind="externalCss: { 'footer-links': true }">
+                <a id="ftrTerms" data-bind="
+                    text: termsText,
+                    href: termsLink,
+                    click: termsLink_onClick,
+                    externalCss: {
+                        'footer-content': true,
+                        'footer-item': true,
+                        'has-background': !useDefaultBackground,
+                        'background-always-visible': hasDarkBackground }" href="https://www.microsoft.com/en-US/servicesagreement/" class="footer-content ext-footer-content footer-item ext-footer-item">Terms of use</a>
+                <a id="ftrPrivacy" data-bind="
+                    text: privacyText,
+                    href: privacyLink,
+                    click: privacyLink_onClick,
+                    externalCss: {
+                        'footer-content': true,
+                        'footer-item': true,
+                        'has-background': !useDefaultBackground,
+                        'background-always-visible': hasDarkBackground }" href="https://privacy.microsoft.com/en-US/privacystatement" class="footer-content ext-footer-content footer-item ext-footer-item">Privacy &amp; cookies</a>
+            </div>
+        </div>
+    </div>
+</div>

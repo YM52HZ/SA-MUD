@@ -1,0 +1,40 @@
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-VQ3DD73KSG"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-VQ3DD73KSG');
+</script>
+<title>梁のたわみ| 材料力学 自動計算</title>
+<link rel="canonical" href="https://material-mechanics-calculation.com/beams.html">
+<img src="img/flag/japan_flag.png" alt="日本" style="height:20px">
+<img src="img/flag/china_flag.png" alt="中国" style="height:20px">
+<img src="img/flag/USA_flag.png" alt="English" style="height:20px">
+<img src="img/cantilever_concentration.jpg" alt="片持ち梁、集中荷重" class="select_support" onclick="beams_image(1)">
+<img src="img/bothsidesupport_concentration.jpg" alt="両端支持梁、集中荷重" class="select_support" onclick="beams_image(2)">
+<img src="img/bothsidefix_concentration.jpg" alt="両端固定梁、集中荷重" class="select_support" onclick="beams_image(3)">
+<img src="img/cantilever_sidesupport_concentration.jpg" alt="片支持片固定梁、集中荷重" class="select_support" onclick="beams_image(4)">
+<img src="img/cantilever_distribution.jpg" alt="片持ち梁、分布荷重" class="select_support" onclick="beams_image(5)">
+<img src="img/bothsidesupport_distribution.jpg" alt="両端支持梁、分布荷重" class="select_support" onclick="beams_image(6)">
+<img src="img/bothsidefix_distribution.jpg" alt="両端固定梁、分布荷重" class="select_support" onclick="beams_image(7)">
+<img src="img/cantilever_sidesupport_distribution.jpg" alt="片支持片固定梁、分布荷重" class="select_support" onclick="beams_image(8)">
+<img src="img/cantilever_moment.jpg" alt="片持ち梁、曲げモーメント荷重" class="select_support" onclick="beams_image(9)">
+<img src="img/bothsidesupport_moment.jpg" alt="両端支持梁、曲げモーメント荷重" class="select_support" onclick="beams_image(10)">
+<img src="img/circle.jpg" alt="円" class="select_cross" onclick="cross_image(1)">
+<img src="img/circle_hollow.jpg" alt="中空円" class="select_cross" onclick="cross_image(2)">
+<img src="img/square.jpg" alt="四角" class="select_cross" onclick="cross_image(3)">
+<img src="img/square_hollow.jpg" alt="中空四角" class="select_cross" onclick="cross_image(4)">
+<img src="img/ellipse.jpg" alt="楕円" class="select_cross" onclick="cross_image(5)">
+<img src="img/ellipse_hollow.jpg" alt="中空楕円" class="select_cross" onclick="cross_image(6)">
+<img src="img/triangle.jpg" alt="三角" class="select_cross" onclick="cross_image(7)">
+<img src="img/triangle_hollow.jpg" alt="中空三角" class="select_cross" onclick="cross_image(8)">
+<img src="img/u_shape.jpg" alt="U型" class="select_cross" onclick="cross_image(9)">
+<img src="img/L_shape.jpg" alt="L型" class="select_cross" onclick="cross_image(10)">
+<img src="img/T_shape.jpg" alt="T型" class="select_cross" onclick="cross_image(11)">
+<img src="img/+_shape.jpg" alt="+型" class="select_cross" onclick="cross_image(12)">
+<img src="img/H2_shape.jpg" alt="H鋼材 横" class="select_cross" onclick="cross_image(13)">
+<img src="img/H_shape.jpg" alt="H鋼材 縦" class="select_cross" onclick="cross_image(14)">
+<input type="button" value="計算実行" onclick="beams()" id="calculation_button">
+<input type="reset" value="リセット" id="reset_button">
+<a target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScYnntugCXozmMc1YL2ymaVF7bdnplXmM2hzsATT6erh-s7IQ/viewform">お問い合わせ</a>
+<a target="_blank" rel="noopener noreferrer" href="review.html">文献</a>

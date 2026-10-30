@@ -1,0 +1,196 @@
+<script src="https://cp.transfermarkt.co.uk/now.js"></script>
+<script type="text/javascript" data-description="sourcepoint stub code">
+    !function () { var e = function () { var e, t = "__tcfapiLocator", a = [], n = window; for (; n;) { try { if (n.frames[t]) { e = n; break } } catch (e) { } if (n === window.top) break; n = n.parent } e || (!function e() { var a = n.document, r = !!n.frames[t]; if (!r) if (a.body) { var i = a.createElement("iframe"); i.style.cssText = "display:none", i.name = t, a.body.appendChild(i) } else setTimeout(e, 5); return !r }(), n.__tcfapi = function () { for (var e, t = arguments.length, n = new Array(t), r = 0; r < t; r++)n[r] = arguments[r]; if (!n.length) return a; if ("setGdprApplies" === n[0]) n.length > 3 && 2 === parseInt(n[1], 10) && "boolean" == typeof n[3] && (e = n[3], "function" == typeof n[2] && n[2]("set", !0)); else if ("ping" === n[0]) { var i = { gdprApplies: e, cmpLoaded: !1, cmpStatus: "stub" }; "function" == typeof n[2] && n[2](i) } else a.push(n) }, n.addEventListener("message", (function (e) { var t = "string" == typeof e.data, a = {}; try { a = t ? JSON.parse(e.data) : e.data } catch (e) { } var n = a.__tcfapiCall; n && window.__tcfapi(n.command, n.version, (function (a, r) { var i = { __tcfapiReturn: { returnValue: a, success: r, callId: n.callId } }; t && (i = JSON.stringify(i)), e.source.postMessage(i, "*") }), n.parameter) }), !1)) }; "undefined" != typeof module ? module.exports = e : e() }();
+</script>
+<script data-description="sourcepoint configuration">
+    window._sp_ = {
+        config: {"accountId":1254,"propertyId":7426,"gdpr":{"consentLanguage":"en","targetingParams":{"acps":"false"}},"baseEndpoint":"https://cdn.privacy-mgmt.com","isSPA":true,"cpPropertyId":"32280c37"}}
+</script>
+<script src="https://cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js" async=""></script>
+<script type="text/javascript" data-description="contentpass integration">
+    (function() {
+        var cpBaseUrl = 'https://cp.transfermarkt.co.uk';
+        var cpController = cpBaseUrl + '/now.js';
+        var cpPropertyId = '32280c37';
+
+        !function(C,o,n,t,P,a,s){C['CPObject']=n;C[n]||(C[n]=function(){
+        (C[n].q=C[n].q||[]).push(arguments)});C[n].l=+new Date;a=o.createElement(t);
+        s=o.getElementsByTagName(t)[0];a.src=P;s.parentNode.insertBefore(a,s)}
+        (window,document,'cp','script',cpController);
+
+        !function(C,o,n,t,P){if(!C[n].patched){cp('extension','authenticate');P=C[n].q.push;
+        C[n].q.push=function(a){if(a[0]==='authenticate'){if((o['cookie']||'').indexOf('_cpauthhint=')===-1&&
+        !(C['localStorage']||{})['_cpuser']&&C.location.href.toLowerCase().indexOf('cpauthenticated')===-1){
+        t={isLoggedIn:function(){return false;},hasValidSubscription:function(){return false;}};
+        (typeof a[1]==='function'&&a[1](null,t));C[n].afp=true;P.apply(C[n].q,[['authenticate',null]]);
+        return t;}}P.apply(C[n].q,[a]);}}}
+        (window,document,'cp',false);
+
+        cp('create', cpPropertyId, {
+        baseUrl: cpBaseUrl
+        });
+
+        cp('render', {
+        onFullConsent: function() {
+            console.log('[DEMO] onFullConsent');
+        }
+        })
+    })()
+</script>
+<title>League of Ireland Premier Division - Table | Transfermarkt</title>
+<script type="text/javascript">
+   tmData = {
+       loggedIn : "0",
+       tmTraffic: "0",
+   };
+</script>
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    let utmVars = {
+        eVar1: urlParams.get('utm_campaign'),
+        eVar6: urlParams.get('utm_source'),
+        eVar24: urlParams.get('utm_medium')
+    };
+    Object.keys(utmVars).forEach((k) => utmVars[k] == null && delete utmVars[k]);
+
+    window.tmAnalyticsDataLayer = window.tmAnalyticsDataLayer || [];
+    window.tmAnalytics = {
+        dimensions: {
+            eVar11: 'League of Ireland Premier Division (IR1)',
+			eVar12: 'Ireland',
+			eVar10: '',
+			...utmVars,
+            evar19: window.location.href,
+            eVar35 : '',
+			eVar37 : '',
+    },
+    properties: {
+        prop2: 'statistik',
+		prop3: 'wettbewerb',
+		prop4: 'tabelle',
+		prop5: 'IR1',
+		prop14: 'statistik_wettbewerb_tabelle_IR1',
+		prop9: window.location.hostname,
+        prop10: window.location.href,
+        prop1 : 'false',
+    },
+    pageDetails: {
+        pageViews: {
+            value: 1
+        },
+        isErrorPage: 'false',
+            isHomepage: 'false',
+            name: 'League of Ireland Premier Division - Table | Transfermarkt',
+            URL: window.location.href,
+            server: 'web06'
+    },
+    };
+</script>
+<button id="back-to-top" title="Nach oben" style="right: 174.5px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17.795" height="10.009" viewBox="0 0 17.795 10.009">
+                    <path id="angle-up" d="M20.683,17.01a1.112,1.112,0,0,1-.786-.326l-7-7-7,7a1.112,1.112,0,1,1-1.573-1.573l7.785-7.785a1.112,1.112,0,0,1,1.573,0l7.785,7.785a1.112,1.112,0,0,1-.786,1.9Z" transform="translate(-4 -7)" fill="#fff"></path>
+                </svg>
+            </button>
+<a href="/" class="tm-header__logo" onclick="tmEvent('hauptnavi', '/', 'TM-Logo');">
+                    <img src="https://tmsi.akamaized.net/head/tm_logo_rebrush.svg" height="62" width="156" title="Transfermarkt" alt="Transfermarkt">
+                </a>
+<form name="schnellsuche" id="schnellsuche" class="tm-header__form" action="/schnellsuche/ergebnis/schnellsuche">
+                            <input type="text" name="query" class="tm-header__input--search-field" onclick="" placeholder="Enter your search term" autocorrect="off" spellcheck="false" value="">
+                            <button type="submit" value="" class="tm-header__input--search-send" alt="search">
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+                                    <path d="M17.825,16.847 L14.28,13.303 C17.072,9.987 16.756,5.061 13.563,2.13 C10.37,-0.8 5.435,-0.695 2.37,2.37 C-0.695,5.435 -0.8,10.37 2.13,13.563 C5.061,16.756 9.987,17.072 13.303,14.28 L16.847,17.825 C17.121,18.069 17.538,18.057 17.797,17.797 C18.057,17.538 18.069,17.121 17.825,16.847 z M1.418,8.108 C1.417,4.413 4.412,1.417 8.107,1.416 C11.802,1.415 14.798,4.411 14.799,8.106 C14.799,11.801 11.804,14.797 8.108,14.797 C4.414,14.797 1.419,11.803 1.418,8.108 z" fill="#000"></path>
+                                </svg>
+                            </button>
+                        </form>
+<div class="tm-header__login">
+                    <tm-userbox translations="{&quot;addFavorite&quot;:&quot;Add favourite&quot;,&quot;adminArea&quot;:&quot;Admin area&quot;,&quot;adminTools&quot;:&quot;Admin tools&quot;,&quot;allFavoriteLinkText&quot;:&quot;Go to all my favourite links&quot;,&quot;applyAsModOrDatascout&quot;:&quot;Apply as a moderator or datascout&quot;,&quot;checkAllNews&quot;:&quot;Check all news&quot;,&quot;checkAllRumours&quot;:&quot;Check all rumours&quot;,&quot;chooseYourDomain&quot;:&quot;Choose your domain&quot;,&quot;clickAgain&quot;:&quot;Click again to copy shortlink to your clipboard&quot;,&quot;clubBoard&quot;:&quot;Club forum&quot;,&quot;copied&quot;:&quot;Copied to your clipboard&quot;,&quot;copyLink&quot;:&quot;Link kopieren&quot;,&quot;createAccount&quot;:&quot;Create your account&quot;,&quot;createNewMessage&quot;:&quot;Create a new message&quot;,&quot;createShortlink&quot;:&quot;create a shortlink&quot;,&quot;createShortNews&quot;:&quot;Create memo&quot;,&quot;dashboard&quot;:&quot;Overview&quot;,&quot;dataAdministration&quot;:&quot;Data administration&quot;,&quot;debug&quot;:&quot;Debug&quot;,&quot;deleteAll&quot;:&quot;Delete all&quot;,&quot;deleteConfirm&quot;:&quot;Yes, delete all&quot;,&quot;editText&quot;:&quot;Edit&quot;,&quot;forgotPassword&quot;:&quot;Forgot password?&quot;,&quot;forgotUsername&quot;:&quot;Forgot username?&quot;,&quot;forum&quot;:&quot;forum&quot;,&quot;groundhoppingTool&quot;:&quot;Groundhopping Tool&quot;,&quot;lastMatch&quot;:&quot;last match&quot;,&quot;signin&quot;:&quot;Log in&quot;,&quot;login&quot;:&quot;Login&quot;,&quot;logOut&quot;:&quot;Log out&quot;,&quot;manageFavorites&quot;:&quot;Manage favourites&quot;,&quot;marketValue&quot;:&quot;market value&quot;,&quot;matchplan&quot;:&quot;Schedule&quot;,&quot;messages&quot;:&quot;Private messages&quot;,&quot;myClub&quot;:&quot;My club&quot;,&quot;myClubText&quot;:&quot;With a Transfermarkt account you can register your favourite club and find all important information about your club (matches, news, quick links). &quot;,&quot;myDreamTeam&quot;:&quot;My dream team&quot;,&quot;myFavorites&quot;:&quot;My favourites&quot;,&quot;myFavoritesText&quot;:&quot;With a Transfermarkt account, you can save any page as a favourite and then access it with one click.&quot;,&quot;myProfile&quot;:&quot;My profile&quot;,&quot;news&quot;:&quot;News&quot;,&quot;newsAdministration&quot;:&quot;News administration&quot;,&quot;nextMatch&quot;:&quot;next match&quot;,&quot;noNewNotifications&quot;:&quot;No new notifications&quot;,&quot;notifications&quot;:&quot;Notifications&quot;,&quot;notificationsDeletedAutomatically&quot;:&quot;Note: Notifications are automatically deleted after 30 days.&quot;,&quot;notifyDeleteMessage&quot;:&quot;Private messages older than 45 days will be deleted from time to time (except for data scouts and moderators)&quot;,&quot;or&quot;:&quot;oder&quot;,&quot;other&quot;:&quot;Miscellaneous&quot;,&quot;overview&quot;:&quot;overview&quot;,&quot;password&quot;:&quot;Password&quot;,&quot;playerRatings&quot;:&quot;Player ratings&quot;,&quot;playerWatchlist&quot;:&quot;Players Watchlist&quot;,&quot;profile&quot;:&quot;Profile&quot;,&quot;progDebug&quot;:&quot;Debug&quot;,&quot;progProfile&quot;:&quot;Prog. profile&quot;,&quot;registerNow&quot;:&quot;Register for free today&quot;,&quot;rememberMe&quot;:&quot;Save login&quot;,&quot;removeFavorite&quot;:&quot;Delete favourite&quot;,&quot;rumors&quot;:&quot;Rumours&quot;,&quot;schedule&quot;:&quot;Schedule&quot;,&quot;setting&quot;:&quot;Settings&quot;,&quot;shortlink&quot;:&quot;Shortlink&quot;,&quot;shortLinkCreationError&quot;:&quot;An Error occured creating the shortlink.&quot;,&quot;shortLinkHasBeenCreated&quot;:&quot;Shortlink has been created an was copied to your clipboard&quot;,&quot;shortLinkIsBeingCreated&quot;:&quot;Creating shortlink ...&quot;,&quot;showAllMessages&quot;:&quot;Show all messages&quot;,&quot;totalMarketValue&quot;:&quot;Total market value&quot;,&quot;translation&quot;:&quot;Translation&quot;,&quot;username&quot;:&quot;Username&quot;,&quot;whyRegister&quot;:&quot;Why register?&quot;}" page-title="League of Ireland Premier Division - Table | Transfermarkt" tld="uk">
+                <!----><!----> <!----><ul class="svelte-jxnz5o"><li class="svelte-jxnz5o highlight"><button type="button" title="My favourites" class="svelte-uz354p"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="18" viewBox="0, 0, 14, 18">
+  <path d="M10.985,0.027 L3.015,0.027 C2.192,-0.091 1.362,0.186 0.774,0.776 C0.186,1.365 -0.091,2.197 0.027,3.022 L0.027,18 L7,14.006 L13.973,18 L13.973,3.022 C14.091,2.197 13.814,1.365 13.226,0.776 C12.638,0.186 11.808,-0.091 10.985,0.027 z M10.369,6.85 L9.113,8.049 C9.021,8.136 8.98,8.263 9.001,8.387 L9.288,10.03 C9.312,10.184 9.248,10.338 9.121,10.429 C8.995,10.52 8.829,10.532 8.691,10.46 L7.184,9.683 C7.071,9.626 6.937,9.626 6.824,9.683 L5.318,10.46 C5.18,10.537 5.01,10.528 4.88,10.437 C4.751,10.346 4.684,10.188 4.709,10.032 L4.996,8.39 C5.017,8.266 4.976,8.139 4.884,8.052 L3.628,6.853 C3.522,6.752 3.484,6.599 3.53,6.46 C3.576,6.321 3.698,6.22 3.843,6.202 L5.579,5.955 C5.705,5.937 5.814,5.86 5.872,5.747 L6.624,4.249 C6.696,4.11 6.84,4.022 6.997,4.022 C7.154,4.022 7.298,4.11 7.37,4.249 L8.122,5.747 C8.18,5.86 8.289,5.937 8.415,5.955 L10.151,6.202 C10.295,6.22 10.417,6.32 10.463,6.458 C10.51,6.596 10.473,6.749 10.369,6.85 z" fill="#000"></path>
+</svg>
+<!----></button><!----></li> <li class="svelte-jxnz5o"><button type="button" title="My club" class
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/gb1.png" alt="Premier League" class="recommendation__img-league" height="80" width="80">
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/gb2.png?lm=1692214857" alt="Championship" class="recommendation__img-league" height="80" width="80">
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/es1.png" alt="LaLiga" class="recommendation__img-league" height="80" width="80">
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/it1.png?lm=1656073460" alt="Serie A" class="recommendation__img-league" height="80" width="80">
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/l1.png" alt="Bundesliga" class="recommendation__img-league" height="80" width="80">
+<img src="https://tmssl.akamaized.net/images/logo/homepageWappen150x150/fr1.png?lm=1702413832" alt="Ligue 1" class="recommendation__img-league" height="80" width="80">
+<a href="/agent-support/beraterIndex/berater" class="recommendation__link" onclick="tmEvent('hauptnavi', 'agent_support', 'player agents')">
+<img src="https://tmsi.akamaized.net/rebrush/navigation/agent-support.webp" alt="Agent support" class="recommendation__img-agents" height="30" width="30">
+Agent Support
+</a>
+<a href="/berater/beraterfirmenuebersicht/berater" class="recommendation__link" onclick="tmEvent('hauptnavi', 'agent_statistics', 'player agents')">
+<img src="https://tmsi.akamaized.net/rebrush/navigation/agent-statistic.webp" alt="Agent statistics" class="recommendation__img-agents" height="30" width="30">
+Agent statistics
+</a>
+<a href="/premium-service/salespage/berater" class="recommendation__link" onclick="tmEvent('hauptnavi', 'premium_service', 'player agents')">
+<img src="https://tmsi.akamaized.net/rebrush/navigation/premium-service.webp" alt="Premium Service" class="recommendation__img-agents" height="30" width="30">
+Premium Service
+</a>
+<form action="/league-of-ireland-premier-division/tabelle/wettbewerb/IR1" method="get">
+<input type="submit" class="small button" value="Show">
+</form>
+<img src="https://tmssl.akamaized.net//images/wappen/tiny/3258.png?lm=1423677184" title="Shamrock Rovers" alt="Shamrock Rovers" class="tiny_wappen">
+<img src="https://tmssl.akamaized.net//images/wappen/tiny/4277.png?lm=1423677388" title="Drogheda United FC" alt="Drogheda United FC" class="tiny_wappen">
+<img src="https://tmssl.akamaized.net//images/wappen/tiny/3909.png?lm=1423677598" title="Shelbourne FC" alt="Shelbourne FC" class="tiny_wappen">
+<img src="https://tmssl.akamaized.net//images/wappen/tiny/1189.png?lm=1522184888" title="St. Patrick's Athletic" alt="St. Patrick's Athletic" class="tiny_wappen">
+<img src="https://tmssl.akamaized.net//images/wappen/tiny/7609.png?lm=1491000159" title="Waterford FC" alt="Waterford FC" class="tiny_wappen">
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'heimtabelle_wettbewerb')" href="/league-of-ireland-premier-division/heimtabelle/wettbewerb/IR1/saison_id/2024" title="Home Table League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Home Table    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'gasttabelle_wettbewerb')" href="/league-of-ireland-premier-division/gasttabelle/wettbewerb/IR1/saison_id/2024" title="Away Table League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Away Table    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'formtabelle_wettbewerb')" href="/league-of-ireland-premier-division/formtabelle/wettbewerb/IR1/saison_id/2024" title="Form table League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Form table    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'jahrestabelle_wettbewerb')" href="/league-of-ireland-premier-division/jahrestabelle/wettbewerb/IR1/saison_id/2024" title="Calendar year League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Calendar year    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'tabellespielerland_wettbewerb')" href="/league-of-ireland-premier-division/tabellespielerland/wettbewerb/IR1/saison_id/2024" title="Table with national goals only League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Table with national goals only    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'tabellespielernotland_wettbewerb')" href="/league-of-ireland-premier-division/tabellespielernotland/wettbewerb/IR1/saison_id/2024" title="Table with foreigners' goals only League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Table with foreigners' goals only    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'tabellenachminuten_wettbewerb')" href="/league-of-ireland-premier-division/tabellenachminuten/wettbewerb/IR1/saison_id/2024" title="Table by minutes League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Table by minutes    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'ewigeTabelle_wettbewerb')" href="/league-of-ireland-premier-division/ewigeTabelle/wettbewerb/IR1" title="Eternal table League of Ireland Premier Division">
+        <span class="tm-links__link tm-links__link--list-item">
+        Eternal table    </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'eigenetabelle_wettbewerb')" href="/league-of-ireland-premier-division/eigenetabelle/wettbewerb/IR1" title="Own table  League of Ireland Premier Division">
+        <span class="tm-links__link tm-links__link--list-item">
+        Own table     </span>
+</a>
+<a class="tm-links " onclick="tmEvent('weitere_statistiken', 'click', 'kreuztabelle_wettbewerb')" href="/league-of-ireland-premier-division/kreuztabelle/wettbewerb/IR1/saison_id/2024" title="Results Grid League of Ireland Premier Division 2025">
+        <span class="tm-links__link tm-links__link--list-item">
+        Results Grid    </span>
+</a>
+<a href="/intern/impressum" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'impressum')">
+                        Legal notice                    </a>
+<a href="/intern/web/datenschutz" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'data_protection')">
+                        Data protection                    </a>
+<a href="javascript:void(0)" class="cmp-link tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'privacy')">
+                        Privacy                    </a>
+<a href="javascript:void(0)" class="revoke-tracking tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'tracking_revocation')">
+                        Revoke Tracking                    </a>
+<a href="/intern/anb" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'general_conduct_of_use')">
+                        Site policy                    </a>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/subnavigation/bundle.js"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/assets/aa69c6e9c51f1e811847082c63633956/gridview/jquery.yiigridview.js?lm=1751552752"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/custom/vendors.min.js?lm=1751552752"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/domain-switcher/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/quick-select-bar/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/userbox/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/live-match-count/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/domain-note/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/consent/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/modal/bundle.js"></script>

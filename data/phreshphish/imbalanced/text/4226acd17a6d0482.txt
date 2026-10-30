@@ -1,0 +1,19 @@
+<script data-source="https://s0.2mdn.net/ads/studio/Enabler.js" data-exports-type="gwd-google-ad" src="https://s0.2mdn.net/ads/studio/Enabler.js"></script>
+<script type="text/javascript" gwd-events="handlers">gwd.auto_ClickTagAction=function(event){gwd.actions.gwdGoogleAd.exit("gwd-ad","clickTag","",true,true,"page1")};gwd.auto_Page1Action1=function(event){gwd.actions.events.setInlineStyle("page1","cursor: pointer;")};gwd.auto_Page1Event_1=function(event){gwd.actions.timeline.gotoAndPlayNTimes("page1","loopStart",3,"counter")}</script>
+<script type="text/javascript" gwd-events="registration">gwd.actions.events.registerEventHandlers=function(event){gwd.actions.events.addHandler("clickTag","action",gwd.auto_ClickTagAction,false);gwd.actions.events.addHandler("page1","action",gwd.auto_Page1Action1,false);gwd.actions.events.addHandler("page1","event-1",gwd.auto_Page1Event_1,false);gwd.actions.timeline.captureAnimationEnd(document.body)};gwd.actions.events.deregisterEventHandlers=function(event){gwd.actions.events.removeHandler("clickTag","action",gwd.auto_ClickTagAction,false);gwd.actions.events.removeHandler("page1","action",gwd.auto_Page1Action1,false);gwd.actions.events.removeHandler("page1","event-1",gwd.auto_Page1Event_1,false);gwd.actions.timeline.releaseAnimationEnd(document.body)};document.addEventListener("DOMContentLoaded",gwd.actions.events.registerEventHandlers);document.addEventListener("unload",gwd.actions.events.deregisterEventHandlers)</script>
+<script data-source="gwdpagedeck_min.js" data-version="14" data-exports-type="gwd-pagedeck">
+<script data-source="gwdgooglead_min.js" data-version="9" data-exports-type="gwd-google-ad">
+<script data-source="gwdimage_min.js" data-version="17" data-exports-type="gwd-image">
+<script data-source="gwdtaparea_min.js" data-version="7" data-exports-type="gwd-taparea">
+<script data-source="gwdvideo_min.js" data-version="19" data-exports-type="gwd-video">
+<script type="text/javascript" charset="utf-8">
+      function getParameterByName(name) {
+  name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+  var regex = new RegExp("[\\?&]" + name + "=([^&#]*)"),
+    results = regex.exec(location.search);
+  return results === null ? "" :
+    decodeURIComponent(results[1].replace(/\+/g, " "));
+}
+      var clickTAG = getParameterByName("clickTAG");
+</script>
+<gwd-exit metric="clickTag" url=""></gwd-exit>

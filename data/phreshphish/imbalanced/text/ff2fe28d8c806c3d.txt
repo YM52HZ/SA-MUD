@@ -1,0 +1,16 @@
+<html><head><script type="text/javascript">
+var dcgif = "http://ad-resources.brandcdn.com/ad_assets/v68156347/66879e77dd04d_300x250_backup.jpg";  
+var dcgifSSL = "https://ad-resources.brandcdn.com/ad_assets/v68156347/66879e77dd04d_300x250_backup.jpg"; var vl_html_target = "_blank"; var isHD = "true"; var dccreativewidth = "300"; var dccreativeheight = "250"; var adSize = dccreativewidth + "x" + dccreativeheight;
+var pixel_ping_domain = "https://adservices.brandcdn.com";
+var advurl = "https://theboardstoreonline.com/?utm_source=Display&utm_medium=Display&utm_campaign=November+2024+-+General&utm_id=Vision"; var dcadvurl = "";
+configuration.click_through_landing_url = advurl;
+var thisURL = window.location.protocol + "://" + window.location.host + "/" + window.location.pathname;
+var oldvars = {};
+oldvars.trackingPixelAddressSSL = 'https://engage.brandcdn.com/px.png';
+configuration.engagement_pixel_url = oldvars.trackingPixelAddressSSL;
+var divID = "div-"+clientID; 
+document.write('<a onmouseover="onHoverMaster();" target="'+vl_html_target+'" href="'+advurl+'"><img src="' + (getBoolean(isSSL) ? dcgifSSL : dcgif) + '" border=0></a>');
+var htmlURL = isSSL == 'true' ? 'https://ad-resources.brandcdn.com/ad_assets/v68156347/300x250_66879e7a4041d/live_html.html' : 'http://ad-resources.brandcdn.com/ad_assets/v68156347/300x250_66879e7a4041d/live_html.html';document.write('<div id="'+ vlid +'-'+ clientID +'"class="vantagelocal" style="position:relative;width:' + dccreativewidth + 'px;height:' + dccreativeheight + 'px;background-color:#FFFFFF" onmouseover="onHoverMaster();" onmouseout="onOutMaster();"><iframe src="' + htmlURL + '" width="' + dccreativewidth + '" height="' + dccreativeheight + '" frameborder="0" scrolling="no" marginwidth="0" marginheight="0" allowfullscreen allow="autoplay"></iframe></div>');
+</script></head><body><div id="engvlx4ie0000000rlp-VL_107745673_1286194894" class="vantagelocal" style="position:relative;width:300px;height:250px;background-color:#FFFFFF" onmouseover="onHoverMaster();" onmouseout="onOutMaster();"><iframe src="https://ad-resources.brandcdn.com/ad_assets/v68156347/300x250_66879e7a4041d/live_html.html" width="300" height="250" frameborder="0" scrolling="no" marginwidth="0" marginheight="0" allowfullscreen="" allow="autoplay"></iframe></div>
+<noscript><a target="_blank" href="%c%u"><img src="https://ad-resources.brandcdn.com/ad_assets/v68156347/66879e77dd04d_300x250_backup.jpg" border=0></a></noscript>
+<iframe src="https://adservices.brandcdn.com/pixel/imp?aid=333816&amp;cid=3934946&amp;imp_ck=379ab392-ebab-4dae-b1ef-7235b6a22960&amp;m=&amp;r=&amp;crid=107745673&amp;oid=15351368&amp;impid=" style="display: none;"></iframe></body></html>

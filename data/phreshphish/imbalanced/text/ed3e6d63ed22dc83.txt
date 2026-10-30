@@ -1,0 +1,71 @@
+<html lang="en-US" class=" ext-strict"><head>
+<script src="/shipper/static/111213/js/perf/stub.js" type="text/javascript"></script><script src="/shipper/jslibrary/1637251311256/sfdc/VFRemote.js" type="text/javascript"></script><script src="/shipper/jslibrary/1743100529256/ui-sfdc-javascript-impl/SfdcCore.js" type="text/javascript"></script><script src="/shipper/jslibrary/1746627307256/sfdc/IframeThirdPartyContextLogging.js" type="text/javascript"></script><script src="/shipper/static/111213/js/picklist4.js" type="text/javascript"></script><script src="/shipper/jslibrary/1686615502256/sfdc/VFState.js" type="text/javascript"></script><script>(function(UITheme) {
+    UITheme.getUITheme = function() { 
+        return UserContext.uiTheme;
+    };
+}(window.UITheme = window.UITheme || {}));</script><script type="text/javascript">
+Visualforce.remoting.Manager.add(new $VFRM.RemotingProviderImpl({"vf":{"vid":"066Pr000004Ts2k","xhr":false,"dev":false,"tst":false,"dbg":false,"tm":1751664073194,"ovrprm":false},"actions":{"UserMigrationLoginController":{"ms":[{"name":"doRedirect","len":0,"ns":"","ver":62.0,"csrf":"VmpFPSxNakF5TlMwd055MHdOMVF5TVRveU1Ub3hNeTR4T1RSYSx3eEpNNEZTNTgwQUJzV09FRnNIbXpHa3BycDExTVZ1ektSemlyT19SVXVnPSxNV1l3TVdVMg==","authorization":"eyJub25jZSI6Im1XZGJvRC1DWklFQl9QWWhpUHZYbXlQVjJGQ2dDbm1sOWYtUWpiaVV5MWtcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRG8wMDAwMDAwYlZtTFwiLFwidlwiOlwiMDJHMUowMDAwMDBEQXoyXCIsXCJhXCI6XCJ2ZnJlbW90aW5nc2lnbmluZ2tleVwiLFwidVwiOlwiMDA1MUowMDAwMDRHTkFUXCJ9IiwiY3JpdCI6WyJpYXQiXSwiaWF0IjoxNzUxNjY0MDczMTk1LCJleHAiOjB9.Q2lkVmMyVnlUV2xuY21GMGFXOXVURzluYVc1RGIyNTBjbTlzYkdWeUxtUnZVbVZrYVhKbFkzUT0=.kyPNt8tIgRaKbArMjgZCE0ufTXA-QphzvFYCx0863a0="},{"name":"isUserMigrated","len":1,"ns":"","ver":62.0,"csrf":"VmpFPSxNakF5TlMwd055MHdOMVF5TVRveU1Ub3hNeTR4T1RWYSwxdGMwOURLUDhDWkVEYWgtcFU3VFIyR2NtREhESG00UEZfTGhqblpjZHVnPSxZak0wT1dFMQ==","authorization":"eyJub25jZSI6ImhzaVRLWFdqNWc1Wm5ncHpZSTVtbUM2MzFBMy1VSVE1UFRCcC1qMWlTRW9cdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRG8wMDAwMDAwYlZtTFwiLFwidlwiOlwiMDJHMUowMDAwMDBEQXoyXCIsXCJhXCI6XCJ2ZnJlbW90aW5nc2lnbmluZ2tleVwiLFwidVwiOlwiMDA1MUowMDAwMDRHTkFUXCJ9IiwiY3JpdCI6WyJpYXQiXSwiaWF0IjoxNzUxNjY0MDczMTk2LCJleHAiOjB9.Q2l0VmMyVnlUV2xuY21GMGFXOXVURzluYVc1RGIyNTBjbTlzYkdWeUxtbHpWWE5sY2sxcFozSmhkR1Zr.m9T7swwCC7t9a_RRGX9JyNm2lMlgrrLH-urYgfRgjTQ="}],"prm":1}},"service":"shipper/apexremote"}));
+</script><meta http-equiv="PRAGMA" content="NO-CACHE">
+<meta http-equiv="Expires" content="Mon, 01 Jan 1990 12:00:00 GMT">
+
+        <meta charset="utf-8">
+        <title>User Migration Login - Kuebix</title>
+
+        <meta content="IE=edge" http-equiv="X-UA-Compatible">
+        <meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+        <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0" name="viewport">
+        <meta content="yes" name="apple-mobile-web-app-capable">
+        <link href="https://kuebix-ui.kuebix.com/apps/migrate-users-login/5c0b0357a72047da56842b114037e27c9ed02684/assets/index.css" rel="stylesheet">
+        <script type="text/javascript">
+            window.loginUsername = "";
+            window.loginUserMessage = "";
+            window.remotingManager = function (controller, action, resolve, reject) {
+                this.callback = function (result, event) {
+                    if (event.status) {
+                        resolve(result);
+                    } else {
+                        reject(event.message);
+                    }
+                };
+                this.options = { buffer: true, escape: true, timeout: 90000 };
+
+                for (var _len = arguments.length, request = Array(_len > 4 ? _len - 4 : 0), _key = 4; _key < _len; _key++) {
+                    request[_key - 4] = arguments[_key];
+                }
+
+                if (request.length !== 0 && request[0] !== null) {
+                    var _Visualforce$remoting;
+
+                    (_Visualforce$remoting = Visualforce.remoting.Manager).invokeAction.apply(_Visualforce$remoting, [controller + '.' + action].concat(request, [this.callback, this.options]));
+                } else {
+                    Visualforce.remoting.Manager.invokeAction(controller + '.' + action, this.callback, this.options);
+                }
+            };
+
+            // Add a document.ready that will be used to adjust the iframe height
+            // when we are using the new community
+            function fixTheLightningFarce() {
+                var windowHeight = window.parent.innerHeight;
+                // var headerHeight = window.parent.document.querySelectorAll(".header.kuebix")[0].offsetHeight;
+                // var footerHeight = window.parent.document.querySelectorAll(".footer.kuebix")[0].offsetHeight;
+                // window.parent.document.querySelectorAll("iframe")[0].height = windowHeight - (headerHeight + footerHeight);
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                if (window.parent && window.parent.location && window.parent.location.href.indexOf("shipper") != -1) {
+                    fixTheLightningFarce();
+
+                    window.parent.addEventListener('resize', function () {
+                        fixTheLightningFarce();
+                    }, false);
+                }
+            }, false);
+
+        </script>
+    </head>
+    <body class="  ext-gecko ext-gecko3">
+        <div style="display:none;">
+<form id="j_id0:loginForm" name="j_id0:loginForm" method="post" action="https://kuebix.my.site.com/shipper/Vue_UserMigrationLogin?startURL=%2Fshipper%2Fapex%2Fhomefree&amp;refURL=http%3A%2F%2Fkuebix.my.site.com%2Fshipper%2FVue_UserMigrationLogin" class="form-signin" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="j_id0:loginForm" value="j_id0:loginForm">
+<span id="j_id0:loginForm:error"></span><input id="j_id0:loginForm:login-email" type="text" name="j_id0:loginForm:login-email" class="form-control un"><input id="j_id0:loginForm:login-password" type="password" name="j_id0:loginForm:login-password" value="" class="form-control pw"><input id="j_id0:loginForm:login-submit" type="submit" name="j_id0:loginForm:login-submit" value="Sign in" class="btn btn-lg btn-primary btn-block"><div id="j_id0:loginForm:j_id34"></div>
+</form><span id="ajax-view-state-page-container" style="display: none"><span id="ajax-view-state" style="display: none"><input type="hidden" id="com.salesforce.visualforce.ViewState" name="com.salesforce.visualforce.ViewState" value="i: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

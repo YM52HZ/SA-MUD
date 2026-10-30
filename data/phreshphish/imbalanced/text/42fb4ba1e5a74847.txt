@@ -1,0 +1,245 @@
+<html lang="en-US"><head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(){this.v="1.2.3",this.triggerEvents=["keydown","mousedown","mousemove","touchmove","touchstart","touchend","wheel"],this.userEventHandler=this._triggerListener.bind(this),this.touchStartHandler=this._onTouchStart.bind(this),this.touchMoveHandler=this._onTouchMove.bind(this),this.touchEndHandler=this._onTouchEnd.bind(this),this.clickHandler=this._onClick.bind(this),this.interceptedClicks=[],window.addEventListener("pageshow",t=>{this.persisted=t.persisted}),window.addEventListener("DOMContentLoaded",()=>{this._preconnect3rdParties()}),this.delayedScripts={normal:[],async:[],defer:[]},this.trash=[],this.allJQueries=[]}_addUserInteractionListener(t){if(document.hidden){t._triggerListener();return}this.triggerEvents.forEach(e=>window.addEventListener(e,t.userEventHandler,{passive:!0})),window.addEventListener("touchstart",t.touchStartHandler,{passive:!0}),window.addEventListener("mousedown",t.touchStartHandler),document.addEventListener("visibilitychange",t.userEventHandler)}_removeUserInteractionListener(){this.triggerEvents.forEach(t=>window.removeEventListener(t,this.userEventHandler,{passive:!0})),document.removeEventListener("visibilitychange",this.userEventHandler)}_onTouchStart(t){"HTML"!==t.target.tagName&&(window.addEventListener("touchend",this.touchEndHandler),window.addEventListener("mouseup",this.touchEndHandler),window.addEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.addEventListener("mousemove",this.touchMoveHandler),t.target.addEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"onclick","rocket-onclick"),this._pendingClickStarted())}_onTouchMove(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler),t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this._pendingClickFinished()}_onTouchEnd(t){window.removeEventListener("touchend",this.touchEndHandler),window.removeEventListener("mouseup",this.touchEndHandler),window.removeEventListener("touchmove",this.touchMoveHandler,{passive:!0}),window.removeEventListener("mousemove",this.touchMoveHandler)}_onClick(t){t.target.removeEventListener("click",this.clickHandler),this._renameDOMAttribute(t.target,"rocket-onclick","onclick"),this.interceptedClicks.push(t),t.preventDefault(),t.stopPropagation(),t.stopImmediatePropagation(),this._pendingClickFinished()}_replayClicks(){window.removeEventListener("touchstart",this.touchStartHandler,{passive:!0}),window.removeEventListener("mousedown",this.touchStartHandler),this.interceptedClicks.forEach(t=>{t.target.dispatchEvent(new MouseEvent("click",{view:t.view,bubbles:!0,cancelable:!0}))})}_waitForPendingClicks(){return new Promise(t=>{this._isClickPending?this._pendingClickFinished=t:t()})}_pendingClickStarted(){this._isClickPending=!0}_pendingClickFinished(){this._isClickPending=!1}_renameDOMAttribute(t,e,r){t.hasAttribute&&t.hasAttribute(e)&&(event.target.setAttribute(r,event.target.getAttribute(e)),event.target.removeAttribute(e))}_triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}_preconnect3rdParties(){let t=[];document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(e=>{if(e.hasAttribute("src")){let r=new URL(e.src).origin;r!==location.origin&&t.push({src:r,crossOrigin:e.crossOrigin||"module"===e.getAttribute("data-rocket-type")})}}),t=[...new Map(t.map(t=>[JSON.stringify(t),t])).values()],this._batchInjectResourceHints(t,"preconnect")}async _loadEverythingNow(){this.lastBreath=Date.now(),this._delayEventListeners(this),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async);try{await this._triggerDOMContentLoaded(),await this._triggerWindowLoad()}catch(t){console.error(t)}window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this._waitForPendingClicks().then(()=>{this._replayClicks()}),this._emptyTrash()}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach(t=>{t.hasAttribute("data-rocket-src")?t.hasAttribute("async")&&!1!==t.async?this.delayedScripts.async.push(t):t.hasAttribute("defer")&&!1!==t.defer||"module"===t.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(t):this.delayedScripts.normal.push(t):this.delayedScripts.normal.push(t)})}async _transformScript(t){return new Promise((await this._littleBreath(),navigator.userAgent.indexOf("Firefox/")>0||""===navigator.vendor)?e=>{let r=document.createElement("script");[...t.attributes].forEach(t=>{let e=t.nodeName;"type"!==e&&("data-rocket-type"===e&&(e="type"),"data-rocket-src"===e&&(e="src"),r.setAttribute(e,t.nodeValue))}),t.text&&(r.text=t.text),r.hasAttribute("src")?(r.addEventListener("load",e),r.addEventListener("error",e)):(r.text=t.text,e());try{t.parentNode.replaceChild(r,t)}catch(i){e()}}:async e=>{function r(){t.setAttribute("data-rocket-status","failed"),e()}try{let i=t.getAttribute("data-rocket-type"),n=t.getAttribute("data-rocket-src");t.text,i?(t.type=i,t.removeAttribute("data-rocket-type")):t.removeAttribute("type"),t.addEventListener("load",function r(){t.setAttribute("data-rocket-status","executed"),e()}),t.addEventListener("error",r),n?(t.removeAttribute("data-rocket-src"),t.src=n):t.src="data:text/javascript;base64,"+window.btoa(unescape(encodeURIComponent(t.text)))}catch(s){r()}})}async _loadScriptsFromList(t){let e=t.shift();return e&&e.isConnected?(await this._transformScript(e),this._loadScriptsFromList(t)):Promise.resolve()}_preloadAllScripts(){this._batchInjectResourceHints([...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async],"preload")}_batchInjectResourceHints(t,e){var r=document.createDocumentFragment();t.forEach(t=>{let i=t.getAttribute&&t.getAttribute("data-rocket-src")||t.src;if(i){let n=document.createElement("link");n.href=i,n.rel=e,"preconnect"!==e&&(n.as="script"),t.getAttribute&&"module"===t.getAttribute("data-rocket-type")&&(n.crossOrigin=!0),t.crossOrigin&&(n.crossOrigin=t.crossOrigin),t.integrity&&(n.integrity=t.integrity),r.appendChild(n),this.trash.push(n)}}),document.head.appendChild(r)}_delayEventListeners(t){let e={};function r(t,r){!function t(r){!e[r]&&(e[r]={originalFunctions:{add:r.addEventListener,remove:r.removeEventListener},eventsToRewrite:[]},r.addEventListener=function(){arguments[0]=i(arguments[0]),e[r].originalFunctions.add.apply(r,arguments)},r.removeEventListener=function(){arguments[0]=i(arguments[0]),e[r].originalFunctions.remove.apply(r,arguments)});function i(t){return e[r].eventsToRewrite.indexOf(t)>=0?"rocket-"+t:t}}(t),e[t].eventsToRewrite.push(r)}function i(t,e){let r=t[e];Object.defineProperty(t,e,{get:()=>r||function(){},set(i){t["rocket"+e]=r=i}})}r(document,"DOMContentLoaded"),r(window,"DOMContentLoaded"),r(window,"load"),r(window,"pageshow"),r(document,"readystatechange"),i(document,"onreadystatechange"),i(window,"onload"),i(window,"onpageshow
+799{margin-top:1em}@media (min-width:1025px){.gb-button-wrapper-d060803e>.gb-button{flex:1}}@media (max-width:1024px){p{margin-bottom:1.618em}.gb-grid-wrapper-b76f312f>.gb-grid-column{padding-bottom:40px}.gb-grid-wrapper>.gb-grid-column-53cb46e2{width:100%}.gb-grid-wrapper>.gb-grid-column-e1bd60bb{width:50%}.gb-grid-wrapper>.gb-grid-column-c762d353{width:50%}.gb-button-wrapper-08544617{justify-content:flex-end}}@media (max-width:1024px) and (min-width:768px){.gb-grid-wrapper>div.gb-grid-column-e1bd60bb{padding-bottom:0}.gb-grid-wrapper>div.gb-grid-column-c762d353{padding-bottom:0}.gb-button-wrapper-d060803e>.gb-button{flex:1}}@media (max-width:767px){.gb-grid-wrapper>.gb-grid-column-8f62c3a8{width:25%}.gb-grid-wrapper>.gb-grid-column-0ef5e3a7{width:75%}.gb-grid-wrapper>.gb-grid-column-53cb46e2{width:100%}.gb-grid-wrapper>.gb-grid-column-e1bd60bb{width:100%}.gb-grid-wrapper>.gb-grid-column-c762d353{width:100%}.gb-grid-wrapper>div.gb-grid-column-c762d353{padding-bottom:0}.gb-grid-wrapper>.gb-grid-column-e6861bde{width:100%}.gb-grid-wrapper>.gb-grid-column-7c528044{width:100%}.gb-button-wrapper-08544617{justify-content:flex-start}.gb-button-wrapper-d060803e{justify-content:flex-start}.gb-button-wrapper-d060803e>.gb-button{flex:1}}.site-logo.mobile-header-logo{display:flex;align-items:center;order:0;margin-right:10px}.site-logo.mobile-header-logo img{position:relative;padding:10px 0;display:block;transition:height .3s ease}.main-navigation.mobile-header-navigation{display:none;float:none;margin-bottom:0}.mobile-header-navigation.is_stuck{box-shadow:0 2px 2px -2px rgba(0,0,0,.2)}.main-navigation .menu-toggle{flex-grow:1;width:auto}.main-navigation.has-branding .menu-toggle,.main-navigation.has-sticky-branding.navigation-stick .menu-toggle{flex-grow:0;padding-right:20px;order:2}.main-navigation:not(.slideout-navigation) .mobile-bar-items+.menu-toggle{text-align:left}.main-navigation.has-sticky-branding:not(.has-branding):not(.navigation-stick) .navigation-branding{display:none}.main-navigation.has-branding:not([class*=nav-align-]):not(.mobile-header-navigation) .inside-navigation,.main-navigation.has-sticky-branding.navigation-stick:not([class*=nav-align-]):not(.mobile-header-navigation) .inside-navigation{justify-content:flex-start}.main-navigation.has-branding:not([class*=nav-align-]):not(.mobile-header-navigation) .menu-bar-items,.main-navigation.has-sticky-branding.navigation-stick:not([class*=nav-align-]):not(.mobile-header-navigation) .menu-bar-items{margin-left:auto}.nav-float-right .main-navigation.has-branding:not(.mobile-header-navigation) .menu-bar-items{margin-left:0}.mobile-header-navigation.has-menu-bar-items .mobile-header-logo{margin-right:auto}.main-navigation.has-branding .inside-navigation.grid-container,.main-navigation.has-branding.grid-container .inside-navigation:not(.grid-container){padding:0 40px}.main-navigation.has-branding:not(.grid-container) .inside-navigation:not(.grid-container) .navigation-branding{margin-left:10px}.site-logo.mobile-header-logo img{height:60px;width:auto}@media (max-width:1100px){#site-navigation,#sticky-navigation,.site-header{display:none!important;opacity:0}#mobile-header{display:block!important;width:100%!important}#mobile-header .main-nav>ul{display:none}#mobile-header .menu-toggle,#mobile-header .mobile-bar-items,#mobile-header.toggled .main-nav>ul{display:block}#mobile-header .main-nav{-ms-flex:0 0 100%;flex:0 0 100%;-webkit-box-ordinal-group:5;-ms-flex-order:4;order:4}.main-navigation.has-branding.nav-align-center .menu-bar-items,.main-navigation.has-sticky-branding.navigation-stick.nav-align-center .menu-bar-items{margin-left:auto}.mobile-header-navigation .site-logo{margin-left:10px}.main-navigation.has-branding .inside-navigation.grid-container{padding:0}}.wp-block-group{box-sizing:border-box}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}.wp-block-image img{height:auto;max-width:100%;vertical-align:bottom}.wp-block-image img{box-sizing:border-box}.wp-block-image :where(.has-border-color){border-style:solid}.wp-block-image :where([style*=border-top-color]){border-top-style:solid}.wp-block-image :where([style*=border-right-color]){border-right-style:solid}.wp-block-image :where([style*=border-bottom-color]){border-bottom-style:solid}.wp-block-image :where([style*=border-left-color]){border-left-style:solid}.wp-block-image :where([style*=border-width]){border-style:solid}.wp-block-image :where([style*=border-top-width]){border-top-style:solid}.wp-block-image :where([style*=border-right-width]){border-right-style:solid}.wp-block-image :where([style*=border-bottom-width]){border-bottom-style:solid}.wp-block-image :where([style*=border-left-width]){border-left-style:solid}.wp-block-image figure{margin:0}ol,ul{box-sizing:border-box}.wp-block-spacer{clear:both}.yarpp-related{margin-bottom:1em;margin-top:1em}.yarpp-related a{font-weight:700;text-decoration:none}.yarpp-related h3{font-size:125%;font-weight:700;margin:0;padding:0 0 5px;text-transform:capitalize}body{--wp--preset--color--black:#000000;--wp--preset--color--cyan-bluish-gray:#abb8c3;--wp--preset--color--white:#ffffff;--wp--preset--color--pale-pink:#f78da7;--wp--preset--color--vivid-red:#cf2e2e;--wp--preset--color--luminous-vivid-orange:#ff6900;--wp--preset--color--luminous-vivid-amber:#fcb900;--wp--preset--color--light-green-cyan:#7bdcb5;--wp--preset--color--vivid-green-cyan:#00d084;--wp--preset--color--pale-cyan-blue:#8ed1fc;--wp--preset--color--vivid-cyan-blue:#0693e3;--wp--preset--color--vivid-purple:#9b51e0;--wp--preset--color--contrast:var(--contrast);--wp--preset--color--contrast-2:var(--contrast-2);--wp--preset--color--contrast-3:var(--contrast-3);--wp--preset--color--base:var(--base);--wp--preset--color--base-2:var(--base-2);--wp--preset--color--base-3:var(--base-3);--wp--preset--color--accent:var(--accent);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple:linear-gradient(135deg,rgba(6, 147, 227, 1) 0%,rgb(155, 81, 224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan:linear-gradient(135deg,rgb(122, 220, 180) 0%,rgb(0, 208, 130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange:linear-gradient(135deg,rgba(252, 185, 0, 1) 0%,rgba(255, 105, 0, 1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red:linear-gradient(135deg,rgba(255, 105, 0, 1) 0%,rgb(207, 46, 46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray:linear-gradient(135deg,rgb(238, 238, 238) 0%,rgb(169, 184, 195) 100%);--wp--preset--gradient--cool-to-warm-spectrum:linear-gradient(135deg,rgb(74, 234, 220) 0%,rgb(151, 120, 209) 20%,rgb(207, 42, 186) 40%,rgb(238, 44, 130) 60%,rgb(251, 105, 98) 80%,rgb(254, 248, 76) 100%);--wp--preset--gradient--blush-light-purple:linear-gradient(135deg,rgb(255, 206, 236) 0%,rgb(152, 150, 240) 100%);--wp--preset--gradient--blush-bordeaux:linear-gradient(135deg,rgb(254, 205, 165) 0%,rgb(254, 45, 45) 50%,rgb(107, 0, 62) 100%);--wp--preset--gradient--luminous-dusk:linear-gradient(135deg,rgb(255, 203, 112) 0%,rgb(199, 81, 192) 50%,rgb(65, 88, 208) 100%);--wp--preset--gradient--pale-ocean:linear-gradient(135deg,rgb(255, 245, 203) 0%,rgb(182, 227, 212) 50%,rgb(51, 167, 181) 100%);--wp--preset--gradient--electric-grass:linear-gradient(135deg,rgb(202, 248, 128) 0%,rgb(113, 206, 126) 100%);--wp--preset--gradient--midnight:linear-gradient(135deg,rgb(2, 3, 129) 0%,rgb(40, 116, 252) 100%);--wp--preset--duotone--dark-grayscale:url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale:url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow:url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red:url('#wp-duotone-blue-red');--wp--preset--duotone--midnight:url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow:url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green:url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange:url('#wp-duotone-blue-orange');--wp--preset--font-size--small:13px;--wp--preset--font-size
+="async">
+<source type="image/webp" srcset="https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner.jpg.webp 800w, https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner-300x200.jpg.webp 300w, https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner-768x512.jpg.webp 768w" sizes="(max-width: 800px) 100vw, 800px">
+<img width="800" height="533" src="https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner.jpg" alt="beagle puppies is given redberries by his owner" decoding="async" srcset="https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner.jpg 800w, https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner-300x200.jpg 300w, https://fluentwoof.com/wp-content/uploads/2022/01/beagle-puppies-is-given-redberries-by-his-owner-768x512.jpg 768w" sizes="(max-width: 800px) 100vw, 800px" class="gb-image-2fe42799 skip-lazy no-lazy">
+</picture>
+</figure>
+		<div class="entry-content" itemprop="text">
+			
+<p>You may have heard that it’s okay to express your dog’s anal glands manually if they’re impacted, but it’s not advisable without veterinary supervision. <strong>Dogs should be able to empty their sacs naturally</strong>. Sometimes we can help the process by adding some high-fiber foods to their diet.</p>
+
+
+
+<p>Impacted anal glands are a common occurrence in most canine practices, and mine was no different. When pet parents brought their pooches in because they had anal gland problems, I never advised them to manually express the sacs. This practice can damage the tissue around the rectum and cause repeated issues. Instead, I focused on teaching my clients how diet and lifestyle changes could help their pups achieve firmer stools and natural anal gland expression.</p>
+
+
+
+<p>In the sections below, I will share some top fruits, vegetables, and other foods that can add fiber to your dog’s diet.&nbsp;</p>
+
+
+
+<p>These materials help to absorb extra fluid in the intestine and add bulk to the poop. After that, I will share several other ways that you can help your pooch express her glands naturally.&nbsp;</p>
+
+
+
+<p>Some methods involve diet and supplements while others focus on lifestyle and supportive measures. Finally, I’ll share signs of anal gland problems and why it’s important to contact your veterinarian if you think your dog has a problem.</p>
+
+
+
+<p>Let’s get started.</p>
+
+
+
+<h2 class="wp-block-heading">High Fiber Foods That Help With Anal Gland Expression</h2>
+
+
+
+<figure class="wp-block-image size-large"><picture decoding="async" class="wp-image-18342">
+<source type="image/webp" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1023.jpg.webp 768w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-225x300.jpg.webp 225w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner.jpg.webp 800w" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%201024'%3E%3C/svg%3E" data-lazy-sizes="(max-width: 768px) 100vw, 768px">
+<img decoding="async" width="768" height="1024" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20768%201024'%3E%3C/svg%3E" alt="dog is given a oatmeal by his owner" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1023.jpg 768w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-225x300.jpg 225w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner.jpg 800w" data-lazy-sizes="(max-width: 768px) 100vw, 768px" data-lazy-src="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1024.jpg" class="wp-image-18342">
+</picture>
+<noscript><picture decoding="async" class="wp-image-18342">
+<source type="image/webp" srcset="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1023.jpg.webp 768w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-225x300.jpg.webp 225w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner.jpg.webp 800w" sizes="(max-width: 768px) 100vw, 768px"/>
+<img decoding="async" width="768" height="1024" src="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1024.jpg" alt="dog is given a oatmeal by his owner" srcset="https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-768x1023.jpg 768w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner-225x300.jpg 225w, https://fluentwoof.com/wp-content/uploads/2022/01/dog-is-given-a-oatmeal-by-his-owner.jpg 800w" sizes="(max-width: 768px) 100vw, 768px" class="wp-image-18342"/>
+</picture>
+</noscript></figure>
+
+
+
+<p>There are several high-fiber foods that can help add bulk to your dog’s poop and encourage <a href="https://fluentwoof.com/can-dogs-express-their-own-anal-glands/" data-type="post" data-id="18313">natural anal gland expression</a>. While the list below is not all-inclusive, it contains ten options that you can add to your pal’s diet as a snack or dinner topper to boost daily fiber intake.</p>
+
+
+
+<h3 class="wp-block-heading">Pumpkin</h3>
+
+
+
+<p><a href="https://fluentwoof.com/pumpkin-dog-food-anal-glands/" data-type="post" data-id="16721">Pumpkin is an excellent natural source of fiber that’s soluble and insoluble</a>. This tasty food also contains phytonutrients, vitamin E, and potassium. Whether you use canned plain pumpkin (not pumpkin pie mix) or fresh, steamed pumpkin, you can add it to your pal’s kibble to add bulk to his stool.&nbsp;</p>
+
+
+
+<p>Many commercial <a href="https://fluentwoof.com/best-high-fiber-dog-foods-for-anal-gland-problems/" data-type="post" data-id="5501">dog foods that help with Anal Gland problems contain pumpkin as one of their primary high fiber ingredients</a>.</p>
+
+
+
+<p>You may add up to about 1 teaspoon for 10 pounds of body weight. It’s also safe to feed your pooch unsalted pumpkin seeds as a high fiber treat.</p>
+
+
+
+<h3 class="wp-block-heading">Banana</h3>
+
+
+
+<p>Also high in fiber and other nutrients, bananas are another food you can add to Fido’s diet to help firm up the stool. They include B and C vitamins, potassium, and magnesium, which are essential nutrients.&nbsp;</p>
+
+
+
+<p>You can feed some peeled banana slices to your pup after a walk, or mash banana and pack it in a kong. Because this fruit is higher in sugar, feed it in moderation.</p>
+
+
+
+<h3 class="wp-block-heading">Sweet Potato</h3>
+
+
+
+<p>Low in fat and rich in essential vitamins A and C, calcium, and omega fatty acids, sweet potatoes are another high-fiber food that you can give to your dog in moderation. The omega fatty acids in this tuber help to reduce inflammation that can cause anal gland impactions while the high fiber content helps to firm up the stool.&nbsp;</p>
+
+
+
+<p>The best way to feed sweet potatoes is steamed and mashed. Skin the potatoes and dice into small pieces then steam or cook in the microwave before mashing. Like pumpkin, add about 1 teaspoon per 10 pounds of body weight to your pal’s food.</p>
+
+
+
+<h3 class="wp-block-heading">Apple</h3>
+
+
+
+<p>Apples are packed with fiber and pectin which helps to absorb moisture and firm up stools. A delicious treat, these fruits also add antioxidants and vitamins A and C. Before you feed apples to your pooch, be sure to remove the core and seeds. You can easily treat your pooch with slices or pieces of fresh or frozen apple as a refreshing snack.</p>
+
+
+
+<h3 class="wp-block-heading">Green Beans</h3>
+
+
+
+<p>Rich in dietary fiber and vitamins A and C, green beans can help moderate inflammation and add bulk to your dog’s poop. They also have
+
+			<article class="comment-body" id="div-comment-10302" itemtype="https://schema.org/Comment" itemscope="">
+				<footer class="comment-meta" aria-label="Comment meta">
+					<img alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" data-lazy-srcset="https://secure.gravatar.com/avatar/fa1714973df02f20aae9d94bd00d0a72?s=100&amp;d=mm&amp;r=g 2x" class="avatar avatar-50 photo" height="50" width="50" decoding="async" data-lazy-src="https://secure.gravatar.com/avatar/fa1714973df02f20aae9d94bd00d0a72?s=50&amp;d=mm&amp;r=g"><noscript><img alt='' src='https://secure.gravatar.com/avatar/fa1714973df02f20aae9d94bd00d0a72?s=50&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/fa1714973df02f20aae9d94bd00d0a72?s=100&#038;d=mm&#038;r=g 2x' class='avatar avatar-50 photo' height='50' width='50' decoding='async'/></noscript>					<div class="comment-author-info">
+						<div class="comment-author vcard" itemprop="author" itemtype="https://schema.org/Person" itemscope="">
+							<cite itemprop="name" class="fn">Kristine</cite>						</div>
+
+													<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-10302">									<time datetime="2022-11-10T15:23:59+00:00" itemprop="datePublished">
+										November 10, 2022 at 3:23 pm									</time>
+								</a>							</div>
+												</div>
+
+									</footer>
+
+				<div class="comment-content" itemprop="text">
+					<p>Hello,<br>
+When mentioned pumpkin and sweet potato fiber for anal glands, can this also include the squash family – butternut/buttercup?</p>
+<p>Thanking you,</p>
+<span class="reply"><a rel="nofollow" class="comment-reply-link" href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/?replytocom=10302#respond" data-commentid="10302" data-postid="18321" data-belowelement="div-comment-10302" data-respondelement="respond" data-replyto="Reply to Kristine" aria-label="Reply to Kristine">Reply</a></span>				</div>
+			</article>
+			<ul class="children">
+
+		<li id="comment-10322" class="comment byuser comment-author-edelegrey odd alt depth-2">
+			<article class="comment-body" id="div-comment-10322" itemtype="https://schema.org/Comment" itemscope="">
+				<footer class="comment-meta" aria-label="Comment meta">
+					<picture class="avatar avatar-50 photo" decoding="async">
+<source type="image/webp" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg.webp 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg.webp 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg.webp 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg.webp 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg.webp 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg.webp 437w" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" data-lazy-sizes="(max-width: 50px) 100vw, 50px">
+<img width="50" height="50" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" alt="" decoding="async" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg 437w" data-lazy-sizes="(max-width: 50px) 100vw, 50px" data-lazy-src="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg" class="avatar avatar-50 photo">
+</picture>
+<noscript><picture class="avatar avatar-50 photo" decoding="async">
+<source type="image/webp" srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg.webp 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg.webp 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg.webp 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg.webp 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg.webp 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg.webp 437w" sizes="(max-width: 50px) 100vw, 50px"/>
+<img width="50" height="50" src="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg" alt="" decoding="async" srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg 437w" sizes="(max-width: 50px) 100vw, 50px" class="avatar avatar-50 photo"/>
+</picture>
+</noscript>					<div class="comment-author-info">
+						<div class="comment-author vcard" itemprop="author" itemtype="https://schema.org/Person" itemscope="">
+							<cite itemprop="name" class="fn">Dr. Edele Grey</cite>						</div>
+
+													<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-10322">									<time datetime="2022-11-14T17:19:13+00:00" itemprop="datePublished">
+										November 14, 2022 at 5:19 pm									</time>
+								</a>							</div>
+												</div>
+
+									</footer>
+
+				<div class="comment-content" itemprop="text">
+					<p>Hi Kristine,</p>
+<p>Yes, your dog can have butternut squash&nbsp;flesh.</p>
+<p>Edele</p>
+<span class="reply"><a rel="nofollow" class="comment-reply-link" href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/?replytocom=10322#respond" data-commentid="10322" data-postid="18321" data-belowelement="div-comment-10322" data-respondelement="respond" data-replyto="Reply to Dr. Edele Grey" aria-label="Reply to Dr. Edele Grey">Reply</a></span>				</div>
+			</article>
+			</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+		<li id="comment-10328" class="comment even thread-odd thread-alt depth-1 parent">
+			<article class="comment-body" id="div-comment-10328" itemtype="https://schema.org/Comment" itemscope="">
+				<footer class="comment-meta" aria-label="Comment meta">
+					<img alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" data-lazy-srcset="https://secure.gravatar.com/avatar/9d87261599eea2cb461583a34e4f1666?s=100&amp;d=mm&amp;r=g 2x" class="avatar avatar-50 photo" height="50" width="50" decoding="async" data-lazy-src="https://secure.gravatar.com/avatar/9d87261599eea2cb461583a34e4f1666?s=50&amp;d=mm&amp;r=g"><noscript><img alt='' src='https://secure.gravatar.com/avatar/9d87261599eea2cb461583a34e4f1666?s=50&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/9d87261599eea2cb461583a34e4f1666?s=100&#038;d=mm&#038;r=g 2x' class='avatar avatar-50 photo' height='50' width='50' decoding='async'/></noscript>					<div class="comment-author-info">
+						<div class="comment-author vcard" itemprop="author" itemtype="https://schema.org/Person" itemscope="">
+							<cite itemprop="name" class="fn">michael stephen persan</cite>						</div>
+
+													<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-10328">									<time datetime="2022-11-16T19:09:56+00:00" itemprop="da
+				<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-10913">									<time datetime="2023-01-31T06:25:23+00:00" itemprop="datePublished">
+										January 31, 2023 at 6:25 am									</time>
+								</a>							</div>
+												</div>
+
+									</footer>
+
+				<div class="comment-content" itemprop="text">
+					<p>Hi Andrea,</p>
+<p>Every dog is different but the shortest frequency should be monthly. </p>
+<p>Often after having their glands your dog may still scoot their bum for a few days due to discomfort and inflammation. </p>
+<p>This is nothing to worry about and should resolve in a&nbsp;couple&nbsp;of&nbsp;days</p>
+<span class="reply"><a rel="nofollow" class="comment-reply-link" href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/?replytocom=10913#respond" data-commentid="10913" data-postid="18321" data-belowelement="div-comment-10913" data-respondelement="respond" data-replyto="Reply to Dr. Edele Grey" aria-label="Reply to Dr. Edele Grey">Reply</a></span>				</div>
+			</article>
+			</li><!-- #comment-## -->
+</ul><!-- .children -->
+</li><!-- #comment-## -->
+
+		<li id="comment-11488" class="comment even thread-odd thread-alt depth-1 parent">
+			<article class="comment-body" id="div-comment-11488" itemtype="https://schema.org/Comment" itemscope="">
+				<footer class="comment-meta" aria-label="Comment meta">
+					<img alt="" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" data-lazy-srcset="https://secure.gravatar.com/avatar/76213d304cf8f59d8a4006577cdc0ea8?s=100&amp;d=mm&amp;r=g 2x" class="avatar avatar-50 photo" height="50" width="50" decoding="async" data-lazy-src="https://secure.gravatar.com/avatar/76213d304cf8f59d8a4006577cdc0ea8?s=50&amp;d=mm&amp;r=g"><noscript><img alt='' src='https://secure.gravatar.com/avatar/76213d304cf8f59d8a4006577cdc0ea8?s=50&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/76213d304cf8f59d8a4006577cdc0ea8?s=100&#038;d=mm&#038;r=g 2x' class='avatar avatar-50 photo' height='50' width='50' decoding='async'/></noscript>					<div class="comment-author-info">
+						<div class="comment-author vcard" itemprop="author" itemtype="https://schema.org/Person" itemscope="">
+							<cite itemprop="name" class="fn">Amanda</cite>						</div>
+
+													<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-11488">									<time datetime="2023-04-07T13:28:33+00:00" itemprop="datePublished">
+										April 7, 2023 at 1:28 pm									</time>
+								</a>							</div>
+												</div>
+
+									</footer>
+
+				<div class="comment-content" itemprop="text">
+					<p>Hi<br>
+I’m planning to try to naturally help my dog express her glands through diet change, adding sweet potato, apples, carrots as the article suggests and warm compresses.<br>
+How often should I be giving sweet potatoes/carrots  in her food (she eats 2xs a day)? How much apple a day?<br>
+I am trying to avoid too much and causing diarrhea. Also, how soon do you think I will see positive results (less scorching/smell gone)?<br>
+Hoping to avoid the vet as I don’t want her glands damaged and future issues </p>
+<p>Thank you for your article! I was so happy to find information on treating my pup more naturally and gently<br>
+Appreciate your help<br>
+Amanda</p>
+<span class="reply"><a rel="nofollow" class="comment-reply-link" href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/?replytocom=11488#respond" data-commentid="11488" data-postid="18321" data-belowelement="div-comment-11488" data-respondelement="respond" data-replyto="Reply to Amanda" aria-label="Reply to Amanda">Reply</a></span>				</div>
+			</article>
+			<ul class="children">
+
+		<li id="comment-11542" class="comment byuser comment-author-edelegrey odd alt depth-2">
+			<article class="comment-body" id="div-comment-11542" itemtype="https://schema.org/Comment" itemscope="">
+				<footer class="comment-meta" aria-label="Comment meta">
+					<picture class="avatar avatar-50 photo" decoding="async">
+<source type="image/webp" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg.webp 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg.webp 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg.webp 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg.webp 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg.webp 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg.webp 437w" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" data-lazy-sizes="(max-width: 50px) 100vw, 50px">
+<img width="50" height="50" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E" alt="" decoding="async" data-lazy-srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg 437w" data-lazy-sizes="(max-width: 50px) 100vw, 50px" data-lazy-src="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg" class="avatar avatar-50 photo">
+</picture>
+<noscript><picture class="avatar avatar-50 photo" decoding="async">
+<source type="image/webp" srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg.webp 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg.webp 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg.webp 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg.webp 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg.webp 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg.webp 437w" sizes="(max-width: 50px) 100vw, 50px"/>
+<img width="50" height="50" src="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg" alt="" decoding="async" srcset="https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-96x96.jpg 96w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-150x150.jpg 150w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-293x300.jpg 293w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-24x24.jpg 24w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM-48x48.jpg 48w, https://fluentwoof.com/wp-content/uploads/2019/06/Edele-Grey-DVM.jpg 437w" sizes="(max-width: 50px) 100vw, 50px" class="avatar avatar-50 photo"/>
+</picture>
+</noscript>					<div class="comment-author-info">
+						<div class="comment-author vcard" itemprop="author" itemtype="https://schema.org/Person" itemscope="">
+							<cite itemprop="name" class="fn">Dr. Edele Grey</cite>						</div>
+
+													<div class="entry-meta comment-metadata">
+								<a href="https://fluentwoof.com/foods-that-help-dogs-express-anal-glands-naturally/#comment-11542">									<time datetime="2023-04-13T07:09:48+00:00" itemprop="datePublished">
+										April 13, 2023 at 7:09 am									</time>
+								</a>							</div>
+												</div>
+
+									</footer>
+
+				<div class="comment-content" itemprop="text">
+					<p>Hi Amanda,</p>
+<p>If your pets anal glands are full then they likely need to be expressed by your veterinarian.   </p>
+<p>You can work up to giving your pet a small amount of pumpkin/carrot/sweet potato daily but start with every 3

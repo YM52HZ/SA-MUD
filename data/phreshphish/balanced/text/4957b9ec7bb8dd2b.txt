@@ -1,0 +1,85 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="ctl00_MasterHeader"><title>
+	Oklahoma Secretary of State Chris Benge - Client Login
+</title>
+<form name="aspnetForm" method="post" action="Default.aspx?ReturnUrl=https%3a%2f%2fwww.sos.ok.gov%2fclient%2fDefault.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTI4Njc1ODg0Mg9kFgJmD2QWBAIBD2QWAgIHDxYCHgRocmVmBRkuLi9BcHBfVGhlbWVzL21vemlsbGEuY3NzZAIDD2QWAgIFD2QWAgIBD2QWAmYPZBYCZg9kFgICARA8KwAKAQAPFgYeE1Bhc3N3b3JkUmVjb3ZlcnlVcmwFNmh0dHBzOi8vd3d3LnNvcy5vay5nb3Yvc29zU2VjdXJpdHkvZm9yZ290cGFzc3dvcmQuYXNweB4NQ3JlYXRlVXNlclVybAUwaHR0cHM6Ly93d3cuc29zLm9rLmdvdi9zb3NTZWN1cml0eS9yZWdpc3Rlci5hc3B4HgtIZWxwUGFnZVVybAU2aHR0cHM6Ly93d3cuc29zLm9rLmdvdi9zb3NTZWN1cml0eS9oZWxwb251c2VybmFtZS5hc3B4ZGQWAmYPZBYGAhEPDxYCHgtOYXZpZ2F0ZVVybAUwaHR0cHM6Ly93d3cuc29zLm9rLmdvdi9zb3NTZWN1cml0eS9yZWdpc3Rlci5hc3B4ZGQCEw8PFgIfBAU2aHR0cHM6Ly93d3cuc29zLm9rLmdvdi9zb3NTZWN1cml0eS9oZWxwb251c2VybmFtZS5hc3B4ZGQCFQ8PFgIfBAU2aHR0cHM6Ly93d3cuc29zLm9rLmdvdi9zb3NTZWN1cml0eS9mb3Jnb3RwYXNzd29yZC5hc3B4ZGRkcEWMXwLYaxUPAwKGLGqdsx8jSQc=">
+</div>
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="9B05BB55">
+</div>
+<div class="loginBox">
+    
+            <div id="SampleLogin">
+                
+<div class="PrettyLoginSimple" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin">
+	<div class="AspNet-Login">
+                 <p class="rule">
+                            All fields required.
+                        </p>
+                        <p>
+                            <span id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_UserNameRequired" title="User Name is required." class="errorAsterisk" style="color:Red;visibility:hidden;">*</span>
+                            <label for="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_UserName" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_labUserLabel" class="loginLabel">Username</label>
+                            <input name="ctl00$DefaultContent$LoginCtrl1$lvLoginView$logLogin$UserName" type="text" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_UserName" class="loginTextbox">
+                        </p>
+                        <p class="password">
+                            <span id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_PasswordRequired" title="Password is required." class="errorAsterisk" style="color:Red;visibility:hidden;">*</span>
+                            <label for="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_Password" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_labPasswordLabel" class="loginLabel">Password</label>
+                            <input name="ctl00$DefaultContent$LoginCtrl1$lvLoginView$logLogin$Password" type="password" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_Password" class="passwordTextbox" onkeypress="KeyDownHandler('LoginButton');">
+                        </p>
+                      
+
+                        <p style="text-align: center">
+                            <input type="submit" name="ctl00$DefaultContent$LoginCtrl1$lvLoginView$logLogin$LoginButton" value="Sign In" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$DefaultContent$LoginCtrl1$lvLoginView$logLogin$LoginButton&quot;, &quot;&quot;, true, &quot;vgLogin&quot;, &quot;&quot;, false, false))" id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_LoginButton" class="loginSubmit" style="font-size:1.1em;"><br>
+                        </p>
+                        <a id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_hlhelpUserName" class="register" href="https://www.sos.ok.gov/sosSecurity/helponusername.aspx">Forgot your user name?</a><br>
+                        <a id="ctl00_DefaultContent_LoginCtrl1_lvLoginView_logLogin_hlForgottenPassword" class="forgot" href="https://www.sos.ok.gov/sosSecurity/forgotpassword.aspx">Forgot your password?</a>
+                        <div align="left" id="myWidget"><div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-64kje_response"></div></div>
+                        <input type="hidden" id="foo" name="foo">
+	</div>
+</div>
+            </div>
+        
+</div>
+<div id="footer">
+		<div id="sitemap-links">
+			<div class="sitemap-column">
+    <dt><b><a href="/business/default.aspx" title="Business Services">Business Services</a></b></dt>
+    <dd><a href="/corp/filing.aspx" title="Entity Filings">Entity Filings</a></dd>
+    <dd><a href="/corp/order/orderDefault.aspx" title="Orders">Orders</a></dd>
+    <dd><a href="/corp/bulkorder/bulkDefault.aspx" title="Bulk Data">Bulk Data</a></dd>
+    <dd><a href="/corp/corpInquiryFind.aspx" title="Records / Search">Records / Search</a></dd>
+    <dd><a href="/business/corp/summons.aspx" title="Summons">Summons</a></dd>
+    <dd><a href="/business/apostilles.aspx" title="Apostilles">Apostilles</a></dd>
+    <dd><a href="/business/forms.aspx" title="Forms">Forms</a></dd>
+    <dd><a href="/business/territorial.aspx" title="Territorial Images">Territorial Images</a></dd>
+    <dd><a href="/business/contact.aspx" title="Contact Information">Contact Information</a></dd>
+  </dl>
+  <dl>
+    <dt><b><a href="/charity/Default.aspx" title="Charitable Organizations">Charitable Organizations</a></b></dt>
+    <dd><a href="/corp/charityInquiryFind.aspx" title="Charity Search">Charity Search</a></dd>
+    <dd><a href="/charity/filings.aspx" title="Charity Filings">Charity Filings</a></dd>
+    <dd><a href="/charity/forms.aspx" title="Forms">Forms</a></dd> 
+ <dd><a href="/charity/contact.aspx" title="Contact Information">Contact Information</a></dd>  
+  </dl>
+   <dl>
+    <dt><b><a href="/trademarks/default.aspx" title="Trademark">Trademark</a></b></dt>
+    <dd><a href="/trademarks/filing/default.aspx" title="Trademark Filings">Trademark Filings</a></dd>
+    <dd><a href="/trademarks/order/default.aspx" title="Orders">Orders</a></dd>
+    <dd><a href="/trademarks/bulkorder/default.aspx" title="Bulk Data">Bulk Data</a></dd>   
+  </dl>
+  <dl>
+    <dt><b><a href="/notary/filing/default.aspx" title="Notary">Notary</a></b></dt>
+    <dd><a href="/notary/info/gettingStarted.aspx" title="Getting Started">Notary Getting Started</a></dd>
+    <dd><a href="/notary/filing/default.aspx" title="Notary Filings">Notary Filings</a></dd>
+    <dd><a href="/notary/order/default.aspx" title="Notary Orders">Orders</a></dd>
+    <dd><a href="/notary/search.aspx" title="Notary Search">Notary Search</a></dd>
+    <dd><a href="/notary/bulkorder/default.aspx" title="Bulk Data">Bulk Data</a></dd>
+    <dd><a href="/notary/info/faqs.aspx" title="Notary FAQS">Notary FAQS</a></dd>
+  </dl>
+</div>
+</div>
+</div>
+</body></html>

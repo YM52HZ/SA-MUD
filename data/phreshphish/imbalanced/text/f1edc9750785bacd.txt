@@ -1,0 +1,23 @@
+<html lang="en"><head>
+  <title>The app is currently not running. Deploy this app to keep it running externally.</title>
+  <script>
+    var reload_timeout = setTimeout(function () {
+      window.location.reload();
+    }, 60000);
+  </script>
+</head>
+
+<body>
+  <div class="err-box">
+    <div class="message">
+      <div class="title-box">
+        <h1>The app is currently not running. Deploy this app to keep it running externally.</h1>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="repl-links">
+        <a href="https://docs.replit.com/cloud-services/deployments/about-deployments">Learn how to Deploy on Replit</a>
+      </div>
+    </div>
+  </div>
+</body></html>

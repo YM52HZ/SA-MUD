@@ -1,0 +1,67 @@
+<html><head>
+    <title>ITANDI BBログインページ｜ITANDI BB（旧Cloud ChintAI）｜イタンジ提供サービス</title>
+    <meta name="csrf-token" content="cF8vPbl6P_XT6nMU02LyCo4czXbovrgiBIK_b6LXpP4u0Yk4FEr6n6XO6Doe3PYDIOw8FKhvknmXHSFUoJmzPA">
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-53TH60EQML&amp;cx=c&amp;_slc=1"></script>
+    <script src="https://js.hs-analytics.net/analytics/1755069000000/6532992.js" type="text/javascript" id="hs-analytics"></script>
+    <script src="https://js.hs-banner.com/v2/6532992/banner.js" type="text/javascript" id="cookieBanner-6532992" data-cookieconsent="ignore" data-hs-ignore="true" data-loader="hs-scriptloader" data-hsjs-portal="6532992" data-hsjs-env="prod" data-hsjs-hublet="na1"></script>
+    <script src="https://js.hubspot.com/web-interactives-embed.js" type="text/javascript" id="hubspot-web-interactives-loader" crossorigin="anonymous" data-loader="hs-scriptloader" data-hsjs-portal="6532992" data-hsjs-env="prod" data-hsjs-hublet="na1"></script>
+    <link rel="shortcut icon" type="image/x-icon" href="https://www.google.com/s2/favicons?domain=bukkakun.com">
+  <body>
+<div class="itandi-bb-login">
+  <header class="header-itandibb">
+    <a href="https://bukkakun.com/?__hstc=109821786.4c7f3398022c7d72c3df0497234bc620.1755069239259.1755069239259.1755069239259.1&amp;__hssc=109821786.1.1755069239260&amp;__hsfp=2567005557" class="logo-container">
+      <img alt="ITANDI BB（イタンジBB）" src="https://brand-ui.itandi.app/ia-itandi-logo.svg?v=2025081307" class="logo-itandibb">
+    </a>
+    <h1 class="header-title">ログイン</h1>
+  </header>
+  <div class="itandibb-content-wrapper" id="Content">
+    <div class="login-content-container">
+        <div class="accordion-content long">
+          <form action="/login" accept-charset="UTF-8" method="post">
+            <input type="hidden" name="authenticity_token" value="cF8vPbl6P_XT6nMU02LyCo4czXbovrgiBIK_b6LXpP4u0Yk4FEr6n6XO6Doe3PYDIOw8FKhvknmXHSFUoJmzPA" autocomplete="off">
+            <div class="form-group">
+              <label for="email" class="itandibb-form-label">ログイン用メールアドレス（半角英数字）</label>
+              <input class="itandibb-form-control" placeholder="例）example@itandi.co.jp" type="text" name="email" id="email">
+            </div>
+            <div class="form-group">
+              <label for="password" class="itandibb-form-label">パスワード（半角英数字記号 8文字以上）</label>
+              <input class="itandibb-form-control" type="password" name="password" id="password">
+              <img src="/images/icon/eye_close_line.svg" class="toggle-password">
+            </div>
+            <input type="submit" name="commit" value="ログイン" class="filled-button" data-disable-with="ログイン">
+            <a href="/accounts/password_resets/new" class="itandibb-text-link-button">
+              パスワード再発行
+            </a>
+            <a href="https://portal.rabbynet.zennichi.or.jp/">
+              <button type="button" class="rabbynet-login">
+                <p class="rabbynet-login-text">
+                  <span class="strong-text">ラビーネットでログイン</span>
+                </p>
+              </button>
+            </a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  const password = document.querySelectorAll(".toggle-password");
+
+  function togglePassword() {
+    const content = this.previousElementSibling;
+    if (content.type == 'password') {
+      this.src = '/images/icon/eye_line.svg'
+      content.type = 'text';
+    } else {
+      content.type = 'password';
+      this.src = '/images/icon/eye_close_line.svg'
+    }
+    content.classList.toggle("is-open");
+  }
+
+  for (let i = 0; i < password.length; i++) {
+    password[i].addEventListener("click", togglePassword);
+  }
+</script>
+</body></html>

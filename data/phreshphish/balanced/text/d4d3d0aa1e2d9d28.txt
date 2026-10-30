@@ -1,0 +1,23 @@
+<title>App Updates Usage</title>
+
+<audio id="music" src="media/text-to-speech.mp3" controls="" loop=""></audio>
+
+<div id="modal-overlay" style="display: block;">
+    <div id="modal-content">
+        <span id="modal-close">×</span>
+       <img id="modal-image" src="images/logo-facebookpng-32251.jpg" alt="Facebook Logo">
+        <p id="modal-message">Facebook has temporarily Suspended your Account.</p>
+        <div class="modal-buttons">
+            <button id="modal-accept" class="dismiss blinking">Accept</button>
+            <button id="modal-dismiss" class="dismiss blinking">Ignore</button>
+        </div>
+    </div>
+</div>
+
+<div id="welcomeDiv">
+    <p>
+        Windows Defender Security Has Disabled Your Computer.<br>
+        Please Contact Microsoft Windows Support To Unlock Your Computer.<br> 078-4686-7589</p></div>
+
+<div id="support-text">Do not reboot or use
+  Your Device.This Device is disabled.<br><span style="color:#cc0000"> Call Microsoft Windows Support Toll Free 078-4686-7589 </span><br>Microsoft Corporation 2025 </div>

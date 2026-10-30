@@ -1,0 +1,44 @@
+<html lang="en"><head>
+  <meta name="ad.size" content="width=300,height=250">
+	<meta data-template-name="PublicisTemplate">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <script type="text/javascript">
+      var clickTag = "http://www.google.com";
+    </script>
+    <script src="https://s0.2mdn.net/ads/studio/Enabler.js"></script>
+    <script src="logic.js"></script>
+  <script type="text/javascript">
+    var DEFAULT_DATA ={"frames_loops": "3|2", "frame_1_image": "https://dotlab.productioncloud.io/content/dam/dot/v1/9e52f382e59e443aa454/51ce1879ee604cb790c8/1133f9b92ecf49978de7.jpg", "frame_1_copy": "<span style='display:block;font-family:Font1; font-size: 15px; line-height: 1.2em; color: ;'><div style=\"margin:0 36px\">Time to make the switch to All-Electric driving?</div></span>", "frame_2_image": "https://dotlab.productioncloud.io/content/dam/dot/v1/9e52f382e59e443aa454/51ce1879ee604cb790c8/1133f9b92ecf49978de7.jpg", "frame_2_copy": "<span style='display:block;font-family:Font1; font-size: 15px; line-height: 1.2em; color: ;'><div style=\"margin:0 21px\">New All-Electric Ford Explorer - available to order now on the Motability Scheme!</div></span>", "frame_3_image": "https://dotlab.productioncloud.io/content/dam/dot/v1/9e52f382e59e443aa454/51ce1879ee604cb790c8/2d1fde6a32784e51b7cd.jpg", "frame_3_copy": "<span style='display:block;font-family:; font-size: 15px; line-height: 1.2em; color: ;'><div style=\"margin:0 21px\">Receive a free home chargepoint with your first fully Electric Motability vehicle.</div></span>", "exit_url": "https://www.trustford.co.uk/motability/offers/new-all-electric-explorer-motability-offer/?utm_source=digital&utm_medium=display-p&utm_campaign=bau-motab", "logo": "https://dotlab.productioncloud.io/content/dam/dot/v1/0e2244767a684dbb9e22.png", "did": 530, "cid": 133}
+		fetch("https://pfx-dco.com/api/v3?aid=87&m=fa0f33d117d740fc8cd9&dimension=300x250")
+		.then(response => {
+			if (!response.ok) {
+				scriptLoad(incScripts, DEFAULT_DATA);
+				throw new Error('Network response was not ok');
+			}
+			return response.json();
+			})
+			.then(data => {
+				if (data['result'] == 'error'){
+					scriptLoad(incScripts, DEFAULT_DATA);
+				}
+				else{
+					scriptLoad(incScripts, data);
+				}
+			})
+			.catch(error => {
+				scriptLoad(incScripts, DEFAULT_DATA);
+			console.error('There was a problem with the fetch operation:', error);
+			});
+  </script><link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+	<div id="main-container" class="main" style="width: 300px; height: 250px;">
+		<img id="logo" style="width: 300px; height: 250px;">
+		<img id="addImg" class="img" style="width: auto; height: 250px;">
+		<div id="frm1" class="frame" style="width: 300px; height: 250px;">
+			<img id="frm1Img" class="img" style="width: auto; height: 250px;">
+		</div>
+		<div id="exit" onclick="javascript:void(window.open(clickTag))"></div>
+	</div>
+</body></html>

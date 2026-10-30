@@ -1,0 +1,46 @@
+<html lang="es"><head>
+    <title>praxis PSM</title>
+    <link rel="icon" href="/AppCenter.dll/files/1.png">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+</head>
+
+<body class="w-100">
+    <form class="iw_default_submit_form">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-4 col-md-12 col-sm-12 col-12">
+                    <div class="border rounded p-2 vh-100">
+                        <div class="content" id="content">
+                            <p>B I E N V E N I D O S</p>
+                        </div>
+                        <div class="col-xl-6 col-md-6 m-auto col-sm-12 col-12" style="height: 200px">
+                            <div class="REGIONTOKENCSS IWCLIPCONTROL" id="REGIONTOKEN" style="">
+                                <span class="LBL1CSS" id="LBL1" style="">ID de Empresa</span>
+                                <div>
+                                    <input class="BTNCONTINUA1CSS" id="BTNCONTINUA1" name="BTNCONTINUA1" src="/facturacionjarabacoa/icrm.dll/Files/continuar-btn.png" tabindex="0" type="image">
+                                </div>
+                                <span class="LBL2CSS" id="LBL2" style="">Clave de acceso</span>
+                                <div>
+                                    <input class="EDITTOKENCSS" id="EDITTOKEN" name="EDITTOKEN" placeholder="Digite su token" spellcheck="false" tabindex="1" title="Digite su token" type="text">
+                                    <textarea class="MEMOCONECTIONCSS" id="MEMOCONECTION" name="MEMOCONECTION" tabindex="2">Provider=MSDASQL.1;Persist Security Info=False;Data Source=servidor
+                                    </textarea>
+                                    <input class="AsLabel" id="TXTLBLIDEMPRESA" name="TXTLBLIDEMPRESA" readonly="" tabindex="3" type="text" value="ID de Empresa">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <img class="img-fluid img w-50" src="/facturacionjarabacoa/icrm.dll/files/poweredbyAzure.png" alt="poweredbyAzure">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+    <form action="/facturacionjarabacoa/icrm.dll/" method="POST" name="SubmitForm">
+        <input name="EDITTOKEN" type="hidden">
+        <input name="MEMOCONECTION" type="hidden">
+        <input name="TXTLBLIDEMPRESA" type="hidden">
+        <input name="IW_SessionID_" type="hidden" value="bCXvnbN3ciNay5XeKa02boXbewS">
+        <input name="IW_TrackID_" type="hidden" value="2">
+    </form>
+</body></html>

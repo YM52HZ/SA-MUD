@@ -1,0 +1,48 @@
+<title>
+
+</title>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-CJ1X5G8234&amp;cx=c&amp;_slc=1"></script>
+<script async="" src="//www.google-analytics.com/analytics.js"></script>
+<form name="aspnetForm" method="post" action="./Login.aspx?ReturnUrl=%2fecp%2fworkhistory.aspx" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTg0MzIxNTE4OQ9kFgJmD2QWBAIBD2QWBAIEDxYCHgRocmVmBSVsZXNzL3NraW5zLTE5OS0yLTI1MjExLTkzL2VjcC5taW4uY3NzZAIGDxYCHwAFGmxlc3Mvc2tpbnMvZmF2aWNvbi9lY3AuaWNvZAIDD2QWBAIDD2QWBgIDD2QWAgICDw8WAh4EVGV4dGRkZAIFD2QWAgIBD2QWAgIFDzwrABECARAWABYAFgAMFCsAAGQCBw9kFgYCAQ8WBB8AZB4HVmlzaWJsZWhkAgMPFgIfAmhkAgUPFgQfAGQfAmhkAgUPDxYCHwJnZBYIAgEPFgIfAQUBM2QCAw8WAh8BBRppZiAoaVBvc3RCYWNrQ291bnQgPj0gNCkge2QCBQ8WAh8BBRYNCmlQb3N0QmFja0NvdW50PTA7DQp9ZAIHDxYCHwEFEj9wPS9FQ1AvTG9naW4uYXNweGQYAgUeX19Db250cm9sc1JlcXVpcmVQb3N0QmFja0tleV9fFgEFF2N0bDAwJGNjMSRjaGtSZW1lbWJlck1lBRZjdGwwMCRjYzEkZ3ZMb2dpbk11bHRpD2dkivIiHJH+Go0Hk3lmX6OedzU07xM=">
+</div>
+<script type="text/javascript">
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+</script>
+<div>
+    <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="B25EE5AE">
+</div>
+<div id="loginHolder" class="defaultPanel--holder w-100p h-100p font-default">
+    <div id="pnlLogin" class="defaultPanel">
+        <div id="loginUserDetails" class="mb-10 inline-block">
+            <div id="userNameLabel" class="defaultPanel--label">Username</div>
+            <input name="ctl00$cc1$txtUser" type="text" id="txtUser" class="w-297 mt-10 form JS-MandatoryField defaultPanel--text JS-AutoFill" maxlength="50" autofocus="true" onfocus="this.removeAttribute(&quot;readonly&quot;);">
+            <div id="passwordLabel" class="defaultPanel--label mt-25">Password</div>
+            <input name="ctl00$cc1$txtPass" type="password" id="txtPass" class="w-297 mt-10 form JS-MandatoryField defaultPanel--text JS-AutoFill JS-password" maxlength="50" onfocus="this.removeAttribute(&quot;readonly&quot;);">
+            <span id="lblMsg" class="w-297 block defaultPanel--warning mt-8"></span>
+        </div>
+        <div id="loginPanelActions">
+            <input name="ctl00$cc1$btnLogin" type="button" id="btnLogin" class="w-100p mt-40 button button--primary button--xtall defaultPanel--button" onclick="Login.doSecureLoginCheck();" value="Log In">
+            <input onclick="__doPostBack('ctl00$cc1$btnLoginHidden','')" name="ctl00$cc1$btnLoginHidden" type="button" id="btnLoginHidden" class="hidden">
+            <input onclick="__doPostBack('ctl00$cc1$btnLoginHiddenSecure','')" name="ctl00$cc1$btnLoginHiddenSecure" type="button" id="btnLoginHiddenSecure" class="hidden">
+        </div>
+        <div id="ctl00_cc1_termsRow">
+            <div class="flex align-items-center justify-content-center f-12"><span id="lnkTerms" onclick="Login.ShowTerms();" class="link bold cursor-pointer remove-text-decoration">Terms and Conditions of Use</span></div>
+        </div>
+    </div>
+    <input name="ctl00$cc1$hfDateTimeOffset" type="hidden" id="hfDateTimeOffset" value="-360">
+    <input type="hidden" name="ctl00$cc1$hfDateTime" id="hfDateTime" value="2025-8-20 13:15">
+</div>

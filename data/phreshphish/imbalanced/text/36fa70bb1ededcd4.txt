@@ -1,0 +1,97 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Mad Scientist-Simple Machines - Mad Scientist-Simple Machines-Lever and Fulcrum.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="1">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="splitToolbarButton toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="2" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="3" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="4" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="5" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="6" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=3" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:3}" title="Page 3"><div class="thumbnail" data-page-number="3" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=4" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:4}" title="Page 4"><div class="thumbnail" data-page-number="4" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="findbar hidden doorHanger" id="findbar">
+          <div id="findbarInputContainer">
+            <span class="loadingInput end">
+              <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="91" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+            </span>
+            <div class="splitToolbarButton">
+              <button id="findPrevious" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="92" data-l10n-id="pdfjs-find-previous-button">
+                <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+              </button>
+              <div class="splitToolbarButtonSeparator"></div>
+              <button id="findNext" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="93" data-l10n-id="pdfjs-find-next-button">
+                <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="findbarOptionsOneContainer">
+            <input type="checkbox" id="findHighlightAll" class="toolbarField" tabindex="94">
+            <label for="findHighlightAll" class="toolbarLabel" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+            <input type="checkbox" id="findMatchCase" class="toolbarField" tabindex="95">
+            <label for="findMatchCase" class="toolbarLabel" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+          </div>
+          <div id="findbarOptionsTwoContainer">
+            <input type="checkbox" id="findMatchDiacritics" class="toolbarField" tabindex="96">
+            <label for="findMatchDiacritics" class="toolbarLabel" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+            <input type="checkbox" id="findEntireWord" class="toolbarField" tabindex="97">
+            <label for="findEntireWord" class="toolbarLabel" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+          </div>
+
+          <div id="findbarMessageContainer" aria-live="polite">
+            <span id="findResultsCount" class="toolbarLabel"></span>
+            <span id="findMsg" class="toolbarLabel"></span>
+          </div>
+        </div>  <!-- findbar -->
+
+        <div class="editorParamsToolbar hidden doorHangerRight" id="editorHighlightParamsToolbar">
+          <div id="highlightParamsToolbarContainer" class="editorParamsToolbarContainer">
+            <div id="editorHighlightColorPicker" class="colorPicker">
+              <span id="highlightColorPickerLabel" class="editorParamsLabel" data-l10n-id="pdfjs-editor-highlight-colorpicker-label">Highlight color</span>
+            <div class="dropdown" role="listbox" aria-multiselectable="false" aria-orientation="horizontal" data-l10n-id="pdfjs-editor-colorpicker-dropdown" aria-labelledby="highlightColorPickerLabel" aria-label="Color choices"><button tabindex="0" role="option" data-color="#FFFF98" title="Yellow" data-l10n-id="pdfjs-editor-colorpicker-yellow" aria-selected="true"><span class="swatch" style="background-color: rgb(255, 255, 152);"></span></button><button tabindex="0" role="option" data-color="#53FFBC" title="Green" data-l10n-id="pdfjs-editor-colorpicker-green" aria-selected="false"><span class="swatch" style="background-color: rgb(83, 255, 188);"></span></button><button tabindex="0" role="option" data-color="#80EBFF" title="Blue" data-l10n-id="pdfjs-editor-colorpicker-blue" aria-selected="false"><span class="swatch" style="background-color: rgb(128, 235, 255);"></span>
+alc(var(--scale-factor)*121.86px); font-size: calc(var(--scale-factor)*16.00px); font-family: sans-serif; transform: rotate(8.88178e-16deg) scaleX(0.756786);" role="presentation" dir="ltr">S U P P L I E S N E E D E D</span></span><span class="markedContent" id="p5R_mc27"><br role="presentation"><span style="left: calc(var(--scale-factor)*27.93px); top: calc(var(--scale-factor)*160.86px); font-size: calc(var(--scale-factor)*16.00px); font-family: sans-serif; transform: rotate(8.88178e-16deg) scaleX(0.9025);" role="presentation" dir="ltr">T o i l e t p a p e r r o l l</span></span><span class="markedContent" id="p5R_mc28"><br role="presentation"><span style="left: calc(var(--scale-factor)*27.93px); top: calc(var(--scale-factor)*180.36px); font-size: calc(var(--scale-factor)*16.00px); font-family: sans-serif; transform: rotate(8.88178e-16deg) scaleX(0.815346);" role="presentation" dir="ltr">P e n c i l</span></span><span class="markedContent" id="p5R_mc29"><br role="presentation"><span style="left: calc(var(--scale-factor)*27.93px); top: calc(var(--scale-factor)*199.86px); font-size: calc(var(--scale-factor)*16.00px); font-family: sans-serif; transform: rotate(8.88178e-16deg) scaleX(0.91695);" role="presentation" dir="ltr">T w o S m a l l D i s p o s a b l e C u p s</span></span><span class="markedContent" id="p5R_mc30"><br role="presentation"><span style="left: calc(var(--scale-factor)*27.93px); top: calc(var(--scale-factor)*219.36px); font-size: calc(var(--scale-factor)*16.00px); font-family: sans-serif; transform: rotate(8.88178e-16deg) scaleX(0.987447);" role="presentation" dir="ltr">I t e m s t o w e i g h s u c h a s p o m - p o m s</span></span><span class="markedContent" id="p5R_mc31"><br role="presentation"><span style="left: calc(var(--scale-factor)*44.68px); top: calc(var(--scale-factor)*4.67px); font-size: calc(var(--scale-factor)*74.16px); font-family: sans-serif; transform: scaleX(0.957603);" role="presentation" dir="ltr">Lever &amp; Fulcrum</span></span><div class="endOfContent"></div></div><div class="annotationLayer" hidden=""></div><div class="annotationEditorLayer disabled" hidden="" dir="ltr" tabindex="0" style="width: round(var(--scale-factor) * 612px, 1px); height: round(var(--scale-factor) * 791.9999937px, 1px);" data-main-rotation="0"></div></div><div class="page" data-page-number="2" role="region" data-l10n-id="pdfjs-page-landmark" data-l10n-args="{&quot;page&quot;:2}" style="width: round(var(--scale-factor) * 612px, 1px); height: round(var(--scale-factor) * 791.9999937px, 1px);" aria-label="Page 2" data-loaded="true"><div class="canvasWrapper"><canvas role="presentation" width="1019" height="1319" style="width: 1019px; height: 1319px;"><span class="structTree"><span lang="en"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc0"></span></span><span><span role="none"><span aria-owns="p6R_mc1"></span><span aria-owns="p6R_mc2"></span></span><span role="none" aria-owns="p6R_mc3"></span><span role="none"><span aria-owns="p6R_mc4"></span><span aria-owns="p6R_mc5"></span></span><span role="none" aria-owns="p6R_mc6"></span><span role="none" aria-owns="p6R_mc7"></span><span role="none" aria-owns="p6R_mc8"></span><span role="none"><span aria-owns="p6R_mc9"></span><span aria-owns="p6R_mc10"></span></span><span role="none" aria-owns="p6R_mc11"></span><span role="none" aria-owns="p6R_mc12"></span><span role="none" aria-owns="p6R_mc13"></span></span><span><span role="none"><span aria-owns="p6R_mc14"></span><span aria-owns="p6R_mc15"></span></span><span role="none" aria-owns="p6R_mc16"></span><span role="none"><span aria-owns="p6R_mc17"></span><span aria-owns="p6R_mc18"></span></span><span role="none" aria-owns="p6R_mc19"></span><span role="none"><span aria-owns="p6R_mc20"></span><span aria-owns="p6R_mc21"></span></span><span role="none" aria-owns="p6R_mc22"></span></span></span></span></span></span><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc23"></span></span></span></span></span></span><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc24"></span></span></span></span></span></span><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc25"></span></span></span></span></span></span><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc26"></span></span></span></span></span></span><span role="group"><span role="group"><span role="group"><span role="group"><span><span role="none" aria-owns="p6R_mc27"></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></canvas></div><div tabindex="0" class="textLayer" style="width: round(var(--scale-factor) * 612px, 1px); height: round(var(--scale-factor) * 791.9999937px, 1px);" data-main-rotation="0"><span class="markedContent" id="p6R_mc0"><span style="left: calc(var(--scale-factor)*50.96px); top: calc(var(--scale-factor)*132.82px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(1.0924);" role="presentation" dir="ltr">What is a lever?</span></span><span class="markedContent" id="p6R_mc1"><br role="presentation"><span style="left: calc(var(--scale-factor)*50.96px); top: calc(var(--scale-factor)*154.03px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(1.01521);" role="presentation" dir="ltr">Any kind of bar, rod, or beam that balances or turns on a point. The</span></span><span class="markedContent" id="p6R_mc2"><br role="presentation"><span style="left: calc(var(--scale-factor)*50.96px); top: calc(var(--scale-factor)*175.23px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(1.01677);" role="presentation" dir="ltr">point on which the lever balances or turns is called the</span></span><span class="markedContent" id="p6R_mc3"><span style="left: calc(var(--scale-factor)*431.91px); top: calc(var(--scale-factor)*175.23px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*435.96px); top: calc(var(--scale-factor)*175.23px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(1.20677);" role="presentation" dir="ltr">fulcrum</span></span><span class="markedContent" id="p6R_mc4"><span style="left: calc(var(--scale-factor)*497.67px); top: calc(var(--scale-factor)*175.23px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(0.961884);" role="presentation" dir="ltr">. Levers</span></span><span class="markedContent" id="p6R_mc5"><br role="presentation"><span style="left: calc(var(--scale-factor)*50.96px); top: calc(var(--scale-factor)*196.44px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(1.00985);" role="presentation" dir="ltr">are used for lifting or moving heavy objects.</span></span><span class="markedContent" id="p6R_mc6"></span><span class="markedContent" id="p6R_mc7"><span style="left: calc(var(--scale-factor)*354.83px); top: calc(var(--scale-factor)*196.44px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*362.93px); top: calc(var(--scale-factor)*196.44px); font-size: calc(var(--scale-factor)*15.60px); font-family: sans-serif; transform: scaleX(0.964307);" role="presentation" dir="ltr">The</span></span><span class="markedContent" id="p6R_mc8"><span style="left: calc(var(--scale-factor)*388.86px); top: calc(var(--scale-factor)*196.44

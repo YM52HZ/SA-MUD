@@ -1,0 +1,31 @@
+<title>Blackboard</title>
+<script type="text/javascript" async="" src="https://ssl.google-analytics.com/ga.js"></script>
+<script type="text/javascript" src="https://learn.content.blackboardcdn.com/3900.118.0-rel.36+1fb0f5a/javascript/i18n.js?v=3900.118.0-rel.36+1fb0f5a"></script>
+<script language="javascript" type="text/javascript">
+var JS_RESOURCES = new Object();
+function _init_bundle_JS_RESOURCES() {
+    JS_RESOURCES['validation.email'] = 'A complete email address (for example, info@blackboard.com) must be entered.';
+    JS_RESOURCES['validation.required'] = 'A value must be provided: {0}.';
+    JS_RESOURCES['validation.institutionemail'] = 'Enter a complete and unique email address (for example, info@blackboard.com) if an institution email is used.';
+}
+</script>
+<script type="text/javascript" src="https://learn.content.blackboardcdn.com/3900.118.0-rel.36+1fb0f5a/javascript/cookie.js"></script>
+<script type="text/javascript" src="https://learn.content.blackboardcdn.com/3900.118.0-rel.36+1fb0f5a/javascript/cdn.js"></script>
+<script type="text/javascript" src="/webapps/login/" onsubmit="return validate_form( this, false, true );" method="POST" name="login">
+<input type="hidden" name="target" value="/webapps/login/?action=login">
+<input type="text" name="user_id" id="user_id" size="25" maxlength="50" autocomplete="off">
+<input size="25" name="password" id="password" type="password" autocomplete="off">
+<input id="entry-login" type="submit" value="Sign In" name="login" class="button expand inverse outline">
+<title>Blackboard</title>
+<input type="hidden" id="mfaSuccessfulNavUrl" value="${mfaSuccessfulNavUrl}">
+<input type="hidden" name="showMFARegistration" id="showMFARegistration" value="$showMFARegistration">
+<input type="hidden" name="showMFAVerification" id="showMFAVerification" value="$showMFAVerification">
+<input type="hidden" name="showMFASuccessFul" id="showMFASuccessFul" value="$showMFASuccessFul">
+<input type="hidden" name="action" value="login">
+<input type="hidden" name="new_loc" value="">
+<input type="hidden" name="blackboard.platform.security.NonceUtil.nonce.ajax" value="5b761b0c-15b4-44a5-ae74-55d83fb7bc8a">
+<button id="totp-submit-button" class="modal-button button-submit" type="submit" onclick="showLoadingSpinner();" disabled="">Submit</button>
+<button id="totp-back-button2" class="modal-button button-back">Back</button>
+<button id="mfa-registration-succes-button" class="modal-button button-done">Done</button>
+<a href="https://help.blackboard.com/1000en_US" target="_blank">Blackboard's Privacy Statement</a>
+<a href="https://help.blackboard.com/1001en_US" target="_blank">Blackboard's Terms of Use</a>

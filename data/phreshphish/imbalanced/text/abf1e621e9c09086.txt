@@ -1,0 +1,16 @@
+<title>Login</title>
+<img id="c_gt-logo-image" src="https://grad.gatech.edu/themes/contrib/gt_theme/images/gt-logo-oneline-white.svg" alt="Georgia Tech | " class="cr">
+<h1>Login</h1>
+<p class="success">To log in, please enter your email address and password.</p>
+<input id="email" maxlength="64" name="email" size="48" style="width: 200px;" value="" type="email" data-validate="{ required: true, format: 'email', help: 'Email address is required.' }" autocomplete="off" autocorrect="on" spellcheck="false" class="maxlength_enabled" required="required">
+<input id="password" maxlength="64" name="password" size="48" style="width: 200px;" type="password" value="" data-validate="{ required: true, help: 'Password is required.' }" autocomplete="off" autocorrect="on" spellcheck="false" required="required">
+<a style="margin-left: 15px;" href="/account/reset?r=https%3a%2f%2fgradapp.gatech.edu%2fapply%2f&amp;s=&amp;ds=">Forgot Your Password?</a>
+<button class="default" onclick="if (FW.Validate(this)) FW.Postback(this); return false;" type="submit">Login</button>
+<h3 class="cr">Georgia Institute of Technology</h3>
+<p class="cr">North Avenue<br class="cr">
+Atlanta, GA 30332 <span itemprop="telephone" class="cr"><a class="c_gt-phone cr" href="tel: +14048942000" aria-label="telephone">+1 404.894.2000</a></span><a class="c_gt-campus-map cr" href="https://map.gatech.edu/" aria-label="Campus Map">Campus Map</a></p>
+<a href="https://grad.gatech.edu/" title="General">General</a>
+<a href="https://directory.gatech.edu/" title="Directory" class="cr">Directory</a>
+<a href="https://careers.gatech.edu/" title="Employment" class="cr">Employment</a>
+<a href="https://gatech.edu/emergency/" title="Emergency Information" class="cr">Emergency Information</a>
+<a href="https://gatech.edu/legal/" title="Legal &amp; Privacy Information" class="cr">Legal &amp; Privacy Information</a>

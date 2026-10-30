@@ -1,0 +1,198 @@
+<html lang="en" class="js-enabled"><head>
+<meta charset="utf-8">
+<title>Wikipedia</title>
+<meta name="description" content="Wikipedia is a free online encyclopedia, created and edited by volunteers around the world and hosted by the Wikimedia Foundation.">
+<script>
+document.documentElement.className = document.documentElement.className.replace( /(^|\s)no-js(\s|$)/, "$1js-enabled$2" );
+</script>
+<meta name="viewport" content="initial-scale=1,user-scalable=yes">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="shortcut icon" href="/static/favicon/wikipedia.ico">
+<link rel="license" href="//creativecommons.org/licenses/by-sa/4.0/">
+<style>
+.sprite{background-image:linear-gradient(transparent,transparent),url(portal/wikipedia.org/assets/img/sprite-de847d1a.svg);background-repeat:no-repeat;display:inline-block;vertical-align:middle}.svg-Commons-logo_sister{background-position:0 0;width:47px;height:47px}.svg-MediaWiki-logo_sister{background-position:0 -47px;width:42px;height:42px}.svg-Meta-Wiki-logo_sister{background-position:0 -89px;width:37px;height:37px}.svg-Wikibooks-logo_sister{background-position:0 -126px;width:37px;height:37px}.svg-Wikidata-logo_sister{background-position:0 -163px;width:49px;height:49px}.svg-Wikifunctions-logo_sister{background-position:0 -212px;width:50px;height:50px}.svg-Wikimedia-logo_black{background-position:0 -262px;width:42px;height:42px}.svg-Wikipedia_wordmark{background-position:0 -304px;width:176px;height:32px}.svg-Wikiquote-logo_sister{background-position:0 -336px;width:42px;height:42px}.svg-Wikisource-logo_sister{background-position:0 -378px;width:39px;height:39px}.svg-Wikispecies-logo_sister{background-position:0 -417px;width:42px;height:42px}.svg-Wikiversity-logo_sister{background-position:0 -459px;width:43px;height:37px}.svg-Wikivoyage-logo_sister{background-position:0 -496px;width:36px;height:36px}.svg-Wiktionary-logo_sister{background-position:0 -532px;width:37px;height:37px}.svg-arrow-down{background-position:0 -569px;width:12px;height:8px}.svg-arrow-down-blue{background-position:0 -577px;width:14px;height:14px}.svg-badge_google_play_store{background-position:0 -591px;width:124px;height:38px}.svg-badge_ios_app_store{background-position:0 -629px;width:110px;height:38px}.svg-language-icon{background-position:0 -667px;width:22px;height:22px}.svg-noimage{background-position:0 -689px;width:58px;height:58px}.svg-search-icon{background-position:0 -747px;width:22px;height:22px}.svg-wikipedia_app_tile{background-position:0 -769px;width:42px;height:42px}
+</style>
+<style>
+:root{--color-base:#202122;--color-base-fixed:#202122;--color-base--hover:#404244;--color-emphasized:#101418;--color-subtle:#54595d;--color-placeholder:#72777d;--color-disabled:#a2a9b1;--color-disabled-emphasized:#a2a9b1;--color-inverted:#fff;--color-inverted-fixed:#fff;--color-progressive:#36c;--color-progressive--hover:#3056a9;--color-progressive--active:#233566;--color-progressive--focus:#36c;--color-destructive:#bf3c2c;--color-destructive--hover:#9f3526;--color-destructive--active:#612419;--color-destructive--focus:#36c;--color-visited:#6a60b0;--color-visited--hover:#534fa3;--color-visited--active:#353262;--color-destructive--visited:#9f5555;--color-destructive--visited--hover:#854848;--color-destructive--visited--active:#512e2e;--color-error:#bf3c2c;--color-error--hover:#9f3526;--color-error--active:#612419;--color-warning:#886425;--color-success:#177860;--color-notice:#404244;--color-icon-error:#f54739;--color-icon-warning:#ab7f2a;--color-icon-success:#099979;--color-icon-notice:#72777d;--color-content-added:#006400;--color-content-removed:#8b0000;--opacity-base:1;--opacity-medium:0.65;--opacity-low:0.3;--opacity-transparent:0;--filter-invert-icon:0;--filter-invert-primary-button-icon:1;--background-position-base:center;--background-size-search-figure:cover;--z-index-bottom:-100;--z-index-base:0;--z-index-above-content:1;--z-index-toolbar:2;--z-index-dropdown:50;--z-index-sticky:100;--z-index-fixed:200;--z-index-off-canvas-backdrop:300;--z-index-off-canvas:350;--z-index-overlay-backdrop:400;--z-index-overlay:450;--z-index-popover:700;--z-index-tooltip:800;--z-index-toast-notification:900;--z-index-top:9999;--z-index-stacking-0:0;--z-index-stacking-1:1;--z-index-stacking-2:2;--z-index-stacking-3:3;--box-sizing-base:border-box;--size-0:0;--size-6:0.0625rem;--size-12:0.125rem;--size-25:0.25rem;--size-50:0.5rem;--size-75:0.75rem;--size-100:1rem;--size-125:1.25rem;--size-150:1.5rem;--size-200:2rem;--size-250:2.5rem;--size-275:2.75rem;--size-300:3rem;--size-400:4rem;--size-800:8rem;--size-1600:16rem;--size-2400:24rem;--size-2800:28rem;--size-3200:32rem;--size-4000:40rem;--size-5600:56rem;--size-viewport-width-full:100vw;--size-viewport-height-full:100vh;--size-absolute-1:1px;--size-absolute-9999:9999px;--size-content-min:min-content;--size-content-fit:fit-content;--size-content-max:max-content;--size-third:33.33%;--size-half:50%;--size-full:100%;--size-double:200%;--size-search-figure:2.5rem;--max-width-base:none;--max-width-breakpoint-mobile:calc(640px - var(--size-absolute-1));--max-width-breakpoint-tablet:calc(1120px - var(--size-absolute-1));--max-width-breakpoint-desktop:calc(1680px - var(--size-absolute-1));--max-width-button:28rem;--border-style-base:solid;--border-style-dashed:dashed;--box-shadow-inset-small:inset 0 0 0 1px;--box-shadow-inset-medium:inset 0 0 0 2px;--box-shadow-inset-medium-vertical:inset 0 -2px 0 0;--box-shadow-outset-small:0 0 0 1px;--box-shadow-outset-small-top:0 -1px 0 0;--box-shadow-outset-small-bottom:0 1px 0 0;--box-shadow-outset-small-start:-1px 0 0 0;--box-shadow-outset-medium-below:0 4px 4px 0;--box-shadow-outset-medium-around:0 0 8px 0;--box-shadow-outset-large-below:0 4px 8px 0;--box-shadow-outset-large-around:0 0 16px 0;--box-shadow-color-base:#a2a9b1;--box-shadow-color-progressive--active:#233566;--box-shadow-color-progressive--focus:#36c;--box-shadow-color-progressive-selected:#36c;--box-shadow-color-progressive-selected--hover:#3056a9;--box-shadow-color-progressive-selected--active:#233566;--box-shadow-color-destructive--focus:#36c;--box-shadow-color-inverted:#fff;--box-shadow-color-alpha-base:rgba(0,0,0,0.06);--box-shadow-color-transparent:transparent;--font-family-base:sans-serif;--font-family-system-sans:-apple-system,"BlinkMacSystemFont","Segoe UI","Roboto","Inter","Helvetica","Arial",sans-serif;--font-family-sans--fallback:sans-serif;--font-family-serif:"Linux Libertine","Georgia","Times","Source Serif Pro",serif;--font-family-serif--fallback:serif;--font-family-monospace:"Menlo","Consolas","Liberation Mono","Fira Code","Courier New",monospace;--font-family-monospace--fallback:monospace,monospace;--font-family-heading-main:"Linux Libertine","Georgia","Times","Source Serif Pro",serif;--font-size-x-small:0.75rem;--font-size-small:0.875rem;--font-size-medium:1rem;--font-size-large:1.125rem;--font-size-x-large:1.25rem;--font-size-xx-large:1.5rem;--font-size-xxx-large:1.75rem;--font-weight-hairline:100;--font-weight-light:300;--font-weight-normal:400;--font-weight-semi-bold:600;--font-weight-bold:700;--line-height-x-small:1.25rem;--line-height-small:1.375rem;--line-height-medium:1.625rem;--line-height-large:1.75rem;--line-height-x-large:1.875rem;--line-height-xx-large:2.125rem;--line-height-xxx-large:2.375rem;--line-height-content:1.625;--text-decoration-none:none;--text-decoration-line-through:line-through;--text-decoration-underline:underline;--text-overflow-clip:clip;--text-overflow-ellipsis:ellipsis;--tab-size-base:4;--transform-checkbox-tick--checked:rotate(45deg);--transform-progress-indicator-spinner-start:rotate(-45deg);--transform-progress-indicator-spinner-end:rotate(315deg);--transition-duration-base:100ms;--transition-duration-medium:250ms;--transition-property-base:background-color,color,border-color,box-shadow;--transition-property-fade:opacity;--transition-property-icon:color;--transition-property-icon-css-only:background-color;--transition-property-toggle-switch-grip:
+eight:1;transition:outline-width .1s ease-in .5s}.lang-list-button:hover{background-color:var(--background-color-base);border-color:var(--border-color-base)}.lang-list-button:focus{border-color:var(--border-color-progressive--focus);box-shadow:var(--box-shadow-inset-small) var(--box-shadow-color-progressive--focus)}.lang-list-active .lang-list-button{background-color:var(--background-color-base);outline:1px solid var(--border-color-inverted);border-color:var(--border-color-interactive);transition-delay:0s}.lang-list-button-text{padding:0 .64rem;vertical-align:middle}.lang-list-button i{display:inline-block;vertical-align:middle}.no-js .lang-list-border,.no-js .lang-list-button{display:none}.lang-list-border{background-color:var(--border-color-subtle);display:block;position:relative;max-width:460px;width:80%;margin:-1.6rem auto 1.6rem;height:1px;transition:max-width .2s ease-out .4s}.lang-list-active .lang-list-border{max-width:85%;transition-delay:0s}.no-js .lang-list-content{padding:0}.lang-list-content{position:relative;box-sizing:border-box;width:100%;padding:1.6rem 1.6rem 0}.svg-arrow-down-blue{transition:transform .2s ease-out}.lang-list-active .svg-arrow-down-blue{transform:rotate(180deg)}.langlist{width:auto;margin:1.6rem 0;text-align:left}.langlist-others{font-weight:700;text-align:center}.hlist ul{margin:0;padding:0}.hlist li,.hlist ul ul{display:inline}.hlist li:before{content:" · ";font-weight:700}.hlist li:first-child:before{content:none}.hlist li>ul:before{content:"\00a0("}.hlist li>ul:after{content:") "}.langlist>ul{-webkit-column-width:11.2rem;-moz-column-width:11.2rem;column-width:11.2rem}.langlist>ul>li{display:block;line-height:1.7;-webkit-column-break-inside:avoid;page-break-inside:avoid;break-inside:avoid}.no-js .langlist>ul{text-align:center;list-style-type:circle}.no-js .langlist>ul>li{display:inline-block;padding:0 .8rem}.langlist>ul>li:before{content:none}.langlist>ul>li a{white-space:normal}@media (max-width:480px){.langlist{font-size:inherit}.langlist a{word-wrap:break-word;white-space:normal}.lang-list-container{width:auto;margin-left:.8rem;margin-right:.8rem}.bookshelf{overflow:visible}}.bookshelf{display:block;border-top:var(--border-subtle);box-shadow:0 -1px 0 var(--box-shadow-color-inverted);text-align:center;white-space:nowrap}.bookshelf .text{background-color:var(--background-color-interactive-subtle);position:relative;top:-1.12rem;font-weight:400;padding:0 .8rem}.bookshelf-container{display:block;overflow:visible;width:100%;height:1px;margin:2.4rem 0 1.6rem;font-size:1.3rem;font-weight:700;line-height:1.5}@media (max-width:480px){.bookshelf{width:auto;left:auto}.bookshelf-container{text-align:left;width:auto}}.app-badges .footer-sidebar-content{background-color:var(--background-color-interactive-subtle)}.app-badges .footer-sidebar-text{padding-top:.8rem;padding-bottom:.8rem}.app-badges .sprite.footer-sidebar-icon{top:.8rem}.app-badges ul{margin:0;padding:0;list-style-type:none}.app-badge{display:inline-block}.app-badge a{color:transparent}@media screen and (max-width:768px){.app-badges .footer-sidebar-content{text-align:center}.app-badges .sprite.footer-sidebar-icon{display:inline-block;position:relative;margin:0;top:-3px;left:0;vertical-align:middle;transform:scale(.7)}}.footer{overflow:hidden;max-width:100%;margin:0 auto;padding:4.16rem 1.28rem 0;font-size:1.3rem}.footer:after,.footer:before{content:" ";display:table}.footer:after{clear:both}.footer-sidebar{width:35%;float:left;clear:left;margin-bottom:3.2rem;vertical-align:top}.footer-sidebar-content{position:relative;max-width:350px;margin:0 auto}.sprite.footer-sidebar-icon{position:absolute;top:0;left:.8rem}@media (prefers-color-scheme:dark){.footer-sidebar-icon.sprite.svg-Wikimedia-logo_black{filter:url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="filter"><feComponentTransfer color-interpolation-filters="sRGB"><feFuncR type="table" tableValues="1 0" /><feFuncG type="table" tableValues="1 0" /><feFuncB type="table" tableValues="1 0" /></feComponentTransfer></filter></svg>#filter');-webkit-filter:invert(100%);filter:invert(100%)}}.footer-sidebar-text{position:relative;margin:0;padding-left:6rem;padding-right:2rem;color:var(--color-subtle)}.site-license{color:var(--color-subtle);text-align:center}.site-license small:after{content:"\2022";display:inline-block;font-size:1.3rem;line-height:inherit;margin-left:.8rem;margin-right:.5rem}.site-license small:last-child:after{display:none}.footer hr{margin-top:1.28rem}@media screen and (max-width:768px){.footer{display:flex;flex-direction:column;padding-top:1.28rem}.footer .footer-sidebar{order:1}.footer .other-projects{order:2}.footer .app-badges{order:3}.footer hr{order:4}.footer .site-license{order:5}.footer-sidebar{width:100%}.sprite.footer-sidebar-icon{display:block;position:relative;left:0;margin:0 auto 1.28rem}.footer-sidebar-content{max-width:none}.footer-sidebar-text{margin:0;padding:0;text-align:center}}@media screen and (max-width:480px){.footer{padding:.96rem .64rem 1.28rem}}@media (max-width:480px){.search-container{margin-top:0;height:7.8rem;position:absolute;top:9.6rem;left:0;right:0;max-width:100%;width:auto;padding:0;text-align:left}.search-container label{display:none}.search-form #searchInput{max-width:40%;vertical-align:middle}.search-form .formBtn{max-width:25%;vertical-align:middle}form fieldset{margin:0;border-left:0;border-right:0}hr{margin-top:.65rem}}@media (-webkit-min-device-pixel-ratio:2),(min--moz-device-pixel-ratio:2),(min-resolution:2dppx),(min-resolution:192dpi){hr{border-bottom-width:.5px}}@supports (-webkit-marquee-style:slide){hr{border-bottom-width:1px}}.js-enabled .central-featured,.js-enabled .jsl10n{opacity:0}.jsl10n-visible .central-featured,.jsl10n-visible .jsl10n{opacity:1}@media print{body{background-color:transparent}a{color:#000!important;background:none!important;padding:0!important}a:link,a:visited{color:var(--color-print--visited);background:transparent}img{border:0}}
+</style>
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="me" href="https://wikis.world/@wikipedia">
+<meta property="og:url" content="">
+<meta property="og:title" content="Wikipedia, the free encyclopedia">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Wikipedia is a free online encyclopedia, created and edited by volunteers around the world and hosted by the Wikimedia Foundation.">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/2244px-Wikipedia-logo-v2.svg.png">
+<link rel="preconnect" href="//en.wikipedia.org"></head>
+<body id="www-wikipedia-org" class=" jsl10n-visible">
+<main>
+<div class="central-textlogo">
+<img class="central-featured-logo" src="portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png" srcset="portal/wikipedia.org/assets/img/Wikipedia-logo-v2@1.5x.png 1.5x, portal/wikipedia.org/assets/img/Wikipedia-logo-v2@2x.png 2x" width="200" height="183" alt="">
+<h1 class="central-textlogo-wrapper">
+<span class="central-textlogo__image sprite svg-Wikipedia_wordmark">
+Wikipedia
+</span>
+<strong class="jsl10n localized-slogan" data-jsl10n="portal.slogan">The Free Encyclopedia</strong>
+</h1>
+</div>
+<nav data-jsl10n="top-ten-nav-label" aria-label="Top languages" class="central-featured" data-el-section="primary links">
+<!-- #1. en.wikipedia.org - 1,721,940,000 views/day -->
+<div class="central-featured-lang lang1" lang="en" dir="ltr">
+<a id="js-link-box-en" href="//en.wikipedia.org/" title="English — Wikipedia — The Free Encyclopedia" class="link-box" data-slogan="The Free Encyclopedia">
+<strong>English</strong>
+<small>7,009,000+ <span>articles</span></small>
+</a>
+</div>
+<!-- #2. ja.wikipedia.org - 215,700,000 views/day -->
+<div class="central-featured-lang lang2" lang="ja" dir="ltr">
+<a id="js-link-box-ja" href="//ja.wikipedia.org/" title="Nihongo — ウィキペディア — フリー百科事典" class="link-box" data-slogan="フリー百科事典">
+<strong>日本語</strong>
+<small>1,462,000+ <span>記
+nov">Novial</a></li>
+<li><a href="//om.wikipedia.org/" lang="om">Afaan Oromoo</a></li>
+<li><a href="//blk.wikipedia.org/" lang="blk">ပအိုဝ်ႏဘာႏသာႏ</a></li>
+<li><a href="//pi.wikipedia.org/" lang="pi" title="Pāḷi">पालि</a></li>
+<li><a href="//pag.wikipedia.org/" lang="pag">Pangasinán</a></li>
+<li><a href="//ami.wikipedia.org/" lang="ami">Pangcah</a></li>
+<li><a href="//pap.wikipedia.org/" lang="pap">Papiamentu</a></li>
+<li><a href="//jam.wikipedia.org/" lang="jam">Patois</a></li>
+<li><a href="//pfl.wikipedia.org/" lang="pfl">Pfälzisch</a></li>
+<li><a href="//pcd.wikipedia.org/" lang="pcd">Picard</a></li>
+<li><a href="//krc.wikipedia.org/" lang="krc" title="Qaraçay–Malqar">Къарачай–малкъар</a></li>
+<li><a href="//ksh.wikipedia.org/" lang="ksh">Ripoarisch</a></li>
+<li><a href="//rm.wikipedia.org/" lang="rm">Rumantsch</a></li>
+<li><a href="//szy.wikipedia.org/" lang="szy">Sakizaya</a></li>
+<li><a href="//sm.wikipedia.org/" lang="sm">Gagana Sāmoa</a></li>
+<li><a href="//sc.wikipedia.org/" lang="sc">Sardu</a></li>
+<li><a href="//trv.wikipedia.org/" lang="trv">Seediq</a></li>
+<li><a href="//stq.wikipedia.org/" lang="stq">Seeltersk</a></li>
+<li><a href="//st.wikipedia.org/" lang="st">Sesotho</a></li>
+<li><a href="//nso.wikipedia.org/" lang="nso">Sesotho sa Leboa</a></li>
+<li><a href="//tn.wikipedia.org/" lang="tn">Setswana</a></li>
+<li><a href="//syl.wikipedia.org/" lang="syl" title="Silôṭi">ꠍꠤꠟꠐꠤ</a></li>
+<li><a href="//cu.wikipedia.org/" lang="cu" title="Slověnĭskŭ">Словѣ́ньскъ / ⰔⰎⰑⰂⰡⰐⰠⰔⰍⰟ</a></li>
+<li><a href="//so.wikipedia.org/" lang="so">Soomaaliga</a></li>
+<li><a href="//srn.wikipedia.org/" lang="srn">Sranantongo</a></li>
+<li><a href="//ss.wikipedia.org/" lang="ss">SiSwati</a></li>
+<li><a href="//ty.wikipedia.org/" lang="ty">Reo tahiti</a></li>
+<li><a href="//kab.wikipedia.org/" lang="kab" title="Taqbaylit">Taqbaylit</a></li>
+<li><a href="//roa-tara.wikipedia.org/" lang="roa">Tarandíne</a></li>
+<li><a href="//tay.wikipedia.org/" lang="tay">Tayal</a></li>
+<li><a href="//tet.wikipedia.org/" lang="tet">Tetun</a></li>
+<li><a href="//tpi.wikipedia.org/" lang="tpi">Tok Pisin</a></li>
+<li><a href="//tly.wikipedia.org/" lang="tly">tolışi</a></li>
+<li><a href="//to.wikipedia.org/" lang="to">faka Tonga</a></li>
+<li><a href="//tk.wikipedia.org/" lang="tk">Türkmençe</a></li>
+<li><a href="//tw.wikipedia.org/" lang="tw">Twi</a></li>
+<li><a href="//kcg.wikipedia.org/" lang="kcg">Tyap</a></li>
+<li><a href="//tyv.wikipedia.org/" lang="tyv" title="Tyva dyl">Тыва дыл</a></li>
+<li><a href="//udm.wikipedia.org/" lang="udm" title="Udmurt">Удмурт</a></li>
+<li><a href="//ug.wikipedia.org/" lang="ug"><bdi dir="rtl">ئۇيغۇرچه</bdi></a></li>
+<li><a href="//vep.wikipedia.org/" lang="vep">Vepsän</a></li>
+<li><a href="//fiu-vro.wikipedia.org/" lang="vro">võro</a></li>
+<li><a href="//vls.wikipedia.org/" lang="vls">West-Vlams</a></li>
+<li><a href="//wo.wikipedia.org/" lang="wo">Wolof</a></li>
+<li><a href="//xh.wikipedia.org/" lang="xh">isiXhosa</a></li>
+<li><a href="//zea.wikipedia.org/" lang="zea">Zeêuws</a></li>
+<li><a href="//alt.wikipedia.org/" lang="alt">алтай тил</a></li>
+<li><a href="//awa.wikipedia.org/" lang="awa">अवधी</a></li>
+<li><a href="//dty.wikipedia.org/" lang="dty">डोटेली</a></li>
+<li><a href="//tcy.wikipedia.org/" lang="tcy">ತುಳು</a></li>
+</ul>
+</div>
+<h2 class="bookshelf-container">
+<span class="bookshelf">
+<span class="text">
+<bdi dir="ltr">
+100+
+</bdi>
+<span class="jsl10n" data-jsl10n="portal.entries">
+articles
+</span>
+</span>
+</span>
+</h2>
+<div class="langlist langlist-tiny hlist" data-el-section="secondary links">
+<ul>
+<li><a href="//bdr.wikipedia.org/" lang="bdr">Bajau Sama</a></li>
+<li><a href="//bm.wikipedia.org/" lang="bm">Bamanankan</a></li>
+<li><a href="//ch.wikipedia.org/" lang="ch">Chamoru</a></li>
+<li><a href="//dz.wikipedia.org/" lang="dz" title="Rdzong-Kha">རྫོང་ཁ</a></li>
+<li><a href="//gur.wikipedia.org/" lang="gur">Farefare</a></li>
+<li><a href="//got.wikipedia.org/" lang="got" title="Gutisk">𐌲𐌿𐍄𐌹𐍃𐌺</a></li>
+<li><a href="//igl.wikipedia.org/" lang="igl">Igala</a></li>
+<li><a href="//iu.wikipedia.org/" lang="iu">ᐃᓄᒃᑎᑐᑦ / Inuktitut</a></li>
+<li><a href="//ik.wikipedia.org/" lang="ik">Iñupiak</a></li>
+<li><a href="//nr.wikipedia.org/" lang="nr" title="isiNdebele seSewula">isiNdebele seSewula</a></li>
+<li><a href="//kl.wikipedia.org/" lang="kl">Kalaallisut</a></li>
+<li><a href="//fat.wikipedia.org/" lang="fat">Mfantse</a></li>
+<li><a href="//nup.wikipedia.org/" lang="nup">Nupe</a></li>
+<li><a href="//ann.wikipedia.org/" lang="ann">Obolo</a></li>
+<li><a href="//pwn.wikipedia.org/" lang="pwn">pinayuanan</a></li>
+<li><a href="//pnt.wikipedia.org/" lang="pnt" title="Pontiaká">Ποντιακά</a></li>
+<li><a href="//rmy.wikipedia.org/" lang="rmy">romani čhib</a></li>
+<li><a href="//rn.wikipedia.org/" lang="rn">Ikirundi</a></li>
+<li><a href="//rsk.wikipedia.org/" lang="rsk" title="Ruski">руски</a></li>
+<li><a href="//sg.wikipedia.org/" lang="sg">Sängö</a></li>
+<li><a href="//tdd.wikipedia.org/" lang="tdd" title="Tai taɯ xoŋ">ᥖᥭᥰᥖᥬᥳᥑᥨᥒᥰ</a></li>
+<li><a href="//ti.wikipedia.org/" lang="ti" title="Təgərəña">ትግርኛ</a></li>
+<li><a href="//din.wikipedia.org/" lang="din">Thuɔŋjäŋ</a></li>
+<li><a href="//chr.wikipedia.org/" lang="chr" title="Tsalagi">ᏣᎳᎩ</a></li>
+<li><a href="//chy.wikipedia.org/" lang="chy">Tsėhesenėstsestotse</a></li>
+<li><a href="//ts.wikipedia.org/" lang="ts">Xitsonga</a></li>
+<li><a href="//ve.wikipedia.org/" lang="ve">Tshivenḓa</a></li>
+<li><a href="//guc.wikipedia.org/" lang="guc">Wayuunaiki</a></li>
+<li><a href="//ady.wikipedia.org/" lang="ady">адыгабзэ</a></li>
+</ul>
+</div>
+<div class="langlist langlist-others hlist" data-el-section="other languages">
+<a class="jsl10n" href="https://meta.wikimedia.org/wiki/Special:MyLanguage/List_of_Wikipedias" lang="" data-jsl10n="other-languages-label">Other languages</a>
+</div></div>
+</div>
+</nav>
+<hr>
+</main>
+<footer class="footer" data-el-section="other projects">
+<div class="footer-sidebar">
+<div class="footer-sidebar-content">
+<div class="footer-sidebar-icon sprite svg-Wikimedia-logo_black">
+</div>
+<div class="footer-sidebar-text jsl10n" data-jsl10n="portal.footer-description">
+Wikipedia is hosted by the Wikimedia Foundation, a non-profit organization that also hosts a range of other projects.
+</div>
+<div class="footer-sidebar-text">
+<a href="https://donate.wikimedia.org/?wmf_medium=portal&amp;wmf_campaign=portalFooter&amp;wmf_source=portalFooter" target="_blank">
+<span class="jsl10n" data-jsl10n="footer-donate">You can support our work with a donation.</span>
+</a>
+</div>
+</div>
+</div>
+<div class="footer-sidebar app-badges">
+<div class="footer-sidebar-content">
+<div class="footer-sidebar-text">
+<div class="footer-sidebar-icon sprite svg-wikipedia_app_tile"></div>
+<strong class="jsl10n" data-jsl10n="portal.app-links.title">
+<a class="jsl10n" data-jsl10n="portal.app-links.url" href="https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications">
+Download Wikipedia for Android or iOS
+</a>
+</strong>
+<p class="jsl10n" data-jsl10n="portal.app-links.description">
+Save your favorite articles to read offline, sync your reading lists across devices and customize your reading experience with the official Wikipedia app.
+</p>
+<ul>
+<li class="app-badge app-badge-android">
+<a target="_blank" rel="noreferrer" href="https://play.google.com/store/apps/details?id=org.wikipedia&amp;referrer=utm_source%3Dportal%26utm_medium%3Dbutton%26anid%3Dadmob">
+<span class="jsl10n sprite svg-badge_google_play_store" data-jsl10n="portal.app-links.google-store">Google Play Store</span>
+</a>
+</li>
+<li class="app-badge app-badge-ios">
+<a target="_blank" rel="noreferrer" href="https://itunes.apple.com/app/apple-store/id324715238?pt=208305&amp;ct=portal&amp;mt=8">
+<span class="jsl10n sprite svg-badge_ios_app_store" data-jsl10n="portal.app-links.apple-store">Apple App Store</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<nav data-jsl10n="other-projects-nav-label" aria-label="Other projects" class="other-projects">
+<div class="other-project

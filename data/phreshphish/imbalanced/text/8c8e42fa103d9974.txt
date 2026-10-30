@@ -1,0 +1,219 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>TalkAgent - TalkAgent-1.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView" title="Show Thumbnails">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" title="Show Document Outline (double-click to expand/collapse all items)" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" title="Show Attachments" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" title="Show Layers (double-click to reset all layers to the default state)" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button" title="Find Current Outline Item">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer" title="Toggle Sidebar">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar" title="Find in Document">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false" title="Find" placeholder="Find in document…">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-previous-button" title="Find the previous occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-next-button" title="Find the next occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findEntireWord" tabindex="0">
+                        <label for="findEntireWord" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+                      </div>
+                    </div>
+
+                    <div id="findbarMessageContainer" class="toolbarHorizontalGroup" aria-live="polite">
+                      <span id="findResultsCount" class="toolbarLabel"></span>
+                      <span id="findMsg" class="toolbarLabel"></span>
+                    </div>
+                  </div>  <!-- findbar -->
+                </div>
+                <div class="toolbarHorizonta
+ *444.80px); top: calc(var(--total-scale-factor) *97.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14432);" role="presentation" dir="ltr">[Robin]1-877-514-</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *27.75px); top: calc(var(--total-scale-factor) *112.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18216);" role="presentation" dir="ltr">4071[Hood]</span></span><span class="markedContent" id="p5R_mc25"></span><span class="markedContent" id="p5R_mc26"><span style="left: calc(var(--total-scale-factor) *96.46px); top: calc(var(--total-scale-factor) *112.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *99.29px); top: calc(var(--total-scale-factor) *112.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.21887);" role="presentation" dir="ltr">that you would dial yourself.</span></span><span class="markedContent" id="p5R_mc27"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *27.75px); top: calc(var(--total-scale-factor) *139.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17755);" role="presentation" dir="ltr">Here's how to contact Robinhood by phone to speak with an agent:</span></span><span class="markedContent" id="p5R_mc28"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *167.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18757);" role="presentation" dir="ltr">Open the Robinhood App or Website:</span></span><span class="markedContent" id="p5R_mc29"><span style="left: calc(var(--total-scale-factor) *268.59px); top: calc(var(--total-scale-factor) *167.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15928);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc30"></span><span class="markedContent" id="p5R_mc31"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *69.75px); top: calc(var(--total-scale-factor) *181.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.19299);" role="presentation" dir="ltr">App:</span></span><span class="markedContent" id="p5R_mc32"><span style="left: calc(var(--total-scale-factor) *96.89px); top: calc(var(--total-scale-factor) *181.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *99.83px); top: calc(var(--total-scale-factor) *181.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18288);" role="presentation" dir="ltr">Launch the Robinhood app on your smartphone and log in.</span></span><span class="markedContent" id="p5R_mc33"><span style="left: calc(var(--total-scale-factor) *438.52px); top: calc(var(--total-scale-factor) *179.61px); font-size: calc(var(--total-scale-factor) *7.20px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">1</span></span><span class="markedContent" id="p5R_mc34"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *69.75px); top: calc(var(--total-scale-factor) *194.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17542);" role="presentation" dir="ltr">Website:</span></span><span class="markedContent" id="p5R_mc35"></span><span class="markedContent" id="p5R_mc36"><span style="left: calc(var(--total-scale-factor) *120.26px); top: calc(var(--total-scale-factor) *194.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *123.20px); top: calc(var(--total-scale-factor) *194.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13871);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc37"></span><span class="markedContent" id="p5R_mc38"><span style="left: calc(var(--total-scale-factor) *290.59px); top: calc(var(--total-scale-factor) *194.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *293.53px); top: calc(var(--total-scale-factor) *194.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17817);" role="presentation" dir="ltr">Go to Robinhood.com and log in to your</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *69.75px); top: calc(var(--total-scale-factor) *208.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.21365);" role="presentation" dir="ltr">account.</span></span><span class="markedContent" id="p5R_mc39"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *222.34px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.21183);" role="presentation" dir="ltr">Navigate to the Support Section:</span></span><span class="markedContent" id="p5R_mc40"><span style="left: calc(var(--total-scale-factor) *242.95px); top: calc(var(--total-scale-factor) *222.34px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15928);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc41"></span><span class="markedContent" id="p5R_mc42"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *69.75px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18614);" role="presentation" dir="ltr">In the app:</span></span><span class="markedContent" id="p5R_mc43"><span style="left: calc(var(--total-scale-factor) *132.13px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *135.07px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18964);" role="presentation" dir="ltr">Tap the</span></span><span class="markedContent" id="p5R_mc44"><span style="left: calc(var(--total-scale-factor) *177.85px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *180.80px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.2097);" role="presentation" dir="ltr">"Account" icon</span></span><span class="markedContent" id="p5R_mc45"><span style="left: calc(var(--total-scale-factor) *268.50px); top: calc(var(--total-scale-factor) *236.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *271.44px); top: calc(
+75px); top: calc(var(--total-scale-factor) *537.34px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18461);" role="presentation" dir="ltr">Robinhood will place you in a queue for a callback.</span></span><span class="markedContent" id="p5R_mc108"><span style="left: calc(var(--total-scale-factor) *342.37px); top: calc(var(--total-scale-factor) *535.86px); font-size: calc(var(--total-scale-factor) *7.20px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">8</span></span><span class="markedContent" id="p5R_mc109"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *551.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18957);" role="presentation" dir="ltr">A Robinhood customer service agent</span></span><span class="markedContent" id="p5R_mc110"><span style="left: calc(var(--total-scale-factor) *264.12px); top: calc(var(--total-scale-factor) *551.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *267.07px); top: calc(var(--total-scale-factor) *551.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13871);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc111"></span><span class="markedContent" id="p5R_mc112"><span style="left: calc(var(--total-scale-factor) *434.46px); top: calc(var(--total-scale-factor) *551.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *437.40px); top: calc(var(--total-scale-factor) *551.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18732);" role="presentation" dir="ltr">will then call you back</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *565.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17859);" role="presentation" dir="ltr">at the phone number you provided.</span></span><span class="markedContent" id="p5R_mc113"><span style="left: calc(var(--total-scale-factor) *256.36px); top: calc(var(--total-scale-factor) *563.61px); font-size: calc(var(--total-scale-factor) *7.20px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">9</span></span><span class="markedContent" id="p5R_mc114"><span style="left: calc(var(--total-scale-factor) *260.99px); top: calc(var(--total-scale-factor) *563.61px); font-size: calc(var(--total-scale-factor) *7.20px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *263.93px); top: calc(var(--total-scale-factor) *565.09px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18536);" role="presentation" dir="ltr">This typically happens within a few minutes during</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *578.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18894);" role="presentation" dir="ltr">their business hours.</span></span><span class="markedContent" id="p5R_mc115"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18433);" role="presentation" dir="ltr">You may receive a noti</span><span class="markedContent"><span style="left: calc(var(--total-scale-factor) *180.96px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">ﬁ</span></span><span style="left: calc(var(--total-scale-factor) *188.45px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.21142);" role="presentation" dir="ltr">cation</span></span><span class="markedContent" id="p5R_mc116"><span style="left: calc(var(--total-scale-factor) *224.71px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *227.65px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13871);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc117"></span><span class="markedContent" id="p5R_mc118"><span style="left: calc(var(--total-scale-factor) *395.04px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *397.98px); top: calc(var(--total-scale-factor) *592.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.16726);" role="presentation" dir="ltr">in the app when you are next</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *606.34px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.1918);" role="presentation" dir="ltr">in line for your call.</span></span><span class="markedContent" id="p5R_mc119"><span style="left: calc(var(--total-scale-factor) *162.50px); top: calc(var(--total-scale-factor) *604.86px); font-size: calc(var(--total-scale-factor) *7.20px); font-family: Calibri, sans-serif; transform: scaleX(1.19882);" role="presentation" dir="ltr">10</span></span><span class="markedContent" id="p5R_mc120"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *27.75px); top: calc(var(--total-scale-factor) *632.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.2153);" role="presentation" dir="ltr">Important Considerations:</span></span><span class="markedContent" id="p5R_mc121"><span style="left: calc(var(--total-scale-factor) *182.71px); top: calc(var(--total-scale-factor) *632.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15928);" role="presentation" dir="ltr">[Robin]1-877-514-4071[Hood]</span></span><span class="markedContent" id="p5R_mc122"></span><span class="markedContent" id="p5R_mc123"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *51.75px); top: calc(var(--total-scale-factor) *659.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.19763);" role="presentation" dir="ltr">No Direct Inbound Number:</span></span><span class="markedContent" id="p5R_mc124"></span><span class="markedContent" id="p5R_mc125"><span style="left: calc(var(--total-scale-factor) *214.12px); top: calc(var(--total-scale-factor) *659.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *217.07px); top: calc(var(--total-scale-factor) *659.59px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: sc
+on" role="tab" aria-selected="false" aria-controls="addSignatureDrawContainer" data-l10n-id="pdfjs-editor-add-signature-draw-button" tabindex="0" title="Draw">Draw</button>
+              <button id="addSignatureImageButton" type="button" role="tab" aria-selected="false" aria-controls="addSignatureImageContainer" data-l10n-id="pdfjs-editor-add-signature-image-button" tabindex="-1" title="Image">Image</button>
+            </div>
+            <div id="addSignatureActionContainer" data-selected="type">
+              <div id="addSignatureTypeContainer" role="tabpanel" aria-labelledby="addSignatureTypeContainer">
+                <input id="addSignatureTypeInput" type="text" data-l10n-id="pdfjs-editor-add-signature-type-input" tabindex="0" aria-label="Type your signature" placeholder="Type your signature">
+              </div>
+              <div id="addSignatureDrawContainer" role="tabpanel" aria-labelledby="addSignatureDrawButton" tabindex="-1">
+                <svg id="addSignatureDraw" xmlns="http://www.w3.org/2000/svg" aria-labelledby="addSignatureDrawPlaceholder"></svg>
+                <span id="addSignatureDrawPlaceholder" data-l10n-id="pdfjs-editor-add-signature-draw-placeholder">Draw your signature</span>
+                <div id="thickness">
+                  <div>
+                    <label for="addSignatureDrawThickness" data-l10n-id="pdfjs-editor-add-signature-draw-thickness-range-label">Thickness</label>
+                    <input type="range" id="addSignatureDrawThickness" min="1" max="5" step="1" value="1" data-l10n-id="pdfjs-editor-add-signature-draw-thickness-range" data-l10n-args="{ &quot;thickness&quot;: 1 }" tabindex="0" title="Drawing thickness: 1">
+                  </div>
+                </div>
+              </div>
+              <div id="addSignatureImageContainer" role="tabpanel" aria-labelledby="addSignatureImageButton" tabindex="-1">
+                <svg id="addSignatureImage" xmlns="http://www.w3.org/2000/svg" aria-labelledby="addSignatureImagePlaceholder"></svg>
+                <div id="addSignatureImagePlaceholder">
+                  <span data-l10n-id="pdfjs-editor-add-signature-image-placeholder">Drag a file here to upload</span>
+                  <label id="addSignatureImageBrowse" for="addSignatureFilePicker" tabindex="0">
+                    <a data-l10n-id="pdfjs-editor-add-signature-image-browse-link">Or browse image files</a>
+                  </label>
+                  <input id="addSignatureFilePicker" type="file" accept="image/apng,image/avif,image/bmp,image/gif,image/jpeg,image/png,image/svg+xml,image/webp,image/x-icon">
+                </div>
+              </div>
+              <div id="addSignatureControls">
+                <div id="horizontalContainer">
+                  <div id="addSignatureDescriptionContainer">
+                    <label for="addSignatureDescInput" data-l10n-id="pdfjs-editor-add-signature-description-label">Description (alt text)</label>
+                    <span id="addSignatureDescription" class="inputWithClearButton">
+                      <input id="addSignatureDescInput" type="text" data-l10n-id="pdfjs-editor-add-signature-description-input" tabindex="0" title="Description (alt text)">
+                      <button class="clearInputButton" type="button" tabindex="0" aria-hidden="true"></button>
+                    </span>
+                  </div>
+                  <button id="clearSignatureButton" type="button" data-l10n-id="pdfjs-editor-add-signature-clear-button" tabindex="0" title="Clear signature"><span data-l10n-id="pdfjs-editor-add-signature-clear-button-label">Clear signature</span></button>
+                </div>
+                <div id="addSignatureSaveContainer">
+                  <input type="checkbox" id="addSignatureSaveCheckbox" checked="true">
+                  <label for="addSignatureSaveCheckbox" data-l10n-id="pdfjs-editor-add-signature-save-checkbox">Save signature</label>
+                  <span></span>
+                  <span id="addSignatureSaveWarning" data-l10n-id="pdfjs-editor-add-signature-save-warning-message">You’ve reached the limit of 5 saved signatures. Remove one to save more.</span>
+                </div>
+              </div>
+              <div id="addSignatureError" hidden="true" class="messageBar">
+                <div>
+                  <div>
+                    <span class="title" data-l10n-id="pdfjs-editor-add-signature-image-upload-error-title">Couldn’t upload image</span>
+                    <span class="description" data-l10n-id="pdfjs-editor-add-signature-image-upload-error-description">Check your network connection or try another image.</span>
+                  </div>
+                  <button id="addSignatureErrorCloseButton" class="closeButton" type="button" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-error-close-button">Close</span></button>
+                </div>
+              </div>
+              <div class="dialogButtonsGroup">
+                <button id="addSignatureCancelButton" type="button" class="secondaryButton" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-cancel-button">Cancel</span></button>
+                <button id="addSignatureAddButton" type="button" class="primaryButton" disabled="" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-add-button">Add</span></button>
+              </div>
+            </div>
+          </div>
+       </dialog>
+
+       <dialog class="dialog signatureDialog" id="editSignatureDescriptionDialog" aria-labelledby="editSignatureDescriptionTitle">
+        <div id="editSignatureDescriptionContainer" class="mainContainer">
+          <div class="title">
+            <span id="editSignatureDescriptionTitle" role="sectionhead" data-l10n-id="pdfjs-editor-edit-signature-dialog-title" tabindex="0">Edit description</span>
+          </div>
+          <div id="editSignatureDescriptionAndView">
+            <div id="editSignatureDescriptionContainer">
+              <label for="editSignatureDescInput" data-l10n-id="pdfjs-editor-add-signature-description-label">Description (alt text)</label>
+              <span id="editSignatureDescription" class="inputWithClearButton">
+                <input id="editSignatureDescInput" type="text" data-l10n-id="pdfjs-editor-add-signature-description-input" tabindex="0" title="Description (alt text)">
+                <button class="clearInputButton" type="button" tabindex="0" aria-hidden="true"></button>
+              </span>
+            </div>
+            <svg id="editSignatureView" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+          <div class="dialogButtonsGroup">
+            <button id="editSignatureCancelButton" type="button" class="secondaryButton" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-cancel-button">Cancel</span></button>
+            <button id="editSignatureUpdateButton" type="button" class="primaryButton" disabled="" tabindex="0"><span data-l10n-id="pdfjs-editor-edit-signature-update-button">Update</span></button>
+          </div>
+        </div>
+      </dialog>
+
+      </div>  <!-- dialogContainer -->
+
+      <div id="editorUndoBar" class="messageBar" role="status" aria-labelledby="editorUndoBarMessage" tabindex="-1" hidden="">
+        <div>
+          <div>
+            <span id="editorUndoBarMessage" class="description"></span>
+          </div>
+          <button id="editorUndoBarUndoButton" class="undoButton" type="button" tabindex="0" data-l10n-id="pdfjs-editor-undo-bar-undo-button" title="Undo">
+            <span data-l10n-id="pdfjs-editor-undo-bar-undo-button-label">Undo</span>
+          </button>
+          <button id="editorUndoBarCloseButton" class="closeButton" type="button" tabindex="0" data-l10n-id="pdfjs-editor-undo-bar-close-button" title="Close">
+            <span data-l10n-id="pdfjs-editor-undo-bar-close-button-label">Close</span>
+          </button>
+        </div>
+      </div> <!-- editorUndoBar -->
+
+    </div> <!-- outerContainer -->
+    <div id="printContainer"></div>
+  
+
+<canvas class="hiddenCa

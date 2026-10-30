@@ -1,0 +1,166 @@
+<html _manifest="receiver.appcache" class="large largeTiles web-browser"><head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <title class="_ctxstxt_NetscalerAAA">NetScaler AAA</title>
+    <link rel="ICON" href="receiver/images/common/icon_vpn.ico" sizes="16x16 32x32 48x48 64x64" type="image/vnd.microsoft.icon">
+    <link rel="SHORTCUT ICON" href="receiver/images/common/icon_vpn.ico" sizes="16x16 32x32 48x48 64x64" type="image/vnd.microsoft.icon">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- Allow app to use the full screen if it is launched from a web clip on the springboard -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <noscript>
+        <link href="receiver/css/ctxs.no-js-ui.min.css" rel="stylesheet" />
+    </noscript>
+
+    <script src="receiver/js/external/jquery.min.js"></script>
+    <script src="receiver/js/external/jquery-ui.min.js"></script>
+    <script src="receiver/js/external/jquery.ui.touch-punch.min.js"></script>
+    <script src="receiver/js/external/jquery-migrate.min.js"></script>
+    <script src="init.js" type="text/javascript"></script><link type="text/css" rel="stylesheet" href="receiver/css/ctxs.large-ui.min.css"><link type="text/css" rel="stylesheet" href="/logon/themes/Default/css/theme.css" id="gatewaycustomStyle"><link type="text/css" rel="stylesheet" href="custom/style.css" id="customStyle">
+    <!--[if gte IE 9]--><script src="receiver/js/external/hammer.min.js"></script><!--[endif]-->
+    <script src="receiver/js/external/jquery.dotdotdot.min.js"></script>
+    <script src="receiver/js/external/velocity.min.js"></script>
+    <script src="receiver/js/external/slick.min.js"></script>
+    <script src="receiver/js/external/elliptic.min.js"></script>
+    <style> body { display: none;}</style>
+
+<style>.theme-highlight-sprite { background-image: url('data:image/png;base64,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'); }</style><style>.folder .storeapp-icon { background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAACSklEQVRoQ+2bv08UURDHZ97uHdxxHhXwJ1hQ0dBgiCGxMSEEYwiJ0cYooQBCYWdHRwKSECsLhXJpAAsTmuMECwoTG2IsiMYAiXIFvxTB48aBBIIVHLtzmdzOlpd53/f9fj+7e1fcQ4jZhTHLC+eBm4PV5Of11af8wQMibAagG+WVgXuAtMnrPwJgUBy+P4+IVJ6G/PRp4LpXc00Hu0fvOGRLVFuy8HIyneo96O/ciEozCh28nSN/6dPMIpWgLQrB/zQQvif8RMfhYPda5NrXFERvYuYRHdPUNddfvgzhW9rPtO4P3t26fFh+Ar2xYIEftDuSW/GzvNJUV9ux2df5W3Kfq2ijGw92gCB7leEwM+jgQ8KHh38Ger6G0Qm7Ft1YULk3KcIxv7ffgoM5L+mvZGsb1wuPb+2FDVHO+soGLsdZ2FmEv0C45rjcmkzyxa8nXT9OJKs38MXCELacB/eKQz3L8Qh8iha306nszfgE5swOYDxWgfmH9Bd0k7MEmXqOz/mr+SqVAPZ3i+he56jqw56B5NDopvKV+x5WcAdZYAUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC0YYdF6FYgbYQUQRC2ge5P/yf9QaxDdRY04FfiWfv+MD3eMqvEkaMQ5HEHiMzve9NJzIBqoXtJUcIAvu1PtI/E9qCV4J6mS/gejVNp4TR56BAAAAABJRU5ErkJggg=='); }</style><style>.view-sprite { background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOkAAAAZCAYAAADUpQn6AAAOSElEQVR4Xu2cB9BkRRGA/UGCAUFEARN3GMgiSUVU7kQBKRFBkCTiSZJkQExQ4B2IEgVRkENFTKCSDXBlwEMkqARFjKCcooLIYU4Ef7/v1czW7NuXdvftfz/ldlXX2/empyf2dE9Pz048YgzjHhj3wLTugQlrNzk5+SCP7PcIYHJiYuKRoZyHhuEPn6UDn5k8PwW+EMy+JbCY3x+A9pT4jfYdzu93g0/I0Vqfa8HXQ7+oqG7ktV/2A/cANwOXC3T38/we+HlwPvknm7Qt8Nsf2j3BTcFlE3438vs88Kym/PJlwv+3fFsNPBge8+vqBP1V0LyohM42bQefr1XxgcfjSD8APAXa/6a0ob2v5NsbwM3BVcF/gD8GLwHPJs+fa/g36tu6tlJO5Rynrs6lncBtQp+szNO5q3zcB34HtC8uglVfc3mYcY9CGgtspTOSzsr4J8LVV8PynZ7wubpiYsVsW0F/JZ2zFR++UTOAV0P7kjwNeV/Mt0+DTw9pf+f5u/D7yTxXCL/v5Lk3PJzwpVDA72+Bn/3+1ISfZexVx6+gvk6qe+xy8Azyv7mm3S7QM6C5BXxMAe058HCBqmqTAroAVABPgN7FMAN420efBWdXsLiXtH3I96UyGvi0Mi+rhJQidqP8uaCLSB38QVr4uUDXwrDjngqpHfEsCr6jttSGBFTu35AukxfS+N6QjYOdCXfCx5XNVW8lvv0l5QPtqby/FTyKtPfxfhS/jwFP4/1tOdoVeXcVfyhq+5hOvp35fT64FHgpeCI0383lfx7v7wRfDdp/CqqasAfgtysfnbDy+wp4HLRq4g5Ao2Y9Etw+8JsDjXmK+Kn9Pgm+AxrrZz8dzeO9gfiPPJ9D2j18X4XfHwRdVHbiW9ekJ13tcUGukNt53wBaLYZCCBo0CujvIZoN/S9CXRTQa8AZoH3suFwGuqAp2Ar1YaBtVvvad4VtLSu/je+04dHw+Ri4XeBnXR3360AtG/vxieAm4AtALaqVAu3lPPej3v8sq0sb454XUgflp200PgzUqIQ0m2RFKyOdMpckJ+o80ufm3/Nti6t0yiusfFdCazl7kpZNYL4/m8fW4DKgZvVlLhJhkkeBfhnfujRqGb/A08mxNHm+HOsG/Y78dpVWoLcm7VsF9VaINPsFTbD1wKfk6Jz8mpTbglFTvhF+bhW6gDI/wwcnoGC+LfKLSJqhRkCdV98E1aA/AjWZNcPzZbrQngC+HXSubATdz/J0o3qnDY8N/eNCoSI4HTyJOvyrrEzyLE+aC7NWivW/AdyRPFpZ+fZpifXMI4ng03jcp42QUmlX1uvzq3xoUF6TjkxIqYd9ogDMAPegPl8IdXB/tw+Y7mse4P0t0MwPgqUwa6rOiO0I/H7FN03m3fn+xTiSpG3JbyezPBVGf2eQ8FNDrVGg/RTkC3PzQi3gAqHJq5ZfH0z37LfCZ8Ncnliek0+z9xmgWl6tXAhVAhrqriWg+Wp91OZqz1KAn/2m5XIxtK+pom0zjXK1el4Bqgl3pWz3nI2AvFoyzg018QLy7p5mbHPcp4WQ0iCdJw6kDp/T8r1E+lQKqXuws8BL44Sh/L14Pxe8G/wIqAmoqfweUK2zArT3Q6cAOsl02shDYdNJ9NGUX2wfaRvw25XYcdiMPD/MDXTkdwhp8ugC8mtqvhzU/D8QmnNy+Z/Gu1rTxUDYsmoiwk+Ncio0aoBCqBPQ0GYXD/vhGHhF87uMpX20Jom3gfblquTRSTNSoEz3oPapc8stwLf7LTAIqlsN
+div class="popup aboutBox" id="aboutBoxPopup">
+        <a href="#" id="aboutBoxCloseBtn" class="aboutBoxCloseBtn"></a>
+        <div class="citrixReceiverLogoAboutBox"></div>
+        <p class="thirdPartyNoticeHeader _ctxstxt_ThirdPartyNotices"></p>
+        <a id="thirdPartyNoticesBtn" href="ReceiverThirdPartyNotices.htm" class="thirdPartyNoticeLink _ctxstxt_ThirdPartyNoticesWeb" target="_blank" rel="noopener noreferrer"></a>
+        <a id="html5ThirdPartyNoticesBtn" href="clients/HTML5Client/src/ReceiverThirdPartyNotices.html" class="thirdPartyNoticeLink _ctxstxt_ThirdPartyNoticesHtml5" target="_blank" rel="noopener noreferrer"></a><br>
+        <span class="citrixCopyright _ctxstxt_CitrixCopyright"></span><br>
+        <span class="_ctxstxt_AllRightsReserved"></span><br>
+        <a href="https://www.citrix.com" class="citrixLink" target="_blank" rel="noopener noreferrer">www.citrix.com</a>
+    </div>
+    <a href="#" class="messagebox overlay" id="genericDialogBoxOverlay"></a>
+    <div class="popup dialogBox" id="genericDialogBox"></div>
+    
+    <section id="plugin-activation" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div class="activate-plugin-content detail-text content-area" role="alertdialog" aria-live="polite">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="plugin-assistance-download" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div class="download-plugin content-area">
+                    <h1 class="_ctxstxt_ClickInstall plugin-assistant-header main-text"></h1>
+                    <div class="actions">
+                        <p class="pluginassistant-details">
+                            <input id="legalstatement-checkbox1" class="legalstatement-checkbox" type="checkbox">
+                            <label class="legalstatement-label" for="legalstatement-checkbox1">
+                                <span class="detail-text _ctxstxt_IAgreeWith"></span>
+                                <a class="licenseagreement-link web-screen-link _ctxstxt_CitrixLicenseAgreement" href="#" role="link"></a>
+                            </label>
+                        </p>
+                        <p>
+                            <a href="#" class="installbutton default button disabled action-with-long-tooltip _ctxstxt_Install"></a>
+                        </p>
+                    </div>
+                    <div class="footer">
+                        <a class="securitydetailslink web-screen-link _ctxstxt_SecurityDetails" href="#" role="link">
+
+                        </a><span class="bar-separator">|</span><a class="pluginassistant-skiplink web-screen-link _ctxstxt_SkipToLogon _ctxsattr_title_SkipToLogonTip" href="#" title=""></a>
+                    </div>
+                    <div class="acceptterms-popup pluginassistant-popup">
+                        <div class="_ctxstxt_AcceptTermsMessage" role="alertdialog"></div>
+                    </div>
+                    <div class="securitydetails-popup pluginassistant-popup" role="alertdialog">
+                        <h3 class="_ctxstxt_SecurityInformationTitle"></h3>
+                        <p class="_ctxstxt_SecurityInformationText"></p>
+                    </div>
+                    <div class="licenseagreement-popup pluginassistant-popup _ctxstxt_LicenseAgreementContent" role="alertdialog">
+                        <h3 class="_ctxstxt_LicenseAgreementContentTitle"></h3>
+                        <p class="_ctxstxt_LicenseAgreementContentText"></p>
+                        <p class="_ctxstxt_LicenseAgreementContentCode"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="plugin-assistance-download-unavailable" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div id="plugin-download-unavailable" class="content-area">
+                    <h1 class="main-text _ctxstxt_SoftwareNotDetected"></h1>
+                    <div class="content">
+                        <p class="detail-text _ctxstxt_SoftwareNotDetectedDetails"></p>
+                        <a href="#" class="pluginassistant-skiplink default button _ctxstxt_Continue"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="plugin-assistance-polling" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div class="polling-plugin content-area">
+                    <h1 class="_ctxstxt_ClickInstall plugin-assistant-header main-text"></h1>
+                    <div class="content">
+                        <p class="detail-text _ctxstxt_InstallationBegins"></p>
+                        <p class="detail-text">
+                            <span class="_ctxstxt_OnceComplete"></span><span class="_ctxstxt_ClickContinue"></span>
+                        </p>
+                    </div>
+                    <div class="actions">
+                        <a href="#" class="skip-polling-wait default button _ctxstxt_Continue"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="plugin-assistance-polling-ie" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div class="polling-plugin-ie content-area">
+                    <h1 class="main-text _ctxstxt_ClickInstall plugin-assistant-header"></h1>
+                    <div class="content">
+                        <p class="polling-plugin-installmessage detail-text _ctxstxt_ClickLogOnToContinue">
+
+                        </p>
+                    </div>
+                    <div class="dottedseparator"></div>
+                    <div class="actions">
+                        <a class="securitydetailslink _ctxstxt_SecurityDetails web-screen-link" href="#" role="link">
+                        </a><span class="bar-separator">|</span><a class="skip-polling-wait web-screen-link _ctxstxt_SkipToLogon _ctxsattr_title_SkipToLogonTip" href="#" title=""></a>
+                    </div>
+                    <div class="securitydetails-popup-ie pluginassistant-popup" role="alertdialog">
+                        <h3 class="_ctxstxt_SecurityInformationTitle"></h3>
+                        <p class="_ctxstxt_InfoBarSecurityInformation"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="protocolhandler-welcome" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div class="welcome-container content-area">
+                    <div class="box-links detection-right-links">
+                        <h1 class="_ctxstxt_WelcomeToReceiver main-text"></h1>
+                        <p class="welcome-for-full-experience detail-text"></p>
+                        <a class="welcome-use-native-client default button _ctxstxt_DetectReceiver" href="#"></a>
+                        <div class="footer">
+                            <p class="welcome-use-light-text detail-text _ctxstxt_YouCanUseLightVersion"></p>
+                            <a class="welcome-use-light-link web-screen-link _ctxstxt_UseLightVersion" href="#"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="protocolhandler-detect" class="fullscreen-pane scrollable web-screen">
+        <div class="vertical-center-outer">
+            <div class="vertical-center-inner">
+                <div c

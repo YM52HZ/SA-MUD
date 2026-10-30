@@ -1,0 +1,63 @@
+<title>
+	ATOM - AUR
+</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> 
+<form method="post" action="./webinfo.aspx" onsubmit="javascript:return WebForm_OnSubmit();" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'MainContent_cmdSubmit')" id="frmDefault" enctype="multipart/form-data" autocomplete="off">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="45f90rDW431QN8RCaL2/vr0E1wZSjlZ9KHBxQSj9gPiDICE5O5KEbRfs8D3bBwcE4vRXSpob6wB+89Qm58jG7XpRJ5W0omG+/cD3F8J4Eno9WJUc1FDn7VES5jscdtLvzNtjQQdLK2bEQ16T9I5WIVSKeR7zZe1U7+b0CS6M+D0lbPix63r7MBPpn5S7vpu0DUB5nFQkNtSiD4F6w4tIF2EN398AxSKC3WYSJPDxiGc3vzm/YN2AaeJCl1MSnjNXT8h7605air64H0TrZSuuOzDf44U7N7l41/aHD4w+L4Jw8fYZjgZYc2vPzOHlxfirRWzO7QM7mOxW+h8Cxs4m1bXI0xQHhxJslek8g+pOdX2nf04qua6vcwaht8k1MFlQ/0ee8DeXrpBWsxidapoVKpAsxZpHJWcOlM8lFmYTTpwv+A+r95T2i3PXltrulVw+xsu7jbWFg30NrG2uMTYmrCtGnwTzF47CtpSumHnCcwXzMtDzMJX0mZwEF2alq3ycCjBjuzLM6m9z4HSGPTezskXPxYX4xUOCLnsd/zuDIUjWdsFdnaYKNL1OLctS/JG8OEKyhM5NsCCgPiKLSDOASeOz/j07iNj0aH/flo3MUi9A/+pyFTt0QlkjHfCA/Rq/cu1b01iavsn94Vz4RA5p9zy+5FI+HFSAcUgNFbUqB+M2VMrMkh2iZUOt5ibL/kxVNQjO+ek4/wiZIVsopkjb6sBH0zd3P6wlBJOEgrIB+ek48AqLE3Zkk8RsvCTF4AQ4zo41yGyFOV63Jip0SaSbhg==">
+</div>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="7758AD27">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="pwvVfl0w+QGT4phnLuMb15Cnan8fNheM7ZGOl4Ig8G9AytKjlVFFn+5yPLdLLWdB83w6xq2JpoVvtroJndK2KT8t7U6Co2v71qpID4ICmeqlVAcRi3ldayTXktb/j4g/COZOFEaikJsxbNrAxQWw7vf7REJsnShatpdRJZ12E5D26hJYqaLYIb8NHNwbagp03qj5xPp4Ltl4f8nD/MOxYy93wxrOpeAw7P8xQephehtUR5QbzRzNJ9haE+djmtkzZaJY8p1frNmYAe7cBJ+tTw==">
+</div>
+<div class="logo-elements navbar-brand">
+                <a id="hypMainMenu"><img src="images/imgLogo.jpg"></a>
+              </div>
+<div id="MainContent_tblLoginControls" style="width: 23rem;">
+              <div id="MainContent_divCompanyName" class="AdminHeaderLabelUnderlined">Aurora Accounting Solutions</div>
+              <div class="form-outline mb-3">
+                <div class="LoginHeader">Welcome Back</div>
+              </div>
+              <div class="form-outline mb-5">
+                <div class="LoginSubheader text-muted">Enter your details to log in securely. <i class="ri-lock-line"></i></div>
+              </div>
+              <div id="MainContent_trLoginFieldSelection" class="form-outline mb-3">
+                <label class="form-label" for="MainContent_ddlLoginFieldSelection">Login Selection</label>
+                <select name="ctl00$MainContent$ddlLoginFieldSelection" onchange="javascript:setTimeout('__doPostBack(\'ctl00$MainContent$ddlLoginFieldSelection\',\'\')', 0)" id="MainContent_ddlLoginFieldSelection" class="form-select">
+	<option value="">Login Selection</option>
+	<option selected="selected" value="1">ID</option>
+	<option value="2">E-mail</option>
+</select>
+                <span id="MainContent_rfvLoginFieldSelection" class="ErrorStandard" style="display:none;">* Required.</span>
+              </div>
+              <div id="MainContent_trLoginFields" class="form-outline mb-3">
+                <span id="MainContent_lblSSN" class="form-label" for="MainContent_txtSSN">Please enter your SSN / ITIN / EIN (No Dashes):</span>
+                <input name="ctl00$MainContent$txtSSN" type="password" maxlength="10" id="MainContent_txtSSN" class="form-control" placeholder="Please enter your SSN / ITIN / EIN (No Dashes):">
+                <span id="MainContent_rfvSSN1" class="ErrorStandard" style="display:none;">* Required</span>
+                <span id="MainContent_revSSN" style="display:none;"></span>   
+                <span id="MainContent_rfvEmail" class="ErrorStandard" style="display:none;">* Required</span>
+              </div>
+              <div class="form-outline mb-3">
+                <label class="form-label" for="MainContent_txtPassword">Password</label>
+                <input name="ctl00$MainContent$txtPassword" type="password" id="MainContent_txtPassword" class="form-control" placeholder="Password">
+                <span id="MainContent_rfvPassword" class="ErrorStandard" style="display:none;">* Password is required</span>
+              </div>
+              <div class="text-center pt-1 mb-3 pb-1">
+                <a id="MainContent_cmdSubmit" class="btn-block mb-3 Button" href="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$MainContent$cmdSubmit&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))">Log in&nbsp;&nbsp;<i class="ri-login-box-line"></i></a>
+                <a id="MainContent_lkbForgotPassword" class="text-muted" href="javascript:__doPostBack('ctl00$MainContent$lkbForgotPassword','')">Need a Password or Forgot Password?</a>
+              </div>
+              <div class="text-center pt-1 mb-4 pb-1">
+                <input type="hidden" name="ctl00$MainContent$hdnSSN" id="MainContent_hdnSSN"><br>
+              </div>
+            </div>
+<footer class="bd-footer py-1 py-md-2 px-1 px-md-2 mt-0">
+        <div class="row">          
+          <div class="col-md-7 col-sm-12 text-center">Copyright ©  Automated Tax Office Manager, LLC.  All Rights Reserved. Ver. (20250128)</div>
+          <div class="col-md-5 col-sm-12 text-center">
+            Powered by <img src="images/footer-logo.png" style="height:15px;width:15px;vertical-align: text-top;"> ATOM <a href="https://www.atomanager.com">www.atomanager.com</a>
+          </div>
+        </div>
+    </footer>

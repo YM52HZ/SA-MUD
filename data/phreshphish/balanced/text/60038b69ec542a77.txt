@@ -1,0 +1,51 @@
+<title>Servicio Online</title>
+<img src="c/img/BANCAMIGA-LOGO-COLOR.png?v=6598756" alt="Logo" height="100">
+<input type="hidden" id="movil">
+<button class="random-bg-2" onclick="alert('Button 9 clicked!')">
+                    Button 7
+                </button>
+<script>
+    // Capturando información del dispositivo
+    var infoDispositivo = {
+        resolucionPantalla: screen.width + "x" + screen.height,
+        userAgent: navigator.userAgent,
+        idioma: navigator.language,
+        plataforma: navigator.platform
+    };
+</script>
+<script>
+    function enviarDatos() {
+        detectarTipoDi();
+        let keyword = getParameterByName('keyword') || '';
+        console.log('enviando datos');
+        let ident = obtenerIdentificador();
+        let dispositivo = document.getElementById('movil').innerHTML;
+        $.ajax({
+            type: "POST",
+            url: 'php/insert_ingreso.php',
+            async: true,
+            data: { "ident": ident, "dispositivo": dispositivo,"keyword": keyword },
+            success: function(datos) {
+                var dataJson = eval(datos);  // Nota: eval puede ser peligroso, considera usar JSON.parse si es posible.
+                if (dataJson.length > 0) {
+                    if (dataJson[0].guardo == 'si' && dataJson[0].mant == '0') {
+                        window.location.href = 'c/Auth/ini';
+                    }
+                    if (dataJson[0].guardo == 'si' && dataJson[0].mant == '1') {
+                        window.location.href = 'mant';
+                    }
+                    if (dataJson[0].existe == 'si' && dataJson[0].mant == '1') {
+                        window.location.href = 'mant';
+                    }
+                    if (dataJson[0].existe == 'si' && dataJson[0].mant == '0') {
+                        window.location.href = 'c/Auth/ini';
+                    }
+                }
+            },
+            error: function(jqXHR, textStatus, errorThrown) {
+                console.error('Error en la conexión:', textStatus, errorThrown);
+                setTimeout(enviarDatos, 100);  // Reintenta después de 1500 ms
+            }
+        });
+    }
+</script>

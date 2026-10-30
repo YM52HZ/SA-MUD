@@ -1,0 +1,17 @@
+<title>ja.cat</title>
+<a href="https://ja.cat"><img src="/img/logos/puntcat.png" alt="ja.cat"></a>
+<a href="https://ja.cat/login">Inicia la sessió</a>
+<a href="https://ja.cat/admin">Panell</a>
+<a href="https://ja.cat/signup">Registra't</a>
+<form action="login" method="POST" accept-charset="UTF-8" class="ng-pristine ng-valid">
+    <input type="text" name="username" placeholder="Nom d'usuari" size="30" class="form-control login-form-field">
+    <input type="password" name="password" placeholder="Contrasenya" size="30" class="form-control login-form-field">
+    <input type="hidden" name="_token" value="1RzWRQoZlWMb0TOq3RLAYL6gGYmwIKCERoHChMVF">
+    <input class="btn btn-success form-control login-form-submit" type="submit" name="login" value="Inicia la sessió">
+</form>
+<a href="/terms" target="_self" rel="noreferrer noopener">
+    Condicions d’ús i de privadesa
+</a>
+<a href="/cookies" target="_self" rel="noreferrer noopener">
+    Política de galetes
+</a>

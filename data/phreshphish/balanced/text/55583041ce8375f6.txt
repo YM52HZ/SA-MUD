@@ -1,0 +1,160 @@
+<title>Lucky Aussie Lotto - Traditional Australian Lottery</title>
+<link rel="stylesheet" href="https://unpkg.com/tachyons@4.12.0/css/tachyons.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+
+<header class="w-100 traditional-bg bb b--light-gray">
+  <div class="mw8 center ph3 ph5-ns pv3 flex flex-wrap items-center justify-between">
+    <div class="flex items-center">
+      <a href="index.php" class="link">
+        <span class="logo-text">LUCKY <span class="accent-text">AUSSIE</span> LOTTO</span>
+      </a>
+    </div>
+    
+    <nav class="dn db-l">
+      <ul class="list ma0 pa0 flex">
+        <li class="mh3"><a href="#" class="link white ttu tracked f6" style="letter-spacing: 1px;">The Experience</a></li>
+        <li class="mh3"><a href="#" class="link white ttu tracked f6" style="letter-spacing: 1px;">Results</a></li>
+        <li class="mh3"><a href="#" class="link white ttu tracked f6" style="letter-spacing: 1px;">Winners</a></li>
+        <li class="mh3"><a href="#" class="link white ttu tracked f6" style="letter-spacing: 1px;">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <div class="flex items-center">
+      <a href="login.php" class="link" style="color: var(--secondary-color); letter-spacing: 1px; text-transform: uppercase; font-size: 0.8rem; font-weight: 600; margin-right: 1.5rem;">Sign In</a>
+      <a href="#register" class="elegant-button no-underline pv2 ph3 br2 f6" style="letter-spacing: 1px; text-transform: uppercase;">Register</a>
+      <button class="bg-white bn dn-l db ml3">
+        <i class="fas fa-bars f4" style="color: var(--primary-color);"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<img src="./img/win.jpg" alt="Map of Australia with Winner Locations" class="w-100 h-100">
+
+<a href="results.php" class="link" style="color: var(--primary-color);">Check Previous Results <i class="fas fa-arrow-right ml1"></i></a>
+
+<a href="lucky-retailers.php" class="f6 link" style="color: var(--primary-color);">Find Lucky Retailers Near You <i class="fas fa-map-marker-alt ml1"></i></a>
+
+<a href="community.php" class="link br3 ph4 pv2 dib white" style="background-color: var(--primary-color);">Learn More About Our Impact</a>
+
+<a href="responsible-play.php" class="lucky-button dib no-underline pv2 ph4 br3 f5 fw6">
+  Learn More
+</a>
+
+<section id="register" class="pv5 ph3 bg-white">
+  <div class="mw6 center">
+    <h2 class="section-title f3 tc mb4">Join Lucky Aussie Lotto</h2>
+    
+    <div class="traditional-card pa4">
+      <form id="signup-form" class="signup-form">
+        <div class="mb3">
+          <label for="fullname" class="db fw6 mb2" style="color: var(--primary-color);">Full Name</label>
+          <input type="text" id="fullname" name="fullname" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+        </div>
+        
+        <div class="mb3">
+          <label for="email" class="db fw6 mb2" style="color: var(--primary-color);">Email Address</label>
+          <input type="email" id="email" name="email" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+        </div>
+        
+        <div class="mb3">
+          <label for="phone" class="db fw6 mb2" style="color: var(--primary-color);">Mobile Number</label>
+          <input type="tel" id="phone" name="phone" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+        </div>
+        
+        <div class="mb3">
+          <label for="dob" class="db fw6 mb2" style="color: var(--primary-color);">Date of Birth</label>
+          <input type="date" id="dob" name="dob" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+          <p class="f7 gray mt1">You must be 18 years or older to play.</p>
+        </div>
+        
+        <div class="cf mb3">
+          <div class="fl w-50 pr2">
+            <label for="password" class="db fw6 mb2" style="color: var(--primary-color);">Password</label>
+            <input type="password" id="password" name="password" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+          </div>
+          <div class="fl w-50 pl2">
+            <label for="confirm-password" class="db fw6 mb2" style="color: var(--primary-color);">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" required="" class="input-reset ba b--light-gray br2 pa2 db w-100">
+          </div>
+        </div>
+        
+        <div class="mb3 pa3 bg-light-green br2">
+          <label class="pa0 ma0 lh-copy f6 pointer flex items-start">
+            <input type="checkbox" required="" class="mt1 mr2">
+            <span>I confirm I am over 18 years of age and accept the <a href="terms_of_service.php" class="link dark-green">terms and conditions</a>.</span>
+          </label>
+        </div>
+        
+        <div class="mb3">
+          <label class="pa0 ma0 lh-copy f6 pointer flex items-start">
+            <input type="checkbox" class="mt1 mr2">
+            <span>I would like to receive jackpot alerts, results, and special offer notifications.</span>
+          </label>
+        </div>
+        
+        <button type="submit" class="lucky-button no-underline db w-100 tc pv3 ph4 br3 f4 fw6">
+          Create My Account
+        </button>
+      </form>
+      
+      <div id="success-notification" class="dn pa3 bg-light-green dark-green br2 mt3 tc">
+        <i class="fas fa-check-circle mr2"></i>
+        <span>Your account has been created successfully! Please check your email to verify your account.</span>
+      </div>
+    </div>
+    
+    <p class="f6 gray tc mt3">Already have an account? <a href="login.php" class="link" style="color: var(--primary-color);">Sign In Here</a></p>
+  </div>
+</section>
+
+<div class="logo-container mt4 tc">
+  <img src="./img/gamble.jpg" alt="Gamble Aware">
+  <img src="./img/help.jpg" alt="Gamblers Help">
+  <img src="./img/betstop.png" alt="BetStop">
+</div>
+
+<footer class="pv4 ph3 bg-near-white">
+  <div class="mw8 center tc">
+    <div class="mb3">
+      <a href="cookies_policy.php" class="footer-link">Cookies Policy</a>
+      <a href="privacy_policy.php" class="footer-link">Privacy Policy</a>
+      <a href="terms_of_service.php" class="footer-link">Terms of Service</a>
+    </div>
+    <div class="gray f6">
+      © 2025 Lucky Aussie Lotto. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Simple form handling for demonstration
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('signup-form');
+    const notification = document.getElementById('success-notification');
+    
+    if (form) {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        // In a real implementation, you would send the form data to the server here
+        
+        // Show success notification
+        notification.classList.remove('dn');
+        notification.classList.add('db');
+        
+        // Scroll to notification
+        notification.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        // Reset form
+        form.reset();
+        
+        // Hide notification after 5 seconds
+        setTimeout(function() {
+          notification.classList.remove('db');
+          notification.classList.add('dn');
+        }, 5000);
+      });
+    }
+  });
+</script>

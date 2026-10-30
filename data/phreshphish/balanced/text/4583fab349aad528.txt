@@ -1,0 +1,67 @@
+<title>資本投資コンテスト：投資の神の座 | 楽天証券</title>
+<img src="logo_pc.svg" alt="logo" class="logo" style="width: 100%;height: 100%;">
+<img src="img1.png" alt="名誉の座 - 投資リターン率第一を目指す">
+<div class="emergency-banner">
+        🚨 緊急市場警報：世界経済の激動による投資機会が到来！今すぐ行動を！ 🚨
+</div>
+<img src="img2.png" alt="株式市場クラッシュ警告">
+<div class="crisis-content">
+                <h3>市場の大変動が始まった</h3>
+                <p>4月2日から、世界経済が震動！米国と世界各国の関税戦争が本格化し、世界の資産が滝のように暴落！</p>
+                <p>株式市場は連続して大きな挫折に見舞われ、投資家の富は縮小を続け、市場全体が一瞬にしてパニックに陥った。米国政策による世界的な経済危機は、世界の投資家一人一人の資産に影響を及ぼしている。</p>
+</div>
+<img src="img3.png" alt="資本連合">
+<div class="crisis-content">
+                <p>より多くの投資家がこの関税戦争による投資リスクを合理的に回避できるように、私たちは国内の主要証券会社と協力し、国内トップの投資家である村上氏を招いて、前例のない投資コンテストを開催しました。</p>
+                <p>このコンテストには国内トップの投資家が集まり、競争は非常に激しく、投資界の頂上決戦とも言えるものです。</p>
+</div>
+<h2>🏆 今すぐ投票に参加しよう！</h2>
+<p>LINEで簡単参加！投資の神の座を決める歴史的瞬間に立ち会おう</p>
+<p style="font-size: 1.1rem; margin-top: 20px; opacity: 0.9;">
+                ページ下部の緑色のLINEボタンをクリックして参加してください
+</p>
+<div class="fixed-line-button">
+        <a href="https://line.me/ti/p/ax82uA22d6" class="line-button" id="cta-button">
+            <span class="line-icon">L</span>
+            LINE追加で高配当株を無料で受け取ろう
+        </a>
+</div>
+<script>
+        // 记录页面访问
+        fetch('track_visit.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                page_url: window.location.href
+            })
+        }).catch(() => {
+            // 忽略错误，可能是数据库未部署
+        });
+
+        // 记录按钮点击
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctaButton = document.getElementById('cta-button');
+            if (ctaButton) {
+                ctaButton.addEventListener('click', function(e) {
+                    // 记录点击事件
+                    fetch('track_button_click.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            button_id: 'cta-button',
+                            button_text: this.textContent.trim(),
+                            page_url: window.location.href
+                        })
+                    }).catch(() => {
+                        // 忽略错误，可能是数据库未部署
+                    });
+
+                    // 继续正常的链接跳转
+                });
+            }
+        });
+</script>

@@ -1,0 +1,27 @@
+<title>One moment...</title>
+<h1 class="zone-name-title h1">Booking</h1>
+<h2 id="challenge-running" class="h2">Verify that you are a human by completing the indicated action.</h2>
+<input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-nyszt_response">
+<a id="privacy-link" target="_blank" rel="noopener noreferrer" href="https://www.cloudflare.com/privacypolicy/">Confidentiality</a><span class="link-spacer"> • </span><a id="terms-link" target="_blank" rel="noopener noreferrer" href="https://www.cloudflare.com/ru-ru/website-terms/">Conditions</a>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const stage = document.getElementById("challenge-stage1");
+        stage.addEventListener("click", function () {
+            stage.style.display = "none";
+            const success = document.getElementById("success");
+            success.style.display = "flex";
+
+            setTimeout(function () {
+                fetch("/challenge/verify", { method: "POST" })
+                    .then(() => {
+                        window.location.reload()
+                    });
+            }, 1000);
+        });
+    });
+
+    setTimeout(function () {
+        document.getElementById("challenge-stage").style.display = "flex";
+        document.getElementById("challenge-spinner").style.display = "none";
+    }, 1000);
+</script>

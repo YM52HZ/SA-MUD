@@ -1,0 +1,197 @@
+<title>
+	Overview of DoD Issuances &gt; DINFOS Pavilion &gt; Article
+</title>
+<meta id="MetaDescription" name="DESCRIPTION" content="Understand the different types of policy documents., ">
+<meta id="MetaKeywords" name="KEYWORDS" content="The Official Website of the DINFOS Pavilion">
+<meta id="MetaRobots" name="ROBOTS" content="INDEX, FOLLOW">
+<meta property="og:site_name" content="DINFOS Pavilion">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Overview of DoD Issuances">
+<meta property="og:description" content="Understand the different types of policy documents.">
+<meta property="og:image" content="https://media.defense.gov/2020/Jan/21/2002565703/1920/6000/0/191213-Z-UU033-005.JPG">
+<meta property="og:url" content="https%3A%2F%2Fpavilion.dinfos.edu%2FArticle%2FArticle%2F2473610%2Foverview-of-dod-issuances%2F">
+<p>DoD Directives, Instructions, Manuals and Directive-type memos establish policy and provide guidance on how to implement it. Within the Department of Defense there is a distinct relationship between directives, instructions, manuals and memorandums. Review the intricacies of each below.</p>
+
+<h2>DoD Directives</h2>
+
+<p>DoD Directives exclusively establish policy, assign responsibilities and delegate authority to DoD Components. DoD Directives do not contain procedures.</p>
+
+<p><a data-gc-link="https://www.dimoc.mil/References/DoD-VI-References/DoD-Directives/" href="https://www.dimoc.mil/References/DoD-VI-References/DoD-Directives/" rel="noopener noreferrer" target="_blank">View VI Related DoD Directives</a></p>
+
+<h2>DoD Instructions</h2>
+
+<p>There are two types of DoD instructions: policy and non-policy. Instructions may contain overarching procedures.</p>
+
+<p><a data-gc-link="https://www.dimoc.mil/References/DoD-VI-References/DoD-Instructions/" href="https://www.dimoc.mil/References/DoD-VI-References/DoD-Instructions/" rel="noopener noreferrer" target="_blank"><u>View DoD VI-Related Instructions</u></a></p>
+
+<p>
+</p><div class="ast-accordion ntext" data-onlyone="false">
+    
+        
+    
+    <div class="ast-accordion-target">
+        
+        <div class="ast-accordion-item">
+            <button class="ast-accordion-label" type="button" aria-expanded="false">Policy Instructions</button>
+            <div class="ast-accordion-content">
+                <p></p>
+
+<ul>
+ <li>Establish policy and assign responsibilities within a functional area assigned in an OSD Component head’s charter</li>
+ <li>May provide general procedures for implementing the policy</li>
+ <li>Signed only by OSD Component heads or their Principal Deputies</li>
+ <li>Include OSD Component’s charter as a reference
+                <div class="ast-accordion-item-separator ast-accordion-item-separator-2"></div>
+            </li></ul></div>
+        </div>
+        
+        <div class="ast-accordion-item">
+            <button class="ast-accordion-label" type="button" aria-expanded="false">Non-policy Instructions</button>
+            <div class="ast-accordion-content">
+                <p></p>
+
+<ul>
+ <li>Implement policy established in a directive or policy instruction</li>
+ <li>Provide detailed procedures for carrying out the policy</li>
+ <li>Non-policy instructions are signed by OSD Component heads, Principal Deputies or other OSD PAS officials as authorized by their charters</li>
+ <li>Non-policy instructions include OSD Component’s charter as a reference (if the Principal Deputy or PAS official has a charter, that will be used)
+                <div class="ast-accordion-item-separator ast-accordion-item-separator-3"></div>
+            </li></ul></div>
+        </div>
+        
+    </div>
+</div>
+
+<p>All DoD publications that are not manuals (i.e., catalogs, compendiums, directories, guides, handbooks, indexes, inventories, lists, modules, pamphlets, plans, regulations, series, standards, and supplements) are converted into manuals on their next reissuance.</p>
+
+<p>There are currently no DoD Manuals relating to VI.</p>
+
+<h2>Directive-type Memorandums</h2>
+
+<p>Directive-type memos may or may not require signature authority.</p>
+
+<ul>
+ <li data-gc-list-depth="1" data-gc-list-style="bullet">Directive-type memos are issued only for a time-sensitive action that affects a current DoD issuance or that will become a DoD issuance</li>
+ <li data-gc-list-depth="1" data-gc-list-style="bullet">When time constraints prevent publishing a new issuance or a change to an existing issuance, a directive-type memo will be used</li>
+ <li data-gc-list-depth="1" data-gc-list-style="bullet">May be used for establishing policy and to assign responsibilities</li>
+ <li data-gc-list-depth="1" data-gc-list-style="bullet">May implement policies and responsibilities established in existing directives or instructions</li>
+</ul>
+
+<p><a data-gc-link="https://www.dimoc.mil/References/DoD-VI-References/DoD-Memorandums/" href="https://www.dimoc.mil/References/DoD-VI-References/DoD-Memorandums/" rel="noopener noreferrer" target="_blank"><u>View DoD VI-Related Memorandums</u></a></p>
+
+<script type="text/javascript">
+
+    var displayNextPrevNav = false
+    var loggedIn = false;
+    var articleId = 2473610;
+    var moduleId = 474;
+    var mejPlayer;
+
+    $(function () {
+        if (!window.delayInitMediaElementJs)
+            initMediaElementJs();
+    });
+
+    function initMediaElementJs() {
+        mejPlayer = $(".article-view video").not(".noplayer").mediaelementplayer({
+            pluginPath: "/desktopmodules/SharedLibrary/Plugins/MediaElement4.2.9/",
+            videoWidth: '100%',
+            videoHeight: '100%',
+            success: function (mediaElement, domObject)
+            {
+                var aDefaultOverlay = jQuery(mediaElement).parents('.media-inline-video, .video-control').find('.defaultVideoOverlay.a-video-button');
+                var aHoverOverlay = jQuery(mediaElement).parents('.media-inline-video, .video-control').find('.hoverVideoOverlay.a-video-button');
+                var playing = false;
+                $("#" + mediaElement.id).parents('.media-inline-video, .video-control').find('.mejs__controls').hide();
+                if (typeof GalleryResize === "function")
+                    GalleryResize();
+                mediaElement.addEventListener('play',
+                    function (e) {
+                        playing = true;
+                        jQuery(".gallery").trigger("pause", false, false);
+                        $("#" + e.detail.target.id).parents('.media-inline-video, .video-control').find('.mejs__controls').show();                       
+                        $("#" + e.detail.target.id).parents('.media-inline-video, .video-control').find('.duration').hide();
+                        if (aDefaultOverlay.length) {
+                            aDefaultOverlay.hide();
+                            aHoverOverlay.hide();
+                        }
+                        //place play trigger for DVIDS Analytics
+                    }, false);
+                mediaElement.addEventListener('pause',
+                    function (e) {
+                        playing = false;
+                        if (aDefaultOverlay.length) {
+                            aDefaultOverlay.removeAttr("style");
+                            aHoverOverlay.removeAttr("style");
+                        }
+                    }, false);
+                mediaElement.addEventListener('ended',
+                    function (e) {
+                        playing = false;
+                    }, false);
+
+                if (aDefaultOverlay.length) {
+                    aDefaultOverlay.click(function () {
+                        if (!playing) {
+                            mediaElement.play();
+                            playing = true;
+                        }
+                    });
+                    aHoverOverlay.click(function () {
+                        if (!playing) {
+                            mediaElement.play();
+                            playing = true;
+                        }
+                    });
+                }
+            },
+            features: ["playpause", "progress", "current", "duration", "tracks", "volume", "fullscreen"]
+        });
+
+        if (displayNextPrevNav) {
+            DisplayNextPreviousNav(moduleId, articleId, loggedIn);
+        }
+    }
+
+    $(window).load(function () {
+        if (displayNextPrevNav) {
+            var winWidth = $(document).width();
+            if (winWidth > 1024) {
+                $('#footerExtender').css('height', '0px');
+                $('.article-navbtn .headline').addClass('contentPubDate');
+            }
+            else {
+                $('#footerExtender').css('height', $('.article-navbtn .headline').html().length > 0 ? $('.bottomNavContainer').height() + 'px' : '0px');
+                $('.article-navbtn .headline').removeClass('contentPubDate');
+            }
+        }
+    });
+
+    $(window).resize(function () {
+        if (displayNextPrevNav) {
+            var winWidth = $(document).width();
+
+            if (winWidth < 1024) {
+                $('#footerExtender').css('height', $('.article-navbtn .headline').html().length > 0 ? $('.bottomNavContainer').height() + 'px' : '0px');
+                $('.article-navbtn .headline').removeClass('contentPubDate');
+            }
+            else {
+                $('#footerExtender').css('height', '0px');
+                $('.article-navbtn .headline').addClass('contentPubDate');
+            }
+        }
+
+    });
+
+</script>
+<div class="dinfos-footer__info__description">Defense Information School (DINFOS) is the premier learning institution for training United States Department of Defense communicators in journalism, public affairs and visual information. Expand your training at the schoolhouse or request a visit from the Mobile Training Team (MTT).</div>
+
+<p><a class="dinfos-footer__info__button btn dinfos-btn dinfos-btn--primary dinfos-btn--action" href="https://www.dinfos.dma.mil/Academics/Mobile-Training-Team/" target="_blank">REQUEST AN MTT</a></p>
+
+<a id="dnn_dmalinkpartial_hlDmaLink" rel="noreferrer noopener" href="https://www.web.dma.mil/" target="_blank">Hosted by Defense Media Activity - WEB.mil</a>
+
+<a id="dnn_vclpartial_hlVcl" rel="noreferrer noopener" href="https://www.veteranscrisisline.net/get-help-now/military-crisis-line/" target="_blank"><img id="dnn_vclpartial_imgVclImage" class="vcl" src="/DesktopModules/SharedLibrary/Images/VCL%20988_Hoz_CMYK.jpg" alt="Veterans Crisis Line number. Dial 988 then Press 1"></a>
+
+<input name="ScrollTop" type="hidden" id="ScrollTop">
+<input name="__dnnVariable" type="hidden" id="__dnnVariable" autocomplete="off" value="`{`__scdoff`:`1`,`sf_siteRoot`:`/`,`sf_tabId`:`77`}">
+<script src="/portals/_default/skins/DINFOSTheme/Assets/js/skin.build.js?cdv=1074" type="text/javascript"></script><script src="/DesktopModules/SharedLibrary/ValidatedPlugins/dompurify//purify.min.js?cdv=1074" type="text/javascript"></script><script src="/DesktopModules/SharedLibrary/Plugins/bootstrap4/js/bootstrap.bundle.min.js?cdv=1074" type="text/javascript"></script><script src="/DesktopModules/SharedLibrary/Plugins/smartmenus/jquery.smartmenus.js?cdv=1074" type="text/javascript"></script><script src="/DesktopModules/SharedLibrary/Plugins/smartmenus/addons/bootstrap-4/jquery.smartmenus.bootstrap-4.js?cdv=1074" type="text/javascript"></script><script src="/DesktopModules/SharedLibrary/Plugins/smartmenus/addons/keyboard/jquery.smartmenus.keyboard.js?cdv=1074" type="text/javascript"></script>

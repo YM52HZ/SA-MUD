@@ -1,0 +1,48 @@
+<title>
+	Conexem Login
+</title>
+<script async="" src="//matomo.conexem.com/matomo.js"></script>
+<script type="text/javascript">
+        window.onload = function ()
+        {
+            if (top.location.href != self.location.href)
+                top.location = "/Portal/Login.aspx";
+        }
+</script>
+<form method="post" action="./Login.aspx" id="MainForm">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="s75DJGIirJSrgiqhPp9tMlqucimCU9nGr8OK1hpAZ+O5FWmIX3KxB3OXBfkbvOP+b1TP8pfI75B2XSc25CE3bvNj7bwsMd66kE8cYEt9X+Q=">
+</div>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E3C57F22">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="TtNFy4O44iaTVlpK0CnAuWEIxSDc0//LE2aCahUHbiF932Zxz1l0jTPsLTmyOH0wSbd26k2PudhSJH59xECoSP9YwyMVvLGuPgskOjttY3IlHGyzMuuyDBktwPDu5/KWPFUuu6PdauHxRmP+X2e9Rg==">
+</div>
+<h4 class="pull-left">
+    Conexem Login 
+</h4>
+<p>
+    <i>Welcome to Conexem.  Please enter your login information.</i>
+</p>
+<p>
+    <i>You are only allowed three log in attempts before you are locked out of the application.</i>
+</p>
+<div class="form-group">
+    <label for="MainPlaceHolder_UserNameTextBox" class="col-md-1 col-xs-2 control-label font-size15">Email</label>
+    <div class="col-md-4 col-xs-6">
+        <input name="ctl00$MainPlaceHolder$UserNameTextBox" type="text" id="MainPlaceHolder_UserNameTextBox" tabindex="1" class="form-control" onkeydown="return checkSubmit(event);">
+    </div>
+</div>
+<div class="form-group">
+    <label for="MainPlaceHolder_PasswordTextBox" class="col-md-1 col-xs-2 control-label font-size15">Password</label>
+    <div class="col-md-4 col-xs-6">
+        <input name="ctl00$MainPlaceHolder$PasswordTextBox" type="password" id="MainPlaceHolder_PasswordTextBox" tabindex="2" class="form-control" onkeydown="return checkSubmit(event);">
+    </div>
+</div>
+<button id="LoginLinkButton" type="button" onclick="LoginClient();" class="btn btn-default">
+    <i class="fa fa-key"></i>
+    Log In
+</button>
+<a id="ForgotPasswordHyperLink" href="../Portal/LoginRecovery.aspx" class="btn btn-default ml10 mr10">
+    <i class="fa fa-question"></i>
+    Forgot Password
+</a>

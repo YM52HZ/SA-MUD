@@ -1,0 +1,127 @@
+<html lang="en" style="--site-header-offset: 150px;"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Milan Historic District, Ohio, USA 14 day weather forecast</title><meta name="description" content="Forecasted weather conditions the coming 2 weeks for Milan Historic District"><meta name="robots" content="max-image-preview:large"><meta property="og:image" content="https://www.timeanddate.com/scripts/cityog.php?title=14-Day%20Weather%20Forecast%20for&amp;tint=0x007b7a&amp;city=Milan%20Historic%20District&amp;state=Ohio&amp;country=USA"><meta property="og:image:width" content="1366"><meta property="og:image:height" content="768"><meta property="og:type" content="website"><style>
+@font-face{font-family:iconfont;src:url("/common/fonts/iconfont.woff2?v8") format("woff2"),url("/common/fonts/iconfont.woff?v8") format("woff"),url("/common/fonts/iconfont.ttf?v8") format("truetype"),url("/common/fonts/iconfont.svg?v8#iconfont") format("svg");font-weight:400;font-style:normal}
+</style>
+
+<link rel="preload" href="/common/fonts/iconfont.woff2?v8" as="font" type="font/woff2" crossorigin="">
+<link rel="preconnect" href="https://c.tadst.com" crossorigin="">
+<link rel="preload" href="//c.tadst.com/com/common/global_46.css" as="style">
+<link rel="preload" href="/common/prebidtad.top.desk_25.js" as="script">
+<script src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" async=""></script>
+<script src="https://c.amazon-adsystem.com/aax2/apstag.js" async=""></script>
+<script src="https://btloader.com/tag?o=5174239513018368&amp;upapi=true" async=""></script>
+<script>
+
+AdMgr=(function(){var isLog=0,isSent=0,slots=[],slotsR=[],techs={"pb":1,"aps":1},isResent=0,techsR={"pb":1,"aps":1},vals={"gdpr":"na"};
+function isSecond(){return(document.referrer||'').indexOf('timeanddate')>0}
+function logAds(){if(isLog){return}
+if(!window.jcb||!window.TADhba){setTimeout(logAds,1000);
+return}
+isLog=1;
+jcb("/scripts/logads.php?d=d"+"&"+TADhba(),function(){})}
+AD={s:[],o:0};
+googletag=window.googletag||{};
+googletag.cmd=googletag.cmd||[];
+function push(f){googletag.cmd.push(f)}
+function set(n,v){vals[n]=v}
+function get(n){return vals[n]}
+function setTargeting(n,v){if(v){push(function(){googletag.pubads().setTargeting(n,v)})}}
+function send(){if(isSent)return;
+isSent=true;
+setTargeting("pbv",window.pbv);
+setTargeting("si",isSecond()?"2":"1");
+setTargeting("gdpr",get("gdpr"));
+if(!AdMgr.get('p1')){setTargeting('pf','074')}
+slots.forEach(function(o){if(o.t){for(let j=0;j<o.t.length;j++){t=o.t[j];
+if (t[0]!="pf"||!AdMgr.get('p1')){o.S && o.S.setTargeting(t[0],t[1])}}}});
+push(function(){googletag.enableServices();
+googletag.pubads().refresh(AD.s)})}
+function resend(){if(isResent)return;
+isResent=true;
+let o=slotsR[0];
+o.S.setTargeting('rot',''+o.r);
+googletag.pubads().refresh([o.S])}
+function rendered(g){setTimeout(logAds,1000)}
+function bidsIn(i){delete techs[i];
+if(Object.keys(techs).length==0){sendAdserverRequest()}}
+function bidsInR(i){delete techsR[i];
+if(Object.keys(techsR).length==0){resend()}}
+function addSlot(o){if (o.wm&&o.wm>window.innerWidth){o.wf.i=o.i;
+o=o.wf}
+o.r=0;
+o.a9=function(){return{slotID:o.i,slotName:o.n,sizes:o.s}}
+slots.push(o);
+if(o.css){let s=document.createElement('style');
+s.textContent=o.css;
+document.head.append(s)}}
+function refresh(o){if (o.r<3 && AdMgr.highBid){o.r++;
+slotsR=[o];
+setTimeout(resend,3000);
+pbjs.requestBids({timeout:2300,
+adUnitCodes:[o.n],
+bidsBackHandler:function(){try{pbjs.setTargetingForGPTAsync([o.n])}catch(e){}
+AdMgr.bidsInR('pb')}});
+TADaps.t=+new Date();apstag.fetchBids({slots:[o.a9()],timeout:2000,params:{adRefresh:'1'}},
+function(bids){AdMgr.push(function(){TADaps.b=[];
+TADaps.e=+new Date();
+apstag.setDisplayBids();
+AD.s.forEach(function(o){let c=0,z=o.getTargeting('amznbid');
+if(z&&z.length>0){c=z[0]}
+TADaps.b.push(c)});
+AdMgr.bidsInR('aps')})})}}
+function slot(i){return slots[i]}
+function a9slot(i){return slot(i).a9()}
+function gptSlot(i){let o=slot(i),j;
+if(o){o.S=googletag.defineSlot(o.n,o.s,o.i);
+o.S.addService(googletag.pubads());
+AD.s.push(o.S);
+if (o.ro){let e=document.getElementById(o.i);
+if(e){addEventListener("impressionViewableRotate",function(){refresh(o)}, true)}}}}
+function dispSlot(i){let o=slot(i);
+push(function(){googletag.display(o.i)})}
+push(function(){googletag.pubads().disableInitialLoad();
+googletag.pubads().addEventListener('slotRenderEnded',rendered)});
+return {addSlot:addSlot,
+slot:slot,
+a9slot:a9slot,
+gptSlot:gptSlot,
+dispSlot:dispSlot,
+bidsIn:bidsIn,
+bidsInR:bidsInR,
+push:push,
+setTargeting:setTargeting,
+send:send,
+set:set,
+get:get,
+rendered:rendered,
+isSecond:isSecond,
+done:function(){return isLog}}})();
+AdMgr.addSlot({n:'/1004254/tadcom_300x600',s:[[300,600],[300,250],[160,600],[120,600]],i:'div-gpt-com-300x600',t:[['pf','073']],wm:1440,wf:{n:'/1004254/com_160',s:[[160,600],[120,600]],i:'div-gpt-com-160x600',ro:1},ro:1,css:":root{--advert-sky-size:300px}"});AdMgr.addSlot({n:'/1004254/tadcom_970',s:[[970,90],[728,90]],i:'div-gpt-com-970x90-head',t:[['pf','064']],wm:1320,wf:{n:'/1004254/com728',s:[[728,90]],i:'div-gpt-com-728x90-head'}});
+var pbjs=pbjs||{};pbjs.que=pbjs.que||[];
+pbjs.bidderSettings={standard:{storageAllowed:true}};
+!function(a9,a,p){if(a[a9])return;function q(c,r){a[a9]._Q.push([c,r])}a[a9]={init:function(){q("i",arguments)},fetchBids:function(){q("f",arguments)},setDisplayBids:function(){},targetingKeys:function(){return[]},_Q:[]}}("apstag",window,document);
+function cmpEvent(t,s){if(s){let e=t.eventStatus;
+if(e=='useractioncomplete'||e=='tcloaded'){if (t.purpose.consents[1]){AdMgr.set("gdpr","acc")}else{AdMgr.set("gdpr","rej");
+AdMgr.set('p1',1)}
+consentDataReady()}}}
+function consentDataReady(){consentDataReady=function(){};
+pbjs.que.push(function(){if(AdMgr.get('p1')){pbjs.setConfig({'deviceAccess':false})}
+pbjs.addAdUnits([{code:AdMgr.slot(0).n,mediaTypes:{banner:{sizes:AdMgr.slot(0).s}},ortb2Imp:{ext:{gpid:'/1004254/tadcom_300x600#a3722'}},bids:[{bidder:'amx',params:{tagId:'dGltZWFuZGRhdGUuY29t'}},{bidder:'criteo',params:{zoneId:1698495}},{bidder:'medianet',params:{cid:'8CU692DPW',crid:'465741218'}},{bidder:'minutemedia',params:{org:'01h7zfmy49py',placementId:'300x600'}},{bidder:'oms',params:{publisherId:20895}},{bidder:'pubmatic',params:{adSlot:'4851007',publisherId:'157610'}},{bidder:'rise',params:{org:'6516aab5dd00540001482f61'}},{bidder:'rubicon',params:{accountId:'16448',siteId:'127484',zoneId:'2653396'}},{bidder:'sharethrough',params:{pkey:'xPWGnDqXZnqMeoflOGHfguLL'}},{bidder:'sovrn',params:{tagid:'422106'}}]},{code:AdMgr.slot(1).n,mediaTypes:{banner:{sizes:AdMgr.slot(1).s}},ortb2Imp:{ext:{gpid:'/1004254/tadcom_970#a3722'}},bids:[{bidder:'amx',params:{tagId:'dGltZWFuZGRhdGUuY29t'}},{bidder:'criteo',params:{zoneId:1702571}},{bidder:'medianet',params:{cid:'8CU692DPW',crid:'635764783'}},{bidder:'minutemedia',params:{org:'01h7zfmy49py',placementId:'970x90'}},{bidder:'oms',params:{publisherId:20895}},{bidder:'pubmatic',params:{adSlot:'4851008',publisherId:'157610'}},{bidder:'rise',params:{org:'6516aab5dd00540001482f61'}},{bidder:'rubicon',params:{accountId:'16448',siteId:'127484',zoneId:'2677290'}},{bidder:'sharethrough',params:{pkey:'MP4upq7RPYEkCaVYtECVCddt'}},{bidder:'sovrn',params:{tagid:'422101'}}]}]);
+pbjs.requestBids({bidsBackHandler:function(){var c=0,a,b,i,h=0,r=pbjs.getBidResponses();
+AdMgr.push(function(){pbjs.setTargetingForGPTAsync()});
+for(a in r){if(r.hasOwnProperty(a)){b=r[a].bids;
+for(i=0;i<b.length;i++){if(b[i].cpm){c++;
+h=Math.max(h,b[i].cpm)}}}}
+AdMgr.setTargeting("tadbid",""+c);
+AdMgr.highBid=h;
+AdMgr.bidsIn('pb')}}
+)});
+TADaps.t=+new Date();apstag.fetchBids({slots:[AdMgr.a9slot(0),AdMgr.a9slot(1)],timeout:1933,params:{adRefresh:'0'}},
+function(bids){AdMgr.push(function(){TADaps.e=+new Date();
+apstag.setDisplayBids();
+AD.s.forEach(function(o){let c=0,z=o.getTargeting('amznbid');
+if(z&&z.length>0){c=z[0]}
+TADaps.b.push(c)});
+AdMgr.bidsIn('aps')})})}
+pbjs.que.push(function(){pbjs.setConfig({s2sConfig:{accountId:'1',
+bidders:["amx"
+: rotate(300deg);"></canvas><div class="wstext">13</div></div></div><div id="ws_1" class="section divide" style="width: 79.6667px;"><div class="date" style="width: 557.667px;">Jul 13 – Jul 19</div><div class="prec"><div class="rain" style="height: 5.50333px; opacity: 0.59;"></div><div class="text" style="bottom: 0px;">0.2</div></div><div class="tempBox" style="height: 81.6176px; top: 117.647px;"></div><div class="tempLow low" style="top: 199.265px;">Lo:70</div><div class="time">Sun, 13</div><div class="wicon" data-icon="22" style="transform: translateY(47.6471px);"></div><div class="temp low" style="top: 102.647px;">Hi:85</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(360deg);"></canvas><div class="wstext">10</div></div></div><div id="ws_2" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 9.35567px; opacity: 0.67;"></div><div class="text" style="bottom: 0px;">0.34</div></div><div class="tempBox" style="height: 97.9412px; top: 123.088px;"></div><div class="tempLow low" style="top: 221.029px;">Lo:66</div><div class="time">Mon, 14</div><div class="wicon" data-icon="33" style="transform: translateY(53.0882px);"></div><div class="temp low" style="top: 108.088px;">Hi:84</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(350deg);"></canvas><div class="wstext">3</div></div></div><div id="ws_3" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 130.588px; top: 90.4412px;"></div><div class="tempLow low" style="top: 221.029px;">Lo:66</div><div class="time">Tue, 15</div><div class="wicon" data-icon="4" style="transform: translateY(20.4412px);"></div><div class="temp low" style="top: 75.4412px;">Hi:90</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(420deg);"></canvas><div class="wstext">2</div></div></div><div id="ws_4" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 2.20133px; opacity: 0.46;"></div><div class="text" style="bottom: 0px;">0.08</div></div><div class="tempBox" style="height: 119.706px; top: 90.4412px;"></div><div class="tempLow low" style="top: 210.147px;">Lo:68</div><div class="time">Wed, 16</div><div class="wicon" data-icon="33" style="transform: translateY(20.4412px);"></div><div class="temp low" style="top: 75.4412px;">Hi:90</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(330deg);"></canvas><div class="wstext">4</div></div></div><div id="ws_5" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 6.05367px; opacity: 0.56;"></div><div class="text" style="bottom: 0px;">0.22</div></div><div class="tempBox" style="height: 59.8529px; top: 144.853px;"></div><div class="tempLow low" style="top: 204.706px;">Lo:69</div><div class="time">Thu, 17</div><div class="wicon" data-icon="22" style="transform: translateY(74.8529px);"></div><div class="temp low" style="top: 129.853px;">Hi:80</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(90deg);"></canvas><div class="wstext">8</div></div></div><div id="ws_6" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 5.50333px; opacity: 0.56;"></div><div class="text" style="bottom: 0px;">0.2</div></div><div class="tempBox" style="height: 59.8529px; top: 172.059px;"></div><div class="tempLow low" style="top: 231.912px;">Lo:64</div><div class="time">Fri, 18</div><div class="wicon" data-icon="33" style="transform: translateY(102.059px);"></div><div class="temp low" style="top: 157.059px;">Hi:75</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(440deg);"></canvas><div class="wstext">10</div></div></div><div id="ws_7" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 76.1765px; top: 172.059px;"></div><div class="tempLow low" style="top: 248.235px;">Lo:61</div><div class="time">Sat, 19</div><div class="wicon" data-icon="1" style="transform: translateY(102.059px);"></div><div class="temp low" style="top: 157.059px;">Hi:75</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(440deg);"></canvas><div class="wstext">6</div></div></div><div id="ws_8" class="section divide" style="width: 79.6667px;"><div class="date" style="width: 557.667px;">Jul 20 – Jul 26</div><div class="tempBox" style="height: 103.382px; top: 161.176px;"></div><div class="tempLow low" style="top: 264.559px;">Lo:58</div><div class="time">Sun, 20</div><div class="wicon" data-icon="7" style="transform: translateY(91.1765px);"></div><div class="temp low" style="top: 146.176px;">Hi:77</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(390deg);"></canvas><div class="wstext">5</div></div></div><div id="ws_9" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 1.10067px; opacity: 0.45;"></div><div class="text" style="bottom: 0px;">0.04</div></div><div class="tempBox" style="height: 92.5px; top: 161.176px;"></div><div class="tempLow low" style="top: 253.676px;">Lo:60</div><div class="time">Mon, 21</div><div class="wicon" data-icon="21" style="transform: translateY(91.1765px);"></div><div class="temp low" style="top: 146.176px;">Hi:77</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(310deg);"></canvas><div class="wstext">3</div></div></div><div id="ws_10" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 108.824px; top: 144.853px;"></div><div class="tempLow low" style="top: 253.676px;">Lo:60</div><div class="time">Tue, 22</div><div class="wicon" data-icon="1" style="transform: translateY(74.8529px);"></div><div class="temp low" style="top: 129.853px;">Hi:80</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(120deg);"></canvas><div class="wstext">14</div></div></div><div id="ws_11" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 119.706px; top: 123.088px;"></div><div class="tempLow low" style="top: 242.794px;">Lo:62</div><div class="time">Wed, 23</div><div class="wicon" data-icon="1" style="transform: translateY(53.0882px);"></div><div class="temp low" style="top: 108.088px;">Hi:84</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(180deg);"></canvas><div class="wstext">8</div></div></div><div id="ws_12" class="section" style="width: 79.6667px;"><div class="prec"><div class="rain" style="height: 3.02683px; opacity: 0.82;"></div><div class="text" style="bottom: 0px;">0.11</div></div><div class="tempBox" style="height: 114.265px; top: 123.088px;"></div><div class="tempLow low" style="top: 237.353px;">Lo:63</div><div class="time">Thu, 24</div><div class="wicon" data-icon="21" style="transform: translateY(53.0882px);"></div><div class="temp low" style="top: 108.088px;">Hi:84</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(330deg);"></canvas><div class="wstext">5</div></div></div><div id="ws_13" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 108.824px; top: 128.529px;"></div><div class="tempLow low" style="top: 237.353px;">Lo:63</div><div class="time">Fri, 25</div><div class="wicon" data-icon="4" style="transform: translateY(58.5294px);"></div><div class="temp low" style="top: 113.529px;">Hi:83</div><div class="wind"><canvas class="wsicon" width="40" height="40" style="transform: rotate(440deg);"></canvas><div class="wstext">10</div></div></div><div id="ws_14" class="section" style="width: 79.6667px;"><div class="tempBox" style="height: 114.265px; top: 123.088px;"></div><div class="tempLow low" style="top: 237.353px;">Lo:63</div><div class="time">Sat, 26</div><div class="wicon" data-icon="4" style="transfor

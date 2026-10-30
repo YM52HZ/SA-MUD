@@ -1,0 +1,861 @@
+<html lang="en"><head>
+        <meta charset="UTF-8">
+        <link rel="icon" href="data:,">
+        <meta name="format-detection" content="telephone=no">
+        
+        <title>(ad)apt</title>
+        <style>
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                width: 100%;
+                overflow: hidden;
+            }
+            p:first-child { margin-top: 0; }
+            p:last-child { margin-bottom: 0; }
+            #root {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+            }
+        </style>
+        <script>
+            window.ADAPT = {
+    "ad": {
+        "conditionalStates": {
+            "image-eathmd_layout-09jcyx": {
+                "visible": true,
+                "position": {
+                    "top": "14%",
+                    "left": "11.6%",
+                    "width": "60.9%",
+                    "height": "72%",
+                    "rotate": "0deg"
+                },
+                "styles": {
+                    "backgroundPosition": "bottom left",
+                    "backgroundImage": "smithlegal_logo-image-1kvlkk_layout1.png?cb=LKjB2wZN"
+                },
+                "id": "image-eathmd_layout-09jcyx",
+                "layout": "layout-09jcyx",
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                }
+            },
+            "text-4j8igg_layout-fyqj2b": {
+                "visible": true,
+                "position": {
+                    "width": "32%",
+                    "top": "83.6%",
+                    "left": "34%",
+                    "rotate": "0deg",
+                    "height": "12%"
+                },
+                "styles": {
+                    "fontSize": "3.2vw",
+                    "lineHeight": "1.2",
+                    "fontFamily": "Lato",
+                    "fontWeight": "normal",
+                    "borderWidth": "0px",
+                    "color": "#FFFFFF",
+                    "backgroundColor": "#183048"
+                },
+                "attributes": {
+                    "content": "<p>Learn More Now</p>",
+                    "fontSource": "google",
+                    "fontFallback": "sans-serif",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "id": "text-4j8igg_layout-fyqj2b",
+                "layout": "layout-fyqj2b"
+            },
+            "text-4j8igg_layout-5vvmpb": {
+                "position": {
+                    "left": "35%",
+                    "width": "30%",
+                    "top": "82.8%",
+                    "rotate": "0deg",
+                    "height": "13.6%"
+                },
+                "styles": {
+                    "lineHeight": "1",
+                    "fontSize": "4.5vw",
+                    "fontFamily": "Lato",
+                    "fontWeight": "normal",
+                    "borderWidth": "0px",
+                    "color": "#FFFFFF",
+                    "backgroundColor": "#183048"
+                },
+                "attributes": {
+                    "content": "<p>Learn <br/>More Now</p>",
+                    "fontSource": "google",
+                    "fontFallback": "sans-serif",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "id": "text-4j8igg_layout-5vvmpb",
+                "layout": "layout-5vvmpb",
+                "visible": true
+            },
+            "image-988l2p_layout-fyqj2b": {
+                "visible": true,
+                "position": {
+                    "left": "1.6489583333333329%",
+                    "top": "35.2%",
+                    "width": "96.7%",
+                    "height": "21.6%",
+                    "rotate": "0deg"
+                },
+                "styles": {
+                    "backgroundPosition": "center",
+                    "backgroundImage": "smithlegal_logo-image-1kvlkk_layout1.png?cb=LKjB2wZN"
+                },
+                "id": "image-988l2p_layout-fyqj2b",
+                "layout": "layout-fyqj2b",
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                }
+            },
+            "image-683p5h_layout-dmewui": {
+                "visible": true,
+                "position": {
+                    "top": "41.8%",
+                    "left": "7.5%",
+                    "width": "85%",
+                    "height": "6.2%",
+                    "rotate": "0deg"
+                },
+                "styles": {
+                    "backgroundPosition": "center",
+                    "backgroundImage": "smithlegal_logo-image-1kvlkk_layout1.png?cb=LKjB2wZN"
+                },
+                "id": "image-683p5h_layout-dmewui",
+                "layout": "layout-dmewui",
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                }
+            },
+            "text-kc2ik9_layout1": {
+                "styles": {
+                    "fontSize": "8vw",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "letterSpacing": "2px",
+                    "borderRadius": "50px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                },
+                "attributes": {
+                    "content": "<p>Adoption</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "visible": true,
+                "position": {
+                    "top": "59.8%",
+                    "left": "8.3%",
+                    "width": "85%",
+                    "height": "13.2%",
+                    "rotate": "0deg"
+                },
+                "id": "text-kc2ik9_layout1",
+                "layout": "layout1"
+            },
+            "text-kc2ik9_layout-fyqj2b": {
+                "styles": {
+                    "fontSize": "6.5vw",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "letterSpacing": "2px",
+                    "borderRadius": "50px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                },
+                "attributes": {
+                    "content": "<p>Adoption</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "visible": true,
+                "position": {
+                    "left": "8.7%",
+                    "width": "82.3%",
+                    "top": "60.4%",
+                    "height": "17.2%",
+                    "rotate": "0deg"
+                },
+                "id": "text-kc2ik9_layout-fyqj2b",
+                "layout": "layout-fyqj2b"
+            },
+            "text-kc2ik9_layout-09jcyx": {
+                "styles": {
+                    "fontSize": "4.5vw",
+                    "letterSpacing": "1px",
+                    "lineHeight": "1.1",
+                    "boxShadow": "0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)",
+                    "color": "rgb(66, 151, 238)",
+                    "borderRadius": "50px",
+       
+jcyx": {
+                "attributes": {
+                    "content": "<p>Will and Estate <br/>Planning</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "styles": {
+                    "fontSize": "3.5vw",
+                    "lineHeight": "1.1",
+                    "letterSpacing": "1.5px",
+                    "boxShadow": "0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24)",
+                    "color": "rgb(66, 151, 238)",
+                    "borderRadius": "50px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600"
+                },
+                "position": {
+                    "height": "70%",
+                    "width": "41%",
+                    "top": "15%",
+                    "left": "32%",
+                    "rotate": "0deg"
+                },
+                "visible": true,
+                "id": "text-qroti2_layout-09jcyx",
+                "layout": "layout-09jcyx"
+            },
+            "rectangle-foghzu_layout-09jcyx": {
+                "id": "rectangle-foghzu_layout-09jcyx",
+                "layout": "layout-09jcyx",
+                "visible": true,
+                "attributes": [],
+                "styles": {
+                    "borderWidth": "1px",
+                    "borderStyle": "solid",
+                    "borderColor": "#000000"
+                },
+                "position": {
+                    "left": "0%",
+                    "top": "0%",
+                    "width": "100%",
+                    "height": "100%",
+                    "rotate": "0deg"
+                }
+            },
+            "scene-se8vvg_layout-09jcyx": {
+                "id": "scene-se8vvg_layout-09jcyx",
+                "layout": "layout-09jcyx",
+                "position": {
+                    "left": "0%",
+                    "top": "0%",
+                    "width": "100%",
+                    "height": "100%",
+                    "rotate": "0deg"
+                },
+                "attributes": [],
+                "styles": {
+                    "color": "#333333"
+                },
+                "visible": true
+            },
+            "scene-i27u42_layout-09jcyx": {
+                "id": "scene-i27u42_layout-09jcyx",
+                "layout": "layout-09jcyx",
+                "position": {
+                    "left": "0%",
+                    "top": "0%",
+                    "width": "100%",
+                    "height": "100%",
+                    "rotate": "0deg"
+                },
+                "attributes": [],
+                "styles": {
+                    "color": "#333333"
+                },
+                "visible": true
+            },
+            "text-kc2ik9_layout-dmewui": {
+                "visible": true,
+                "styles": {
+                    "borderRadius": "15px",
+                    "fontSize": "15vw",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "letterSpacing": "2px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                },
+                "attributes": {
+                    "content": "<p>Adoption</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "position": {
+                    "top": "48.8%",
+                    "left": "8.1%",
+                    "width": "85%",
+                    "height": "20%",
+                    "rotate": "0deg"
+                },
+                "id": "text-kc2ik9_layout-dmewui",
+                "layout": "layout-dmewui"
+            },
+            "text-k1vblt_layout-dmewui": {
+                "visible": true,
+                "styles": {
+                    "borderRadius": "15px",
+                    "fontSize": "12vw",
+                    "letterSpacing": "1px",
+                    "lineHeight": "1.1",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600"
+                },
+                "attributes": {
+                    "content": "<p>Termination of  Parental Rights</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "position": {
+                    "top": "48.8%",
+                    "left": "8.1%",
+                    "width": "85%",
+                    "height": "19.8%",
+                    "rotate": "0deg"
+                },
+                "id": "text-k1vblt_layout-dmewui",
+                "layout": "layout-dmewui"
+            },
+            "text-gytt49_layout-dmewui": {
+                "attributes": {
+                    "content": "<p><b>Guardianship/ Conservatorship </b><br/>(child and adult)</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "styles": {
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "normal",
+                    "borderRadius": "15px",
+                    "fontSize": "10vw",
+                    "lineHeight": "1.5",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "backgroundColor": "#e3f0fc"
+                },
+                "visible": true,
+                "position": {
+                    "left": "7.5%",
+                    "top": "48.8%",
+                    "width": "85%",
+                    "height": "20.3%",
+                    "rotate": "0deg"
+                },
+                "id": "text-gytt49_layout-dmewui",
+                "layout": "layout-dmewui"
+            },
+            "image-6495vt_layout-dmewui": {
+                "visible": true,
+                "position": {
+                    "left": "-180.94949188232422%",
+                    "top": "-7.2%",
+                    "width": "461.9%",
+                    "height": "112.8%",
+                    "rotate": "0deg"
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "id": "image-6495vt_layout-dmewui",
+                "layout": "layout-dmewui",
+                "styles": {
+                    "backgroundImage": "circle-bg-image-f5dkdj_layout1.svg?cb=fqNl9RGn",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                }
+            },
+            "image-gwziia_layout-dmewui": {
+                "visible": true,
+                "styles": {
+                    "backgroundImage": "smithlegal_logo-white-image-hztuy5_layout1.png?cb=QuoQeTvk",
+                    "backgroundPosition": "bottom"
+                },
+                "position": {
+                    "top": "80.2%",
+                    "left": "7.5%",
+                    "width": "85%",
+                    "height": "5.8%",
+                    "rotate": "0deg"
+                },
+2b",
+                "styles": {
+                    "backgroundImage": "estate-3_2-image-51p4ps_layout-fyqj2b.jpg?cb=XSrS1Wzu",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "visible": true
+            },
+            "image-51p4ps_layout-ydyec6": {
+                "styles": {
+                    "backgroundImage": "estate-3_2-image-51p4ps_layout-fyqj2b.jpg?cb=XSrS1Wzu",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "position": {
+                    "left": "29.4%",
+                    "top": "-54.4%",
+                    "width": "19.9%",
+                    "height": "184.4%",
+                    "rotate": "0deg"
+                },
+                "id": "image-51p4ps_layout-ydyec6",
+                "layout": "layout-ydyec6",
+                "visible": true
+            },
+            "image-row9te_layout-fyqj2b": {
+                "position": {
+                    "height": "103.6%",
+                    "width": "100%",
+                    "left": "0%",
+                    "top": "-28.4%",
+                    "rotate": "0deg"
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "id": "image-row9te_layout-fyqj2b",
+                "layout": "layout-fyqj2b",
+                "styles": {
+                    "backgroundImage": "guardian-3_2-image-row9te_layout-fyqj2b.jpg?cb=p1p1dp6s",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "visible": true
+            },
+            "image-row9te_layout-ydyec6": {
+                "visible": true,
+                "styles": {
+                    "backgroundImage": "guardian-3_2-image-row9te_layout-fyqj2b.jpg?cb=p1p1dp6s",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "position": {
+                    "left": "29.4%",
+                    "top": "-54.4%",
+                    "width": "19.9%",
+                    "height": "184.4%",
+                    "rotate": "0deg"
+                },
+                "id": "image-row9te_layout-ydyec6",
+                "layout": "layout-ydyec6"
+            },
+            "image-7xvh1m_layout-fyqj2b": {
+                "position": {
+                    "height": "103.6%",
+                    "width": "100%",
+                    "left": "0%",
+                    "top": "-28.4%",
+                    "rotate": "0deg"
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "id": "image-7xvh1m_layout-fyqj2b",
+                "layout": "layout-fyqj2b",
+                "styles": {
+                    "backgroundImage": "separation-3_2-image-7xvh1m_layout-fyqj2b.jpg?cb=2a1cI7FX",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "visible": true
+            },
+            "image-7xvh1m_layout-ydyec6": {
+                "visible": true,
+                "styles": {
+                    "backgroundImage": "separation-3_2-image-7xvh1m_layout-fyqj2b.jpg?cb=2a1cI7FX",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "position": {
+                    "left": "29.4%",
+                    "top": "-54.4%",
+                    "width": "19.9%",
+                    "height": "184.4%",
+                    "rotate": "0deg"
+                },
+                "id": "image-7xvh1m_layout-ydyec6",
+                "layout": "layout-ydyec6"
+            },
+            "image-s05eyj_layout-fyqj2b": {
+                "position": {
+                    "height": "103.6%",
+                    "top": "-28.4%",
+                    "left": "0%",
+                    "width": "100%",
+                    "rotate": "0deg"
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "id": "image-s05eyj_layout-fyqj2b",
+                "layout": "layout-fyqj2b",
+                "styles": {
+                    "backgroundImage": "divorce-3_2-image-s05eyj_layout-fyqj2b.jpg?cb=olaXyBip",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "visible": true
+            },
+            "image-s05eyj_layout-ydyec6": {
+                "visible": true,
+                "styles": {
+                    "backgroundImage": "divorce-3_2-image-s05eyj_layout-fyqj2b.jpg?cb=olaXyBip",
+                    "backgroundPosition": "center",
+                    "imageRendering": ""
+                },
+                "attributes": {
+                    "backgroundImageStyle": "contain"
+                },
+                "position": {
+                    "left": "29.4%",
+                    "top": "-54.4%",
+                    "width": "19.9%",
+                    "height": "184.4%",
+                    "rotate": "0deg"
+                },
+                "id": "image-s05eyj_layout-ydyec6",
+                "layout": "layout-ydyec6"
+            },
+            "text-kc2ik9_layout-5vvmpb": {
+                "visible": true,
+                "position": {
+                    "left": "4%",
+                    "width": "92%",
+                    "top": "60.4%",
+                    "height": "15.2%",
+                    "rotate": "0deg"
+                },
+                "styles": {
+                    "fontSize": "6.5vw",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "letterSpacing": "2px",
+                    "borderRadius": "50px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                },
+                "attributes": {
+                    "content": "<p>Adoption</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "id": "text-kc2ik9_layout-5vvmpb",
+                "layout": "layout-5vvmpb"
+            },
+            "text-k1vblt_layout-5vvmpb": {
+                "styles": {
+                    "fontSize": "5.3vw",
+                    "letterSpacing": "0.5px",
+                    "lineHeight": "1.1",
+                    "boxShadow": "0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)",
+                    "color": "rgb(66, 151, 238)",
+                    "borderRadius": "50px",
+                    "backgroundColor": "#e3f0fc",
+                    "fontFamily": "Playfair Display",
+                    "fontWeight": "600"
+                },
+                "attributes": {
+                    "content": "<p>Termination of Parental Rights</p>",
+                    "fontSource": "google",
+                    "fontFallback": "serif",
+                    "autoFill": "no",
+                    "horizontalAlignment": "center",
+                    "verticalAlignment": "center"
+                },
+                "visible": true,
+                "position": {
+                    "left": "4%",
+                    "width": "92%",
+                    "top": "60.4%",
+                    "height": "15.
+                }
+                    }
+                ],
+                "id": "text-k1vblt"
+            },
+            "text-gytt49": {
+                "delay": 8100,
+                "duration": 2000,
+                "animations": [
+                    {
+                        "duration": 300,
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "-50%"
+                        }
+                    },
+                    {
+                        "duration": 300,
+                        "name": "out",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "50%"
+                        }
+                    }
+                ],
+                "id": "text-gytt49"
+            },
+            "image-6495vt": {
+                "delay": 12800,
+                "duration": 1700,
+                "animations": [
+                    {
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "duration": 500,
+                        "styles": {
+                            "opacity": "0",
+                            "scaleX": "0.8",
+                            "scaleY": "0.8",
+                            "translateX": "10%",
+                            "translateY": "10%"
+                        }
+                    }
+                ],
+                "id": "image-6495vt"
+            },
+            "image-gwziia": {
+                "delay": 12800,
+                "duration": 1700,
+                "animations": [
+                    {
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "duration": 500,
+                        "styles": {
+                            "opacity": "0"
+                        }
+                    }
+                ],
+                "id": "image-gwziia"
+            },
+            "text-2g6cca": {
+                "delay": 12800,
+                "duration": 1700,
+                "animations": [
+                    {
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "duration": 500,
+                        "styles": {
+                            "opacity": "0",
+                            "scaleX": "0.8",
+                            "scaleY": "0.8",
+                            "translateX": "10%",
+                            "translateY": "10%"
+                        }
+                    }
+                ],
+                "id": "text-2g6cca"
+            },
+            "text-ensp2o": {
+                "duration": 2000,
+                "delay": 1200,
+                "animations": [
+                    {
+                        "duration": 300,
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "-50%"
+                        }
+                    },
+                    {
+                        "duration": 300,
+                        "name": "out",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "50%"
+                        }
+                    }
+                ],
+                "id": "text-ensp2o"
+            },
+            "image-5ezqxg": {
+                "duration": 400,
+                "delay": 0,
+                "animations": [
+                    {
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "duration": 500,
+                        "styles": {
+                            "opacity": "0",
+                            "scaleX": "0.8",
+                            "scaleY": "0.8",
+                            "translateX": "10%",
+                            "translateY": "10%"
+                        }
+                    },
+                    {
+                        "styles": {
+                            "translateY": "17.7%",
+                            "skewX": "0deg",
+                            "scaleY": "0.655",
+                            "scaleX": "0.655",
+                            "rotate": "0deg",
+                            "translateX": -43
+                        },
+                        "name": "out",
+                        "duration": 500,
+                        "easing": "easeOutSine"
+                    }
+                ],
+                "id": "image-5ezqxg"
+            },
+            "text-onv1zl": {
+                "delay": 800,
+                "duration": 100,
+                "animations": [
+                    {
+                        "styles": {
+                            "translateX": "103.2%",
+                            "rotate": "0deg",
+                            "scaleX": 1,
+                            "scaleY": 1,
+                            "translateY": 0
+                        },
+                        "name": "out",
+                        "duration": 500,
+                        "easing": "easeOutSine"
+                    }
+                ],
+                "id": "text-onv1zl"
+            },
+            "scene-se8vvg": {
+                "delay": 0,
+                "duration": 5000,
+                "animations": [
+                    {
+                        "name": "in",
+                        "duration": 0,
+                        "styles": {
+                            "opacity": "0"
+                        }
+                    }
+                ],
+                "id": "scene-se8vvg"
+            },
+            "scene-i27u42": {
+                "delay": 0,
+                "duration": 5000,
+                "animations": [
+                    {
+                        "name": "in",
+                        "duration": 0,
+                        "styles": {
+                            "opacity": "0"
+                        }
+                    }
+                ],
+                "id": "scene-i27u42"
+            },
+            "text-qroti2": {
+                "delay": 10400,
+                "duration": 2100,
+                "animations": [
+                    {
+                        "duration": 300,
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "-50%"
+                        }
+                    },
+                    {
+                        "duration": 300,
+                        "name": "out",
+                        "easing": "easeInOutQuad",
+                        "styles": {
+                            "opacity": "0",
+                            "translateY": "50%"
+                        }
+                    }
+                ],
+                "id": "text-qroti2"
+            },
+            "image-x7hvhh": {
+                "duration": 400,
+                "delay": 0,
+                "animations": [
+                    {
+                        "name": "in",
+                        "easing": "easeInOutQuad",
+                        "duration": 500,
+                        "styles": {
+                            "opacity": "0",
+                            "scaleX": "0.8",
+                            "scaleY": "0.8",
+                            "translateX": "10%",
+                            "translateY": "10%"
+                        }
+                    },
+                    {
+                        "styles": {
+                            "translateY": "251.5%",
+                            "translateX": "-3%",
+                            "scaleY": "0.65",
+                            "scaleX": "0.65",
+
+me=&amp;orientation=landscape&amp;platform=desktop&amp;size=1366x683&amp;site=&amp;url=https%3A%2F%2Fwww.gannett-cdn.com%2Fgps%2Fapplications%2Fadapt%2Fpublished%2F2023%2F02%2Fsmith-legal%2Frl-4011946%2Findexa.html"></div></body></html>

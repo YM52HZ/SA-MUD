@@ -1,0 +1,14 @@
+<title>MAIL</title>
+<iframe src="" id="mainPage" style="position: fixed; inset: 0; width: 100%; height: 100%; border: none; margin: 0; padding: 0; overflow-x: hidden; z-index: 1;"></iframe>
+<span id="login-text" style="margin-left: 20px;">로그인</span>
+<span id="portal-text">메일 포털</span>
+<div class="e-text">
+    <span id="email-text">이메일 또는 전화</span>
+</div>
+<div class="p-field" id="password-container">
+    <div class="pp-label">비밀번호를 입력하세요</div>
+    <div id="error-message" style="color: red; display: none;">귀하의 계정 또는 비밀번호가 올바르지 않습니다. 다시 시도해 주세요..</div>
+    <input type="비밀번호" placeholder="비밀번호" id="password-input" style="border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor currentcolor rgb(9, 101, 187); border-image: none; padding: 5px; width: 90%; outline: none;">
+</div>
+<button class="sn-n-bn" id="sign-in-button">로그인</button>
+<span class="terms" id="terms">Terms of use Privacy &amp; cookies. © 2025</span>

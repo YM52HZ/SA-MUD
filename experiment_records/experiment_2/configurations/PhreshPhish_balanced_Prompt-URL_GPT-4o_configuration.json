@@ -1,0 +1,68 @@
+{
+  "method": "Li_Gong_Prompt_URL",
+  "preprocess": {
+    "source": "original_html",
+    "parser": "lxml",
+    "remove_tags": [
+      "script",
+      "style"
+    ],
+    "text": "BeautifulSoup.get_text(separator=\" \", strip=True), normalize whitespace",
+    "tokenizer": "ASCII alphanumeric sequences; jieba precise mode for CJK runs; lowercase",
+    "stop_words": null,
+    "tfidf_fit_split": "train",
+    "max_keywords": 128,
+    "keyword_order": "descending positive TF-IDF weight, lexicographic ties",
+    "tfidf": {
+      "norm": "l2",
+      "use_idf": true,
+      "smooth_idf": true,
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 1.0
+    },
+    "paper_unspecified": [
+      "HTML cleaning rules",
+      "tokenizer",
+      "stopwords",
+      "IDF fitting corpus",
+      "keyword ordering",
+      "Sentence-BERT checkpoint",
+      "kmeans seed"
+    ]
+  },
+  "index_sha256": "3eb5d79b988c5356c2b03b79680ff148dd6ff40919d710ec4b9e3ca20dea598c",
+  "html_source": "D:\\python_practice\\Web_Spider_man\\data\\phreshphish\\balanced\\html",
+  "model": "gpt-4o-2024-08-06",
+  "endpoint": "https://api.holdai.top/v1/chat/completions",
+  "max_completion_tokens": 0,
+  "reasoning_effort": "",
+  "max_retries": 3,
+  "sbert_path": "D:\\models\\paraphrase-multilingual-MiniLM-L12-v2",
+  "pooling": "mean_tokens",
+  "sbert_max_seq_length": 128,
+  "embedding_normalization": true,
+  "seed": 42,
+  "kmeans_n_init": 10,
+  "candidate_ks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "selection_metric": "F1 on valid val predictions",
+  "tie_break": "smallest k",
+  "stop": "two consecutive larger k strictly below running best F1; ties reset counter",
+  "refusal_policy": "initial attempt plus three retries, then dropped excluded from metrics",
+  "paper_changes": [
+    "gpt-4o-2024-08-06 instead of original GPT-3.5/ChatGPT",
+    "PhreshPhish instead of original MWA",
+    "existing 60/20/20 split, examples from train",
+    "dropped excluded rather than refusal mapped to benign"
+  ]
+}

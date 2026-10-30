@@ -1,0 +1,27 @@
+<title>Apricot Login</title>
+<title>Apricot</title>
+<form id="loginForm" action="/auth/check" onsubmit="return checkBeforeSubmit()" method="POST">
+      <label for="username">Username</label>
+      <input id="username" name="username" placeholder="yourname@email.com" value="" tabindex="0" type="text">
+      <p>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="your password" tabindex="0">
+        <i class="fa fa-solid fa-eye-slash" id="loginToggle" style="margin-left: -30px; margin-top: 10px; position: absolute" tabindex="0" onclick="togglePass(this)">
+        </i>
+      </p>
+        <div id="form__bottom">
+              <button class="button login__screen" id="login__button" placeholder="yourname@email.com" type="submit">Log In to Apricot</button>
+            <a class="forgot inlineInputText" href="/auth/forget" tabindex="0">Forgot Password</a>
+    </div>
+      <a class="server-list__icon active-flag" href="https://apricot.socialsolutions.com/auth" aria-label="Switch to US Server" tabindex="0">
+        <img src="/images/icon/us.svg" alt="Switch to US Server">
+      </a>
+      <a class="server-list__icon " href="https://apricotsoftware.co.uk/auth" aria-label="Switch to UK Server" tabindex="0">
+        <img src="/images/icon/gb.svg" alt="Switch to UK Server">
+      </a>
+      <a class="server-list__icon " href="https://apricotsoftware.ca/auth" aria-label="Switch to CA Server" tabindex="0">
+        <img src="/images/icon/ca.svg" alt="Switch to CA Server">
+      </a>
+      <a class="server-list__icon " href="https://apricot.socialsolutionsau.com/auth" aria-label="Switch to AUS Server" tabindex="0">
+          <img src="/images/icon/aus.svg" alt="Switch to AUS Server">
+        </a>

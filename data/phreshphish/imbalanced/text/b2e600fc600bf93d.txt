@@ -1,0 +1,241 @@
+<html ng-app="messageViewer" id="messageContentViewerFrame">
+<head></head>
+<body ng-controller="IframeCtrl" id="messageContentViewerBody">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,700" rel="stylesheet" type="text/css">
+    <div id="messageBody"></div>
+    <script>
+        (function () {
+            var messageBody;
+            var originalData;
+            var originalMode;
+            var lastData;
+            var lastMode;
+
+            window.addEventListener('storage', onStorageEvent);
+            window.setHTML = doSetHtml;
+            window.allowTracker = allowTracker;
+            document.addEventListener("copy", onCopy);
+
+            function doSetHtml(data, mode) {
+                // We track a signature of the last iframe contents loaded so that we avoid double-setting the html contents
+                data = data || {};
+                const newData = JSON.stringify(
+                    {
+                        messageId: data.messageID,
+                        ownerEmailAddress: data.ownerEmailAddress,
+                        folder: data.folder,
+                        uid: data.uid,
+                        messagePlainText: data.messagePlainText,
+                        messageHTML: data.messageHTML,
+                        meetingDescription: data.meetingInfo && data.meetingInfo.description,
+                    });
+                if (lastData == newData && lastMode == mode)
+                    return;
+
+                lastData = newData;
+                lastMode = mode;
+                originalData = data;
+                originalMode = mode;
+                var retVal = applyTheme();
+
+                setTimeout(function () {
+                    window.scrollTo(0, 0);
+                });
+
+                return retVal;
+            }
+
+            function renderBody() {
+                var bodyElement = document.getElementById("messageContentViewerBody");
+                var sp = bodyElement && bodyElement.scrollTop;
+                bodyElement.classList.remove("invite-description");
+                let data = originalData;
+
+                if (messageBody == undefined)
+                    messageBody = document.getElementById('messageBody');
+
+                let noContentText = "[" + (originalData.translations && originalData.translations.MESSAGE_HAS_NO_TEXT_CONTENT) + "]";
+                let noContentHtml = "[" + (originalData.translations && originalData.translations.MESSAGE_HAS_NO_HTML_CONTENT) + "]";
+
+                switch (originalMode) {
+                    case 'text':
+                        messageBody.innerHTML = "";
+                        messageBody.innerText = (originalData.messagePlainText || '').trim() || noContentText;
+                        setReportData();
+                        break;
+                    case 'raw':
+                        messageBody.innerText = "";
+                        messageBody.innerHTML = "<pre><span>" + htmlEscape(originalData.raw) + "</span></pre>";
+                        break;
+                    case 'hdr':
+                        messageBody.innerText = "";
+                        messageBody.innerHTML = "<pre><span>" + htmlEscape(originalData.hdr) + "</span></pre>";
+                        break;
+                    case 'header':
+                        messageBody.innerText = "";
+                        messageBody.innerHTML = "<pre class='headers'>" + drawHeader(originalData.header) + "</pre>";
+                        break;
+                    case "invite":
+                        if (originalData.meetingInfo && originalData.meetingInfo.description) {
+                            messageBody.innerText = "";
+                            messageBody.innerHTML = originalData.meetingInfo.description;
+                            setLinkTargets(messageBody);
+                        } else if (originalData.messageHTML == undefined) {
+                            messageBody.innerText = "";
+                            messageBody.innerHTML = htmlEscape(originalData.messagePlainText);
+                        } else {
+                            const html = originalData.messageHTML;
+                            messageBody.innerText = "";
+                            messageBody.innerHTML = html;
+                            setLinkTargets(messageBody);
+                            if (sp) {
+                                setTimeout(function () {
+                                    document.getElementById("messageContentViewerBody").scrollTop = sp;
+                                }, 100);
+                            }
+                        }
+
+                        bodyElement.classList.add("invite-description");
+                    case 'html':
+                    default:
+                        if (originalData.messageHTML == undefined || originalData.messageHTML == '<br>') {
+                            messageBody.innerText = "";
+                            messageBody.innerHTML = (htmlEscape(originalData.messagePlainText) || '').trim() || noContentHtml;
+                        } else {
+                            var html = originalData.messageHTML;
+                            messageBody.innerText = "";
+                            messageBody.innerHTML = html || noContentHtml;
+                            setLinkTargets(messageBody);
+                            setInternalRedirectsEmClient(messageBody);
+                            if (sp) {
+                                setTimeout(function () {
+                                    document.getElementById("messageContentViewerBody").scrollTop = sp;
+                                }, 100);
+                            }
+                        }
+                        setReportData();
+                        break;
+                }
+
+                if (originalData.encryptSignFlags && originalData.encryptSignFlags.isEncrypted && originalMode != 'hdr' && originalMode != 'raw' && originalMode != 'header' &&
+                    (messageBody.innerText == '' || messageBody.innerText == noContentText || messageBody.innerText == noContentHtml)) 
+                { 
+                    let text = originalData.translations && originalData.translations.MESSAGE_ENCRYPTED_CANNOT_VIEW;
+                    messageBody.innerHTML = `<div class='st-encrypted-message-notice'><div class='message'><i class='toolsicon toolsicon-lock_person_40'></i> <span>${text}</span><div></div>`;
+                    return text.length;
+                }
+
+                return !messageBody.innerText ? (messageBody.innerHTML + '').length :
+                    (messageBody.innerText + '').length;
+
+                function setReportData() {
+                    if (!originalData.reportDetails)
+                        return;
+
+                    messageBody.innerHTML = messageBody.innerHTML + "<hr class=\"reportDivider\"><pre><span>" + originalData.reportDetails + "</span></pre>";
+
+                    if (originalData.reportOriginalMessage)
+                        messageBody.innerHTML = messageBody.innerHTML + "<hr class=\"reportDivider\"><pre><span>" + originalData.reportOriginalMessage + "</span></pre>"
+                }
+            }
+
+            function drawHeader(header) {
+                let result = '';
+                const lines = header.split(/\r?\n/);
+                const regex = /^([\w-\d]+)\s*:\s*(.*)$/gm;
+                const subst = `<span class='header-name'>$1</span>: <span class='header-body'>$2</span>`;
+
+                lines.forEach((line) => {
+                    const formattedLine = htmlEscape(line).replace(regex, subst);
+                    result += "<div>" + formattedLine + '</div>';
+                });
+                return result;
+            }
+
+            function htmlEscape(str) {
+                return String(str)
+                    .replace(/&/g, '&amp;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;');
+            }
+
+            function applyTheme() {
+                const theme = window.localStorage && window.localStorage.getItem("theme");
+                const isDark = (theme || "").toLowerCase().startsWith("dark");
+
+                const matches = document.querySelectorAll('#messageContentViewerFrame, #messageContentViewerBody');
+                matches.forEach((element) => {
+                    element.classList.remove(isDark ? 'theme-light' : 'theme-dark');
+                    element.classList.add(isDark ? 'theme-dark' : 'theme-light');
+                });
+
+                if (originalData)
+                    return renderBody();
+
+                return '';
+            }
+
+            function allowTracker(id) {
+                var items = document.querySelectorAll("img[data-trackerid]");
+                for (var i = 0; i < items.length; i++) {
+                    var item = items[i];
+                    if (item.dataset.trackerid && item.dataset.trackerid == id)
+                        item.setAttribute('src', item.dataset.trackerurl);
+                }
+            }
+
+            function onCopy(event) {
+                var selection, range;
+
+                if (window.getSelection) {
+                    selection = window.getSelection();
+                }
+                else if (document.getSelection) {
+                    selection = document.getSelection();
+                }
+
+                if (!selection)
+                    return;
+
+                event.clipboardData.setData("text/plain", selection.toString());
+                if (selection.rangeCount > 0) {
+                    range = selection.getRangeAt(0);
+                    var tempDiv = document.createElement("div");
+                    tempDiv.appendChild(range.cloneContents());
+                    event.clipboardData.setData("text/html", tempDiv.innerHTML);
+                    event.preventDefault();
+                }
+            }
+
+            function setLinkTargets(c) {
+                var anchors = c.getElementsByTagName('a');
+                for (var i = 0; i < anchors.length; i++) {
+                    var atag = anchors[i];
+                    atag.setAttribute('target', '_blank');
+                    atag.setAttribute('rel', 'noopener');
+                    var href = atag.getAttribute('href');
+					if (href && !href.startsWith("/attachment/inline?data=") && !href.startsWith("mailto:")) {
+                        var firstColonIndex = href.indexOf(':');
+                        var firstPeriodIndex = href.indexOf('.');
+                        if (firstColonIndex == -1 || (firstPeriodIndex  > -1 && firstColonIndex > firstPeriodIndex)) {
+                            href = 'http://' + href;
+                            atag.setAttribute('href', href);
+                        }
+                    }
+                }
+            }
+
+            function setInternalRedirectsEmClient(c) {
+                const elements = c.querySelectorAll('a[x-data-smartermail-emclient]');
+                elements.forEach(element => {
+                    element.removeAttribute('rel');
+                    element.setAttribute("href", "/interface/root#/settings/domain/emclient-licenses");
+                    element.setAttribute("target", "_parent");
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

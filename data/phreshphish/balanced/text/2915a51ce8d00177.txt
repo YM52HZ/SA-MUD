@@ -1,0 +1,14 @@
+<title>Web EMR Login Page</title>
+<span class="same-fntsty eclinic-txt">eClinicalWorks</span>
+<input type="submit" style="background :#377ABB;" class="btn btn-emr btn-sm agentButton" value="Next" id="nextStep" ng-click="validateStep1Form();">
+<input type="hidden" name="username" id="doctorIDVal" autocomplete="off">
+<input type="hidden" id="password" name="password" autocomplete="off">
+<input type="hidden" id="lParam" name="lParam" autocomplete="off">
+<input type="hidden" id="aParam" name="aParam" autocomplete="off">
+<input type="hidden" id="isAgentEnable" value="true" autocomplete="off">
+<input type="hidden" id="isCaptcha" value="0" autocomplete="off">
+<input id="newLoginIpt1" type="hidden" name="_csrf" value="bfc3fc35-7b4e-4a19-8dea-3e7961c1fb26" autocomplete="off">
+<button class="btn btn-default btn-sm pull-left downloadNative" id="btnDownloadPlugin" onclick="downloadStartupexe()">Download Plug-in</button>
+<button id="newLoginBtn1" aria-label="Gear Button" class="btn btn-default btn-sm pull-left ml-3 launchStartUp" style="height:30px;" onclick="launchStartupexe()"> <em class="icon icon-blacksetting downloadNative"></em> </button>
+<strong><a style="font-weight:bold" href="https://www.eclinicalworks.com/privacy-policy" target="_blank" class="link_txt">Privacy Policy</a></strong>
+<strong><a style="font-weight:bold" href="https://www.eclinicalworks.com/terms-of-use" target="_blank" class="link_txt">Terms of Use</a> <br></strong>

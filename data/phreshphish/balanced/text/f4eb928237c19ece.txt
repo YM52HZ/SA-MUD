@@ -1,0 +1,24 @@
+<title>Website flirstues.space is ready. The content is to be added</title>
+<a href="http://ispmanager.com/?utm_source=ispmanager_panel_blank" class="ref" target="_blank" rel="nofolow">ISPmanager © 1997 - 2022</a>
+<script type="text/javascript">
+    var platformLanguage = navigator && (
+      navigator.language ||
+        navigator.browserLanguage ||
+        navigator.systemLanguage ||
+        navigator.userLanguage ||
+        null ),
+      elemsRU, elemsEN;
+    if (platformLanguage.match("ru") && document.getElementsByClassName) {
+      elemsRU = document.getElementsByClassName("b-text_lang_ru");
+      elemsEN = document.getElementsByClassName("b-text_lang_en");
+      var l = elemsEN.length;
+      while(l--) {
+        elemsEN[l].style.display = "none";
+      }
+      l = elemsRU.length;
+      while(l--) {
+        elemsRU[l].style.display = "block";
+      }
+      document.title = "Сайт flirstues.space только что создан. Содержимое появится позже";
+    }
+</script>

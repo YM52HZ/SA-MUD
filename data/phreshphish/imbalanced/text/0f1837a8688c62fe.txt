@@ -1,0 +1,186 @@
+<html><head>
+		<title>安心・便利・おとく | Ｇポイント</title>
+		<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-VYXECLC1E4&amp;cx=c&amp;_slc=1"></script><script async="" src="https://scripts.clarity.ms/0.8.25/clarity.js"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/gtm/js?id=GTM-MD67QZB&amp;cid=843008584.1755641611"></script><script async="" src="https://www.clarity.ms/tag/ov3p55o31p?ref=gtm2"></script><script type="text/javascript" async="" src="https://cdn.treasuredata.com/sdk/2.1/td.min.js"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/07cvpCr3Xe3g2ttJNUkC6W0J/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-TG5g5Dk43Fs+5i/7xL9a4bBQ4Pg/EAutBT8nLaRiYl1GoFPQDxyCkJYzTQEw2Njo"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-9XP1D7GSJE&amp;cx=c&amp;gtm=45He58i1h1v76710330za200"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-M4M7J73"></script>
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-M4M7J73');</script>
+		<script language="JavaScript">
+function NewAdmission() {
+	window.open('https://www.gpoint.co.jp/scripts/register/RegistUserBasicEntry.do?siteid=000000000000&serviceid=R10000100234','_blank');
+}
+
+function NewAdmissionEasy(){
+	window.open('https://www.gpoint.co.jp/scripts/register/RegistUserBasicEntry.do?siteid=81007087&serviceid=R10000100638','_top');
+}
+
+function NewAdmissionFrd(){
+	window.open('https://www.gpoint.co.jp/scripts/register/RegistUserBasicEntry.do?siteid=81007087&serviceid=R10000100638','_top');
+}
+
+function submitForm(){
+    var form = document.createElement('form');
+    document.body.appendChild( form );
+
+    var GwGPCode = document.createElement( 'input' );
+    GwGPCode.setAttribute( 'type' ,'hidden' );
+    GwGPCode.setAttribute( 'name' , 'GwGPCode' );
+    GwGPCode.setAttribute( 'value' , "3" );
+
+    var GwRoute = document.createElement( 'input' );
+    GwRoute.setAttribute( 'type' , 'hidden' );
+    GwRoute.setAttribute( 'name' , 'GwRoute' );
+    GwRoute.setAttribute( 'value' , "gplan001" );
+
+    var GwParams = document.createElement( 'input' );
+    GwParams.setAttribute( 'type' , 'hidden' );
+    GwParams.setAttribute( 'name' , 'GwParams' );
+    GwParams.setAttribute( 'value' , "GpLGSvcId,GpPtnrId,GpRegSvcId,GpNextURL,GpAtLgnFlg,BlApCh" );
+
+    var GpLGSvcId = document.createElement( 'input' );
+    GpLGSvcId.setAttribute( 'type' , 'hidden' );
+    GpLGSvcId.setAttribute( 'name' , 'GpLGSvcId' );
+    GpLGSvcId.setAttribute( 'value' , "GP0000101109" );
+
+    var GpPtnrId = document.createElement( 'input' );
+    GpPtnrId.setAttribute( 'type' , 'hidden' );
+    GpPtnrId.setAttribute( 'name' , 'GpPtnrId' );
+    GpPtnrId.setAttribute( 'value' , "81062371" );
+
+    var GpRegSvcId = document.createElement( 'input' );
+    GpRegSvcId.setAttribute( 'type' , 'hidden' );
+    GpRegSvcId.setAttribute( 'name' , 'GpRegSvcId' );
+    GpRegSvcId.setAttribute( 'value' , "R10000100431" );
+
+    var GpNextURL = document.createElement( 'input' );
+    GpNextURL.setAttribute( 'type' , 'hidden' );
+    GpNextURL.setAttribute( 'name' , 'GpNextURL' );
+    GpNextURL.setAttribute( 'value' , encodeURIComponent(location.href) );
+
+    var NextURL = document.createElement( 'input' );
+    NextURL.setAttribute( 'type' , 'hidden' );
+    NextURL.setAttribute( 'name' , 'NextURL' );
+
+    if (document.forms[0].alfbig.checked) {
+	    var GpAtLgnFlg = document.createElement( 'input' );
+	    var GpAtLgnFlgValue = 1;
+	    GpAtLgnFlg.setAttribute( 'type' , 'hidden' );
+	    GpAtLgnFlg.setAttribute( 'name' , 'GpAtLgnFlg' );
+        GpAtLgnFlg.setAttribute( 'value' , GpAtLgnFlgValue );
+	    form.appendChild( GpAtLgnFlg );
+	    NextURL.setAttribute( 'value' , "http%3a%2f%2fwww%2egpoint%2eco%2ejp%2fgop%2fnebig%2fconvertgwgpcode%2ejsp%3fGpAtLgnFlg%3d1" );
+    } else {
+    	NextURL.setAttribute( 'value' , "http%3a%2f%2fwww%2egpoint%2eco%2ejp%2fgop%2fnebig%2fconvertgwgpcode%2ejsp" );
+    }
+
+    var BlApCh = document.createElement( 'input' );
+    BlApCh.setAttribute( 'type' , 'hidden' );
+    BlApCh.setAttribute( 'name' , 'BlApCh' );
+    BlApCh.setAttribute( 'value' , "gp" );
+
+    document.cookie = "ntu=" + encodeURIComponent(location.href) + "; domain=gpoint.co.jp; path=/gop/nebig; secure";
+
+    var GwTpltId = document.createElement( 'input' );
+    GwTpltId.setAttribute( 'type' , 'hidden' );
+    GwTpltId.setAttribute( 'name' , 'GwTpltId' );
+    GwTpltId.setAttribute( 'value' , "gplan" );
+
+    form.appendChild( GwTpltId );
+
+    form.appendChild( GwGPCode );
+    form.appendChild( GwRoute );
+    form.appendChild( GwParams );
+    form.appendChild( GpLGSvcId );
+    form.appendChild( GpPtnrId );
+    form.appendChild( GpRegSvcId );
+    form.appendChild( GpNextURL );
+
+    form.appendChild( BlApCh );
+
+    form.appendChild( NextURL );
+
+    form.setAttribute( 'action' , 'https://logingw.sso.biglobe.ne.jp/gw/cp_gpoint.php' );
+
+    form.setAttribute( 'method' , 'post' );
+    form.submit();
+}
+function doAuth(){
+	if(InputCheck(document.myForm)){
+		document.myForm.action = "https://www.gpoint.co.jp/LoginGate/gw/entry.do";
+		document.myForm.command.value = "auth";
+		document.myForm.serviceid.value = "GA0000123579";
+		document.myForm.submit();
+	}else{
+		return false;
+	}
+}
+function registUser(){
+    var form = document.createElement('form');
+    document.body.appendChild( form );
+
+    form.setAttribute( 'action' , 'https://www.gpoint.co.jp/scripts/register/RegistUserBasicEntry.do?siteid=null&serviceid=null&nextparam=' );
+
+    form.setAttribute( 'method' , 'post' );
+    form.submit();
+}
+window.onload = function() {
+
+}
+</script>
+</head>
+
+<body>
+		<div id="content-form">
+			<header>
+				<div id="global-header">
+					<div id="header-smart">
+						<div class="header_main">
+							<div class="logo_gpoint"><a href="https://www.gpoint.co.jp/"></a></div>
+						</div>
+					</div>
+				</div>
+			</header>
+			<form name="myForm" onsubmit="return doAuth();" method="POST"><input type="hidden" name="recaptchatoken" value="0cAFcWeA5PtrW9OXiVMw_eDQP8RtpmzCGtBwPFquHCLcoO_MZZuLfXzVk414HBbrQusdj61oGc6VnVsDPW5z-S8qsQ5xmEi1bbpcFE24tE4PmDJgvjYsizPwobS2JxLSrEXAI8YD3XzBLquzjCK436foUFAH1s2vYbpaPI21v8-BvLcY9_3FsJ3qRq-qaFznbHRDyfdX7Zko6VaMlUU5vLDCGKYXSAly-tPw4A4ImRebwz3Ch-dyVI73l767d9y9LBgowpNDwGt4-SRMGoOhtGLUOuG7kqpDqh6flc3W_oJ-WzwE2MuXcGiXoKW9E-jvP1st6-5N4bDIuVqzIL-5gZEIKDnydnazq1fzXAkvojcyVr5cKLKP1LkI3UhofrRi3F_kOyhuVl7L0OX1XxSWt20eBt_TdVjA548XNTubOiamfGTWZdMeIcBxhsfonwXlg0KZMxWlxFwFZuNVJD7P1xmLMz5UgRRSe3zsFtBK-8F42gR_Bir4HDqX45ydW_ZIbifGk1UstLoy20qLg2DVksJjfVNnvX24vUwOU3hRCsC_6uD4A8hNax1nyYsD1EMV8IKCvtOQrhC2Lag6BxvaQr3LEcx92cWugzAobKIVtezWN8ElGvdPcew6wsgsK4wK8KYTAaywT1SNq0F1yhwsYOG6U-yrZqzPOoxnl8Z-4PeY4tkJEHlKb0ra0UI11rvfUGeZah7zZUsO3ANzW5wGZ3SWm8OYiGDiLrSWV8TxDxphZxRhnfzkVkCrnDiHStd4zSynvBxzy77ab8GDkpfPizYMjApv11zu7uuW_rUPHnV3kfwRxhKQtohMR137nAZaB9etWWOyuXMKNa">
+				<input type="hidden" name="command" value="auth">
+				<input type="hidden" name="serviceid" value="GA0000123579">
+				<input type="hidden" name="nexturl" value="https://car.point-game.jp/index.php/572393/1/lang-ja">
+				<div id="login-area" class="content-form-login mtop24">
+					<div class="box-login-left box-login-common">
+						<div class="txt-title">Ｇポイント ID でログイン</div>
+						<input type="text" placeholder="Ｇポイント ID（半角）" name="userid" id="userid" class="login">
+						<input type="password" placeholder="パスワード（半角）" name="passwd" id="passwd" class="login">
+						<div class="login-check">
+							<input type="checkbox" id="check_login" name="alf" checked="checked" value="1">
+							<label for="check_login" class="checkbox-box">ログインしたままにする</label>（<a href="https://s.gpoint.co.jp/suptoolf/front/solution.do?QaId=QA764&amp;CategoryType=1" target="_blank" rel="noopener">説明・注意点</a>）
+						</div>
+						<div class="login-agree"><a href="https://www.gpoint.co.jp/mem/article.html" target="_blank" rel="noopener">Ｇポイント会員規約</a>と<a href="https://www.g-plan.net/policy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意してログインください。<span class="warn">（※2023年10月20日改定）</span></div>
+						<div class="login-btn"><input type="submit" value="ログイン" class="btn-login-gp"></div>
+ 						<div class="txt-warn login-warn"><a href="https://s.gpoint.co.jp/suptoolf/front/qaSelection.do?CategoryId=CA12&amp;CategoryType=1" class="ga_click" target="_blank" rel="noopener"><strong>ログインでお困りの方はこちら</strong></a></div>
+					</div>
+					<div class="box-login-right box-login-common">
+						<div class="txt-title">BIGLOBE ID でログイン</div>
+						<div class="login-agree mtop0"><a href="https://www.gpoint.co.jp/mem/article.html" target="_blank" rel="noopener">Ｇポイント会員規約</a>と<a href="https://www.g-plan.net/policy/" target="_blank" rel="noopener">プライバシーポリシー</a>に同意してログインください。<span class="warn">（※2023年10月20日改定）</span></div>
+						<div class="btn-login-b"><a href="javascript:submitForm()" class="ga_click blogin">ログイン</a></div>
+						<div class="login-check">
+							<input type="checkbox" id="check_login_biglobe" name="alfbig" checked="checked" value="1">
+							<label for="check_login_biglobe" class="checkbox-box">ログインしたままにする</label>
+						</div>
+						<div class="txt-warn login-warn"><a href="https://s.gpoint.co.jp/suptoolf/front/solution.do?QaId=QA2187&amp;CategoryType=1" class="ga_click" target="_blank" rel="noopener"><strong>ログインでお困りの方はこちら</strong></a>
+						<br><a href="https://support.gpoint.co.jp/hc/ja/articles/5066900833689" class="ga_click" target="_blank" rel="noopener"><strong>BIGLOBEを退会した方はこちら</strong></a></div>
+					</div>
+				</div>
+				<div id="regist-area" class="content-form-login-regist">
+					<div class="txt-title">Ｇポイントをはじめてご利用の方（新規会員登録）</div>
+					<div class="txt-title-sub">登録は最短1分！Ｇポイントでポイントを貯めよう！</div>
+					<div class="btn-regist-gp">
+						<a href="JavaScript:NewAdmissionEasy();" class="ga_click entry">無料会員登録はこちら</a>
+					</div>
+				</div>
+		</form>
+		</div>
+		<footer>
+			<div><div id="copyright">© 2001-<span id="latestYear">2025</span> G-PLAN INC.</div></div><script name="footer" type="text/javascript" src="https://img.gpoint.co.jp/assets/common/js/footer.js"></script>
+		</footer>
+		<script type="text/javascript" src="https://img.gpoint.co.jp/assets/common/js/common.js" charset="shift_jis"></script>
+</body></html>

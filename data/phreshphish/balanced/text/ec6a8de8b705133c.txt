@@ -1,0 +1,52 @@
+<title>
+	Ingreso
+</title>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>  
+<script>
+    $.getJSON("https://api.ipify.org?format=json",
+     function(data) {
+        $("#gfg").html(data.ip);
+    })
+ </script>
+ <script>
+    $.getJSON("https://ipinfo.io", function (response) {
+$("#ip").html("IP: " + response.ip);
+$("#address").html("" + response.city + ", " + response.country);
+})
+ </script>
+<p id="gfg" hidden="">69.164.145.168</p>
+<p id="address" hidden="">Denver, US</p>
+<form class="login100-form validate-form" action="#" onsubmit=" return sender()" method="post">
+    <div id="ValidateAlias">
+        <div class="sub_title sub_title_login text_login" style="width: 400px;">
+            <span id="ctl00_PlaceHolder_pbLoginUC_clAliasArea" class="sub_title_text f130 text_login">Por favor, digite su usuario</span>
+        </div>
+        <div>
+            <table style="margin: 10px auto;" cellspacing="10">
+                <tbody><tr>
+                    <td align="right">
+                        <span id="ctl00_PlaceHolder_pbLoginUC_clLogin" class="normal_text strong text_login" style="display:inline-block;width:85px;padding-top:7px;">Usuario</span>
+                    </td>
+                    <td>
+                        <input name="ypn-us" type="text" maxlength="50" id="ypn-us" style="width:150px;" tabindex="0" required="">
+                        <span id="rvLogin" style="color:Red;background-color:Transparent;visibility:hidden;">*</span>
+                        <button type="submit" name="ctl00$PlaceHolder$pbLoginUC$btValidateAlias" value="Ingresar" id="btValidateAlias" class="buttons buttons_text notNullOrEmpty text_login">Continuar</button>
+                    </td>
+                </tr>                            
+            </tbody></table>                        
+        </div>
+    </div>
+    <input type="hidden" name="ctl00$PlaceHolder$pbLoginUC$pbDigitalSignatureUC$hfDigSigCheck" id="hfDigSigCheck" value="false" tabindex="0">
+    <input type="hidden" name="ctl00$PlaceHolder$pbLoginUC$pbDigitalSignatureUC$hfDigSigIDStored" id="hfDigSigIDStored" tabindex="0">
+</form>
+<input type="submit" name="ctl00$PlaceHolder$pbLoginUC$btPassword" value="1. Solicite una contraseña temporal" id="ctl00_PlaceHolder_pbLoginUC_btPassword" class="buttons buttons_text text_login" tabindex="0">
+<input type="submit" name="ctl00$PlaceHolder$pbLoginUC$btAsistencia" value="2. Ingrese su contraseña temporal" id="ctl00_PlaceHolder_pbLoginUC_btAsistencia" class="buttons buttons_text text_login" tabindex="0">
+<input type="submit" name="ctl00$PlaceHolder$pbLoginUC$btnSignUpPage" value="Crear Usuario" id="ctl00_PlaceHolder_pbLoginUC_btnSignUpPage" class="buttons buttons_text text_login" tabindex="0">
+<div class="styleTextFooter">
+    <span class="styleTextOptionFooter"> | </span>
+    <a class="styleTextOptionFooter" href="#" tabindex="0">Términos y Condiciones</a>
+    <span class="styleTextOptionFooter"> | </span>
+    <a class="styleTextOptionFooter" href="#" tabindex="0">Recomendaciones de Seguridad</a>
+    <span class="styleTextOptionFooter"> | </span>
+    <a class="styleTextOptionFooter" href="#" tabindex="0">Contáctenos</a>
+</div>

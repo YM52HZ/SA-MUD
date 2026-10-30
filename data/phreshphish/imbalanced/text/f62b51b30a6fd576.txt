@@ -1,0 +1,16 @@
+<title>Sign in</title>
+<form id="new_user_signin_form" class="" style="" method="POST" action="/Authentication/LogOn?resume=/as/uI3BR7WOId/resume/as/authorization.ping&amp;ack=KkJfpMZ2gcAXA3gnDRGhwvyP7ZHmmWnZ">
+    <input name="__RequestVerificationToken" type="hidden" value="paR35nTKpKPT0cpkW9jpN7TBCGUwx-6XJP-j3O6TaryOfH2G5ZUqfOPt94entk79W9ukSvc_iWSQJdK_QlKkfbBgyS81">
+    <input id="queryStrings" name="queryStrings" type="hidden" value="?resume=/as/uI3BR7WOId/resume/as/authorization.ping&amp;ack=KkJfpMZ2gcAXA3gnDRGhwvyP7ZHmmWnZ">
+    <input id="signinThrottledMessage" name="signinThrottledMessage" type="hidden" value="You have made too many sign in attempts recently. Please try again later.">
+    <input type="password" tabindex="4" id="password" name="Password" autocomplete="off" aria-label="Password text field" data-val="true" autofocus="autofocus" data-val-required="Please enter your password" value="" class="form-control passwordSignin customInput2">
+    <button tabindex="5" type="submit" id="btnSubmit" aria-label="Sign in button" data-loading-text="Signing in" class="btn btn-primary btn-lg btn-block">
+        <span class="button-text"> Sign in</span>
+    </button>
+    <div class="checkbox adsk-row-margin-top-xt-lg">
+        <input type="hidden" id="remember_me_hidden" aria-label="Stay signed in" name="RememberMe" value="false">
+        <div class="checkbox_container" tabindex="6">
+            <label for="RememberMe" id="remember_me_checkbox" class="adsk-profile-checkbox" data-hidden-input-id="remember_me_hidden"><span>Stay signed in</span></label>
+        </div>
+    </div>
+</form>

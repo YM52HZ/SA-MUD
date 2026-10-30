@@ -1,0 +1,133 @@
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><title>
+	Welcome to MyAICPolicy.com
+</title>
+    <script async="" src="//cdn.raygun.io/raygun4js/raygun.min.js"></script>
+	<form name="aspnetForm" method="post" action="./LoginPage.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="ikDw6LxEMvSwckxKAWUGk+z4rV+hlXbCEUs4DDn6m4O0+4CVI2YPmJD9XuPo4IcwY3xKPIqVaDOS7lqwhUDY6Ah2Pb7wQIIj/Ur9orvYq3NzjxfCq8D9edniWi0uVhFSSVXkZSAUdvpsl9H4DWPU35B2j/7IuIlez5XkVgQD4aoiXtGN+jlpIwKAa9egsrb1FGTILm6swMvT1Q/pJJAGWazV36wBfkeVA7Z7tD6ovNOqimxTDUjtmPzPz1r9W2zz8diefH3efQJh3robYmffZR04SMJVdjWBCqM7NhO92I977iu+/X9Ntwq2L1QU8dtMf/lJFTKnuGyXPe0Ge4Z+xbrOLUUyjDMmAR9UFyYrebQhy5ZD">
+</div>
+	<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="7432E3A6">
+</div>
+	<div id="header">
+		<div id="headerWrapper">
+			<input type="image" name="ctl00$BookmarkImageButton" id="ctl00_BookmarkImageButton" tabindex="-1" class="bookmarkImg" src="../images/btn-bookmark-this-page.gif" alt="Bookmark This Page" onclick="addToFavorites();" style="border-width:0px;">
+		</div>		 
+	</div>
+	<div id="container">
+		<div id="containerWrapper">
+			<img id="ctl00_FeatureImageUserControl1_FeatureImage" src="../images/feat-01.jpg" style="border-width:0px;">
+			<div id="content">
+				<div id="contentWrapper">				  			    
+					<div id="ctl00_UpdatePanel1">
+    <h3>We’re here when you need us...</h3>
+    <p>
+        Originally established in 1989 as a Maryland auto insurer, the success of <a href="http://www.AgencyInsuranceCompany.com" title="Agency Insurance Company Website" tabindex="-1"><b>Agency Insurance Company (AIC)</b></a>
+        has allowed us to expand geographically. In addition to Maryland, we now fulfill
+		the personal auto, motorcycle, and commercial insurance needs of policyholders in 
+        Pennsylvania, Tennessee, and Virginia through our network of quality independent agents.
+        The combination of fair pricing and solid financial stability coupled with a commitment
+        to exceptional claims and customer service standards, assures you that we will be here to
+        help whenever you need us. Whether you need to complete an auto quote, file a claim, or
+        make a payment, we’re here for you.
+    </p>
+    <p>
+        <b>AIC offers Commercial Insurance!<br>
+            Call your agent to get an insurance quote on your dump truck, box truck, and many more commercial autos.
+        </b>
+    </p>
+    <h2>GO MOBILE. AIC is proud to announce the release of your new mobile application for personal auto. You now have the ability to Go Mobile with AIC and receive payment reminders!</h2>
+    <p>AIC allows you to manage your personal auto insurance from your phone anytime, anywhere.</p>
+    <div style="float: left; padding-right: 20px;">
+        <img src="../Images/Icons/mobilelogoaic.png" style="width: 90px; height: 90px; background: #ffffff" class="box" alt="Agency Insurance Company Mobile">
+    </div>
+    <div style="float: left;">
+        <div style="float: left; padding-right: 20px;">
+            <span style="font-weight: bold;">Features by phone:</span>
+            <ul class="indentedList">
+                <li>View ID cards</li>
+                <li>Make payments</li>
+                <li>Policy Information</li>
+                <li>Agent Information</li>
+                <li>Claims/Accident Assistance</li>
+            </ul>
+        </div>
+        <div style="float: left;">
+            <span style="font-weight: bold;">Stay Connected and receive notifications:</span>
+            <ul class="indentedList">
+                <li>Payment Reminders</li>
+                <li>ID Card Updates</li>
+                <li>Policy Status Updates</li>
+                <li>Renewal Reminders</li>
+            </ul>
+        </div>
+    </div>
+    <div style="clear: both;"></div>
+    <div>
+        <span style="font-weight: bold;">Create an AIC Mobile account now in 5 easy steps!!</span>
+        <ol type="1" class="indentedList">
+            <li>Search for Agency Insurance Company or AIC Mobile on the App Store or Google Play.</li>
+            <li>Download your Agency Insurance Company App.</li>
+            <li>Open the AIC Mobile application and select Create Account.</li>
+            <li>Simple &amp; Secure: Create an account with your email address, policy number and zip code.</li>
+            <li>Log In!</li>
+        </ol>
+    </div>
+</div>
+				</div>
+			</div>
+			<div id="subContent">
+				<div id="subContentWrapper">
+					<div id="ctl00_LoginUserControl1_LoginPanel" class="login" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_LoginUserControl1_LoginImageButton')">
+	<h2>
+		Policyholder Login</h2>
+	Policy Number<br>	
+	<input name="ctl00$LoginUserControl1$PolicyNumberTextBox" type="text" maxlength="10" id="ctl00_LoginUserControl1_PolicyNumberTextBox" style="width:93px;">
+	<br>
+	Billing Zipcode<br>
+	<input name="ctl00$LoginUserControl1$ZipCodeTextBox" type="text" maxlength="5" id="ctl00_LoginUserControl1_ZipCodeTextBox" style="width:35px;">
+	<br>
+	Birthdate of Any Driver on Policy<br>
+	<input name="ctl00$LoginUserControl1$MonthTextBox" type="text" maxlength="2" id="ctl00_LoginUserControl1_MonthTextBox" placeholder="mm" style="width:23px;">&nbsp;/
+	<input name="ctl00$LoginUserControl1$DayTextBox" type="text" maxlength="2" id="ctl00_LoginUserControl1_DayTextBox" placeholder="dd" style="width:15px;">&nbsp;/
+	<input name="ctl00$LoginUserControl1$YearTextBox" type="text" maxlength="4" id="ctl00_LoginUserControl1_YearTextBox" placeholder="yyyy" style="width:30px;">
+	<br>
+	<input type="image" name="ctl00$LoginUserControl1$LoginImageButton" id="ctl00_LoginUserControl1_LoginImageButton" src="../images/btn-login.gif" alt="Login" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$LoginUserControl1$LoginImageButton&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" style="border-width:0px;margin-top: 3px; margin-bottom: 7px;">
+	<br>
+    <div style="margin-bottom: 10px;">
+        <a href="https://apps.apple.com/us/app/aic-mobile/id1352351512?ls=1" rel="noopener noreferrer" target="_blank">
+            <img src="../Images/icons/apple-store.png" alt="Download from the App Store" style="border: 0;">
+        </a>
+    </div>
+    <div style="float: left;">
+        <a href="https://play.google.com/store/apps/details?id=com.AIC.MobileApp" rel="noopener noreferrer" target="_blank">
+            <img src="../Images/icons/android-store.png" alt="Get it on Google Play" style="border: 0;">
+        </a>
+    </div>
+    <div style="clear: both;"></div>
+</div>
+				</div>
+			</div>
+			<div id="footerWrapper">
+				<div id="footer">
+					<p>
+						<strong>Agency Insurance Company</strong><br>
+						P.O. Box 8900, Elkridge, MD 21075<br>Customer Service: 800.492.5629 | Claims: 800.841.5241
+						<br>Business Hours: Monday - Friday 8:30AM-6:00PM EST |
+						<a id="ctl00_PrivacyPolicyHyperLink" tabindex="-1" href="PrivacyPolicyPage.aspx">Privacy Policy</a></p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+	</script><script src="https://ssl.google-analytics.com/ga.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		rg4js('apiKey', '3snurM+vZ/YLNR+K08DMhA==');
+		rg4js('enablePulse', true);
+	</script>
+</body></html>

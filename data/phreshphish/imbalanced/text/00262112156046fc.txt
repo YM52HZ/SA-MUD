@@ -1,0 +1,133 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>[[HELP~GUIDE]] How do I talk to people directly on Robinhood? - 0f255d5690626c716493aec93ce03824___HELP_GUIDE__ How do I talk to people directly on Robinhood_.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView" title="Show Thumbnails">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" title="Show Document Outline (double-click to expand/collapse all items)">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" title="Show Attachments" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" title="Show Layers (double-click to reset all layers to the default state)" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button" title="Find Current Outline Item">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=3" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:3}" title="Page 3"><div class="thumbnail" data-page-number="3" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"><div class="treeItem"><a href="#%5B%7B%22num%22%3A2%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C74.082031%2C764.54102%2C0%5D">How do I speak directly to Robinhood? </a></div></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton pdfSidebarNotification" type="button" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-notification-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer" title="Toggle Sidebar (document contains outline/attachments/layers)">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar" title="Find in Document">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false" title="Find" placeholder="Find in document…">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-previous-button" title="Find the previous occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-next-button" title="Find the next occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                     
+ *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *403.54px); top: calc(var(--total-scale-factor) *142.97px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08888);" role="presentation" dir="ltr">Account</span><span style="left: calc(var(--total-scale-factor) *446.90px); top: calc(var(--total-scale-factor) *142.97px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *450.23px); top: calc(var(--total-scale-factor) *142.97px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">→</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07905);" role="presentation" dir="ltr">Support/Help Center</span><span style="left: calc(var(--total-scale-factor) *181.39px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *184.73px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">→</span><span style="left: calc(var(--total-scale-factor) *196.73px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *200.06px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09383);" role="presentation" dir="ltr">Contact Support</span><span style="left: calc(var(--total-scale-factor) *286.78px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *290.12px); top: calc(var(--total-scale-factor) *159.62px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.10065);" role="presentation" dir="ltr">((1-844-590-3620))</span><span style="left: calc(var(--total-scale-factor) *382.99px); top: calc(var(--total-scale-factor) *159.62px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *386.32px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.11955);" role="presentation" dir="ltr">→ choose</span><span style="left: calc(var(--total-scale-factor) *440.35px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *443.68px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.11573);" role="presentation" dir="ltr">Phone</span><span style="left: calc(var(--total-scale-factor) *478.38px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *481.72px); top: calc(var(--total-scale-factor) *158.84px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08564);" role="presentation" dir="ltr">→ tap</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *174.71px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09549);" role="presentation" dir="ltr">Request a Call. You'll receive a notification when you're next up and see the number</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *190.58px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08737);" role="presentation" dir="ltr">they’ll call from General Support Line: Brokers’ number:</span><span style="left: calc(var(--total-scale-factor) *366.80px); top: calc(var(--total-scale-factor) *190.58px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *370.13px); top: calc(var(--total-scale-factor) *191.36px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.10065);" role="presentation" dir="ltr">((1-844-590-3620))</span><span style="left: calc(var(--total-scale-factor) *463.00px); top: calc(var(--total-scale-factor) *190.58px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.1139);" role="presentation" dir="ltr">, available</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *206.44px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07993);" role="presentation" dir="ltr">weekdays for administrative inquiries Crypto/debit-card-specific line:</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *223.10px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.10065);" role="presentation" dir="ltr">((1-844-590-3620))</span><span style="left: calc(var(--total-scale-factor) *164.87px); top: calc(var(--total-scale-factor) *223.10px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *168.20px); top: calc(var(--total-scale-factor) *222.31px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13381);" role="presentation" dir="ltr">(CA residents also have</span><span style="left: calc(var(--total-scale-factor) *295.60px); top: calc(var(--total-scale-factor) *222.31px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *298.93px); top: calc(var(--total-scale-factor) *223.10px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.10065);" role="presentation" dir="ltr">((1-844-590-3620))</span><span style="left: calc(var(--total-scale-factor) *391.80px); top: calc(var(--total-scale-factor) *222.31px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.12933);" role="presentation" dir="ltr">) Available 24/7 via</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *238.18px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08931);" role="presentation" dir="ltr">Robinhood app or website. Ideal for quick questions or sharing screenshots/photos.</spa
+tor) *72.00px); top: calc(var(--total-scale-factor) *355.56px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09445);" role="presentation" dir="ltr">{((1-844-590-3620))}: For urgent or complex issues, use the Request a Call feature to</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *372.13px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.0893);" role="presentation" dir="ltr">get help quickly. • No Email Support – {((1-844-590-3620))}: For security reasons,</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *388.69px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08448);" role="presentation" dir="ltr">Robinhood does not provide customer support via email. What to Expect When You</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *405.25px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09328);" role="presentation" dir="ltr">Contact Robinhood at {((1-844-590-3620))} • Quick Callbacks: After submitting a</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *421.81px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08491);" role="presentation" dir="ltr">request through the app, expect a callback from {((1-844-590-3620))} within minutes.</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *438.38px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(0.998412);" role="presentation" dir="ltr">• Veri</span><span class="markedContent"><span style="left: calc(var(--total-scale-factor) *99.76px); top: calc(var(--total-scale-factor) *438.38px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">ﬁ</span></span><span style="left: calc(var(--total-scale-factor) *106.41px); top: calc(var(--total-scale-factor) *438.38px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09568);" role="presentation" dir="ltr">ed Support Agents: All calls from {((1-844-590-3620))} are from o</span><span class="markedContent"><span style="left: calc(var(--total-scale-factor) *451.25px); top: calc(var(--total-scale-factor) *438.38px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">ﬃ</span></span><span style="left: calc(var(--total-scale-factor) *461.49px); top: calc(var(--total-scale-factor) *438.38px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.06824);" role="presentation" dir="ltr">cial, trained</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *454.94px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.0807);" role="presentation" dir="ltr">Robinhood representatives. • Secure Interactions: Robinhood will never ask for your</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *471.50px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09503);" role="presentation" dir="ltr">password or full security codes over the phone at {((1-844-590-3620))}. Pro Tips for</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *488.06px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09398);" role="presentation" dir="ltr">a Smooth Experience at {((1-844-590-3620))} • Have Your Info Ready –</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *504.63px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08802);" role="presentation" dir="ltr">{((1-844-590-3620))}: Keep your full name, email, and account details ready for fast</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *521.19px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.05018);" role="presentation" dir="ltr">identity veri</span><span class="markedContent"><span style="left: calc(var(--total-scale-factor) *133.18px); top: calc(var(--total-scale-factor) *521.19px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">ﬁ</span></span><span style="left: calc(var(--total-scale-factor) *139.83px); top: calc(var(--total-scale-factor) *521.19px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07811);" role="presentation" dir="ltr">cation. • Use In-App Chat When Appropriate – {((1-844-590-3620))}: For</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *537.75px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09838);" role="presentation" dir="ltr">routine concerns, chat can often resolve things faster than calling</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *554.32px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.0818);" role="presentation" dir="ltr">{((1-844-590-3620))}. • Avoid Third-Party Numbers – {((1-844-590-3620))}: Only trust</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *570.88px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07846);" role="presentation" dir="ltr">communication initiated through the app or o</span><span class="markedContent"><span style="left: calc(var(--total-scale-factor) *312.15px); top: calc(var(--total-scale-factor) *570.88px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">ﬃ</span></span><span style="left: calc(var(--total-scale-factor) *322.39px); top: calc(var(--total-scale-factor) *570.88px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09332);" role="presentation" dir="ltr">cial website. Robinhood does not</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *587.44px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09496);" role="presentation" dir="ltr">have a public helpline outside {((1-844-590-3620))}. Final Thoughts on Reaching</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *604.00px); font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08298);" role="presentation" dir="ltr">Robinhood at {((1-844-590-3620))} To protect your privacy and ensure you’re</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); 
+gnatureView" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+          <div class="dialogButtonsGroup">
+            <button id="editSignatureCancelButton" type="button" class="secondaryButton" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-cancel-button">Cancel</span></button>
+            <button id="editSignatureUpdateButton" type="button" class="primaryButton" disabled="" tabindex="0"><span data-l10n-id="pdfjs-editor-edit-signature-update-button">Update</span></button>
+          </div>
+        </div>
+      </dialog>
+
+      </div>  <!-- dialogContainer -->
+
+      <div id="editorUndoBar" class="messageBar" role="status" aria-labelledby="editorUndoBarMessage" tabindex="-1" hidden="">
+        <div>
+          <div>
+            <span id="editorUndoBarMessage" class="description"></span>
+          </div>
+          <button id="editorUndoBarUndoButton" class="undoButton" type="button" tabindex="0" data-l10n-id="pdfjs-editor-undo-bar-undo-button" title="Undo">
+            <span data-l10n-id="pdfjs-editor-undo-bar-undo-button-label">Undo</span>
+          </button>
+          <button id="editorUndoBarCloseButton" class="closeButton" type="button" tabindex="0" data-l10n-id="pdfjs-editor-undo-bar-close-button" title="Close">
+            <span data-l10n-id="pdfjs-editor-undo-bar-close-button-label">Close</span>
+          </button>
+        </div>
+      </div> <!-- editorUndoBar -->
+
+    </div> <!-- outerContainer -->
+    <div id="printContainer"></div>
+  
+
+<canvas class="hiddenCanvasElement" lang="en_GB" height="0" width="0"></canvas></body></html>

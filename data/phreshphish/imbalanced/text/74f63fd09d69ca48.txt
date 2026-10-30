@@ -1,0 +1,474 @@
+<html lang="en"><head><style>@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style>
+	<title>
+		Home Protection Plus® | Products | DTE Energy</title>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+	
+
+	<meta name="keywords">
+<meta name="description" content="Home Protection Plus and GreenBacks">
+<meta name="robots" content="index,follow">
+<style data-tippy-stylesheet="">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}.tippy-iOS{cursor:pointer!important;-webkit-tap-highlight-color:transparent}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{border-width:8px 8px 0;border-top-color:#333;bottom:-7px;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;border-width:0 8px 8px;border-bottom-color:#333;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:#333;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:#333;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style><link rel="shortcut icon" type="image/x-icon" media="all" href="/_ui/responsive/theme-dte/images/favicon.ico">
+			<link rel="apple-touch-icon" href="/_ui/responsive/theme-dte/images/favicon.ico">
+		<link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600,600italic,700,700italic,800,800italic">
+<link rel="stylesheet" type="text/css" media="all" href="/_ui/responsive/theme-dte/css/style.css">
+		<link rel="stylesheet" type="text/css" media="all" href="/_ui/addons/assistedservicestorefront/responsive/common/css/assistedservicestorefront.css">
+		<link rel="stylesheet" type="text/css" media="all" href="/_ui/addons/assistedservicestorefront/responsive/common/css/storeFinder.css">
+		<link rel="stylesheet" type="text/css" media="all" href="/_ui/addons/assistedservicestorefront/responsive/common/css/customer360.css">
+		<link rel="stylesheet" type="text/css" media="all" href="/_ui/addons/customerticketingaddon/responsive/common/css/customerticketingaddon.css">
+		<link rel="stylesheet" type="text/css" media="all" href="/_ui/addons/smarteditaddon/responsive/common/css/smarteditaddon.css">
+		<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-M747T39"></script><script src="/_ui/shared/js/analyticsmediator.js"></script>
+<!-- Google Tag Manager Data Layer -->
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+
+window.mediator.subscribe('productClick_gtm', function(data) {
+    if (data.productCode && data.productName && data.productPrice && data.productUrl)
+    {
+        trackProductClick_gtm(data.productCode, data.productName, data.productPrice, data.productUrl);
+    }
+});
+function trackProductClick_gtm(productCode, productName, productPrice, productUrl) {
+    window.dataLayer.push({
+        'event': 'productClick',
+            'ecommerce': {
+              'click': {
+                'actionField': {'list': ''},
+                    'products': [{
+                          'id': productCode,
+                          'name': productName,
+                          'price': productPrice
+                      }]
+               }
+          },
+        'eventCallback': function() {
+            if (productUrl) {
+                document.location = productUrl;
+             }
+          }
+    });
+}
+window.mediator.subscribe('addToCart_gtm', function(data) {
+ 
+        trackAddToCart_gtm(data.productCode, data.productName, data.productPrice, data.quantityAdded);
+    
+});
+function trackAddToCart_gtm(productCode, productName, productPrice, quantityAdded) {
+    window.dataLayer.push({
+        'event': 'addToCart',
+        'ecommerce': {
+            'currencyCode': 'USD',
+            'add': {                            
+                'products': [{
+                      'id': productCode,
+                      'name': productName,
+                      	                                      
+                      'price': '',
+                     'quantity': Number(quantityAdded),
+                     
+                     'variant': 'One Time'
+                 }]
+            }
+        }
+    });
+}
+window.mediator.subscribe('removeFromCart_gtm', function(data) {
+    if (data.productCode && data.productName && data.productPrice && data.quantityRemoved && data.category && data.variant)
+    {
+        trackRemoveFromCart_gtm(data.productCode, data.productName, data.productPrice, data.quantityRemoved, data.category, data.variant);
+    }
+});
+function trackRemoveFromCart_gtm(productCode, productName, productPrice, quantityRemoved, category, variant) {
+    window.dataLayer.push({
+        'event': 'removeFromCart',
+          'ecommerce': {
+            'currencyCode': 'USD',
+            'remove': {                            
+                  'products': [{
+                      'id': productCode,
+                      'name': productName,
+                      'price': productPrice,
+                      'quantity': Number(quantityRemoved),
+                      'variant': variant
+                   }]
+            }
+          }
+    });
+}
+window.mediator.subscribe('onBannerClick_gtm', function(data) {
+    if (data.bannerId && data.bannerName && data.bannerCreative && data.bannerPos && data.bannerUrl)
+    {
+        trackOnBannerClick_gtm(data.bannerId, data.bannerName, data.bannerCreative, data.bannerPos, data.bannerUrl);
+    }
+});
+function trackOnBannerClick_gtm(bannerId, bannerName, bannerCreative, bannerPos, bannerUrl) {
+    window.dataLayer.push({
+        'event': 'promotionClick',
+        'ecommerce': {
+           'promoClick': {
+             'promotions': [
+              {
+                'id': bannerId, 
+                'name': bannerName,
+                'creative': bannerCreative,
+                'position': bannerPos
+              }]
+           }
+        },
+        'eventCallback': function() {
+             if (bannerUrl) {
+                 document.location = bannerUrl;
+             }
+        }
+    });
+}
+
+window.mediator.subscribe('onEnrollNow_gtm', function(data) {
+	trackOnEnrollNow_gtm(data.tabName, data.clickLocation, data.productCode, data.programName, data.programType, data.auth_status);
+});
+function trackOnEnrollNow_gtm(tabName, clickLocation, productCode, programName, programType, auth_status, program_level){
+    window.dataLayer.push({
+        'event': 'clickAction',
+        'tabName': tabName,
+        'clicLocation': clickLocation,
+        'auth_status': auth_status,
+        'ecommerce': {
+            'currencyCode': 'USD',
+            'enroll': {                            
+                'products': [{
+                      'productId': productCode,
+                      'programName': programName
+                 }]
+            }
+        }
+    });
+}
+
+window.mediator.subscribe('onSmartEnrollNow_gtm', function(data) {
+
+alayer push
+window.mediator.subscribe('onHPPCheckout_gtm',function(data){
+    trackOnHPPCheckout_gtm(data.action_object,data.action_type,data.click_text,data.click_url);
+});
+function trackOnHPPCheckout_gtm(action_object,action_type,click_text,click_url){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url
+    });
+}
+
+window.mediator.subscribe('onHPPEnrolNow_gtm', function(data){
+    trackOnHPPEnrolNow_gtm(data.action_object, data.action_type, data.click_text, data.click_url, data.event_type, data.program_name, data.program_type);
+});
+function trackOnHPPEnrolNow_gtm(action_object, action_type, click_text, click_url, event_type,program_name,program_type){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type': action_type,
+        'click_text': click_text,
+        'click_url': click_url,
+        'event_type': event_type,
+        'program_name':program_name,
+        'program_type':program_type
+    });
+}
+
+window.mediator.subscribe('onHPPSwitchAddress_gtm',function(data){
+    trackOnHPPSwitchAddress_gtm(data.link_text,data.action_object,data.action_type,data.program_type,data.program_name,data.event_type);
+});
+function trackOnHPPSwitchAddress_gtm(link_text,action_object,action_type,program_type,program_name,event_type)
+{
+    window.dataLayer.push({
+        'link_text':link_text,
+        'action_object':action_object,
+        'action_type':action_type,
+        'program_type':program_type,
+        'program_name':program_name,
+        'event_type':event_type,
+        
+    });
+}
+
+window.mediator.subscribe('onHPPNoPlanSelected_gtm',function(data){
+    trackOnHPPNoPlanSelected_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.program_name,data.program_type,data.program_step);
+});
+function trackOnHPPNoPlanSelected_gtm(action_object, action_type,click_text,click_url,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step
+    });
+}
+window.mediator.subscribe('onHPPIsPlanSelected_gtm',function(data){
+    trackOnHPPIsPlanSelected_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.program_name,data.program_type,data.program_step);
+});
+function trackOnHPPIsPlanSelected_gtm(action_object, action_type,click_text,click_url,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step
+    });
+}
+
+window.mediator.subscribe('onHPPNextStep_gtm',function(data){
+    trackOnHPPNextStep_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.program_name,data.program_type,data.program_step);
+});
+function trackOnHPPNextStep_gtm(action_object, action_type,click_text,click_url,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step
+    });
+}
+
+window.mediator.subscribe('onHPPAddToCart_gtm',function(data){
+    trackOnHPPAddToCart_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.event_type,data.event,data.program_name,data.program_type,data.program_step);
+});
+function trackOnHPPAddToCart_gtm(action_object, action_type,click_text,click_url,event_type,event,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'event_type':event_type,
+        'event':event,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step
+    });
+}
+window.mediator.subscribe('onHPPGoToCart_gtm',function(data){
+    trackOnHPPGoToCart_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.event_type,data.program_name,data.program_type,data.program_step);
+});
+function trackOnHPPGoToCart_gtm(action_object, action_type,click_text,click_url,event_type,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'event_type':event_type,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step,
+        'ecommerce': {
+            'currencyCode': 'USD',
+            'product': {
+                  'program_name': program_name
+             }
+        }
+    });
+}
+
+window.mediator.subscribe('onTelephone_gtm',function(data){
+    trackOnTelephone_gtm(data.action_object,data.action_type,data.click_text,data.click_url,data.phone_number,data.phone_text,data.event_type,data.event2_action_object,data.event2_action_type,data.event2_link_text,data.event2_link_url,data.event2_type,data.event3_action_object,data.event3_action_type,data.event3_click_text,data.event3_click_url,data.event3_type,data.program_name,data.program_type,data.program_step);
+});
+function trackOnTelephone_gtm(action_object,action_type,click_text,click_url,phone_number,phone_text,event_type,event2_action_object,event2_action_type,event2_link_text,event2_link_url,event2_type,event3_action_object,event3_action_type,event3_click_text,event3_click_url,event3_type,program_name,program_type,program_step){
+    window.dataLayer.push({
+        'action_object':action_object,
+        'action_type':action_type,
+        'click_text':click_text,
+        'click_url':click_url,
+        'phone_number':phone_number,
+        'phone_text':phone_text,
+        'event_type':event_type,
+        'event2_action_object':event2_action_object,
+       'event2_action_type': event2_action_type,
+       'event2_link_text':event2_link_text,
+       'event2_link_url':event2_link_url,
+       'event2_type':event2_type,
+       'event3_action_object':event3_action_object,
+       'event3_action_type':event3_action_type,
+       'event3_click_text':event3_click_text,
+       'event3_click_url':event3_click_url,
+       'event3_type':event3_type,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step
+    });
+}
+
+
+window.mediator.subscribe('onHPPAccordion_gtm', function(data){
+    trackOnHPPAccordion_gtm(data.accordion_name,data.action_detail,data.action_object,data.action_type,data.event_type,data.event2_action_detail,data.event2_action_object,data.event2_action_type,data.event2_type,data.program_name,data.program_type,data.program_step,data.event,data.plan_name,data.plan_price);
+});
+function trackOnHPPAccordion_gtm(accordion_name,action_detail,action_object,action_type,event_type,event2_action_detail,event2_action_object,event2_action_type,event2_type,program_name,program_type,program_step,event,plan_name,plan_price){
+    window.dataLayer.push({
+        'accordion_name':accordion_name,
+        'action_detail':action_detail,
+        'action_object':action_object,
+        'action_type':action_type,
+        'event_type':event_type,
+        'event2_action_detail':event2_action_detail,
+        'event2_action_object':event2_action_object,
+        'event2_action_type':event2_action_type,
+        'event2_type':event2_type,
+        'program_name':program_name,
+        'program_type':program_type,
+        'program_step':program_step,
+        'event':event,
+        'plan_name':plan_name,
+        'plan_price':plan_price
+        
+    });
+}
+
+x-dir-column dte-border p-0">
+						<div class="d-flex justify-content-center align-items-center gap-4 gap-md-4 p-md-0 pb-md-4 mob-mb-20">
+							<img class="stretch-img" src="/_ui/responsive/theme-dte/images/hpp/hpp3.png" alt="tasks clock icon">
+						</div>
+						<h3 class="text-center m-0">What's Next</h3>
+						<div class="p-20">
+							<p>Your request will be reviewed and processed. We will update you on the progress of your request and you can check its status at any time. </p>
+						</div>
+					</div>
+              </div>
+			</article>
+			<article class="hpp-notlogged">
+				<div class="mob-ml-mr-40">
+					<p class="text-center">Home Protection Plus <a class="termsConditionsURL" target="_blank">Terms &amp; Conditions</a> apply to GreenBacks Cash and service reimbursement requests.</p>
+				</div>
+			</article>
+          </section>
+		  	<article class="hpp-unenrollment" style="display:none;">
+    			<div class="margin-mt-mb-40 margin-ml-mr-20">
+        			<h1 class="font-size-26">This address is not enrolled in Home Protection Plus.</h1>
+    			</div>
+    			<div class="img-block display-block container-block ">
+        			<div class="flex-0-680 margin-ml-mr-20">
+            			<div class="dte-border flex display-block margin-bottom-20 hpp-account-info-box">
+            				<div class="left">
+                				<div class="content no-bg">
+                    				<p class="font-semi-bold fs-18 mb-0 primary-text-color">
+                        				<span class="hpp-account-firstname"></span>
+                        				<span class="hpp-account-lastname"></span>
+                    				</p>
+                    				<address class="fs-16 mb-0 hpp-service-address text-capitalize">44145 Fair Oaks Dr <br> Canton,
+                        				MI 48187-3245</address>
+                    				<a class=" fs-16 mt-10 hpp-switch-address-btn text-decoration-none d-flex">Switch Address</a>
+                				</div>
+            				</div>
+            				<div class="right">
+                				<div class=" content p-30">
+                    				<p class=" font-semi-bold fs-18 mb-0 primary-text-color">Account Number</p>
+                    				<p class=" hpp-account-number">910015424310</p>
+                				</div>
+            				</div>
+        				</div>
+					</div>
+					<div class="flex-0-320 ml-20 text-center margin-ml-mr-20">
+						<div class="dte-border margin-bottom-20 ht-262">
+            				<div class="padding-35 align-center">
+                    			<div class="flex hpp-plan-right-card">
+                       				<p class="hpp-payment-card-heading">Ready to Enroll?</p>
+                       				<p class="hpp-plan-text textLeft">
+                           				Select your plan and choose add-ons to protect what’s most important to you.
+									</p>
+                       				<div class="dte-btn dte-btn-primary mb-20 hpp-enroll-now-btn ht-40">Enroll Now</div>
+                    			</div>
+                			</div>
+            			</div>
+					</div>
+				</div>
+			</article>
+		  	<article class="has-hpp-active-plans" style="display:none;">
+    			<div class="margin-40 margin-ml-mr-20">
+        			<h1 class="font-size-26">We've located your Home Protection Plus contract.</h1>
+    			</div>
+    			<div class="img-block display-block container-block ">
+        			<div class="flex-0-680 margin-ml-mr-20">
+            			<div class="dte-border flex display-block margin-bottom-20 hpp-account-info-box">
+            				<div class="left">
+                				<div class="content no-bg">
+                    				<p class="font-semi-bold fs-18 mb-0 primary-text-color">
+                        				<span class="hpp-account-firstname"></span>
+                        				<span class="hpp-account-lastname"></span>
+                    				</p>
+                    				<address class="fs-16 mb-0 hpp-service-address text-capitalize">44145 Fair Oaks Dr <br> Canton,
+                        				MI 48187-3245</address>
+                    				<a class=" fs-16 mt-10 hpp-switch-address-btn text-decoration-none d-flex">Switch Address</a>
+                				</div>
+            				</div>
+            				<div class="right">
+                				<div class=" content p-30">
+                    				<p class=" font-semi-bold fs-18 mb-0 primary-text-color">Account Number</p>
+                    				<p class=" hpp-account-number">910015424310</p>
+                				</div>
+            				</div>
+        				</div>
+        				<div id="hppPlans">
+        				</div>
+        				<div class="flex margin-bottom-40 padding-20">
+            				<div class="flex-0-650">
+                    			<p class="hpp-card-heading-bold">Total Coverage Cost</p>
+            				</div>
+            				<div class="flex-0-400">
+                				<p class="hpp-plan-currency text-align-right totalCost"></p>
+            				</div>
+        				</div>
+        				<div class="text-align-center margin-bottom-40">
+            				<div class="w-70">
+                				<p class="hpp-plan-text text-center">Have questions about your plan or want to make changes? Call 
+									<a class="hpp-plan-text-bold text-center text-underline-none" href="tel:8005560011">(800) 556-0011</a>
+								</p>
+            				</div>
+        				</div>
+					</div>
+    				<div class="flex-0-320 ml-20 text-center margin-ml-mr-20">
+        				<div class="dte-border margin-bottom-20 hpp-plan-pending-payment">
+            				<div class="padding-20">
+                    			<div class="flex hpp-plan-right-card">
+                       				<p class="hpp-plan-currency-heading">Home Protection Plus Plan Balance</p>
+                       				<p class="hpp-plan-text">
+                           				Your current HPP Plan balance is <strong class="paymentArrear"></strong> Make a payment today to maintain service.
+									</p>
+									<p class="hpp-plan-text">Please call us at <a class="hpp-plan-text-bold text-center text-underline-none" href="tel:8005560011">(800) 556-0011</a> so we can make sure your plan is able to be used when you need it most.</p>
+                    			</div>
+                			</div>
+            			</div>
+        				<div class="dte-border margin-bottom-20 no-pending-due">
+            				<div class="padding-20">
+                    			<div class="flex hpp-plan-right-card">
+								    <p class="hpp-payment-card-heading">No Home Protection Plus Plan Payment Due</p>
+                       				<span class="hpp-plan-text">Your current HPP Plan</span>
+                       				<span class="hpp-plan-text">balance is <strong>$0.00.</strong></span>
+                       				<p class="hpp-plan-text">No payment is due at this time.</p>
+                    			</div>
+                			</div>
+            			</div>
+        				<div class="dte-border mb-20">
+            				<div class="padding-20">
+								<div class="margin-bottom-20">
+									<img src="/_ui/responsive/theme-dte/images/hpp/Greenbacks.png">
+								</div>
+                				<span class="greenbacks-heading">For GreenBacks or</span>
+                				<p class="greenbacks-heading">Reimbursement</p>
+                				<div class="dte-btn dte-btn-primary mb-20 hpp-start-req-btn addonManageRequestWidth">Start Request</div>
+                			<a class="hpp-check-tickets-status text-underline-none">Manage Existing Requests<img class="greenbacks-arrow" src="/_ui/responsive/theme-dte/images/hpp/arrow.png"></a>
+            				</div>
+        				</div>
+        				<div class="dte-border margin-bottom-60">
+            				<div class="padding-20">
+								<div class="margin-bottom-20">
+									<img src="/_ui/responsive/theme-dte/images/hpp/Call.png">
+								</div>
+                				<span class="greenbacks-heading">Need to Schedule</span>
+                				<p class="greenbacks-heading">a Repair?</p>
+                				<p class="hpp-plan-text">We’re available 24x7x365.</p>
+                				<p class="hpp-plan-text-bold">Call <a class="text-underline-none" href="tel:80055600

@@ -1,0 +1,34 @@
+<title>Convert hexadecimal to text - Converters</title>
+<form action="." name="form" id="form" method="post" enctype="multipart/form-data">           
+            <div class="row">
+            <div class="col-xs-12 col-md-4 col-lg-3"><label for="field_text">Input data</label></div>
+						<div class="col-xs-12 col-md-8 col-lg-9"><textarea class="lookafter constheight" id="field_text" name="form[text]"></textarea></div>
+									</div>
+            <div class="row">
+            <div class="col-xs-12 col-md-4 col-lg-3"><label for="field_convert">Convert</label></div>
+						<div class="col-xs-12 col-md-8 col-lg-9"><select class="selectbox" id="field_convert" name="form[convert]"><option selected="selected" value="1">text to hex numbers</option><option value="2">hex numbers to text</option></select></div>
+									</div>
+                            		<div class="clear"></div>
+		<div class="row">
+            <div class="col-xs-12 col-md-4 col-lg-3"><label for="output">Output:</label></div>
+			<div class="col-xs-12 col-md-8 col-lg-9">
+                                    <textarea class="constheight" id="output" name="out" readonly="readonly"></textarea>
+                			</div>
+		</div>
+        <div class="clear"></div>    
+</form>
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
+<script async="" src="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+<script async="" type="text/javascript" src="/texttools/js/main.js"></script>
+<script>
+//<!--
+$(window).load( function(){
+$( "#backbutton" ).click(function() {document.location='/texttools';});
+});
+//-->
+</script>
+<footer>
+        <p class="text-center" style="white-space:nowrap;color:silver;"><a href="/form.html?page=Text+tools%3Bhexadecimal" rel="nofollow noindex">Contact</a> | <a href="/terms.html" rel="nofollow noindex">Terms &amp; Privacy</a></p>
+		<p class="text-center" style="white-space: nowrap;">© 2025 <a href="http://www.advameg.com">Advameg, Inc.</a></p>
+</footer>
+<ins class="adsbygoogle adsbygoogle-noablate" style="display: none !important;" data-adsbygoogle-status="done"><div id="aswift_1_host" style="border: medium; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_1" name="aswift_1" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-5788426211617053&amp;output=html&amp;adk=1812271804&amp;adf=3025194257&amp;abgtt=9&amp;lmt=1752434740&amp;plat=2%3A16777216%2C3%3A16%2C4%3A16%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&amp;format=0x0&amp;url=https%3A%2F%2Fwww.unit-conversion.info%2Ftexttools%2Fhexadecimal%2F&amp;pra=7&amp;wgl=1&amp;aihb=0&amp;aiudt=1&amp;asro=0&amp;aifxl=29_18~30_19&amp;aiapm=0.1542&amp;aiapmd=0.1542&amp;aiapmi=0.16&amp;aiapmid=0.16&amp;aiact=0.5423&amp;aiactd=0.5423&amp;aicct=0.7&amp;aicctd=0.5799&amp;ailct=0.5849&amp;ailctd=0.65&amp;aimart=4&amp;aimartd=4&amp;dt=1752434740167&amp;bpp=3&amp;bdt=1111&amp;idt=334&amp;shv=r20250702&amp;mjsv=m202507080101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;prev_fmts=728x90&amp;nras=1&amp;correlator=1331068275672&amp;frm=20&amp;pv=1&amp;u_tz=-360&amp;u_his=1&amp;u_h=768&amp;u_w=1366&amp;u_ah=768&amp;u_aw=1366&amp;u_cd=24&amp;u_sd=1&amp;adx=-12245933&amp;ady=-12245933&amp;biw=1349&amp;bih=683&amp;scr_x=0&amp;scr_y=0&amp;eid=95360549%2C31093427%2C95353387%2C95362655%2C95365460%2C95366347%2C31093381%2C95359265%2C95366367&amp;oid=2&amp;pvsid=1855387349170108&amp;tmod=979366333&amp;uas=0&amp;nvt=1&amp;fsapi=1&amp;fc=896&amp;brdim=0%2C0%2C0%2C0%2C1366%2C0%2C1366%2C768%2C1366%2C683&amp;vis=2&amp;rsz=%7C%7Cs%7C&amp;abl=NS&amp;fu=32768&amp;bc=31&amp;bz=1&amp;ifi=2&amp;uci=a!2&amp;fsb=1&amp;dtd=374" data-google-container-id="a!2" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins>

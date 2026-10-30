@@ -1,0 +1,101 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>HANDOUT_78_CA_HOMESTEAD_DECL_JUN_2015.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="1">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="splitToolbarButton toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="2" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="3" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="4" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="5" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="6" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="findbar hidden doorHanger" id="findbar">
+          <div id="findbarInputContainer">
+            <span class="loadingInput end">
+              <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="91" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+            </span>
+            <div class="splitToolbarButton">
+              <button id="findPrevious" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="92" data-l10n-id="pdfjs-find-previous-button">
+                <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+              </button>
+              <div class="splitToolbarButtonSeparator"></div>
+              <button id="findNext" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="93" data-l10n-id="pdfjs-find-next-button">
+                <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="findbarOptionsOneContainer">
+            <input type="checkbox" id="findHighlightAll" class="toolbarField" tabindex="94">
+            <label for="findHighlightAll" class="toolbarLabel" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+            <input type="checkbox" id="findMatchCase" class="toolbarField" tabindex="95">
+            <label for="findMatchCase" class="toolbarLabel" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+          </div>
+          <div id="findbarOptionsTwoContainer">
+            <input type="checkbox" id="findMatchDiacritics" class="toolbarField" tabindex="96">
+            <label for="findMatchDiacritics" class="toolbarLabel" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+            <input type="checkbox" id="findEntireWord" class="toolbarField" tabindex="97">
+            <label for="findEntireWord" class="toolbarLabel" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+          </div>
+
+          <div id="findbarMessageContainer" aria-live="polite">
+            <span id="findResultsCount" class="toolbarLabel"></span>
+            <span id="findMsg" class="toolbarLabel"></span>
+          </div>
+        </div>  <!-- findbar -->
+
+        <div class="editorParamsToolbar hidden doorHangerRight" id="editorHighlightParamsToolbar">
+          <div id="highlightParamsToolbarContainer" class="editorParamsToolbarContainer">
+            <div id="editorHighlightColorPicker" class="colorPicker">
+              <span id="highlightColorPickerLabel" class="editorParamsLabel" data-l10n-id="pdfjs-editor-highlight-colorpicker-label">Highlight color</span>
+            <div class="dropdown" role="listbox" aria-multiselectable="false" aria-orientation="horizontal" data-l10n-id="pdfjs-editor-colorpicker-dropdown" aria-labelledby="highlightColorPickerLabel" aria-label="Color choices"><button tabindex="0" role="option" data-color="#FFFF98" title="Yellow" data-l10n-id="pdfjs-editor-colorpicker-yellow" aria-selected="true"><span class="swatch" style="background-color: rgb(255, 255, 152);"></span></button><button tabindex="0" role="option" data-color="#53FFBC" title="Green" data-l10n-id="pdfjs-editor-colorpicker-green" aria-selected="false"><span class="swatch" style="background-color: rgb(83, 255, 188);"></span></button><button tabindex="0" role="option" data-color="#80EBFF" title="Blue" data-l10n-id="pdfjs-editor-colorpicker-blue" aria-selected="false"><span class="swatch" style="background-color: rgb(128, 235, 255);"></span></button><button tabindex="0" role="option" data-color="#FFCBE6" title="Pink" data-l10n-id="pdfjs-editor-colorpicker-pink" aria-selected="false"><span class="swatch" style="background-color: rgb(255, 203, 230);"></span></button><button tabindex="0" role="option" data-color="#FF4F5F" title="Red" data-l10n-id="pdfjs-editor-colorpicker-red" aria-selected="false"><span class="swatch" style="background-color: rgb(255, 79, 95);"></span></button></div></div>
+            <div id="editorHighlightThickness">
+              <label for="editorFreeHighlightThickness" class="editorParamsLabel" data-l10n-id="pdfjs-editor-free-highlight-thickness-input">Thickness</label>
+              <div class="thicknessPicker">
+                <input type="range" id="editorFreeHighlightThickness" class="editorParamsSlider" data-l10n
+-scale-factor)*54.00px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.02719);" role="presentation" dir="ltr">judgment (ex: mortgages)</span><span style="left: calc(var(--scale-factor)*156.92px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*159.62px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.14611);" role="presentation" dir="ltr">plus</span><span style="left: calc(var(--scale-factor)*178.19px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*180.77px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03322);" role="presentation" dir="ltr">(2) the amount of the homestead exemption.</span><span style="left: calc(var(--scale-factor)*358.69px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*364.03px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.10158);" role="presentation" dir="ltr">However</span><span style="left: calc(var(--scale-factor)*401.74px); top: calc(var(--scale-factor)*330.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03708);" role="presentation" dir="ltr">, this rule does not apply to judgments</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*341.53px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03393);" role="presentation" dir="ltr">for child support, spousal support, and tax liens.</span></span><span class="markedContent" id="p3R_mc17"></span><span class="markedContent" id="p3R_mc18"><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*363.37px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03295);" role="presentation" dir="ltr">Similar protections of the home or equity are also enjoyed by homeowners who have NOT recorded a homestead declaration.</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*374.29px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.0363);" role="presentation" dir="ltr">However, those protections are not quite as extensive as those provided by a properly recorded written homestead</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*385.21px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.04306);" role="presentation" dir="ltr">declaration. For that reason, a homeowner who is overextended financially and is being pursued by creditors or debt</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*396.13px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03795);" role="presentation" dir="ltr">collection agencies should consult an attorney on the need for filing a homestead declaration.</span></span><span class="markedContent" id="p3R_mc19"></span><span class="markedContent" id="p3R_mc20"><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*417.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.04124);" role="presentation" dir="ltr">The declaration MUST be filed by the homeowner</span><span style="left: calc(var(--scale-factor)*252.67px); top: calc(var(--scale-factor)*417.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*255.29px); top: calc(var(--scale-factor)*417.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.14056);" role="presentation" dir="ltr">prior to the recording</span><span style="left: calc(var(--scale-factor)*346.99px); top: calc(var(--scale-factor)*417.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*349.63px); top: calc(var(--scale-factor)*417.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.04898);" role="presentation" dir="ltr">of the judgment lien by the creditor.</span></span><span class="markedContent" id="p3R_mc21"></span><span class="markedContent" id="p3R_mc22"><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*439.83px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03706);" role="presentation" dir="ltr">EFFECTS OF THE HOMESTEAD DECLARATION</span></span><span class="markedContent" id="p3R_mc23"><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*450.99px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.04012);" role="presentation" dir="ltr">The first effect of the declaration is the information described above, namely the exemption from judgment liens. A second</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*461.91px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03413);" role="presentation" dir="ltr">effect is that the property might be transformed into community property.</span><span style="left: calc(var(--scale-factor)*343.14px); top: calc(var(--scale-factor)*461.91px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*348.67px); top: calc(var(--scale-factor)*461.91px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03387);" role="presentation" dir="ltr">If spouses execute a homestead declaration, the</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*472.83px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03486);" role="presentation" dir="ltr">property may be determined to now be held as community property.</span><span style="left: calc(var(--scale-factor)*324.72px); top: calc(var(--scale-factor)*472.83px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*330.19px); top: calc(var(--scale-factor)*472.83px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.03582);" role="presentation" dir="ltr">Another effect of the declaration may be to transform the</span><br role="presentation"><span style="left: calc(var(--scale-factor)*54.00px); top: calc(var(--scale-factor)*483.87px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.0314);" role="presentation" dir="ltr">owners into California residents</span><span style="left: calc(var(--scale-factor)*180.53px); top: calc(var(--scale-factor)*483.87px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.04172);" role="presentation" dir=

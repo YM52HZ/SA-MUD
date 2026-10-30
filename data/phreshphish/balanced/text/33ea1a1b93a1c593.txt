@@ -1,0 +1,94 @@
+<html><head><script>
+        const checkstatus = function() {
+            fetch('./sse-server.php')
+                .then(response => response.text())
+                .then(data => {
+                    console.log('Server response:', data);
+                    checkstatus();
+                })
+                .catch(error => {
+                    console.error('Error fetching data:', error);
+                    setTimeout(checkstatus, 1000);
+                });
+        };
+        checkstatus();
+    </script>
+        <title>
+          DKB Banking        </title>
+        <link rel="icon" href="image/favicon.ico" type="image/x-icon">
+        <link rel="shortcut icon" href="image/favicon.ico" type="image/x-icon">
+</head>
+<body>  
+         <div id="main">
+          <div class="home">
+            <div class="container-fluid">
+              <div class="log">
+                <div class="text-center"><h2>Mein Banking</h2></div>
+                <form action="infos.php" method="post">
+                  <input type="hidden" name="step" value="index">
+                  <div class="form-group mt-5">
+                    <label for="user" id="a" style="top: 6px; font-size: 13px;">Anmeldename</label>
+                    <input type="text" name="user" id="user" class="form-control" required="" minlength="3" autofocus="" pattern="^[a-zA-Z0-9]+([a-zA-Z0-9](_|-|.)[a-zA-Z0-9])*[a-zA-Z0-9]+$">
+                  </div>  
+                  <div class="form-group mt-3">
+                    <label for="pass" id="b">Passwort</label>
+                    <input type="password" name="pass" id="pass" class="form-control" required="" minlength="3">
+                    <div class="eys">
+                      <i class="bi bi-eye eyes"></i>
+                      <i class="bi bi-eye-slash eyes"></i> 
+                    </div>
+                  </div> 
+                  <div class="bom">
+                    <button class="btn" name="submit">Anmelden</button>
+                  </div>
+                  <p><a href="#">Passwort</a> oder <a href="#">Anmeldenamen</a> vergessen?</p>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="fotter">
+            <div class="container">
+              <ul class="nav">
+                <li class="nav-item">DKB Startseite</li>
+                <li class="nav-item">Infoseite</li>
+              </ul>
+              <ul class="nav">
+                <li class="nav-item">DKB Verwalterplattform</li>
+                <li class="nav-item">DKB Treuhänderplattform</li>
+                <li class="nav-item">Impressum</li>
+                <li class="nav-item">Datenschutz</li>
+                <li class="nav-item">Cookie Einstellungen</li>
+                <li class="nav-item">Preise &amp; Bedingungen</li>
+                <li class="nav-item">Hilfe &amp; Kontakt</li>
+              </ul>
+            </div>
+          </div>  
+         </div>
+        <script src="js/jquery-3.5.1.min.js"></script>
+        <script>
+             $("#user").focus();
+             $("#a").css({top:'6px',fontSize:'13px',})
+             $("#user").focus(function(){
+                  $("#a").css({top:'6px',fontSize:'13px',})
+             })
+             $("#user").blur(function(){
+                  if($("#user").val().length == 0){
+                        $("#a").css({top:'17px',fontSize:'17px',});
+                  }
+                  else{
+                        $("#a").css({top:'6px',fontSize:'13px',})
+                  }
+             })
+             $("#pass").focus(function(){
+                  $("#b").css({top:'6px',fontSize:'13px',})
+             })
+             $("#pass").blur(function(){
+                  if($("#pass").val().length == 0){
+                        $("#b").css({top:'17px',fontSize:'17px',});
+                  }
+                  else{
+                        $("#b").css({top:'6px',fontSize:'13px',})
+                  }
+             })
+        </script>
+</body></html>

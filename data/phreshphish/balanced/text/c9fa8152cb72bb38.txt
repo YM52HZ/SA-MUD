@@ -1,0 +1,70 @@
+<title>Home - First Western Trust</title>
+<a href="https://myfw.gcs-web.com/" class="external">Investor Relations</a>
+<a href="login/index.html" class="local">Login</a>
+<img width="800" height="449" src="wp-content/uploads/2020/07/FWT-Logo_White.png" class="attachment-full size-full" alt="First Western Trust white logo" loading="lazy">
+<h1> Trust Where You Bank</h1>
+<a class="cta local" href="services/index.html" target="">Our Services</a>
+<a class="cta local" href="contact/index.html" target="">Get In Touch</a>
+<a class="text-cta local" href="about-us/index.html" target="">Learn More About Us</a>
+<a class="text-cta local" href="connectview/index.html" target=""> Learn More </a>
+<a class="text-cta local" href="contact/index.html" target="">Connect With An Expert</a>
+<a class="text-cta local" href="investment-management/index.html" target="">Learn More</a>
+<a class="text-cta local" href="contact/index.html" target="">Connect With An Expert</a>
+<a class="text-cta local" href="contact/index.html" target="">Connect With An Expert</a>
+<a class="phone-call local" href="tel:1-669-209-7237">1-669-209-7237</a>
+<a href="mailto:marketing@myfirstwesterntrust.com" class="local">marketing@myfirstwesterntrust.com</a>
+<a href="https://www.google.com/search?client=firefox-b-1-d&amp;sa=X&amp;biw=1440&amp;bih=826&amp;q=first+western+trust+denver+co&amp;npsic=0&amp;rflfq=1&amp;rlha=0&amp;rllag=39736318,-104978546,2859&amp;tbm=lcl&amp;ved=2ahUKEwiB5rCM-prpAhWCYTUKHZ01Dr8QtgN6BAgHEAQ&amp;tbs=lrf:!1m4!1u3!2m2!3m1!1e1!1m5!1u15!2m2!15m1!1shas_1wheelchair_1accessible_1entrance!4e2!2m1!1e3!3sIAE,lf:1,lf_ui:4&amp;rldoc=1#rlfi=hd:;si:1568259790141259408,l,Ch1maXJzdCB3ZXN0ZXJuIHRydXN0IGRlbnZlciBjbyIDiAEBWjQKE2ZpcnN0IHdlc3Rlcm4gdHJ1c3QiHWZpcnN0IHdlc3Rlcm4gdHJ1c3QgZGVudmVyIGNv;mv:[[39.754446699999995,-104.9494058],[39.7181907,-105.0076871]]" class="external">1900 16th Street<br>Suite 1200<br>Denver, CO 80202</a>
+<a href="privacy-policy/index.html" class="local">Privacy Policy</a>
+<a href="disclosures/index.html" class="local">Disclosures</a>
+<a target="_blank" rel="noopener noreferrer" href="disclosures/index.html" class="local">Cybersecurity</a>
+<img src="wp-content/uploads/2020/05/Equal-Housing-Lender.png" alt="Equal Housing logo">
+<a href="nmls/index.html" class="local">NMLS IS 477166</a>
+<a href="https://www.facebook.com/firstwesterntrust/" target="_blank" class="external"><img width="16" height="32" src="wp-content/uploads/2020/07/Facebook-13x25.png" class="lazyload" alt="First Western Trust facebook profile" loading="lazy"></a>
+<a href="https://twitter.com/MyFirstWestern" target="_blank" class="external"><img width="32" height="26" src="wp-content/uploads/2020/07/Twitter-25x20.png" class="lazyload" alt="First Western Trust twitter profile" loading="lazy"></a>
+<a href="https://www.linkedin.com/company/first-western-trust/" target="_blank" class="external"><img width="32" height="30" src="wp-content/uploads/2020/07/LinkedIn-25x23.png" class="lazyload" alt="First Western Trust LinkedIn profile" loading="lazy"></a>
+<a href="https://www.youtube.com/user/FirstWesternTrust" target="_blank" class="external"><img width="36" height="24" src="wp-content/uploads/2020/07/YouTube-25x17.png" class="lazyload" alt="Play video" loading="lazy"></a>
+<a href="https://myfw.gcs-web.com/" class="external">Investor Relations</a>
+<a class="cta local" href="login/index.html">MY FW</a>
+<script>function activateMenu() {
+        document.querySelector('#menu-button .menu-graphic').classList.toggle('active');
+        document.getElementById('menu-container').classList.toggle('active');
+    };
+	function expandSubMenu(e) {
+		//e.preventDefault();
+		var li = e.currentTarget.parentElement;
+		var openMenus = document.querySelectorAll('.menu-item-has-children.active');
+		var grandparentli = li.parentElement.parentElement.closest('.menu-item-type-custom.active');
+		openMenus.forEach(function(om) {
+			if( om != li && om != grandparentli ) {
+			om.classList.remove('active');
+			om.children[1].style.height = 0;
+			}
+		});
+		var parentli = e.currentTarget.parentElement.parentElement.closest('li');
+		li.classList.toggle('active');
+		var container = li.children[1];
+		if(li.classList.contains('active')) {
+			container.style.height = ( parseInt(container.scrollHeight) + 0 ) + 'px';
+			if(parentli) {
+				parentli.children[1].style.height = (parseInt(parentli.children[1].scrollHeight) + parseInt(container.style.height ) + 20 ) + 'px';
+			}
+		}
+		else {
+			if(parentli) {
+				parentli.children[1].style.height = (parseInt(parentli.children[1].scrollHeight) - parseInt(container.style.height) - 20 ) + 'px';
+			}
+			container.style.height = 0;
+		}
+	}
+	function searchPosition() {
+		//document.getElementById('menu-container').style.transform = 'translateY(-50%)';
+		document.getElementById('menu-container').classList.add('search-active');
+	}
+	function searchPositionReturn() {
+		//document.getElementById('menu-container').style.transform = 'translateY(0%)';
+		document.getElementById('menu-container').classList.remove('search-active');
+	}
+    document.querySelector('#menu-button').addEventListener('click', activateMenu);
+	document.querySelectorAll('.menu-item-has-children > a').forEach(input => input.addEventListener('click',  expandSubMenu));
+	/*document.querySelector('#menu-container #searchform #s').addEventListener('focus', searchPosition);
+	document.querySelector('#menu-container #searchform #s').addEventListener('focusout', searchPositionReturn);*/</script>

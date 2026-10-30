@@ -1,0 +1,24 @@
+<title>wyologin.uwyo.edu</title>
+<script src="https://api-cde355e8.duosecurity.com/frame/hosted/Duo-F5-BIG-IP-v2.js"></script>
+<form id="auth_form" name="e1" method="post" action="/my.policy" onsubmit="javascript: return masterSubmit(this);" autocomplete="off">
+    <table id="credentials_table">
+        <tbody>
+            <tr>
+                <td colspan="2" id="credentials_table_header">Enter Your User Name and Password</td>
+            </tr>
+            <tr>
+                <td colspan="2" class="credentials_table_unified_cell"><label for="text">Username</label><input type="text" name="username" class="credentials_input_text" value="" id="input_1" autocomplete="off" autocapitalize="none"></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="credentials_table_unified_cell"><label for="password">Password</label><input type="password" name="password" class="credentials_input_password" value="" id="input_2" autocomplete="off" autocapitalize="none"></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="credentials_table_unified_cell"><label for="checkbox">I want to change my password</label><input type="checkbox" name="change_password" class="credentials_input_checkbox" value="1" id="input_3" autocomplete="off" autocapitalize="none"></td>
+            </tr>
+            <tr id="submit_row">
+                <td class="credentials_table_unified_cell"><input type="submit" class="credentials_input_submit" value="Logon"></td>
+            </tr>
+        </tbody>
+    </table>
+    <input type="hidden" name="vhost" value="standard">
+</form>

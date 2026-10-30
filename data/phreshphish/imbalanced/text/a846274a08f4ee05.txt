@@ -1,0 +1,324 @@
+<title>Git Branches: List, Create, Switch to, Merge, Push, &amp; Delete</title>
+<link href="https://www.nobledesktop.com/learn/git/git-branches" rel="canonical">
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="IDf2Xb560A2IAAyZMhEic08nOy3QvTnjbDy-FsMhnJscGbRTfgtF5dFzA4XYgKBlSacGqsjFXXc3A_RHxw3TYQ">
+<a encode="javascript" class="button button--utility-bar" href="mailto:hello@nobledesktop.com">
+          <span>hello@nobledesktop.com</span>
+</a>
+<a class="button button--utility-bar" href="tel:+1-212-226-4149">
+              <span>‪(212) 226-4149</span>
+</a>
+<button class="button button--utility-bar" data-a11y-dialog-show="user-auth-dialog" id="auth-modal-trigger">
+    <span>Sign In</span>
+</button>
+<a class="site-nav-bar__item" href="/">
+<a class="site-nav-bar__item site-nav-bar__item--primary site-nav-bar__item--dropdown" href="javascript:;" aria-expanded="false">Coding</a>
+<a href="/topics/python-classes-nyc">
+          <span>Python</span>
+</a>
+<a href="/topics/data-science-training">
+          <span>Data Science</span>
+</a>
+<a href="/topics/data-analytics-training">
+          <span>Data Analytics</span>
+</a>
+<a href="/topics/ai-classes">
+          <span>AI</span>
+</a>
+<a href="/topics/web-development-courses-nyc">
+          <span>Web Development</span>
+</a>
+<a href="/topics/javascript-classes-nyc">
+          <span>JavaScript</span>
+</a>
+<a href="/topics/fintech-bootcamps-nyc">
+          <span>FinTech</span>
+</a>
+<a href="/topics/sql-courses">
+          <span>SQL</span>
+</a>
+<a href="/topics/high-school-summer-programs">
+          <span>High School Coding</span>
+</a>
+<a href="/topics/web-development-certificates-nyc">
+          <span>Web Certificates</span>
+</a>
+<a href="/topics/machine-learning-training-nyc">
+          <span>Machine Learning</span>
+</a>
+<a href="/classes/react-bootcamp">
+          <span>React</span>
+</a>
+<a class="site-nav-bar__item site-nav-bar__item--primary site-nav-bar__item--dropdown" href="javascript:;" aria-expanded="false">Design</a>
+<a href="/topics/graphic-design-courses">
+          <span>Graphic Design</span>
+</a>
+<a href="/topics/web-design-classes">
+          <span>Web Design</span>
+</a>
+<a href="/topics/photoshop-classes-nyc">
+          <span>Photoshop</span>
+</a>
+<a href="/topics/after-effects-classes-nyc">
+          <span>After Effects</span>
+</a>
+<a href="/topics/premiere-pro-classes-nyc">
+          <span>Premiere Pro</span>
+</a>
+<a href="/topics/indesign-classes-nyc">
+          <span>InDesign</span>
+</a>
+<a href="/topics/illustrator-classes-nyc">
+          <span>Illustrator</span>
+</a>
+<a href="/topics/video-editing-classes">
+          <span>Video Editing</span>
+</a>
+<a href="/topics/ux-design-classes-nyc">
+          <span>UX Design</span>
+</a>
+<a href="/topics/motion-graphics-classes">
+          <span>Motion Graphics</span>
+</a>
+<a href="/topics/adobe-classes-nyc">
+          <span>Creative Cloud</span>
+</a>
+<a href="/topics/figma-classes-nyc">
+          <span>Figma</span>
+</a>
+<a href="/topics/revit-classes">
+          <span>Revit</span>
+</a>
+<a href="/topics/autocad-courses-nyc">
+          <span>AutoCAD</span>
+</a>
+<a href="/topics/visual-design-classes">
+          <span>UI Design</span>
+</a>
+<a href="/classes/intro-to-interior-design-online">
+          <span>Interior Design</span>
+</a>
+<a class="site-nav-bar__item site-nav-bar__item--primary site-nav-bar__item--dropdown" href="javascript:;" aria-expanded="false">Business</a>
+<a href="/topics/digital-marketing-courses">
+          <span>Digital Marketing</span>
+</a>
+<a href="/topics/seo-training-nyc">
+          <span>SEO</span>
+</a>
+<a href="/topics/google-analytics-training-nyc">
+          <span>Google Analytics</span>
+</a>
+<a href="/topics/google-ads-training-nyc">
+          <span>Google Ads</span>
+</a>
+<a href="/topics/social-media-marketing-training-nyc">
+          <span>Social Media</span>
+</a>
+<a href="/topics/data-analytics-training">
+          <span>Data Analytics</span>
+</a>
+<a href="/topics/ai-classes">
+          <span>Generative AI</span>
+</a>
+<a href="/topics/tableau-training-nyc">
+          <span>Tableau</span>
+</a>
+<a href="/topics/excel-courses">
+          <span>Excel</span>
+</a>
+<a href="/topics/powerpoint">
+          <span>PowerPoint</span>
+</a>
+<a href="/topics/microsoft-office-classes">
+          <span>Microsoft Office</span>
+</a>
+<a href="/topics/finance-classes-nyc">
+          <span>Finance</span>
+</a>
+<a href="/topics/project-management-courses-nyc">
+          <span>Project Management</span>
+</a>
+<a href="/classes/power-bi-bootcamp">
+          <span>Power BI</span>
+</a>
+<a class="site-nav-bar__item site-nav-bar__item--primary site-nav-bar__item--dropdown" href="javascript:;" aria-expanded="false">Certificates</a>
+<a href="/certificates/graphic-design">
+          <span>Graphic Design</span>
+</a>
+<a href="/certificates/data-science">
+          <span>Data Science &amp; AI</span>
+</a>
+<a href="/certificates/data-analytics">
+          <span>Data Analytics</span>
+</a>
+<a href="/certificates/video-editing">
+          <span>Video Editing</span>
+</a>
+<a href="/classes/ux-ui-design-program">
+          <span>UX &amp; UI Design</span>
+</a>
+<a href="/certificates/data-analytics-ai">
+          <span>Data Analytics &amp; AI</span>
+</a>
+<a href="/certificates/motion-graphics">
+          <span>Motion Graphics</span>
+</a>
+<a href="/certificates/digital-marketing-bootcamp">
+          <span>Digital Marketing</span>
+</a>
+<a href="/certificates/social-media-marketing">
+          <span>Social Media</span>
+</a>
+<a href="/certificates/visual-design">
+          <span>UI Design</span>
+</a>
+<a href="/certificates/digital-design">
+          <span>Digital Design</span>
+</a>
+<a href="/certificates/full-stack-development">
+          <span>Full-Stack Web</span>
+</a>
+<a href="/certificates/software-engineering-bootcamp">
+          <span>Software Engineering</span>
+</a>
+<a href="/certificates/front-end-web-development">
+          <span>Front-End Web</span>
+</a>
+<a href="/certificates/javascript-development">
+          <span>JavaScript Development</span>
+</a>
+<a href="/certificates/python-developer">
+          <span>Python Developer</span>
+</a>
+<a href="/certificates/video-editing-motion-graphics-certificate">
+          <span>Video &amp; Motion</span>
+</a>
+<a href="/certificates/mba-business">
+          <span>“MBA” Business</span>
+</a>
+<a href="/certificates/fintech-bootcamp-nyc">
+          <span>FinTech</span>
+</a>
+<a href="/certificates/web-design">
+          <span>Web Design</span>
+</a>
+<a href="/certificates/generative-ai">
+          <span>Generative AI</span>
+</a>
+<a href="/topics/certifications">
+          <span>IT Certifications</span>
+</a>
+<a href="/certificates/front-end-web-development">
+          View course <svg width="36" height="36" class="clarity-icon clarity-icon--symbol" style="transform: rotate(90deg);"><use href="#clarity-sprite-icons--solid--angle"></use></svg></a>
+### 
+
+#### 课程信息
+- **课程名称**: Web Design Certificate
+- **课程时长**: 162 hours
+- **课程价格**: $4,995
+- **课程链接**: [查看课程](https://www.nobledesktop.com/certificates/web-design)
+
+#### 相关资源
+1. **如何创建 Git 仓库**: [How to Create a Git Repository: git init](https://www.nobledesktop.com/learn/git/create-git-repository)
+2. **推送到远程仓库**: [Push to a Remote Repository: git push](https://www.nobledesktop.com/learn/git/push)
+3. **从远程仓库拉取**: [Pull From a Remote Repository: git pull & git fetch](https://www.nobledesktop.com/learn/git/pull-fetch)
+
+#### 文章信息
+- **标题**: Git Branches: List, Create, Switch to, Merge, Push, & Delete
+- **发布日期**: 2023-12-26
+- **修改日期**: 2025-06-05
+- **作者**: Noble Desktop
+- **描述**: Git 让你可以从原始代码库分支出去。这使得你更容易与其他开发者合作，并在工作流程中提供了很大的灵活性。
+
+#### 联系信息
+- **电话**: (212) 226-4149
+- **邮箱**: hello@nobledesktop.com
+- **地址**: 185 Madison Avenue 3rd Floor, New York, NY 10016
+
+#### 公司简介
+Noble Desktop 是当今学习和职业发展的主要中心。自1990年以来，我们的项目驱动课程和证书项目为专业人士提供了追求设计、编码等创意职业的工具。Noble Desktop 获得了纽约州教育部的许可。
+### 提取的
+
+1. **表单字段**:
+   - **名字**:
+     - 标签: First Name
+     - 输入类型: text
+     - 名称: user[first_name]
+     - ID: user_first_name
+     - 必填: 是
+   - **姓氏**:
+     - 标签: Last Name
+     - 输入类型: text
+     - 名称: user[last_name]
+     - ID: user_last_name
+     - 必填: 是
+   - **电子邮件**:
+     - 标签: Email
+     - 输入类型: email
+     - 名称: user[email]
+     - ID: user_email
+     - 必填: 是
+     - 自动聚焦: 是
+   - **密码**:
+     - 标签: Password
+     - 输入类型: password
+     - 名称: user[password]
+     - ID: password
+     - 必填: 是
+   - **电话号码**:
+     - 标签: Phone Number
+     - 输入类型: text
+     - 名称: user[day_phone]
+     - ID: user_day_phone
+     - 必填: 是
+   - **公司**:
+     - 标签: Company (optional)
+     - 输入类型: text
+     - 名称: user[company]
+     - ID: user_company
+     - 必填: 否
+
+2. **提交按钮**:
+   - 名称: commit
+   - 值: Create Account
+   - 类: button
+   - 禁用时文本: Create Account
+
+3. **脚本**:
+   - jQuery: `https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js`
+   - GSAP: `https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/gsap.min.js`
+   - Popper.js: `https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.4.4/umd/popper.min.js`
+   - Tippy.js: `https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.2.7/tippy-bundle.umd.min.js`
+   - 自定义脚本: `/assets/mimi/application-55956e151f8588b69e0aa729a0939b9e1f6ac0a8ee9bb2ef5639984996ad9580.js`
+
+4. **其他信息**:
+   - Intercom设置: `{"app_id":"i0vxh2xc","installation_type":"rails"}`
+
+以上信息为网页表单的，包括输入字段、提交按钮及相关脚本。
+以下是从提供的HTML中提取的：
+
+### SVG Symbols
+1. **Icon ID**: clarity-sprite-icons--line--times
+   - **Path Data**: `M19.4696 17.9732L27.7596 9.70542C28.0994 9.30972 28.0765 8.71987 27.7071 8.35148C27.3378 7.9831 26.7463 7.96032 26.3496 8.29919L18.0596 16.567L9.76958 8.28922C9.37745 7.89814 8.7417 7.89814 8.34958 8.28922C7.95745 8.68029 7.95745 9.31434 8.34958 9.70542L16.6496 17.9732L8.34958 26.241C8.0642 26.4848 7.93989 26.8675 8.02777 27.2318C8.11564 27.5961 8.40086 27.8806 8.76616 27.9682C9.13146 28.0559 9.51519 27.9319 9.75958 27.6473L18.0596 19.3795L26.3496 27.6473C26.7463 27.9861 27.3378 27.9634 27.7071 27.595C28.0765 27.2266 28.0994 26.6367 27.7596 26.241L19.4696 17.9732Z`
+
+2. **Icon ID**: clarity-sprite-icons--line--two-way-arrows
+   - **Path Data**: `M6.69971 11.7151L12.5973 17.7189C12.7872 17.919 13.0371 18.0091 13.297 18.0091C13.5569 18.0091 13.7968 17.909 13.9967 17.7189C14.3765 17.3286 14.3765 16.6982 13.9967 16.308L9.77843 12.0153H29.0204C29.5602 12.0153 30 11.565 30 11.0147C30 10.4643 29.5602 10.0141 29.0204 10.0141H9.75843L13.9767 5.71138C14.3565 5.32113 14.3565 4.69074 13.9767 4.3005C13.5968 3.91025 12.9671 3.91025 12.5873 4.3005L6.69971 10.2942L6.01 11.0047L6.69971 11.7151ZM29.3003 24.313L23.4027 18.3093C23.0229 17.919 22.3932 17.919 22.0133 18.3093C21.6335 18.6995 21.6335 19.3299 22.0133 19.7201L26.2316 24.0128H6.97959C6.43982 24.0128 6 24.4631 6 25.0134C6 25.5638 6.43982 26.0141 6.97959 26.0141H26.2216L22.0033 30.3067C21.6235 30.697 21.6235 31.3274 22.0033 31.7176C22.1933 31.9178 22.4431 32.0078 22.703 32.0078C22.9629 32.0078 23.2028 31.9078 23.4027 31.7176L29.3003 25.7139L29.99 25.0034L29.3003 24.293V24.313Z`
+
+3. **Icon ID**: clarity-sprite-icons--line--user
+   - **Path Data**: `M18 18.0451C21.86 18.0451 25 14.895 25 11.0226C25 7.15013 21.86 4 18 4C14.14 4 11 7.15013 11 11.0226C11 14.895 14.14 18.0451 18 18.0451ZM18 6.00645C20.76 6.00645 23 8.25367 23 11.0226C23 13.7915 20.76 16.0387 18 16.0387C15.24 16.0387 13 13.7915 13 11.0226C13 8.25367 15.24 6.00645 18 6.00645ZM29.79 24.8169C29.64 24.6263 26.03 20.0516 18 20.0516C9.97 20.0516 6.36 24.6263 6.21 24.8169C6.08 24.9875 6 25.2082 6 25.4289V30.9968C6 31.5485 6.45 32 7 32C7.55 32 8 31.5485 8 30.9968V25.8101C8.81 24.9373 11.93 22.058 18 22.058C24.07 22.058 27.2 24.9373 28 25.8101V30.9968C28 31.5485 28.45 32 29 32C29.55 32 30 31.5485 30 30.9968V25.4289C30 25.2082 29.93 24.9875 29.79 24.8169Z`
+
+4. **Icon ID**: clarity-sprite-icons--line--users
+   - **Path Data**: `M22 9C22 7.35 23.35 6 25 6C26.65 6 28 7.35 28 9C28 10.65 26.65 12 25 12C24.75 12 24.5 11.96 24.27 11.9C24.59 12.55 24.82 13.25 24.92 13.99C24.95 13.99 24.97 13.99 25 13.99C27.76 13.99 30 11.75 30 8.99C30 6.23 27.76 4 25 4C22.48 4 20.41 5.88 20.07 8.31C20.78 8.53 21.44 8.86 22.03 9.28C22.03 9.18 22 9.09 22 8.99V9ZM13 15C13 17.76 15.24 20 18 20C20.76 20 23 17.76 23 15C23 12.24 20.76 10 18 10C15.24 10 13 12.24 13 15ZM18 12C19.65 12 21 13.35 21 15C21 16.65 19.65 18 18 18C16.35 18 15 16.65 15 15C15 13.35 16.35 12 18 12ZM33 17.4C31.72 16.5 28.98 15 25 15C25 15.7 24.89 16.38 24.7 17.02C24.8 17.02 24.89 17 25 17C28.56 17 30.97 18.42 31.85 19.04C31.95 19.11 32 19.2 32 19.29V25.01C32 25.56 32.45 26.01 33 26.01C33.55 26.01 34 25.56 34 25.01V19.29C34 18.55 33.62 17.85 33 17.41V17.4ZM26 23.4C24.72 22.5 21.98 21 18 21C14.02 21 11.28 22.5 10 23.4C9.37 23.84 9 24.55 9 25.28V31C9 31.55 9.45 32 10 32C10.55 32 11 31.55 11 31V25.28C11 25.19 11.06 25.1 11.15 25.03C12.02 24.42 14.44 22.99 18 22.99C21.56 22.99 23.97 24.41 24.85 25.03C24.95 25.1 25 25.19 25 25.28V31C25 31.55 25.45 32 26 32C26.55 32 27 31.55 27 31V25.28C27 24.54 26.62 23.84 26 23.4ZM11.3 17.02C11.11 16.38 11 15.7 11 15C7.02 15 4.28 16.5 3 17.4C2.37 17.84 2 18.55 2 19.28V25C2 25.55 2.45 26 3 26C3.55 26 4 25.55 4 25V19.28C4 19.19 4.06 19.1 4.15 19.03C5.02 18.42 7.44 16.99 11 16.99C11.11 16.99 11.2 17.01 11.3 17.01V17.02ZM11 14C11 14 11.05 14 11.08 14C11.19 13.26 11.41 12.55 11.73 11.91C11.49 11.97 11.25 12.01 11 12.01C9.35 12.01 8 10.66 8 9.01C8 7.36 9.35 6.01 11 6.01C12.65 6.01 14 7.36 14 9.01C14 9.11 13.98 9.2 13.97 9.3C14.56 8.88 15.22 8.55 15.93 8.33C15.59 5.9 13.52 4.02 11 4.02C8.24 4.02 6 6.26 6 9.02C6 11.78 8.24 14.02 11 14.02V14Z`
+
+5. **Icon ID**: clarity-sprite-icons--line--upload
+   - **Path Data**: `M18 8L8.29 17.71C7.9 18.1 7.9 18.73 8.29 19.12C8.68 19.51 9.31 19.51 9.7 19.12L16.99 11.83L16.99 31C16.99 31.55 17.44 32 17.99 32C18.54 32 18.99 31.55 18.99 31L18.99 11.83L26.28 19.12C26.67 19.51 27.3 19.51 27.69 19.12C28.08 18.73 28.08 18.1 27.69 17.71L17.98 8L18 8ZM5 6L31 6C31.55 6 32 5.55 32 5C32 4.45 31.55 4 31 4L5 4C4.45 4 4 4.45 4 5C4 5.55 4.45 6 5 6Z`
+
+6. **Icon ID**: clarity-sprite-icons--line--video-camera
+   - **Path Data**: `M34,10.34a2.11,2.11,0,0,0-1.16-1.9,2,2,0,0,0-2.13.15L26,11.6V8a2,2,0,0,0-2-2H6a4,4,0,0,0-4,4V26a4,4,0,0,0,4,4H24a2,2,0,0,0,2-2V24.4l4.64,3a2.07,2.07,0,0,0,2.2.2A2.11,2.11,0,0,0,34,25.66ZM31.93,25.77c-.06,0-.11,0-.19-.06L24,20.77V28H6a2,2,0,0,1-2-2V10A2,2,0,0,1,6,8H24v7.23l7.8-5a.11.11,0,0,1,.13,0,.11.11,0,0,1,.07.11V25.66A.11.11,0,0,1,31.93,25.77Z`
+
+7. **Icon ID**: clarity-sprite-icons--line--video-gallery
+   - **Path Data**: `M30 3C30 2.45 29.55 2 29 2H7C6.45 2 6 2.45 6 3V4H30V3ZM32 7C32 6.45 31.55 6 31 6H5C4.45 6 4 6.45 4 7V8H32V7ZM32.12 10H3.88C2.84 10 2 10.84 2 11.88V32.12C2 33.16 2.84 34 3.88 34H32.12C33.16 34 34 33.16 34 32.12V11.88C34 10.84 33.16 10 32.12 10ZM32 32H4V12H32V32ZM12.45 27.83C12.62 27.94 12.81 28 13 28C13.13 28 13.26 27.97 13.38 27.92L25.38 22.92C25.75 22.76 26 22.4 26 22C26 21.6 25.76 21.23 25.38 21.08L13.38 16.08C13.07 15.95 12.72 15.98 12.44 16.17C12.16 16.36 11.99 16.67 11.99 17V27C11.99 27.33 12.16 27.65 12.44 27.83H12.45ZM14 18.5L22.4 22L14 25.5V18.5Z`
+
+8. **Icon ID**: clarity-sprite-icons--line--view-list
+   - **Path Data**: `M4 15H6V13H4V15ZM4 21H6V19H4V21ZM4 27H6V25H4V27ZM9 9H31C31.55 9 32 8.55 32 8C32 7.45 31.55 7 31 7H9C8.45 7 8 7.45 8 8C8 8.55 8.45 9 9 9ZM31 25H9C8.45 25 8 25.45 8 26C8 26.55 8.45 27 9 27H31C31.55 27 32 26.55 32 26C32 25.45 31.55 25 31 25ZM4 9H6V7H4V9ZM31 13H9C8.45 13 8 13.45 8 14C8 14.55 8.45 15 9 15H31C31.55 15 32 14.55 32 14C32 13.45 31.55 13 31 13ZM31 19H9C8.45 19
+2 17 9 17.4477 9 18C9 18.5523 9.44772 19 10 19H26C26.5523 19 27 18.5523 27 18C27 17.4477 26.5523 17 26 17Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--pencil" class=""><path d="M27.7923 3.41822L33.6629 9.30104C34.0513 9.68689 34.2706 10.2117 34.2725 10.7597C34.2743 11.3077 34.0586 11.834 33.6729 12.2225L30.4092 15.493L21.6232 6.68867L24.8868 3.41822C25.6904 2.61711 26.9888 2.61711 27.7923 3.41822Z"></path><path d="M2.31979 32.3139L4.21033 24.1377L19.9117 8.38371L28.7077 17.178L12.9466 32.9121L4.73769 34.8066C4.59543 34.821 4.45209 34.821 4.30983 34.8066C3.69151 34.8028 3.10791 34.5196 2.72164 34.0357C2.33537 33.5519 2.18771 32.9192 2.31979 32.3139Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--phone-handset" class=""><path d="M15.3015 20.6869C17.263 22.7188 19.6364 24.2876 22.2549 25.283L25.7974 22.4044C26.0124 22.2532 26.2965 22.2532 26.5115 22.4044L33.089 26.7319C33.5953 27.0427 33.929 27.5785 33.99 28.1785C34.0509 28.7785 33.8321 29.3728 33.3991 29.7832L30.3171 32.892C29.4206 33.7966 28.1398 34.1821 26.9061 33.9187C20.8475 32.6409 15.2631 29.6484 10.7912 25.283C6.41855 20.8742 3.39269 15.2645 2.08068 9.13424C1.81707 7.89231 2.20918 6.60007 3.1143 5.72794L6.30909 2.5807C6.70962 2.1604 7.27637 1.95019 7.84768 2.01003C8.41899 2.06986 8.93215 2.39318 9.24079 2.88775L13.6195 9.51805C13.7746 9.7318 13.7746 10.0239 13.6195 10.2377L10.7348 13.7783C11.7361 16.3987 13.2961 18.7587 15.3015 20.6869Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--play" class=""><path d="M31.45 17.11L5.45 4.11002C5.14 3.95002 4.77 3.97002 4.47 4.15002C4.18 4.33002 4 4.65002 4 5.00002V31C4 31.35 4.18 31.67 4.47 31.85C4.63 31.95 4.81 32 5 32C5.15 32 5.31 31.96 5.45 31.89L31.45 18.89C31.79 18.72 32 18.37 32 18C32 17.63 31.79 17.28 31.45 17.11Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--plus" class=""><path d="M29.9999 17H18.9999V6C18.9999 5.44772 18.5522 5 17.9999 5C17.4476 5 16.9999 5.44772 16.9999 6V17H5.99992C5.44764 17 4.99992 17.4477 4.99992 18C4.98994 18.263 5.09427 18.5174 5.286 18.6976C5.47773 18.8778 5.73809 18.9662 5.99992 18.94H16.9999V30C16.9999 30.5523 17.4476 31 17.9999 31C18.5522 31 18.9999 30.5523 18.9999 30V19H29.9999C30.5522 19 30.9999 18.5523 30.9999 18C30.9999 17.4477 30.5522 17 29.9999 17Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--plus-circle" class=""><path fill-rule="evenodd" clip-rule="evenodd" d="M2 18C2 26.8366 9.16344 34 18 34C26.8366 34 34 26.8366 34 18C34 13.7565 32.3143 9.68687 29.3137 6.68629C26.3131 3.68571 22.2435 2 18 2C9.16344 2 2 9.16344 2 18ZM19.5 16.5H25.59C26.4184 16.5 27.09 17.1716 27.09 18C27.09 18.8284 26.4184 19.5 25.59 19.5H19.5V25.59C19.5 26.4184 18.8284 27.09 18 27.09C17.1716 27.09 16.5 26.4184 16.5 25.59V19.5H10.41C9.58157 19.5 8.91 18.8284 8.91 18C8.91 17.1716 9.58157 16.5 10.41 16.5H16.5V10.41C16.5 9.58157 17.1716 8.91 18 8.91C18.8284 8.91 19.5 9.58157 19.5 10.41V16.5Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--refresh" class=""><path d="M22 13C22 13.55 22.45 14 23 14H34V3C34 2.45 33.55 2 33 2C32.45 2 32 2.45 32 3V10.25C29.21 5.23 23.86 2 18 2C9.18 2 2 9.18 2 18C2 26.82 9.18 34 18 34C24.82 34 30.9 29.67 33.13 23.22C33.31 22.7 33.03 22.13 32.51 21.95C31.99 21.77 31.42 22.05 31.24 22.57C29.29 28.21 23.97 32 18 32C10.28 32 4 25.72 4 18C4 10.28 10.28 4 18 4C23.42 4 28.35 7.17 30.65 12H23C22.45 12 22 12.45 22 13Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--rewind" class=""><path d="M33.44 4.1C33.1 3.93 32.69 3.97 32.39 4.2L21 12.91V5C21 4.62 20.78 4.27 20.44 4.1C20.1 3.93 19.69 3.97 19.39 4.2L2.39 17.21C2.14 17.4 2 17.69 2 18C2 18.31 2.15 18.61 2.39 18.79L19.39 31.79C19.57 31.93 19.78 32 20 32C20.15 32 20.3 31.97 20.44 31.9C20.78 31.73 21 31.38 21 31V23.08L32.39 31.79C32.69 32.02 33.1 32.06 33.44 31.89C33.78 31.72 34 31.37 34 30.99V5C34 4.62 33.78 4.27 33.44 4.1Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--shopping-cart" class=""><path d="M11 27.9781C9.35 27.9781 8 29.3285 8 30.9791C8 32.6296 9.34 33.98 11 33.98C12.66 33.98 14 32.6296 14 30.9791C14 29.3285 12.66 27.9781 11 27.9781ZM11 31.9794C10.45 31.9794 10 31.5292 10 30.9791C10 30.4289 10.45 29.9787 11 29.9787C11.55 29.9787 12 30.4289 12 30.9791C12 31.5292 11.55 31.9794 11 31.9794ZM31.8 6.40138C31.61 6.1513 31.31 6.00125 31 6.00125H8.92L7.95 2.72023C7.83 2.29009 7.43 2 6.99 2H3C2.45 2 2 2.45014 2 3.00031C2 3.55048 2.45 4.00063 3 4.00063H6.25L11.04 20.2857C11.07 20.3857 11.12 20.4858 11.18 20.5658L8.79 22.1563C8.73 22.1963 8.68 22.2363 8.64 22.2863C8.23 22.6965 8 23.2466 8 23.8268C8 25.0272 8.98 26.0075 10.18 26.0075H27C27.55 26.0075 28 25.5574 28 25.0072C28 24.457 27.55 24.0069 27 24.0069H10.18C10.08 24.0069 10 23.9269 10 23.8268C10 23.7968 10 23.7668 10.02 23.7468L12.64 22.0063H27C27.45 22.0063 27.84 21.7062 27.96 21.276L31.96 7.27165C32.05 6.97155 31.99 6.64145 31.8 6.39137V6.40138ZM25.01 27.9781C23.35 27.9781 22 29.3285 22 30.9891C22 32.6496 23.35 34 25.01 34C26.67 34 28.02 32.6496 28.02 30.9891C28.02 29.3285 26.67 27.9781 25.01 27.9781ZM25.01 32.0094C24.45 32.0094 24 31.5492 24 30.9991C24 30.4489 24.45 29.9887 25.01 29.9887C25.57 29.9887 26.02 30.4489 26.02 30.9991C26.02 31.5492 25.57 32.0094 25.01 32.0094Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--tag" class=""><path d="M31.0405 18.82L17.2605 5.11C16.9105 4.76 16.1805 4.04 15.0905 4.03L5.03049 4C4.77049 4 4.51049 4.1 4.32049 4.29C4.13049 4.48 4.03049 4.73 4.03049 4.99L4.00049 14.97C4.00049 15.85 4.37049 16.76 4.96049 17.34L18.7505 31.05C19.3605 31.66 20.1805 32 21.0405 32H21.0605C21.9205 32 22.7305 31.67 23.3305 31.07L31.0605 23.38C32.3205 22.13 32.3105 20.08 31.0405 18.82ZM10.5005 12.2C9.56049 12.2 8.80049 11.44 8.80049 10.5C8.80049 9.56 9.56049 8.8 10.5005 8.8C11.4405 8.8 12.2005 9.56 12.2005 10.5C12.2005 11.44 11.4405 12.2 10.5005 12.2Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--talk-bubbles" class=""><path d="M9.9975 19V10H4.99906C3.34958 10 2 11.35 2 13V31C2 31.4 2.23993 31.77 2.61981 31.92C2.73977 31.97 2.86973 32 2.99969 32C3.25961 32 3.51953 31.9 3.70947 31.71L7.41831 28H21.0041C22.6535 28 24.0031 26.65 24.0031 25V24H15.0059C12.2468 24 10.0075 21.76 10.0075 19H9.9975ZM30.9909 4H14.9959C13.3465 4 11.9969 5.35 11.9969 7V19C11.9969 20.65 13.3465 22 14.9959 22H28.5817L32.2905 25.71C32.4805 25.9 32.7404 26 33.0003 26C33.1303 26 33.2602 25.98 33.3802 25.92C33.7501 25.77 34 25.4 34 25V7C34 5.35 32.6504 4 31.0009 4H30.9909Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--times" class=""><path d="M19.4696 17.9732L27.7596 9.70542C28.0994 9.30972 28.0765 8.71987 27.7071 8.35148C27.3378 7.9831 26.7463 7.96032 26.3496 8.29919L18.0596 16.567L9.76958 8.28922C9.37745 7.89814 8.7417 7.89814 8.34958 8.28922C7.95745 8.68029 7.95745 9.31434 8.34958 9.70542L16.6496 17.9732L8.34958 26.241C8.0642 26.4848 7.93989 26.8675 8.02777 27.2318C8.11564 27.5961 8.40086 27.8806 8.76616 27.9682C9.13146 28.0559 9.51519 27.9319 9.75958 27.6473L18.0596 19.3795L26.3496 27.6473C26.7463 27.9861 27.3378 27.9634 27.7071 27.595C28.0765 27.2266 28.0994 26.6367 27.7596 26.241L19.4696 17.9732Z"></path></symbol><symbol viewBox="0 0 36 36" id="clarity-sprite-icons--solid--times-circle" class=""><path fill-rule="evenodd" clip-rule="evenodd" d="M2 18C2 9.16344 9.16344 2 18 2C22.2435 2 26.3131 3.68571 29.3137 6.68629C32.3143 9.68687 34 13.7565 34 18C34 26.8366 26.8366 34 18 34C9.16344 34 2 26.8366 2 18ZM26 26.1C26.5523 25.5477 26.5523 24.6523 26 24.1L20 18.08L26.17 11.93C26.5273 11.5727 26.6668 11.052 26.536 10.564C26.4053 10.0759 26.0241 9.69474 25.536 9.56397C25.048 9.43321 24.5273 9.57273 24.17 9.93L18 16.1L11.83 9.86C11.4727 9.50273 10.952 9.36321 10.464 9.49397C9.97594 9.62474 9.59474 10.0059 9.46397 10.494C9.33321 10.982 9.47273 11.5027 9.83 11.86L16 18.08L10 24.12C9.64273 24.4773 9.50321 24.998 9.63

@@ -1,0 +1,103 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Get-Mount-Sinai_Daily-on-Desktop.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=3" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:3}" title="Page 3"><div class="thumbnail" data-page-number="3" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=4" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:4}" title="Page 4"><div class="thumbnail" data-page-number="4" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=5" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:5}" title="Page 5"><div class="thumbnail" data-page-number="5" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton" type="button" title="Toggle Sidebar" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" title="Find in Document" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="0" data-l10n-id="pdfjs-find-previous-button">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="0" data-l10n-id="pdfjs-find-next-button">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkb
+) *211.01px); top: calc(var(--total-scale-factor) *414.64px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.01453);" role="presentation" dir="ltr">button.</span></span><span class="markedContent" id="p3R_mc8"><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.02px); top: calc(var(--total-scale-factor) *669.21px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.1104);" role="presentation" dir="ltr">Enter your MSHS email</span><span style="left: calc(var(--total-scale-factor) *186.98px); top: calc(var(--total-scale-factor) *669.21px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *189.98px); top: calc(var(--total-scale-factor) *669.21px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.10808);" role="presentation" dir="ltr">address and password.</span></span><span class="markedContent" id="p3R_mc9"></span><span class="markedContent" id="p3R_mc10"></span><span class="markedContent" id="p3R_mc11"></span><span class="markedContent" id="p3R_mc12"></span><div class="endOfContent"></div></div><div class="annotationLayer" hidden=""></div><div class="annotationEditorLayer disabled" hidden="" dir="ltr" tabindex="0" style="width: round(down, var(--total-scale-factor) * 612px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 792px, var(--scale-round-y));" data-main-rotation="0"></div></div><div class="page" data-page-number="2" role="region" data-l10n-id="pdfjs-page-landmark" data-l10n-args="{&quot;page&quot;:2}" style="width: round(down, var(--total-scale-factor) * 612px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 792px, var(--scale-round-y));" aria-label="Page 2" data-loaded="true"><div class="canvasWrapper"><canvas role="presentation" width="1020" height="1320"><span class="structTree"><span><span aria-owns="p18R_mc0"></span><span aria-owns="p18R_mc1"></span><span aria-owns="p18R_mc2"></span><span aria-owns="p18R_mc3"></span><span aria-owns="p18R_mc4"></span><span aria-owns="p18R_mc5"></span><span role="figure" aria-label="Graphical user interface, text, application
+
+Description automatically generated" aria-owns="p18R_mc11"></span><span aria-owns="p18R_mc6"></span><span aria-owns="p18R_mc7"></span><span aria-owns="p18R_mc8"></span><span role="figure" aria-label="Graphical user interface, text, application, email
+
+Description automatically generated" aria-owns="p18R_mc10"></span><span aria-owns="p18R_mc9"></span></span></span></canvas></div><div tabindex="0" class="textLayer" style="width: round(down, var(--total-scale-factor) * 612px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 792px, var(--scale-round-y));" data-main-rotation="0"><span class="markedContent" id="p18R_mc0"><span style="left: calc(var(--total-scale-factor) *72.02px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.0762);" role="presentation" dir="ltr">If you get</span><span style="left: calc(var(--total-scale-factor) *117.32px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *120.50px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.02703);" role="presentation" dir="ltr">prom</span><span style="left: calc(var(--total-scale-factor) *145.46px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.07613);" role="presentation" dir="ltr">pted for an organization name</span><span style="left: calc(var(--total-scale-factor) *291.70px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *294.77px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.00973);" role="presentation" dir="ltr">or</span><span style="left: calc(var(--total-scale-factor) *304.58px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *307.61px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.08808);" role="presentation" dir="ltr">are</span><span style="left: calc(var(--total-scale-factor) *323.45px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *326.57px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.14481);" role="presentation" dir="ltr">asked</span><span style="left: calc(var(--total-scale-factor) *355.99px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *358.99px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.01596);" role="presentation" dir="ltr">in th</span><span style="left: calc(var(--total-scale-factor) *379.75px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.12906);" role="presentation" dir="ltr">e process</span><span style="left: calc(var(--total-scale-factor) *427.50px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *430.51px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(0.966292);" role="presentation" dir="ltr">to</span><span style="left: calc(var(--total-scale-factor) *439.65px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--total-scale-factor) *442.75px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">“</span><span style="left: calc(var(--total-scale-factor) *446.47px); top: calc(var(--total-scale-factor) *74.65px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.13453);" role="presentation" dir="ltr">Find Your</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.02px); top: calc(var(--total-scale-factor) *88.69px); font-size: calc(var(--total-scale-factor) *11.04px); font-family: Calibri, sans-serif; transform: scaleX(1.09375);" role="presentation" dir="ltr">Organization</span><span style="left: calc(var(--total-scale-factor) *134.42px); top: calc(var(--total-scale-factor) *88.6

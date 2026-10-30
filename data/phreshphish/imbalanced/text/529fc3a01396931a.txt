@@ -1,0 +1,43 @@
+<title>Cayzu Log in</title>
+<script src="https://kendo.cdn.telerik.com/2019.3.917/js/cultures/kendo.culture.ru-RU.min.js"></script>
+<img src="https://d1eews7xarrk8o.cloudfront.net/AdminPortal/Images/cayzu_logo.png?v=14748" width="209" alt="Cayzu Helpdesk logo">
+<form action="/Account/Login?ReturnUrl=%2Fsupport%2Fpg%2F1&amp;class=w-full" method="post">
+<input id="Timestamp" name="Timestamp" type="hidden" value="5838180725P470126">
+<input id="Salt" name="Salt" type="hidden" value="JzMcullID1f/KbcpBMGEDQ==">
+<input id="Hashed" name="Hashed" type="hidden" value="238334FA0D41E262A054ACEC40F65CAEABC85BDEB577625DB9581CF6EA121CD0">
+<input name="__RequestVerificationToken" type="hidden" value="ddpbAaV8lqkcYA1Iki5YZ03aEPaR7jIbDFcXIrsY1sLXy9lO-YMmHhx22_X7eHR24anon8oocY05j2EJb3tfOWzZyfCPRdRIhaolAQCP7641">
+<input data-val="true" data-val-required="The ShowDomainEnterField field is required." id="ShowDomainEnterField" name="ShowDomainEnterField" type="hidden" value="False">
+<input data-val="true" data-val-required="The CheckOnSetup field is required." id="CheckOnSetup" name="CheckOnSetup" type="hidden" value="True">
+<button class="btn bg-secondary hover:bg-opacity-95 text-white appearance-none shadow-md font-medium rounded px-8 py-3 w-full" type="submit">Sign in</button>
+<script>
+    function OnUsernameChanged() {
+        var domain_area = $("#domain_area");
+        var username = $("#Username").val();
+        var emailPattern = new RegExp(/^[a-zA-Z&#39;0-9_\-\.&amp;\+\/]+@[a-zA-Z&#39;0-9_\-\.]+\.[a-zA-Z&#39;]{2,13}$/);
+        if (emailPattern.test(username)) {
+            var urlValue = '/Account/IsMultipleAccount?username=' + username;
+            $.ajax(
+                {
+                    type: "GET",
+                    url: urlValue,
+                    error: function (er) {
+                        console.log("IsMultipleAccount request error. " + er.statusText);
+                    },
+                    success: function (result) {
+                        if (result === true) {
+                            domain_area.show();
+                        } else {
+                            domain_area.hide();
+                        }
+                    }
+                });
+        } else {
+            domain_area.hide();
+        }
+    };
+</script>
+<script>
+    $(document).ready(function () {
+        OnUsernameChanged();
+    });
+</script>

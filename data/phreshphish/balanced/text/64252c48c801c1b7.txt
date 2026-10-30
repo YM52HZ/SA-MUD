@@ -1,0 +1,564 @@
+<html lang="en" class="csstransforms csstransforms3d csstransitions"><head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<title>Modules on ModularGrid</title>
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-BZ03ZBM0NT&amp;cx=c&amp;gtm=457e57t0h1za200&amp;tag_exp=101509157~103116026~103200004~103233427~104573694~104684208~104684211~104934122~104934124~105087535~105087537~105103161~105103163~105124543~105124545"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-35437553-1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-35437553-1', { 'anonymize_ip': true });
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="canonical" href="https://modulargrid.net/e/modules/browser">
+	<link rel="image_src" href="https://modulargrid.net/img/static/modgrid.png">
+	<link rel="stylesheet" href="/css/mg.min.css?rel=33a3e07abe">
+<meta name="keywords" content="Modular, Modular Synthesizer, Modular System, Eurorack, Buchla, Frac, Modcan A, MOTM, Moog Unit, Serge, 500 Series, Modular Planer, Modular Planner, Eurorack modules, Module Database, Eurorack Database, Synthesizer.com, Dotcom, Doepfer, 5U modules, MU modules, modular synthesizers, analog synthesizer, analog synth, synths, synthesizers, synthesizer, synth"><meta name="description" content="ModularGrid is a community driven database for modular synthesizers with an intuitive drag and drop rack planner. The database supports all common modular formats like Eurorack, Buchla, Dotcom, 5U and Serge.">
+	<link rel="stylesheet" href="/css/print.min.css" media="print">
+</head>
+<body class="universe-e ">
+    <div class="no-print">
+		<div class="navbar navbar-inverse" id="navbar-top">
+	      <div class="navbar-inner">
+	      	<a href="/e/modules/home" class="brand" title="Home"><img src="/img/static/modgrid_light.svg" class="logo" style="width: 100px" alt=""></a><ul class="nav">
+	<li class="dropdown">
+	  <a href="#" class="dropdown-toggle dropdown-label" data-toggle="dropdown">
+		<span class="label label-e">Eurorack</span>	    <b class="caret"></b>
+	  </a>
+	  <ul class="dropdown-menu">
+	  	<li><a href="/u/modules/browser">Buchla</a></li><li><a href="/f/modules/browser">Frac</a></li><li><a href="/c/modules/browser">Modcan A</a></li><li><a href="/m/modules/browser">MOTM</a></li><li><a href="/d/modules/browser">MU</a></li><li><a href="/s/modules/browser">Serge</a></li><li><a href="/a/modules/browser">500 Series</a></li><li><a href="/t/modules/browser">AE Modular</a></li><li><a href="/p/modules/browser">Pedals</a></li>	  </ul>
+	</li>
+</ul>	        <div>
+	          <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+	            <span class="icon-bar"></span>
+	            <span class="icon-bar"></span>
+	            <span class="icon-bar"></span>
+	          </a>
+            <ul class="nav">
+	<li class="active"><a href="/e/modules/browser" title="Modules">Modules</a></li>
+	<li class="hidden-phone"><a href="/e/racks" title="Racks">Racks</a></li>
+	<li class="hidden-phone"><a href="/e/vendors" title="Manufacturers">Manufacturers</a></li>
+    	<li class="hidden-phone"><a href="/e/patches" title="Patches">Patches</a></li>
+    		<li><a href="/e/forum/forums/index" title="Forum">Forum</a></li>
+	<li><a href="/e/offers" title="Marketplace">Marketplace</a></li>
+</ul>
+
+<div class="nav-collapse">
+  <ul class="nav pull-right">
+    <li class="visible-phone"><a href="/e/racks" title="Racks">Racks</a></li>
+    <li class="visible-phone"><a href="/e/vendors" title="Vendors">Manufacturers</a></li>
+            <li class="visible-phone"><a href="/e/patches" title="Patches">Patches</a></li>
+    
+	
+	<li><a href="/e/users/login" title="Log In" rel="nofollow">Login</a></li>
+	<li><a href="/e/users/add" title="Sign me up!" rel="nofollow">Register</a></li>
+
+		<li class="hidden"><a href="/obedientremote.php">Index</a></li>
+  </ul>
+</div>
+
+	        </div>
+	      </div>
+	    </div>
+
+		<noscript>
+			<div class="alert alert-error">
+				You <strong>have to</strong> enable Javascript to do any fancy stuff on this site!
+			</div>
+		</noscript>
+	</div>
+	<div class="container-fluid " id="content-wrapper">
+        <div class="alert alert-info" id="alert-cookie">
+    <div class="cookie-cat">
+        <img src="/img/static/cookiecat.svg">
+    </div>
+    <div class="alert-text">
+    ModularGrid uses so-called <em>cookies</em> to ensure it's so-called <em>functionality</em>. We also use dubious tracking scripts. Find out more in the <a href="/e/pages/privacy">Privacy Policy</a>. <strong>We use cookies and wanna let you know</strong>.
+    </div>
+    <a id="btn-cookie-consent" class="btn btn-primary btn-small" href="#">Got it.</a>
+</div>
+        		<div class="modules-browser page-header">
+	<div class="flex-justified">
+		<div class="left-content">
+			<h1>Module Finder</h1>
+		</div>
+		<div class="center-content">
+			
+<div id="lb-thomann" class="hidden-phone">
+    <div class="lb">
+        <div class="lb-logo">
+            <a href="https://www.thomann.de/?affid=83" title="Visit Thomann.de" target="_blank"><img src="/img/static/thomann-logo.svg" width="108" alt=""></a>
+        </div>
+        <div id="lb-offers">        <div class="lb-offer">
+        <div class="th-img">
+            <a href="https://www.thomann.de/intl/duebreq_stylophone_theremin.htm?offid=1&amp;affid=83" title="Shop Stylophone Theremin on thomann.de" target="_blank" rel="noopener"><img src="https://www.thomann.de/thumb/thumb120x120/pics/prod/597998.jpg" class="img-responsive" width="120" height="120" alt="Stylophone Theremin"></a>        </div>
+        <div class="th-info">
+            <a href="https://www.thomann.de/intl/duebreq_stylophone_theremin.htm?offid=1&amp;affid=83" title="Shop Stylophone Theremin on thomann.de" target="_blank" rel="noopener">Stylophone Theremin</a><span class="price">129 €</span>        </div>
+    </div>
+        <div class="lb-offer">
+        <div class="th-img">
+            <a href="https://www.thomann.de/intl/akai_professional_mpc_key_37.htm?offid=1&amp;affid=83" title="Shop AKAI Professional MPC Key 37 on thomann.de" target="_blank" rel="noopener"><img src="https://www.thomann.de/thumb/thumb120x120/pics/prod/584578.jpg" class="img-responsive" width="120" height="120" alt="AKAI Professional MPC Key 37"></a>        </div>
+        <div class="th-info">
+            <a href="https://www.thomann.de/intl/akai_professional_mpc_key_37.htm?offid=1&amp;affid=83" title="Shop AKAI Professional MPC Key 37 on thomann.de" target="_blank" rel="noopener">AKAI Professional MPC Key 37</a><span class="price">769 €</span>        </div>
+    </div>
+        <div class="lb-offer">
+        <div class="th-img">
+            <a href="https://www.thomann.de/intl/sonicware_liven_evoke.htm?offid=1&amp;affid=83" title="Shop Sonicware LIVEN Evoke on thomann.de" target="_blank" rel="noopener"><img src="https://www.thomann.de/thumb/thumb120x120/pics/prod/620132.jpg" class="img-responsive" width="120" height="120" alt="Sonicware LIVEN Evoke"></a>        </div>
+        <div class="th-info">
+            <a href="https://www.thomann.de/intl/sonicware_liven_evoke.htm?offid=1&amp;affid=83" title="Shop Sonicware LIVEN Evoke on thomann.de" target="_blank" rel="noopener">Sonicware LIVEN Evoke</a><span class="price">279 €</span>        </div>
+    </div>
+    
+<!-- Synthesizers --></div>
+    </div>
+</div>
+
+
+
+		</div>
+		<div class="right-content">
+			<ul class="nav nav-pills">
+				<li><a href="/e/users/change_price_display/eur" title="Display prices in €" rel="nofollow"><i class="icon-money"> </i> Pr
+eOhm</option>
+<option value="1249">Twang Modular</option>
+<option value="339">Twisted Electrons</option>
+<option value="677">u-he</option>
+<option value="665">UFO Modular</option>
+<option value="1015">Unknown Devices</option>
+<option value="1044">Vaemi</option>
+<option value="1064">Vaski Embedded</option>
+<option value="997">VauxFlores</option>
+<option value="315">VBrazil Systems</option>
+<option value="920">Velectronic</option>
+<option value="943">Venus Instruments</option>
+<option value="216">Verbos Electronics</option>
+<option value="79">Vermona</option>
+<option value="968">VG-Line</option>
+<option value="1005">VH.S</option>
+<option value="704">Vinicius Electrik</option>
+<option value="373">Vintage Synth Lab</option>
+<option value="891">Visible Signals</option>
+<option value="698">VoicAs</option>
+<option value="756">VOID Modular</option>
+<option value="838">Volt-a-tone</option>
+<option value="949">Voltage Vibes</option>
+<option value="1062">Vostok Instruments</option>
+<option value="1087">Voxmachina</option>
+<option value="371">vpme.de</option>
+<option value="759">Vult</option>
+<option value="1219">Wackylab</option>
+<option value="301">Waldorf</option>
+<option value="751">Warm Star Electronics</option>
+<option value="875">Warped Circuits</option>
+<option value="890">Wavefonix</option>
+<option value="678">WaveLicker</option>
+<option value="1034">WaveWrecker Electronics</option>
+<option value="311">West Oakland Music Systems</option>
+<option value="931">Westlicht</option>
+<option value="790">Weston Precision Audio</option>
+<option value="1242">Wettmar Electric Instruments </option>
+<option value="1105">WGD Modular</option>
+<option value="958">Wildfire Laboratories</option>
+<option value="976">Wildsync</option>
+<option value="398">Winter Modular</option>
+<option value="955">Winter Plankton</option>
+<option value="889">Winterbloom</option>
+<option value="80">WMD</option>
+<option value="404">WORNG Electronics</option>
+<option value="1021">WYWS</option>
+<option value="1096">X Audio Systems</option>
+<option value="672">X-Fade Modular</option>
+<option value="993">x1l3</option>
+<option value="92">Xaoc Devices</option>
+<option value="941">Xobo</option>
+<option value="896">XODES</option>
+<option value="675">XOR Electronics</option>
+<option value="987">XOXO Modular</option>
+<option value="771">York Modular</option>
+<option value="1251">ZanySignals</option>
+<option value="700">Zebra Synth</option>
+<option value="202">Zerosum Inertia</option>
+<option value="705">Zetaohm</option>
+<option value="988">Ziqal</option>
+<option value="1022">Zlosynth Instruments</option>
+<option value="234">Złob</option>
+<option value="1067">Zorx</option>
+<option value="370">Zvex</option>
+</select></div>		<div class="input select"><label for="SearchFunction">Function</label><select name="data[Search][Function]" id="SearchFunction">
+<option value="">-</option>
+<option value="29">Attenuator</option>
+<option value="16">Blank Panel</option>
+<option value="36">Clock Generator</option>
+<option value="42">Clock Modulator</option>
+<option value="56">Comparator</option>
+<option value="38">Controller</option>
+<option value="15">CV Modulation</option>
+<option value="13">Delay</option>
+<option value="12">Digital</option>
+<option value="32">Distortion</option>
+<option value="25">Drum</option>
+<option value="7">Dual/Stereo</option>
+<option value="53">Dynamics</option>
+<option value="20">Effect</option>
+<option value="28">Envelope Follower</option>
+<option value="4">Envelope Generator</option>
+<option value="40">Equalizer</option>
+<option value="50">Expander</option>
+<option value="70">Expression</option>
+<option value="18">External</option>
+<option value="2">Filter</option>
+<option value="24">Frequency Divider</option>
+<option value="39">Function Generator</option>
+<option value="71">Fuzz</option>
+<option value="3">LFO</option>
+<option value="37">Logic</option>
+<option value="57">Looper</option>
+<option value="43">Low Pass Gate</option>
+<option value="10">MIDI</option>
+<option value="6">Mixer</option>
+<option value="14">Multiple</option>
+<option value="26">Noise</option>
+<option value="5">Oscillator</option>
+<option value="22">Panning</option>
+<option value="21">Phase Shifter</option>
+<option value="44">Pitch Shifter </option>
+<option value="47">Polarizer</option>
+<option value="45">Power</option>
+<option value="54">PreAmp</option>
+<option value="31">Quad</option>
+<option value="35">Quantizer</option>
+<option value="27">Random</option>
+<option value="73">Resonator</option>
+<option value="55">Reverb</option>
+<option value="19">Ring Modulator</option>
+<option value="33">Sample and Hold</option>
+<option value="23">Sampling</option>
+<option value="11">Sequencer</option>
+<option value="72">Shift Register</option>
+<option value="30">Slew Limiter</option>
+<option value="34">Switch</option>
+<option value="49">Synth Voice</option>
+<option value="74">TrueGrid</option>
+<option value="52">Tube</option>
+<option value="64">Tuner</option>
+<option value="46">Utility</option>
+<option value="1">VCA</option>
+<option value="48">Video</option>
+<option value="17">Waveshaper</option>
+</select></div>		<div class="input select"><label for="SearchSecondaryfunction">Secondary Function</label><select name="data[Search][Secondaryfunction]" id="SearchSecondaryfunction">
+<option value="">-</option>
+<option value="29">Attenuator</option>
+<option value="16">Blank Panel</option>
+<option value="36">Clock Generator</option>
+<option value="42">Clock Modulator</option>
+<option value="56">Comparator</option>
+<option value="38">Controller</option>
+<option value="15">CV Modulation</option>
+<option value="13">Delay</option>
+<option value="12">Digital</option>
+<option value="32">Distortion</option>
+<option value="25">Drum</option>
+<option value="7">Dual/Stereo</option>
+<option value="53">Dynamics</option>
+<option value="20">Effect</option>
+<option value="28">Envelope Follower</option>
+<option value="4">Envelope Generator</option>
+<option value="40">Equalizer</option>
+<option value="50">Expander</option>
+<option value="70">Expression</option>
+<option value="18">External</option>
+<option value="2">Filter</option>
+<option value="24">Frequency Divider</option>
+<option value="39">Function Generator</option>
+<option value="71">Fuzz</option>
+<option value="3">LFO</option>
+<option value="37">Logic</option>
+<option value="57">Looper</option>
+<option value="43">Low Pass Gate</option>
+<option value="10">MIDI</option>
+<option value="6">Mixer</option>
+<option value="14">Multiple</option>
+<option value="26">Noise</option>
+<option value="5">Oscillator</option>
+<option value="22">Panning</option>
+<option value="21">Phase Shifter</option>
+<option value="44">Pitch Shifter </option>
+<option value="47">Polarizer</option>
+<option value="45">Power</option>
+<option value="54">PreAmp</option>
+<option value="31">Quad</option>
+<option value="35">Quantizer</option>
+<option value="27">Random</option>
+<option value="73">Resonator</option>
+<option value="55">Reverb</option>
+<option value="19">Ring Modulator</option>
+<option value="33">Sample and Hold</option>
+<option value="23">Sampling</option>
+<option value="11">Sequencer</option>
+<option value="72">Shift Register</option>
+<option value="30">Slew Limiter</option>
+<option value="34">Switch</option>
+<option value="49">Synth Voice</option>
+<option value="74">TrueGrid</option>
+<option value="52">Tube</option>
+<option value="64">Tuner</option>
+<option value="46">Utility</option>
+<option value="1">VCA</option>
+<option value="48">Video</option>
+<option value="17">Waveshaper</option>
+</select></div>                <div class="input select"><label for="SearchHeight">Height</label><select name="data[Search][Height]" id="SearchHeight">
+<option value="">All</option>
+<option value="f">Only Fullsize</option>
+<option value="h">1U Tiles / All Formats</option>
+<option value="hij">1U Tiles / Intellijel</option>
+<option value="hpl">1U Tiles / Pulp Logic</option>
+</select></div>        			<div class="input">
+		
+				<div class="wrapper-r
+ls for AM1042 (2025 model)" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate AM1042 (2025 model)" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="55051">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/centrevillage-trigger-hacker-2" title="Click to add Trigger HaCker 2" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/55051.b.webp?mh=45d3 1x, /img/modcache/55051.b@2x.webp?mh=45d3 2x" type="image/webp">
+                        <source srcset="/img/modcache/55051.b.jpg?mh=45d3 1x, /img/modcache/55051.b@2x.jpg?mh=45d3 2x" type="image/jpeg">
+                        <img src="/img/modcache/55051.b.jpg?mh=45d3" alt="Trigger HaCker 2">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">Trigger HaCker 2</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/793" class="lnk-vendor" title="Centrevillage on ModularGrid">Centrevillage</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">5-Channel Trigger/Gate Sequencer</p><span class="price"><span class="currency">$349</span></span> <small class="muted">MSRP</small>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">12 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=36&amp;order=tag&amp;direction=asc"><span class="label label-info">Clock Generator</span></a><a href="/e/modules/browser?SearchFunction=42&amp;order=tag&amp;direction=asc"><span class="label label-info">Clock Modulator</span></a><a href="/e/modules/browser?SearchFunction=11&amp;order=tag&amp;direction=asc"><span class="label label-info">Sequencer</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=55051" title="Click to add Trigger HaCker 2" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/centrevillage-trigger-hacker-2" title="Details for Trigger HaCker 2" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate Trigger HaCker 2" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="55050">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/signs-modular-m4r" title="Click to add m4r" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/55050.b.webp?mh=d135 1x, /img/modcache/55050.b@2x.webp?mh=d135 2x" type="image/webp">
+                        <source srcset="/img/modcache/55050.b.jpg?mh=d135 1x, /img/modcache/55050.b@2x.jpg?mh=d135 2x" type="image/jpeg">
+                        <img src="/img/modcache/55050.b.jpg?mh=d135" alt="m4r">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">m4r</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/1246" class="lnk-vendor" title="Signs Modular on ModularGrid">Signs Modular</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">Stereo mixer</p>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">4 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=6&amp;order=tag&amp;direction=asc"><span class="label label-info">Mixer</span></a><a href="/e/modules/browser?SearchFunction=7&amp;order=tag&amp;direction=asc"><span class="label label-info">Dual/Stereo</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=55050" title="Click to add m4r" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/signs-modular-m4r" title="Details for m4r" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate m4r" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="55049">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/signs-modular-fg1" title="Click to add fg1" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/55049.b.webp?mh=ef1e 1x, /img/modcache/55049.b@2x.webp?mh=ef1e 2x" type="image/webp">
+                        <source srcset="/img/modcache/55049.b.jpg?mh=ef1e 1x, /img/modcache/55049.b@2x.jpg?mh=ef1e 2x" type="image/jpeg">
+                        <img src="/img/modcache/55049.b.jpg?mh=ef1e" alt="fg1">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">fg1</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/1246" class="lnk-vendor" title="Signs Modular on ModularGrid">Signs Modular</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">Function generator</p>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">4 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=39&amp;order=tag&amp;direction=asc"><span class="label label-info">Function Generator</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=55049" title="Click to add fg1" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/signs-modular-fg1" title="Details for fg1" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate fg1" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="55048">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/signs-modular-trp" title="Click to add trp" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/55048.b.webp?mh=ed3c 1x, /img/modcache/55048.b@2x.webp?mh=ed3c 2x" type="image/webp">
+                        <source srcset="/img/modcache/55048.b.jpg?mh=ed3c 1x, /img/modcache/55048.b@2x.jpg?mh=ed3c 2x" type="image/jpeg">
+                        <img src="/img/modcache/55048.b.jpg?mh=ed3c" alt="trp">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">trp</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/1246" class="lnk-vendor" title="Signs Modular on ModularGrid">Signs Modular</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">Trapezoid generator</p>			</div>
+		</div>
+		<div class="elements-
+><span class="label label-info">Quad</span></a><a href="/e/modules/browser?SearchFunction=11&amp;order=tag&amp;direction=asc"><span class="label label-info">Sequencer</span></a><a href="/e/modules/browser?SearchFunction=16&amp;order=tag&amp;direction=asc"><span class="label label-info">Blank Panel</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=54920" title="Click to add Griffin's Claws" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/moerk-modules-griffin-s-claws" title="Details for Griffin's Claws" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate Griffin's Claws" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="54919">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/djupviks-elektronik-pralaya-" title="Click to add Pralaya" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/54919.b.webp?mh=c104 1x, /img/modcache/54919.b@2x.webp?mh=c104 2x" type="image/webp">
+                        <source srcset="/img/modcache/54919.b.jpg?mh=c104 1x, /img/modcache/54919.b@2x.jpg?mh=c104 2x" type="image/jpeg">
+                        <img src="/img/modcache/54919.b.jpg?mh=c104" alt="Pralaya">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">Pralaya</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/1082" class="lnk-vendor" title="Djupviks Elektronik on ModularGrid">Djupviks Elektronik</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">A chaotic, SLOW, CV generator</p><span class="price"><span class="text-info currency-approx">$222</span></span> <small class="muted">MSRP</small>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">8 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=3&amp;order=tag&amp;direction=asc"><span class="label label-info">LFO</span></a><a href="/e/modules/browser?SearchFunction=27&amp;order=tag&amp;direction=asc"><span class="label label-info">Random</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=54919" title="Click to add Pralaya" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/djupviks-elektronik-pralaya-" title="Details for Pralaya" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate Pralaya" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="54917">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/york-modular-diode-ladder-vcf" title="Click to add Diode Ladder VCF" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/54917.b.webp?mh=f228 1x, /img/modcache/54917.b@2x.webp?mh=f228 2x" type="image/webp">
+                        <source srcset="/img/modcache/54917.b.jpg?mh=f228 1x, /img/modcache/54917.b@2x.jpg?mh=f228 2x" type="image/jpeg">
+                        <img src="/img/modcache/54917.b.jpg?mh=f228" alt="Diode Ladder VCF">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">Diode Ladder VCF</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/771" class="lnk-vendor" title="York Modular on ModularGrid">York Modular</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">Diode Ladder VCF</p><span class="price"><span class="currency">$70</span></span> <small class="muted">MSRP</small>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">8 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=2&amp;order=tag&amp;direction=asc"><span class="label label-info">Filter</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=54917" title="Click to add Diode Ladder VCF" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/york-modular-diode-ladder-vcf" title="Details for Diode Ladder VCF" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate Diode Ladder VCF" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="54916">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/york-modular-otavca-revision-2" title="Click to add OTAVCA revision 2" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/54916.b.webp?mh=ffc2 1x, /img/modcache/54916.b@2x.webp?mh=ffc2 2x" type="image/webp">
+                        <source srcset="/img/modcache/54916.b.jpg?mh=ffc2 1x, /img/modcache/54916.b@2x.jpg?mh=ffc2 2x" type="image/jpeg">
+                        <img src="/img/modcache/54916.b.jpg?mh=ffc2" alt="OTAVCA revision 2">
+                    </picture></a>		</div>
+	</div>
+
+	<div class="main-info">
+		<div class="elements-top">
+			<div class="head-row">
+				<h3 class="module-name">OTAVCA revision 2</h3>
+				<div class="module-in-rack"><span title="How many are installed in the current rack" class="badge badge-success module-in-rack-counter"></span></div>
+			</div>
+			<h4 class="module-name"><a href="/e/vendors/view/771" class="lnk-vendor" title="York Modular on ModularGrid">York Modular</a></h4>
+
+
+			<div class="caption">
+				<p class="txt-ellipsis">Dual LM13700 linear VCA</p><span class="price"><span class="currency">$60</span></span> <small class="muted">MSRP</small>			</div>
+		</div>
+		<div class="elements-bottom">
+			<div class="module-tags">
+												<span class="label">6 HP</span>
+                                				<a href="/e/modules/browser?SearchFunction=1&amp;order=tag&amp;direction=asc"><span class="label label-info">VCA</span></a>			</div>
+			<div class="btn-toolbar">
+					<a href="/e/modules_racks/add?moduleId=54916" title="Click to add OTAVCA revision 2" class="btn add-module"><i class="icon-plus"> </i></a><a href="/e/york-modular-otavca-revision-2" title="Details for OTAVCA revision 2" class="btn"><i class="icon-info-sign"> </i></a>					<button title="Rate OTAVCA revision 2" class="btn btn-medium btn-rate-module hidden-phone"><i class="icon-star"> </i></button><button title="Add/Remove this module to My Modules" class="btn btn-medium btn-collection"><i class="icon-briefcase"> </i></button>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div class="box-module" data-module-id="54915">
+	<div class="thumb-img">
+		<div class="lnk-thumb-img">
+			<a href="/e/york-modular-sindrone" title="Click to add SINdrone" class="finder-thumb add-module"><picture>
+                        <source srcset="/img/modcache/54915.b.webp?mh=525e 1x, /img/modcache/54915.b@2x.webp?mh=525e 2x" type="image/webp">
+                        <source srcset="/img/modcache/54915.b.jpg?mh=525e 1x, /img/modcache/54915.b@2x.jpg?mh=525e 2x" type="image/jpeg">
+                        <img src="/img/modcache/5491

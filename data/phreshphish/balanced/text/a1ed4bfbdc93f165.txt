@@ -1,0 +1,73 @@
+<html lang="en"><head>
+</head>
+<body style="background-color: transparent; overflow: hidden;">
+<script>
+
+  function _getViewer() {
+    try {
+      var parentDomain = window.parent.parent.document.domain; //test
+      window.parent.parent.document.domain = parentDomain; //this needs to be set if the domain was never set (happens on complex domains)
+      window.document.domain = parentDomain;
+    } catch (e) {
+      var originalDomain = window.document.domain;
+      var parentDomain;
+      try {
+        parentDomain = originalDomain.replace(originalDomain.split('.')[0] + '.', '');
+        window.document.domain = parentDomain;
+        if (window.document.domain !== window.parent.parent.document.domain) {
+          console.log('asdk - domains do not match. me: ' + window.document.domain + ' parent ' + window.parent.parent.document.domain);
+        }
+      } catch (e) {
+        var originalDomain = parentDomain;
+        try {
+          parentDomain = originalDomain.replace(originalDomain.split('.')[0] + '.', '');
+          window.document.domain = parentDomain;
+          if (window.document.domain !== window.parent.parent.document.domain) {
+            console.log('asdk - domains do not match. me: ' + window.document.domain + ' parent ' + window.parent.parent.document.domain);
+          }
+        } catch (e) {
+          console.log('asdk - failed to match domain to ' + parentDomain + ' back to ' + originalDomain);
+          window.document.domain = originalDomain;//no go, back to original
+        }
+      }
+    }
+    return window.parent.parent;
+  }
+
+  function getUrlParameter(name) {
+    name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+    const regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+    const results = regex.exec(location.search);
+    return results === null ? undefined : decodeURIComponent(results[1]);
+};
+
+  window.onmessage = function (e) {
+    const pageOrigin = getUrlParameter('origin') || document.referrer;
+    const authorizedOrigins = ['https://apps.wixrestaurants.com', 'https://ding.wix.com', pageOrigin]
+    if (!authorizedOrigins.some(val=>val.includes(e.origin))) {
+        return;
+    }
+
+      if(e.data) {
+        try{
+          var msg = JSON.parse(e.data);
+          console.log('on message: ', msg);
+          if(msg.method === 'setWidgetFullScreen') {
+            setWidgetFullScreen(msg.compId, msg.bgColor, msg.isFullScreen);
+          } else if(msg.method === 'setWidgetFixedOnBottom') {
+            setWidgetFixedOnBottom(msg.compId, msg.isEnabled, msg.height);
+          } else if(msg.method === 'setWidgetCss') {
+            setWidgetCss(msg.compId, msg.setChildCss, msg.css);
+          } else if(msg.method === 'setViewportContent') {
+            setViewportContent(msg.content);
+          } else {
+            console.log('Unsupported method', msg);
+          }
+
+        }catch(err) {
+        }
+      }
+  };
+
+</script>
+</body></html>

@@ -1,0 +1,105 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="ctl00_loginHeader"><title>
+	Kaseya -Login
+</title><link id="ctl00_lnkFavIcon" rel="shortcut icon" href="favicon.ico"><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="ROBOTS" content="NOINDEX,NOFOLLOW,NOARCHIVE">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.0/html5shiv.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.min.js"></script>
+<body id="ctl00_frmLogin" class="gateway-background-color" style="background-color: #2F7093;">
+    <img id="ctl00_imgKaseyaLogo" class="bigk-kasyea-logo" src="App_Themes/ENResponsive/images/BigK/bigk-kaseya-logo.png" alt="Kaseya" style="border-width:0px;">
+    <form name="aspnetForm" method="post" action="./Login.aspx?ReturnUrl=%2ffinance%2fbilllisting.aspx" id="aspnetForm" novalidate="novalidate">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="ctl00_MainScriptManager_TSM" id="ctl00_MainScriptManager_TSM" value=";;AjaxControlToolkit, Version=4.1.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e:en-US:acfc7575-cdee-46af-964f-5d85d9cdcf92:ea597d4b:b25378d2">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="uyg0fXCnXzhlbYGMX7wLAzC6HYFOUiE5844IiiUl09TM6ehfqmTVHjaqXkozOYn+dQ2jX9cW++OwUx5wMHaRPyJlUR1/4Oy1EuEt8nSIRyFTukVwfYb5CJyIFsSEEcBnFkdFwJnWT5eWfhyAmPPM0vFIuA9HeL6qQGoUVFUjLthrpeMwZNdU+8F/Cz3RELwrEdeGA7CGRQD1JDss3EX7+2WJNqNEnzP8Bb5Zr/9XA9H7JgY8sEHrrRNbLNGsc9jgWTB7bm+IgmxKxyya+ByjxiklJsW3MyGiOdKrGH68dL9Biwg9BlG62jUs+MWAsmF3H/psG8JxCeaEv3kdI1BIVM+FutHrwgz3ELnPPXvtCsJqEme4zvPVnKnq19ND5tmm+R0XaiQiGdSEDBYAGJOqVA167yhFxDmsSm+PSx8AuKKq1CkEFpkopvZ6fogaG59V/PmvNRPcQsha4k2grY7P8m3+lAenUjf8NOFnX92AzqgB/Zeaz+JoDbYjj+WK/2ASyu892LzT16ixy4vq0mAQVwBq9Hus8q04qxKulUaZFPqm8oKpB5VIVpM/SkpsF2lcJoONtymGe2GtMFt0YvPo3NfDxFygRFhjdugGEwc4Umj5pKy5Rt/WQ9i1k0PLoafXeHkVHz+oSW14N2i/nr01nrf/F9gQJZHYGg+ZuV/c8PjjPGeaG/BT42nBOAxzZjf4vRnQTPOzFR5IAt8wPFiRk4WsRZ2QMqm5mFMOiCoPjcf4i8kenSCTrxi3SaypHAofIZ88pq0mS0FmnknFn3vPckiOnHyj2kj2fva9nKmCQN8=">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="XwkwHtBd7B0JIeh8G2mGui3j3tRhVz+O/wG9dKG8suRM0EEMj8SlRywr8pJtTzcPajLe4LlVpwJjFA734dRLOABGuQv7UXeA6sncm26HvESZxdoxm/S0RiMBPo0hZOQ+ttfuf3SvMksCDPebdYpompEPt61ucSwgXZYLWWjYsPEsc+5Joq+WHompeuRtmMiX">
+</div>
+        <div id="ctl00_pnlLoginContainer" class="login-container">
+            <div id="ctl00_middleLogin" class="middle-login">
+                <div id="ctl00_divBlockWeb" class="block-web block-web-itc">
+                    <div id="ctl00_titleHeader" class="head">
+                        <h3 class="text-center logo-container">
+                            <img id="ctl00_imgLogo" class="logo" src="Images/logo_kaseya.png?ver=5.48.0.0" style="border-width:0px;"></h3>
+                    </div>
+                    <div style="background: #fff;">
+                        <div class="form-horizontal" style="margin-bottom: 0px !important;">
+                            <div class="content loginBox">
+                                <div id="ctl00_MainContent_pnlLoginStep1">
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <span id="ctl00_MainContent_lblUserId" class="credentialstyle">Username</span>
+                                                <span class="required-asterix">*</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <input name="ctl00$MainContent$txtUserID" type="text" id="ctl00_MainContent_txtUserID" tabindex="1" class="form-control" required="required" data-msg-required="Username is required" data-rule-required="true">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <span id="ctl00_MainContent_lblCompanyName" class="credentialstyle">Company Name</span>
+                                                <span class="required-asterix">*</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <input name="ctl00$MainContent$txtCompany" type="text" id="ctl00_MainContent_txtCompany" tabindex="3" class="form-control" required="required" data-msg-required="Company name is required" data-rule-required="true">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="next">
+                                        <input type="submit" name="ctl00$MainContent$btnNext" value="Next" id="ctl00_MainContent_btnNext" tabindex="4" data-dismiss="modal" class="btn btn-primary">
+                                    </div>
+                                    <input type="button" name="ctl00$MainContent$btnItcLogin" value="Log In with KaseyaOne" onclick="javascript:__doPostBack('ctl00$MainContent$btnItcLogin','')" id="ctl00_MainContent_btnItcLogin" tabindex="5" data-dismiss="modal" class="btn btn-primary itcLogo">
+                                    <a id="ctl00_MainContent_k1learnmorelnk" class="k1-kb-link" href="https://helpdesk.kaseya.com/hc/en-gb/articles/360020946058-KaseyaOne-Overview" target="_blank">Learn More about KaseyaOne</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="ctl00_pnlProductLink">
+                    <div class="out-links">
+                        <u>
+                            <a id="ctl00_lnkHelp" class="bigk-link help-link" href="https://help.bms.kaseya.com/help/index_CSH.htm#0000" target="_blank">Help &amp; Support</a></u>
+                        <span>|</span>
+                        <a id="ctl00_lnkCopyright" class="bigk-link" href="https://www.kaseya.com" target="_blank">© Kaseya 2025</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('ctl00_MainScriptManager_TSM');WebForm_AutoFocus('ctl00_MainContent_txtUserID');//]]>
+</script>
+</form>
+    <img id="ctl00_imgWaveBottom" class="bigk-wave-bottom" src="App_Themes/ENResponsive/images/BigK/bottomwave.svg" alt="Kaseya" style="border-width:0px;">
+</body></html>

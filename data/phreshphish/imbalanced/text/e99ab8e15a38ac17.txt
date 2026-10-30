@@ -1,0 +1,57 @@
+<title>Online Checkin Form</title>
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/07cvpCr3Xe3g2ttJNUkC6W0J/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-TG5g5Dk43Fs+5i/7xL9a4bBQ4Pg/EAutBT8nLaRiYl1GoFPQDxyCkJYzTQEw2Njo"></script>
+<script src="//cdn.sandals.com/sandals/browsers/script.js" defer=""></script>
+<form class="form" id="step4b_payment" data-toggle="validator" role="form" validate="" novalidate="novalidate">
+            <input type="hidden" id="option" name="option" value="">
+            <div class="formcontainer">
+                <div class="row ">
+                    <div class="form-group container col s12 m12">
+                        <div class="card-holder-sec col s10 m6" id="get_cardholder">
+                            <div class="grey_strip"></div>
+                            <div class="cc-control">
+                                <div id="ccHolder" class="empty">
+                                </div>
+                                <label for="card_number_s" name="card_number_s" id="card_number_s">XXXX-XXXX-XXXX-<span class="lastfour">XXXX</span></label>
+                                <i class="cc-logo"><img src="" alt="" id=""></i>
+                            </div>
+                        </div>
+                        <a href="" onclick="common.checkBookingInfo('4a'); return false;" class="card-change">Use a Different Card</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="bw">
+            <div class="formcontainer">
+                <div class="row ">
+                    <div class="form-group container col s12 m12">
+                        <p class="signature_content">The signature below, of the credit card holder, confirms your authorization to Sandals to process all charges during your stay to the credit card ending in <span class="lastfour">xxxx</span>.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col offset-m3 s12 m6 drawing-canvas">
+                        
+                        <div class="form-group col offset-s1 s10 m12">
+                            <input type="text" class="form-control disabled" placeholder="Cardholder Names" name="cardholder_names" id="cardholder_names">
+                        </div>
+                        <div class="form-group col s12 m12 signature-nonexp-form-group">
+                            <label for="canvas_output_0" class="control-label">Card Holder Signature</label>
+                            <div class="canvas-wrapper">
+                                <span class="sign-success"><i class="icon-check2"></i></span>
+                                <canvas width="390px" height="254px"></canvas>
+                                <input type="hidden" name="canvas_output_0" id="canvas_output_0" class="canvas_output_0 canvas_output dontignore" value="">
+                            </div>
+                            <p class="help-block">You need to agree by drawing your sign in block above.</p>
+                        </div>
+                        <div class="signed_on col s12 m12">Signed on <span>01/01/2016</span></div>
+                        <br>
+                        <button type="button" class="btn btn-black signinBtn col offset-s1 s10 m9">I agree (submit SIGNature)</button>
+                        <button type="button" class="btn btn-red reset_0 resetBtn col offset-s1 offset-m1 s10 m2"><span class="non-mobile">×</span> <span class="mobile">Clear</span></button>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="bw">
+            <div class="form-group container row button_section">
+                <button type="submit" class="btn btn-green btn-block col s12 m6">SUBMIT <i class="icon-arrow-right"></i></button>
+            </div>
+        </form>
+<a href="http://www.sandals.com" target="_blank"><div class="icon-footer-sandals icon-footer"></div></a>

@@ -1,0 +1,22 @@
+<title>Login</title>
+<img _ngcontent-c1="" class="mb-2 img-fluid" id="logo" src="./assets/logo-splash.png">
+<form _ngcontent-c1="" autocomplete="off" novalidate="" class="ng-untouched ng-pristine ng-invalid">
+    <div _ngcontent-c1="" class="form-group">
+        <label _ngcontent-c1="" for="email">Email address</label>
+        <input _ngcontent-c1="" class="form-control form-control-sm mt-0 ng-untouched ng-pristine ng-invalid" email="" id="email" name="email" placeholder="Enter email" required="" type="email" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+.[a-zA-Z]{2,}$">
+        <div _ngcontent-c1=""> Email is required. </div>
+    </div>
+    <div _ngcontent-c1="" class="form-group">
+        <label _ngcontent-c1="" for="password">Password</label>
+        <input _ngcontent-c1="" class="form-control form-control-sm mt-0 ng-untouched ng-pristine ng-invalid" id="password" name="password" placeholder="Password" required="" type="password">
+    </div>
+    <div _ngcontent-c1="" class="mt-3 text-center">
+        <button _ngcontent-c1="" class="btn btn-primary btn-md btn-block" type="submit" disabled="">
+            <span _ngcontent-c1=""><fa-icon _ngcontent-c1="" class="ng-fa-icon"><svg aria-hidden="true" data-prefix="far" data-icon="lock" class="svg-inline--fa fa-lock fa-w-14" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M400 192h-32v-46.6C368 65.8 304 .2 224.4 0 144.8-.2 80 64.5 80 144v48H48c-26.5 0-48 21.5-48 48v224c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V240c0-26.5-21.5-48-48-48zm-272-48c0-52.9 43.1-96 96-96s96 43.1 96 96v48H128v-48zm272 320H48V240h352v224z"></path></svg></fa-icon> Login</span>
+        </button>
+        <a _ngcontent-c1="" class="btn btn-link btn-md btn-block" routerlink="/reset" href="/reset">Forgot Password?</a>
+    </div>
+</form>
+<div _ngcontent-c1="" class="mt-2 mb-0 col-sm-12 col-lg-7" id="login-message">
+    <div _ngcontent-c1="" class="alert alert-secondary">This is the SOUTH TEST system.</div>
+</div>

@@ -1,0 +1,13 @@
+{
+  "method": "SA_MUD",
+  "split": "test",
+  "k": 12,
+  "seed": 42,
+  "workers": 10,
+  "endpoint": "https://api.147ai.cn/v1/chat/completions",
+  "model": "gpt-5",
+  "max_completion_tokens": 1024,
+  "reasoning_effort": "minimal",
+  "max_retries": 3,
+  "index_sha256": "3eb5d79b988c5356c2b03b79680ff148dd6ff40919d710ec4b9e3ca20dea598c"
+}

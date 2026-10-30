@@ -1,0 +1,32 @@
+<base href="https://compass.xplan.iress.com.au/login2?redirect_uri=https%3A//compass.xplan.iress.com.au/factfind/list/asset">
+<script>
+        if(!Object.create){
+          window.location = '/home?bypass_alt_login=1';
+        } 
+    </script>
+
+<title>Compass</title>
+
+<img src="/touch/theme_image?image=main_logo&amp;loginmode=adviser" id="main_logo">
+
+<form class="login" data-ajax="false" style="margin-top: 121.5px;">
+  
+  <div class="ui-field-contain">
+      <p>
+        <label for="username" class="ui-hidden-accessible">
+          Username:
+        </label>
+        <div class="ui-input-text ui-body-inherit ui-corner-all ui-shadow-inset"><input type="text" name="username" id="username" autocapitalize="none" autocorrect="off" value="" placeholder="Username"></div>
+      </p>
+      <p>
+        <label for="password" class="ui-hidden-accessible">
+          Password:
+        </label>
+        <div class="ui-input-text ui-body-inherit ui-corner-all ui-shadow-inset"><input type="password" name="password" id="password" value="" placeholder="Password" autocapitalize="none" autocorrect="off"></div>
+      </p>
+  </div>
+  <div class="ui-btn ui-input-btn ui-btn-i ui-corner-all ui-shadow">Login<input type="submit" name="login" value="Login" data-theme="i" data-selenium-id="login-button"></div>
+  <div id="forget-password" data-xiled-elem="forget-password">
+    <a id="forget-password-btn" href="#" class="ui-link">Forgot Password?</a>
+  </div>
+</form>

@@ -1,0 +1,60 @@
+<html><head lang="en">
+    <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-KLLGX3"></script>
+    <script type="text/javascript">
+                var crossCookies = new CrossDomainCookies("https://sso-session.matrixcare.com/crossDomainCookies/CrossDomainCookiesListener.min.html");
+                var mcLogout = new McLogout();
+                crossCookies.initialize();
+            </script>
+
+        <title>MatrixCare Login</title>
+    <script type="text/javascript">
+                var ssoSessionAPI = 'https://matrixcare.okta.com/oauth2/aus64vyp1vGDRSRWZ297/v1/logout?id_token_hint=&post_logout_redirect_uri=https%3A%2F%2Fltc.matrixcare.com';
+                var ssoOktaEnabled = true;
+                var ssoBaseUrl = 'https://matrixcare.okta.com';
+                var ssoHideLegacyLogin = false;
+                var ssoAPIValue = 'aus64vyp1vGDRSRWZ297';
+                var ssoRedirectUri = 'https://ltc.matrixcare.com/callback?client_name=m007406';
+                var ssoDomainAddFlag = 'false';
+                var ssoDomainValue = '@ltcservices.com';
+                var ssoLoginMode = false;
+                var consolidatedLogin = true;
+                var ssoAccountLinkOverride = 'https://admin-tool.matrixcare.com';
+                if ( ssoLoginMode ) {
+                    ssoHideLegacyLogin = true;
+                }
+                var ssoMigrateMode = false;
+                var ssoSMSRecoveryFlag = false;
+                var idpButtons = [];
+            </script>
+            <script type="text/javascript">
+                var signIn = new OktaSignIn(oktaConfig);
+                    renderSSO(false, 'https://matrixcare.okta.com/oauth2/aus64vyp1vGDRSRWZ297/v1/authorize?response_type=code&client_id=a737de4f-244e-426f-b157-69f0dc35c808&redirect_uri=https%3A%2F%2Fltc.matrixcare.com%2Fcallback%3Fclient_name%3Dm007406&scope=openid+profile+email+offline_access&display=page&prompt=none&state=462de515-6a0f-4c8f-a102-8c7cf143b1c6','true');
+                signIn.on('pageRendered', function (data) {
+                    loadPostWidgetRender('https://admin-tool.matrixcare.com');
+                    logOutIfSignInFailed();
+                    if(data.page == 'forgot-password'){
+                        $('div.o-form-fieldset-container > a.button.button-primary.button-wide.link-button.email-button').on('click', function (event) {
+                            removeCustomErrorMessageAndHeader(false);
+                        });
+                        $('div.o-form-fieldset-container > a.button.button-primary.button-wide.link-button.sms-button').on('click', function (event) {
+                            removeCustomErrorMessageAndHeader(false);
+                        });
+                        $('input').on('keyup', function () {
+                            removeCustomErrorMessageAndHeader(true);
+                        });
+                    }
+                });
+            </script>
+
+        <main>
+            <form novalidate="novalidate" method="POST" action="/Login.jsp" data-se="o-form" slot="content" id="form1" class="primary-auth-form o-form o-form-edit-mode">        
+                <div class="o-form-button-bar"><input class="button button-primary" type="submit" value="Sign In" id="okta-signin-submit" data-type="save" role="button"></div></form>
+            <div class="auth-footer">      <a href="#" data-se="needhelp" aria-expanded="false" aria-controls="help-links-container" class="link help js-help">      Need help signing in?      </a>      <ul class="help-links js-help-links" id="help-links-container" style="display: none;">        <li>        <a href="#" data-se="forgot-password" class="link js-forgot-password">        Forgot password?        </a>        </li>                        <li>        <a href="contact_us_login.html" data-se="help-link" class="link js-help-link" rel="noopener noreferrer" target="_blank">        Help        </a>        </li>      </ul>    </div></div></div>    </div></div>
+        </main>
+
+        <footer style="position: relative;">
+            <div class="container">MatrixCare, Inc. <i class="fa fa-copyright" aria-hidden="true">&nbsp;</i> 2002 - 2025 | <a href="contact_us_login.html" target="_blank">Contact Us</a>
+            </div>
+        </footer>
+
+<iframe src="https://sso-session.matrixcare.com/crossDomainCookies/CrossDomainCookiesListener.min.html" width="0" height="0" style="display: none;"></iframe><iframe src="https://sso-session.matrixcare.com/crossDomainCookies/CrossDomainCookiesListener.min.html" width="0" height="0" style="display: none;"></iframe></body><!-- Google Tag Manager -->

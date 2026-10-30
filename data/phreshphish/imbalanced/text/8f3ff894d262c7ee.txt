@@ -1,0 +1,29 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Maybank M2E</title>
+<script language="JavaScript">
+    var validatorMap = new HashMap();
+    
+             var code = "request.patameter";
+             var value = "mesgToBank";
+             validatorMap.put(code,value );
+    
+</script>
+<input type="hidden" name="srlzdDataAfter" value="" id="srlzdDataAfter">
+<input type="hidden" name="srlzdDataBefore" value="" id="srlzdDataBefore">
+	<script>
+	var loginAction   = "/m2e/externallogin.action?do=TimeUpLogout";
+	var eprocLoginAction = "/m2e/externallogineproc.action?do=TimeUpLogout";
+	var rtpLoginAction = "/m2e/externalloginrtpredirect.action?do=TimeUpLogout";
+	</script>
+<form>
+     <input type="hidden" name="channelMode" value="" id="channelMode">	
+     <input type="hidden" name="FPXRefreshAction" value="" id="FPXRefreshAction">
+     <input type="hidden" name="defaultCountry" value="" id="defaultCountry">	
+     <input type="hidden" name="externalId" value="" id="externalId">
+     <input type="hidden" name="EPROCRefreshAction" value="" id="EPROCRefreshAction">
+     <input type="hidden" name="eprocTransactionId" value="" id="eprocTransactionId">
+     <input type="hidden" name="RTPRefreshAction" value="" id="RTPRefreshAction">
+     <input type="hidden" name="rtpTransactionId" value="" id="rtpTransactionId">
+	<input type="hidden" name="securityToken" value="" id="securityToken">
+	<input type="hidden" name="actionCode" value="" id="actionCode">	
+</form>
+</head></html>

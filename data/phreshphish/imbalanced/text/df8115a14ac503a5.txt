@@ -1,0 +1,36 @@
+<title>Welcome to Amber River DB Wood</title>
+
+<div id="LogoHeaderTarget"><header><div class="container secured-header-inner"><a class="app-logo"><span class="sr-only">Abrdn Advisor platform</span></a><div class="layout-secured-search-wrap"></div><div class="layout-secured-custom-navigation-wrap"><div class="custom-navigation"><button class="btn secondary"><span class="cnt-icon" aria-hidden="true"></span><span class="sr-only">Logout</span><span class="cnt-label">Logout</span></button></div></div></div></header></div>
+
+<script type="text/javascript">
+	
+	function btnLogin_Click() 
+	{
+		document.frmmain.login.value = "yes";
+		document.frmmain.submit();
+		return false;
+	}
+	
+</script>			
+
+<form name="frmmain" id="frmmain" method="post" onsubmit="return false;">
+	    
+<input type="hidden" id="__RequestVerificationToken" name="__RequestVerificationToken" value="H-uy_tZI8e8eOeRAdAP1pxZLPARK4MQrc81qD0_URxo1">
+ <input type="hidden" name="RandomString" id="RandomString" value="H-uy_tZI8e8eOeRAdAP1pxZLPARK4MQrc81qD0_URxo1">
+
+		<input type="hidden" name="login" id="login" value="">
+		<input type="hidden" name="usermsg" id="usermsg" value="">
+
+        <h1>Access Denied</h1>
+		
+        			
+			
+
+    <div class="pull-left">
+        
+
+<button class="btn primary" id="LogoutButtonDiv" alt="Login" onclick="javascript:window.location='/home.aspx?logout=1'"><span></span>Login</button>
+    </div>
+			
+				
+	</form>

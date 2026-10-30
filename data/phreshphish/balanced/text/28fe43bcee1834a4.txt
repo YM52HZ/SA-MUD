@@ -1,0 +1,125 @@
+<html class="js   csspointerevents flexbox flexboxlegacy no-flexboxtweener csstransitions fonts-loaded" lang="en"><!--<![endif]--><head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<title>Administration | Map Your Show</title>
+		<meta name="description" content="">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<script src="https://code.jquery.com/jquery-3.7.0.min.js" integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+		<script src="https://code.jquery.com/ui/1.13.1/jquery-ui.min.js" integrity="sha256-eTyxS0rkjpLEo16uXTS0uVCS4815lc40K2iVpWDvdSY=" crossorigin="anonymous"></script>
+		
+		<script type="text/javascript">
+			var $mysjquery = jQuery.noConflict(),
+				Path2AppRoot = "",
+				assetsPathRel = "/6_0/assets",
+				Environment = "production",
+				PopState = 'popstate', // HTML5
+				UseHTML5Video = false;
+			if (!window.history || !window.history.pushState) {
+				PopState = 'hashchange'; // HTML4 Support
+			}
+			var v = document.createElement('video');
+			if(v.canPlayType && v.canPlayType('video/mp4').replace(/no/, '')) {
+				UseHTML5Video = true;
+			}
+		</script>
+	</head>
+	<body class="animating env-production">
+		
+			<div id="mainPageWrapper" class="pg-WrapperMain">
+				<main class="mn-Wrapper" role="main">
+					<div class="mn-Fixed  u-Clearfix">
+						
+	<div class="gd-Grid  gd-Grid_AlignCenter  u-MarginNone">
+
+		<div class="lg-Login_Wrapper  u-MarginNone">
+			<div>
+				<img class="lg-Login_Logo" src="/6_0/assets/img/logo-map-your-show.svg" alt="Map Your Show logo">
+			</div>
+
+			<div>
+				<h3 class="pg-SectionTitle  u-TextCenter  u-MarginSmall">
+					Welcome to the Show Dashboard
+				</h3>
+			</div>
+
+			
+
+			<div>
+				<form class="fm-FormWrapper  fm-FormWrapper_Login  u-MarginSmall" action="/main/login" method="post">
+					
+			<div id="jq-userMessageDiv" class="o-Media  u-IsHidden">
+				
+				<a class="u-IsHidden" href="#" title="Close">
+					<svg class="c-Alert_Close"><use xlink:href="#ico-Close"></use></svg>
+				</a>
+			</div>
+
+			<script type="text/javascript">
+				if (typeof $mysjquery != 'undefined') {
+					$mysjquery(document).ready(function() {
+						$mysjquery('.mys-alert-close').on('click', function(e){
+							e.preventDefault();
+							$this = $mysjquery(this);
+							$this.parent('ul').parent('div').animate({ height: [ 'toggle', 'swing' ], opacity: 'toggle' }, 500, function(){
+								$mysjquery(this).removeClass().addClass('mys-display-none').removeAttr('style');
+								$mysjquery('li', '#jq-userMessageUl').remove();
+							});
+						});
+						
+					});
+				}
+			</script>
+		
+					<div class="fm-Field_Stack">
+						<label class="fm-Label_Stack">
+							Email address or username:
+						</label>
+						<input class="fm-Input" type="text" name="username" value="" placeholder="example@domain.com" required="">
+					</div>
+
+					<div class="fm-Field_Stack">
+						<label class="fm-Label_Stack">
+							Password:
+						</label>
+						<input class="fm-Input" type="password" name="password" value="" placeholder="Password" required="">
+					</div>
+
+					<div class="fm-Field_Stack  u-MarginXsmall">
+						<input class="c-Btn  c-Btn_Primary  u-WidthFull" type="submit" value="Log In">
+					</div>
+
+					<div class="fm-Field_Stack">
+						<a href="/password/forgot" class="c-Btn  c-Btn_Ghost  u-WidthFull">Forgot your password?</a>
+					</div>
+				</form>
+			</div>
+
+			<div>
+				<p class="u-TextCenter  u-TextMuted  u-Text14  u-MarginNone">
+					<em>Having problems logging in? Call us at:<br>
+					513-527-8823 &nbsp;– <em>or</em> –&nbsp; 888-527-8823.</em>
+				</p>
+			</div>
+
+		</div>
+
+	</div>
+
+					</div>
+				</main>
+			</div>
+		
+			<script type="text/javascript">sessionStorage.clear();</script>
+			
+			<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-ELQ78T085M"></script>
+			<script>
+				window.dataLayer = window.dataLayer || [];
+				function gtag(){dataLayer.push(arguments);}
+				gtag('js', new Date());
+
+				gtag('config', 'G-ELQ78T085M');
+			</script>
+			
+		
+	
+<div role="log" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></div></body></html>

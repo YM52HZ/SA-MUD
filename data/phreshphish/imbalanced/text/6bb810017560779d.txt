@@ -1,0 +1,618 @@
+<html lang="en"><head><meta name="IE_Compatible" http-equiv="X-UA-Compatible" content="IE=edge">
+
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=2.0">
+    <meta name="description" content="Sign in to your Zoho account and access all your apps. If you don't have an account, you can sign up for one.">
+		<style type="text/css" nonce="tTtAWg0O+udlcqOa8+221A==">
+			.signin_box {
+				width: 500px;
+				height: auto;
+				background: #fff;
+				box-sizing: border-box;
+				padding: 50px 50px;
+				border-radius: 6px;
+				transition: all .1s ease-in-out;
+				float: left;
+				overflow-y: auto;
+				display: table-cell;
+				border-right: 2px solid #f1f1f1;
+			}
+			.zoho_logo {
+				display: block;
+				margin-bottom: 20px;
+				background: url('https://static.zohocdn.com/iam/v2/components/images/newZoho_logo.5f6895fcb293501287eccaf0007b39a5.svg') no-repeat transparent;
+				background-size: auto 100%;
+				height: 40px;
+			    width: auto;
+			}
+			.darkmode .zoho_logo{background-image: url('https://static.zohocdn.com/iam/v2/components/images/newZoho_logo_dark.aed96a3461d2b82c4145185f95c4b491.svg');}
+			@media (min-width: 600px) and (max-width: 1024px) {
+				.signin_box {   
+					width: 100%;
+					border-right: none;
+			    }
+			}
+			@media only screen and (max-width: 600px) {
+				.signin_box {   
+					width: 100%;
+				    padding: 0px 30px;
+				    height: auto;
+				    border-right: none;
+			    }
+			}
+			body{margin: 0px;}
+			.load-bg{top:0px}
+			.darkmode .load-bg{background-color: #191A23}
+			.line_loader{transform: scale(1);}
+			
+		</style>
+<link href="https://static.zohocdn.com/iam/v2/components/css/zohoPuvi.c86bbb480e4a4fbc379fd8e7298bbde5.css" rel="stylesheet" type="text/css"><script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js" type="text/javascript"></script><script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js" type="text/javascript" defer=""></script><script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js" type="text/javascript" defer=""></script>        <script src="https://static.zohocdn.com/ichat/js/Jul_29_2025_11147162_wmsliteapi.js" integrity="sha384-ej8dpxWfJjQfTcIQpNbQ0Kc3Adgxq3F/PPZYsT2Un0WAFUJodUIig/Rb7SGLlIRf" crossorigin="anonymous" type="text/javascript" defer=""></script>
+		<script type="text/javascript" src="/encryption/script"></script>
+<script src="https://static.zohocdn.com/iam/v2/components/js/security.32a0b4b40f7bc7ac859e05a7b6f11882.js" type="text/javascript"></script>		<meta name="robots" content="noindex, nofollow">
+        <script type="text/javascript" nonce="tTtAWg0O+udlcqOa8+221A==">
+        	var serviceUrl,serviceName,orgDomainList=undefined;
+				serviceUrl = 'https:\/\/books.zoho.com\/app\/639428746';
+				escapeServiceUrlHash();
+			var csrfParam= "iamcsrcoo";
+			var csrfCookieName = "iamcsr";
+			var resetPassUrl = 'https://accounts.zoho.com/password';
+			var resetIPUrl = 'https://accounts.zoho.com/resetip';
+			var queryString = window.location.search.substring(1);
+			var signup_url =  getSignupUrl();
+			var signinParams= getSigninParms();
+			var isMobile = parseInt('0');
+			var loginID = "";
+			var isCaptchaNeeded ="false";
+			var UrlScheme = "ZOA";
+			var iamurl="https://accounts.zoho.com";
+			var displayname = "Books";
+			var reqCountry="US";
+			var cookieDomain=".zoho.com";
+			var iam_reload_cookie_name="_z_identity";
+			var isDarkMode = parseInt("0");
+			var isMobileonly = 0;
+			var uriPrefix = '';
+			var isClientPortal = parseInt("0");
+			var contextpath = "";
+			var enableServiceBasedBanner = parseInt('1');
+			var CC = '';
+			var isShowFedOptions = parseInt('1');			
+			var accounts_support_contact_email_id = 'support@zohoaccounts.com';
+			var isneedforGverify = Boolean("");
+			var trySmartSignin = parseInt('1');
+			var docHead = document.head || document.getElementsByTagName("head" )[0] || document.documentElement;
+			var passkeyURL = 'https://help.zoho.com/portal/en/kb/accounts/faqs-troubleshooting/troubleshooting/sign-in/articles/passkey-sign-in-failed-on-mac';
+			var isUBIUI =  Boolean("");
+			var isNICUI =  Boolean("");
+			var isPreview = false;
+			var suspisious_login_link = 'https://zurl.to/amfa_helpguide1';
+			var canShowResetIP='true';
+			var otp_length = 7;
+			var totp_size= 6;
+			var signin_info_urls, current_dc, signin_info_uri, multidc_origin_uri, state_param;
+			var isWindowLoaded = false;
+			var emailOnlySignin =  false;
+			var isParamLoginID = false;
+			var sjclFilePath = "https://static.zohocdn.com/iam/v2/components/tp_pkg/sjcl.c34b81d9a619f2cd9f09bf75eb160625.js";
+			var device_validity_token = "";
+			var wmsSRIValues = {"fr.js":"sha384-okXPf8wjhNF25DngYYbofFRdLdJ866va2FoPkvY5NFIqbo/fCbiiIasvKXCNcUsJ","sv.js":"sha384-1VUmwFZ+8yt5HXLo51oblnekhKMdUrexAfy/ll8Bt3bYMTPBNkN89wU7br1UX63e","ro.js":"sha384-Jx6FgMBqI/EycgbzoE4ZlDYDvu1MDGvduQa1twJo1aoY13Wo7j2IzBNFvunWLxWz","et.js":"sha384-ooANT7uQ6KdgjX8OaBxTlfn29aa+L5ppJWOBikTeNAbDFpidUNpAE6rnZU/EU00L","pl.js":"sha384-Quuuc6ezZk2r+Z+Y9pw4k1dFZzIQd6paJ16NHQ0s8uqe5yFmWsEcZKQi+TWqr3DN","hu.js":"sha384-Z3/Qyc7ekigbU6Vcbh+FPmzZDhVoJ3XeNtJ1d+ItPqCTn9l+uwS6S2J+bV4i3ihG","cs.js":"sha384-/nsrAQzAXupLXgtw6oX3CA2AC7YvR2K7tt0L6/fQf8C884jxG39HhsLFvtZsWDzY","wmsliteapi.js":"sha384-ej8dpxWfJjQfTcIQpNbQ0Kc3Adgxq3F/PPZYsT2Un0WAFUJodUIig/Rb7SGLlIRf","ko.js":"sha384-/qO/atdkkvvfDtOkgugM88QferoELW/jPaDyMltAgj7Z0VaAxR/o8fjqA6oXmboS","wmsbar.css":"sha384-v/37gfeauMVwQuXjgm8vA3l5KzmMKJj8UW/biTpbMpbRztjYPjmT2F0TWc9lVp/8","th.js":"sha384-kyFkux+stLgfB5SS+k1rA4OZikWicuXC5N1bHU4vFNAdSbbFT9M0bPPiEYJNRu+G","pubsubapi.js":"sha384-1Yv0zGr30RSOOjwgcabw5z6DbOfzX14o+/7QjKnQm8/aGiSg5qj93FOLxWkTKOPW","es.js":"sha384-0rUw9G8kMqwWzQ2aKwyPQPRtayu8vFeEQZBbbgvS4UuT/CGBmhpJxWY3MV/LFUuz","wmsbar.js":"sha384-+3AtIcJlEQ8I6A6cenwvIzILz/+8cwjUVzITnfb9sA71N9tesGkBhlJa+dL43dS+","zh_tw.js":"sha384-q2M4JeNwg0qEumNb/whiexrmEFoI1Sk41/T7uQH/L+EbQSeqZr8RIpdsQdLZSoWh","annotator.js":"sha384-OanGtIZg7h787s7FeYCe8n4Q45QkbKEv26RiLSuocDeumBLpolaDZEQsuhQ1h6k3","fi.js":"sha384-HrGQPfFHFprYtaEO6PTWeI+7dNb/nQ1LskQRUYpvRTbsWRhdVYLuN61sN5uPthdo","psconnect.js":"sha384-XltvPipGSquMTtIgPHIKqMpXmG0v8KwPHqCoLMlNrS05HrGIrRjx6XOY4zsxE5aq","it.js":"sha384-guCo5+hvQE4YFoyGldHtJcqUbbs9gf/m/cp9BVjh12TZFJNfrNO3HoEi+488TVoK","nl.js":"sha384-7Rt5J4kf39fYBc+AMxe9aINsUxSpfYqe0H72fk/4elc2rS3qx2Iczt27RGVQnVLj","ar.js":"sha384-5Pg53+kvEnewNEdPD4ajAwI8XWgLeek3mWyC/0YkDIEwjEsyeRDl7hdgQHPyq8Q/","ru.js":"sha384-BjMniG9S/XawaqXadxrWelu4GqWfzByxmc72Jq7WGkvUdq0EviFp/03iiRoG26FG","pex.js":"sha384-2HtSHb8ygMPS/f1kg1QkJnDBi7PrDya34UshOF0lXyqt4xOAFpygk6mPE4nWEp9O","zh.js":"sha384-PkYNc1D8lOwa9qj9BO7D3aDrvDGPmXiQB2KeEXUlg07acnnChe2mWpA10kprbQdr","ta.js":"sha384-snQXz2VSWNmwxdCB6YgwOXy7SuyrAPeUHWOsnF6Dtjh+y4eO2Q4A4Y6YNpMqb69f","da.js":"sha384-y1UsrWkh3wCTn20c9L57gpg0W7rGkjoQH6vFXHJkNe/OfdDjAx165hXJVxGIH+1j","hr.js":"sha384-enBvhsmn4USH6DHpeILu5jgt393xwzr0gO8DpMcg4H7Li1thRxsP8YjdDXmnBdbi","tr.js":"sha384-L6fv7daP2qfMWtLlwQSVeDftT2EZbEmb1GCftNjMbD5pIJPeOsTkh8qpIh0j+o08","sk.js":"sha384-lbwUSrODDSDKTC3eo7YfsNNZ2xY0JmeQHWAYG3wNbJx1kzUHGN2ae+dWQC4d3nAm","annotator.css":"sha384-C4vXzWbCZfPDMR02H6YRAYcraXn8VR16u+L28VvBd+Gq47VYZ0v8zrHtGhEcvIxq","zohomaps.css":"sha384-izVmC3JI2X6pY619g1c1cau8iCGDFKx0mdN6y3gzIwnee48/OASki4GRe9zfgayQ","json2.min.js":"sha384-3c1dceIGdekW+gFEQusxzWDXKeA7O0W7gHY5NJVd8pBuR0C4zve+WZYbQZ/5dSFl","de.js":"sha384-aH0cXK8PKzQklU5yCBw+1liUJY1+uP03O3G/7xR0/qxYNbhEBEqw9YrrqsvJnAXE","uk.js":"sha384-8BCCMU9v9osP0E5nEKf57swBBMxidCBS0jl19h1LuWPhq2b4DfJGlBOY3AHk4k/g","wmsbarimpl.js":"sha384-/9hIeAm6TzPWycrETG81VddRM5dTUkGs/Whe7xHoak+BdIF05645Qh8dcaIMSQ/Q","ca.js":"sha384-Pm85m9Vf/TRBJIvT7B4754JTW1JIYNhci30ZIYfAh/mqRYyN8ZySTHI9kKQtwfwY","lt.js":"sha384-IpJNQjVd+PAbCxJVpErJdNEma85g2ACPknQ9rTvhDStb5QS8K92X+vVKTXUdcyd/","wmsbridge.js":"sha384-oC1oI4zlFyDBTGqgf9rnxLrXINBMXfeOm16E2pHYRFvFQBebM6oKVqhqz32WO9gt","el.js":"sha384-n+xgO+DClEuzPFINcrnuaQM
+ sent with link',
+					"IAM.SIGNIN.VERIFY.DOMAIN.TITLE" : 'Select method to verify domain',
+					"IAM.AMFA.PROBLEM.SIGNIN.HEADING" : 'Select any of this option to verify',
+					"IAM.AMFA.PROBLEM.SIGNIN.DESC" : 'Choose any alternative option to verify, that this account belongs to you.',
+					"IAM.AMFA.SEND.INSTRUCTIONS" : 'Send Instructions',
+					"IAM.AMFA.SIGNIN.FULL.DOMAIN" : 'Enter full domain name',
+					"IAM.NEW.SIGNIN.RESTRICT.SIGNIN.HEADER" : 'Access Denied',
+					"IAM.DOMAIN.WAIT.WARNING" : 'It can also take some time for the values to propagate. So please try again after some time.',
+					"IAM.REFRESH" : 'Refresh',
+					"IAM.AC.DOMAIN.INVALID.ERROR" : 'Enter a valid domain',
+					"IAM.SIGNIN.AMFA.EMAIL.SENT.SUCCESS2" : 'After following the instruction, Click Sign in button in the mail to continue sign in.  ',
+					"IAM.SIGNIN.FULL.DOMAIN.EMAIL.ERROR" : 'Please enter the specified email',
+			});				initEventListeners();
+				$.fn.focus=function(){ 
+					if(this.length){
+						$(this)[0].focus();
+					}
+					return $(this);
+				}
+			if(!document.getElementById("i18n_onclick_handler")){
+				var i18n_checkbox = document.createElement("input");
+				i18n_checkbox.type = "checkbox";				//no i18n
+				i18n_checkbox.id = "i18n_onclick_handler";		//no i18n
+				i18n_checkbox.style.display = "none";					//no i18n
+				document.querySelector("body").appendChild(i18n_checkbox);		//no i18n
+				document.getElementById("i18n_onclick_handler").addEventListener("change",function(){
+					if($("label[class*='iamMoveToSignin']").is(":visible")){
+						if(iamMoveToSignin){
+							iamMoveToSignin(document.querySelector("label[class*='iamMoveToSignin']").getAttribute("data-link"),document.querySelector("label[class*='iamMoveToSignin']").getAttribute("data-id"));	//no i18n
+						}	
+					}else if($("label[class*='goToForgotPassword']").is(":visible")){
+						if(goToForgotPassword){
+							goToForgotPassword();
+						}
+					}else if($("label[class*='showVerify']").is(":visible")){
+						if(showVerify){
+							showVerify();
+						}
+					}
+				});
+			}			
+	
+				$("#nextbtn").removeAttr("disabled");
+				onSigninReady();
+				
+				return false;
+			}
+			function escapeServiceUrlHash() {
+				var locationUrl = window.location.href;
+				var tmpserviceurl = serviceUrl;
+				try {
+					if(locationUrl.indexOf('serviceurl=') !== -1) {
+						var surl = decodeURIComponent(locationUrl.substring(locationUrl.indexOf('serviceurl=')+11));
+						if((surl.indexOf('#') !== -1) && (serviceUrl.indexOf('#') == -1)) {
+							if(surl.indexOf('&') !== -1) {
+								surl = surl.substr(0, surl.indexOf('&'));
+							}
+							serviceUrl = surl;	
+						}
+					}
+				}catch (e) {
+					serviceUrl = tmpserviceurl;
+				}
+			}
+			function zaOnLoadHandler() {
+				var cssURLs,jsURLs;
+					cssURLs = "https://static.zohocdn.com/iam/v2/components/css/signinnew.min.5be163e4c2a7ada3e0af5d340b331df8.css";		
+					jsURLs = "https://static.zohocdn.com/iam/v2/components/js/signinnew.min.f16d9ee2a159de6c0122d65bddf9e28c.js";		
+				// Include CSS
+				if(cssURLs) {
+					cssURLs = cssURLs.split(","); 
+					for(var i = 0, len = cssURLs.length; i < len; i++) {
+						var style = document.createElement("link");
+						style.href = cssURLs[i]; 
+						style.rel = "stylesheet"; 
+						if(resIntegrity && resIntegrity[cssURLs[i]]) {
+							style.integrity = resIntegrity[cssURLs[i]];
+							style.crossOrigin = "anonymous";	// No I18N
+						}
+						docHead.appendChild(style); 
+					}
+				}
+				
+				// Synchronously Include Scripts
+				if(jsURLs) {
+					jsURLs = jsURLs.split(","); 
+					var scriptIdx = 0; 
+					(function _jsOnLoad() {
+						if (scriptIdx == jsURLs.length) { // Last script, all scripts were loaded. So, call the users handler.  
+							windowLoaded();
+						}else{
+							var jsURL = jsURLs[scriptIdx++]; 
+							if((jsURL.indexOf("jquery-3_5_1.min") != -1 && window.I18N)) { // Don't include jQuery, If it is already included in the page.
+								 _jsOnLoad(); 
+							} else { 
+								includeScript(jsURL, _jsOnLoad); 
+							}
+						}
+					})();
+				}
+			};
+			zaOnLoadHandler();
+			function getSignupUrl(){
+					return 'https:\/\/www.zoho.com\/books\/signup?servicename=ZohoBooks\x26serviceurl=https%3A%2F%2Fbooks.zoho.com%2Fapp%2F639428746';
+			}
+			function getSigninParms(){
+				var params = "cli_time=" + new Date().getTime();
+					serviceName=encodeURIComponent('ZohoBooks');
+					params += "&servicename=" + encodeURIComponent('ZohoBooks');
+					params += "&signupurl="+encodeURIComponent('https:\/\/www.zoho.com\/books\/signup?servicename=ZohoBooks\x26serviceurl=https%3A%2F%2Fbooks.zoho.com%2Fapp%2F639428746');//no i18N
+					params += "&serviceurl="+encodeURIComponent(serviceUrl);
+				return params;
+			}
+			function getRecoveryURL(){
+			 	var tmpResetPassUrl = resetPassUrl;
+					tmpResetPassUrl += "?servicename=" + encodeURIComponent('ZohoBooks');
+					tmpResetPassUrl += "&signupurl=" + encodeURIComponent('https:\/\/www.zoho.com\/books\/signup?servicename=ZohoBooks\x26serviceurl=https%3A%2F%2Fbooks.zoho.com%2Fapp%2F639428746');//no i18N
+					tmpResetPassUrl += "&serviceurl="+encodeURIComponent(serviceUrl);
+				return tmpResetPassUrl;
+			}
+			
+			function getIPRecoveryURL(){
+			 	var tmpResetIPUrl = resetIPUrl;
+					tmpResetIPUrl += "?servicename=" + euc('ZohoBooks');
+					tmpResetIPUrl += "&signupurl=" + euc('https:\/\/www.zoho.com\/books\/signup?servicename=ZohoBooks\x26serviceurl=https%3A%2F%2Fbooks.zoho.com%2Fapp%2F639428746');//no i18N
+					tmpResetIPUrl += "&serviceurl="+encodeURIComponent(serviceUrl);
+				return tmpResetIPUrl;
+			}
+		</script><link href="https://static.zohocdn.com/iam/v2/components/css/signinnew.min.5be163e4c2a7ada3e0af5d340b331df8.css" rel="stylesheet"><script src="https://static.zohocdn.com/iam/v2/components/js/signinnew.min.f16d9ee2a159de6c0122d65bddf9e28c.js"></script>
+        <title>Zoho Accounts</title>
+	<script src="https://accounts.zoho.eu/u/multidc/info?callback=printUser&amp;dc=us"></script><script src="https://accounts.zoho.com.au/u/multidc/info?callback=printUser&amp;dc=us"></script><script src="https://accounts.zoho.in/u/multidc/info?callback=printUser&amp;dc=us"></script><script src="https://accounts.zoho.jp/u/multidc/info?callback=printUser&amp;dc=us"></script><script src="https://accounts.zoho.uk/u/multidc/info?callback=printUser&amp;dc=us"></script></head>
+	<body>
+<style nonce="tTtAWg0O+udlcqOa8+221A==">
+	 .load-bg{
+	 	background-color: #FFFFFF;
+	 	width: 100%;
+		height: 100%;
+		position: absolute;
+		z-index: 100;
+		opacity: 1;
+		transition: opacity .2s linear;
+		top: 0;
+		left: 0;
+	 }
+	 .load-fade{
+		opacity: 0;
+	 }
+	 .basic-box-s {
+		display: block;
+		position: absolute;
+	    top: 0px;
+	    left: 0px;
+	    right: 0px;
+	    bottom: 0px;
+	    width: 50px;
+	    height: 50px;
+	    margin: auto;
+     }
+      .box-anim {
+        animation: load-anim 2s cubic-bezier(0.83, -0.01, 0.22, 1) infinite;
+      }
+       @keyframes load-anim {
+        0% {
+          transform: rotate(0deg);
+        }
+        10% {
+          transform: rotate(-30deg);
+        }
+        50%{
+            transform: rotate(180deg);
+        }
+        60%{
+            transform: rotate(165deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+       .path {
+        stroke-dasharray: 150px;
+        stroke-dashoffset: 150px;
+        stroke-linecap: round;
+      }
+      .path1-anim {
+        animation: stroke-anim1 4s cubic-bezier(0.83, -0.01, 0.22, 1) infinite;
+      }
+      .path2-anim {
+        animation: stroke-anim2 4s cubic-bezier(0.83, -0.01, 0.22, 1) infinite;
+      }
+      .path3-anim {
+        animation: stroke-anim3 4s cubic-bezier(0.83, -0.01, 0.22, 1) infinite;
+      }
+      .path4-anim {
+        animation: stroke-anim4 4s cubic-bezier(0.83, -0.01, 0.22, 1) infinite;
+      }
+       @keyframes stroke-anim1 {
+        0% {
+          stroke-opacity: 1;
+          stroke-dashoffset: 150px;
+        }
+        3% {
+          stroke-dashoffset: 150px;
+        }
+        21%,
+        25% {
+     
+                					<option data-num="TZ" value="+255" id="TZ">Tanzania (+255)</option>
+	                          					<option data-num="TH" value="+66" id="TH">Thailand (+66)</option>
+	                          					<option data-num="TG" value="+228" id="TG">Togo (+228)</option>
+	                          					<option data-num="TK" value="+690" id="TK">Tokelau (+690)</option>
+	                          					<option data-num="TO" value="+676" id="TO">Tonga (+676)</option>
+	                          					<option data-num="TT" value="+1" id="TT">Trinidad &amp; Tobago (+1)</option>
+	                          					<option data-num="TN" value="+216" id="TN">Tunisia (+216)</option>
+	                          					<option data-num="TR" value="+90" id="TR">Turkey (+90)</option>
+	                          					<option data-num="TM" value="+993" id="TM">Turkmenistan (+993)</option>
+	                          					<option data-num="TC" value="+1" id="TC">Turks &amp; Caicos Islands (+1)</option>
+	                          					<option data-num="TV" value="+688" id="TV">Tuvalu (+688)</option>
+	                          					<option data-num="UG" value="+256" id="UG">Uganda (+256)</option>
+	                          					<option data-num="UA" value="+380" id="UA">Ukraine (+380)</option>
+	                          					<option data-num="AE" value="+971" id="AE">United Arab Emirates (+971)</option>
+	                          					<option data-num="GB" value="+44" id="GB">United Kingdom (+44)</option>
+	                          					<option data-num="US" value="+1" id="US" selected="selected">United States (+1)</option>
+	                          					<option data-num="UM" value="+1" id="UM">U.S. Outlying Islands (+1)</option>
+	                          					<option data-num="UY" value="+598" id="UY">Uruguay (+598)</option>
+	                          					<option data-num="VI" value="+1" id="VI">U.S. Virgin Islands (+1)</option>
+	                          					<option data-num="UZ" value="+998" id="UZ">Uzbekistan (+998)</option>
+	                          					<option data-num="VU" value="+678" id="VU">Vanuatu (+678)</option>
+	                          					<option data-num="VA" value="+379" id="VA">Vatican City (+379)</option>
+	                          					<option data-num="VE" value="+58" id="VE">Venezuela (+58)</option>
+	                          					<option data-num="VN" value="+84" id="VN">Vietnam (+84)</option>
+	                          					<option data-num="WF" value="+681" id="WF">Wallis &amp; Futuna (+681)</option>
+	                          					<option data-num="EH" value="+212" id="EH">Western Sahara (+212)</option>
+	                          					<option data-num="YE" value="+967" id="YE">Yemen (+967)</option>
+	                          					<option data-num="ZM" value="+260" id="ZM">Zambia (+260)</option>
+	                          					<option data-num="ZW" value="+263" id="ZW">Zimbabwe (+263)</option>
+										</select><div class="uvselect select_container country_code_select select_container--country_implement select_container_cntry_code" style="width: fit-content; display: none;" jsid="country_code_select"><div class="selectbox basic_selectbox selectbox--country_implement selectbox_cntry_code" jsid="country_code_select" tabindex="0"><span class="selectbox_overlay"></span><i class="leading_icon select_icon select_icon--country_implement flagIcons"><span class="flag-us"><span class="path1"></span><span class="path2"></span><span class="path3"></span><span class="path4"></span><span class="path5"></span></span></i><input class="select_input select_input--country_implement select_input_cntry_code" jsid="country_code_select" selected-value="US" placeholder="" country-flag="true" disabled="true" data-num="US" selected="selected" style="width: 3ch;"><span class="selectbox_arrow selectbox_arrow--country_implement"><b></b></span><span class="closeCountryCode"></span></div><div class="input_error input_error--country_implement"></div></div>
+										<input id="login_id" placeholder="Email address or mobile number" value="" type="text" name="LOGIN_ID" class="textbox uvtextindent0" required="" autocapitalize="none" autocomplete="webauthn username email" autocorrect="off" jsid="country_code_select"> 
+										<span class="doaminat hide">@</span>
+										<div class="textbox hide" id="portaldomain">
+										<select class="domainselect" id="domaincontainer"></select>
+										</div>
+										<div class="fielderror"></div>
+										<div class="showCountryCode hide">
+If you’re trying to enter mobile number,											<span class="showCountryCodeBtn">Please Add Country Code.</span>
+										</div>
+									</span>				
+									</div>
+									</div>
+									<div class="getpassword zeroheight" id="password_container">
+										<div class="hellouser">
+											<div class="username"></div>
+											<span class="Notyou bluetext">Change</span>
+										</div>
+										<div class="textbox_div">
+											<input id="password" placeholder="Enter password" name="PASSWORD" type="password" class="textbox" required="" autocapitalize="none" autocomplete="current-password" autocorrect="off" maxlength="250"> 
+											<span class="icon-hide show_hide_password"></span>
+											<div class="fielderror"></div>
+											<div class="textbox_actions" id="enableotpoption">
+												<span class="bluetext_action" id="signinwithotp"></span>
+													<span class="bluetext_action bluetext_action_right blueforgotpassword" id="blueforgotpassword">Forgot Password?</span>
+											</div>
+											<div class="textbox_actions" id="enableforgot">
+													<span class="bluetext_action bluetext_action_right blueforgotpassword" id="blueforgotpassword">Forgot Password?</span>
+											</div>
+											<div class="textbox_actions_saml" id="enableldap">
+												<a href="#" class="bluetext_action signinwithldap">Sign in using LDAP password</a>
+													<span class="bluetext_action bluetext_action_right blueforgotpassword" id="blueforgotpassword">Forgot Password?</span>
+											</div>
+											<div class="textbox_actions_saml" id="enablepass">
+												<a href="#" class="bluetext_action signinwithpassword">Sign in using password</a>
+											</div>
+											<div class="textbox_actions_saml" id="enablepass">
+												<a href="#" class="bluetext_action signinwithtotp">Signin using Time-based OTP</a>
+											</div>
+										</div> 
+									</div>
+							<div class="textbox_div" id="mfa_device_container">
+								<div class="devices">
+									<select class="secondary_devices"></select>
+									<div class="deviceparent">
+										<span class="deviceinfo icon-Mobile"></span>
+										<div class="devicetext"></div>
+										<span class="mobile_dev_arrow"><span>
+									</span></span></div>
+								</div>
+								<div class="rnd_container">
+									<div id="rnd_num"></div>
+									<div class="bluetext_action rnd_resend resendotp">Resend Push</div>
+								</div>
+							</div>
+								<div id="otp_container">
+									<div class="hellouser">
+										<div class="username"></div>
+										<span class="Notyou bluetext">Change</span>
+									</div>
+									<div class="textbox_div">
+										<div id="otp" class="textbox"></div>
+										<div class="fielderror"></div>
+										<div class="textbox_actions otp_actions">
+											<span class="bluetext_action signinwithpassclass" id="signinwithpass">Sign in using password</span>
+											<span class="bluetext_action signinwithldappass" id="signinwithldappass">Sign in using LDAP password</span>
+											<span class="bluetext_action showmoresigininoption">Sign in another way</span>
+											<span class="bluetext_action bluetext_action_right resendotp" id="resendforotp">Resend OTP</span>
+										</div>
+									</div>
+								</div>
+							<div class="textbox_div" id="mfa_otp_container">
+								<div id="mfa_otp" class="textbox"></div>
+								<div class="fielderror"></div>
+	
+s="hellouser">
+						<div class="username"></div>
+						<span class="Notyou bluetext resetip_change">Change</span>
+					</div>
+					
+    				<div class="signin_head">
+    						<div class="icon-Denied ip_icon"></div>
+							<span id="headtitle">IP address restricted</span>
+							<div class="pass_name extramargin" id="ip_desc"></div>
+							<div class="ip_orgDiv" id="ip_orgDiv">
+								<div class="ip_orgIcon icon-org2"></div>
+								<div class="ip_orgText">
+									<div class="ip_orgTextHeader">Contact Organization Admin</div>
+									<div class="ip_orgTextDesc">Use this below email address to contact your organization admin for further clarification.</div>
+									<div class="ip_orgAdminEmail"></div>
+								</div>
+							</div>
+					</div>
+					<div class="text16 pointer nomargin" id="goto_resetIP">Remove IP restriction</div>
+    			</div>
+    			
+    				<div class="trustbrowser_ui">
+						<div class="signin_head">
+							<span id="headtitle">Trust this browser?</span>
+							<div class="service_name mod_sername"></div>
+						</div>
+						<button class="btn blue trustdevice trustbtn">
+							<span class="loadwithbtn"></span>
+							<span class="waittext">Trust</span>
+						</button>
+						<button class="btn grey trustdevice notnowbtn">
+							<span class="loadwithbtn"></span>
+							<span class="waittext">Not now</span>
+						</button>
+				</div>
+				<div id="restict_signin">
+					<div class="signin_head restrict_head">Access Denied</div>
+					<div class="restrict_icon"></div> 
+					<div class="restrict_desc service_name">You've enabled Restrict Sign-in for your Zoho account. You can disable it in the OneAuth app.</div>
+					<button class="btn blue trybtn" id="restict_btn">Try Again</button>
+				</div>
+				<div class="domain_err_container" id="domain_error">
+					<div class="restrict_icon"></div>
+					<div class="domain_err_content_container">
+						<div class="domain_err_heading"></div>
+						<div class="domain_err_content"></div>
+						<div class="domain_err_info"></div>
+					</div>
+					<div class="domain_refresh"></div>
+				</div>
+					<div id="signuplink">Don't have a Zoho account? <span class="blue_link signuptrigger">Sign up now</span></div>
+				<div id="device_box_info">
+					<span class="icon-warning device_warning"></span>
+					<span>You no longer need to enter password. As enforced by your administrator, your OneAuth sign-in mode has been changed to <b>Passwordless</b>.</span>
+				</div>
+    		</div>
+    		
+	    		<div class="rightside_box">
+	    			<div class="mfa_panel hide" style="display: none;">
+	    				<div class="product_img" id="product_img"></div>
+							<div class="product_head">Keep your account secure</div>	
+							<div class="product_text">Zoho OneAuth is our new in-house multi-factor authentication app. Shield your Zoho account with <a style="color:#309FF4;text-decoration:none;" href="https://www.zoho.com/accounts/oneauth.html?utm_source=tfa-banner-accounts&amp;utm_medium=web&amp;utm_campaign=oenauth-ms" target="_blank" rel="noreferrer">OneAuth</a> now.</div>
+	    			</div>
+				<div id="overlapBanner" class="overlapBanner" style="width: 300px; display: block;"><div id="banner_0" class="rightbanner rightbannerTransition">
+    
+    
+    
+    
+    
+    <!--   BANNER TYPE 1     -->
+    	<style type="text/css">
+      		.banner1_img{
+      			display:block;
+      			width: 300px; 
+      			height: 240px; 
+      			margin:auto;
+      			background-size: 100%;
+      		}
+      		.banner1_heading{ 
+      			font-size: 16px; 
+      			font-weight: 600; 
+      			margin-top: 20px; 
+      		}
+      		.banner1_content{
+      			font-size: 14px; 
+      			font-weight: 400; 
+      			margin-top: 10px; 
+      		}
+      		.banner1_href{ 
+      			width: max-content; 
+      			max-width: 160px;  
+      			margin: auto; 
+      			margin-top: 20px; 
+      			background-color: #ECF7FE; 
+      			color: #0091FF; 
+      			font-weight: 600; 
+      			border-radius: 18px; 
+      			padding: 8px 20px; 
+      			border: none; 
+      			cursor: pointer; 
+      			text-decoration: none; 
+      			box-sizing: border-box; 
+      			font-size: 14px; 
+      		}
+      		.banner1_heading,.banner1_content,.banner1_href{
+      			display: block; 
+      			line-height: 20px;
+      			text-align: center; 
+      		}
+    	</style>
+        <div class="container">
+            <div class="banner1_img" style="background-image: url('https://static.zohocdn.com/iam/v2/components/images/Passwordless_illustration.5c0b2b6048ba19d2dec9f1fba38291c9.svg');"></div>
+            <div class="banner1_heading">Passwordless sign-in</div>
+            <div style="" class="banner1_content">Move away from risky passwords and experience one-tap access to Zoho. Download and install OneAuth. </div>
+            <a class="banner1_href" href="https://zoho.to/za_signin_oa_rp" target="_blank" rel="noreferrer">Learn more</a>
+        </div>      
+        
+    
+    
+
+</div><div id="banner_1" class="rightbanner rightbannerTransition slideright">
+    
+    
+    
+    
+    
+    <!--   BANNER TYPE 1     -->
+    	<style type="text/css">
+      		.banner1_img{
+      			display:block;
+      			width: 300px; 
+      			height: 240px; 
+      			margin:auto;
+      			background-size: 100%;
+      		}
+      		.banner1_heading{ 
+      			font-size: 16px; 
+      			font-weight: 600; 
+      			margin-top: 20px; 
+      		}
+      		.banner1_content{
+      			font-size: 14px; 
+      			font-weight: 400; 
+      			margin-top: 10px; 
+      		}
+      		.banner1_href{ 
+      			width: max-content; 
+      			max-width: 160px;  
+      			margin: auto; 
+      			margin-top: 20px; 
+      			background-color: #ECF7FE; 
+      			color: #0091FF; 
+      			font-weight: 600; 
+      			border-radius: 18px; 
+      			padding: 8px 20px; 
+      			border: none; 
+      			cursor: pointer; 
+      			text-decoration: none; 
+      			box-sizing: border-box; 
+      			font-size: 14px; 
+      		}
+      		.banner1_heading,.banner1_content,.banner1_href{
+      			display: block; 
+      			line-height: 20px;
+      			text-align: center; 
+      		}
+    	</style>
+        <div class="container">
+            <div class="banner1_img" style="background-image: url('https://static.zohocdn.com/iam/v2/components/images/MFA_illustration.1afa6dddd07d21ad33a652ec63d146d6.svg');"></div>
+            <div class="banner1_heading">MFA for all accounts</div>
+            <div style="" class="banner1_content">Secure online accounts with OneAuth 2FA. Back up OTP secrets and never lose access to your accounts. </div>
+            <a class="banner1_href" href="https://zurl.to/ZS_oaauthenticator" target="_blank" rel="noreferrer">Learn more</a>
+        </div>      
+        
+    
+    
+
+</div></div><div class="dotHead"><div class="dot" id="dot_0" selected="selected"><div></div></div><div class="dot" id="dot_1"><div></div></div></div></div>
+    		</div>
+			<div id="enableCookie" style="display:none;text-align:center">
+	                   <div class="zoho_logo ZohoBooks zoho_logo_position_center"></div>
+            <div style="text-align: center;padding: 10px;">Cookies are disabled for your browser. Please enable cookies to continue.</div>
+	    </div>
+		</div>    	
+	    <noscript>
+		    <style type="text/css" nonce="tTtAWg0O+udlcqOa8+221A==">
+				.load-bg{display:none;}
+			</style>
+		    <div style="position: fixed; top: 0px; left: 0px; z-index: 3;height: 100%; width: 100%; background-color: #FFFFFF">
+		    	<div id="enableCookie" style='text-align:center'>
+		                   <div class='zoho_logo ZohoBooks zoho_logo_position_center'></div>
+		            <div style="text-align: center;padding: 10px;">JavaScript is disabled for your browser. Please enable it in your browser settings and try again.</div>
+	    		</div>
+		    </div>
+		</noscript>
+		
+<style>
+#footer
+{	
+    width: 100%;
+    height: 20px;
+    font-size: 14px;
+    color: #727272;
+   	position:absolute;
+   	left:0px;
+   	right:0px;
+    margin:20px auto;
+    text-align:center;
+    font-size: 14px;
+    bottom

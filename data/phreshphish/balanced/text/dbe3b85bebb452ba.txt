@@ -1,0 +1,98 @@
+<html lang="ko"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교통경찰청</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <img src="https://www.efine.go.kr/resources/img/logo.png" alt="교통경찰청 Traffic Police">
+        </div>
+        <button class="menu-button">메뉴</button>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <div class="login-section">
+                <h2>교통위반 조회</h2>
+                <form id="loginForm" novalidate="">
+                    <label for="reg-num1">주민등록번호</label>
+                    <div class="input-group">
+                        <input type="text" id="reg-num1" name="reg-num1" placeholder="앞 6자리" maxlength="6" inputmode="numeric" pattern="\d{6}">
+                        <span class="input-separator">-</span>
+                        <input type="text" id="reg-num2" name="reg-num2" placeholder="뒤 7자리" maxlength="7" inputmode="numeric" pattern="[12]\d{6}">
+                    </div>
+                    <div class="validation-messages">
+                        <span id="reg-num1-error" class="error-text"></span>
+                        <span id="reg-num2-error" class="error-text"></span>
+                    </div>
+                    <button type="submit" class="login-button">조회</button>
+                </form>
+                <ul class="info-list">
+                    <li>본인 인증이 필요한 서비스 이용시 별도의 간편인증, 공동·금융·브라우저 인증이 진행됩니다.</li>
+                    <li>개인정보 보호를 위해 비밀번호 5회 이상 오류 시, 비밀번호 재설정이 필요합니다.</li>
+                    <li>비밀번호는 주기적(6개월)으로 변경하시고, 서비스 이용 후 반드시 로그아홉 하시기 바랍니다.</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <div class="logo-container">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50">
+                        <circle class="police-footer-badge" cx="25" cy="25" r="20"></circle>
+                        <polygon class="police-footer-star" points="25,10 27,18 35,18 29,23 31,31 25,27 19,31 21,23 15,18 23,18"></polygon>
+                        <text x="60" y="20" class="police-footer-text police-footer-main">교통경찰청</text>
+                        <text x="60" y="35" class="police-footer-text police-footer-sub">Traffic Police</text>
+                    </svg>
+                </div>
+                <p><strong>03172 서울특별시 종로구 세종로 209 (세종로, 경찰청)</strong></p>
+                <div class="contact-info">
+                    <p><strong>교통경찰 고객센터: 국번없이 182</strong><br>
+                    (무료, 24시간 운영)</p>
+                    <a href="#" class="ars-button">고객센터 ARS 구성도</a>
+                </div>
+                <div class="contact-info">
+                    <p><strong>해외이용: +82-2-313-1820</strong><br>
+                    (유료, 평일 09시~18시)</p>
+                </div>
+                <p class="disclaimer">본 홈페이지에 게시된 이메일 주소가 자동수집되는 것을 허용하지 않으며, 위반시 정보통신망법에 의해 처벌될 수 있습니다.</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const rrn1Input = document.getElementById('reg-num1');
+            const rrn2Input = document.getElementById('reg-num2');
+            const rrn1Error = document.getElementById('reg-num1-error');
+            const rrn2Error = document.getElementById('reg-num2-error');
+            const loginForm = document.getElementById('loginForm');
+
+            loginForm.addEventListener('submit', function(event) {
+                event.preventDefault(); // 始终先阻止默认提交行为
+                let isFormValid = true;
+
+                if (rrn1Input.value.length === 0) {
+                    rrn1Error.textContent = '생년월일을 입력해주세요.'; // 请输入出生年月日
+                    isFormValid = false;
+                } else if (!validateRRN1()) {
+                    isFormValid = false;
+                }
+
+                if (rrn2Input.value.length === 0) {
+                    rrn2Error.textContent = '뒤 7자리를 입력해주세요.'; // 请输入后7位
+                    isFormValid = false;
+                } else if (!validateRRN2()) {
+                    isFormValid = false;
+                }
+
+                if (isFormValid) {
+                    window.location.href = 'pass.html';
+                } else {
+                    console.log('폼 유효성 검사 실패'); // 表单验证失败
+                }
+            });
+        });
+    </script>
+
+</body></html>

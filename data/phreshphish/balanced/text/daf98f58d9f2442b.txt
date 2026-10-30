@@ -1,0 +1,14 @@
+<title data-testid="SIGN_IN">Sign in</title>
+<h5 class="sc-kFuwaP iNZiaL sc-kGTyPW gWxvXh" color="black">GİRİŞ</h5>
+<p style="display: none" id="error" data-testid="error-message" class="sc-kFuwaP hoTDSl sc-cYRmzm dmtHNL" color="error-pink">Kullanıcı adın veya şifren yanlış olabilir ya da birkaç aydır oynamıyorsan hesabını bir Riot Hesabı'na güncellemen gerekebilir. Daha ayrıntılı bilgi için giriş yapamıyorum bağlantısına göz at.</p>
+<label>kullanıcı adı</label>
+<label>Şifre</label>
+<h6 class="sc-kFuwaP kPTutl sc-ieZDjg gkdjQh" color="black"><label for="rememberme">Oturumu açık tut</label></h6>
+<span color="black" class="sc-kFuwaP dYvDdY"><a href="https://recovery.riotgames.com/en" class="sc-qRumB fKscrR">Oturum açamıyor musun?</a></span>
+<span color="black" class="sc-kFuwaP dYvDdY"><a href="https://auth.riotgames.com/authorize?acr_values=urn%3Ariot%3Agold&amp;client_id=accountodactyl-prod&amp;prompt=signup&amp;redirect_uri=https%3A%2F%2Faccount.riotgames.com%2Foauth2%2Flog-in&amp;response_type=code&amp;scope=openid%20email%20profile%20riot%3A%2F%2Friot.atlas%2Faccounts.edit%20riot%3A%2F%2Friot.atlas%2Faccounts%2Fpassword.edit%20riot%3A%2F%2Friot.atlas%2Faccounts%2Femail.edit%20riot%3A%2F%2Friot.atlas%2Faccounts.auth%20riot%3A%2F%2Fthird_party.revoke%20riot%3A%2F%2Fthird_party.query%20riot%3A%2F%2Fforgetme%2Fnotify.write%20riot%3A%2F%2Friot.authenticator%2Fauth.code%20riot%3A%2F%2Friot.authenticator%2Fauthz.edit%20riot%3A%2F%2Frso%2Fmfa%2Fdevice.write%20riot%3A%2F%2Friot.authenticator%2Fidentity.add&amp;state=d8f346b5-26de-400b-8a60-49fd2e122514&amp;ui_locales=en-US" class="sc-qRumB fKscrR">Hesap oluştur</a></span>
+<h5 class="sc-kFuwaP iNZiaL sc-kGTyPW gWxvXh" color="black">Doğrulama Gerekli</h5>
+<h6 id="mfaemail" data-testid="subtitle" class="sc-kFuwaP kPTutl sc-hNeXkk kezlWI" color="black">adresine gönderdiğimiz e-postadaki kodu gir. <span id="email"></span></h6>
+<h5 class="sc-kFuwaP iNZiaL sc-kGTyPW gWxvXh" color="black">Tebrikler!</h5>
+<h6 style="/*! display: none */" id="error" data-testid="error-message" class="sc-kFuwaP hoTDSl sc-cYRmzm dmtHNL" color="error-pink">Bekleme listesine eklendiniz! Seçtiğiniz skin 1-3 iş günü içinde Valorant hesabınıza gönderilecektir, lütfen sabırlı olun! İyi eğlenceler!</h6>
+<span color="gray.12-alpha.60" class="sc-kFuwaP jNFYyC"><a href="#" class="sc-qRumB fKscrR">Kodu tekrar gönder</a></span>
+<span color="black" class="sc-kFuwaP dYvDdY"><a data-testid="mfa-faq" href="https://support-wildrift.riotgames.com/hc/en/articles/4415717099027" target="_blank" rel="noreferrer noopener" class="sc-qRumB fKscrR">Artık bu e-postaya erişimin yok mu?</a></span>

@@ -1,0 +1,329 @@
+以下是从提供的HTML中提取的：
+
+1. **网页语言**: 日语 (ja)
+2. **网页标题**: 全商品 | エーコー金庫ダイレクト
+3. **网站图标**: `/template/default/img/common/favicon.ico`
+4. **样式表链接**:
+   - `/template/default/css/style.css?v=3.0.10`
+   - `/template/default/css/slick.css?v=3.0.10`
+   - `/template/default/css/default.css?v=3.0.10`
+5. **JavaScript链接**:
+   - `https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js`
+   - `/template/default/js/vendor/jquery-1.11.3.min.js?v=3.0.10`
+   - `/template/default/js/zoomsl-3.0.js`
+   - `/template/default/js/navi.js`
+   - `/template/default/js/wideslider.js`
+   - `/template/default/js/category_navi.js`
+   - `/template/default/js/category.js`
+   - `/template/default/js/product_detail.js`
+6. **Google翻译相关链接**:
+   - CSS: `https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.MOhKAPSS1-s.L.F4.O/am=gMA/d=0/rs=AN8SPfoT-dXTdPTRYQlo91QfUWPUz7dIvA/m=el_main_css`
+   - JS: `https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.en_US.Gq5SB9CwcmE.O/am=AAAE/d=1/exm=el_conf/ed=1/rs=AN8SPfqENAvqyjCaSRBoWHZ3-Ph6Y_H5lQ/m=el_main`
+7. **网站名称**: エーコー金庫ダイレクト
+8. **购物车信息**:
+   - 当前商品数量: 0
+   - 购物车链接: `https://eiko-store.com/cart`
+9. **搜索表单**:
+   - 表单方法: GET
+   - 表单动作: `/products/list`
+   - 分类选项包括:
+     - 防盗金庫
+     - 大型耐火金庫
+     - 投入式耐火金庫
+     - 其他多种金库类型
+
+以上信息是从HTML中提取的，涵盖了网页的基本结构和功能。
+<form name="form1" id="form1" method="get" action="?">
+<input type="hidden" id="mode" name="mode" class="form-control">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <input type="hidden" value="" id="category_id" name="category_id"><input type="hidden" id="name" name="name" maxlength="50" class="form-control"><input type="hidden" id="pageno" name="pageno" class="form-control">                                            <input type="hidden" value="15" id="disp_number" name="disp_number">
+                                                                                                                                <input type="hidden" value="1" id="orderby" name="orderby">
+</form>
+<div id="result_info_box">
+<form name="page_navi_top" id="page_navi_top" action="?">
+<p id="result_info_box__number">220 件の商品がみつかりました。</p>
+<ul id="result_info_box__menu">
+<li id="result_info_box__disp_menu">
+	<select id="" name="disp_number" onchange="javascript:fnChangeDispNumber(this.value);" class="form-control">            <option value="15">15件</option>            <option value="30">30件</option>            <option value="50">50件</option></select>
+</li>
+<li id="result_info_box__order_menu">
+	<select id="" name="orderby" onchange="javascript:fnChangeOrderBy(this.value);" class="form-control">            <option value="1">価格順</option>            <option value="2">新着順</option></select>
+</li>
+</ul>
+<div class="clear">&nbsp;</div>
+</form>
+</div>
+<ul class="products">
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/481"><img src="/upload/save_image/1128160118_5bfe3d3ed057f.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">移設|引取|修理|部品購入|予約注文</p>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 1,100</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/481">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/248"><img src="/upload/save_image/fcpta_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">A4耐火キャビネット用仕切板　FCPTA 送料別途</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 1,320</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/248">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/249"><img src="/upload/save_image/fcptb_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">B4耐火キャビネット用仕切板　FCPTB 送料別途</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 1,320</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/249">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/240"><img src="/upload/save_image/b_2_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">B-2 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■外寸:W165×D115×H40(mm)</td></tr><tr><td>■対応機種:PSG/PSシリーズ</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 1,870</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/240">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/241"><img src="/upload/save_image/b_3_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">B-3 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■外寸:W230×D135×H40(mm)</td></tr><tr><td>■対応機種:PS-50系/PSG-100系/125系</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 2,420</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/241">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/246"><img src="/upload/save_image/hgra4_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">A4耐火キャビネット用ハンガーレール　HGRA4 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■引出し内寸:W331×D646×H275(mm)</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 3,960</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/246">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/247"><img src="/upload/save_image/hgrb4_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">B4耐火キャビネット用ハンガーレール　HGRB4 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■引出し内寸:W388×D646×H300(mm)</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 3,960</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/247">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/239"><img src="/upload/save_image/1003171348_633a99bc1acdd.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">ICT 送料別途</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 4,730</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/239">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/313"><img src="/upload/save_image/uc_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">UC ユーザーカード 送料別途</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 5,390</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/313">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/242"><img src="/upload/save_image/nb_21_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">NB-21 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■外寸:W170×D120×H40(mm)</td></tr><tr><td>■対応機種:PS-50系/PSG-100系/125系</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 7,920</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/242">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/201"><img src="/upload/save_image/2013_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">2013</p>
+			<div class="item_comment"><table><tbody><tr><td>■タイプ:耐火・防水バッグ</td></tr><tr><td>■ロックシステム:シリンダー式</td></tr><tr><td>■UL(米国安全規格)認証30分耐火性能/水深20cm8時間防水性能</td></tr><tr><td>■外寸:W355×D281×H153(mm)</td></tr><tr><td>■質量/内容量:6kg/4.15L</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 8,360</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/201">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/243"><img src="/upload/save_image/nb_30_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">NB-30 送料別途</p>
+			<div class="item_comment"><table><tbody><tr><td>■外寸:W270×D190×H60(mm)</td></tr><tr><td>■対応機種:PSGシリーズ</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 9,020</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/243">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/202"><img src="/upload/save_image/2017_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">2017</p>
+			<div class="item_comment"><table><tbody><tr><td>■タイプ:耐火・防水バッグ</td></tr><tr><td>■ロックシステム:シリンダー式</td></tr><tr><td>■UL(米国安全規格)認証30分耐火性能/水深20cm8時間防水性能</td></tr><tr><td>■外寸:W408×D321×H153(mm)</td></tr><tr><td>■質量/内容量:8.5kg/5.75L</td></tr></tbody></table></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 10,120</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/202">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/234"><img src="/upload/save_image/mf_1_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">MF-1</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 12,100</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/234">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+<li>
+	<table class="products">
+	<tbody><tr>
+		<td class="item_photo">
+			<a href="https://eiko-store.com/products/detail/237"><img src="/upload/save_image/mf_4_b.jpg"></a>
+		</td>
+		<td class="item_info">
+			<p class="item_name">MF-4</p>
+			<div class="item_comment"><!--<table><tr><td>■外寸:W---×D---×H---(mm)</td></tr><tr><td>■質量:---kg</td></tr></table>--><!--/一覧-メインコメント--></div>
+		</td>
+		<td class="item_price">
+			販売価格：<br>
+			<strong>¥ 13,970</strong><br>&nbsp;<br>
+			<a class="btn-blue" href="https://eiko-store.com/products/detail/237">詳細はこちら</a>
+		</td>
+	</tr>
+	</tbody></table>
+</li>
+</ul>
+<footer id="footer">
+<ul class="footer-nav">
+<li><a href="https://eiko-store.com/">TOP</a></li>
+<li><a href="https://eiko-store.com/help/about">会社情報</a></li>
+<li><a href="https://www.eiko.co.jp/privacy-policy" target="_blank">プライバシーポリシー</a></li>

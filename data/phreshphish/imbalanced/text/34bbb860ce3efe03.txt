@@ -1,0 +1,191 @@
+<html xmlns="http://www.w3.org/1999/xhtml" id="ext-gen3" class=" x-theme-blue  ext-strict x-viewport" style="height: 100%;"><head>
+	<link rel="stylesheet" type="text/css" href="/extjs/resources/css/ext-all-embedded-css/ext.axd?v=21133">
+
+	<link rel="stylesheet" type="text/css" href="/ux/extensions/statusbar/css/statusbar-embedded-css/ext.axd?v=21133">
+<link href="App_Themes/Main/breadcrumb.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/coolite_stuff.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/DatePicker.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/FeeTableStyle.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/navBar/navStyle.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/SearchCtl.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/SectionHeader.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/StyleSheet.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/tabStyle.css" type="text/css" rel="stylesheet"><link href="App_Themes/Main/treeView/treeStyle.css" type="text/css" rel="stylesheet"><title>
+	Login
+</title><link rel="SHORTCUT ICON" href="img/favicon.ico" type="image/x-icon">
+	<script type="text/javascript" src="/extjs/adapter/ext/ext-base-js/ext.axd?v=21133"></script>
+	<script type="text/javascript" src="/extjs/ext-all-js/ext.axd?v=21133"></script>
+	<script type="text/javascript" src="/extnet/extnet-core-js/ext.axd?v=21133"></script>
+	<script type="text/javascript" src="/ux/extensions/statusbar/statusbar-js/ext.axd?v=21133"></script>
+	<script type="text/javascript">
+	//<![CDATA[
+		Ext.net.ResourceMgr.init({id:"ResManager1",BLANK_IMAGE_URL:"/extjs/resources/images/default/s-gif/ext.axd",aspForm:"form1",theme:"blue",icons:["Key"]});Ext.onReady(function(){Ext.QuickTips.init();Ext.apply(Ext.net.DirectMethods, { LoginBlock:{OnRecaptchaCompleted:function(token,config){Ext.net.DirectMethod.request("OnRecaptchaCompleted",Ext.applyIf(config || {}, {params:{token:token},control:"loginBlock",eventMask:{showMask:true}}));},AuthenticateUser:function(userName,password,config){Ext.net.DirectMethod.request("AuthenticateUser",Ext.applyIf(config || {}, {params:{userName:userName,password:password},control:"loginBlock",eventMask:{showMask:true}}));},VerifyEmail:function(id,email,config){Ext.net.DirectMethod.request("VerifyEmail",Ext.applyIf(config || {}, {params:{id:id,email:email},control:"loginBlock",eventMask:{showMask:true}}));},SendVerificationCode:function(id,config){Ext.net.DirectMethod.request("SendVerificationCode",Ext.applyIf(config || {}, {params:{id:id},control:"loginBlock",eventMask:{showMask:true}}));},VerifyOtpCode:function(id,key,code,config){Ext.net.DirectMethod.request("VerifyOtpCode",Ext.applyIf(config || {}, {params:{id:id,key:key,code:code},control:"loginBlock",eventMask:{showMask:true}}));},SendResetPasswordInstructions:function(email,config){Ext.net.DirectMethod.request("SendResetPasswordInstructions",Ext.applyIf(config || {}, {params:{email:email},control:"loginBlock",eventMask:{showMask:true}}));},ChangePassword:function(token,newPassword,config){Ext.net.DirectMethod.request("ChangePassword",Ext.applyIf(config || {}, {params:{token:token,newPassword:newPassword},control:"loginBlock",eventMask:{showMask:true,target:"customtarget"}}));}} });new Ext.net.Viewport({id:"ViewPort1",renderTo:"form1"});new Ext.Panel({id:"loginBlock_loginBlockCards",hidden:true,renderTo:"loginBlock_loginBlockCards_Container",boxMinWidth:340,height:52,width:420,activeItem:0,items:[{id:"loginBlock_ctl01",height:50,items:[{id:"loginBlock_ctl03",xtype:"container",flex:1},{id:"logInLink",xtype:"netlinkbutton",iconCls:"icon-key",text:"Log In",listeners:{click:{fn:function(item,e){loginBlock_loginWindow.show();}}}},{id:"loginBlock_ctl06",xtype:"container",flex:1}],layout:"hbox",border:false},{id:"loginBlock_pnlLogin",height:50,items:[{id:"loginBlock_ctl09",rowHeight:0.5,items:[{id:"loginBlock_name",xtype:"label",style:"font-weight:bold; font-style:italic;"},{id:"loginBlock_labelExpDate",xtype:"label",text:" • Password Expiration:"},{id:"loginBlock_lblExpDate",xtype:"label",style:"font-weight:bold; font-style:italic;"}],layout:"auto"},{id:"loginBlock_dPanel",contentEl:"loginBlock_dPanel_Content",rowHeight:0.5,boxMinWidth:338,border:false}],layout:"ux.row",border:false}],layout:"card",bodyStyle:"text-align:left;",frame:true});new Ext.Window({id:"loginBlock_loginWindow",renderTo:Ext.get("form1"),height:190,width:317,items:{id:"loginBlock_loginPanel",xtype:"form",contentEl:"loginBlock_loginPanel_Content",items:[{id:"loginBlock_PreventAutoCompleteUserName",xtype:"textfield",anchor:"100%",fieldLabel:"FakeUserName",hidden:true,x:30},{id:"loginBlock_PreventAutoCompletePassword",xtype:"textfield",anchor:"100%",fieldLabel:"FakePsswrd",hidden:true,inputType:"password"},{id:"loginBlock_loginField",xtype:"textfield",anchor:"100%",fieldLabel:"User name",x:30,allowBlank:false},{id:"loginBlock_ctl21",xtype:"compositefield",items:[new Ext.form.TextField({id:"passwordField",xtype:"textfield",anchor:"100%",fieldLabel:"Password",allowBlank:false,inputType:"password",listeners:{focus:{fn:function(item){
+                    document.getElementById(passwordField.id).setAttribute('type', 'password');
+                    }}}}),new Ext.Container({id:"loginBlock_ctl23",xtype:"container",items:[new Ext.Button({id:"loginBlock_ButtonpasswordField",xtype:"button",handler:function(el,e){ShowPassword('passwordField');},text:"&#128065;"})],layout:"auto"})]},{id:"loginBlock_Panel7",anchor:"100%",items:[{id:"loginBlock_ctl27",xtype:"container",contentEl:"loginBlock_ctl27_Content",anchor:"50%"},{id:"loginBlock_ctl30",xtype:"container",contentEl:"loginBlock_ctl30_Content",anchor:"50%",style:"text-align: right;width: 180px;"}],layout:"hbox",border:false,header:false}],buttons:[{id:"loginBlock_loginButton",handler:function(el,e){return validate();},text:"Log In"}],padding:10,monitorPoll:500,monitorValid:true,renderFormElement:false,url:"/Login.aspx?ReturnUrl=%2femployee%2f",listeners:{show:{fn:function(item){loginBlock_loginPanel.getForm().reset();}}}},layout:"auto",bbar:{id:"loginBlock_loginStatus",xtype:"statusbar",items:[{id:"loginBlock_ToolbarSpacer1",xtype:"nettbspacer"},{id:"loginBlock_ToolbarSeparator1",xtype:"tbseparator"},{id:"loginBlock_versionLabel",xtype:"label",text:"Build: 7.99.2.16"}]},bodyBorder:false,border:false,iconCls:"icon-key",title:"Log In",hidden:false,modal:true,listeners:{show:{fn:function(item){loginBlock_loginField.focus(false, true);
+        var txt = document.getElementById(passwordField.id);
+           txt.value ='';}},close:{fn:function(item){loginBlock_loginStatus.setStatus({text: '', iconCls: ''});}}}});new Ext.form.Checkbox({id:"loginBlock_gotoDashboard",hideLabel:true,renderTo:"loginBlock_gotoDashboard_Container",value:true,boxLabel:"Go to Dashboard?",inputValue:"loginBlock_gotoDashboard"});new Ext.net.LinkButton({id:"resetPasswordButton",hidden:true,renderTo:"resetPasswordButton_Container",handler:function(el,e){loginBlock_loginWindow.hide();loginBlock_resetPasswordWindow.show();},text:"Reset Password"});new Ext.Window({id:"loginBlock_verifyWindow",hidden:true,renderTo:Ext.get("form1"),height:150,width:316,items:{id:"loginBlock_verifyPanel",xtype:"form",items:{id:"loginBlock_emailField",xtype:"textfield",anchor:"100%",fieldLabel:"Email",x:30,allowBlank:false,listeners:{change:{fn:function(item,newValue,oldValue){return emailChange();}}}},buttons:[{id:"loginBlock_verifyButton",disabled:true,handler:function(el,e){return verifyEmail();},text:"Verify Email"}],padding:10,monitorPoll:500,monitorValid:true,renderFormElement:false,url:"/Login.aspx?ReturnUrl=%2femployee%2f",listeners:{show:{fn:function(item){loginBlock_verifyPanel.getForm().reset();}}}},layout:"auto",bbar:{id:"loginBlock_verifyStatus",xtype:"statusbar",items:[{id:"loginBlock_ToolbarSpacer2",xtype:"nettbspacer"},{id:"loginBlock_ToolbarSeparator2",xtype:"tbseparator"},{id:"loginBl
+     loginBlock_verifyCodeStatus.setStatus({ text: "", iconCls: '' });
+        //check to see if the form is valid. 
+        var code =loginBlock_codeField.getValue().trim().toLowerCase();
+        if (code == '') return false;
+        var verifyCodeButton = loginBlock_verifyCodeButton;
+        var isValid = /^\d+$/.test(code);
+        verifyCodeButton.disable();
+        if (!isValid || code.length != emailMFACodeLength) {
+                loginBlock_verifyCodeStatus.setStatus({ text: 'Invalid authentication code format', iconCls: 'icon-exclamation' });
+            return false;
+        }
+        verifyCodeButton.enable();
+        return true;
+    }
+    function verifyOtpCode(e) {
+        if (loginBlock_verifyCodeWindow.hidden == true || codeChange()==false) return false;          
+        if (document.user != null) {
+            Ext.net.DirectMethods.LoginBlock.VerifyOtpCode(
+                document.user.id,
+                document.user.key,
+							loginBlock_codeField.getValue(),
+                {
+                    success: function (res) {
+                        if (res == true) {
+                            loginBlock_verifyCodeWindow.hide();
+                            LoadingMask();
+                            document.location.href = document.user.url;
+                }
+                else {
+                     loginBlock_verifyCodeStatus.setStatus({ text: 'Invalid authentication code.', iconCls: 'icon-exclamation' });
+                }
+        },
+        failure: function (msg) {               
+								loginBlock_verifyCodeStatus.setStatus({ text: msg, iconCls: 'icon-exclamation' });
+        },
+
+    });
+            }
+    return false;							
+		} 
+
+
+    function resetPasswordEmailChange() {
+            loginBlock_resetPasswordStatus.setStatus({ text: "", iconCls: '' });
+        //check to see if the form is valid. 
+        var email =loginBlock_resetPasswordEmailField.getValue().trim().toLowerCase();
+        if (email == '') return false;
+        var btn = loginBlock_resetPasswordEmailButton;
+        var isValid = /^\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*$/.test(email);
+        btn.disable();
+        if (!isValid) {
+                loginBlock_resetPasswordStatus.setStatus({ text: 'Invalid email address format', iconCls: 'icon-exclamation' });
+            return false;
+        }
+        var domain = email.split('@')[1];
+        if (emailApprovedDomains != null && emailApprovedDomains != '') {
+            var approvedDomains = emailApprovedDomains.toLowerCase().split(',');
+            var isExisted = approvedDomains.some(function (value, index, domains) {
+                return value.trim() == domain;
+            });
+            if (!isExisted) {                
+                    loginBlock_resetPasswordStatus.setStatus({ text: 'Invalid email address format', iconCls: 'icon-exclamation' });
+                return false;
+            }
+        }
+        btn.enable();
+        return true;
+    }
+
+    function sendResetPasswordInstructions(e) {
+        loginBlock_resetPasswordStatus.setStatus({ text: "", iconCls: '' });
+        if (loginBlock_resetPasswordWindow.hidden == true) return false;
+              //check to see if the form is valid.                
+        var isValid = resetPasswordEmailChange();
+        if (isValid) {
+            Ext.net.DirectMethods.LoginBlock.SendResetPasswordInstructions(                
+							loginBlock_resetPasswordEmailField.getValue(),
+                {
+                    success: function (res) {	                           
+                               loginBlock_resetPasswordStatus.setStatus({ text: 'Reset Password instructions are sent to your email address.', iconCls: '' });
+                                loginBlock_resetPasswordEmailButton.hide();
+                    setTimeout(function() {                             
+                             loginBlock_resetPasswordStatus.setStatus({ text: "", iconCls: '' });
+                             loginBlock_resetPasswordEmailButton.show();
+                             loginBlock_resetPasswordWindow.hide();
+                    document.location.reload();
+                }, 6000);
+        },
+        failure: function (msg) {               
+								loginBlock_resetPasswordStatus.setStatus({ text: msg, iconCls: 'icon-exclamation' });
+        },
+
+    });
+            }
+    return false;							
+		}
+    function changePassword() {        
+        loginBlock_newPasswordStatus.setStatus({ text: "", iconCls: '' });
+        const urlParams = new URLSearchParams(window.location.search);
+        const token = urlParams.get('token');
+        if (token == null || loginBlock_newPasswordWindow.hidden == true) return false;
+            //check to see if the form is valid. 
+            var newPassword =NewPasswordField.getValue().trim();
+            var reenterNewPassword =ReenterNewPasswordField.getValue().trim();
+            if (newPassword == '' || reenterNewPassword == '') return false;           
+            if (newPassword != reenterNewPassword) {
+                loginBlock_newPasswordStatus.setStatus({ text: 'Passwords do not match', iconCls: 'icon-exclamation' });
+                return false;
+            }          
+            
+                Ext.net.DirectMethods.LoginBlock.ChangePassword(
+                    token,
+                    newPassword,
+                    {
+                        success: function (res) {                            
+                                loginBlock_newPasswordWindow.hide();                        
+                                if(res!= null && res.IsMFAEnabled == true){
+                                document.user = { id: res.Id, email: res.Email, url: res.Url };
+                                if (res.IsEmailVerified == true) {                                   
+                                    loginBlock_emailLabel.setText('Email Address: ' + res.Email);
+                                    loginBlock_otpCodeWindow.show();
+                                    loginBlock_otpCodeStatus.setStatus({ text: '', iconCls: '' });
+                                }
+                                else {                                 
+                               loginBlock_verifyWindow.show();
+                                }
+                            }
+                        else if (res != null && res.Url.indexOf('/') > -1) {
+                                document.location.href = res.Url;
+                            }                        
+                        },
+                        failure: function (msg) {
+                            loginBlock_newPasswordStatus.setStatus({ text: msg, iconCls: 'icon-exclamation' });
+                        },
+    
+                    });            
+            return false;       
+		}
+</script>
+
+
+
+<div id="loginBlock_loginBlockCards_Container">
+	
+	
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+
+	
+
+
+
+<div id="loginBlock_loginBlockCards" class=" x-panel x-hide-display" style="width: 420px;"><div class="x-panel-tl"><div class="x-panel-tr"><div class="x-panel-tc"></div></div></div><div class="x-panel-bwrap" id="ext-gen13"><div class="x-panel-ml"><div class="x-panel-mr"><div class="x-panel-mc" id="ext-gen16"><div class="x-panel-body" id="ext-gen14" style="text-align: left; width: 408px; height: 39px;"><div id="loginBlock_ctl01" class=" x-panel x-panel-noborder" style="width: 408px;"><div class="x-panel-bwrap" id="ext-gen18"><div class="x-panel-body x-panel-body-noheader x-panel-body-noborder x-box-layout-ct" id="ext-gen19" style="height: 39px; width: 408px;"><div class="x-box-inner" id="ext-gen24" style="width: 408px; height: 16px;"><div id="loginBlock_ctl03" class=" x-box-item" style="width: 173px; left: 0px; top: 0px;"></div><span id="logInLink" class=" x-btn-text-icon x-box-item" style="width: auto; left: 173px; top: 0px;"><img src="data:image/gif;base64,R0lGODlhAQABAID/AMDAwAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="x-label-icon icon-key"><a style="vertical-align: middle;" id="ext-g
+" style="display: none;"><span class="x-label-value" id="ext-gen228"></span></span></div>   
+                            </div></div></div></div></div><div class="x-panel-footer x-panel-btns" id="ext-gen201"><div id="ext-comp-1015" class="x-panel-fbar x-small-editor x-toolbar-layout-ct"><table cellspacing="0" class="x-toolbar-ct"><tbody><tr><td class="x-toolbar-left" align="left"><table cellspacing="0"><tbody><tr class="x-toolbar-left-row"></tr></tbody></table></td><td class="x-toolbar-right" align="right"><table cellspacing="0" class="x-toolbar-right-ct"><tbody><tr><td><table cellspacing="0"><tbody><tr class="x-toolbar-right-row"><td class="x-toolbar-cell" id="ext-gen205"><table id="loginBlock_verifyCodeButton" cellspacing="0" class="x-btn  x-btn-noicon x-item-disabled" style="width: 75px;"><tbody class="x-btn-small x-btn-icon-small-left"><tr><td class="x-btn-tl"><i>&nbsp;</i></td><td class="x-btn-tc"></td><td class="x-btn-tr"><i>&nbsp;</i></td></tr><tr><td class="x-btn-ml"><i>&nbsp;</i></td><td class="x-btn-mc"><em class="" unselectable="on"><button type="button" id="ext-gen206" class=" x-btn-text">Verify</button></em></td><td class="x-btn-mr"><i>&nbsp;</i></td></tr><tr><td class="x-btn-bl"><i>&nbsp;</i></td><td class="x-btn-bc"></td><td class="x-btn-br"><i>&nbsp;</i></td></tr></tbody></table></td></tr></tbody></table></td><td><table cellspacing="0"><tbody><tr class="x-toolbar-extras-row"></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></div><div class="x-clear" id="ext-gen203"></div></div></div></div></div><div class="x-window-bbar x-window-bbar-noborder" id="ext-gen183" style="width: 304px;"><div id="loginBlock_verifyCodeStatus" class="x-toolbar x-small-editor x-statusbar x-toolbar-layout-ct" style="width: 300px;"><table cellspacing="0" class="x-toolbar-ct"><tbody><tr><td class="x-toolbar-left" align="left"><table cellspacing="0"><tbody><tr class="x-toolbar-left-row"><td class="x-toolbar-cell" id="ext-gen188"><div class="xtb-text x-status-text " id="ext-comp-1017">&nbsp;</div></td></tr></tbody></table></td><td class="x-toolbar-right" align="right"><table cellspacing="0" class="x-toolbar-right-ct"><tbody><tr><td><table cellspacing="0"><tbody><tr class="x-toolbar-right-row"><td class="x-toolbar-cell" id="ext-gen189"><div class="xtb-spacer" style="" id="ext-gen190"></div></td><td class="x-toolbar-cell" id="ext-gen191"><span class="xtb-sep" id="ext-gen192"></span></td><td class="x-toolbar-cell" id="ext-gen193"><span class="x-label" id="loginBlock_versionLabel4"><img src="data:image/gif;base64,R0lGODlhAQABAID/AMDAwAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="x-label-icon " style="display: none;"><span class="x-label-value" id="ext-gen194">Build: 7.99.2.16</span></span></td></tr></tbody></table></td><td><table cellspacing="0"><tbody><tr class="x-toolbar-extras-row"></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></div></div></div></div></div><div class="x-window-bl x-panel-nofooter" id="ext-gen184"><div class="x-window-br"><div class="x-window-bc"></div></div></div></div><a href="#" class="x-dlg-focus" tabindex="-1" id="ext-gen195">&nbsp;</a><div class="x-resizable-handle x-resizable-handle-north x-unselectable x-window-handle" id="ext-gen216" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-south x-unselectable x-window-handle" id="ext-gen217" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-east x-unselectable x-window-handle" id="ext-gen218" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-west x-unselectable x-window-handle" id="ext-gen219" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-northeast x-unselectable x-window-handle" id="ext-gen220" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-northwest x-unselectable x-window-handle" id="ext-gen221" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-southeast x-unselectable x-window-handle" id="ext-gen222" style="user-select: none;"></div><div class="x-resizable-handle x-resizable-handle-southwest x-unselectable x-window-handle" id="ext-gen223" style="user-select: none;"></div></div><div class="x-window-proxy" id="ext-gen246"></div><div class="ext-el-mask" id="ext-gen247" style="display: none;"></div><div id="loginBlock_resetPasswordWindow" class=" x-window x-window-noborder x-resizable-pinned" style="position: absolute; z-index: 11000; visibility: hidden; left: -10000px; top: -10000px; width: 300px;"><div class="x-window-tl"><div class="x-window-tr"><div class="x-window-tc"><div class="x-window-header x-window-header-noborder x-unselectable x-panel-icon icon-key x-window-draggable" id="ext-gen230" style="user-select: none;"><div class="x-tool x-tool-close" id="ext-gen236">&nbsp;</div><span class="x-window-header-text" id="ext-gen248">Reset Password</span></div></div></div></div><div class="x-window-bwrap" id="ext-gen231"><div class="x-window-ml"><div class="x-window-mr"><div class="x-window-mc" id="ext-gen235"><div class="x-window-body x-window-body-noborder" id="ext-gen232" style="width: 288px; height: 162px;"><div id="loginBlock_resetPasswordPanel" class=" x-panel x-form-label-left"><div class="x-panel-bwrap" id="ext-gen250"><div class="x-panel-body x-panel-body-noheader x-form" method="POST" id="ext-gen229" style="padding: 10px;"><div id="loginBlock_Panel8" class=" x-panel x-panel-noborder" style="width: 266px;"><div class="x-panel-bwrap" id="ext-gen257"><div class="x-panel-body x-panel-body-noheader x-panel-body-noborder" id="ext-gen258" style="padding: 10px; width: 246px;"><span class="x-label" id="loginBlock_resetPasswordEmailLabel"><img src="data:image/gif;base64,R0lGODlhAQABAID/AMDAwAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" class="x-label-icon " style="display: none;"><span class="x-label-value" id="ext-gen260">We'll email you instructions to reset password.</span></span><div id="loginBlock_Panel9" class=" x-panel x-panel-noborder"><div class="x-panel-bwrap" id="ext-gen261"><div class="x-panel-body x-panel-body-noheader x-panel-body-noborder" id="ext-gen262" style="padding: 10px 0px;"><div id="loginBlock_Panel9_Content" class="">
+                        <div id="loginBlock_resetPasswordEmailField_Container" style="display:inline;">
+
+<div class="x-form-item  x-form-label-top" style="left: 60px;" id="ext-gen273"><label class="x-form-item-label" style="width:autopx;" id="ext-gen274">Email:</label><div class="x-form-element" style="padding-left: 0px;" id="ext-gen272"><input type="text" size="20" autocomplete="off" id="loginBlock_resetPasswordEmailField" name="loginBlock_resetPasswordEmailField" class=" x-form-text x-form-field" style="width: 95%;"></div></div></div>
+                                   </div></div></div></div></div></div></div></div><div class="x-panel-footer x-panel-btns" id="ext-gen251"><div id="ext-comp-1019" class="x-panel-fbar x-small-editor x-toolbar-layout-ct"><table cellspacing="0" class="x-toolbar-ct"><tbody><tr><td class="x-toolbar-left" align="left"><table cellspacing="0"><tbody><tr class="x-toolbar-left-row"></tr></tbody></table></td><td class="x-toolbar-right" align="right"><table cellspacing="0" class="x-toolbar-right-ct"><tbody><tr><td><table cellspacing="0"><tbody><tr class="x-toolbar-right-row"><td class="x-toolbar-cell" id="ext-gen255"><table id="loginBlock_resetPasswordEmailButton" cellspacing="0" class="x-btn  x-btn-noicon x-item-disabled" style="width: auto;"><tbody class="x-btn-small x-btn-icon-small-left"><tr><td class="x-btn-tl"><i>&nbsp;</i></td><td class="x-btn-tc"></td><td class="x-btn-tr"><i>&nbsp;</i></td></tr><tr><td class="x-btn-ml"><i>&nbsp;</i></td><td class="x-btn-mc"><em class="" unselectable="on"><button type="button" id="ext-gen256" class=" x-btn-text">Reset Password</button></em></td><td class="x-btn-mr"><i>&nbsp;</i></td></tr><tr><td class="x-btn-bl"><i>&nbsp;</i></td><td class="x-btn-bc"

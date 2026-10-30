@@ -1,0 +1,24 @@
+{
+  "model": "gpt-5",
+  "expected_returned_model": "gpt-5-2025-08-07",
+  "endpoint": "https://api.147ai.cn/v1/chat/completions",
+  "seeds": [
+    7,
+    21,
+    2024,
+    2025
+  ],
+  "ks": [
+    10,
+    12,
+    14
+  ],
+  "split": "val",
+  "workers_per_subset": 20,
+  "subset_concurrency": 2,
+  "max_completion_tokens": 1024,
+  "reasoning_effort": "minimal",
+  "max_retries": 3,
+  "seed_scope": "Training exemplar sampling and ordering, not API generation seed",
+  "historical_seed42": "Read-only reused; new four and historical-inclusive five summaries separated"
+}

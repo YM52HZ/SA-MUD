@@ -1,0 +1,1062 @@
+<html lang="en-us" data-lang-code="en-us"><head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="author" content="Synology Inc.">
+	<meta name="description" content="Synology Account allows you to access Synology online services, including QuickConnect, Active Insight, and C2.">
+	<meta name="language" content="en-us">
+	
+	<title>Synology Account</title>
+				<base href="https://account.synology.com">
+		<!--[if lt IE 10]>
+	<script type="text/javascript" nonce="0SPnGvJFdba7jmuN3PgtjUnd70ni4Wkw">
+			(function() {
+			var baseTag = document.getElementsByTagName("base")[0];
+			baseTag.href = baseTag.href;
+		})();
+	</script>
+	<![endif]-->
+
+
+	<link type="image/x-icon" rel="shortcut icon" href="img/icon/favicon.ico">
+	<link type="image/x-icon" rel="shortcut icon" href="img/icon/favicon.png">
+	<link rel="apple-touch-icon" sizes="57x57" href="img/icon/touch-icon-57.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="img/icon/touch-icon-72.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="img/icon/touch-icon-144.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="img/icon/touch-icon-76.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="img/icon/touch-icon-120.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="img/icon/touch-icon-152.png">
+
+	<script src="js/vendor/jquery-3.5.1.min.js?v=1752136757"></script>
+	<script src="js/vendor/vue/vue-2.5.9.min.js?v=1752136757"></script>
+		<link rel="stylesheet" href="css/syno_cookie_element.min.css?v=1752136774">
+		<script src="js/vendor/toastr.js?v=1752136757"></script>
+	<script src="js/syno/syno_web.js?v=1752136774"></script>
+	<script src="js/syno/syno_helper.js?v=1752136774"></script>
+	<script src="js/syno/syno_cookie_element.js?v=1752136774"></script>
+
+	<link rel="stylesheet" href="css/syno.css?v=1752136774">
+
+			<script src="js/security/prevent-self-xss.js?v=1752136774"></script>
+	
+	<script nonce="">
+var loading_mask_mixin = {
+	watch: {
+		req_sending: function(r) {
+			if (r) {
+				$("#mask").stop().show();
+			} else {
+				setTimeout(function() {
+					$("#mask").stop().fadeOut();
+				}, 200)
+			}
+		},
+	}
+};
+</script>
+				<link rel="stylesheet" href="css/home/account_home.css?v=1752136774">
+		<style>
+		#mask {
+			background-color: rgba(8, 18, 30, 0.9);
+		}
+	</style>
+</head>
+<body class="clearfix en-us">
+				
+	<template id="captcha_dialog_template">
+	<div class="account_dialog captcha-dialog-content">
+		<div class="content">
+			<div class="step_captcha">
+				<div class="left">
+					<h4 class="title">Slide to complete the puzzle</h4>
+				</div>
+
+				<div class="syno-form">
+					<div class="row center">
+						<div id="slide-captcha"></div>
+					</div>
+				</div>
+			</div>
+        </div>
+
+		<div class="btns flex">
+			<div class="left">
+				<img class="reset-btn" @click="reset" src="/img/common/reload.png" srcset="/img/common/reload@2x.png 2x">
+			</div>
+			<div class="right">
+				<span class="errmsg" v-text="errmsg"></span>
+			</div>
+		</div>
+		<div class="sending-mask" v-show="req_sending">
+			<div class="section icon-loading-outer center">
+				<span class="icon-loading"></span>
+			</div>
+		</div>
+	</div>
+</template>
+
+<link rel="stylesheet" href="css/components/captcha.css?v=1752136774">
+<script src="js/syno/syno_captcha.js?v=1752136774"></script>
+
+<script nonce="">
+	Vue.component('chaptcha-dialog', {
+		template: '#captcha_dialog_template',
+		props: [],
+		data: function() {
+			return {
+				req_sending: false,
+				$captcha: null,
+				errmsg: '',
+				submitted: false,
+				lastImgPath: ''
+			};
+		},
+		mounted: function() {
+			var isIE = (!!window.navigator.userAgent.match(/MSIE /) || !! window.navigator.userAgent.match(/Edge\//) || !!window.navigator.userAgent.match(/Trident.*rv\:11\./));
+            if(isIE){
+                $("button[type='submit']").focus(); //for IE cursor issue
+            }
+			this.$captcha = this.initSliderCaptcha();
+
+			this.$parent.$on('closeDialog', this.onClose);
+
+		},
+		computed: {
+		},
+		methods: {
+			initSliderCaptcha: function() {
+				$('#slide-captcha').sliderCaptcha({
+					barText: "Slide to complete the puzzle",
+					failedText: "Please try again. Put the piece right into the slot.",
+					loadingText: "Loading...",
+					getImgPath: this.getImgPath.bind(this),
+					onSuccess: this.onCaptchaSuccess.bind(this),
+					onFail: this.onCaptchaFail.bind(this),
+					verifyTrail: this.verifyTrail.bind(this)
+				});
+
+				return $('#slide-captcha').data('instance');
+			},
+			getImgPath: function() {
+				var imgPath = '';
+				while (imgPath == '' || imgPath == this.lastImgPath) {
+					var n = Math.floor(Math.random() * 6) + 1; // from 1 to 6
+					imgPath = '/img/captcha/0' + n + '.png';
+				}
+				this.lastImgPath = imgPath;
+
+				return this.lastImgPath;
+			},
+			onCaptchaSuccess: function() {
+				this.errmsg = '';
+
+				setTimeout(function() {
+					this.submit();
+				}.bind(this), 300);
+			},
+			onCaptchaFail: function() {
+				this.req_sending = false;
+				this.errmsg = this.$captcha.$element.text();
+			},
+			verifyTrail: function(trail) {
+				var vm = this;
+				return submit({
+					url: '/api/captcha/verify',
+					type: 'POST',
+					dataType: 'json',
+					data: {
+						trail: trail
+					},
+					beforeSend: function() {
+						vm.req_sending = true;
+					}
+				})
+			},
+			submit: function() {
+				this.submitted = true;
+				this.$emit('submit');
+				this.close();
+			},
+			reset: function() {
+				this.$captcha.refresh();
+			},
+			close: function() {
+				$('.dialog').fadeOut({
+					duration: 300,
+					always: function() {
+						$.magnificPopup.instance.close();
+					}
+				});
+			},
+			onClose: function() {
+				if (!this.submitted) {
+					this.$emit('cancel');
+				}
+			}
+		}
+	});
+</script>
+
+
+	<div id="root" class="clearfix">
+		<div class="banner_container hide-mobile"></div>
+		
+		<main id="main" class="">
+										<div class="hide includes">
+			<template id="acc-password_template">
+	<div class="acc-input acc-comp acc-password" :name="name">
+		<label :for="id" class="flex-row" v-if="!!label &amp;&amp; label.length &gt; 0">
+			<div class="flex1">
+				<span v-text="label"></span>
+				<span v-if="required" class="required">*</span>
+			</div>
+			<slot name="label-right"></slot>
+		</label>
+
+		<div class="input_wrap">
+			<input :id="id" :type="type" :enterkeyhint="enterkeyhint" :name="name" v-model="val" :placeholder="placeholder" :required="required" :readonly="readonly" :maxlength="maxlength" autocomplete="new-password" @input="onInput" @keyup="onKeyup" @focus="onFocus" @blur="onBlur">
+
+			<a class="eye_icon" :class="{ active: show_password }" @click="show_password = !show_password"></a>
+		</div>
+		<div class="error-msg">
+			<span v-html="error_msg"></span>
+		</div>
+
+		<div v-if="strengthPrompt" class="password_validators fade" :class="{ 'in': focused }">
+			<div class="rule" :class="{ active: password_checker.length }">Use 8 or more characters</div>
+			<div class="rule" :class="{ active: password_checker.character }">Contain at least two of the following: uppercase letters, lowercase letters, numbers</div>
+			<div class="rule" :class="{ active: password_checker.email }">Not similar to the username or email address</div>
+
+			<div class="rule" v-if="password_strength == 0">Very weak</div>
+			<div class="rule" v-else-if="password_strength == 1">Very weak</div>
+			<div class="rule active" v-else-if="password_strength == 2">Weak</div>
+			<div class="rule active" v-else-if="password_strength == 3">Fair</div>
+			<div class="rule active" v-else-if="password_strength == 4">Good</div>
+			<div class="rule" v-else="">Very weak</div>
+
+			<div class="str_bar" :str="password_strength"></div>
+			<div class="error-msg">
+				<div v-show="val.length &amp;&amp; password_strength &lt; 2">Avoid character repetition (such as ababab or aaaaa) and common dictionary words</div>
+			</div>
+		</div>
+
+	</div>
+</template>
+
+<script nonce="">
+	Vue.component('acc-password', {
+		template: '#acc-pass
+tion-code_template">
+	<login-panel :methods="methods">
+		<div class="stage_name" v-text="stageName"></div>
+		<div v-html="description" style="word-break: break-word"></div>
+		<div class="row flex-row input_outer" :class="{ presubmit: error }" style="gap: 10px">
+			<acc-input ref="input" type="text" class="flex1" v-model="code" :placeholder="placeholder" required="" :maxlength="maxLength" :class="{ has_error: error }" :error_msg="formatError(error)">
+			</acc-input>
+			<div v-if="maxLength === 6 &amp;&amp; methods.params['totp']">
+				<a class="btn btn-textlink" target="_blank" :href="methods.params['totp']">
+					View OTP
+				</a>
+			</div>
+			<div v-if="showResendButton == true">
+				<a class="btn" :class="{ 'btn-primary': !remainingTime, 'btn-disabled disabled': resendDisabled }" @click="resendEmailOTP" style="min-width: 100px">
+					<span v-if="remainingTime"><span v-text="remainingTime"></span>s</span>
+					<span v-else="">Resend</span>
+				</a>
+			</div>
+		</div>
+		<div class="btns">
+			<button type="submit" class="btn btn-primary" @click="login">Sign In</button>
+		</div>
+		<div v-if="showCheckBox" class="trust-device-checkbox">
+			<syno-checkbox id="trust-current-device" v-model="trustCurrentDevice"></syno-checkbox>
+			<label for="trust-current-device">Skip the 2-Factor Authentication on this device</label>
+		</div>
+	</login-panel>
+</template>
+
+<script nonce="">
+	var SYNO_LOGIN_METHODS = $.extend(SYNO_LOGIN_METHODS || {}, {
+		totp: {
+			icon: 'totp',
+			desc: 'Get\u0020a\u0020verification\u0020code\u0020from\u0020an\u0020authenticator\u0020app\u0020\u0028OTP\u0029'
+		},
+		recovery_code: {
+			icon: 'recovery-code',
+			desc: 'Enter\u0020your\u0020recovery\u0020code'
+		},
+		backup_code: {
+			icon: 'recovery-code',
+			desc: 'Enter\u0020your\u0020backup\u0020code'
+		},
+		email_otp: {
+			icon: 'totp',
+			desc: 'Get\u0020a\u0020verification\u0020code\u0020from\u0020your\u0020email\u0020\u0028Email\u0020OTP\u0029'
+		},
+	});
+
+	var EMAIL_OTP_PANEL = Vue.component('login-panel-email-otp', {
+		template: '#login-panel-verification-code_template',
+		props: {
+			email: String,
+			backup_email: String,
+			methods: Object,
+			oidcExtraInfo: Object,
+			twoFactorMode: {
+				type: Boolean,
+				default: false
+			}
+		},
+		data: function () {
+			return {
+				stageName: 'Verify\u0020your\u0020email\u0020address',
+				placeholder: 'Verification\u0020code',
+				code: '',
+				trustCurrentDevice: true,
+				remainingTime: 0,
+				retryAfterTime: 0,
+				timer: null,
+				showResendButton: true,
+
+				error: ''
+			};
+		},
+		mounted: function() {
+			this.sendEmailOTP();
+		},
+		computed: {
+			maxLength: function () {
+				return 6;
+			},
+			resendDisabled: function () {
+				return this.remainingTime || (this.retryAfterTime >= 86400);
+			},
+			description: function () {
+				var expiredMin = '5';
+				if (this.twoFactorMode) {
+					expiredMin = '30';
+				}
+				return 'A\u00206\u002Ddigit\u0020verification\u0020code\u0020was\u0020sent\u0020to\u0020\u003Cb\u003E\u003Aemail\u003C\/b\u003E.\u0020Please\u0020enter\u0020the\u0020code\u0020below\u0020within\u0020\u003Cb\u003E\u003Aexpired_min\u0020minutes\u003C\/b\u003E\u0020to\u0020confirm\u0020your\u0020email\u0020address.'.replace(":expired_min", expiredMin).replace(":email", this.currentTestedEmail);
+			},
+			currentTestedEmail: function () {
+				return this.backup_email === '' ? this.email : this.backup_email;
+			},
+			showCheckBox: function () {
+				return this.twoFactorMode && this.methods['available'][0] !== 'email_otp'
+			}
+		},
+		watch: {
+			remainingTime: function (value) {
+				if (!value) {
+					this.cleanup();
+				}
+			}
+		},
+		methods: {
+			login: function () {
+				if (!this.code) {
+					this.error = 'The\u0020Verification\u0020code\u0020field\u0020is\u0020required.';
+					return;
+				}
+
+				const vm = this;
+				this.$emit('busy', true);
+
+				submit_captcha({
+					url: 'https\u003A\/\/account.synology.com\/api\/oauth2\/login\/1fa\/email\/verify',
+					type: 'POST',
+					data: {
+						email: this.currentTestedEmail,
+						verification_code: this.code,
+						oidc_extra_info_key: vm.oidcExtraInfo.key ? vm.oidcExtraInfo.key : ''
+					}
+				})
+				.done(SYNO_WEB.defaultAjaxHandlers.redirectHandler)
+				.done(function (data) {
+					if (!data.methods) {
+						return;
+					}
+					vm.$emit('busy', false);
+					vm.$root.$emit('next', {
+						source: 'email_otp',
+						data: data.methods
+					});
+				})
+				.fail(function (jqXHR) {
+					vm.$emit('busy', false);
+					vm.error = jqXHR.responseJSON.messages;
+				});
+			},
+			sendEmailOTP: function() {
+				const vm = this;
+				vm.$emit('busy', true);
+
+				submit_captcha({
+					url: 'https\u003A\/\/account.synology.com\/api\/oauth2\/login\/1fa\/email\/send',
+					type: 'POST',
+					data: {
+						email: vm.currentTestedEmail,
+						login_challenge: '078e56ac1cdc4db697363bef01b6ebb7'
+					}
+				})
+				.fail(function (jqXHR) {
+					vm.error = jqXHR.responseJSON.messages;
+				})
+				.always(function (response) {
+					vm.$emit('busy', false);
+				});
+			},
+			resendEmailOTP: function() {
+				const vm = this;
+				vm.$emit('busy', true);
+
+				submit_captcha({
+					url: 'https\u003A\/\/account.synology.com\/api\/oauth2\/login\/1fa\/email\/resend',
+					type: 'POST',
+					data: {
+						email: vm.currentTestedEmail,
+						login_challenge: '078e56ac1cdc4db697363bef01b6ebb7'
+					}
+				})
+				.done(function (response) {
+					const waitingTime = 60;
+
+					vm.error = '';
+					vm.latestSendTime = new Date().getTime();
+					vm.timer = setInterval(function () {
+						vm.remainingTime = waitingTime - Math.floor((new Date().getTime() - vm.latestSendTime) / 1000);
+					}, 1000);
+
+					vm.$emit('busy', false);
+				})
+				.fail(function (jqXHR) {
+					vm.$emit('busy', false);
+					vm.error = jqXHR.responseJSON.messages;
+				});
+			},
+			cleanup: function () {
+				if (this.timer) {
+					clearInterval(this.timer);
+					this.latestSendTime = null;
+					this.timer = null;
+				}
+			}
+		}
+	});
+
+	Vue.component('login-panel-backup-email-otp', {
+		extends: EMAIL_OTP_PANEL,
+	});
+
+	Vue.component('login-panel-totp', {
+		template: '#login-panel-verification-code_template',
+		props: {
+			email: String,
+			methods: Object,
+			oidcExtraInfo: Object,
+			twoFactorMode: {
+				type: Boolean,
+				default: false
+			}
+		},
+		data: function () {
+			return {
+				stageName: '2\u002DFactor\u0020Authentication',
+				description: 'Enter\u0020the\u00206\u002Ddigit\u0020verification\u0020code\u0020shown\u0020in\u0020the\u0020authenticator\u0020app',
+				placeholder: 'Verification\u0020code',
+				code: '',
+				trustCurrentDevice: true,
+				showResendButton: false,
+
+				error: ''
+			};
+		},
+		computed: {
+			maxLength: function () {
+				return 6;
+			},
+			showCheckBox: function () {
+				return this.twoFactorMode && this.methods['available'][0] !== 'email_otp'
+			}
+		},
+		methods: {
+			login: function () {
+				if (!this.code) {
+					this.error = 'The\u0020Verification\u0020code\u0020field\u0020is\u0020required.';
+					return;
+				}
+
+				const vm = this;
+				this.$emit('busy', true);
+
+				submit({
+					url: 'https\u003A\/\/account.synology.com\/api\/oauth2\/login\/mfa\/authenticator\/otp',
+					type: 'POST',
+					data: {
+						email: this.email,
+						code: this.code,
+						type: 'google_auth',
+						trust_this_device: this.trustCurrentDevice,
+						oidc_extra_info_key: vm.oidcExtraInfo.key ? vm.oidcExtraInfo.key : ''
+					}
+				})
+				.done(SYNO_WEB.defaultAjaxHandlers.redirectHandler)
+				.done(function (data) {
+					if (!data.methods) {
+						return;
+					}
+					vm.$emit('busy', false);
+					vm.$root.$emit('next', {
+						source: 'totp',
+						data: data.methods
+					});
+				})
+				.fail(function (jqXHR) {
+					vm.$emit('busy', false);
+					vm.error = jqXHR.responseJSON.messages;
+				});
+			}
+		}
+	});
+
+	Vue.component('login-panel-recovery-code', {
+		template: '#login-panel-verification-code_template',
+		props: {
+			email: String,
+			methods: Object,
+			oidcExtraInfo: Object,
+			twoFactorMode: {
+				type: Boolean,
+				default: false
+			}
+		},
+		
+N.messages.error;
+				})
+				.always(function () {
+					vm.captcha_code = '';
+					vm.$emit('busy', false);
+				});
+			},
+			changeToAccountLogin: function () {
+				this.$emit('prev');
+			},
+		}
+	});
+</script>
+
+		<template id="login-panel-forgot_template">
+	<login-panel class="login-panel-forgot" :methods="methods">
+		<div class="stage_name" v-text="stageName"></div>
+		<div v-html="description" class="desc"></div>
+
+		<div v-if="step == STEP.CHOOSE" class="radio-list" :class="{ presubmit: presubmit }">
+			<div class="radio">
+				<syno-radio id="primaryEmail" :value="0" v-model="choice" required=""></syno-radio>
+				<label for="primaryEmail" v-text="email"></label>
+			</div>
+			<div class="radio" style="align-items: center;">
+				<syno-radio id="maskedBackupEmail" :value="1" v-model="choice" required=""></syno-radio>
+				<label for="maskedBackupEmail" v-text="methods.params.forgot" style="word-break: break-word;"></label>
+			</div>
+			<div v-if="showFillBackupEmail" class="fill-backup">
+				<div v-html="fillDesc" class="desc"></div>
+				<div class="flex-row input-field backup-input-field">
+					<acc-input autofocus="" name="backupEmailName" ref="input" type="text" v-model="backupEmail" required="" :class="{ has_error: error }" :error_msg="formatError(error)">
+						<span slot="input-after" id="backupEmailDomain" v-text="backupEmailDomain"></span>
+					</acc-input>
+				</div>
+			</div>
+			<div class="btns">
+				<button type="submit" class="btn btn-primary" @click="nextStep">Next</button>
+			</div>
+		</div>
+
+		<div v-if="step == STEP.VERIFY" :class="{ presubmit: presubmit }">
+			<div class="flex-row input-field" style="gap: 10px">
+				<acc-input name="verificationCode" ref="input" type="text" class="flex1" v-model="verificationCode" :placeholder="placeholder" required="" :maxlength="maxLength" :class="{ has_error: error }" :error_msg="formatError(error)">
+				</acc-input>
+				<div>
+					<a class="btn" :class="{ 'btn-primary': !remainingTime, 'btn-disabled disabled': resendDisabled }" @click="resendEmailOTP" style="min-width: 100px">
+						<span v-if="remainingTime"><span v-text="remainingTime"></span>s</span>
+						<span v-else="">Resend</span>
+					</a>
+				</div>
+			</div>
+			<div class="btns">
+				<button type="submit" class="btn btn-primary" @click="nextStep">Next</button>
+			</div>
+		</div>
+
+		<div v-if="step == STEP.SETPASS" :class="{ presubmit: presubmit }">
+			<div class="input-field" :class="{ has_error: getError('password').length }">
+				<acc-password :type="password" ref="acc_password" name="password" v-model="password" :error_msg="formatError(getError('password'))" required="required" label="Password" placeholder="Choose a strong password. *">
+				</acc-password>
+			</div>
+			<div class="input-field" :class="{ has_error: getError('password_confirmation').length }">
+				<acc-password :type="password" name="password_confirmation" v-model="passwordConfirmation" :error_msg="formatError(getError('password_confirmation'))" required="required" :strength-prompt="false" label="Confirm Password">
+				</acc-password>
+			</div>
+			<div class="btns">
+				<button type="submit" class="btn btn-primary" @click="nextStep">Submit</button>
+			</div>
+		</div>
+
+		<div v-if="step == STEP.SUCCESS">
+			<div class="success_img center">
+				<img src="/img/common/add_device_success.png" srcset="/img/common/add_device_success@2x.png 2x">
+			</div>
+			<div>
+				<h4 class="center">Password Reset Successful</h4>
+				<p v-if="autoReload" class="center">Resetting your password will sign you out of all browsers except the current session.<br>We will redirect you to the Overview page in 5 seconds, click Go to Synology Account if you haven't been redirected.</p>
+				<p v-else="">Resetting your password will sign you out of all browsers.</p>
+			</div>
+			<div class="btns">
+				<button v-if="autoReload" type="submit" class="btn btn-primary" @click="nextStep">Go to Synology Account</button>
+				<button v-else="" type="submit" class="btn btn-primary" @click="nextStep">Return to sign-in page</button>
+			</div>
+		</div>
+	</login-panel>
+</template>
+
+<script nonce="">
+	Vue.component('login-panel-forgot', {
+		template: '#login-panel-forgot_template',
+		props: {
+			email: String,
+			methods: Object,
+			reload: Boolean,
+		},
+		data: function () {
+			return {
+				STEP: {
+					CHOOSE: 0,
+					VERIFY: 1,
+					SETPASS: 2,
+					SUCCESS:3,
+				},
+				step: this.methods.params.forgot ? 0 : 1,
+				verificationCode: '',
+				remainingTime: 0,
+				retryAfterTime: 0,
+				timer: null,
+				showResendButton: true,
+				mask_backup_email: this.methods.params.forgot || '',
+				choice: 0,
+				fillDesc: 'Need\u0020to\u0020verify\u0020this\u0020is\u0020your\u0020email,\u0020please\u0020complete\u0020the\u0020hidden\u0020part\u0020of\u0020the\u0020email.',
+				showFillBackupEmail: false,
+				backupEmail: '',
+				chosenEmail: this.methods.params.forgot ? '' : this.email,
+				password: '',
+				passwordConfirmation: '',
+				passwordErr: {
+					password: [],
+					password_confirmation: []
+				},
+				presubmit: false,
+				autoReload: this.reload === true ? true : false,
+
+				error: '',
+			};
+		},
+		mounted: function () {
+			if (this.step == this.STEP.VERIFY) {
+				this.sendEmailOTP();
+			}
+		},
+		computed: {
+			stageName: function () {
+				if (this.step == this.STEP.CHOOSE) {
+					return 'Get\u0020Verification\u0020Code';
+				} else if (this.step == this.STEP.VERIFY) {
+					return 'Verify\u0020your\u0020email\u0020address';
+				} else if (this.step == this.STEP.SETPASS) {
+					return 'Enter\u0020New\u0020Password';
+				} else if (this.step == this.STEP.SUCCESS) {
+					return '';
+				} 
+			},
+			description: function () {
+				if (this.step == this.STEP.CHOOSE) {
+					return 'How\u0020do\u0020you\u0020want\u0020to\u0020get\u0020the\u0020verification\u0020code\u003F';
+				} else if (this.step == this.STEP.VERIFY) {
+					return 'A\u00206\u002Ddigit\u0020verification\u0020code\u0020was\u0020sent\u0020to\u0020\u003Cb\u003E\u003Aemail\u003C\/b\u003E.\u0020Please\u0020enter\u0020the\u0020code\u0020below\u0020within\u0020\u003Cb\u003E30\u0020minutes\u003C\/b\u003E\u0020to\u0020confirm\u0020your\u0020email\u0020address.'.replace(":email", this.chosenEmail);
+				} else if (this.step == this.STEP.SETPASS) {
+					return 'A\u0020strong\u0020password\u0020helps\u0020prevent\u0020unauthorized\u0020access\u0020to\u0020your\u0020Synology\u0020Account.';
+				} else if (this.step == this.STEP.SUCCESS) {
+					return '';
+				} 
+			},
+			placeholder: function () {
+				if (this.step == this.STEP.VERIFY) {
+					return 'Verification\u0020code';
+				} else {
+					return '';
+				}
+			},
+			maxLength: function () {
+				return 6;
+			},
+			resendDisabled: function () {
+				return this.remainingTime || (this.retryAfterTime >= 86400);
+			},
+			backupEmailDomain: function () {
+				if (this.mask_backup_email) {
+					return '@' + this.mask_backup_email.split('@')[1];
+				} else {
+					return '';
+				}
+			},
+			passwordMatch: function() {
+				return !!this.password && this.password == this.passwordConfirmation;
+			},
+			getPrimaryEmail: function() {
+				return this.email;
+			},
+		},
+		watch: {
+			remainingTime: function (value) {
+				if (!value) {
+					this.cleanup();
+				}
+			},
+			choice: function (value) {
+				if (value == 1) {
+					this.showFillBackupEmail = true;
+				} else {
+					this.showFillBackupEmail = false;
+				}
+			}
+		},
+		methods: {
+			nextStep: function () {
+				vm.presubmit = false;
+				if (this.step === this.STEP.CHOOSE) {
+					if (this.choice === 1) {
+						if (this.backupEmail) {
+							// Verify Backup Email
+							const vm = this;
+							this.$emit('busy', true);
+
+							submit_captcha({
+								url: 'https\u003A\/\/account.synology.com\/api\/password\/reset\/verify_backup_email',
+								type: 'POST',
+								data: {
+									email: this.email,
+									backup_email: this.backupEmail + this.backupEmailDomain,
+								}
+							})
+							.done(function (response) {
+								vm.backupEmail += vm.backupEmailDomain;
+								vm.chose
+,
+			},
+			maxlength: Number,
+			error_msg: String
+		},
+		data: function() {
+			return {
+				id: "",
+				val: "",
+			}
+		},
+		created: function() {
+			this.id = ['select', this.name, ~~(Math.random()*10000)].join('_');
+			this.val = this.value;
+		},
+		watch: {
+			value: function(v) {
+				this.val = v;
+			},
+		},
+		methods: {
+			onChange: function() {
+				this.$emit('input', this.val);
+				this.$emit('change');
+			}
+		}
+
+	});
+</script>
+<template id="acc-select2_template">
+	<div class="acc-input acc-comp">
+		<label :for="id" class="flex-row" v-if="!!label &amp;&amp; label.length &gt; 0">
+			<div class="flex1">
+				<span v-text="label"></span>
+				<span v-if="required" class="required">*</span>
+			</div>
+			<slot name="label-right"></slot>
+		</label>
+
+		<select2 :id="id" :name="name" v-model="val" :placeholder="placeholder" :required="required" :readonly="readonly" :maxlength="maxlength" @input="onChange" @change="$emit('onChange')">
+			<slot></slot>
+		</select2>
+
+		<div class="error-msg">
+			<span v-html="error_msg"></span>
+		</div>
+	</div>
+</template>
+
+<script nonce="">
+	Vue.component('acc-select2', {
+		template: '#acc-select2_template',
+		props: {
+			value: null,
+			label: String,
+			name: String,
+			placeholder: String,
+			required: {
+				type: Boolean,
+				default: false,
+			},
+			readonly: {
+				type: Boolean,
+				default: false,
+			},
+			label_search: String,
+			label_select: String,
+			maxlength: Number,
+			error_msg: String
+		},
+		data: function() {
+			return {
+				id: "",
+				val: "",
+			}
+		},
+		created: function() {
+			this.id = ['select', this.name, ~~(Math.random()*10000)].join('_');
+			this.val = this.value;
+		},
+		watch: {
+			value: function(v) {
+				this.val = v;
+			},
+		},
+		methods: {
+			onChange: function() {
+				this.$emit('input', this.val);
+				this.$emit('change');
+			}
+		}
+
+	});
+</script>
+<template id="vue-confirm_template">
+	<div class="account_dialog confirm">
+		<div class="content">
+			<div>
+				<h3 v-html="title" v-if="title"></h3>
+				<div v-html="message" v-if="message"></div>
+			</div>
+		</div>
+		<div class="btns">
+			<a class="btn btn-secondary btn-back" @click="$emit('callback', false)">
+				Cancel
+			</a>
+
+			<a class="btn btn-primary btn-finish" @click="$emit('callback', true)">
+				OK
+			</a>
+		</div>
+	</div>
+</template>
+
+<script nonce="">
+	Vue.component('vue-confirm', {
+		template: "#vue-confirm_template",
+		props: ['title', 'message']
+	});
+
+	$(document).ready(function() {
+		SYNO_WEB.confirm = function(param) {
+			param = $.extend({
+				id: "confirm",
+				title: "Are you sure?",
+				message: "",
+				success: function() {},
+				fail: function() {},
+			}, param);
+
+			SYNO_WEB.vueDialog({
+				id: param.id,
+				content: '<vue-confirm :title="title" :message="message" @callback="callback"><vue-confirm>',
+				data: {
+					title: param.title,
+					message: param.message,
+					content: ''
+				},
+				methods: {
+					callback: function(ret) {
+						$.magnificPopup.instance.close();
+						if (ret) {
+							param.success();
+						} else {
+							param.fail();
+						}
+					}
+				}
+			});
+		}
+	});
+</script>
+<template id="syno-phone-country-select_template">
+	<select2 v-model="selected" class="syno-phone-country-select" :id="id" :readonly="readonly" :template_result="templateResult" :template_selection="templateSelection" :dropdown_css_class="dropdownCssClass">
+		<option v-for="c in list" :value="c.code2" v-text="c"></option>
+	</select2>
+</template>
+
+<script nonce="">
+	Vue.component('syno-phone-country-select', {
+		template: '#syno-phone-country-select_template',
+		props: {
+			id: String,
+			value: String,
+			readonly: Boolean,
+			countries: Array,
+			dropdownCssClass: {
+				type: String,
+				default: ''
+			}
+		},
+		data: function () {
+			const vm = this;
+			let defaultIndex = 0, searchIndex = 0;
+			for (; searchIndex < this.countries.length; ++searchIndex) {
+				if (this.countries[searchIndex].code2 === this.value) {
+					defaultIndex = searchIndex;
+					break;
+				}
+			}
+			const result = {
+				list: this.countries.slice()
+			};
+
+			if (defaultIndex > 0) {
+				result['list'].unshift(result['list'].splice(defaultIndex, 1)[0]);
+			}
+
+			return result;
+		},
+		computed: {
+			selected: {
+				get: function () {
+					return this.value;
+				},
+				set: function (value) {
+					this.$emit('input', value);
+				}
+			}
+		},
+		methods: {
+			templateResult: function (state) {
+				if (!state.id) {
+					return state.text;
+				}
+
+				const data = JSON.parse(state.text);
+
+				return $('<div class="syno-phone-country-select-item result">' +
+						 '<span>' + data.code2 + '</span>' +
+						 '<span>' + data.name + '</span>' +
+						 '<span>' + data.country_code + '</span>' +
+						 '</div>');
+			},
+			templateSelection: function (state) {
+				if (!state.id) {
+					return state.text;
+				}
+
+				const data = JSON.parse(state.text);
+
+				state.title = data.country_code + ' (' + data.name + ')';
+				return $('<div class="syno-phone-country-select-item selection">' +
+						 '<span>' + data.code2 + '</span>' +
+						 '<span>' + data.name + '</span>' +
+						 '<span>' + data.country_code + '</span>' +
+						 '</div>');
+			}
+		}
+	});
+</script>
+
+<template id="language-switcher_template">
+	<section class="lang-dialog" :class="{'lang-dialog--active': isLangDialogActive}">
+		<div class="lang-dialog-wrapper" :class="{ 'lang-dialog-wrapper--active': isLangDialogActive }" @click.self="handleDialogClose">
+			<div class="lang-dialog__list-wrapper" role="dialog" :aria-expanded="isLangDialogActive">
+				<div class="lang-dialog__list">
+					<header class="h3 lang-dialog__list__title">
+						Please select your preferred language
+					</header>
+					<div class="lang-dialog__list__category-container">
+						<div class="lang-dialog__list__category" v-for="(langs, label) in areas" :key="label">
+							<div class="h4 lang-dialog__list__category__name" v-text="label"></div>
+							<ul class="lang-dialog__list__category__ul">
+								<li class="lang-dialog__list__category__li" v-for="(item, index) in langs" :key="index">
+									<a class="lang-dialog__list__category__link" :href="setLangUrl(index)" :title="item" rel="nofollow" :tabindex="isLangDialogActive ? 0 : -1" v-text="item">
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<button class="lang-dialog__close-btn" name="close" aria-label="close" @click="handleDialogClose">
+					<div class="lang-dialog__close-btn__close"></div>
+				</button>
+			</div>
+		</div>
+	</section>
+</template>
+
+<script nonce="">
+	Vue.component('language-switcher', {
+		template: "#language-switcher_template",
+		data: function() {
+			return {
+				isInited: false,
+				isLangDialogActive: false,
+				areas: {},
+			}
+		},
+		methods: {
+			setLangUrl: function(langCode) {
+				return window.location.href.replace(SYNO_WEB.langCode, langCode);
+			},
+			handleDialogOpen: async function() {
+				await this.init();
+				this.isLangDialogActive = true;
+				this.handleBodyOverflow();
+			},
+			handleDialogClose: function() {
+				this.isLangDialogActive = false;
+				this.handleBodyOverflow();
+			},
+			handleBodyOverflow: function() {
+				$('body').css('overflow', this.isLangDialogActive ? 'hidden' : 'auto');
+			},
+			init: async function() {
+				if (this.isInited === true) return;
+
+				return submit({
+					url: '/api/ui/component/language_switcher/area',
+					type: 'GET'
+				}).done(data => {
+					this.areas = data;
+					this.isInited = true;
+				});
+			}
+		},
+		created() {
+			$("body").on("click", ".change_language", () => {
+				this.handleDialogOpen();
+			});
+		}
+	});
+</script>
+
+</div>
+		<div class="hide includes">
+	<div class="hide includes">
+	<div class="hide includes">
+	<script src="js/vendor/sodium.min.js?v=1752136757"></script></div></div></div></body></html>

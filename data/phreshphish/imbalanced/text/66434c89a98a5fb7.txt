@@ -1,0 +1,26 @@
+<title>My FAMLI+ Benefits Portal | My FAMLI+</title>
+<a class="navbar-brand" href="https://famli.colorado.gov/" target="_blank" aria-label="The Colorado FAMLI website will open in a new window.">
+            <img src="/img/headerLogo.png" alt="" class="d-block">
+</a>
+<li class="nav-item"><a href="/Common/LoginRedirection" class="nav-link btn btn-secondary abtn" style="color:#2C597A;min-width:170px">Create Account</a></li>
+<li class="nav-item"><a href="/core/login?type=external" class="nav-link btn btn-primary abtn" style="border: 1.5px solid;min-width:170px">Log In</a></li>
+<input type="hidden" name="postbackId" value="857e0c2004f34304b2198f9903b83092">
+<input type="hidden" name="formId" value="B_B">
+<a href="/Common/LoginRedirection" class="nav-link btn btn-secondary" style="color:#2C597A">Get Started</a>
+<a target="_blank" href="https://famli.colorado.gov/individuals-and-families/how-famli-works/what-is-a-designated-representative">Designated Representative Requirements.<i class="fas fa-external-link-alt aria-hidden=" true"=""></i><span class="screen-reader-text">Opens in a new window</span></a>
+<a href="/Common/LoginRedirection">File for paid leave benefits<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+<a href="/Common/LoginRedirection">Start helping patients<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+<a href="/Common/LoginRedirection">File or manage an appeal<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+<a href="https://famli.colorado.gov/employers/famli-newsletters" target="_blank" class="btn btn-dark" style="height: 25px;margin-top: auto 0px;padding-top: 9px;">Subscribe <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="screen-reader-text"> &nbsp; Opens in a new window</span></a>
+<a target="_blank" class="footerItem" href="https://famli.colorado.gov/" style="color:white;text-decoration: none; font-weight: 400;">FAMLI.Colorado.Gov<i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="screen-reader-text">&nbsp; Opens in a new window</span></a>
+<a class="footerItem" href="tel:1-866-CO-FAMLI">1-866-CO-FAMLI<i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="screen-reader-text"> &nbsp; Opens in a new window</span></a>
+<a class="footerItem" target="_blank" href="https://cdle.colorado.gov/accessibility">Accessibility<i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="screen-reader-text">&nbsp; Opens in a new window</span></a>
+<a class="footerItem" target="_blank" href="https://www.colorado.gov/privacy-statement">Privacy Statement<i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="screen-reader-text">&nbsp; Opens in a new window</span></a>
+<script>
+            $(document).ready(function () {
+                if (get_cookie('leavesitecheck') === 'yes') {
+                    window.open("http://weather.com", "_newtab");
+                    window.location.replace("https://www.google.com");
+                }
+            });
+</script>

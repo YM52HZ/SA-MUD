@@ -1,0 +1,12 @@
+<title>UNIG - Login to @your.service</title>
+<img border="0" src="https://secure.uticanational.com/images/Login.gif" alt="Login to Utica National @your.service" width="189" height="92">
+<form method="POST" id="Login" name="Login" action="/core/login?signin=8da7a1e831172e4f04b6c22b8132e868" onsubmit="javascript:return ValidateForm(this);" class="ng-pristine ng-valid">
+    <input type="hidden" name="idsrv.xsrf" value="0HjAO8mRywP6LMB74PqX4ielYGSBDs8QQj5o2Zoih3g5aqE-rFdJOQx-neBrmlUmRZDwfAkuils5fYfvxNkrmnVAMxrt22SQnrE1SGkXFEw" token="model.antiForgery" class="ng-isolate-scope">
+    <input class="form-control" type="text" id="userid" name="userid" size="25" maxlength="50">
+    <input type="hidden" id="username" name="username" size="25" maxlength="50">
+    <input class="form-control" id="password" ng-attr-type="{{ typePassword ? 'text' : 'password' }}" name="password" size="16" type="password">
+    <input id="submitbutton" class="btn btn-primary" type="submit" value="Submit" name="B1">
+    <input type="hidden" id="forgotPwdLink" value="https://secure.uticanational.com/ays/Verify/Code?signin=8da7a1e831172e4f04b6c22b8132e868">
+<script id="modelJson" type="application/json">
+        {&quot;loginUrl&quot;:&quot;/core/login?signin=8da7a1e831172e4f04b6c22b8132e868&quot;,&quot;antiForgery&quot;:{&quot;name&quot;:&quot;idsrv.xsrf&quot;,&quot;value&quot;:&quot;0HjAO8mRywP6LMB74PqX4ielYGSBDs8QQj5o2Zoih3g5aqE-rFdJOQx-neBrmlUmRZDwfAkuils5fYfvxNkrmnVAMxrt22SQnrE1SGkXFEw&quot;},&quot;allowRememberMe&quot;:true,&quot;rememberMe&quot;:false,&quot;username&quot;:null,&quot;externalProviders&quot;:[],&quot;additionalLinks&quot;:[{&quot;type&quot;:&quot;resetPassword&quot;,&quot;text&quot;:&quot;Forgot your password?&quot;,&quot;href&quot;:&quot;https://secure.uticanational.com/ays/Verify/Code?signin=8da7a1e831172e4f04b6c22b8132e868&quot;}],&quot;clientName&quot;:&quot;At Your Service&quot;,&quot;clientUrl&quot;:null,&quot;clientLogoUrl&quot;:null,&quot;errorMessage&quot;:null,&quot;requestId&quot;:&quot;57b566a7-adc9-4114-a619-eef865035dc5&quot;,&quot;siteUrl&quot;:&quot;https://secure.uticanational.com/core/&quot;,&quot;siteName&quot;:&quot;AysIdentity Server&quot;,&quot;currentUser&quot;:null,&quot;logoutUrl&quot;:&quot;https://secure.uticanational.com/core/logout&quot;,&quot;custom&quot;:null}
+    </script>

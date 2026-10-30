@@ -1,0 +1,49 @@
+<title>
+	
+    Login - Media Suite
+
+</title>
+<input type="hidden" id="host" value="/MediaSuite/">
+<input type="hidden" id="messageToShow" value="">
+<img src="/MediaSuite/Content/images/mediasuite_logo.png" alt="Media Suite Portal">
+<form autocomplete="on" action="/MediaSuite/" id="login_form" method="post"> 
+                                    <fieldset>
+		                                <div class="control-group">
+		                                    <label class="control-label" for="prependedInput">Username:</label>
+		                                    <div class="controls">
+		                                        <div class="input-prepend" autocomplete="on">
+		                                            <span class="add-on">
+                                                        <span class="fa fa-user"></span>
+                                                    </span>                                                                                                        
+                                                    <input class="input-validation-error" data-val="true" data-val-required="The User name field is required." id="log_username" name="UserName" size="16" type="text" value="">
+		                                        </div>                                        
+		                                    </div>
+		                                </div>
+
+		                                <div class="control-group">
+		                                    <label class="control-label" for="prependedInput">Password:</label>
+		                                    <div class="controls">
+		                                        <div class="input-prepend" autocomplete="on">
+		                                            <span class="add-on">
+                                                       <span class="fa fa-lock"></span>
+                                                    </span>                                                                                                        
+                                                    <input class="input-validation-error" data-val="true" data-val-required="The Password field is required." id="log_password" name="Password" size="16" type="password">                                                    
+		                                        </div>
+		                                    </div>
+		                                </div>
+
+                                        <div class="control-group">
+                                            <div class="controls">
+                                                <a href="/MediaSuite/Accounts/ForgotPassword">Forgot your password?</a> <br>
+                                            </div>
+                                        </div>
+
+		                                <div class="control-group">
+                                            <div class="controls">
+                                                <span id="btnLogin" class="btn btn-large btn-primary" style="position:relative;float:right;">Login</span>
+                                            </div>
+		                                </div>
+                                        
+		                        </fieldset>
+
+                                </form>

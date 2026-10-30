@@ -1,0 +1,93 @@
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js" type="text/javascript"></script>
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.2a67efb28253461665e6cd92f41b19b0.js" type="text/javascript" defer=""></script>
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js" type="text/javascript" defer=""></script>
+<script src="https://js.zohocdn.com/ichat/js/Jun_02_2025_10712833_wmsliteapi.js" integrity="sha384-0s8YK7XK5mCzNYZh6iaIfwSsiMx9e1hKWwnW6jWmMMSZYS/7WsxaQh/O/SOxyvZr" crossorigin="anonymous" type="text/javascript" defer=""></script>
+<script src="https://static.zohocdn.com/iam/v2/components/js/security.32a0b4b40f7bc7ac859e05a7b6f11882.js" type="text/javascript"></script>
+<meta name="robots" content="noindex, nofollow">
+<script type="text/javascript" nonce="Sl0zzJAhHXxHRloyYdI2wg==">
+	var serviceUrl,serviceName=undefined;
+	serviceUrl = 'https\x3A\x2F\x2Faccounts.zoho.eu\x2Fhome';
+	var resetPassUrl = 'https://accounts.zoho.eu/password';
+	var resetIPUrl = 'https://accounts.zoho.eu/resetip';
+	var currentIP = "69.164.145.168";
+</script>
+<script src="https://static.zohocdn.com/iam/v2/components/js/signinnew.min.97dbc3d46122bca164043a8e735e914d.js"></script>
+<title>Zoho Accounts</title>
+<script src="https://accounts.zoho.com.au/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<script src="https://accounts.zoho.in/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<script src="https://accounts.zoho.jp/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<script src="https://accounts.zoho.uk/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<script src="https://accounts.zoho.com/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<div class="signin_box" id="signin_flow">
+    <form name="login" id="login" method="post" novalidate="">
+        <input id="login_id" placeholder="Email address or mobile number" value="" type="text" name="LOGIN_ID" class="textbox uvtextindent0" required="" autocapitalize="none" autocomplete="webauthn username email" autocorrect="off" jsid="country_code_select"> 
+    </form>
+</div>
+<div class="textbox_div" id="password_container">
+	<input id="password" placeholder="Enter password" name="PASSWORD" type="password" class="textbox" required="" autocapitalize="none" autocomplete="current-password" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="captcha_container">
+	<input id="captcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<button class="btn blue waitbtn" id="waitbtn">
+	<span class="waittext">Waiting for approval</span>
+</button>
+<button class="btn blue" id="nextbtn"><span>Next</span></button>
+<button class="btn blue externaluser_container_submit" id="continuebtn"><span>Continue</span></button>
+<button class="btn blue" id="backupVerifybtn"><span>Verify</span></button>
+<button class="btn blue">Next</button>
+<button class="btn blue">Verify</button>
+<button class="btn blue">Send OTP</button>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="on" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="mfa_otp_container">
+	<div id="mfa_otp" class="textbox"></div>
+</div>
+<div class="textbox_div" id="mfa_email_container">
+	<div id="mfa_email" class="textbox"></div> 
+</div>
+<div class="textbox_div" id="mfa_totp_container">
+	<div id="mfa_totp" class="textbox"></div>
+</div>
+<div class="textbox_div" id="npassword_container">
+	<input id="new_password" class="npassinput textbox" placeholder="Enter new password" name="newPassword" type="password" data-val="npassword" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="rpassword_container">
+	<input id="new_repeat_password" class="npassinput textbox" placeholder="Confirm Password" name="cpwd" type="password" data-val="rpassword" required="" autocapitalize="none" autocomplete="off" autocorrect="off"> 
+</div>
+<div class="textbox_div" id="terminate_session_form">
+	<div class="checkbox_div" id="terminate_web_sess" style="padding: 10px;margin-top:10px;">
+		<input id="termin_web" name="signoutfromweb" class="checkbox_check" type="checkbox">
+		<label for="termin_web" class="session_label">
+			<span class="checkbox_label">Terminate all the browsers sessions.</span>
+		</label>
+	</div>
+	<div class="checkbox_div" id="terminate_mob_apps" style="padding: 10px;margin-top:10px">
+		<input id="termin_mob" name="signoutfrommobile" class="checkbox_check" type="checkbox">
+		<label for="termin_mob" class="session_label big_checkbox_label">
+			<span class="checkbox_label">Terminate all the desktop and mobile app sessions.</span>
+		</label>
+	</div>
+	<div class="checkbox_div" id="terminate_api_tok" style="padding: 10px;margin-top:10px">
+		<input id="termin_api" name="signoutfromapiToken" class="checkbox_check" type="checkbox">
+		<label for="termin_api" class="session_label big_checkbox_label">
+			<span class="checkbox_label">Revoke connected app's access to your account.</span>
+		</label>
+	</div>
+</div>

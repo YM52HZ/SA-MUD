@@ -1,0 +1,107 @@
+<html><head>
+<script type="text/javascript" src="/components_cb/client/scriptinc_js.htm"></script>
+<script type="text/javascript" src="/components_cb/client/scriptinc_nocache_js.htm"></script>
+<script type="text/javascript" src="/components_cb/client/htmlstart.min.js"></script>
+<script type="text/javascript" src="/components_cb/client/fixupxml.min.js"></script>
+<script type="text/javascript">
+			var xmlPageSet = NewXmlDOM(false);
+			var xmlPageDetails = NewXmlDOM(false);
+			var xslIcons = GetXMLDoc(top.ShellAddress + "shell_cb/nav/icons.xsl");
+			var xslSteps = GetXMLDoc(top.ShellAddress + "shell_cb/nav/steps.xsl");
+			var xslExtras = GetXMLDoc(top.ShellAddress + "shell_cb/nav/extras.xsl");
+			var xslWhats = GetXMLDoc(top.ShellAddress + "shell_cb/nav/whats.xsl");
+			var xslWhatsResidentActions = GetXMLDoc(top.ShellAddress + "shell_cb/nav/whatsResidentActions.xsl");
+			var g_oCurrTab = null, g_oWizard = null;
+
+			function click_home(sCenter) {
+				var oCenter, sPage;
+
+				if (top.bLoading) {
+					return;
+				} //if loading, no clicking!
+				$('#ifrmPage').focus(); //force XML bind
+				if (!saved()) {
+					return;
+				}
+
+				switch (sCenter) {
+					case "accounting":
+						window.open('https://www.intacct.com/ia/acct/login.phtml?.done=frameset.phtml&.cpa=RealPage&.assn=1');
+						break;
+					case "opsbuyer":
+				        window.open("https://market.opstechnology.com");
+				        break;
+				}
+			}
+		</script>
+	</head>
+
+	<body scroll="no">
+		<table border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" style="width: 100%; height: 100%;
+			table-layout: fixed;">
+			<colgroup>
+				<col id="colNav" width="180px">
+				<col width="*">
+			</colgroup>
+			<tbody><tr>
+				<td class="sub-page-nav">
+					<div id="divActionContainer">
+						<div id="divSteps"></div>
+						<div id="divWhats"></div>
+						<div id="divExtras"></div>
+					</div>
+				</td>
+				<td id="tblFrame">
+					<table border="0" cellspacing="0" cellpadding="0" style="height: 100%; width: 100%;">
+						<tbody><tr class="page-title-bg">
+							<td colspan="6" class="page-title">
+								<table border="0" cellpadding="0" cellspacing="0" width="100%">
+									<tbody><tr>
+										<td id="tdTitle">
+											<span id="tdPTrail" class="td-p-trail" style="display: none"></span>
+											<span id="tdPLabel" class="td-plabel"></span>
+											<span id="tdHomeLink" class="td-home-link"></span>
+										</td>
+										<td id="tdRefresh" align="center">
+											<span id="tdNew"></span>
+										</td>
+										<td style="padding-right: 8px;" align="right">
+											<table border="0" cellpadding="0" cellspacing="0">
+												<tbody><tr valign="middle">
+													<td id="tdPAlink"></td>
+													<td>
+														<span id="tdPID" class="td-pid"></span>
+													</td>
+													<td>
+														<div id="divIcons"></div>
+													</td>
+													<td style="width: 15px; padding-left: 10px; padding-top: 4px">
+														<img id="imgLogo" style="display: inline" src="/multishell_cb/images/shell/wait.gif" width="13" height="12" border="0" alt="">
+														<img id="imgLogoSpin" style="display: none" src="/multishell_cb/images/shell/wait_on.gif" width="13" height="12" border="0" alt="">
+													</td>
+												</tr>
+											</tbody></table>
+										</td>
+									</tr>
+								</tbody></table>
+							</td>
+						</tr>
+						<tr style="height: 100%;">
+							<td colspan="6" id="frmContainer">
+								<iframe id="ifrmPage" name="ifrmPage" style="height: 100%; border: none; margin-bottom: 0px;
+									margin-left: 0px; margin-right: 0px; margin-top: 0px; width: 100%;" frameborder="0" scrolling="auto" src="/shell_cb/nav/iframe_init.htm"></iframe>
+							</td>
+						</tr>
+						<tr id="tblModalBtns" class="tbl-modal-btns">
+							<td colspan="6">
+									<iframe id="ifrmMBtn" name="ifrmMBtn" onload="doStateChange(this);" style="height: 30px;
+									border: none; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; margin-top: 0px;
+									width: 100%; vertical-align:top;" frameborder="0" scrolling="no" src=""></iframe>
+							</td>
+						</tr>
+					</tbody></table>
+				</td>
+			</tr>
+		</tbody></table>
+	</body>
+</html>

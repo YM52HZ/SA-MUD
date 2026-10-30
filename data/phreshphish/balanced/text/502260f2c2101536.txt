@@ -1,0 +1,22 @@
+<title>Log In ‹ Ontario Pharmacists Association — WordPress</title>
+<form name="loginform" id="loginform" action="https://www.opatoday.com/wp-login.php" method="post">
+			<p>
+				<label for="user_login">Username or Email Address</label>
+				<input type="text" name="log" id="user_login" class="input" value="" size="20" autocapitalize="none" autocomplete="username">
+			</p>
+
+			<div class="user-pass-wrap">
+				<label for="user_pass">Password</label>
+				<div class="wp-pwd">
+					<input type="password" name="pwd" id="user_pass" class="input password-input" value="" size="20" autocomplete="current-password" spellcheck="false">
+					<button type="button" class="button button-secondary wp-hide-pw hide-if-no-js" data-toggle="0" aria-label="Show password">
+						<span class="dashicons dashicons-visibility" aria-hidden="true"></span>
+					</button>
+				</div>
+			</div>
+			<div class="g-recaptcha" id="g-recaptcha" data-sitekey="6Le6KHUqAAAAAGVSfypew2ODS7tmejFAEjZYfwlY" data-callback="submitEnable" data-expired-callback="submitDisable"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-yylniglw5ejl" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6Le6KHUqAAAAAGVSfypew2ODS7tmejFAEjZYfwlY&amp;co=aHR0cHM6Ly93d3cub3BhdG9kYXkuY29tOjQ0Mw..&amp;hl=en&amp;v=2sJvksnKlEApLvJt2btz_q7n&amp;size=normal&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=ykerv4sg7ry"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div>
+			<input type="submit" name="wp-submit" id="wp-submit" class="button button-primary button-large" value="Log In" disabled="disabled">
+			<input type="hidden" name="redirect_to" value="https://www.opatoday.com/wp-admin/users.php">
+			<input type="hidden" name="testcookie" value="1">
+		</form>
+<div class="privacy-policy-page-link"><a class="privacy-policy-link" href="https://www.opatoday.com/privacy-policy/" rel="privacy-policy">Privacy Policy</a></div>

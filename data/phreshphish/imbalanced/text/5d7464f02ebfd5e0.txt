@@ -1,0 +1,92 @@
+<script type="text/javascript" async="" src="//e2e-comms.pearson.com/e2ecomms/js-e2e/js-e2e.js"></script>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"NRJS-95234b395aba08086c0","applicationID":"606882749","transactionName":"ZVUANxZTXBVRU0UPCVwfLzUnHXsDQ3xeAQ9ccw0NEEBdClxVQ0kqXVEGLwVcVg9eV2EHAVc=","queueTime":0,"applicationTime":28,"agent":"","atts":"SRIDQV5JEAhCHkUUD0J5BkFeEAMABFVVUlFTU1MBBQpWAlESTBs="}</script>
+<title>疑似钓鱼页面</title>
+<title>Welcome to Pearson Online Classroom</title>
+<link rel="shortcut icon" href="https://www.connexus.com/connexus_favicon.ico">
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.js"></script>
+<script src="https://js-agent.newrelic.com/nr-spa-1.292.0.min.js" crossorigin="anonymous" integrity="sha512-TAxjn+tHs+1lVWiAHWpmDycHw1oJpddeYnw1SW/Yr2DtHEz1bJu1onE5HVtc6qWq9lWDWp7nbKH7nmIM8SdPCA=="></script>
+<div class="loginWrapper">
+                    
+<div class="loginContent">
+    <div class="loginMain" role="main">
+
+        <!-- Login Logo-->
+            <div id="loginLogoDiv" class="loginLogo" runat="server">
+                <img src="/_skin/supportFiles/1/572000-762022-104237-PM-209780856.png" id="loginLogoImage" alt="Connexus" logo="">
+            </div>
+
+        <!-- Sign In Form -->
+<form action="/login/IesLogin/DetermineLandingPage" method="post" novalidate="novalidate">            <div>
+                <input id="sendTo" name="sendTo" type="hidden" value="/content/render.aspx">
+                <input id="partner" name="partner" type="hidden" value="">
+            </div>
+            <fieldset class="loginForm cxForm" id="adLoginForm">
+                <span class="invalidMessage" id="errorMessage" role="alert"></span>
+                <span class="field-validation-valid invalidMessage" data-valmsg-for="landingPageData.Username" data-valmsg-replace="true" id="errorMessage" role="alert"></span>
+                <div id="usernameInput" class="fieldWrapper">
+                    <input autofocus="autofocus" class="field firstField" data-val="true" data-val-required="<img class='errorIcon' role='presentation' src='images/icons/error.svg'/>Please enter a username." id="usernameInput" name="landingPageData.Username" placeholder="Enter Username" required="true" type="text" value="" aria-required="true">
+                </div>
+                <button id="signInButton" role="button" class="cxButton cxLoginBtn submit">Next</button>
+                <p id="forgotUsernameLink"><a href="/forgot">Forgot Username?</a></p>
+            </fieldset>
+</form>    
+            <div class="loginSupport" role="complementary">
+                <div class="support">
+                    <h2 class="audibleOnly">Contact Support Representative</h2>
+                    <p>
+                        Are you having any trouble with the system?<br>
+                        Call or email a Support Representative. We can help!
+                    </p>
+                    <ul class="supportInfo">
+                        <li>
+                            <span class="iconWithText">
+                                <span class="cxIcon phoneIcon">Phone: </span>
+                                <span id="tollFreePhoneNumberLiteral4" style="white-space:nowrap;">1-800-382-6010</span>
+                            </span>
+                        </li>
+                        <li>
+                            <span class="iconWithText">
+                                <span class="cxIcon emailIcon">Email: </span><a id="supportEmail" href="mailto:support@connexus.com">support@connexus.com</a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="representative" class="representative">
+                    <h2 class="audibleOnly">
+                        Interactive Live Support
+                    </h2>
+
+                    <p id="interactiveSupportInterface" class="representativeNote">
+                        Use only if directed by a Support Representative.
+                        <a href="https://livehelp.connectionseducation.com" class="getSupport">
+                            Get Interactive Support
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+                </div>
+                <div class="loginFooterWrapper">
+                    <div class="loginFooter" role="contentInfo">
+                        <div class="copyright">
+                            <span id="copyrightInfo">© 2025 Connections Education LLC.</span>
+                        </div>
+                        <ul class="footerLinks">
+                            <li><a href="https://www.connectionseducation.com/privacy-policy">Privacy Policy</a></li>
+                            <li><a href="https://www.connectionseducation.com/ferpa-notice?">FERPA Notice</a></li>
+                            <li><a href="https://www.connectionseducation.com/ppraNotice/">PPRA Notice</a></li>
+                            <li><a href="https://www.connectionsacademy.com/accessibility/">Accessibility</a></li>
+                            <li>
+                                <a href="https://www.connectionseducation.com/system-requirements/">System Requirements</a>
+                            </li>
+                            <li>
+                                <a href="https://www.connectionseducation.com/terms-of-use/">Terms of Use</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+    <script type="text/javascript">
+            var externalE2EUrl = "//e2e-comms.pearson.com/e2ecomms/js-e2e/js-e2e.js";
+    </script>
+    <script src="/js/pearsonStatusMessageHandler.js?v=2024_PI4_2"></script>

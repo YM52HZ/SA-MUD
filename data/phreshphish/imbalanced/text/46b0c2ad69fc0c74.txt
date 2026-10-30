@@ -1,0 +1,68 @@
+<title>Sign in | Access Identity</title>
+
+<img class="logo" alt="" src="/images/freedom.svg?h=46&amp;w=190&amp;v=Y6Fonew6pO2mU-jqaQvR2YAK5QLn4BimKqy2q9YAV3U" data-theme="light">
+<img class="logo" alt="" src="/images/freedom-dark.svg?h=46&amp;w=190&amp;v=pUyKZhpEm4v3pa6bmR1gMF5lwJpnBJcaOvcUuAGjlR0" data-theme="dark">
+
+<form method="post" class="panel-body sign-in-form submit-form" id="SignInForm" action="/auth/signin?returnurl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dd4d73e3e-38c4-45f6-8b4c-fb1f0f0602a7%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%2520offline_access%2520policy%2520access.cloud.document%2520access.cloud.document.admin%2520access.widget.api%2520%26redirect_uri%3Dhttps%253A%252F%252Fron024-live-weis.erp.accessacloud.com%252FIdentity%252FUserAccount%252FAccessIdentityCallback%26state%3DV%252FxbXVzc8cMHOL40KKfIhRtK29iAsedtaAFXuHTY%252F2GKbS%252FLp6q4E4ELSK3VXia6MwV9XwslNBtoSiZ62ZbuPR49V%252FtYXVpTlQcO%252FMta8JxTJV90KToAFgYZq6gcine47dqMwIBjVupkd1KqePrgizeFUhGN%252Bphg9774N%252BvkyQ7gydVOrSW%252BQiLno01dQvw1M%252F6V%252Fx%252BQuKLZWUxGz0SkkGePRGQOYW922rp9csYk7Ksi92UJQC07JrnDU563m86jXIjSTbqD0BPbU8bOWgjDTzrPWfCZ2VwB4OPWZnmkVUE%253D%26nonce%3Dec2f168af63b4361b828610ac8c0d75a%26response_mode%3Dform_post%26code_challenge%3DCuXoXyJmePGDPwisS05taNuFbO-Q9bX052pg4FrRRjM%26code_challenge_method%3DS256" novalidate="novalidate">
+
+    <input type="hidden" id="SignInViewModel_LoginHint" name="SignInViewModel.LoginHint" value="">
+    <input type="hidden" data-val="true" data-val-required="The Force field is required." id="SignInViewModel_Force" name="SignInViewModel.Force" value="False">
+    <input type="hidden" data-val="true" data-val-required="The ForceExternal field is required." id="SignInViewModel_ForceExternal" name="SignInViewModel.ForceExternal" value="False">
+
+    <div class="form-group auth-group">
+        <label class="control-label" for="Email">Email address</label>
+        <div class="input-group input-group-focussed">
+            <span class="input-group-addon"><i class="icon-email-address"></i></span>
+            <input type="email" class="form-control" placeholder="Enter your email address" autofocus="" autocomplete="username email" spellcheck="false" data-val="true" data-val-email="Invalid email address" data-val-required="Please enter your email address" id="Email" name="Email" value="">
+            <span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <input type="checkbox" checked="checked" data-val="true" data-val-required="The Remember this email address field is required." id="RememberEmail" name="RememberEmail" value="true">
+        <label for="RememberEmail">Remember this email address</label>
+    </div>
+    <div class="form-group">
+        <button id="Next" type="submit" class="btn btn-access full enable-on-load" disabled"="">Next</button>
+    </div>
+
+    <div class="form-group">
+        <a class="btn full" id="UsernameSignIn" href="/auth/tenant?returnurl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dd4d73e3e-38c4-45f6-8b4c-fb1f0f0602a7%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%2520offline_access%2520policy%2520access.cloud.document%2520access.cloud.document.admin%2520access.widget.api%2520%26redirect_uri%3Dhttps%253A%252F%252Fron024-live-weis.erp.accessacloud.com%252FIdentity%252FUserAccount%252FAccessIdentityCallback%26state%3DV%252FxbXVzc8cMHOL40KKfIhRtK29iAsedtaAFXuHTY%252F2GKbS%252FLp6q4E4ELSK3VXia6MwV9XwslNBtoSiZ62ZbuPR49V%252FtYXVpTlQcO%252FMta8JxTJV90KToAFgYZq6gcine47dqMwIBjVupkd1KqePrgizeFUhGN%252Bphg9774N%252BvkyQ7gydVOrSW%252BQiLno01dQvw1M%252F6V%252Fx%252BQuKLZWUxGz0SkkGePRGQOYW922rp9csYk7Ksi92UJQC07JrnDU563m86jXIjSTbqD0BPbU8bOWgjDTzrPWfCZ2VwB4OPWZnmkVUE%253D%26nonce%3Dec2f168af63b4361b828610ac8c0d75a%26response_mode%3Dform_post%26code_challenge%3DCuXoXyJmePGDPwisS05taNuFbO-Q9bX052pg4FrRRjM%26code_challenge_method%3DS256">Sign in with a username</a>
+    </div>
+
+    <div class="form-group">
+        <a class="btn btn-neutral-4 full" id="SignUp" href="/account/signup?returnurl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dd4d73e3e-38c4-45f6-8b4c-fb1f0f0602a7%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%2520offline_access%2520policy%2520access.cloud.document%2520access.cloud.document.admin%2520access.widget.api%2520%26redirect_uri%3Dhttps%253A%252F%252Fron024-live-weis.erp.accessacloud.com%252FIdentity%252FUserAccount%252FAccessIdentityCallback%26state%3DV%252FxbXVzc8cMHOL40KKfIhRtK29iAsedtaAFXuHTY%252F2GKbS%252FLp6q4E4ELSK3VXia6MwV9XwslNBtoSiZ62ZbuPR49V%252FtYXVpTlQcO%252FMta8JxTJV90KToAFgYZq6gcine47dqMwIBjVupkd1KqePrgizeFUhGN%252Bphg9774N%252BvkyQ7gydVOrSW%252BQiLno01dQvw1M%252F6V%252Fx%252BQuKLZWUxGz0SkkGePRGQOYW922rp9csYk7Ksi92UJQC07JrnDU563m86jXIjSTbqD0BPbU8bOWgjDTzrPWfCZ2VwB4OPWZnmkVUE%253D%26nonce%3Dec2f168af63b4361b828610ac8c0d75a%26response_mode%3Dform_post%26code_challenge%3DCuXoXyJmePGDPwisS05taNuFbO-Q9bX052pg4FrRRjM%26code_challenge_method%3DS256">Create a new account</a>
+    </div>
+
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8CPnEt8KPaxDuSUr-oOf_fdcIFmmROJZbRLlG_Kxt7zKgDVABmplkQn5y-bb25KcdoX2iFzkQvX4i0k2PNo7p7ndHrCGKScCgn-iu0C_Lb6eha07nTHzpRGb6vWxSQ3dIPUib-XFnavRBLcFw2dV-Ec">
+    <input name="RememberEmail" type="hidden" value="false">
+</form>
+
+<form method="post" class="panel-body" action="/auth/ext/challenge?returnurl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dd4d73e3e-38c4-45f6-8b4c-fb1f0f0602a7%26response_type%3Dcode%26scope%3Dopenid%2520email%2520profile%2520offline_access%2520policy%2520access.cloud.document%2520access.cloud.document.admin%2520access.widget.api%2520%26redirect_uri%3Dhttps%253A%252F%252Fron024-live-weis.erp.accessacloud.com%252FIdentity%252FUserAccount%252FAccessIdentityCallback%26state%3DV%252FxbXVzc8cMHOL40KKfIhRtK29iAsedtaAFXuHTY%252F2GKbS%252FLp6q4E4ELSK3VXia6MwV9XwslNBtoSiZ62ZbuPR49V%252FtYXVpTlQcO%252FMta8JxTJV90KToAFgYZq6gcine47dqMwIBjVupkd1KqePrgizeFUhGN%252Bphg9774N%252BvkyQ7gydVOrSW%252BQiLno01dQvw1M%252F6V%252Fx%252BQuKLZWUxGz0SkkGePRGQOYW922rp9csYk7Ksi92UJQC07JrnDU563m86jXIjSTbqD0BPbU8bOWgjDTzrPWfCZ2VwB4OPWZnmkVUE%253D%26nonce%3Dec2f168af63b4361b828610ac8c0d75a%26response_mode%3Dform_post%26code_challenge%3DCuXoXyJmePGDPwisS05taNuFbO-Q9bX052pg4FrRRjM%26code_challenge_method%3DS256">
+    <div class="form-group provider-links-container">
+        <ul class="provider-links">
+            <li>
+                <button type="submit" class="btn btn-access full" name="provider" value="Microsoft" title="Sign in using your Microsoft account"><span>Sign in with Microsoft</span></button>
+            </li>
+            <li>
+                <button type="submit" class="btn btn-access full" name="provider" value="Google" title="Sign in using your Google account"><span>Sign in with Google</span></button>
+            </li>
+            <li>
+                <button type="submit" class="btn btn-access full" name="provider" value="LinkedIn" title="Sign in using your LinkedIn account"><span>Sign in with LinkedIn</span></button>
+            </li>
+        </ul>
+    </div>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8CPnEt8KPaxDuSUr-oOf_fdcIFmmROJZbRLlG_Kxt7zKgDVABmplkQn5y-bb25KcdoX2iFzkQvX4i0k2PNo7p7ndHrCGKScCgn-iu0C_Lb6eha07nTHzpRGb6vWxSQ3dIPUib-XFnavRBLcFw2dV-Ec">
+</form>
+
+<footer>
+    <ul>
+        <li><a href="https://www.theaccessgroup.com/company/about/" target="_blank">About us</a></li>
+        <li class="spacer">|</li>
+        <li><a href="https://www.theaccessgroup.com/privacy-notice-for-access-products/" target="_blank">Privacy notice</a></li>
+        <li class="spacer">|</li>
+        <li><a href="https://access-support.force.com/Support/s/" target="_blank">Support</a></li>
+    </ul>
+</footer>
+
+<a class="cta-button" target="_blank" href="https://www.theaccessgroup.com/en-gb/evo/on-demand-webinars/episode-two-the-importance-of-responsible-ai/?utm_source=accessevo%20&amp;utm_medium=loginscreen&amp;utm_campaign=ai_webinars_episode2">Watch now!</a>

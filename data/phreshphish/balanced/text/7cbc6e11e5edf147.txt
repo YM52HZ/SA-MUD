@@ -1,0 +1,21 @@
+<title>Inaugural Tickets - Events</title>
+<script>
+			document.domain = "events.inauguraltickets.com";
+		</script>
+<img src="https://d27ush0hbdz2nj.cloudfront.net/d6bb58dcabf8fc523a1f37ff2aa7d83c/Header16.png" alt="Inaugural Tickets">
+<img src="https://d27ush0hbdz2nj.cloudfront.net/d6bb58dcabf8fc523a1f37ff2aa7d83c/Header11.png" alt="Inaugural Tickets">
+<form id="navBarLoginForm" action="/my-account/redirect/" method="post">
+<input type="hidden" name="loginTask" value="go">
+<input name="username" type="text" class="form-control required" placeholder="Email address">
+<input type="password" class="form-control required" name="password" placeholder="Password">
+<a onclick="MyAccountBar.login();" class="navBarLoginBtn btn btn-block btn-info">Login</a>
+</form>
+<form name="eventTitleSearchForm" id="eventTitleSearchForm" action="/" method="post">
+<input type="hidden" name="searchType" value="title">
+<input type="text" class="form-control" name="searchTextTitle" value="" placeholder="Find Events">
+<a class="input-group-text searchButton" onclick="javascript: EventList.searchEventsByTitle();">
+	<i class="mdi mdi-magnify"></i>
+</a>
+</form>
+<a href="https://inauguraltickets.com/terms-of-use/" target="_blank">Terms &amp; Conditions</a>
+<a href="https://inauguraltickets.com/privacy/" target="_blank">Privacy &amp; Security</a>

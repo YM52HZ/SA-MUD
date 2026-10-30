@@ -1,0 +1,13 @@
+<title>MyJSPO</title>
+<script async="" src="https://first-contact.jp/assets/js/firstcontact.js"></script>
+<form data-turbo="false" action="/sign_in" accept-charset="UTF-8" method="post">
+<input type="hidden" name="_method" value="patch" autocomplete="off">
+<input type="hidden" name="authenticity_token" value="jLlu16JfJxYvSVBXsrgUeYkaPhmMZ3ne7TnkuMgo-mQ5gOgcMvNFWZRh5ZFjpZrdeg8WncamEAaUOzpwF6mMVg" autocomplete="off">
+<input class="input " placeholder="メールアドレス" maxlength="255" autofocus="autofocus" type="email" name="user[email]" id="user_email">
+<input class="input " data-password-target="passwordField" placeholder="パスワード" maxlength="128" type="password" name="user[password]" id="user_password">
+<input type="submit" name="commit" value="ログイン" class="button is-primary" data-turbo="false" data-disable-with="ログイン">
+<a class="has-text-primary has-text-underline" href="/password/new"><strong>パスワードを忘れた方</strong></a>
+<a class="has-text-primary has-text-underline" href="https://www.japan-sports.or.jp/id-login/" target="_blank"><strong>その他ログインにお困りの方</strong></a>
+<a class="button is-primary" href="/sign_up"><strong>MyJSPOアカウント新規作成</strong></a>
+<a class="has-text-primary has-text-underline is-size-5" href="https://www.japan-sports.or.jp/Portals/0/data/mypage/mypage_manual.pdf" target="_blank"><strong>MyJSPO利用基本マニュアル（PDF）</strong></a>
+<iframe id="vfchatframe" src="https://first-contact.jp/chatbox/81158623-1990-7092-db69-3b8cd6c5b42b?host=https://account.japan-sports.or.jp&amp;t=0.9175771690514927&amp;url=aHR0cHM6Ly9hY2NvdW50LmphcGFuLXNwb3J0cy5vci5qcC9zaWduX2lu&amp;uid=&amp;tmpUid=" scrolling="yes" frameborder="0px" style="border-radius: 10px; display: block;"></iframe>

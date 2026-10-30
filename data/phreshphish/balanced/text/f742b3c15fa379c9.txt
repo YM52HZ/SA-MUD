@@ -1,0 +1,177 @@
+<html lang="en" style="--brand-color: #FFFFFF; --focus-color: #0265BA; --text-color: #333333; --negative-color: #333333; --logo-image: url(&quot;../images/081003275Logo.svg&quot;); --background-hero-image: url(&quot;../images/banner-hero-6.jpg&quot;); --background-hero-size: cover; --background-hero-position: Center Top;">
+  <head>
+    <meta charset="utf-8">
+    <title>Bank Star Online Banking</title>
+    <base href="./">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <script type="text/javascript" language="javascript">
+      /* This code is used to run the application inside frames.  */
+      var automatedtest = false;
+      if (location.search != "") {
+        var x = location.search.substr(1).split(";");
+        for (var i = 0; i < x.length; i++) {
+          var y = x[i].split("=");
+          if (y[0] == 'automatedtest' && y[1] == 'true') {
+            automatedtest = true;
+          }
+        }
+      }
+      if (parent.frames != null && parent.frames.length > 0 && automatedtest == false) {
+        parent.location.href = location.href;
+      }
+    </script>
+  </head>
+
+  <body role="main">
+    <app-root _nghost-hpw-c236="" ng-version="9.1.0">
+      <olb-passmark-flash-token _ngcontent-hpw-c236="" _nghost-hpw-c235="">
+        <form _ngcontent-hpw-c235="" novalidate="" class="ng-untouched ng-pristine ng-valid">
+          <input _ngcontent-hpw-c235="" type="hidden" name="fp_browser" id="fp_browser">
+          <input _ngcontent-hpw-c235="" type="hidden" name="fp_screen" id="fp_screen">
+          <input _ngcontent-hpw-c235="" type="hidden" name="fp_software" id="fp_software">
+          <input _ngcontent-hpw-c235="" type="hidden" name="pm_fp" id="pm_fp" value="version%3D3%2E5%2E0%5F1%26pm%5Ffpua%3Dmozilla%2F5%2E0%20%28windows%20nt%2010%2E0%3B%20win64%3B%20x64%3B%20rv%3A136%2E0%29%20gecko%2F20100101%20firefox%2F136%2E0%7C5%2E0%20%28Windows%29%7CWin32%26pm%5Ffpsc%3D24%7C1366%7C768%7C768%26pm%5Ffpsw%3D%26pm%5Ffptz%3D%2D7%26pm%5Ffpln%3Dlang%3Den%2DUS%7Csyslang%3D%7Cuserlang%3D%26pm%5Ffpjv%3D0%26pm%5Ffpco%3D1%26pm%5Ffpasw%3Dinternal%2Dpdf%2Dviewer%7Cinternal%2Dpdf%2Dviewer%7Cinternal%2Dpdf%2Dviewer%7Cinternal%2Dpdf%2Dviewer%7Cinternal%2Dpdf%2Dviewer%26pm%5Ffpan%3DNetscape%26pm%5Ffpacn%3DMozilla%26pm%5Ffpol%3Dtrue%26pm%5Ffposp%3D%26pm%5Ffpup%3D%26pm%5Ffpsaw%3D1366%26pm%5Ffpspd%3D24%26pm%5Ffpsbd%3D%26pm%5Ffpsdx%3D%26pm%5Ffpsdy%3D%26pm%5Ffpslx%3D%26pm%5Ffpsly%3D%26pm%5Ffpsfse%3D%26pm%5Ffpsui%3D%26pm%5Fos%3DWindows%26pm%5Fbrmjv%3D136%26pm%5Fbr%3DFirefox%26pm%5Finpt%3D%26pm%5Fexpt%3D">
+        </form>
+      </olb-passmark-flash-token>
+      <div _ngcontent-hpw-c236="" fxlayout="column" class="app-canvas-container" style="flex-direction: column; box-sizing: border-box; display: flex;">
+        <ruf-app-canvas _ngcontent-hpw-c236="" fxlayout="column" style="flex-direction: column; box-sizing: border-box; display: flex;" class="fis-override">
+          <olb-login-canvas _ngcontent-hpw-c236="" fxlayout="column" class="olb-login-canvas" _nghost-hpw-c231="" style="flex-direction: column; box-sizing: border-box; display: flex;">
+            <div _ngcontent-hpw-c231="" aria-atomic="true" style="height: 100%;">
+              <div _ngcontent-hpw-c231="" class="bottom-border">
+                <ruf-banner _ngcontent-hpw-c231="" class="fis-override">
+                  <header role="banner" class="ruf-banner-header">
+                    <ruf-toolbar rufid="banner_toolbar" class="ruf-banner-toolbar fis-override">
+                      <div rufid="toolbar" class="ruf-toolbar-rows">
+                        <ruf-toolbar-row rufid="toolbar_row" role="toolbar" class="ruf-toolbar-first-row" aria-label="Toolbar">
+                          <div _ngcontent-hpw-c231="" fxlayoutalign="space-around center" class="head-bar-container" style="place-content: center space-around; align-items: center; flex-direction: row; box-sizing: border-box; display: flex;">
+                            <div _ngcontent-hpw-c231="" fxflex="0 1 1280px" fxlayoutalign="main-axis" class="head-bar" style="place-content: stretch flex-start; align-items: stretch; flex-direction: row; box-sizing: border-box; display: flex; flex: 0 1 1280px; max-width: 1280px;">
+                              <div _ngcontent-hpw-c231="" fxflex="1 1 auto" style="flex: 1 1 auto; box-sizing: border-box; flex-direction: row; display: flex;">
+                                <div _ngcontent-hpw-c231="" fxflex="1 1 auto" fxlayoutalign="center center" class="banner-brand" style="place-content: center; align-items: center; flex-direction: row; box-sizing: border-box; display: flex; flex: 1 1 auto;">
+                                  <div _ngcontent-hpw-c231="" class="brand-logo"></div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </ruf-toolbar-row>
+                      </div>
+                    </ruf-toolbar>
+                  </header>
+                </ruf-banner>
+                <div _ngcontent-hpw-c231="" class="fdic-banner-white">
+                  <img _ngcontent-hpw-c231="" class="fdic-logo" src="../images/fdic-digital-sign-with-tag-standard.svg">
+                </div>
+              </div>
+              <div _ngcontent-hpw-c231="" class="print-head-bar-container">
+                <div _ngcontent-hpw-c231="" class="print-head-bar"></div>
+                <div _ngcontent-hpw-c231="" class="print-banner-brand">
+                  <img _ngcontent-hpw-c231="" alt="brand-logo" class="print-brand-logo" src="../images/081003275Logo.svg">
+                </div>
+              </div>
+              <div _ngcontent-hpw-c231="" class="scrollable-content">
+                <olb-signin _nghost-hpw-c363="">
+                  <cc-layout _ngcontent-hpw-c363="" _nghost-hpw-c361="" style="flex-direction: row; box-sizing: border-box; display: flex;">
+                    <mat-card _ngcontent-hpw-c361="" fxflex="0 0 500px" fxflex.xs="0 1 500px" ngclass.xs="cc-card-xs" ngclass.gt-xs="cc-card-gt-xs" class="mat-card mat-focus-indicator cc-card-gt-xs _mat-animation-noopable" style="flex: 0 0 500px; box-sizing: border-box; max-width: 500px; min-width: 500px;">
+                      <login-page-layout _ngcontent-hpw-c361="" fxlayout="column" _nghost-hpw-c360="" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                        <div _ngcontent-hpw-c360="" fxlayout="column" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                          <div _ngcontent-hpw-c361="" aria-live="assertive" page-content="" fxlayout="column" fxlayoutalign="center" class="main-content" style="flex-direction: column; box-sizing: border-box; display: flex; place-content: stretch center; align-items: stretch;">
+                            <div _ngcontent-hpw-c361="" fxlayout="column" ngclass="content-area" class="content-area" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                              <div _ngcontent-hpw-c361="" fxlayout="column" ngclass="content-section" ngclass.xs="content-section-xs" class="content-section" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                                <section _ngcontent-hpw-c361="" role="heading" aria-level="1" class="title-section header-medium">
+                                  <div _ngcontent-hpw-c363="" title-section=""> Sign in to Bank Star Online Banking </div>
+                                </section>
+                                <section _ngcontent-hpw-c361="" class="main-section">
+                                  <div _ngcontent-hpw-c363="" main-section="">
+                                    <form _ngcontent-hpw-c363="" novalidate="" class="ng-untouched ng-pristine ng-invalid">
+                                      <div _ngcontent-hpw-c363="">
+                                        <olb-textbox _ngcontent-hpw-c363="" formcontrolname="username" name="username" labeltext="Username:" inputwidth="100%" inputmaxlength="64" _nghost-hpw-c241="" class="ng-untouched ng-pristine ng-invalid">
+                                          <div _ngcontent-hpw-c241="" class="olb-textbox-placeholder" style="width: 100%;">
+                                            <div _ngcontent-hpw-c241="">
+                                              <label _ngcontent-hpw-c241="" class="olb-textbox-label" for="username">Username:</label>
+                                            </div>
+                                            <div _ngcontent-hpw-c241="">
+                                              <input _ngcontent-hpw-c241="" class="olb-textbox-input ng-untouched ng-pristine ng-valid" style="width: 100%;" id="username" type="text" autocomplete="off" step="" aria-label="Username:" maxlength="64">
+                                            </div>
+                                          </div>
+                                        </olb-textbox>
+                                      </div>
+                                      <div _ngcontent-hpw-c363="" ngclass.gt-xs="actions" fxlayoutalign="center" class="actions" style="place-content: stretch center; align-items: stretch; flex-direction: row; box-sizing: border-box; display: flex;">
+                                        <olb-button _ngcontent-hpw-c363="" type="primary" buttontype="submit" elementid="btnSignIn" _nghost-hpw-c281="" class="olb-button">
+                                          <span _ngcontent-hpw-c281="">
+                                            <button _ngcontent-hpw-c281="" mat-button="" fisstyle="" color="primary" class="mat-button mat-button-base mat-primary mat-focus-indicator primary-button _mat-animation-noopable" type="submit">
+                                              <span class="mat-button-wrapper">Continue</span>
+                                              <div matripple="" class="mat-ripple mat-button-ripple"></div>
+                                              <div class="mat-button-focus-overlay"></div>
+                                            </button>
+                                          </span>
+                                        </olb-button>
+                                      </div>
+                                    </form>
+                                  </div>
+                                </section>
+                                <section _ngcontent-hpw-c361="" class="config-section">
+                                  <div _ngcontent-hpw-c363="" config-section="">
+                                    <div _ngcontent-hpw-c363="" fxlayout="column" fxlayoutgap="10px" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                                      <div _ngcontent-hpw-c363="" class="data instructional-text" style="margin-bottom: 10px;">
+                                        <olb-button _ngcontent-hpw-c363="" type="link" elementid="linkForgotUsername" _nghost-hpw-c281="" class="olb-button">
+                                          <span _ngcontent-hpw-c281="">
+                                            <a _ngcontent-hpw-c281="" tabindex="0" role="link" class="link-button" aria-label="Forgot your username?">Forgot your username?</a>
+                                          </span>
+                                        </olb-button>
+                                        <olb-htmltext _ngcontent-hpw-c363="" paddingtop="0rem" paddingright="0rem" paddingbottom="0rem" paddingleft="0rem" _nghost-hpw-c334="">
+                                          <br>
+                                          <br>
+                                          If you have forgotten your username, we can email it to you after your identification is verified.
+                                        </olb-htmltext>
+                                      </div>
+                                      <div _ngcontent-hpw-c363="" class="data instructional-text" style="margin-bottom: 10px;">
+                                        <olb-button _ngcontent-hpw-c363="" type="link" elementid="linkForgotPassword" _nghost-hpw-c281="" class="olb-button">
+                                          <span _ngcontent-hpw-c281="">
+                                            <a _ngcontent-hpw-c281="" tabindex="0" role="link" class="link-button" aria-label="Reset your password?">Reset your password?</a>
+                                          </span>
+                                        </olb-button>
+                                      </div>
+                                      <div _ngcontent-hpw-c363="" fxlayout="column" fxlayoutgap="10px" style="flex-direction: column; box-sizing: border-box; display: flex;">
+                                        <div _ngcontent-hpw-c363="">
+                                          <olb-sign-in-additional-config _ngcontent-hpw-c363="" _nghost-hpw-c362="">
+                                            <div _ngcontent-hpw-c362="">
+                                              <span _ngcontent-hpw-c362="" class="data-bold">
+                                                <olb-htmltext _ngcontent-hpw-c362="" paddingtop="0rem" paddingright="0rem" paddingbottom="0rem" paddingleft="0rem" _nghost-hpw-c334="">New to Online Banking ?</olb-htmltext>
+                                              </span>
+                                            </div>
+                                            <div _ngcontent-hpw-c362="">
+                                              <span _ngcontent-hpw-c362="" class="instructional-text">
+                                                <olb-htmltext _ngcontent-hpw-c362="" paddingtop="0rem" paddingbottom="0rem" _nghost-hpw-c334="">If you are a customer and you have not enrolled in Online Banking, </olb-htmltext>
+                                              </span>
+                                              <a _ngcontent-hpw-c362="" tabindex="0" role="link" class="link-button" href="/Enrollment/ProjectFrame.aspx?qs=aGIuBIbdq5OySU1oeYgJTQ%3d%3d"> Click here to enroll today.&nbsp;</a>
+                                            </div>
+                                          </olb-sign-in-additional-config>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </section>
+                                <section _ngcontent-hpw-c361="" class="footer-section data-small">
+                                  <div _ngcontent-hpw-c363="" footer-section="" class="instructional-text">
+                                    <olb-htmltext _ngcontent-hpw-c363="" paddingtop="0rem" paddingright="0rem" paddingbottom="0rem" paddingleft="0rem" _nghost-hpw-c334="">To protect your personal information, enter your password on the next page.</olb-htmltext>
+                                  </div>
+                                </section>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </login-page-layout>
+                    </mat-card>
+                  </cc-layout>
+                </olb-signin>
+              </div>
+            </div>
+          </olb-login-canvas>
+        </ruf-app-canvas>
+      </div>
+    </app-root>
+    <script src="runtime.b2331b3d4c5879ce1ec6.js" defer=""></script>
+    <script src="polyfills-es5.97ccba56500d66d40567.js" nomodule="" defer=""></script>
+    <script src="polyfills.2860d73d473b97bf7b71.js" defer=""></script>
+    <script src="main.c10a533b2f9fd7ec2b93.js" defer=""></script>
+  </body>
+</html>

@@ -1,0 +1,655 @@
+<html lang="en" class="fa-events-icons-ready"><head>
+	    <meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge"><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-11006531-6&amp;cx=c&amp;gtm=45je5841v898512663za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105087538~105087540~105103161~105103163~105135708~105135710"></script><script type="text/javascript">/* <![CDATA[ */_cf_loadingtexthtml="<img alt=' ' src='/cf_scripts/scripts/ajax/resources/cf/images/loading.gif'/>";
+_cf_contextpath="";
+_cf_ajaxscriptsrc="/cf_scripts/scripts/ajax";
+_cf_jsonprefix='//';
+_cf_websocket_port=8705;
+_cf_flash_policy_port=1243;
+_cf_websocket_ssl_port=8785;
+_cf_clientid='79DEC17C7A3E163FD4E05F8E7B354CA6';/* ]]> */</script><script type="text/javascript" src="/cf_scripts/scripts/ajax/messages/cfmessage.js"></script>
+<script type="text/javascript" src="/cf_scripts/scripts/ajax/package/cfajax.js"></script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	ColdFusion.Ajax.importTag('CFAJAXPROXY');
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	var _cf_mBLB=ColdFusion.AjaxProxy.init('/cfblb/remoteExtensions/mBLB.cfc','mBLB');
+	_cf_mBLB.prototype.setBodyFontSize=function(bodyFontSize) { return ColdFusion.AjaxProxy.invoke(this, "setBodyFontSize","", {bodyFontSize:bodyFontSize});};
+	_cf_mBLB.prototype.setRtNavOrder=function(rtBubID,rtBubOrder) { return ColdFusion.AjaxProxy.invoke(this, "setRtNavOrder","", {rtBubID:rtBubID,rtBubOrder:rtBubOrder});};
+	_cf_mBLB.prototype.setSessionSiteWideState=function(siteWideState,manualSize) { return ColdFusion.AjaxProxy.invoke(this, "setSessionSiteWideState","", {siteWideState:siteWideState,manualSize:manualSize});};
+	_cf_mBLB.prototype.getRMAC_TenseDefinition=function(classification,definitionId) { return ColdFusion.AjaxProxy.invoke(this, "getRMAC_TenseDefinition","", {classification:classification,definitionId:definitionId});};
+	_cf_mBLB.prototype.dailyPromiseDateIndex=function(dailyPromiseMonth) { return ColdFusion.AjaxProxy.invoke(this, "dailyPromiseDateIndex","", {dailyPromiseMonth:dailyPromiseMonth});};
+	_cf_mBLB.prototype.setShowStrongsNonSticky=function(showStrongs) { return ColdFusion.AjaxProxy.invoke(this, "setShowStrongsNonSticky","", {showStrongs:showStrongs});};
+	_cf_mBLB.prototype.dbdbgDateIndex=function(dbdbgMonth) { return ColdFusion.AjaxProxy.invoke(this, "dbdbgDateIndex","", {dbdbgMonth:dbdbgMonth});};
+	_cf_mBLB.prototype.getToolTipContent=function(link,param) { return ColdFusion.AjaxProxy.invoke(this, "getToolTipContent","", {link:link,param:param});};
+	_cf_mBLB.prototype.ping=function(t) { return ColdFusion.AjaxProxy.invoke(this, "ping","", {t:t});};
+	_cf_mBLB.prototype.setBibleColor=function(bibleColor) { return ColdFusion.AjaxProxy.invoke(this, "setBibleColor","", {bibleColor:bibleColor});};
+	_cf_mBLB.prototype.morneveDateIndex=function(morneveMonth) { return ColdFusion.AjaxProxy.invoke(this, "morneveDateIndex","", {morneveMonth:morneveMonth});};
+	_cf_mBLB.prototype.getHPC_TenseDefinition=function(classification,definitionId) { return ColdFusion.AjaxProxy.invoke(this, "getHPC_TenseDefinition","", {classification:classification,definitionId:definitionId});};
+	_cf_mBLB.prototype.setBodyGreekType=function(bodyGreekType) { return ColdFusion.AjaxProxy.invoke(this, "setBodyGreekType","", {bodyGreekType:bodyGreekType});};
+	_cf_mBLB.prototype.setGreekTool=function(GreekTool) { return ColdFusion.AjaxProxy.invoke(this, "setGreekTool","", {GreekTool:GreekTool});};
+	_cf_mBLB.prototype.closeWidget=function(bubbleID) { return ColdFusion.AjaxProxy.invoke(this, "closeWidget","", {bubbleID:bubbleID});};
+	_cf_mBLB.prototype.setHebrewDiacritics=function(type) { return ColdFusion.AjaxProxy.invoke(this, "setHebrewDiacritics","", {type:type});};
+	_cf_mBLB.prototype.setBodyFontType=function(bodyFontType) { return ColdFusion.AjaxProxy.invoke(this, "setBodyFontType","", {bodyFontType:bodyFontType});};
+	_cf_mBLB.prototype.unSubDevos=function(devoId) { return ColdFusion.AjaxProxy.invoke(this, "unSubDevos","", {devoId:devoId});};
+	_cf_mBLB.prototype.setDevoSubscriptions=function(devoIdModeList) { return ColdFusion.AjaxProxy.invoke(this, "setDevoSubscriptions","", {devoIdModeList:devoIdModeList});};
+	_cf_mBLB.prototype.setGreekToolTheme=function(GreekToolTheme,CustomTheme) { return ColdFusion.AjaxProxy.invoke(this, "setGreekToolTheme","", {GreekToolTheme:GreekToolTheme,CustomTheme:CustomTheme});};
+	_cf_mBLB.prototype.setViewport=function() { return ColdFusion.AjaxProxy.invoke(this, "setViewport","", {});};
+	_cf_mBLB.prototype.setRedLetterNonSticky=function(redLetter) { return ColdFusion.AjaxProxy.invoke(this, "setRedLetterNonSticky","", {redLetter:redLetter});};
+	_cf_mBLB.prototype.getConfirmContent=function(link,widgetID) { return ColdFusion.AjaxProxy.invoke(this, "getConfirmContent","", {link:link,widgetID:widgetID});};
+	_cf_mBLB.prototype.fcbDateIndex=function(fcbMonth) { return ColdFusion.AjaxProxy.invoke(this, "fcbDateIndex","", {fcbMonth:fcbMonth});};
+	_cf_mBLB.prototype.setBodyHebrewType=function(bodyHebrewType) { return ColdFusion.AjaxProxy.invoke(this, "setBodyHebrewType","", {bodyHebrewType:bodyHebrewType});};
+	_cf_mBLB.prototype.setSquishy=function(Squishy) { return ColdFusion.AjaxProxy.invoke(this, "setSquishy","", {Squishy:Squishy});};
+	_cf_mBLB.prototype.getRLD=function(mTranslation,mChapterID,mBibleIDList) { return ColdFusion.AjaxProxy.invoke(this, "getRLD","", {mTranslation:mTranslation,mChapterID:mChapterID,mBibleIDList:mBibleIDList});};
+	_cf_mBLB.prototype.imgAlertClose=function() { return ColdFusion.AjaxProxy.invoke(this, "imgAlertClose","", {});};
+	_cf_mBLB.prototype.setParaNonSticky=function(byVerse) { return ColdFusion.AjaxProxy.invoke(this, "setParaNonSticky","", {byVerse:byVerse});};
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	var _cf_mTools=ColdFusion.AjaxProxy.init('/cfblb/remoteExtensions/bible/mTools.cfc','mTools');
+	_cf_mTools.prototype.setBibleOrder=function(versionID,versionOrder) { return ColdFusion.AjaxProxy.invoke(this, "setBibleOrder","", {versionID:versionID,versionOrder:versionOrder});};
+	_cf_mTools.prototype.getToolContent=function(bibleTool,Translation,BibleID,additionalArgs) { return ColdFusion.AjaxProxy.invoke(this, "getToolContent","", {bibleTool:bibleTool,Translation:Translation,BibleID:BibleID,additionalArgs:additionalArgs});};
+	_cf_mTools.prototype.verseHasSermonAudio=function(bibleID) { return ColdFusion.AjaxProxy.invoke(this, "verseHasSermonAudio","", {bibleID:bibleID});};
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	var _cf_appBarControls=ColdFusion.AjaxProxy.init('/cfblb/remoteExtensions/appBarControls.cfc','appBarControls');
+	_cf_appBarControls.prototype.eventLogger=function(evData) { return ColdFusion.AjaxProxy.invoke(this, "eventLogger","", {evData:evData});};
+	_cf_appBarControls.prototype.userRegistration=function(userEmail,userName,fName,userPass,userPass2,cid,Yenv) { return ColdFusion.AjaxProxy.invoke(this, "userRegistration","", {userEmail:userEmail,userName:userName,fName:fName,userPass:userPass,userPass2:userPass2,cid:cid,Yenv:Yenv});};
+	_cf_appBarControls.prototype.sendLink=function(toEmail,sURL,subject,body) { return ColdFusion.AjaxProxy.invoke(this, "sendLink","", {toEmail:toEmail,sURL:sURL,subject:subject,body:body});};
+	_cf_appBarControls.prototype.resendActivation=function() { return ColdFusion.AjaxProxy.invoke(this, "resendActivation","", {});};
+	_cf_appBarControls.prototype.getGoBackPage=function(locationPathName) { return ColdFusion.AjaxProxy.invoke(this, "getGoBackPage","", {locationPathName:locationPathName});};
+	_cf_appBarControls.prototype.updateBiblePicker=function(field,data) { return ColdFusion.AjaxProxy.invoke(this, "updateBiblePicker","", {field:field,data:data});};
+	_cf_appBarControls.prototype.forgotPassword=function
+marLeft5"><path d="M6.625 4.448.345 8.68V.218l6.28 4.23Z"></path></svg>
+			</a>
+			
+			<a href="/commentaries/" class="context-btn cn-text" alt="Return to Commentaries" title="Return to Commentaries">Back to Commentaries</a>
+			
+			<a href="/commentaries/stewart_don/" class="context-btn cn-text" alt="Return to Author Biography" title="Return to Author Biography">Author Bio &amp; Contents</a>
+		</div>
+	</div>
+
+
+
+<nav class="nav-menu top show-for-large" id="menuTop" role="navigation">
+	<ul class="nav-menu__list" id="menuBlock">
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Search Menu Click" data-ev-label="Search Menu Click [Desktop NavBar]" href="/search.cfm" id="MM_search">Search</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Study Menu Click" data-ev-label="Study Menu Click [Desktop NavBar]" href="/study.cfm" id="MM_study">Study</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Devotionals Menu Click" data-ev-label="Devotionals Menu Click [Desktop NavBar]" href="/devotionals/" id="MM_devotions">Devotionals</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Help Menu Click" data-ev-label="Help Menu Click [Desktop NavBar]" href="/help.cfm" id="MM_help">Help</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Apps-Tools Menu Click" data-ev-label="Products Menu Click [Desktop NavBar]" href="/apps-tools.cfm" id="MM_apps">Apps &amp; Tools</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Ministries Menu Click" data-ev-label="Ministries Menu Click [Desktop NavBar]" href="/ministries.cfm" id="MM_ministry">Ministries</a></li>
+		<li><a class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="About Menu Click" data-ev-label="About Menu Click [Desktop NavBar]" href="/about/" id="MM_about">About</a></li>
+		<li><a target="_blank" class="nav-menu__link" data-ev-cat="Navigation" data-ev-action="Donate Menu Click" data-ev-label="Donate Menu Click [Desktop NavBar]" href="/donate/" id="MM_donations">Donate</a></li>
+	</ul>
+
+	
+	<div id="searchDrop" class="menuDrop hidden">
+		<div class="blue-bg">
+			<div>
+				<div class="row">
+					<div class="column small-12">
+						<h3 class="section-title text-center">Search</h3>
+					</div>
+				</div>
+				<div class="row align-center">
+					<table><tbody><tr>
+						<td class="col1">
+							<h2 class="sub-section-title">Bible Search</h2>
+							<form action="/search/preSearch.cfm" name="menuBibleSearch" id="menuBibleSearch" method="post">
+								<input type="hidden" name="t" value="KJV">
+								<div class="searchInputs">
+									<table><tbody><tr>
+										<td id="menuWordsSearchInput">
+											<input placeholder="Verse, Word(s) or Topic" type="text" name="Criteria" value="" autocomplete="off">
+										</td>
+										<td id="menuWordsSelectBox">
+											<div id="menuSelectDropU">
+												<div alt="Search KJV" title="Search KJV" id="menuSelectedSearchDiv" class="appsearch-drop"><span>KJV</span></div>
+											</div>
+											
+										</td>
+										<td id="menuWordsSubmit">
+											<input type="image" src="/assets/images/search/searchBtn_a.png"><a rel="helps.searchPrime">&nbsp;[?]</a>
+										</td>
+									</tr></tbody></table>
+		
+									<div id="advOptDivMenu">
+										<button id="shAdvOptMenu" type="button">Advanced Options</button>
+										<p id="clrAdvOptMenu" class="alert hidden">There are options set in 'Advanced Options'</p>
+		
+										<div id="advOptMenu" class="hidden">
+											<div>
+												<div id="clearOptMenu"><a id="clearAnchorMenu">Clear Advanced Options</a></div>
+													<p>Search a pre-defined list</p>
+													<p><select size="1" name="csr">
+														<option selected="true" value="0" class="ddOption1">The Whole Bible</option>
+														<option value="1" class="ddOption2">The Old Testament</option>
+														<option value="9" class="ddOption2">The New Testament</option>
+														<option value="00" class="ddOption1" disabled="">──────────────</option>
+														<option value="2">Pentateuch</option>
+														<option value="3">Historical Books</option>
+														<option value="4">Poetical Books</option>
+														<option value="5">Wisdom Literature</option>
+														<option value="6">Prophets</option>
+														<option value="7">Major Prophets</option>
+														<option value="8">Minor Prophets</option>
+														<option value="00" class="ddOption1" disabled="">──────────────</option>
+														<option value="10">The Gospels</option>
+														<option value="11">Luke-Acts</option>
+														<option value="12">Pauline Epistles</option>
+														<option value="13">General Epistles</option>
+														<option value="14">Johannine Writings</option>
+														<option value="00" class="ddOption1" disabled="">──────────────</option>
+														<option value="Gen">Genesis</option><option value="Exo">Exodus</option><option value="Lev">Leviticus</option><option value="Num">Numbers</option><option value="Deu">Deuteronomy</option><option value="Jos">Joshua</option><option value="Jdg">Judges</option><option value="Rth">Ruth</option><option value="1Sa">1 Samuel</option><option value="2Sa">2 Samuel</option><option value="1Ki">1 Kings</option><option value="2Ki">2 Kings</option><option value="1Ch">1 Chronicles</option><option value="2Ch">2 Chronicles</option><option value="Ezr">Ezra</option><option value="Neh">Nehemiah</option><option value="Est">Esther</option><option value="Job">Job</option><option value="Psa">Psalms</option><option value="Pro">Proverbs</option><option value="Ecc">Ecclesiastes</option><option value="Sng">Song of Songs</option><option value="Isa">Isaiah</option><option value="Jer">Jeremiah</option><option value="Lam">Lamentations</option><option value="Eze">Ezekiel</option><option value="Dan">Daniel</option><option value="Hos">Hosea</option><option value="Joe">Joel</option><option value="Amo">Amos</option><option value="Oba">Obadiah</option><option value="Jon">Jonah</option><option value="Mic">Micah</option><option value="Nah">Nahum</option><option value="Hab">Habakkuk</option><option value="Zep">Zephaniah</option><option value="Hag">Haggai</option><option value="Zec">Zechariah</option><option value="Mal">Malachi</option><option value="Mat">Matthew</option><option value="Mar">Mark</option><option value="Luk">Luke</option><option value="Jhn">John</option><option value="Act">Acts</option><option value="Rom">Romans</option><option value="1Co">1 Corinthians</option><option value="2Co">2 Corinthians</option><option value="Gal">Galatians</option><option value="Eph">Ephesians</option><option value="Phl">Philippians</option><option value="Col">Colossians</option><option value="1Th">1 Thessalonians</option><option value="2Th">2 Thessalonians</option><option value="1Ti">1 Timothy</option><option value="2Ti">2 Timothy</option><option value="Tit">Titus</option><option value="Phm">Philemon</option><option value="Heb">Hebrews</option><option value="Jas">James</option><option value="1Pe">1 Peter</option><option value="2Pe">2 Peter</option><option value="1Jo">1 John</option><option value="2Jo">2 John</option><option value="3Jo">3 John</option><option value="Jde">Jude</option><option value="Rev">Revelation</option>
+													</select></p>
+													<hr>
+													<p><b>OR</b> Select a range of biblical books</p>
+													<p><span>From:</span></p>
+													<p><select size="1" name="csrf">
+														<option selected="true" value="0" class="ddOption1">Select a Beginning Point</option>
+														<option value="Gen">Genesis</option><option value="Exo">Exodus</option><option value="Lev">Leviticus</option><option value="Num">Numbers</option><option value="Deu">Deuteronomy</option><option value="Jos">Joshua</option><option value="Jdg">Judges</option><option value="Rth">Ruth</option><option value=
+</div>
+</div>
+<div id="ministryDrop" class="menuDrop hidden">
+	<div class="orange-bg">
+		<div>
+			<div class="row">
+				<div class="column small-12">
+					<h3 class="section-title text-center">Ministries</h3>
+				</div>
+			</div>
+			<div class="row align-center">
+				<div class="column small-6">
+					<a href="https://study.bible/" target="_blank"><img class="noSwap hoverHue150 ministry-highlight" src="/assets/images/menu/menuMin_blbi_a.jpg" alt="Visit the BLB Institute" style="margin-bottom: 10px; border-radius: 5px;" id="yui-gen4"></a>
+					<a href="https://blogs.blueletterbible.org/"><img class="noSwap hoverHue150 ministry-highlight" src="/assets/images/menu/menuMin_blbBlog_a.jpg" alt="Visit the BLB Blog" style="border-radius: 5px;" id="yui-gen5"></a>
+				</div>
+				<div class="column small-6">
+						<h2 class="sub-section-title">Co-Laboring</h2>
+						<ul>
+							<li><a href="http://sowingcircle.org">Sowing Circle</a></li>
+							<li><a href="/ministry/links.cfm">Outside Ministry Links</a></li>
+						</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div> <div id="aboutDrop" class="menuDrop hidden">
+	<div class="green-bg">
+		<div>
+			<div class="row">
+				<div class="column small-12">
+					<h3 class="section-title text-center">About</h3>
+				</div>
+			</div>
+			<div class="row align-center">
+				<div class="column small-6">
+					<ul>
+						<li><a href="/about/about.cfm">About BLB</a></li>
+						<li><a href="/about/faith.cfm">Statement of Faith</a></li>
+						<li><a href="/about/history.cfm">History of BLB</a></li>
+						<li><a href="/about/faqs.cfm">Ministry FAQs</a></li>
+						<li><a href="/livemap/">LiveMap</a></li>
+					</ul>
+				</div>
+				<div class="column small-6">
+						<ul>
+							<li><a href="/newsletter/">Newsletter</a></li>
+							<li><a href="/about/partnership.cfm">Advertise with Us</a></li>
+							<li><a href="/about/permissions.cfm">Permissions</a></li>
+							<li><a href="/about/yourstory.cfm">Share Your BLB Story</a></li>
+							<li><a href="/contact/">Contact</a></li>
+						</ul>
+				</div>
+			</div>
+			<div class="row align-center">
+				<div class="column small-12">
+					<a href="/faq/knowgod.cfm" style="padding:15px 0 15px 9px;" data-ev-cat="Navigation" data-ev-action="About Menu Item" data-ev-label="[Banner] How to know God"><img class="noSwap hoverHue325" src="/assets/images/menu/knowGod01_a.png" alt="How to Know God? (click to read)" id="yui-gen6"></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div> <div id="donationsDrop" class="menuDrop hidden">
+	<div class="burnt-orange-bg">
+		<div>
+			<div class="row">
+				<div class="column small-12">
+					<h3 class="section-title text-center">Donate</h3>
+				</div>
+			</div>
+			<div class="row align-center">
+				<div class="column small-6">
+					<h2 class="sub-section-title">Gift Options</h2>
+					<ul>
+						<li><a target="_blank" href="/donate">Credit Card/ACH</a></li>
+						<li><a target="_blank" href="/donate?pid=paypal-venmo">PayPal</a></li>
+						<li><a target="_blank" href="/donate?pid=paypal-venmo">Venmo</a></li>
+						<li><a href="/donate/mail.cfm">Mail-In</a></li>
+						<li><a href="/legacy">Planned Giving</a></li>
+						<li><a href="/donate/contribute.cfm">All Gift Options</a></li>
+					</ul>
+				</div>
+				<div class="column small-6">
+						<h2 class="sub-section-title">Donor Information</h2>
+						<ul>
+							<li><a target="_blank" href="https://account.raisedonors.com/blueletterbible/login">Donor Portal Login</a></li>
+							<li><a href="/donorinfo/">Our Funding Model</a></li>
+							<li><a href="/contact/contact_donor.cfm">Support &amp; FAQs</a></li>
+							<li><a href="/RaiseDonors/index.cfm">RaiseDonors Information</a></li>
+						</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</div> 
+<div id="homeLoginMenu" class="show-for-large">
+	<p>
+	
+		<a rel="index.homeLogin">LOGIN</a>
+	
+		<a id="homeGear" href="/userPrefs/userPrefs.cfm" title="Your User Settings"><img src="/assets/images/homeGear02_a.png" alt="Your User Settings" id="yui-gen7"></a>
+	</p>
+</div>
+
+
+
+</nav>
+
+
+
+<nav id="responsiveNav" class="nav-menu responsive-navbar hide-for-large" role="navigation">
+	<div class="nav-logo">
+		<a href="/" class="nav-logo__stacked"><img src="/assets/images/BLB_color_stacked.svg" alt="Blue Letter Bible"></a>
+		<a href="/" class="nav-logo__horiz"><img src="/assets/images/BLB_color_horiz.svg" alt="Blue Letter Bible"></a>
+		<a href="/" class="nav-logo__icon"><img src="/assets/images/BLB_color_icononly.svg" alt="Blue Letter Bible"></a>
+	</div>
+	
+	<div class="nav-links">
+		<button class="nav-trigger js-nav-trigger" id="mobileNavMenuButton">Menu</button>
+		<ul class="nav-mobile-menu	js-mobile-menu" id="mobileNavMenu">
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Search Menu Click" data-ev-label="Search Menu Click [Mobile Menu]" href="/search.cfm">Search</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Study Menu Click" data-ev-label="Study Menu Click [Mobile Menu]" href="/study.cfm">Study</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Devotionals Menu Click" data-ev-label="Devotionals Menu Click [Mobile Menu]" href="/devotionals/">Devotionals</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Help Menu Click" data-ev-label="Help Menu Click [Mobile Menu]" href="/help.cfm">Help</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Products Menu Click" data-ev-label="Products Menu Click [Mobile Menu]" href="/apps-tools.cfm">Apps &amp; Tools</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="Ministries Menu Click" data-ev-label="Ministries Menu Click [Mobile Menu]" href="/ministries.cfm">Ministries</a></li>
+			<li><a class="nav-link" data-ev-cat="Navigation" data-ev-action="About Menu Click" data-ev-label="About Menu Click [Mobile Menu]" href="/about/">About</a></li>
+			<li><a target="_blank" class="nav-link" data-ev-cat="Navigation" data-ev-action="Donate Menu Click" data-ev-label="Donate Menu Click [Mobile Menu]" href="/donate/">Donate</a></li>
+	
+			<li id="mobile-homeLoginMenu"><a rel="index.homeLogin">Login</a></li>
+		
+			<li><a id="homeGear_Resp" class="nav-link" href="/userPrefs/userPrefs.cfm">Preferences</a></li>
+
+			<li class="full-span view-desktop-mode">
+				<div class="header">View:</div>
+				<div class="choice one"><img class="view_checkbox">Desktop</div>
+				<div class="choice two checked"><img class="view_checkbox">Mobile</div>
+			</li>
+
+			<li class="full-span">
+				<a href="https://www.facebook.com/blueletterbible" target="_blank" data-ev-cat="offsiteLink"><img src="/assets/images/svg/social/fb-icon_wte_a.svg" alt="Facebook" width="30" height="30" id="yui-gen8"></a>
+				<a href="https://x.com/blueletterbible" target="_blank" data-ev-cat="offsiteLink"><img src="/assets/images/svg/social/x-icon_wte_a.svg" alt="X" width="30" height="30" id="yui-gen9"></a>
+				<a href="https://www.instagram.com/blueletterbible/" target="_blank" data-ev-cat="offsiteLink"><img src="/assets/images/svg/social/instagram-icon_wte_a.svg" alt="Instagram" width="30" height="30" id="yui-gen10"></a>
+				<a href="https://www.youtube.com/channel/UCGF1fDwSyXL0VqtiEzLeB5g" target="_blank" data-ev-cat="offsiteLink"><img src="/assets/images/svg/social/youtube-icon_wte_a.svg" alt="YouTube" width="30" height="30" id="yui-gen11"></a>
+			</li>
+		</ul>
+	</div>
+
+	<div id="navVerseSwitcher" class="nav-verse-switcher">
+		
+			<a class="js-nav-verse-trigger" title="Your Bible Version is the KJV">
+				<h3 class="nav-verse-switcher__translation">KJV</h3>
+				<span class="nav-verse-switcher__helper">Tap to Change</span>
+			</a>
+		
+	</div>
+
+	<div class="nav-search">
+		
+			<form class="nav-search__form" action="/search/preSearch.cfm" name="appBarSearch" id="appBarSearch_Resp" method="post">
+				<input type="hidden" name="t" value="KJV">
+				<p class="helper">Search <span>verses, phrases, and topics</span> <em>(e.g. <a id="jhn_3_16_" href="/jhn/3/16/s_1000016">John 3:16</a>, <a id="jesus
+peaking.
+</p>
+<p>
+    We find that Joseph was prominent in the accounts surrounding Jesus’ birth, the family’s flight to Egypt, and their return to the Holy Land. Joseph is also mentioned in the story of the boy Jesus when He was teaching the elders at the temple though there is no record of him saying anything at this occasion. We know nothing of the circumstances of the death of Joseph.
+</p>
+<p>
+    There may be a hint of his death before the public ministry of Jesus would even begin. When the Child Jesus was brought to the temple in Jerusalem, a man named Simeon held Him in his arms. He specifically told Mary that a sword would pierce “her heart.” He said nothing about Joseph. This may indicate that Joseph would not be around when Jesus entered His public ministry.
+</p>
+<p>
+    What we do know is that Mary is referred to on certain occasions during Jesus’ ministry but Joseph is nowhere mentioned. It seems that Joseph passed from the scene before the Lord began the work for which He had been called.
+</p>
+<p>
+    We can sum up the life of Joseph by observing his godly behavior. Indeed, each and every time the Lord called upon him to do something, Joseph immediately obeyed.
+</p>
+<p>
+    In addition, Joseph obeyed the command of Caesar to enroll his family in the hometown of his ancestor David. Although it caused hardship on his pregnant wife to make the long journey, it allowed for the prophecy to be fulfilled of the Christ to be born in Bethlehem. This unquestioned obedience of Joseph is a lesson for all of us.
+</p>
+
+				</div>
+
+		
+	<div class="row contextNav hide-for-large">
+		<div class="small-6 columns">
+			<span>What Did Jesus Look Like?</span>
+			<a href="/Comm/stewart_don/faq/the-existence-of-jesus-christ/12-what-did-jesus-look-like.cfm" data-nav="Prior Section">← Prior Section</a>
+		</div>
+		<div class="small-6 columns">
+			<span>What Do We Know about Mary, Jesus' Mother?</span>
+			<a href="/Comm/stewart_don/faq/the-existence-of-jesus-christ/14-what-do-we-know-about-mary.cfm" data-nav="Next Section">Next Section →</a>
+		</div>
+	</div>
+
+				<button class="returnToTop">
+					<a href="#whole">Return to Top</a>
+				</button>
+				<div class="hide-for-large back-link"><a href="/commentaries/stewart_don/">← Back to Don Stewart's Bio &amp; Resources</a></div>
+				<div class="hide-for-large back-link"><a href="/commentaries/">← Back to all Commentaries</a></div>
+			</div>
+		</div>
+	<div id="siteExpandLeft" class="site-expand-container left" draggable="true" onclick="BLB.siteResizeToggle('left');"></div><div id="siteExpandRight" class="site-expand-container right" onclick="BLB.siteResizeToggle('right');"></div></div>
+
+<script type="text/javascript">
+	BLB.Tagger.linkContainer = 'commData';
+	BLB.Tagger.parse = false;
+	BLB.Tagger.NoSearchClassNames = 'noTag';
+</script>
+
+
+
+	<div id="bodyCol2">
+		
+		
+		<div id="blbPonies" class="bubble">
+			<div class="bubHead">
+				<div><h6>Sponsors</h6></div>
+			</div>
+			
+				<div class="top-right" id="div-gpt-ad-BLB_336x100_Partner-1" data-google-query-id="COiV4vjE9o4DFULsGAIdfvwptA">
+					
+				<div id="google_ads_iframe_/116025902/BLB_336x100_Partner_0__container__" style="border: 0pt;"><iframe id="google_ads_iframe_/116025902/BLB_336x100_Partner_0" name="google_ads_iframe_/116025902/BLB_336x100_Partner_0" title="3rd party ad content" width="336" height="100" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" style="border: 0px; vertical-align: bottom;" aria-label="Advertisement" tabindex="0" data-google-container-id="1" data-load-complete="true"></iframe></div></div>
+			
+			<div class="part"><a href="/about/partnership.cfm">Partner with the BLB</a>&nbsp;&nbsp;&nbsp;<a style="font-size:0.9em;" href="/about/partnership.cfm#disclaimer">(Disclaimer)</a></div>
+		</div>
+	
+
+		
+		<div class="bubble wordsearch hidden" id="rtNavWordSearch">
+			<div class="bubHead hidden">
+				<div><h6>Search Results in Other Versions</h6></div>
+			</div>
+			<div class="bubBody hidden" id="navOtherVer">
+				<div>
+					<p><a id="OV_Notes" rel="search.OV_Notes">(Notes)</a></p>
+				</div>
+			</div>
+			<div class="bubHead hidden">
+				<div><h6>Search Results by Book</h6></div>
+			</div>
+			<div class="bubBody hidden" id="navOtherBooks">
+				<div>
+					<p><a id="SR_Notes" rel="search.SR_Notes">(Notes)</a></p>
+				</div>
+			</div>
+		</div>
+
+
+	
+			<div class="bubble widget rtBubWidget" id="rtBub_1001">
+				<div class="bubHead" id="rtBubHndl_1001">
+					<div><h6>BLB Searches</h6></div>
+				</div>
+				<div class="bubBody">
+					
+	<div id="rtBub_1001_1">
+		<h6>Search the Bible</h6>
+		
+			<div id="searchPrime">
+				<form action="/search/preSearch.cfm" name="rtNavBibleSearch" id="rtNavBibleSearch" method="post">
+					<input type="hidden" name="t" value="KJV">
+					<div class="searchInputs">
+						<table><tbody><tr>
+							<td id="wordsSearchInput">
+								<input placeholder="Verse, Word(s) or Topic" type="text" name="Criteria" value="">
+							</td>
+							<td id="wordsSelectBox">
+								<div id="rtNavSelectDropU">
+									<div alt="Search KJV" title="Search KJV" id="rtNavSelectedSearchDiv" class="appsearch-drop"><span>KJV</span></div>
+								</div>
+								
+							</td>
+							<td id="wordsSubmit">
+								<input type="image" src="/assets/images/search/searchBtn_a.png" id="yui-gen22"><a rel="helps.searchPrime">&nbsp;[?]</a>
+							</td>
+						</tr></tbody></table>
+						<div id="advOpt">
+							<p><a id="shAdvOpt">Advanced Options</a></p>
+							<p id="clrAdvOpt" class=" hidden alert">There are options set in 'Advanced Options'</p>
+							<div class="hidden" id="showHideDiv">
+								<div id="clearOpt" class="hidden"><a id="clearAnchor">Clear Advanced Options</a></div>
+								<p>Search a pre-defined list</p>
+								<p><select size="1" name="csr">
+									<option selected="true" value="0" class="ddOption1">The Whole Bible</option>
+									<option value="1" class="ddOption2">The Old Testament</option>
+									<option value="9" class="ddOption2">The New Testament</option>
+									<option value="00" class="ddOption1" disabled="">──────────────</option>
+									<option value="2">Pentateuch</option>
+									<option value="3">Historical Books</option>
+									<option value="4">Poetical Books</option>
+									<option value="5">Wisdom Literature</option>
+									<option value="6">Prophets</option>
+									<option value="7">Major Prophets</option>
+									<option value="8">Minor Prophets</option>
+									<option value="00" class="ddOption1" disabled="">──────────────</option>
+									<option value="10">The Gospels</option>
+									<option value="11">Luke-Acts</option>
+									<option value="12">Pauline Epistles</option>
+									<option value="13">General Epistles</option>
+									<option value="14">Johannine Writings</option>
+									<option value="00" class="ddOption1" disabled="">──────────────</option>
+									<option value="Gen">Genesis</option><option value="Exo">Exodus</option><option value="Lev">Leviticus</option><option value="Num">Numbers</option><option value="Deu">Deuteronomy</option><option value="Jos">Joshua</option><option value="Jdg">Judges</option><option value="Rth">Ruth</option><option value="1Sa">1 Samuel</option><option value="2Sa">2 Samuel</option><option value="1Ki">1 Kings</option><option value="2Ki">2 Kings</option><option value="1Ch">1 Chronicles</option><option value="2Ch">2 Chronicles</option><option value="Ezr">Ezra</option><option value="Neh">Nehemiah</option><option value="Est">Esther</option><option value="Job">Job</option><option value="Psa">Psalms</option><option value="Pro">Proverbs</option><option value="Ecc">Ecclesiastes</option><option value="Sng">Song of Songs</option><option value="Isa">Isaiah</option><option value="Jer">Jeremiah</option><option value="Lam">Lamentations</option><option value="Eze">Ezekiel</option><option value="Dan">Daniel</option><option value="Hos">Hosea</option><option value="Joe">Joel</option><option value="Amo">Amos</option><option value="Oba">Obadiah</option><option
+h Tool</a><br>
+					<a href="/cd/info.cfm">BLB CD</a><br>
+					<a href="/products/digital.cfm">Digital Books</a><br>
+					<a href="/products/videodownloads.cfm">Digital Videos</a>
+				</div>
+				<div class="theFoot-columns columns">
+					<h2>Devotionals</h2>
+					<a href="/devotionals/">Email Devotional Sign-Up</a>
+					<a href="/devotionals/promises/">BLB Daily Promises</a>
+					<a href="/devotionals/dbdbg/view.cfm">Day by Day by Grace</a>
+					<a href="/devotionals/me/">Morning and Evening</a>
+					<a href="/dailyreading/">Daily Bible Reading Plan</a>
+					<h2>Ministries</h2>
+					<a href="https://study.bible/" target="_blank">BLB Institute <i>(Free)</i></a><br>
+					<a href="https://blogs.blueletterbible.org/" target="_blank">BLB Blog</a><br>
+					<a href="http://sowingcircle.org">Sowing Circle</a>
+					<a href="/ministry/links.cfm">Co-Laboring Ministries</a>
+					<h2>About</h2>
+					<a href="/about/about.cfm">About BLB</a><br>
+					<a href="/about/faith.cfm">Statement of Faith</a><br>
+					<a href="/about/history.cfm">History of BLB</a><br>
+					<a href="/about/faqs.cfm">Ministry FAQs</a><br>
+					<a href="/livemap/">LiveMap</a><br>
+					<a href="/newsletter/">Newsletter</a><br>
+					<a href="/about/partnership.cfm">Advertise with Us</a><br>
+					<a href="/about/permissions.cfm">Permissions</a><br>
+					<a href="/about/yourstory.cfm">Share Your BLB Story</a>
+					<a href="/contact/" style="margin-bottom: 5px">Contact</a>
+				</div>
+				<div class="theFoot-columns columns">
+					<h2>Donate</h2>
+					<a target="_blank" href="/donate/">Credit Card/ACH</a><br>
+					<a target="_blank" href="/donate?pid=paypal-venmo">PayPal</a><br>
+					<a target="_blank" href="/donate?pid=paypal-venmo">Venmo</a><br>
+					<a href="/donate/mail.cfm">Mail-In</a><br>
+					<a href="/legacy">Planned Giving</a><br>
+					<a href="/donate/contribute.cfm">All Gift Options</a><br>
+					<a target="_blank" href="https://account.raisedonors.com/blueletterbible/login">Donor Portal Login</a><br>
+					<a href="/donorinfo/">Our Funding Model</a><br>
+					<a href="/contact/contact_donor.cfm">Support &amp; FAQs</a><br>
+					<a href="https://www.ecfa.org/" data-ev-cat="offsiteLink" target="_blank"><img src="/assets/images/svg/ecfa-logo.svg" class="float-center ecfa-seal" alt="ECFA Accredited Logo" width="75" height="75"></a>
+				</div>
+			</div>
+			<hr>
+			<a class="hide-for-medium mobile-footer__button button btn-hide" href="/donate/">Donate</a>
+			<a class="hide-for-medium mobile-footer__button button btn-hide" href="/contact/">Contact</a>
+			
+			<div class="row mobile-footer">
+				<div class="column product-footer-block">
+					<a href="https://study.bible/" target="_blank">BLB Institute</a>
+					<a href="http://blogs.blb.org/blb/">BLB Blog</a>
+					<a href="/newsletter/">Newsletters</a>
+				</div>
+				<div class="column social-footer-block">
+					<a href="http://www.facebook.com/blueletterbible/" target="_blank" data-ev-cat="offsiteLink">
+						<img alt="facebook" src="/assets/images/svg/social/fb-icon_wte_a.svg" class="social-footer-svg" width="35" height="35" id="yui-gen17">
+					</a>
+					<a href="https://www.instagram.com/blueletterbible/" target="_blank" data-ev-cat="offsiteLink">
+						<img alt="instagram" src="/assets/images/svg/social/instagram-icon_wte_a.svg" class="social-footer-svg" width="35" height="35" id="yui-gen18">
+					</a>
+					<a href="https://x.com/blueletterbible/" target="_blank" data-ev-cat="offsiteLink">
+						<img alt="x" src="/assets/images/svg/social/x-icon_wte_a.svg" class="social-footer-svg" width="35" height="35" id="yui-gen19">
+					</a>
+					<a href="https://www.youtube.com/channel/UCGF1fDwSyXL0VqtiEzLeB5g" target="_blank" data-ev-cat="offsiteLink">
+						<img alt="youtube" src="/assets/images/svg/social/youtube-icon_wte_a.svg" class="social-footer-svg" width="35" height="35" id="yui-gen20">
+					</a>
+				</div>
+				<div class="column hide-for-large">
+					<a class="show-for-medium hide-for-large footer-btn" href="/donate/">Donate</a>
+					<a class="show-for-medium hide-for-large footer-btn" href="/contact/">Contact</a>
+				</div>
+			</div>
+			<hr>
+			<div class="row">
+				<div class="small-12 columns">
+					<p class="text-center">Blue Letter Bible study tools make reading, searching and studying the Bible easy and rewarding.</p>
+				</div>
+			</div>
+			<div class="row collapse">
+				<div class="small-12 medium-6 columns text-center">
+					<p class="nonprofit"><i>Blue Letter Bible is a 501(c)(3) nonprofit organization</i></p>
+				</div>
+				<div class="small-12 medium-6 columns text-center">
+					
+						<p class="copyright">©2025 <a href="https://www.blueletterbible.org/">Blue Letter Bible</a> | <a href="/policies/privacy.cfm">Privacy Policy</a></p>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+	<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" name="ppFootForm">
+                        <input type="hidden" name="cmd" value="_s-xclick">
+                        <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----">
+		</form>
+</div>
+
+
+				<script type="text/javascript">
+					if(BLB.Bible == undefined) BLB.Bible = {};
+					BLB.Bible.insertDefault = 'conc';
+					var Translation	= 'KJV';
+					var assetsSource = '/assets/';
+				</script>
+				
+	<div class="dropdown-container_outer hidden" id="versionPickerPrime">
+		
+		<div class="dropdown-c
+v>
+	</div>
+
+	<div id="copyTooltip" class="hidden">&nbsp;</div>
+
+	
+	
+		
+		<div id="drive_2025_Spring_Coat" class="hidden"></div>
+		<div id="drive_2025_Spring" class="hidden">
+			<div id="drive_2025_Spring_Wrapper">
+				<div><h2 class="popup-title">Did You Know BLB Is User Supported?</h2></div>
+				<p class="text-center popup-para">Your partnership makes all we do possible. Would you prayerfully consider a gift of support today?</p>
+				
+				<div class="row collapse align-center">
+					<div class="column align-self-middle text-center" data-dismiss="perm" data-link="/donate/index.cfm?cid=WEBPOPUP"><a class="button large donate-button">Donate</a></div>
+				</div>
+
+				<div class="row collapse align-center">
+					<div class="column align-self-middle text-center text-cta-underline" data-dismiss="now" data-link=""><a>Remind Me</a></div>
+				</div>
+
+				<div class="row collapse align-center">
+					<div class="column align-self-middle text-center text-cta-underline" data-dismiss="perm" data-link=""><a>Dismiss</a></div>
+				</div>
+				
+			</div>
+		</div>
+	
+
+	<!-- Cookie Policy Popup -->
+	<div id="cookie-wrapper" style="opacity: 1;">
+		<p class="cookie-para">
+			<span>Cookie Notice:</span>
+			Our website uses cookies to store user preferences. By proceeding, you consent to our cookie usage.
+			Please see Blue Letter Bible's <a href="/policies/privacy.cfm">Privacy Policy</a> for cookie usage details.
+		</p>
+		<div id="agree-button" class="agree-button">OK</div>
+	</div>
+
+	<div id="ctxtQuiknav" class="hidden"> 
+		<div id="ctxtQuiknav__mid">
+			<img src="/assets/images/svg/close-icon__blue.svg" class="quicknav-close">
+			<div id="ctxtQuiknav__books"> 
+				<h4 class="qn-title ot-title">Old Testament</h4>
+				<div class="books-table ot-table"> </div>
+				<h4 class="qn-title nt-title">New Testament</h4>
+				<div class="books-table nt-table"> </div>
+			</div> 
+
+			<div id="ctxtQuiknav__chap" class="hidden"> 
+				<a class="back-btn">
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6.06 10.71" class="left-arrow">
+						<g data-name="Layer 2">
+							<g data-name="Layer 1">
+								<polygon class="cls-1" points="5.35 10.71 0 5.35 5.35 0 6.06 0.71 1.41 5.35 6.06 10 5.35 10.71"></polygon>
+							</g>
+						</g>
+					</svg>
+					Back</a>
+				<h4 class="qn-title">Psalms</h4>
+				<div class="books-table">
+					<a class="books-cell ot-cell"> 1 </a>
+				</div>
+			</div> 
+		</div>
+	</div> 
+
+	
+	<div id="inlineParseInfoPopup" class="hidden">
+		<div class="hidden" id="daLanguage">Hebrew</div>
+		<div class="hidden" id="daSpeech">Verb</div>
+		<div class="hidden info-block" id="daInfoBlock">
+			<div class="hidden" id="daCodeOne"></div>
+			<div class="hidden" id="daCodeTwo"></div>
+			<div class="hidden" id="daCodeThree"></div>
+			<div class="hidden" id="daCodeFour"></div>
+			<div class="hidden" id="daCodeFive"></div>
+		</div>
+	</div>
+
+
+	
+
+
+	
+
+
+	
+		<input type="hidden" id="ATTRIBUTES_includeRtNav" value="1">
+	
+			
+		
+	<div id="lightboxOverlay" style="display: none;"></div><div id="lightbox" style="display: none;"><div class="lb-outerContainer"><div class="lb-container"><img class="lb-image"><div class="lb-nav"><a class="lb-prev"></a><a class="lb-next"></a></div><div class="lb-loader"><a class="lb-cancel"><img src="/assets/lightbox/images/loading.gif"></a></div></div></div><div class="lb-dataContainer"><div class="lb-data"><div class="lb-details"><span class="lb-caption"></span><span class="lb-number"></span></div><div class="lb-closeContainer"><a class="lb-close"><img src="/assets/lightbox/images/close.png"></a></div></div></div></div><iframe name="google_ads_top_frame" id="google_ads_top_frame" style="display: none; position: fixed; left: -999px; top: -999px; width: 0px; height: 0px;"></iframe><iframe src="https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html" width="0" height="0" style="display: none;"></iframe><iframe src="https://www.google.com/recaptcha/api2/aframe" width="0" height="0" style="display: none;"></iframe></body></html>

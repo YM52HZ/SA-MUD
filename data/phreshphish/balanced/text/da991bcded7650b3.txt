@@ -1,0 +1,419 @@
+<html lang="en"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            mireqantos - Business Ideas &amp; Financial Planning | Northampton
+        </title>
+        <meta name="description" content="Discover profitable business opportunities and financial planning strategies. mireqantos helps entrepreneurs in Northampton find innovative business ideas that work.">
+        <meta name="keywords" content="business ideas, financial planning, entrepreneurship, Northampton business, startup funding, investment opportunities">
+        <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+        <link rel="icon" type="image/x-icon" href="./favicon.svg">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.0.4/dist/css/adminlte.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+        <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+        body {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        color: #2c3e50;
+        background-color: #f8fafc;
+        font-size: 16px;
+        }
+        .container-custom {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        }
+        header {
+        background: linear-gradient(135deg, #556374 0%, #768595 100%);
+        padding: 1rem 0;
+        box-shadow: 0 2px 10px rgba(85, 99, 116, 0.15);
+        position: relative;
+        z-index: 10;
+        }
+        .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 70px;
+        gap: 2rem;
+        }
+        .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        flex-shrink: 0;
+        z-index: 15;
+        position: relative;
+        }
+        .logo-container img {
+        height: 45px;
+        width: auto;
+        display: block;
+        }
+        .brand-text {
+        color: white;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: 600;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+        outline: 1px solid rgba(255, 255, 255, 0.1);
+        -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.3);
+        }
+        .main-nav {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        z-index: 12;
+        }
+        .nav-link {
+        color: white;
+        text-decoration: none;
+        padding: 0.75rem 1.25rem;
+        border-radius: 6px;
+        font-weight: 500;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        transition: background-color 0.2s ease;
+        white-space: nowrap;
+        position: relative;
+        outline: 1px solid rgba(255, 255, 255, 0.1);
+        -webkit-text-stroke: 0.3px rgba(255, 255, 255, 0.4);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        .nav-link:hover, .nav-link:focus {
+        background-color: rgba(255, 255, 255, 0.15);
+        outline: 2px solid rgba(255, 255, 255, 0.4);
+        }
+        footer {
+        background: #556374;
+        color: white;
+        padding: 3rem 0 2rem;
+        margin-top: auto;
+        }
+        .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2.5rem;
+        margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+        color: #98A8B7;
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+        font-weight: 600;
+        }
+        .footer-section p, .footer-section a {
+        color: white;
+        text-decoration: none;
+        margin-bottom: 0.5rem;
+        display: block;
+        outline: 1px solid rgba(255, 255, 255, 0.1);
+        -webkit-text-stroke: 0.3px rgba(255, 255, 255, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        .footer-section a:hover {
+        color: #98A8B7;
+        text-decoration: underline;
+        }
+        .footer-logo {
+        height: 45px;
+        width: auto;
+        margin-bottom: 1rem;
+        }
+        .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        padding-top: 2rem;
+        text-align: center;
+        }
+        .copyright {
+        color: white;
+        font-size: 0.9rem;
+        outline: 1px solid rgba(255, 255, 255, 0.1);
+        -webkit-text-stroke: 0.3px rgba(255, 255, 255, 0.3);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        }
+        .cookie-popup {
+        position: fixed;
+        bottom: 2rem;
+        left: 2rem;
+        right: 2rem;
+        max-width: 450px;
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        border: 1px solid #e2e8f0;
+        display: none;
+        }
+        .cookie-popup.show {
+        display: block;
+        }
+        .cookie-text {
+        color: #4a5568;
+        margin-bottom: 1.25rem;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        }
+        .cookie-buttons {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        }
+        .cookie-accept, .cookie-reject {
+        padding: 0.75rem 1.5rem;
+        border: none;
+        border-radius: 8px;
+        font-weight: 500;
+        cursor: pointer;
+        font-size: 0.9rem;
+        transition: background-color 0.2s ease;
+        min-height: 44px;
+        }
+        .cookie-accept {
+        background: #556374;
+        color: white;
+        }
+        .cookie-accept:hover {
+        background: #4a5669;
+        }
+        .cookie-reject {
+        background: #e2e8f0;
+        color: #4a5568;
+        }
+        .cookie-reject:hover {
+        background: #cbd5e0;
+        }
+        .cookie-policy-link {
+        color: #556374;
+        text-decoration: underline;
+        }
+        .cookie-policy-link:hover {
+        color: #4a5669;
+        }
+        @media (max-width: 767px) {
+        .header-content {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0.5rem 0;
+        }
+        .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.25rem;
+        }
+        .nav-link {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+        }
+        .footer-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        }
+        .cookie-popup {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        right: auto;
+        bottom: auto;
+        width: 90%;
+        max-width: 380px;
+        padding: 2rem;
+        border-radius: 16px;
+        }
+        .cookie-text {
+        font-size: 18px;
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+        }
+        .cookie-buttons {
+        flex-direction: column;
+        gap: 15px;
+        }
+        .cookie-accept, .cookie-reject {
+        padding: 1rem 1.5rem;
+        font-size: 20px;
+        min-height: 50px;
+        border-radius: 10px;
+        }
+        }
+        @media (min-width: 768px) and (max-width: 1024px) {
+        .main-nav {
+        gap: 0.25rem;
+        }
+        .nav-link {
+        padding: 0.65rem 1rem;
+        font-size: 0.95rem;
+        }
+        }
+        .homepage-wrapper {
+        width: 100%;
+        overflow-x: hidden;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .hero-journey-section {
+        background: linear-gradient(135deg, #556374 0%, #768595 50%, #98A8B7 100%);
+        min-height: 70vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        padding: 40px 20px;
+        color: white;
+        }
+        .hero-content-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+        display: grid;
+       
+-box">
+                                    <div class="stat-number">
+                                        89%
+                                    </div>
+                                    <div class="stat-label">
+                                        Complete their chosen program
+                                    </div>
+                                </div>
+                                <div class="outcome-stat-box">
+                                    <div class="stat-number">
+                                        12
+                                    </div>
+                                    <div class="stat-label">
+                                        Average months to completion
+                                    </div>
+                                </div>
+                                <div class="outcome-stat-box">
+                                    <div class="stat-number">
+                                        4.6
+                                    </div>
+                                    <div class="stat-label">
+                                        Average satisfaction rating
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="community-features-section">
+                    <div class="community-container">
+                        <div class="community-layout">
+                            <div class="community-info-area">
+                                <h2 class="community-main-title">
+                                    Learn With Others
+                                </h2>
+                                <p class="community-description">
+                                    Join a community of learners who share similar interests in
+                                    business development. Our platform encourages collaboration and
+                                    knowledge sharing among participants.
+                                </p>
+                                <ul class="community-features-list">
+                                    <li class="community-feature-item">
+                                        <div class="feature-icon"></div><span class="feature-text">Discussion forums for each course
+                                        module</span>
+                                    </li>
+                                    <li class="community-feature-item">
+                                        <div class="feature-icon"></div><span class="feature-text">Monthly virtual meetups and study
+                                        groups</span>
+                                    </li>
+                                    <li class="community-feature-item">
+                                        <div class="feature-icon"></div><span class="feature-text">Peer feedback on assignments and
+                                        projects</span>
+                                    </li>
+                                    <li class="community-feature-item">
+                                        <div class="feature-icon"></div><span class="feature-text">Access to alumni network for ongoing
+                                        support</span>
+                                    </li>
+                                </ul><a href="./who-we-are.html" class="community-cta-button">Learn
+                                More About Us</a>
+                            </div>
+                            <div class="community-visual-area">
+                                <div class="community-background-image"></div>
+                                <div class="community-overlay">
+                                    <div class="testimonial-card-overlay">
+                                        <p class="testimonial-text">
+                                            "The program gave me confidence to think through
+                                            business ideas systematically. The community aspect
+                                            made learning much more engaging than studying alone."
+                                        </p>
+                                        <div class="testimonial-author">
+                                            <div class="author-avatar"></div>
+                                            <div class="author-info">
+                                                <div class="author-name">
+                                                    Margot Fenwick
+                                                </div>
+                                                <div class="author-title">
+                                                    Program Graduate, 2024
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <div class="container-custom">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <img src="./project_gallery/logo.svg" alt="mireqantos Logo" class="footer-logo">
+                        <p>
+                            Helping entrepreneurs discover profitable business opportunities and
+                            develop solid financial strategies for sustainable growth.
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Contact Information
+                        </h3>
+                        <p>
+                            Lutterworth Rd, Northampton NN1 5JR, United Kingdom
+                        </p>
+                        <p>
+                            Phone: +441752669641
+                        </p>
+                        <p>
+                            Email: info@mireqantos.com
+                        </p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Quick Links
+                        </h3><a href="./">Home</a> <a href="./who-we-are.html">About Us</a>
+                        <a href="./contact-page.html">Contact Us</a> <a href="./academic-programs.html">Learning Program</a>
+                    </div>
+                    <div class="footer-section">
+                        <h3>
+                            Legal
+                        </h3><a href="./gdpr-cookies.html">Cookie Policy</a> <a href="./privacy-statement.html">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">
+                        © 2025 mireqantos. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </footer>
+        <div id="cookiePopup" class="cookie-popup show">
+            <p class="cookie-text">
+                We collect information about your browsing habits to improve your experience and
+                show relevant content. Our website uses cookies for analytics, personalized ads,
+                and functionality. <a href="./gdpr-cookies.html" class="cookie-policy-link">View
+                our cookie policy</a> for complete details about data collection and your privacy
+                choices.
+            </p>
+            <div class="cookie-buttons">
+                <button id="acceptCookies" class="cookie-accept">Allow All Cookies</button>
+                <button id="rejectCookies" class="cookie-reject">Decline Cookies</button>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.

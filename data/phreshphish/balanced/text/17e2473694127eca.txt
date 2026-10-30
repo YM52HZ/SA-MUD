@@ -1,0 +1,85 @@
+<title>Vinay Patel | 7STUDIO</title>
+<meta property="og:image" content="https://flinta.s3.ap-south-1.amazonaws.com//profiles/b1ef3fe0-4d04-11f0-86be-e7b0f5d5d5c5.JPG">
+<meta property="og:title" content="Vinay Patel">
+<meta property="og:description" content="7STUDIO">
+<img src="images/profiles-b1ef3fe0-4d04-11f0-86be-e7b0f5d5d5c5.JPG" alt="" class="w-full h-full object-cover">
+<h1 class="text-2xl font-bold text-gray-800 dark:text-white mb-1">Vinay Patel</h1>
+<h2 class="text-xl font-bold opacity-90">7STUDIO</h2>
+<button onclick="downloadContact()" class="flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white py-2 px-4 rounded-full transition duration-300 card-action vcard-btn">
+    <i class="fa fa-address-card"></i>
+    <span>Save Contact</span>
+</button>
+<a href="tel:9825555282" class="flex items-center justify-center gap-2 bg-secondary hover:bg-secondary-dark text-white py-2 px-4 rounded-full transition duration-300 card-action">
+    <i class="fa fa-phone"></i>
+    <span>Call</span>
+</a>
+<select id="country-code" class="flex-grow py-2 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary dark:bg-gray-700 dark:border-gray-600 dark:text-white">
+    <option data-countrycode="IN" value="91" selected="">
+        India (+91)
+    </option>
+    <option data-countrycode="US" value="1">USA (+1)</option>
+    <option data-countrycode="UK" value="44">UK (+44)</option>
+    <optgroup label="Other countries">
+        <option data-countrycode="CN" value="86">China (+86)</option>
+    </optgroup>
+</select>
+<input type="text" id="mobile-number" placeholder="Enter mobile number" class="flex-grow py-2 px-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary dark:bg-gray-700 dark:border-gray-600 dark:text-white dark:placeholder-gray-400">
+                            <button id="send-button" onclick="onShareWhatsApp()" class="bg-green-500 hover:bg-green-600 text-white py-2 px-4 rounded-lg transition duration-300 flex items-center">
+                                <i class="fab fa-whatsapp mr-1"></i> <span class="hidden sm:inline">Send</span>
+                            </button>
+                        </div>
+                        <a href="tel:9825555282" target="_self" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-phone.png" alt="Mobile" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Mobile</span>
+                        </a>
+                        <a href="mailto:7studioalthan@gmail.com" target="_self" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-email.png" alt="Email" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Email</span>
+                        </a>
+                        <a href="https://wa.me/9825555282" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-whatsapp.png" alt="WhatsApp" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">WhatsApp</span>
+                        </a>
+                        <a href="https://facebook.com/profile.php?id=100084295887257&amp;mibextid=ZbWKwL" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-facebook.png" alt="Facebook" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Facebook</span>
+                        </a>
+                        <a href="https://instagram.com/7studio.surat" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-instagram.png" alt="Instagram" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Instagram</span>
+                        </a>
+                        <a href="sms:9825555282.html" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-message.png" alt="Message" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Message</span>
+                        </a>
+                        <a href="upi://pay?pa=7studioalthan@okhdfcbank&amp;pn=Vinay%20Patel&amp;aid=uGICAgIDAyOimfA" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-payment.png" alt="Payment" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Payment</span>
+                        </a>
+                        <a href="https://youtube.com/@vinaypatel864" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+                            <div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-600 rounded-full mb-2 shadow-sm">
+                                <img src="images/social-youtube.png" alt="Youtube" class="w-6 h-6">
+                            </div>
+                            <span class="text-xs text-center font-medium text-gray-700 dark:text-gray-200">Youtube</span>
+                        </a>
+<a href="https://business.google.com/n/10061666235517641529/profile?hl=en-GB&amp;fid=3782914208293901497" target="_blank" class="social-icon flex flex-col items-center p-4 rounded-xl bg-gray-50 dark:bg-gray-700 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors duration-300">
+<a href="mailto:7studioalthan@gmail.com" class="text-gray-800 dark:text-gray-200 font-medium hover:text-primary dark:hover:text-primary-light">7studioalthan@gmail.com</a>
+<a href="tel:9825555282" class="text-gray-800 dark:text-gray-200 font-medium hover:text-primary dark:hover:text-primary-light">9825555282</a>
+<button onclick="shareViaWhatsApp()" class="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center hover:bg-green-600 transition-colors">
+<button onclick="shareViaEmail()" class="w-10 h-10 rounded-full bg-gray-600 text-white flex items-center justify-center hover:bg-gray-700 transition-colors">
+<button onclick="copyProfileLink()" class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center hover:bg-blue-600 transition-colors">
+<button id="show-qr" class="flex items-center gap-2 text-primary hover:text-primary-dark dark:text-primary-light dark:hover:text-primary transition duration-300 floating-action">

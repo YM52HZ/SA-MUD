@@ -1,0 +1,30 @@
+<title>Sign in to Customer – Nordstrom Card Services</title>
+<a class="text-decoration-underline activate-new-cc" onclick="storeFlowFrom('https://www.nordstromcard.com/en/enrollment', 'https://www.nordstromcard.com/en')">Activate new credit card</a>
+<img src="" onerror="loginController.onError(this, &quot;https://www.nordstromcard.com/en&quot;)">
+<form id="bb-username-then-password-form" action="https://identity.nordstromcard.com/auth/realms/customer/login-actions/authenticate?session_code=qxYOJK-dRt_N_wwkGoJ74pWK1GvFHRrgK81Xm2PdD_4&amp;execution=93db346a-4fec-4fe3-80ed-6b8be6ac7d03&amp;client_id=bb-web-client&amp;tab_id=m38UcVjQfH8" method="post">
+    <input id="bb-username-then-password-input" data-role="usernamethenpassword-username__input" class="form-control was-validated" name="username" type="text" oninput="usernameThenPasswordFormController.onInput(this)" autofocus="" autocomplete="off">
+    <input id="bb-tdb-password-input" class="form-control bb-input-password__input" data-role="password-input__input" name="password" type="password" autofocus="" autocomplete="off" placeholder="" oninput="tdbPasswordFormController.onInput(this)">
+    <button id="kc-form-buttons" class="bb-button-bar__button btn btn-primary" data-role="usernamethenpassword-username__next">
+        Next
+    </button>
+    <input hidden="" type="text" name="os" id="os-id" value="">
+    <input hidden="" type="text" name="screenResolution" id="screen-resolution-id" value="">
+    <input hidden="" type="text" name="screenColourDepth" id="screen-colour-depth-id" value="">
+    <input hidden="" type="text" name="browserLanguage" id="browser-language-id" value="">
+</form>
+<a onclick="tdbPasswordFormController.storeFlowFrom('signUp', 'https://www.nordstromcard.com/en', 'https://www.nordstromcard.com/en/enrollment' )" role="button" class="btn bb-button-bar__button btn-secondary">Sign Up Now</a>
+<a href="https://www.nordstrom.com/becomecardmember?cc=AA1022" target="_blank" role="button" class="btn tdb-btn-apply-now btn-primary">Apply Now</a>
+<p><a class="text-decoration-underline" href="https://nmlsconsumeraccess.org/" target="_blank">NMLS Consumer Access</a></p>
+<p><a target="_blank" href="https://www.nordstrom.com/docserver/nordstromcard/docs/CreditCardAgreement.pdf">Nordstrom Credit Card Agreement </a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/assets/custom/docs/NordstromCreditCardPrivacyNotice.pdf">Nordstrom Credit Card Privacy Notice</a></p>
+<p><a target="_blank" href="https://www.nordstrom.com/browse/nordy-club/terms-conditions">Nordy Club Terms &amp; Conditions</a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/assets/custom/docs/NordstromDebitCardAgreement.pdf">Nordstrom Debit Card Agreement</a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/assets/custom/docs/NordstromDebitCardPrivacyNotice.pdf">Nordstrom Debit Card Privacy Notice</a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/assets/custom/docs/TermsofUse.pdf">Terms of Use</a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/faq">FAQs</a></p>
+<p><a target="_blank" href="https://www.nordstromcard.com/en/contact-us">Contact Us</a></p>
+<p><a target="_blank" href="https://www.nordstrom.com/">Nordstrom.com</a></p>
+<p><a target="_blank" href="https://www.nordstromrack.com/">Nordstromrack.com</a></p>
+<p><a target="_blank" href="https://www.nordstrom.com/nordstrom-gift-cards?origin=nordstromcard&amp;auth=no">Nordstrom Gift Cards</a></p>
+<p><a target="_blank" href="https://www.nordstrom.com/browse/customer-service/policy/privacy">Nordstrom Privacy Policy</a></p>
+<p><a target="_blank" href="https://careers.nordstrom.com/#/home/">Careers</a></p>

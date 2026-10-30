@@ -1,0 +1,22 @@
+<title>
+	StudentVUE
+</title>
+<span id="DistrictName">Loudoun County Public Schools</span>
+<form name="aspnetForm" method="post" action="./PXP2_Login_Student.aspx?regenerateSessionId=true" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="eOckStEF03F8b3cJPk/40uZUNR2gfxA69qbrdnVSFOj5PnQT3voYbRlRco+ccB+bTJGdcOh0an9PMA3nw3rTEt4u19d+l3I7K68ddE/ko1M=">
+</div>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E13CECB1">
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="a7AwuhO/2gh4X4l/S0AFemH0MpDLduoX00zF+0UEH7bwf/0crfPzSzCLBdCV4rQazy7V/uiCTuz8SZMkN0DsTIJqkdfM2BR4jcTsh81vseXb9xez1J3BMzJvicLveL8UUCZRABbqJhhULkeHZLvr5lHGGz126ASx08Er38shgbc=">
+<div class="form-group">
+    <label id="LoginUserName" for="ctl00_MainContent_username">User Name:</label>
+    <input name="ctl00$MainContent$username" type="text" id="ctl00_MainContent_username" class="form-control">
+</div>
+<div class="form-group">
+    <label id="LoginPassword" for="ctl00_MainContent_password">Password:</label>
+    <input name="ctl00$MainContent$password" type="password" id="ctl00_MainContent_password" class="form-control">
+</div>
+<div class="form-group center">
+    <input name="ctl00$MainContent$Submit1" type="submit" id="ctl00_MainContent_Submit1" value="Login" class="btn btn-primary">
+</div>
+<a href="PXP2_Privacy.aspx" id="ctl00_lnkPrivacy">Privacy</a>

@@ -1,0 +1,30 @@
+<title>Bienvenue sur Elyote</title>
+<img width="180" src="https://bv.elyote.com/images/logo-elyote-pour.png" alt="Elyote">
+<form action="login.php" method="post" class="nav pull-right" style="margin-top:1px!important;">
+    <input type="text" id="code_magasin" name="code_magasin" required="required" value="" placeholder="Code magasin" class="login bv-field">
+    <input autofocus="" type="text" id="login" name="login" required="required" value="" placeholder="Identifiant" class="login username-field">
+    <input type="password" id="password" name="password" required="required" value="" placeholder="Mot de passe" class="login password-field">
+    <button class="button btn btn-success btn-large">Se Connecter</button>
+</form>
+<form action="signup.php" method="post">
+    <div class="login-fields">
+        <p>1 mois d’essai gratuit<br>Sans engagement<br>Pas besoin de coordonnées bancaires</p>
+        <div class="field">
+            <label for="email">Email Magasin :</label>
+            <input type="email" id="email" name="email" value="" placeholder="Email du Magasin" class="login" required="">
+        </div>
+        <div class="field">
+            <label for="tel">Le numéro de téléphone :</label>
+            <input type="tel" id="tel" name="tel" value="" placeholder="Le numéro de téléphone de votre Magasin BV" class="login" required="">
+        </div>
+        <div class="field">
+            <label for="numero">Le Code BV de votre Magasin (numéro, ex : 123) :</label>
+            <input type="text" id="numero" name="numero" value="" placeholder="Le Code BV de votre Magasin (ex : 123) " class="login" required="">
+        </div>
+        <input type="hidden" id="envoi" name="envoi" value="ok">
+    </div>
+    <div class="login-actions">
+        <input type="hidden" name="signuphome" value="true">
+        <button class="button btn btn-primary btn-large">Créer mon compte</button>
+    </div>
+</form>

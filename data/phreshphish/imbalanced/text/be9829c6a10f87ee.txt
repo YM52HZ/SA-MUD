@@ -1,0 +1,18 @@
+<title>
+        Seaside    </title>
+<img alt="School logo" src="https://seaside-primary.uk.arbor.sc/content/view/id/7338/auth/8b564eac-1754230809/v/9487/width/180/height/85" />
+<script nonce="se92VYREErBhKb20gdQ2jw==" src="https://cdn.ravenjs.com/3.16.1/raven.min.js"></script>
+<script nonce="se92VYREErBhKb20gdQ2jw==" type="text/javascript" src="https://js.stripe.com/v3/"></script>
+<script nonce="se92VYREErBhKb20gdQ2jw==" type="text/javascript" src="https://orchard.atlassian.net/s/d41d8cd98f00b204e9800998ecf8427e-T/g2slup/b/9/c95134bc67d3a521bb3f4331beb9b804/_/download/batch/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector/com.atlassian.jira.collector.plugin.jira-issue-collector-plugin:issuecollector.js?locale=en-GB&amp;collectorId=8e486519"></script>
+<script nonce="se92VYREErBhKb20gdQ2jw==" type="text/javascript">
+            // handle onclick handlers in twig files
+
+            document.addEventListener('click', function(event) {
+                let link = event.target.closest('[data-onclick-load-page-url]');
+                if (link) {
+                    let url = link.dataset.onclickLoadPageUrl;
+                    Arbor.Interfaces.Loader.loadPage(url);
+                }
+            })
+
+        </script>

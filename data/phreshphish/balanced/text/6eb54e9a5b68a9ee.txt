@@ -1,0 +1,324 @@
+<html lang="en-US"><head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=1">
+        <meta http-equiv="content-type" content="text/html;charset=UTF-8">
+        <meta http-equiv="cache-control" content="no-cache,no-store">
+        <meta http-equiv="pragma" content="no-cache">
+        <meta http-equiv="expires" content="-1">
+        <meta name="mswebdialog-title" content="Connecting to sts.aceservices.com">
+
+        <title>Sign In</title>
+        <script async="" src="https://www.datadoghq-browser-agent.com/us3/v5/datadog-rum.js"></script><script type="text/javascript">
+//<![CDATA[
+function LoginErrors(){this.userNameFormatError = 'Enter your user ID in the format \u0026quot;domain\\user\u0026quot; or \u0026quot;user@domain\u0026quot;.'; this.passwordEmpty = 'Enter your password.'; this.passwordTooLong = 'Password is too long (\u0026gt; 128 characters).';}; var maxPasswordLength = 128;
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+// Copyright (c) Microsoft Corporation.  All rights reserved.
+function InputUtil(errTextElementID, errDisplayElementID) {
+
+    if (!errTextElementID)  errTextElementID = 'errorText'; 
+    if (!errDisplayElementID)  errDisplayElementID = 'error'; 
+
+    this.hasFocus = false;
+    this.errLabel = document.getElementById(errTextElementID);
+    this.errDisplay = document.getElementById(errDisplayElementID);
+};
+InputUtil.prototype.canDisplayError = function () {
+    return this.errLabel && this.errDisplay;
+}
+InputUtil.prototype.checkError = function () {
+    if (!this.canDisplayError){
+        throw new Error ('Error element not present');
+    }
+    if (this.errLabel && this.errLabel.innerHTML) {
+        this.errDisplay.style.display = '';        
+        var cause = this.errLabel.getAttribute('for');
+        if (cause) {
+            var causeNode = document.getElementById(cause);
+            if (causeNode && causeNode.value) {
+                causeNode.focus();
+                this.hasFocus = true;
+            }
+        }
+    }
+    else {
+        this.errDisplay.style.display = 'none';
+    }
+};
+InputUtil.prototype.setInitialFocus = function (input) {
+    if (this.hasFocus) return;
+    var node = document.getElementById(input);
+    if (node) {
+        if ((/^\s*$/).test(node.value)) {
+            node.focus();
+            this.hasFocus = true;
+        }
+    }
+};
+InputUtil.prototype.setError = function (input, errorMsg) {
+    if (!this.canDisplayError) {
+        throw new Error('Error element not present');
+    }
+    input.focus();
+
+    if (errorMsg) {
+        this.errLabel.innerHTML = errorMsg;
+    }
+    this.errLabel.setAttribute('for', input.id);
+    this.errDisplay.style.display = '';
+};
+InputUtil.makePlaceholder = function (input) {
+    var ua = navigator.userAgent;
+
+    if (ua != null && 
+        (ua.match(/MSIE 9.0/) != null || 
+         ua.match(/MSIE 8.0/) != null ||
+         ua.match(/MSIE 7.0/) != null)) {
+        var node = document.getElementById(input);
+        if (node) {
+            var placeholder = node.getAttribute("placeholder");
+            if (placeholder != null && placeholder != '') {
+                var label = document.createElement('input');
+                label.type = "text";
+                label.value = placeholder;
+                label.readOnly = true;
+                label.style.position = 'absolute';
+                label.style.borderColor = 'transparent';
+                label.className = node.className + ' hint';
+                label.tabIndex = -1;
+                label.onfocus = function () { this.nextSibling.focus(); };
+
+                node.style.position = 'relative';
+                node.parentNode.style.position = 'relative';
+                node.parentNode.insertBefore(label, node);
+                node.onkeyup = function () { InputUtil.showHint(this); };
+                node.onblur = function () { InputUtil.showHint(this); };
+                node.style.background = 'transparent';
+
+                node.setAttribute("placeholder", "");
+                InputUtil.showHint(node);
+            }
+        }
+    }
+};
+InputUtil.focus = function (inputField) {
+    var node = document.getElementById(inputField);
+    if (node) node.focus();
+};
+InputUtil.hasClass = function(node, clsName) {
+    return node.className.match(new RegExp('(\\s|^)' + clsName + '(\\s|$)'));
+};
+InputUtil.addClass = function(node, clsName) {
+    if (!this.hasClass(node, clsName)) node.className += " " + clsName;
+};
+InputUtil.removeClass = function(node, clsName) {
+    if (this.hasClass(node, clsName)) {
+        var reg = new RegExp('(\\s|^)' + clsName + '(\\s|$)');
+        node.className = node.className.replace(reg, ' ');
+    }
+};
+InputUtil.showHint = function (node, gotFocus) {
+    if (node.value && node.value != '') {
+        node.previousSibling.style.display = 'none';
+    }
+    else {
+        node.previousSibling.style.display = '';
+    }
+};
+InputUtil.updatePlaceholder = function (input, placeholderText) {
+    var node = document.getElementById(input);
+    if (node) {
+        var ua = navigator.userAgent;
+        if (ua != null &&
+            (ua.match(/MSIE 9.0/) != null ||
+            ua.match(/MSIE 8.0/) != null ||
+            ua.match(/MSIE 7.0/) != null)) {
+            var label = node.previousSibling;
+            if (label != null) {
+                label.value = placeholderText;
+            }
+        }
+        else {
+            node.placeholder = placeholderText;
+        }
+    }
+};
+
+//]]>
+</script>
+
+
+        
+        <link rel="stylesheet" type="text/css" href="/adfs/portal/css/style.css?id=D74D4D6943F32AE6F7F11D14D601DBB0E1A58919176EE512150366B6279AAF99"><style>.illustrationClass {background-image:url(/adfs/portal/illustration/illustration.png?id=183128A3C941EDE3D9199FA37D6AA90E0A7DFE101B37D10B4FEDA0CF35E11AFD);}</style>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&amp;family=Roboto:ital,wght@0,400;1,700;1,900&amp;display=swap"><link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"><style type="text/css">.login-form-wrapper{padding-top:40px;padding-right:40px;padding-left:40px;padding-bottom:5px;}.login-form-legend{text-align: center;width: auto;margin:auto;font-size: calc(16px + (22 - 16) * ((100vw - 300px) / (1600 - 300)));font-weight: bold;padding-left: 15px;padding-right: 15px;}.login-signout-wrapper{padding:40px;}#submitButton{border-radius: 5px; background-color: #00ACC7; color: #fff; border-radius: 0; width:100%; font-weight:600;border:none;height:50px;margin-bottom:auto;}.login-passwordreset-wrapper{padding:10px;}.form-control{font-size:1.2rem;}.form-group.login-passwordreset-container input{height:50px; border:1px solid #000;}.login-passwordreset-message{color:#D40029; text-align:left;margin-left:10px; font-size:10px; font-family:Roboto-Condensed, sans-serif;font-weight:400;}.login-signout-container-message{color:#fff; font-family:Roboto-Condensed, sans-serif; font-size:24px; font-weight:bold;margin-bottom:30px;text-align:center;}.login-input{border-radius:0;height: 50px; box-shadow: 0px 4px 16px #455B6314;background-clip:unset;display:inline;}.login-input-username-passwordreset{border: 2px solid #000;border-radius:0; box-shadow: 0px 4px 16px #455B6314;background-clip:unset;display:inline;}.login-input-username-passwordreset-success{border: 2px solid #8BC34A; border-radius:0; box-shadow: 0px 4px 16px #455B6314;background-clip:unset;display:inline;}.login-input-username-passwordreset-fail{border: 2px solid #D40929; border-radius:0; box-shadow: 0px 4px 16px #455B6314;background-clip:unset;display:inline;}.login-input-username-passwordreset[readonly]{background-color:#fff;}.login-input::placeholder{ font-weight: 700; color: #595A5E; opacity: 0.56; font-size:18px;}input:-webkit-autofill::first-line {font-size: 1.2rem;}html{background:url(https://sts.aceservices.com/adfs/portal/images/login_Back
+apper.className = "login-signout-wrapper";
+            var signoutContainer = document.createElement("div");
+            signoutContainer.className = "login-signout-container";
+            var signoutMsg = document.createElement("div");
+            signoutMsg.className = "login-signout-container-message";
+            signoutMsg.innerText = "You are now logged off.";
+            var signoutLink = document.createElement("a");
+            signoutLink.id = "anchorBacktoLoginLink";
+            signoutLink.className = "btn login-signout-btn";
+            if (locationUrl.indexOf("npaceservices.com") > -1) {
+                signoutLink.href = "https://devarma.npaceservices.com/";
+            }
+            else {
+                signoutLink.href = "https://arma.aceservices.com/";
+            }
+
+            signoutLink.innerText = "SIGN BACK IN";
+            signoutContainer.appendChild(signoutMsg);
+            signoutContainer.appendChild(signoutLink);
+        }
+        else { //acenet only
+            //sign in vs signout vs password reset logic
+            newLoginFormWrapper.className = "login-signout-wrapper";
+            var signoutContainer = document.createElement("div");
+            signoutContainer.className = "login-signout-container";
+            var signoutMsg = document.createElement("div");
+            signoutMsg.className = "login-signout-container-message";
+            signoutMsg.innerText = "You are now logged off.";
+            var signoutLink = document.createElement("a");
+            signoutLink.id = "anchorBacktoLoginLink";
+            signoutLink.className = "btn login-signout-btn";
+            if (locationUrl.indexOf("npaceservices.com") > -1) {
+                signoutLink.href = "https://qaacenet.npaceservices.com/";
+            }
+            else {
+                signoutLink.href = "https://acenet.aceservices.com/";
+            }
+
+            signoutLink.innerText = "SIGN BACK IN";
+            signoutContainer.appendChild(signoutMsg);
+            signoutContainer.appendChild(signoutLink);
+
+            var iframeSignContainer = document.createElement("div");
+
+            if (locationUrl.indexOf("npaceservices.com") > -1) {
+                iframeSignContainer.innerHTML = '<iframe style="visibility: hidden; width: 1px; height: 1px;" src="https://qaacenet.npaceservices.com/?wa=wsignoutcleanup1.0" id="signoutFrame" class="signoutFrame"></iframe>';
+            }
+            else {
+                iframeSignContainer.innerHTML = '<iframe style="visibility: hidden; width: 1px; height: 1px;" src="https://acenet.aceservices.com/?wa=wsignoutcleanup1.0" id="signoutFrame" class="signoutFrame"></iframe>';
+            }
+
+        }
+       
+
+        var careCenterRow = document.createElement("div");
+        careCenterRow.className = "row";
+        careCenterRow.innerHTML = "<div class='col login-form-care-container'><div class='login-form-care-text'>Ace Retailer Care Center: (800) 777-6797</div><div class='login-form-care-text'>Ace Corporate and Vendor Care Center: (630) 990-6593</div></div>"
+      
+        newLoginFormWrapper.appendChild(signoutContainer);
+        contentColDiv.appendChild(newLoginFormWrapper);
+        contentCol.appendChild(contentColDiv);
+        contentRow.appendChild(contentCol);
+        newContainer.appendChild(headerRow);
+
+        //banner alert
+        newContainer.appendChild(bannerAlert);
+        //banner alert
+
+        newContainer.appendChild(contentRow);
+        newContainer.appendChild(careCenterRow);
+        //newContainer.appendChild(careCenterRow2);
+        newContainer.appendChild(iframeSignContainer);
+    }
+    //password reset
+    else if (typeof updatePasswordArea != 'undefined' && updatePasswordArea != null) {
+
+        var passwordResetFieldSet = document.createElement("fieldset");
+        passwordResetFieldSet.className = "login-form-container-password-reset";
+        var passwordResetLegend = document.createElement("legend");
+        passwordResetLegend.className = "login-form-legend";
+        passwordResetLegend.innerText = "Let's update your password.";
+
+        var headerMsg = document.createElement("div");
+        headerMsg.innerText = "Please use both upper/lower case with at least 8 characters.";
+        headerMsg.className = "login-form-password-reset-header";
+        //updatePasswordForm
+        ///adfs/portal/updatepassword
+
+        var updatePasswordForm = document.createElement("form");
+        updatePasswordForm.id = "updatePasswordForm";
+        updatePasswordForm.className = "login-form-password-reset";
+        updatePasswordForm.action = oldUpdatePasswordForm.action;
+        updatePasswordForm.method = "POST";
+        updatePasswordForm.setAttribute("novalidate", "novalidate");
+        //updatePasswordForm.autocomplete = "off";
+
+        var userInputDiv = document.createElement("div");
+        userInputDiv.className = "form-group login-passwordreset-container";
+
+        var divError = document.createElement("div");
+        divError.id = "error";
+        divError.style.display = "none";
+        userInputDiv.appendChild(divError);
+
+        var userNamePasswordInputForm = document.createElement("input");
+        userNamePasswordInputForm.id = "userNameInput";
+        userNamePasswordInputForm.name = "UserName";
+        userNamePasswordInputForm.value = ""; //GetQueryStringByName('username')
+        userNamePasswordInputForm.style.display = "none";
+        userInputDiv.appendChild(userNamePasswordInputForm);
+
+        var userNamePasswordInput = document.createElement("input");
+        userNamePasswordInput.id = "userNameInputMan";
+        userNamePasswordInput.name = "UserNameMan";
+        userNamePasswordInput.type = "text";
+        userNamePasswordInput.placeholder = "User ID (example: jsmlt1)";
+        userNamePasswordInput.className = "form-control login-input-username-passwordreset";
+        userNamePasswordInput.spellcheck = false;
+        userNamePasswordInput.autocomplete = "username";
+        userNamePasswordInput.setAttribute("readonly", "");
+        userNamePasswordInput.setAttribute("onfocus", "this.removeAttribute('readonly')");
+
+        var userNamePasswordInputMessageDiv = document.createElement("div");
+        userNamePasswordInputMessageDiv.className = "login-passwordreset-message";
+        userNamePasswordInputMessageDiv.id = "divUserInputResetMessage";
+        userNamePasswordInputMessageDiv.style.visibility = "hidden";
+        userNamePasswordInputMessageDiv.innerText = "Enter valid user id.";
+
+        if (typeof errorText != 'undefined' && errorText != null && errorText.innerText.length > 0) {
+            userNamePasswordInputMessageDiv.innerText = "The user ID or password is incorrect.";
+            userNamePasswordInputMessageDiv.style.visibility = "visible";
+        }
+
+        //username querystring is no longer available after 2016
+        //var qstrUserName = GetQueryStringByName('username');
+        //var userId = qstrUserName.substring(qstrUserName.indexOf("\\") + 1, qstrUserName.length);
+        //userNamePasswordInput.value = userId;
+
+        userInputDiv.appendChild(userNamePasswordInput);
+        userInputDiv.appendChild(userNamePasswordInputMessageDiv);
+
+        var oldUserPasswordDiv = document.createElement("div");
+        oldUserPasswordDiv.className = "form-group login-passwordreset-container";
+        var oldUserPassword = document.createElement("input");
+        oldUserPassword.id = "oldPasswordInput";
+        oldUserPassword.name = "OldPassword";
+        oldUserPassword.type = "password";
+        oldUserPassword.placeholder = "Old password";
+        oldUserPassword.className = "form-control login-input-username-passwordreset";
+        oldUserPassword.maxLength = 128;
+        oldUserPassword.spellcheck = false;
+        oldUserPassword.autocomplete = "current-password";
+
+        oldUserPassword.setAttribute("onkeyup", "ValidatePasswordPattern(event, this, 'divOldPasswordResetMessage');");
+        oldUserPasswordDiv.appendChild(oldUserPassword);
+
+        var ol
+omizations onload.js end changes 
+
+//]]>
+</script>
+
+
+    
+ 
+
+</body></html>

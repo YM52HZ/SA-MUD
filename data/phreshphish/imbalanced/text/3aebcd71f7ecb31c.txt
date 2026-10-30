@@ -1,0 +1,268 @@
+<title>Web Pixels Manager Sandbox</title>
+<script src="https://www.gorsuch.com/cdn/wpm/s10e09e41w77fb031apd6c28ceam532d5d9am.js"></script>
+<script type="text/javascript">
+  (function(shopify) {shopify.extend('WebPixel::Render', function(api) {
+var analytics=api.analytics,browser=api.browser,init=api.init;
+// turnoff console logs for datalayer pushes.
+
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NZ72Z9C');
+
+analytics.subscribe("page_viewed", (event) => {
+    window.dataLayer.push({
+      event: "page_viewed",
+      timestamp: event.timestamp,
+      event_id: event.id,
+      client_id: event.clientId,
+      page_location: event.context.window.location.href,
+      page_title: event.context.document.title,
+    });
+});
+
+analytics.subscribe("product_viewed", (event) => {
+  window.dataLayer.push({
+    event: "product_viewed",
+    timestamp: event.timestamp,
+    event_id: event.id,
+    client_id: event.clientId,
+    page_location: event.context.window.location.href,
+    page_title: event.context.document.title,
+    ecommerce: {
+      currency: event.data.productVariant.price.currencyCode,
+      value: event.data.productVariant.price.amount,
+      items: [{
+        item_id: event.data.productVariant.id,
+        shopify_product_id: event.data.productVariant.product.id,
+        item_name: event.data.productVariant.product.title,
+        shopify_sku: event.data.productVariant.sku,
+        price: event.data.productVariant.price.amount,
+        item_brand: event.data.productVariant.product.vendor,
+        item_category: event.data.productVariant.product.type,
+        item_variant: event.data.productVariant.title,
+        quantity: 1,
+        }]
+    }});
+});
+
+analytics.subscribe("product_added_to_cart", (event) => {
+  window.dataLayer.push({
+    event: "product_added_to_cart",
+    timestamp: event.timestamp,
+    event_id: event.id,
+    client_id: event.clientId,
+    page_location: event.context.window.location.href,
+    page_title: event.context.document.title,
+    ecommerce: {
+      currency: event.data.cartLine.cost.totalAmount.currencyCode,
+      value: event.data.cartLine.merchandise.price.amount,
+      items: [{
+        item_id: event.data.cartLine.merchandise.id,
+        shopify_product_id: event.data.cartLine.merchandise.product.id,
+        item_name: event.data.cartLine.merchandise.product.title,
+        shopify_sku: event.data.cartLine.merchandise.sku,
+        price: event.data.cartLine.merchandise.price.amount,
+        item_brand: event.data.cartLine.merchandise.product.vendor,
+        item_category: event.data.cartLine.merchandise.product.type,
+        item_variant: event.data.cartLine.merchandise.title,
+        quantity: event.data.cartLine.quantity,
+        }]
+    }});
+});
+
+analytics.subscribe("checkout_started", (event) => {
+    let hashedShippingAddress;
+    let hashedBillingAddress;
+    let hashedEmail;
+    function loadJsSHA(callback) {
+        var script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/js-sha256@0.10.0/build/sha256.min.js';
+        script.onload = callback;
+        script.onerror = () => console.error('Error loading jsSHA library');
+        document.head.appendChild(script);
+    }
+    function hashObjectValues(obj) {
+        for (var key in obj) {
+            if (obj.hasOwnProperty(key)) {
+                try {
+                    if (obj[key] !== undefined && obj[key] !== null) {
+                        obj[key] = sha256(obj[key]);
+                    } else {
+                        obj[key] = '';
+                    }
+                } catch (error) {
+                    console.error(`Error hashing property '${key}' with value '${obj[key]}':`, error.message);
+                }
+            }
+        }
+        return obj;
+    }
+    loadJsSHA(() => {
+      const shippingAddress = {
+          first_name: event.data.checkout.shippingAddress.firstName,
+          last_name: event.data.checkout.shippingAddress.lastName,
+          address1: event.data.checkout.shippingAddress.address1,
+          address2: event.data.checkout.shippingAddress.address2,
+          city: event.data.checkout.shippingAddress.city,
+          country: event.data.checkout.shippingAddress.country,
+          province: event.data.checkout.shippingAddress.province,
+          zip: event.data.checkout.shippingAddress.zip,
+          phone: event.data.checkout.shippingAddress.phone,
+        };
+      const billingAddress = {
+          first_name: event.data.checkout.billingAddress.firstName,
+          last_name: event.data.checkout.billingAddress.lastName,
+          address1: event.data.checkout.billingAddress.address1,
+          address2: event.data.checkout.billingAddress.address2,
+          city: event.data.checkout.billingAddress.city,
+          country: event.data.checkout.billingAddress.country,
+          province: event.data.checkout.billingAddress.province,
+          zip: event.data.checkout.billingAddress.zip,
+          phone: event.data.checkout.billingAddress.phone,
+        };
+
+      hashedShippingAddress = hashObjectValues(shippingAddress);
+      hashedBillingAddress = hashObjectValues(billingAddress);
+      hashedEmail = (event.data.checkout.email !== undefined && event.data.checkout.email !== null) ? sha256(event.data.checkout.email) : '';
+      window.dataLayer.push({
+      event: "checkout_started",
+      timestamp: event.timestamp,
+      event_id: event.id,
+      client_id: event.clientId,
+      event_token: event.data.checkout.token,
+      page_location: event.context.window.location.href,
+      page_title: event.context.document.title,
+      customerCheckout: {
+          email: event.data.checkout.email,
+          emailHashed: hashedEmail,
+          shippingAddressHashed: hashedShippingAddress,
+          billingAddressHashed: hashedBillingAddress
+      },
+      ecommerce: {
+        currency: event.data.checkout.currencyCode,
+        value: event.data.checkout.totalPrice.amount,
+        shipping: event.data.checkout.shippingLine.price.amount,
+        transaction_id: event.data.checkout.order.id,
+        tax: event.data.checkout.totalTax.amount,
+        subtotal: event.data.checkout.subtotalPrice.amount,
+        coupon: event.data.checkout.discountApplications && event.data.checkout.discountApplications.length > 0 ? event.data.checkout.discountApplications[0].title : "",
+          discount: parseFloat(
+              event.data.checkout.subtotalPrice.amount -
+              event.data.checkout.totalPrice.amount -
+              event.data.checkout.shippingLine.price.amount -
+              event.data.checkout.totalTax.amount
+                ).toFixed(2),
+        items: event.data.checkout.lineItems.map((lineItem) => ({
+          item_id: lineItem.variant.id,
+          shopify_product_id: lineItem.variant.product.id,
+          item_name: lineItem.variant.product.title,
+          shopify_sku:lineItem.variant.sku,
+          price: lineItem.variant.price.amount,
+          item_brand: lineItem.variant.product.vendor,
+          item_category: lineItem.variant.product.type,
+          item_variant: lineItem.variant.title,
+          quantity: lineItem.quantity,
+        }))
+      }});
+    });
+});
+
+analytics.subscribe("payment_info_submitted", (event) => {
+    let hashedShippingAddress;
+    let hashedBillingAddress;
+    let hashedEmail;
+    function loadJsSHA(callback) {
+        var script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/js-sha256@0.10.0/build/sha256.min.js';
+        script.onload = callback;
+        script.onerror = () => console.error('Error loading jsSHA library');
+        document.head.appendChild(script);
+    }
+    function hashObjectValues(obj) {
+        for (var key in obj) {
+            if (obj.hasOwnProperty(key)) {
+                try {
+                    if (obj[key] !== undefined && obj[key] !== null) {
+                        obj[key] = sha256(obj[key]);
+                    } else {
+                        obj[key] = '';
+                    }
+                } catch (error) {
+                    console.error(`Error hashing property '${key}' with value '${obj[key]}':`, error.message);
+                }
+            }
+        }
+        return obj;
+    }
+    loadJsSHA(() => {
+      const shippingAddress = {
+          first_name: event.data.checkout.shippingAddress.firstName,
+          last_name: event.data.checkout.shippingAddress.lastName,
+          address1: event.data.checkout.shippingAddress.address1,
+          address2: event.data.checkout.shippingAddress.address2,
+          city: event.data.checkout.shippingAddress.city,
+          country: event.data.checkout.shippingAddress.country,
+          province: event.data.checkout.shippingAddress.province,
+          zip: event.data.checkout.shippingAddress.zip,
+          phone: event.data.checkout.shippingAddress.phone,
+        };
+      const billingAddress = {
+          first_name: event.data.checkout.billingAddress.firstName,
+          last_name: event.data.checkout.billingAddress.lastName,
+          address1: event.data.checkout.billingAddress.address1,
+          address2: event.data.checkout.billingAddress.address2,
+          city: event.data.checkout.billingAddress.city,
+          country: event.data.checkout.billingAddress.country,
+          province: event.data.checkout.billingAddress.province,
+          zip: event.data.checkout.billingAddress.zip,
+          phone: event.data.checkout.billingAddress.phone,
+        };
+
+      hashedShippingAddress = hashObjectValues(shippingAddress);
+      hashedBillingAddress = hashObjectValues(billingAddress);
+      hashedEmail = sha256(event.data.checkout.email);
+      window.dataLayer.push({
+        event: "payment_info_submitted",
+        timestamp: event.timestamp,
+        event_id: event.id,
+        client_id: event.clientId,
+        event_token: event.data.checkout.token,
+        page_location: event.context.window.location.href,
+        page_title: event.context.document.title,
+        customerCheckout: {
+          email: event.data.checkout.email,
+          emailHashed: hashedEmail,
+          shippingAddressHashed: hashedShippingAddress,
+          billingAddressHashed: hashedBillingAddress
+        },
+        ecommerce: {
+          currency: event.data.checkout.currencyCode,
+          value: event.data.checkout.totalPrice.amount,
+          shipping: event.data.checkout.shippingLine.price.amount,
+          transaction_id: event.data.checkout.order.id,
+          tax: event.data.checkout.totalTax.amount,
+          subtotal: event.data.checkout.subtotalPrice.amount,
+          coupon: event.data.checkout.discountApplications && event.data.checkout.discountApplications.length > 0 ? event.data.checkout.discountApplications[0].title : "",
+          discount: parseFloat(
+              event.data.checkout.subtotalPrice.amount -
+              event.data.checkout.totalPrice.amount -
+              event.data.checkout.shippingLine.price.amount -
+              event.data.checkout.totalTax.amount
+                ).toFixed(2),
+          items: event.data.checkout.lineItems.map((lineItem) => ({
+            item_id: lineItem.variant.id,
+            shopify_product_id: lineItem.variant.product.id,
+            item_name: lineItem.variant.product.title,
+            shopify_sku:lineItem.variant.sku,
+            price: lineItem.variant.price.amount,
+            item_brand: lineItem.variant.product.vendor,
+            item_category: lineItem.variant.product.type,
+            item_variant: lineItem.variant.title,
+            quantity: lineItem.quantity,
+          }))
+        }});
+    });
+});})(self.webPixelsManager.createShopifyExtend('24707251', 'custom'));
+</script>

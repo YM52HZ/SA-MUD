@@ -1,0 +1,34 @@
+<title pagetitle-directive="">Login - Webmail 7.0</title>
+<img class="navbar-logo" ng-src="/408a7ab/branding/hid-2422/images/navstatus-logo.png" alt="Webmail 7.0" src="/408a7ab/branding/hid-2422/images/navstatus-logo.png">
+<form role="form" ng-submit="signin(user)" class="ng-pristine ng-valid">
+    <div class="form-group">
+        <input type="text" class="form-control ng-pristine ng-untouched ng-valid" id="username" ng-model="user.username" placeholder="Email" aria-label="Email" ng-disabled="( loadingstatus !== '')" focus-directive="true">
+    </div>
+    <div class="form-group">
+        <input type="password" class="form-control ng-pristine ng-untouched ng-valid" id="password" ng-model="user.password" placeholder="Password" aria-label="Password" ng-disabled="( loadingstatus !== '')">
+    </div>
+    <div class="form-group" aria-live="assertive">
+        <button ng-if="( loadingstatus === '')" type="submit" class="btn btn-primary btn-lg btn-block ng-scope" translate="LANG_LOGIN_SIGN_IN">Log in</button>
+    </div>
+    <div class="clearfix">
+        <div ng-if="(degradedMode !== true)" class="login-forgot pull-right ng-scope">
+            <a ng-if="( loadingstatus === '') &amp;&amp; showForgotLink &amp;&amp; !customForgotPassURL" href="" ng-click="goToForgotPassword()" translate="LANG_LOGIN_FORGOT_PASSWORD" class="ng-scope">Forgot password?</a>
+        </div>
+    </div>
+</form>
+<div class="customSpaceLoginSocial ng-scope ng-isolate-scope" ng-if="customSpaceStatus.LoginSocial" customspace-directive="'LoginSocial'"><div class="ng-binding ng-scope">Follow us: </div>
+<div class="customSpaceTemplate ng-scope">
+	<a ng-href="https://www.facebook.com/earthlink/" target="_blank" class="socialItem facebook" ng-repeat="i in items" href="https://www.facebook.com/earthlink/">
+		<span class="fa fa-2x fa-facebook-square"></span>
+	</a><a ng-href="http://twitter.com/#!/earthlink" target="_blank" class="socialItem twitter" ng-repeat="i in items" href="http://twitter.com/#!/earthlink">
+		<span class="fa fa-2x fa-twitter-square"></span>
+	</a><a ng-href="https://www.youtube.com/user/earthlinkbiz" target="_blank" class="socialItem youtube" ng-repeat="i in items" href="https://www.youtube.com/user/earthlinkbiz">
+		<span class="fa fa-2x fa-youtube-square"></span>
+	</a>
+</div></div>
+<button ng-show="closebtn" type="button" class="btn btn-default closeModalBtn ng-binding" data-ng-click="callbackbuttonclose()" data-dismiss="modal">Close</button>
+<button ng-show="leftbtn" type="button" class="btn middleModalBtn leftbtn ng-binding ng-hide" ng-class="leftbtnAdditionalClasses ? leftbtnAdditionalClasses : 'middleModalBtn'" data-ng-click="callbackbuttonleft(); $event.stopPropagation()"></button>
+<button ng-show="middlebtn" type="button" class="btn middleModalBtn middlebtn ng-binding ng-hide" ng-class="middlebtnAdditionalClasses ? middlebtnAdditionalClasses : 'middleModalBtn'" data-ng-click="callbackbuttonmiddle(); $event.stopPropagation()"></button>
+<button ng-show="rightbtn" type="button" class="btn btn-primary rightbtn ng-binding ng-hide" ng-class="rightbtnAdditionalClasses ? rightbtnAdditionalClasses : ''" data-ng-click="callbackbuttonright(); $event.stopPropagation()" ng-disabled="rightbtnDisabled" style=""></button>
+<button ng-show="confirm" type="button" class="btn btn-primary confirm ng-binding ng-hide" data-ng-click="callbackbuttonright(); $event.stopPropagation()" style=""></button>
+<script src="408a7ab/require.js" data-main="408a7ab/main.js"></script>

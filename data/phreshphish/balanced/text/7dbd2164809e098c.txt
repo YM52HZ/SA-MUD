@@ -1,0 +1,27 @@
+<title>Sign In</title>
+<script>
+        var oAuthInfo = {"oauth_state":"azhUQcSKbS6hbUso1eF86PQ..v27Q83rBJUSu5Vi_6i7J0A8P0kN4PqqdnmNe7l8K9K3oBIseAuB2TaK1aIodRhLY1pI3SdVuU_lNRNls1-36N2lGoU4hQz066HejFuLsdJ38hsinBtH45jQMJL6c0Gs8ZiS7rbmi_RiUiFDFm7JaNae26Cf5lJi3c9PSM6x9bQ17BsydkAhqZcjlTAVJOL1Vx8lvLz6K0h-ZeBaD6nAL6-Rn_-Q0rZJcpcRRO1xzmW5LiQjbH9mXpLH0TBxvNT0GdVK55uO6WEtMmbvLSGS8Lpm04P-dUjVCUo6QxS-yTsKRjRdJAUJc1DYRWgh1L8Z2BM9othXQbwsz1-TYR8p0dam0HIr15G3nmXCt__V4_HZgzDHKlTTiSVVY4Wz7ojUwzB6WHRBZeR-qRpjIdqrcironaVFywUOpg3EBo60tBZ8AIX33ao25XQmun1-J0LA0plJnS1EIwHQSWKPK9sIjhxUCzfhF0hmFxsy-wCL3S2hPIG5MADF2ebNlAoAMjoSs51JEhUfMBx-DUL5UdFKtU6t8i-0aywXTUIeL9ZHiYgDB9mPSL4cSqScU7KH_","client_id":"arcgisinstantapps","appTitle":"ArcGIS Online Web App","locale":"en-us","persistOption":true,"showSocialLogins":true,"contextPath":"/sharing","appOrgInfo":{"id":"P3ePLMYs2RVChkJx","name":"Esri","description":"Esri publishes a set of ready-to-use maps and apps that are available as part of ArcGIS.  ArcGIS is a mapping platform that enables you to create interactive maps and apps to share within your organization or publicly.","thumbnail":"thumbnail.jpg"},"orgUrlBase":"maps.arcgis.com","helpBase":"https://doc.arcgis.com/en/arcgis-online/","socialProviders":["github","facebook","google","apple"],"originSignin":false,"isMfaRecoveryCodesEnabled":false,"customOrgLoginEnabled":false}
+    </script>
+<form class="container" id="oauth" name="f" method="POST" action="https://www.arcgis.com/sharing/oauth2/signin" novalidate="" autocomplete="off" spellcheck="false">
+                <input type="hidden" id="oauth_state" name="oauth_state" value="azhUQcSKbS6hbUso1eF86PQ..v27Q83rBJUSu5Vi_6i7J0A8P0kN4PqqdnmNe7l8K9K3oBIseAuB2TaK1aIodRhLY1pI3SdVuU_lNRNls1-36N2lGoU4hQz066HejFuLsdJ38hsinBtH45jQMJL6c0Gs8ZiS7rbmi_RiUiFDFm7JaNae26Cf5lJi3c9PSM6x9bQ17BsydkAhqZcjlTAVJOL1Vx8lvLz6K0h-ZeBaD6nAL6-Rn_-Q0rZJcpcRRO1xzmW5LiQjbH9mXpLH0TBxvNT0GdVK55uO6WEtMmbvLSGS8Lpm04P-dUjVCUo6QxS-yTsKRjRdJAUJc1DYRWgh1L8Z2BM9othXQbwsz1-TYR8p0dam0HIr15G3nmXCt__V4_HZgzDHKlTTiSVVY4Wz7ojUwzB6WHRBZeR-qRpjIdqrcironaVFywUOpg3EBo60tBZ8AIX33ao25XQmun1-J0LA0plJnS1EIwHQSWKPK9sIjhxUCzfhF0hmFxsy-wCL3S2hPIG5MADF2ebNlAoAMjoSs51JEhUfMBx-DUL5UdFKtU6t8i-0aywXTUIeL9ZHiYgDB9mPSL4cSqScU7KH_">
+                <input type="hidden" id="authorize" name="authorize" value="true">
+                <label class="field-icon">
+                    <input type="text" name="username" id="user_username" placeholder="Username" aria-label="Username" class="padding-left-2" autocomplete="off" autocorrect="off" autocapitalize="none" required="" aria-describedby="username-error">
+                </label>
+                <label class="field-icon">
+                    <input required="" type="password" name="password" id="user_password" placeholder="Password" aria-label="Password" class="padding-left-2" aria-describedby="password-error">
+                </label>
+                <div class="flex justify-end width-full">
+                    <button id="signIn" type="submit" class="btn btn-small btn-fill">Sign In</button>
+                    <button id="cancel" type="button" class="btn btn-small btn-fill btn-clear margin-left-half">Cancel</button>
+                </div>
+            </form>
+<a href="https://www.arcgis.com/sharing/oauth2/troubleshoot?oauth_state=azhUQcSKbS6hbUso1eF86PQ..v27Q83rBJUSu5Vi_6i7J0A8P0kN4PqqdnmNe7l8K9K3oBIseAuB2TaK1aIodRhLY1pI3SdVuU_lNRNls1-36N2lGoU4hQz066HejFuLsdJ38hsinBtH45jQMJL6c0Gs8ZiS7rbmi_RiUiFDFm7JaNae26Cf5lJi3c9PSM6x9bQ17BsydkAhqZcjlTAVJOL1Vx8lvLz6K0h-ZeBaD6nAL6-Rn_-Q0rZJcpcRRO1xzmW5LiQjbH9mXpLH0TBxvNT0GdVK55uO6WEtMmbvLSGS8Lpm04P-dUjVCUo6QxS-yTsKRjRdJAUJc1DYRWgh1L8Z2BM9othXQbwsz1-TYR8p0dam0HIr15G3nmXCt__V4_HZgzDHKlTTiSVVY4Wz7ojUwzB6WHRBZeR-qRpjIdqrcironaVFywUOpg3EBo60tBZ8AIX33ao25XQmun1-J0LA0plJnS1EIwHQSWKPK9sIjhxUCzfhF0hmFxsy-wCL3S2hPIG5MADF2ebNlAoAMjoSs51JEhUfMBx-DUL5UdFKtU6t8i-0aywXTUIeL9ZHiYgDB9mPSL4cSqScU7KH_&amp;forgotMy=username">Forgot username?</a>
+                &nbsp;or&nbsp;
+                <a href="https://www.arcgis.com/sharing/oauth2/troubleshoot?oauth_state=azhUQcSKbS6hbUso1eF86PQ..v27Q83rBJUSu5Vi_6i7J0A8P0kN4PqqdnmNe7l8K9K3oBIseAuB2TaK1aIodRhLY1pI3SdVuU_lNRNls1-36N2lGoU4hQz066HejFuLsdJ38hsinBtH45jQMJL6c0Gs8ZiS7rbmi_RiUiFDFm7JaNae26Cf5lJi3c9PSM6x9bQ17BsydkAhqZcjlTAVJOL1Vx8lvLz6K0h-ZeBaD6nAL6-Rn_-Q0rZJcpcRRO1xzmW5LiQjbH9mXpLH0TBxvNT0GdVK55uO6WEtMmbvLSGS8Lpm04P-dUjVCUo6QxS-yTsKRjRdJAUJc1DYRWgh1L8Z2BM9othXQbwsz1-TYR8p0dam0HIr15G3nmXCt__V4_HZgzDHKlTTiSVVY4Wz7ojUwzB6WHRBZeR-qRpjIdqrcironaVFywUOpg3EBo60tBZ8AIX33ao25XQmun1-J0LA0plJnS1EIwHQSWKPK9sIjhxUCzfhF0hmFxsy-wCL3S2hPIG5MADF2ebNlAoAMjoSs51JEhUfMBx-DUL5UdFKtU6t8i-0aywXTUIeL9ZHiYgDB9mPSL4cSqScU7KH_&amp;forgotMy=password">Forgot password?</a>
+<div class="privacy-link"><div class="font-size--3 text-right">
+  <a href="https://trust.arcgis.com/en/privacy/privacy-tab-intro.htm" target="_blank">
+      Privacy
+  </a>
+</div>
+</div>

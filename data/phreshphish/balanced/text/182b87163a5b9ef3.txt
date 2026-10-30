@@ -1,0 +1,121 @@
+<script async="" src="https://bat.bing.com/p/insights/s/0.8.19"></script>
+<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_ecbed230.js"></script>
+<script async="" src="https://bat.bing.com/p/insights/t/28481211"></script>
+<script async="true" src="https://tr.snapchat.com/config/com/74a00c7d-d3d4-41f9-90a4-09cb50ee8014.js?v=3.47.7-2506252108" crossorigin="anonymous"></script>
+<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MTc3NWUxZTAxMQ.js" data-id="CL46DJ3C77U0CK80E320"></script>
+<script async="" src="https://connect.facebook.net/signals/config/1044224040853002?v=2.9.220&amp;r=stable&amp;domain=printerval.com&amp;hme=6531127cc5702b048f1a4e2975833edefec3a60f8f391fe8ffb9a77b3d2626d1&amp;ex_m=83%2C143%2C124%2C18%2C117%2C58%2C40%2C118%2C64%2C57%2C131%2C72%2C13%2C82%2C26%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C133%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C134%2C206%2C155%2C52%2C211%2C208%2C209%2C45%2C170%2C25%2C61%2C215%2C214%2C158%2C28%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C27%2C24%2C110%2C106%2C105%2C125%2C63%2C127%2C126%2C41%2C108%2C50%2C100%2C12%2C130%2C37%2C197%2C199%2C165%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C68%2C74%2C76%2C89%2C116%2C119%2C38%2C90%2C19%2C17%2C94%2C59%2C31%2C121%2C120%2C122%2C113%2C20%2C30%2C49%2C88%2C129%2C29%2C180%2C151%2C86%2C109%2C67%2C98%2C44%2C39%2C96%2C97%2C102%2C48%2C14%2C104%2C95%2C55%2C43%2C46%2C0%2C80%2C132%2C1%2C101%2C11%2C99%2C255%2C195%2C141%2C183%2C176%2C9%2C47%2C75%2C53%2C123%2C56%2C93%2C71%2C70%2C42%2C114%2C69%2C66%2C60%2C92%2C85%2C35%2C115%2C32%2C87%2C10%2C135%2C221%2C220%2C222%2C227%2C228%2C229%2C225%2C217%2C157%2C193%2C216%2C218%2C257%2C196%2C144%2C187%2C172%2C153%2C254%2C138%2C161%2C145%2C178%2C152%2C185" async=""></script>
+<script src="https://connect.facebook.net/signals/config/1877191786387980?v=2.9.220&amp;r=stable&amp;domain=printerval.com&amp;hme=6531127cc5702b048f1a4e2975833edefec3a60f8f391fe8ffb9a77b3d2626d1&amp;ex_m=83%2C143%2C124%2C18%2C117%2C58%2C40%2C118%2C64%2C57%2C131%2C72%2C13%2C82%2C26%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C133%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C134%2C206%2C155%2C52%2C211%2C208%2C209%2C45%2C170%2C25%2C61%2C215%2C214%2C158%2C28%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C27%2C24%2C110%2C106%2C105%2C125%2C63%2C127%2C126%2C41%2C108%2C50%2C100%2C12%2C130%2C37%2C197%2C199%2C165%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C68%2C74%2C76%2C89%2C116%2C119%2C38%2C90%2C19%2C17%2C94%2C59%2C31%2C121%2C120%2C122%2C113%2C20%2C30%2C49%2C88%2C129%2C29%2C180%2C151%2C86%2C109%2C67%2C98%2C44%2C39%2C96%2C97%2C102%2C48%2C14%2C104%2C95%2C55%2C43%2C46%2C0%2C80%2C132%2C1%2C101%2C11%2C99%2C255%2C195%2C141%2C183%2C176%2C9%2C47%2C75%2C53%2C123%2C56%2C93%2C71%2C70%2C42%2C114%2C69%2C66%2C60%2C92%2C85%2C35%2C115%2C32%2C87%2C10%2C135" async=""></script>
+<script type="text/javascript">
+    let dataLayer = window.dataLayer || [];
+    window.dataLayer = window.dataLayer || [];
+    let pageType = "PRODUCT";
+    let metaPixelIds = "";
+    let totalValue = "";
+    let strCode = "";
+    let productSku = "";
+    let criteoProducts = [];
+    let google_tag_params = {
+        event: pageType,
+        items: []
+    };
+    if(window.dataLayer && metaPixelIds){
+        window.dataLayer.push({  'meta_pixel_ids': metaPixelIds });
+    }
+    if (productSku != '') {
+        google_tag_params.items = [{
+            id: productSku,
+            location_id: productSku,
+            google_business_vertical: 'custom'
+        }, {
+            id: productSku,
+            google_business_vertical: 'retail'
+        }];
+    }
+    if (totalValue != '') {
+        google_tag_params.value = totalValue;
+    }
+    if (strCode != '') {
+        let arrCode = strCode.split(",");
+        arrCode.forEach(function(code) {
+            google_tag_params.items.push({
+                id: code,
+                google_business_vertical: 'custom'
+            });
+            google_tag_params.items.push({
+                id: code,
+                google_business_vertical: 'retail'
+            });
+        });
+
+    }
+</script>
+<meta name="csrf-token" content="SArh7krbdPhKpLxoSzT8ypUPg5F3gAtCXU6TRlxl">
+<form id="logout-form" action="https://printerval.com/user/logout-customer" method="POST" style="display: none;">
+    <input type="hidden" name="_token" value="SArh7krbdPhKpLxoSzT8ypUPg5F3gAtCXU6TRlxl">
+</form>
+<a class="site-logo flex-b align-c" href="https://printerval.com" title="Printerval | Handmades, Personalized Custom Clothes &amp; Gifts">
+    <img src="https://assets.printerval.com/2025/06/11/printerval-284e67b0785551302edd9ae9c0327986.svg" alt="Printerval | Handmades, Personalized Custom Clothes &amp; Gifts" width="159" height="40">
+</a>
+<input id="js-input-action-link" type="hidden" name="action-link" value="https://printerval.com/search">
+<form id="js-search-form" class="form-search" method="post" action="/search-image" enctype="multipart/form-data">
+    <input id="js-search-text" class="form-control search-text search-text-header" autocomplete="off" type="text" value="" name="q" aria-label="search text">
+    <div class="form-searchbox-image-content" data-href="/search-image-url">
+        <input class="dragImageInput" type="file" id="dragImage" accept="image/*" name="file">
+        <input type="text" class="form-searchbox-image-input" placeholder="Paste image link" autocomplete="off" autocorrect="false">
+    </div>
+</form>
+<a class="customer-menu-item customer-login-link" href="https://printerval.com/user/sign-in?continue=https%3A%2F%2Fprinterval.com%2Fi-love-tiktok-funny-retro-social-media-fan-design-hoodies-p1227412113" rel="nofollow" style="display: flex;">
+<a class="customer-menu-item flex-b align-c flex-c customer-wishlist-link" href="https://printerval.com/wishlist" rel="nofollow" style="display: flex;">
+<a class="mini-cart-link flex-b align-c flex-c" href="/cart" id="mini-cart" rel="nofollow" aria-label="View cart">
+<img class="is-mobile menu-image" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/11/01/pullover-hoodie-mockup-featuring-an-autumn-outfit-m1272-049d2b3292c711914b30c3ab0d7016d0.png" alt="Order Tracking" loading="lazy" width="40" height="40">
+<a href="https://printerval.com/e-card" class="navigation-link">
+<img class="is-mobile menu-image" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/11/01/pullover-hoodie-mockup-featuring-an-autumn-outfit-m1272-049d2b3292c711914b30c3ab0d7016d0.png" alt="FREE E-Card" loading="lazy" width="40" height="40">
+<a ng-href="/black-sabbath-and-ozzy-osbourne-back-to-the-beginning-2025-event-tee-t-shirt-p1700282950?internal_source=unavailable-product" class="error-available-product-image" href="/black-sabbath-and-ozzy-osbourne-back-to-the-beginning-2025-event-tee-t-shirt-p1700282950?internal_source=unavailable-product">
+<img width="270" height="270" ng-src="https://assets.printerval.com/2025/07/07/686b8886c3fe92.64207402.webp" alt="Discover Black Sabbath And Ozzy Osbourne Back To The Beginning 2025 Event Tee T-shirt" src="https://assets.printerval.com/2025/07/07/686b8886c3fe92.64207402.webp">
+<a ng-href="/labubu-school-backpack-ready-for-school-p1703725866?internal_source=unavailable-product" class="error-available-product-image" href="/labubu-school-backpack-ready-for-school-p1703725866?internal_source=unavailable-product">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/11/6870ae96398416.57405474.jpg" alt="Discover Labubu School Backpack - Ready for School!" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/11/6870ae96398416.57405474.jpg">
+<img width="270" height="270" ng-src="https://assets.printerval.com/2025/06/23/6858bcb9773892.63579780.webp" alt="Discover Savannah Bananas Baseball Jersey Custom Party Black Name and Number" src="https://assets.printerval.com/2025/06/23/6858bcb9773892.63579780.webp">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2023/06/27/649a508cb398c2.03956488.jpg" alt="Discover Ozzy Osbourne shirt, Band Tee, Vintage Band Tee," src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2023/06/27/649a508cb398c2.03956488.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/15/mk-e1e5a75f0f17f3bd028979c11add7831.jpg" alt="Discover Personalized labubu Name Backpack" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/15/mk-e1e5a75f0f17f3bd028979c11add7831.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/07/22/669dfaa88f14a1.32013071.jpg" alt="Discover Hulk Hogan Real American 2024 Shirt,  Shirt T" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/07/22/669dfaa88f14a1.32013071.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/07/04/66864577ea79e8.85324438.jpg" alt="Discover Randy Rhoads and Ozzy Osbourne Poster, Wall Art Canvas Print, Art Poster for Gift, Home Decor Poster - No Frame" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/07/04/66864577ea79e8.85324438.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/17/personalized-labubu-name-backpack-ttd-1772025-d1d49df0cafe7eb73b1529a8cd7e514e.jpg" alt="Discover Personalized labubu Name Backpack" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/17/personalized-labubu-name-backpack-ttd-1772025-d1d49df0cafe7eb73b1529a8cd7e514e.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/02/07/65c34c843caac5.04658009.jpg" alt="Discover Buy One Get One Twin Onesie Set" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/02/07/65c34c843caac5.04658009.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/08/20/66c47bb480ba99.13162882.jpg" alt="Discover Black Sabbath Vintage Tour Shirt" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/08/20/66c47bb480ba99.13162882.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/11/black-sabbath-and-ozzy-osbourne-back-to-the-beginning-merch-event-3d-hoodie-mk-a9bbac2ddd031ef08b17b3f73701c237.jpg" alt="Discover Black Sabbath And Ozzy Osbourne Back To The Beginning Merch Event 3D Hoodie" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/11/black-sabbath-and-ozzy-osbourne-back-to-the-beginning-merch-event-3d-hoodie-mk-a9bbac2ddd031ef08b17b3f73701c237.jpg">
+<img width="270" height="270" ng-src="https://assets.printerval.com/2025/07/04/68674ce22ec442.11784542.webp" alt="Discover Alligator Alcatraz Everglades Florida Est 2025 Tshirt" src="https://assets.printerval.com/2025/07/04/68674ce22ec442.11784542.webp">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/asset/11561d0c0b010b0c190c111b561b1715574c4a4a4e4d4c4a48570a571114574f1c4a1d1a1d574d4a4f4c48484c4b4f4b571114271e0d1414001e0d1414564d4a4f4c48484c4b4f4b27114e0a085612081f" alt="Discover Custom Graphic Photo Vintage Washed Shirt, Family Bootleg Graphic Unisex T-Shirt" src="https://cdn.printerval.com/unsafe/540x540/asset/11561d0c0b010b0c190c111b561b1715574c4a4a4e4d4c4a48570a571114574f1c4a1d1a1d574d4a4f4c48484c4b4f4b571114271e0d1414001e0d1414564d4a4f4c48484c4b4f4b27114e0a085612081f">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/26/ozzy-osbourne-memorial-t-shirt-tribute-shirt-black-sabbath-nhc-26072025-4f8b8baae3fe8085251c3831060b1f3e.jpg" alt="Discover Ozzy Osbourne Memorial T-Shirt Tribute Shirt Black Sabbath" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2025/07/26/ozzy-osbourne-memorial-t-shirt-tribute-shirt-black-sabbath-nhc-26072025-4f8b8baae3fe8085251c3831060b1f3e.jpg">
+<img width="270" height="270" ng-src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/02/05/65c0657166c7d8.67416592.png" alt="Discover Rare Black Sabbath Band T-shirt Collection Gift For Fan Unisex S to 5XL" src="https://cdn.printerval.com/unsafe/540x540/assets.printerval.com/2024/02/05/65c0657166c7d8.67416592.png">
+<a href="/shipping-delivery-n7.html" target="_blank" rel="nofollow">Worldwide Shipping</a>
+<a href="/payment-methods-n653.html" target="_blank" rel="nofollow">Secure Payments</a>
+<a href="/returns-exchanges-policy-n651.html" target="_blank" rel="nofollow">Free Return</a>
+<a href="/contact-us" target="_blank" rel="nofollow">Local Support</a>
+<a href="/privacy-policy-n13.html" rel="nofollow" target="_blank">Privacy Policy</a>
+<a href="/terms-of-service-n5.html" rel="nofollow" target="_blank">Terms of Service</a>
+<li class="footer-nav-item"><a href="https://app.trustlock.co/verification/window/trust-badge-seal-business-TL-873835142819" style="margin-right: 12px;" target="_blank"><span contenteditable="false" tabindex="-1"><img alt="Trustlock" aria-label="Trustlock" data-widget="image" height="64" loading="lazy" src="https://cdn.printerval.com/unsafe/0x0/app.trustlock.co/images/Static//business-trust-seal-trust-lock.png" width="94"></span> </a> <a href="https://app.trustlock.co/verification/window/trust-badge-seal-privacy-TL-873835142819" target="_blank"> <span contenteditable="false" tabindex="-1"><img alt="Trustlock" aria-label="Trustlock" data-widget="image" height="64" loading="lazy" src="https://cdn.printerval.com/unsafe/160x160/app.trustlock.co/images/Static//privacy-trust-seal-trust-lock.png" width="94"></span> </a></li>
+<button class="button-open-ticket" onclick="window.open('/contact/ticket', '_blank');" style="float: left;background-color: aquamarine;">Open A Support Ticket</button>
+<div class="text-subscription-footer">By clicking Subscribe, you agree to our <a href="/privacy-policy-n13.html" target="_blank">Privacy Policy</a> and to receive our promotional emails (opt out anytime).</div>
+<script>
+    var baseUrl = 'https://printerval.com';
+    var customerConst = {
+        'sign_in_url': 'https://printerval.com/user/sign-in',
+        'profile_url': 'https://printerval.com/user/profile',
+        'order_list_url': 'https://printerval.com/user/order',
+        'logout_url': 'https://printerval.com/user/logout-customer',
+    };
+</script>
+<script src="https://www.paypal.com/sdk/js?components=buttons&amp;client-id=AbqgnSzA-Zq0DR4zUfN1Xh-vjQHfcM4cCg3YpoMR_m6exRxqzMwd4IOgrpMwqaHmsoNMSMEw-IZKBAJn&amp;commit=true&amp;currency=USD&amp;enable-funding=paylater" data-uid-auto="uid_bewiqxznbigmywsisqcayrpeksifvq"></script>
+<script src="https://printerval.com/modules/cart/js/mini-cart-header.js?v=20250726021050"></script>
+<script type="application/ld+json">
+        {"@context":"https:\/\/schema.org","@type":"WebSite","url":"https:\/\/printerval.com","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/printerval.com\/search?q={search_term_string}&utm_campaign=action_schema_markup"},"query-input":"required name=search_term_string"}}
+</script>
+<script type="text/javascript" src="https://printerval.com/modules/localization/js/app-module.js?v=20250726021050"></script>
+<script type="text/javascript" src="https://printerval.com/modules/localization/js/httprequest-interceptor.js?v=20250726021050"></script>
+<iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;" src="https://www.google.com/shopping/customerreviews/badge?usegapi=1&amp;merchant_id=398409240&amp;position=BOTTOM_LEFT&amp;origin=https%3A%2F%2Fprinterval.com&amp;gsrc=3p&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.iFs_Bhrqdio.O%2Fd%3D1%2Frs%3DAHpOoo-IvlQWaLHZdUKQFbafXd_3OEvU9Q%2Fm%3D__features__#_methods=onPlusOne%2C_ready%2C_close%2C_open%2C_resizeMe%2C_renderstart%2Concircled%2Cdrefresh%2Cerefresh&amp;id=I0_1753552322712&amp;_gfid=I0_1753552322712&amp;parent=https%3A%2F%2Fprinterval.com&amp;pfname=&amp;rpctoken=40042048" title="Google Customer Reviews"></iframe>
+<img src="https://t.co/1/i/adsct?bci=4&amp;dv=America%2FDenver%26en-US%2Cen%26na%26Win32%26255%261366%26768%262%2624%261366%26768%260%26unspecified&amp;eci=3&amp;event=%7B%7D&amp;event_id=e57d115a-e53a-4773-a8b0-80f6a3fc8494&amp;integration=gtm&amp;p_id=Twitter&amp;p_user_id=0&amp;pl_id=53a5a789-d144-46ee-a005-83c434cdb80e&amp;tw_document_href=https%3A%2F%2Fprinterval.com%2Fi-love-tiktok-funny-retro-social-media-fan-design-hoodies-p1227412113&amp;tw_iframe_status=0&amp;txn_id=ofymh&amp;type=javascript&amp;version=2.3.33" height="1" width="1" style="display: none;">
+<img src="https://analytics.twitter.com/1/i/adsct?bci=4&amp;dv=America%2FDenver%26en-US%2Cen%26na%26Win32%26255%261366%26768%262%2624%261366%26768%260%26unspecified&amp;eci=3&amp;event=%7B%7D&amp;event_id=e57d115a-e53a-4773-a8b0-80f6a3fc8494&amp;integration=gtm&amp;p_id=Twitter&amp;p_user_id=0&amp;pl_id=53a5a789-d144-46ee-a005-83c434cdb80e&amp;tw_document_href=https%3A%2F%2Fprinterval.com%2Fi-love-tiktok-funny-retro-social-media-fan-design-hoodies-p1227412113&amp;tw_iframe_status=0&amp;txn_id=ofymh&amp;type=javascript&amp;version=2.3.33" height="1" width="1" style="display: none;">
+<img src="https://bat.bing.com/action/0?ti=28481211&amp;tm=gtm002&amp;Ver=2&amp;mid=d111930c-7e74-4241-9aeb-008961c05197&amp;bo=1&amp;sid=3d458ca06a4911f0921401d7e43dfbe4&amp;vid=3d45c9906a4911f0a2ca9b3c0237d1ba&amp;vids=1&amp;msclkid=N&amp;pi=918639831&amp;lg=en-US&amp;sw=1366&amp;sh=768&amp;sc=24&amp;nwd=1&amp;p=https%3A%2F%2Fprinterval.com%2Fi-love-tiktok-funny-retro-social-media-fan-design-hoodies-p1227412113&amp;r=&amp;lt=1609&amp;evt=pageLoad&amp;sv=1&amp;cdb=AQAQ&amp;rn=258445" height="0" width="0" alt="">
+<div id="criteo-tags-div" style="display: none;">
+<iframe src="https://gum.criteo.com/syncframe?topUrl=printerval.com&amp;origin=onetag#{%22bundle%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22cw%22:true,%22optout%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22origin%22:%22onetag%22,%22tld%22:%22printerval.com%22,%22topUrl%22:%22printerval.com%22,%22version%22:%225_39_0%22,%22ifa%22:{%22identifierExtractor%22:{%22origin%22:0},%22value%22:null},%22lsw%22:true,%22pm%22:0}" id="criteo-syncframe-onetag" hidden="" sandbox="allow-scripts allow-same-origin" aria-hidden="true" title="Criteo GUM iframe"></iframe>
+</div>

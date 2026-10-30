@@ -1,0 +1,28 @@
+<title>
+    Aeries: Portals
+</title>
+<h1 id="district" class="truncate" style="text-align: center; margin-bottom: 0;">Palos Verdes Peninsula USD</h1>
+<form method="post" novalidate="novalidate">
+    <input id="checkCookiesEnabled" name="checkCookiesEnabled" type="hidden" value="true">         
+    <div id="credentials">
+        <div id="namepass">
+            <div id="name" class="username">
+                <input id="portalAccountUsername" name="portalAccountUsername" class="" type="email" maxlength="255" placeholder="Email" required="required" value="">												
+                <button id="next" type="button" class="btn btn-login">Next</button>
+            </div>
+            <div id="pass" class="password">
+                <i id="portalBackArrow" class="fa fa-chevron-left"></i>
+                <input id="portalAccountPassword" name="portalAccountPassword" class="" type="password" maxlength="255" placeholder="Password" required="required">
+                <input id="portalAccountUsernameLabel" name="portalAccountUsernameLabel" class="" maxlength="255" readonly="true">
+                <input id="g-recaptcha-request-token" name="g-recaptcha-request-token" type="hidden" value="">
+                <button id="LoginButton" name="submit" type="submit" class="btn btn-login" onclick="if(!isComplete()){ return false; }">Sign In</button>
+            </div>
+        </div>
+    </div>
+</form>
+<a href="LostPassword.aspx" id="forgotPassword" class="account-links">Forgot Password?</a>
+<a href="https://itunes.apple.com/us/app/aeries-mobile-portal/id1261483635?mt=8" target="_blank" class="apple-link"><img src="images/apple-store-badge.svg" onerror="this.src='images/apple-store-badge.png'; this.onerror=null;" alt="Aeries Student Information System"></a>
+<a href="https://play.google.com/store/apps/details?id=com.aeries.mobileportal" target="_blank" class="google-link"><img src="images/google-play-badge.svg" onerror="this.src='images/google-play-badge.png'; this.onerror=null;" alt="Aeries Student Information System"></a>
+<div class="g-recaptcha" data-sitekey="" data-callback="onSubmit" data-size="invisible">
+</div>
+<img src="images/AeriesSideByLogo.png" height="20" alt="" onclick="externalLink('https://www.aeries.com'); return false;" class="clickable">

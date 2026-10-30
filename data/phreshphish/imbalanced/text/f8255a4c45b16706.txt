@@ -1,0 +1,166 @@
+<title aria-label="ePro - /view/login/login.xhtml">ePro - /view/login/login.xhtml
+</title>
+<script type="text/javascript" src="https://www.googletagmanager.com/gtm.js?id=GTM-5Z92X6LL"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=explicit" async="true" defer="true"></script>
+<form id="homeLoginForm" name="homeLoginForm" method="post" action="/bso/view/login/login.xhtml" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="homeLoginForm" value="homeLoginForm">
+<input type="hidden" name="_csrf" value="76a897a1-3fd8-4517-b06c-3c2b0be94ad7">
+<input id="homeLoginForm:action" type="hidden" name="homeLoginForm:action" value="Go">
+<input id="homeLoginForm:loginId" type="text" name="homeLoginForm:loginId" class="login-input" maxlength="100">
+<input id="homeLoginForm:password" type="password" name="homeLoginForm:password" autocomplete="off" value="" maxlength="50" class="login-input">
+<button id="homeLoginForm:sign-in-dialog-btn" name="homeLoginForm:sign-in-dialog-btn" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only sign-in-btn sign-in-dialog-btn" onclick="submitLogin()" style="width: 100%" type="button"><span class="ui-button-text ui-c">Sign In</span></button>
+<div id="j_idt65" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-shadow ui-hidden-container register-dropdown-container ui-dialog-absolute" style="display:none">
+    <div class="ui-dialog-titlebar ui-widget-header ui-helper-clearfix ui-corner-top">
+        <span id="j_idt65_title" class="ui-dialog-title">Company Registration</span>
+        <a href="#" class="ui-dialog-titlebar-icon ui-dialog-titlebar-close ui-corner-all" aria-label="Close" title="Close">
+            <span class="ui-icon ui-icon-closethick"></span>
+        </a>
+    </div>
+    <div class="ui-dialog-content ui-widget-content" id="j_idt65_content">
+        <form id="registerForm" name="registerForm" method="post" action="/bso/view/login/login.xhtml" class="overlay-panel-form" enctype="application/x-www-form-urlencoded">
+            <input type="hidden" name="registerForm" value="registerForm">
+            <input type="hidden" name="_csrf" value="76a897a1-3fd8-4517-b06c-3c2b0be94ad7">
+            <div class="logo" style="text-align:center; max-width: fit-content; margin-left: auto; margin-right: auto;">
+                <img src="/bso/external/image.sdo?imageType=headerLogo" alt="Periscope Holdings | ">
+            </div>
+            <div class="register-main-content-header">
+                <span class="title-header">Create Your Supplier Account</span>
+            </div>
+            <div id="registerForm:registerMsgContainer" class="register-msg-container">
+                <div id="registerForm:registerErrorMessage" class="register-error-message"></div>
+            </div>
+            <div id="registerForm:registerSection" class="normal-register-section register-info">
+                <div class="input-group">
+                    <div class="left-tax-id input-top">
+                        <label id="registerForm:taxIdLabel" for="registerForm:taxId">Tax ID:</label>
+                        <input id="registerForm:taxId" name="registerForm:taxId" type="password" class="ui-password ui-inputfield ui-widget ui-state-default ui-corner-all register-input" style="border:none" autocomplete="one-time-code" maxlength="50">
+                        <span class="tax-id-toggle" aria-hidden="true" title="show/hide EIN/SSN"><i class="fa fa-eye"></i><i class="fa fa-eye-slash"></i></span>
+                    </div>
+                    <div class="right-tax-id input-top switch">
+                        <label class="sr-only" for="registerForm:j_idt59_input">Tax ID is EIN</label>
+                        <div id="registerForm:j_idt75" class="ui-inputswitch ui-widget ui-widget-content ui-corner-all tax-id-ssn">
+                            <div class="ui-inputswitch-off"><span>&nbsp;EIN&nbsp;</span></div>
+                            <div class="ui-inputswitch-on ui-state-active"><span>&nbsp;SSN&nbsp;</span></div>
+                            <div class="ui-inputswitch-handle ui-state-default "></div>
+                            <div class="ui-helper-hidden-accessible">
+                                <input id="registerForm:j_idt75_input" name="registerForm:j_idt75_input" type="checkbox" onchange="clearSSNToggleValidation()">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ssn-toggle">
+                    <div class="register-missing"><span class="tax-id-missing register-hide-error">Please enter a valid tax ID.</span></div>
+                    <div class="register-missing"><span class="tax-id-question-invalid register-hide-error">SSN is not allowed for international vendors.  Please select EIN</span></div>
+                </div>
+                <div class="company-name-input input-group">
+                    <label for="registerForm:companyName">Company Name:</label>
+                    <input id="registerForm:companyName" type="text" name="registerForm:companyName" class="register-input input-top" maxlength="75">
+                </div>
+                <div class="register-missing"><span class="company-name-missing register-hide-error">Please enter a valid company name.</span></div>
+                <div class="input-group email-address-input">
+                    <label for="registerForm:emailAddress">Email Address:</label>
+                    <input id="registerForm:emailAddress" type="text" name="registerForm:emailAddress" class="register-input" maxlength="75">
+                </div>
+                <div class="register-missing"><span class="email-address-missing register-hide-error">Please enter a valid company email address.</span></div>
+                <div class="input-group" style="padding-top:15px;">
+                    <label class="sr-only" for="registerForm:countryName">Select Country</label>
+                    <select id="registerForm:countryName" name="registerForm:countryName" size="1" style="width:100%; background-color: aliceblue;" onchange="clearSSNToggleValidation()">
+                        <option value="US">United States of America</option>
+                        <option value="CA">Canada</option>
+                        <option value="DE">Germany</option>
+                        <option value="DK">Denmark</option>
+                        <option value="IS">Israel</option>
+                        <option value="MX">Mexico</option>
+                        <option value="UK">United Kingdom</option>
+                    </select>
+                </div>
+                <div class="register-missing"><span class="country-missing register-hide-error">Please select a country.</span></div>
+                <div class="button-group sign-in-dialog-group">
+                    <button id="registerForm:register-btn" name="registerForm:register-btn" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only register-dialog-button btn-primary" onclick="submitRegisterForm()" type="button">
+                        <span class="ui-button-text ui-c">Register</span>
+                    </button>
+                </div>
+            </div>
+            <input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:1" value="stateless" autocomplete="off">
+        </form>
+    </div>
+</div>
+<form id="changePasswordForm" name="changePasswordForm" method="post" action="/bso/view/login/login.xhtml" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="changePasswordForm" value="changePasswordForm">
+<input type="hidden" name="_csrf" value="76a897a1-3fd8-4517-b06c-3c2b0be94ad7">
+<div id="changePasswordForm:dialogChangePassword" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-shadow ui-hidden-container change-password-dialog" style="display:none">
+<div class="ui-dialog-titlebar ui-widget-header ui-helper-clearfix ui-corner-top"><span id="changePasswordForm:dialogChangePassword_title" class="ui-dialog-title">Change Password</span></div>
+<div class="ui-dialog-content ui-widget-content" id="changePasswordForm:dialogChangePassword_content">
+<div id="changePasswordForm:changePasswordWordSection" class="change-password-credentials" style="padding:10px 10px;font-size:14px;color:#555;">
+                    To better serve you we have updated our system.<br>Please take a moment to update your password.
+                </div>
+<div class="old-password-input"><label for="changePasswordForm:oldpassword">Current Password</label><input id="changePasswordForm:oldpassword" name="changePasswordForm:oldpassword" type="password" class="ui-password ui-inputfield ui-widget ui-state-default ui-corner-all change-password-input" autocomplete="off"><script id="changePasswordForm:oldpassword_s" type="text/javascript">$(function(){PrimeFaces.cw("Password","widget_changePasswordForm_oldpassword",{id:"changePasswordForm:oldpassword"});});</script>
+</div>
+<div class="new-password-input"><label for="changePasswordForm:newPassword">New Password</label><input id="changePasswordForm:newPassword" name="changePasswordForm:newPassword" type="password" class="ui-password ui-inputfield ui-widget ui-state-default ui-corner-all change-password-input" autocomplete="off"><script id="changePasswordForm:newPassword_s" type="text/javascript">$(function(){PrimeFaces.cw("Password","widget_changePasswordForm_newPassword",{id:"changePasswordForm:newPassword"});});</script>
+</div>
+<div class="confirm-password-input"><label for="changePasswordForm:confirmPassword">Confirm Password</label><input id="changePasswordForm:confirmPassword" name="changePasswordForm:confirmPassword" type="password" class="ui-password ui-inputfield ui-widget ui-state-default ui-corner-all change-password-input" autocomplete="off"><script id="changePasswordForm:confirmPassword_s" type="text/javascript">$(function(){PrimeFaces.cw("Password","widget_changePasswordForm_confirmPassword",{id:"changePasswordForm:confirmPassword"});});</script>
+</div>
+<div id="changePasswordForm:changePasswordMsgContainer" class="change-password-msg-container"><div class="change-password-error-message"><div id="changePasswordForm:changePasswordErrorMessage"></div></div></div>
+<div class="ui-dialog-footer ui-widget-content"><div><script id="changePasswordForm:j_idt206" type="text/javascript">processChangePassword = function() {return PrimeFaces.ab({s:"changePasswordForm:j_idt206",f:"changePasswordForm",u:"changePasswordForm:changePasswordSection changePasswordForm:changePasswordMsgContainer",onst:function(cfg){startBlockUI('.change-password-credentials');$('#changePasswordForm\\:oldpassword').focus();;},onco:function(xhr,status,args,data){stopBlockUI();handleChangePasswordRequest(xhr, status, args);onChangePasswordShow();$('#changePasswordForm\\:oldpassword').focus();;},pa:arguments[0]});}</script><button id="changePasswordForm:j_idt207" name="changePasswordForm:j_idt207" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="PrimeFaces.bcn(this,event,[function(event){submitChangePassword()},function(event){PrimeFaces.ab({s:&quot;changePasswordForm:j_idt207&quot;,f:&quot;changePasswordForm&quot;});return false;}]);" type="submit"><span class="ui-button-text ui-c">Submit Password</span></button><script id="changePasswordForm:j_idt207_s" type="text/javascript">$(function(){PrimeFaces.cw("CommandButton","widget_changePasswordForm_j_idt207",{id:"changePasswordForm:j_idt207"});});</script><button id="changePasswordForm:j_idt208" name="changePasswordForm:j_idt208" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="PrimeFaces.ab({s:&quot;changePasswordForm:j_idt208&quot;,f:&quot;changePasswordForm&quot;});return false;" style="margin-right:14%;" type="submit"><span class="ui-button-text ui-c">Logout</span></button><script id="changePasswordForm:j_idt208_s" type="text/javascript">$(function(){PrimeFaces.cw("CommandButton","widget_changePasswordForm_j_idt208",{id:"changePasswordForm:j_idt208"});});</script></div></div></div>
+<input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:2" value="stateless" autocomplete="off">
+</form>
+<form id="form" name="form" method="post" action="/bso/view/login/login.xhtml" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="form" value="form">
+<input type="hidden" name="_csrf" value="76a897a1-3fd8-4517-b06c-3c2b0be94ad7">
+<input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:3" value="stateless" autocomplete="off">
+</form>
+<div class="main-title-box">
+<label class="main-title">
+                            San Bernardino County ePro
+                        </label>
+                        <label class="main-subtitle">
+                            ePro is the official Electronic Procurement system for San Bernardino County
+                        </label><button id="more-information-btn" name="more-information-btn" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only btn-primary more-information-btn" onclick="scrollToElement('message-container')" type="button"><span class="ui-button-text ui-c">More Information</span></button>
+<img class="main-image-background" src="/bso/external/image.sdo?imageType=loginPageImage" alt="PHI Primary Example">
+<script type="text/javascript">
+	var contextPath = '/bso';
+    var theURL = contextPath + "/external/userIdRequest.sdo";
+	$("#requestUserIdDialog").dialog({
+    autoOpen : false, 
+    modal : true, 
+    resizable: true,
+    draggable: true,
+    closeText: "",
+    height: 710,
+    width: 375,
+    dataType: 'json',
+    classes:{'ui-button': 'ui-modal-button'}, 
+    open: function(ev, ui){
+        $('#myIframe').attr('src', theURL);
+     }});
+});
+
+	function closeRequestUserId(){
+		$("#requestUserIdDialog").dialog("open");
+	}
+    function goToUrl(url) {
+        window.location.href = '/bso' + url;
+    }
+    function openWin(page)
+    {
+        window.status = "";
+        var myname = "MyNewWindow";
+        var strFeatures = "top=100,left=100,width=300,height=300,toolbar=no,menubar=no,location=no,scrollbars=yes,directories=no,resizable=yes";
+        window.open('/bso' +page, myname, strFeatures);
+    }
+
+    function completeRegistration()
+    {
+    	PF('continueRegisterOp').show();
+    }
+
+    function requestUserId()
+    {
+        $("#requestUserIdDialog").dialog("open");
+    }
+</script>
+<div id="categoryLinksContainer" class="category-links-container">
+    <div class="button-group">
+        <button class="register-dialog-button">Register</button>
+    </div>
+</div>

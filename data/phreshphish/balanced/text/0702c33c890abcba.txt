@@ -1,0 +1,25 @@
+<title>Osceola County Schools</title>
+<img src="https://osceola.focusschoolsoftware.com/focus/logo.png">
+<form id="main-login-form" class="login-form">
+    <input name="username" id="username-input" placeholder="Username" value="" onchange="fixUsernameInput()" class="form-input" autocorrect="off" autocapitalize="none" spellcheck="false" autofocus="">
+    <input name="password" type="password" placeholder="Password" class="form-input">
+    <a class="login-recovery" href="https://osceola.focusschoolsoftware.com/focus/auth/index.php?action=recovery&amp;recovery=password">Parents: Forgot Password?  /  Padres: ¿Olvidó su contraseña?</a>
+    <button class="ui large orange button form-button">Log In</button>
+</form>
+<a href="https://osceola.focusschoolsoftware.com/focus/auth/index.php?action=registration&amp;locale=en_US&amp;online_app=N&amp;return_to_login_page=0" target="_self"><img alt="" src="https://osceola.focusschoolsoftware.com/focus/asset.php?type=ck&amp;path=image/Create Account.png" style="width: 200px; height: 70px;"></a>
+<a href="https://osceola.focusschoolsoftware.com/focus/auth/index.php?action=login&amp;locale=en_US&amp;online_app=N&amp;return_to_login_page=0&amp;type=" target="_self"><img alt="" src="https://osceola.focusschoolsoftware.com/focus/asset.php?type=ck&amp;path=image/Add a Child.png" style="width: 200px; height: 70px;"></a>
+<a href="https://www.osceolaschools.net/domain/4873" target="_blank"><img alt="" src="https://osceola.focusschoolsoftware.com/focus/asset.php?type=ck&amp;path=image/Parent Portal Information Button.png" style="width: 200px; height: 70px;"></a>
+<input type="hidden" class="sso-auth-token" name="sso-auth-token">
+<input type="hidden" name="token" value="" placeholder="Password Again">
+
+				<button class="form-button">Reset Password</button>
+
+					<a href="#" class="action-link" data-template="login">Login</a>
+					<a href="https://osceola.focusschoolsoftware.com/focus" data-template="login">Login</a>
+					<a href="#" class="action-link" data-template="login">Login</a>
+					<a class="mobile-app-link" href="{{href}}" target="_blank">
+						<img class="mobile-app-icon" src="assets/login/android.png">
+					</a>
+			<div id="secret-form" class="form-container" style="text-align: center">
+			<div class="qr-code" data-qr="{{url}}"></div>
+				<a href="#" class="action-link back-to-login-link" data-template="login">{{#t}}Return to Login{{/t}}</a>

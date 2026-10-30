@@ -1,0 +1,301 @@
+<title>アクセス権がありません</title>
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-C1Q20M74SV"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C1Q20M74SV');
+</script>
+
+<a id="displayInformationUrl" href="javascript:openInformationModalWindow();">
+                お知らせ
+              </a>
+
+<a href="javascript:document.getElementById('logoutForm').submit();">
+                ログアウト
+              </a>
+
+<form id="logoutForm" method="post" action="//top/logout" target="_parent"><input type="hidden" name="REQUESTABLE_TOKEN_KEY" value=""></form>
+<form id="smartphoneForm" method="post" action="//main/changemode" target="_parent"><input type="hidden" name="REQUESTABLE_TOKEN_KEY" value=""></form>
+
+<script type="text/javascript">
+
+    function openInformationModalWindow() {
+
+    if ($("#displayInformation").hasClass("fw-disabled")) {
+      return;
+    }
+
+    var modalId = "informationPanel";
+
+    $('.jq-user-popup').hide();
+    $('.jq-popup-cartain').hide();
+
+        $("body").append('<div id="modal-overlay"></div>');
+    $("#modal-overlay").off().on("click", function() {
+      closeInformationModalWindow(modalId);
+    });
+
+        $.ajax({
+      type: "POST",
+      url: "//informationpopupajax/insertpopup",
+      async: false,
+      success: function(response){
+                $("#" + modalId).html(response);
+
+        var w = $(window).width();
+        var h = $(window).height();
+                var cw = $("#" + modalId).outerWidth();
+        var ch = $("#" + modalId).outerHeight();
+
+        if(ch < h && cw < w) {
+                    $("#" + modalId).css({"position":"fixed", "left": ((w - cw)/2) + "px", "top": ((h - ch)/2) + "px"});
+        } else {
+                    var top   = ch >= h ? $(window).scrollTop()+20 : $(window).scrollTop() + ((h - ch)/2);
+          var left  = cw >= w ? $(window).scrollLeft()+20 : $(window).scrollLeft() + ((w - cw)/2);
+          $("#" + modalId).css({position:"absolute", top: top + "px", left: left + "px"});
+        }
+
+                $("#" + modalId).fadeIn("fast");
+        $("#modal-overlay").show();
+      },
+      error: function() {
+        showExceptionMessage();
+      }
+    });
+  }
+
+    function removeBoldFromInformation (obj) {
+    $(obj).removeClass("fw-is-bold");
+  }
+
+    function moveInformationPage(pageNum) {
+    $("#informationPage").val(pageNum);
+
+    getRecordInformation();
+  }
+
+    function changeInformationFilter() {
+    $("#informationFilter").val($("#informationFilterInput").val());
+    $("#informationPage").val(0);
+
+    getRecordInformation();
+  }
+
+    function searchInformationSubmit(){
+    $("#informationSearchWord").val($("#informationSearchWordInput").val());
+    $("#informationPage").val(0);
+
+    getRecordInformation();
+  }
+
+    function cancelInformationSearch() {
+    $(".informationPanelInput").val("");
+    $("#informationFilterInput").prop("selectedIndex", 0);
+
+    getRecordInformation();
+  }
+
+    function getRecordInformation() {
+    showServerWaitOnPopup();
+
+    var formData = $("#InformationSearchCondition").serialize();
+    $.ajax({
+      type: "POST",
+      url: "//informationpopupajax/search",
+      data:formData,
+      async: true,
+      success: function(response){
+        updateRecordInformation(response);
+        hideServerWaitOnPopup();
+      },
+      error: function() {
+        showExceptionMessage();
+        hideServerWaitOnPopup();
+      }
+    });
+        $("#informationSearchWordInput").val($("#informationSearchWord").val());
+  }
+
+    function updateRecordInformation(response){
+    $('#recordInformationList').empty();
+    $(".informationPanelCheck").prop('checked',false);
+
+    insertRecordInformationText(response["recordInformation"]);
+    updatePager(response["currentPage"], response["recordInformation"].length);
+
+        if(response["isSearch"] === true){
+      $('#cancelInformationSearchButton').show();
+    } else {
+      $('#cancelInformationSearchButton').hide();
+    }
+  }
+
+    function insertRecordInformationText(information) {
+    $("#recordInformationRow").show();
+    for (var i = 0; i < information.length; i++) {
+      if(i < 10) {
+        var recordInfo = information[i];
+
+        var boldClass = "";
+        if(recordInfo.is_read === 0){
+          boldClass = "fw-is-bold";
+        }
+        var iconColorClass = "fw-cl-black";
+        if(recordInfo.is_lock === 0){
+          iconColorClass = "fw-cl-gray2";
+        }
+
+        var row = $("#recordInformationRow").clone();
+        var rowId = "recordInformationRow" + recordInfo.id;
+        row.attr('id', rowId);
+        row.appendTo($("#recordInformationList"));
+        $("#" + rowId + " .recordInformationRowCheck input").val(recordInfo.id).attr('name', 'informationCheckedId[]');
+        $("#" + rowId + " .recordInformationRowLock a").attr('href', 'javascript:toggleInformationLock(' + recordInfo.id + ');');
+        $("#" + rowId + " .recordInformationRowLock i").addClass(iconColorClass).attr('id', 'lockInfoIcon' + recordInfo.id);
+        $("#" + rowId + " .recordInformationRowDate div").addClass(boldClass).text(recordInfo.date);
+        $("#" + rowId + " .recordInformationRowTitle").attr('title',recordInfo.title);
+        $("#" + rowId + " .recordInformationRowTitle div").addClass(boldClass);
+        var titleUrl  = "//recordinformation/viewrecordinformation/recordInformationId/" + recordInfo.id;
+        $("#" + rowId + " .recordInformationRowTitle a").attr('href', titleUrl).text(recordInfo.title);
+        $("#" + rowId + " .recordInformationRowFrom").attr('title',recordInfo.from_name);
+        $("#" + rowId + " .recordInformationRowFrom div").text(recordInfo.from_name).addClass(boldClass);
+      }
+    }
+    $("#recordInformationRow").hide();
+  }
+
+    function updatePager(currentPage, selectCount) {
+    currentPage = parseInt(currentPage);
+    selectCount = parseInt(selectCount);
+    var lineCount = 10;
+
+    if (currentPage === 0) {
+      $("#first-page").addClass("fw-disabled");
+      $("#first-page>a").removeAttr("href");
+      $("#prev-page").addClass("fw-disabled");
+      $("#prev-page>a").removeAttr("href");
+    } else if(currentPage > 0) {
+      $("#first-page").removeClass("fw-disabled");
+      $("#first-page>a").attr("href", "javascript:moveInformationPage(0)");
+      $("#prev-page").removeClass("fw-disabled");
+      $("#prev-page>a").attr("href", "javascript:moveInformationPage(" + (currentPage-1) + ")");
+    }
+        if (selectCount > lineCount){
+      $("#next-page").removeClass("fw-disabled");
+      $("#next-page>a").attr("href", "javascript:moveInformationPage(" + (currentPage+1) + ")");
+      $("#last-page").removeClass("fw-disabled");
+      $("#last-page>a").attr("href", "javascript:moveInformationPage(-1)");
+    } else {
+      $("#next-page").addClass("fw-disabled");
+      $("#next-page>a").removeAttr("href");
+      $("#last-page").addClass("fw-disabled");
+      $("#last-page>a").removeAttr("href");
+    }
+
+  }
+
+    function toggleInformationLock(id) {
+    $("#lockInfoIcon" + id).toggleClass("fw-cl-black fw-cl-gray2");
+
+    $.ajax({
+      type: "POST",
+      url: "//informationpopupajax/togglelock" + "/recordInformationId/" + id,
+      async: true,
+      success: function(response){
+        if(!response["result"]){
+                    $("#lockInfoIcon" + id).toggleClass("fw-cl-black fw-cl-gray2");
+          alert(response["message"]);
+          getRecordInformation();
+        }
+      },
+      error: function() {
+        showExceptionMessage();
+        $("#lockInfoIcon" + id).toggleClass("fw-cl-black fw-cl-gray2");
+      }
+    });
+  }
+
+    function checkInformationAll(obj) {
+    var chk = $("input[name='informationCheckedId[]']");
+    if (chk.length > 0) {
+      chk.prop('checked', obj.checked);
+    }
+  }
+
+    function informationListExecute() {
+    showServerWaitOnPopup();
+
+    var formData = $("#InformationSearchCondition").serialize();
+    var executeType = $("#informationListExecuteType").val();
+
+    var url = "";
+    if(executeType == 3) {
+      url = "//informationpopupajax/deletelist";
+    } else {
+      url = "//informationpopupajax/changeisread";
+    }
+
+    $.ajax({
+      type: "POST",
+      url: url,
+      data:formData,
+      async: true,
+      success: function(response){
+        if(!response["result"]){
+          alert(response["message"]);
+          getRecordInformation();
+        }else{
+          updateRecordInformation(response);
+          updateUnreadCount(response["unread"]);
+          hideServerWaitOnPopup();
+        }
+      },
+      error: function() {
+        showExceptionMessage();
+        hideServerWaitOnPopup();
+      }
+    });
+  }
+
+    function updateUnreadCount(unreadCount) {
+    var header = top.frames[0].document.body;
+    if(parseInt(unreadCount) > 0) {
+      if(parseInt(unreadCount) > 99) {
+        unreadCount = '99+';
+      }
+      $('#unreadInformationCount', header).show().text(unreadCount);
+    } else {
+      $('#unreadInformationCount', header).hide();
+    }
+  }
+
+    function closeInformationModalWindow() {
+
+    var modalId = "informationPanel";
+    $("#" + modalId).fadeOut("fast",function(){
+      $('#modal-overlay').remove();
+      $("#" + modalId).empty();
+    });
+  }
+
+  $("#modal-overlay,#information-close-button").off().on("click", function(){
+
+    closeInformationModalWindow();
+
+  });
+
+    function showServerWaitOnPopup() {
+    $(document.activeElement).trigger("blur");
+    $('#cartainOnPopup').show().addClass("fw-bg-white fw-op06");
+    $('#waitServerMessageOnPopup').show();
+  }
+
+    function hideServerWaitOnPopup() {
+    $('#cartainOnPopup').hide();
+    $('#waitServerMessageOnPopup').hide();
+  }
+
+</script>

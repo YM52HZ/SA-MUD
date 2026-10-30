@@ -1,0 +1,435 @@
+<html lang="en" data-previous-scroll-y="-0px" class="sp-message-open"><head>
+    
+<script src="https://cp.transfermarkt.us/now.js"></script><script type="text/javascript" data-description="sourcepoint stub code">
+    !function () { var e = function () { var e, t = "__tcfapiLocator", a = [], n = window; for (; n;) { try { if (n.frames[t]) { e = n; break } } catch (e) { } if (n === window.top) break; n = n.parent } e || (!function e() { var a = n.document, r = !!n.frames[t]; if (!r) if (a.body) { var i = a.createElement("iframe"); i.style.cssText = "display:none", i.name = t, a.body.appendChild(i) } else setTimeout(e, 5); return !r }(), n.__tcfapi = function () { for (var e, t = arguments.length, n = new Array(t), r = 0; r < t; r++)n[r] = arguments[r]; if (!n.length) return a; if ("setGdprApplies" === n[0]) n.length > 3 && 2 === parseInt(n[1], 10) && "boolean" == typeof n[3] && (e = n[3], "function" == typeof n[2] && n[2]("set", !0)); else if ("ping" === n[0]) { var i = { gdprApplies: e, cmpLoaded: !1, cmpStatus: "stub" }; "function" == typeof n[2] && n[2](i) } else a.push(n) }, n.addEventListener("message", (function (e) { var t = "string" == typeof e.data, a = {}; try { a = t ? JSON.parse(e.data) : e.data } catch (e) { } var n = a.__tcfapiCall; n && window.__tcfapi(n.command, n.version, (function (a, r) { var i = { __tcfapiReturn: { returnValue: a, success: r, callId: n.callId } }; t && (i = JSON.stringify(i)), e.source.postMessage(i, "*") }), n.parameter) }), !1)) }; "undefined" != typeof module ? module.exports = e : e() }();
+</script>
+<script data-description="sourcepoint configuration">
+window._sp_ = {
+    config: {"accountId":1254,"propertyId":7435,"gdpr":{"consentLanguage":"en-US","targetingParams":{"acps":"false"}},"baseEndpoint":"https://cdn.privacy-mgmt.com","isSPA":true,"cpPropertyId":"c43c8c9c"}}
+</script>
+<script src="https://cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js" async=""></script>
+
+<script type="text/javascript" data-description="contentpass integration">
+    (function() {
+        var cpBaseUrl = 'https://cp.transfermarkt.us';
+        var cpController = cpBaseUrl + '/now.js';
+        var cpPropertyId = 'c43c8c9c';
+
+        !function(C,o,n,t,P,a,s){C['CPObject']=n;C[n]||(C[n]=function(){
+        (C[n].q=C[n].q||[]).push(arguments)});C[n].l=+new Date;a=o.createElement(t);
+        s=o.getElementsByTagName(t)[0];a.src=P;s.parentNode.insertBefore(a,s)}
+        (window,document,'cp','script',cpController);
+
+        !function(C,o,n,t,P){if(!C[n].patched){cp('extension','authenticate');P=C[n].q.push;
+        C[n].q.push=function(a){if(a[0]==='authenticate'){if((o['cookie']||'').indexOf('_cpauthhint=')===-1&&
+        !(C['localStorage']||{})['_cpuser']&&C.location.href.toLowerCase().indexOf('cpauthenticated')===-1){
+        t={isLoggedIn:function(){return false;},hasValidSubscription:function(){return false;}};
+        (typeof a[1]==='function'&&a[1](null,t));C[n].afp=true;P.apply(C[n].q,[['authenticate',null]]);
+        return t;}}P.apply(C[n].q,[a]);}}}
+        (window,document,'cp',false);
+
+        cp('create', cpPropertyId, {
+        baseUrl: cpBaseUrl
+        });
+
+        cp('render', {
+        onFullConsent: function() {
+            console.log('[DEMO] onFullConsent');
+        }
+        })
+    })()
+</script>
+
+<script type="text/javascript" data-description="contentpass sourcepoint fast path">
+(function () {
+    cp('authenticate', function(err, user) {
+        if (err || (!user.isLoggedIn() && !user.hasValidSubscription())) {
+        // console.log('[SPCP] Taking fast path');
+        (function spExecMsg() {
+            if (window._sp_ && window._sp_.executeMessaging) {
+            if (!window._sp_.config.isSPA) {
+                // console.warn('[SPCP] Sourcepoint not in SPA mode!');
+            } else if (window._sp_.version) {
+                // console.log('[SPCP] Sourcepoint already running');
+            } else {
+                // console.log('[SPCP] Starting Sourcepoint');
+                window._sp_.executeMessaging();
+            }
+            } else {
+            // console.log('[SPCP] Sourcepoint not loaded yet. Retrying.');
+            setTimeout(spExecMsg, 10);
+            }
+        })();
+        }
+    });
+    })();
+</script>
+    <meta charset="utf-8">
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="shortcut icon" sizes="192x192" href="/android-chrome-192x192.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=no">
+<meta name="keywords" content="Colombia,Colombia">
+<meta name="description" content="All information about Colombia () ➤ current squad with market values ➤ transfers ➤ rumours ➤ player stats ➤ fixtures ➤ news">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://tmssl.akamaized.net/images/tm_logo.png">
+<meta property="og:description" content="">
+<meta property="og:title" content="Colombia - Club profile ">
+<meta property="og:url" content="https://www.transfermarkt.us/colombia/startseite/verein/3816">
+<link hreflang="de" rel="alternate" href="https://www.transfermarkt.de/colombia/startseite/verein/3816">
+<link hreflang="de-LU" rel="alternate" href="https://www.transfermarkt.de/colombia/startseite/verein/3816">
+<link hreflang="de-AT" rel="alternate" href="https://www.transfermarkt.at/colombia/startseite/verein/3816">
+<link hreflang="de-CH" rel="alternate" href="https://www.transfermarkt.ch/colombia/startseite/verein/3816">
+<link hreflang="tr" rel="alternate" href="https://www.transfermarkt.com.tr/colombia/startseite/verein/3816">
+<link hreflang="it-CH" rel="alternate" href="https://www.transfermarkt.it/colombia/startseite/verein/3816">
+<link hreflang="it" rel="alternate" href="https://www.transfermarkt.it/colombia/startseite/verein/3816">
+<link hreflang="pl" rel="alternate" href="https://www.transfermarkt.pl/colombia/startseite/verein/3816">
+<link hreflang="en-GB" rel="alternate" href="https://www.transfermarkt.co.uk/colombia/startseite/verein/3816">
+<link hreflang="en-IE" rel="alternate" href="https://www.transfermarkt.co.uk/colombia/startseite/verein/3816">
+<link hreflang="es" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="es-ES" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="es-CL" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="es-VE" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="es-EC" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="es-CU" rel="alternate" href="https://www.transfermarkt.es/colombia/startseite/verein/3816">
+<link hreflang="nl" rel="alternate" href="https://www.transfermarkt.nl/colombia/startseite/verein/3816">
+<link hreflang="pt" rel="alternate" href="https://www.transfermarkt.pt/colombia/startseite/verein/3816">
+<link hreflang="ru" rel="alternate" href="https://www.transfermarkt.world/colombia/startseite/verein/3816">
+<link hreflang="fr-CH" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="fr" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="fr-CA" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="fr-CI" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="fr-LU" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="fr-BE" rel="alternate" href="https://www.transfermarkt.fr/colombia/startseite/verein/3816">
+<link hreflang="pt-BR" rel="alternate" href="https://www.transfermarkt.com.br/colombia/startseite/verein/3816">
+<link hreflang="en-US" rel="alternate" href="https:/
+r-dropdown .player {
+  padding-left: 0.9375rem;
+}*/
+
+.forward-button.svelte-bhaz9h {
+  background: var(--tm-grey);
+  cursor: pointer;
+  height: 40px;
+  position: relative;
+  width: 30px;
+}
+.forward-button.svelte-bhaz9h:hover {
+  background: #00aded;
+}
+.forward-button.svelte-bhaz9h:hover::before, .forward-button.svelte-bhaz9h:hover::after {
+  border-color: var(--tm-white);
+  content: "";
+}
+.forward-button.svelte-bhaz9h::before, .forward-button.svelte-bhaz9h::after {
+  border-right: 0.0625rem solid var(--tm-lightest-blue);
+  border-top: 0.0625rem solid var(--tm-lightest-blue);
+  content: "";
+  display: block;
+  height: 0.5625rem;
+  left: 0.1875rem;
+  position: absolute;
+  top: 1rem;
+  transform: rotate(45deg);
+  width: 0.5625rem;
+}
+.forward-button.svelte-bhaz9h::after {
+  left: 0.6875rem;
+}</style><style type="text/css">#sp_message_iframe_954094 { display:block; width: 100%; height: 100%; border: 0 none; } #sp_message_container_954094 { overflow:auto;-webkit-overflow-scrolling:touch; display: none; position: fixed; z-index: 2147483647; left: 0; right: 0; bottom: 0; top: 0; height: 100%; width: 100%; max-width: 100%; max-height: 100vh;}.sp-message-open { height: 100vh !important; width: 100vw !important } .sp-message-open body { overflow: hidden !important; position: fixed !important; margin-top: 0px !important; top: 0px !important; left: 0px !important; right: 0px !important; }</style></head><body data-db-name="us-der-titan" data-cmp-layer-id="910280" data-tm-tld="us" itemtype="http://schema.org/WebPage" itemscope="" class="desktop "><tm-consent type="adobe" no-checkbox="" embed="PHNjcmlwdCBhc3luYyBzcmM9Imh0dHBzOi8vYXNzZXRzLmFkb2JlZHRtLmNvbS83Y2FkY2E5NWRkOWEvY2Q0YWI4ODRkMjMxL2xhdW5jaC0wMTI3MmI0MDBjNjUubWluLmpzIj48L3NjcmlwdD4=" tm-components-version="1.342.0">
+<div><!----></div></tm-consent>
+
+    <script type="text/javascript" src="https://tmssl.akamaized.net//ads/ads.js"></script>
+    <script type="text/javascript">
+        window.tmGaId = "UA-3816204-13";
+
+        function sendIvwData() {}
+    </script>
+            <link rel="canonical" href="https://www.transfermarkt.us/kolumbien/startseite/verein/3816">
+    
+
+
+    
+                <tm-domain-note tm-components-version="1.342.0"><div><!----><!----></div></tm-domain-note>
+        <div id="main">
+                    <button id="back-to-top" title="Nach oben" style="right: 174.5px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17.795" height="10.009" viewBox="0 0 17.795 10.009">
+                    <path id="angle-up" d="M20.683,17.01a1.112,1.112,0,0,1-.786-.326l-7-7-7,7a1.112,1.112,0,1,1-1.573-1.573l7.785-7.785a1.112,1.112,0,0,1,1.573,0l7.785,7.785a1.112,1.112,0,0,1-.786,1.9Z" transform="translate(-4 -7)" fill="#fff"></path>
+                </svg>
+            </button>
+            <div class="werbung-skyscraper-left-bound-container">
+                            </div>
+            <div class="werbung-skyscraper-container">
+                <div class="werbung ad-placement-note werbung-skyscraper" data-ad-placement-note="Advertisement">
+  <div id="div-gpt-ad-skyscraper" style="min-width: 160px; min-height: 600px;"></div>
+</div>
+            </div>
+
+            <div class="werbung-skyscraperbtf-container" style="top: 2000px; display: block;">
+                            </div>
+        
+        <div id="tm-overlay"></div>
+
+                    <div class="tm-header__box">
+                <!-- logo  -->
+                <a href="/" class="tm-header__logo" onclick="tmEvent('hauptnavi', '/', 'TM-Logo');">
+                    <img src="https://tmsi.akamaized.net/head/tm_logo_rebrush.svg" height="62" width="156" title="Transfermarkt" alt="Transfermarkt">
+                </a>
+
+                <!-- domainswitcher  -->
+                <div class="domin-swicher">
+                    <tm-domain-switcher tld="us" translations="{&quot;chooseYourDomain&quot;:&quot;Choose your domain&quot;}"></tm-domain-switcher>
+                </div>
+
+                <!-- live -->
+                <tm-live-match-count class="tm-header__live" auto-request="" content="{&quot;liveMatches&quot;:&quot;Live matches&quot;,&quot;liveMatch&quot;:&quot;Live maches&quot;,&quot;live&quot;:&quot;Live&quot;}"></tm-live-match-count>
+
+                <!-- Search -->
+                                    <div class="tm-header__search " id="schnellsuche-platz">
+                        <form name="schnellsuche" id="schnellsuche" class="tm-header__form" action="/schnellsuche/ergebnis/schnellsuche">
+                            <input type="text" name="query" class="tm-header__input--search-field" onclick="" placeholder="Enter your search term" autocorrect="off" spellcheck="false" value="">
+                            <button type="submit" value="" class="tm-header__input--search-send" alt="search">
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+                                    <path d="M17.825,16.847 L14.28,13.303 C17.072,9.987 16.756,5.061 13.563,2.13 C10.37,-0.8 5.435,-0.695 2.37,2.37 C-0.695,5.435 -0.8,10.37 2.13,13.563 C5.061,16.756 9.987,17.072 13.303,14.28 L16.847,17.825 C17.121,18.069 17.538,18.057 17.797,17.797 C18.057,17.538 18.069,17.121 17.825,16.847 z M1.418,8.108 C1.417,4.413 4.412,1.417 8.107,1.416 C11.802,1.415 14.798,4.411 14.799,8.106 C14.799,11.801 11.804,14.797 8.108,14.797 C4.414,14.797 1.419,11.803 1.418,8.108 z" fill="#000"></path>
+                                </svg>
+                            </button>
+                        </form>
+                        <a href="/detailsuche/spielerdetail/suche" title="to detailed player search" id="detailsuche-head" class="tm-header__search-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0, 0, 18, 18">
+                                <path d="M3.138,3.558 C3.137,1.593 4.727,0 6.69,0 C8.652,-0 10.243,1.592 10.243,3.556 C10.243,5.521 8.653,7.113 6.69,7.113 C4.729,7.113 3.138,5.522 3.138,3.558 z M8.233,13.187 C8.261,11.778 8.861,10.442 9.893,9.486 C9.967,9.418 9.997,9.315 9.971,9.219 C9.946,9.119 9.863,9.044 9.76,9.03 C9.331,8.938 8.893,8.893 8.454,8.895 L4.906,8.895 C3.583,8.808 2.286,9.298 1.35,10.239 C0.414,11.179 -0.07,12.479 0.021,13.804 C-0.085,14.656 0.209,15.509 0.817,16.114 C1.425,16.72 2.279,17.009 3.13,16.897 L9.266,16.897 C9.372,16.895 9.467,16.831 9.508,16.732 C9.549,16.634 9.527,16.521 9.453,16.444 C8.665,15.544 8.232,14.387 8.236,13.191 z M17.805,17.804 C17.68,17.93 17.511,18 17.334,18 C17.158,18 16.989,17.93 16.864,17.804 L15.237,16.177 C13.686,17.242 11.58,16.949 10.378,15.501 C9.176,14.052 9.274,11.926 10.604,10.594 C11.934,9.263 14.058,9.165 15.505,10.368 C16.952,11.571 17.244,13.68 16.181,15.233 L17.805,16.866 C18.065,17.126 18.065,17.548 17.805,17.808 z M15.484,13.182 C15.484,11.911 14.455,10.881 13.186,10.881 C11.917,10.881 10.888,11.911 10.888,13.182 C10.888,14.452 11.917,15.482 13.186,15.482 C14.455,15.482 15.484,14.452 15.484,13.182 z" fill="#000"></path>
+                            </svg>
+                        </a>
+                    </div>
+                
+                <!-- login button -->
+                <div class="tm-header__login">
+                    <tm-userbox translations="{&quot;addFavorite&quot;:&quot;Add favourite&quot;,&quot;adminArea&quot;:&quot;Admin area&quot;,&quot;adminTools&quot;:&quot;Admin tools&quot;,&quot;allFavoriteLinkText&quot;:&quot;Go to all my favourite links&quot;,&quot;applyAsModOrDatascout&quot;:&quot;Apply as a moderator or datascout&quot;,&quot;checkAllNews&quot;:&quot;Check all news&quot;,&quot;checkAllRumours&quot;:&quot;Check all rumours&quot;,&quot;chooseYourDomain&quot;:&quot;Choose your domain&quot;,&quot;clickAgain&quot;:&quot;Click again to copy shortlink to your clipboard&quot;,&quot;clubBoard&quot;:&quot;Club forum&quot;,&quot;copied&quot;:&quot;Copied to your clipboard&quot;,&quot;copyLin
+                          <option value="2024">2024                                                    </option>
+                                                                                                    <option value="2023">2023                                                    </option>
+                                                                                                    <option value="2022">2022                                                    </option>
+                                                                                                    <option value="2021">2021                                                    </option>
+                                                                                                    <option value="2020">2020                                                    </option>
+                                                                                                    <option value="2019">2019                                                    </option>
+                                                                                                    <option value="2018">2018                                                    </option>
+                                                                                                    <option value="2017">2017                                                    </option>
+                                                                                                    <option value="2016">2016                                                    </option>
+                                                                                                    <option value="2015">2015                                                    </option>
+                                                                                                    <option value="2014">2014                                                    </option>
+                                                                                                    <option value="2013">2013                                                    </option>
+                                                                                                    <option value="2012">2012                                                    </option>
+                                                                                                    <option value="2011">2011                                                    </option>
+                                                                                                    <option value="2010">2010                                                    </option>
+                                                                                                    <option value="2009">2009                                                    </option>
+                                                                                                    <option value="2008">2008                                                    </option>
+                                                                                                    <option value="2007">2007                                                    </option>
+                                                                                                    <option value="2006">2006                                                    </option>
+                                                                                                    <option value="2005">2005                                                    </option>
+                                                                                                    <option value="2004">2004                                                    </option>
+                                                                                                    <option value="2003">2003                                                    </option>
+                                                                                                    <option value="2002">2002                                                    </option>
+                                                                                                    <option value="2001">2001                                                    </option>
+                                                                                                    <option value="2000">2000                                                    </option>
+                                                                                                    <option value="1999">1999                                                    </option>
+                                                                                                    <option value="1998">1998                                                    </option>
+                                                                                                    <option value="1997">1997                                                    </option>
+                                                                                                    <option value="1996">1996                                                    </option>
+                                                                                                    <option value="1995">1995                                                    </option>
+                                                                                                    <option value="1994">1994                                                    </option>
+                                                                                                    <option value="1993">1993                                                    </option>
+                                                                                                    <option value="1992">1992                                                    </option>
+                                                                                                    <option value="1991">1991                                                    </option>
+                                                                                                    <option value="1990">1990                                                    </option>
+                                                                                                    <option value="1989">1989                                                    </option>
+                                                                                                    <option value="1988">1988                                                    </option>
+                                                                                                    <option value="1987">1987                                                    </option>
+                                                                                                    <option value="1986">1986                                                    </option>
+                                                                                                    <option value="1985">1985                                                    </option>
+                                                                                                    <option value="1984">1984                                                    </option>
+                                                                                                    <option value="1983">1983                                                    </option>
+                                                                                                    <option value="1982">1982                                                    </option>
+                                 
+9)</td><td class="zentriert"><a title="Atlético Nacional" href="/atletico-nacional/startseite/verein/8172"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/8172.png?lm=1652382300" title="Atlético Nacional" alt="Atlético Nacional" class=""></a></td><td class="rechts hauptlink"><a href="/andres-felipe-roman/marktwertverlauf/spieler/552474">€1.40m</a></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">6</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/735573-1721090544.jpg?lm=1" title="Richard Ríos" alt="Richard Ríos" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/richard-rios/profil/spieler/735573">
+                Richard Ríos            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Defensive Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">Jun 2, 2000 (25)</td><td class="zentriert"><a title="Sociedade Esportiva Palmeiras" href="/se-palmeiras-sao-paulo/startseite/verein/1023"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/1023.png?lm=1411204983" title="Sociedade Esportiva Palmeiras" alt="Sociedade Esportiva Palmeiras" class=""></a></td><td class="rechts hauptlink"><a href="/richard-rios/marktwertverlauf/spieler/735573">€16.00m</a></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">16</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/262980-1693334146.jpg?lm=1" title="Jefferson Lerma" alt="Jefferson Lerma" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/jefferson-lerma/profil/spieler/262980">
+                Jefferson Lerma            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Defensive Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">Oct 25, 1994 (30)</td><td class="zentriert"><a title="Crystal Palace" href="/crystal-palace/startseite/verein/873"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/873.png?lm=1457723287" title="Crystal Palace" alt="Crystal Palace" class=""></a></td><td class="rechts hauptlink"><a href="/jefferson-lerma/marktwertverlauf/spieler/262980">€10.00m</a></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">5</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/857948-1721724428.png?lm=1" title="Kevin Castaño" alt="Kevin Castaño" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/kevin-castano/profil/spieler/857948">
+                Kevin Castaño            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Defensive Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">Sep 29, 2000 (24)</td><td class="zentriert"><a title="CA River Plate" href="/club-atletico-river-plate/startseite/verein/209"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/209.png?lm=1645539487" title="CA River Plate" alt="CA River Plate" class=""></a></td><td class="rechts hauptlink"><a href="/kevin-castano/marktwertverlauf/spieler/857948">€8.00m</a></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">-</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/936981-1695368256.jpg?lm=1" title="Gustavo Puerta" alt="Gustavo Puerta" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/gustavo-puerta/profil/spieler/936981">
+                Gustavo Puerta            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Central Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">Jul 23, 2003 (21)</td><td class="zentriert"><a title="Hull City" href="/hull-city/startseite/verein/3008"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/3008.png?lm=1562662491" title="Hull City" alt="Hull City" class=""></a></td><td class="rechts hauptlink"><a href="/gustavo-puerta/marktwertverlauf/spieler/936981">€3.50m</a></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">-</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/260385-1736523995.JPG?lm=1" title="Rafael Carrascal" alt="Rafael Carrascal" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/rafael-carrascal/profil/spieler/260385">
+                Rafael Carrascal            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Central Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">Nov 26, 1992 (32)</td><td class="zentriert"><a title="CD América de Cali" href="/cd-america-de-cali/startseite/verein/2352"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/2352.png?lm=1433576334" title="CD América de Cali" alt="CD América de Cali" class=""></a></td><td class="rechts hauptlink"><a href="/rafael-carrascal/marktwertverlauf/spieler/260385">€350k</a></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">8</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/354145-1693158631.png?lm=1" title="Jorge Carrascal" alt="Jorge Carrascal" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/jorge-carrascal/profil/spieler/354145">
+                Jorge Carrascal            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Attacking Midfield        </td>
+    </tr>
+</tbody></table>
+</td><td class="zentriert">May 25, 1998 (27)</td><td class="zentriert"><a title="Dynamo Moscow" href="/dinamo-moskau/startseite/verein/121"><img src="https://tmssl.akamaized.net//images/wappen/verysmall/121.png?lm=1597937447" title="Dynamo Moscow" alt="Dynamo Moscow" class=""></a></td><td class="rechts hauptlink"><a href="/jorge-carrascal/marktwertverlauf/spieler/354145">€7.00m</a></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Midfield"><div class="rn_nummer">10</div></td><td class="">
+<table class="inline-table">
+    <tbody><tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/88103-1720681352.jpg?lm=1" title="James Rodríguez" alt="James Rodríguez" class="bilderrahmen-fixed lazy lazy">        </td>
+        <td class="hauptlink">
+            <a href="/james-rodriguez/profil/spieler/88103">
+                James Rodríguez<span title="Team captain" cl
+a.de/" onclick="tmEvent('footer', 'projects', 'soccerdonna')" class="tm-footer__link">
+                            Soccerdonna.de                        </a>
+                        <a href="https://scoutastic.com/de/" onclick="tmEvent('footer', 'projects', 'scoutastic')" class="tm-footer__link">
+                            Scoutastic.com                        </a>
+                    </div>
+                </section>
+                        <section class="tm-footer__section-company-infos">
+                <span class="tm-footer__headline tm-footer__headline--medium">© Transfermarkt <span id="currentYear">2025</span></span>
+                <div class="tm-footer__company-wrapper">
+                    <a href="/intern/impressum" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'impressum')">
+                        Legal notice                    </a>
+                    <a href="/intern/web/datenschutz" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'data_protection')">
+                        Data protection                    </a>
+                    <a href="javascript:void(0)" class="cmp-link tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'privacy')">
+                        Privacy                    </a>
+                    <a href="javascript:void(0)" class="revoke-tracking tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'tracking_revocation')">
+                        Revoke Tracking                    </a>
+                    <a href="/intern/anb" class="tm-footer__link tm-footer__link--blue" onclick="tmEvent('footer', 'officials', 'general_conduct_of_use')">
+                        Site policy                    </a>
+                                    </div>
+            </section>
+        </section>
+    </section>
+    <script type="text/javascript">
+	if(typeof(adet) == "boolean" && adet == false){
+		img_src="/static/singlepictures/jk99hhfsdh209nbnkjldgh90sghfsdlk";
+	} else {
+		img_src="/static/singlepictures/jku90whjlkjbwbta1g4b8h89fh8sgh8d";
+	}
+	var elem = document.createElement("img");
+	document.body.appendChild(elem);
+	elem.src = img_src;
+</script><img src="/static/singlepictures/jk99hhfsdh209nbnkjldgh90sghfsdlk">
+
+    <tm-consent type="adition" no-checkbox="" embed="PHNjcmlwdCBzcmM9Imh0dHBzOi8vY3JlYXRpdmUtY2RuLm9kZHNzZXJ2ZS5jb20vbG9hZGVyLmpzP3B1Ymxpc2hlcj10bSIgYXN5bmM9ImFzeW5jIj48L3NjcmlwdD4=" tm-components-version="1.342.0"><div><!----></div></tm-consent><tm-consent type="adrenalead" no-checkbox="" embed="PHNjcmlwdCB0eXBlPSd0ZXh0L2phdmFzY3JpcHQnPgogICAgICAgICAgICB3aW5kb3cuX25BZHpxPXdpbmRvdy5fbkFkenF8fFtdOyhmdW5jdGlvbigpewogICAgICAgICAgICB3aW5kb3cuX25BZHpxLnB1c2goWydzZXRJZHMnLCc2OWE2ZjQxMzI0OTZkMmQxJ10pOwogICAgICAgICAgICB2YXIgZT0naHR0cHM6Ly9ub3RpZnB1c2guY29tL3NjcmlwdHMvJzsKICAgICAgICAgICAgdmFyIHQ9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnc2NyaXB0Jyk7CiAgICAgICAgICAgIHQudHlwZT0ndGV4dC9qYXZhc2NyaXB0JzsKICAgICAgICAgICAgdC5kZWZlcj10cnVlOwogICAgICAgICAgICB0LmFzeW5jPXRydWU7CiAgICAgICAgICAgIHQuc3JjPWUrJ25hZHotc2RrLmpzJzsKICAgICAgICAgICAgdmFyIHM9ZG9jdW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWUoJ3NjcmlwdCcpWzBdOwogICAgICAgICAgICBzLnBhcmVudE5vZGUuaW5zZXJ0QmVmb3JlKHQscyl9KSgpOwogICAgICAgIDwvc2NyaXB0Pg==" tm-components-version="1.342.0"><div><!----></div></tm-consent>    
+        <tm-modal id="tm-modal-revoke-tracking" additionalclose="Close">
+        <div class="tm-modal__headline">Revoke Tracking</div>
+        <p class="tm-modal__text">Sie haben erfolgreich Ihre Einwilligung in die Nutzung von Transfermarkt mit Tracking und Cookies widerrufen. Sie können sich jetzt zwischen dem Contentpass-Abo und der Nutzung mit personalisierter Werbung, Cookies und Tracking entscheiden.</p>
+    </tm-modal>
+
+<tm-consent type="footballco" no-checkbox="" embed="PHNjcmlwdCAgc3JjPSJodHRwczovL2xuZ3RkLmNvbS90cmFuc2Zlcm1hcmt0LmpzIiBhc3luYz0iYXN5bmMiPjwvc2NyaXB0Pg==" tm-components-version="1.342.0"><div><!----></div></tm-consent>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/subnavigation/bundle.js"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/assets/aa69c6e9c51f1e811847082c63633956/gridview/jquery.yiigridview.js?lm=1752403903"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/final-formation/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/matches-slider/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/relevant-news/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/staff-slider/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/ground-hopping/bundle.js"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/custom/vendors.min.js?lm=1752403903"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/domain-switcher/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/quick-select-bar/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/userbox/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/live-match-count/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/domain-note/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/consent/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/modal/bundle.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+	var loginUrl='/profil/login';
+	var onlyDE = '';
+	var onlyMobile = '';
+	var onlyTablet = '';
+	var getUserID = '';
+
+oddsServe("567ae98c20cdc53d427f9993d7c2098c", -1);
+jQuery(function($) {
+jQuery('#yw1').yiiGridView({'ajaxUpdate':['yw1'],'ajaxVar':'ajax','pagerClass':'pager','loadingClass':'grid\x2Dview\x2Dloading','filterClass':'filters','tableClass':'items','selectableRows':1,'enableHistory':false,'updateSelector':'\x7Bpage\x7D,\x20\x7Bsort\x7D','filterSelector':'\x7Bfilter\x7D','afterAjaxUpdate':function() {window.LazyLoadInstance.update(); tmTrackingAndAds();  trackLinks();  document.dispatchEvent(new CustomEvent("tmInitTooltip"));}});
+});
+/*]]>*/
+</script>
+
+
+
+<iframe style="display: none;" name="__tcfapiLocator"></iframe><div id="sp_message_container_954094" style="display: block;" aria-modal="true" aria-labelledby="sp_message_iframe_954094" role="dialog"><iframe src="https://cdn.privacy-mgmt.com/index.html?message_id=954094&amp;consentUUID=undefined&amp;preload_message=true&amp;hasCsp=true&amp;version=v1&amp;consent_origin=https%3A%2F%2Fcdn.privacy-mgmt.com%2Fconsent%2Ftcfv2&amp;mms_origin=https%3A%2F%2Fcdn.privacy-mgmt.com%2Fmms%2Fv2" id="sp_message_iframe_954094" title="Iframe title"></iframe></div></body></html>

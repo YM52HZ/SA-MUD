@@ -1,0 +1,68 @@
+<html><head>
+<title>essig.unipolsai.it</title>
+<script language="javascript">
+var globalFormId = 'auth_form';
+var globalSavePasswordCheckbox = null;
+var softTokenInput = null;
+var softTokenFieldId = "";
+var softTokenState = "";
+var challengeMode = false;
+
+function getUsernameInput() {
+    return getInputField("username");
+}
+
+function getPasswordInput() {
+    return getInputField("password");
+}
+
+function OnSubmit() {
+    var form = document.getElementById(globalFormId);
+    if (form == null) {
+        return;
+    }
+    try {
+        if (externalWebHost.isAvailable()) {
+            var usernameInput = getUsernameInput();
+            if (null != usernameInput && externalWebHost.hasWebLogonUserName()) {
+                externalWebHost.setWebLogonUserName(usernameInput.value);
+            }
+
+            var passwordInput = getPasswordInput();
+            if (null != passwordInput && externalWebHost.hasWebLogonPassword()) {
+                externalWebHost.setWebLogonPassword(passwordInput.value);
+            }
+        }
+    } catch (e) { }
+    return;
+}
+</script>
+</head>
+
+<body onload="OnLoad()">
+<table id="main_table" class="logon_page">
+<tbody><tr>
+        <td id="main_table_info_cell">
+    <form id="auth_form" name="e1" method="post" onsubmit="javascript: return masterSubmit(this);" autocomplete="off">
+    <table id="credentials_table">
+    <tbody><tr>
+        <td colspan="2" id="credentials_table_header">Sistema di autenticazione Unipol Assicurazioni:</td>
+    </tr>
+    <tr>
+        <td colspan="2" class="credentials_table_unified_cell"><label for="input_1" id="label_input_1">Username</label><input type="text" name="username" class="credentials_input_text" value="" id="input_1" autocomplete="off" autocapitalize="none"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="credentials_table_unified_cell"><label for="input_2" id="label_input_2">Password</label><input type="password" name="password" class="credentials_input_password" value="" id="input_2" autocomplete="off" autocapitalize="none"></td>
+    </tr>
+    <tr id="submit_row">
+        <td class="credentials_table_unified_cell"><input type="submit" class="credentials_input_submit" value="Logon"></td>
+    </tr>
+    </tbody></table>
+    <input type="hidden" name="vhost" value="standard">
+    </form>
+    </td>
+    </tr>
+</tbody></table>
+
+<div id="page_footer"><div>Unipol Assicurazioni S.p.A. Sede Legale: via Stalingrado, 45 - 40128 Bologna (Italia) - unipol@pec.unipol.it - tel. +39 051 5076111 - fax +39 051 5076666 Capitale sociale i.v. Euro 3.365.292.408,03 - Registro delle Imprese di Bologna, C.F. 00284160371 - P. IVA 03740811207 - R.E.A. 160304 Società iscritta all'Albo Imprese di Assicurazione e Riassicurazione Sez. I al numero disponibile presso il sito unipol.it/informazioni-societarie Capogruppo del Gruppo Assicurativo Unipol iscritto all'Albo delle società capogruppo al n. 046 - unipol.com - unipol.it</div></div>
+</body></html>

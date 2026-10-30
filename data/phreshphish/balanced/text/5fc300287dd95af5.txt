@@ -1,0 +1,89 @@
+<title>
+        How can I determine if an author is credible? - LibAnswers
+    </title>
+<img class="img-responsive" usemap="#s-la-headermap" name="banner" alt="Hofstra University: LibAnswers banner" id="s-la-banner-img" src="https://d1vbcbna54tygs.cloudfront.net/data/headers/390/Hofstra_Axinn_Library_header.png">
+<form method="get" class="navbar-form navbar-left" role="search" name="s-la-searchform" id="s-la-searchform-1618" action="/search/" aria-labelledby="s-la-content-search-query-1618">
+        <input type="hidden" name="t" value="0">
+        <div class="form-group">
+            <label for="s-la-content-search-query-1618" class="s-la-searchform-label sr-only control-label">Ask Another Question</label>
+            <div class="col-xs-9">
+                <input type="text" id="s-la-content-search-query-1618" class="s-la-content-search-query form-control" name="q" placeholder="Type your question" value="" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="s-la-content-search-query-1618_list" aria-describedby="s-la-content-search-query-1618_instructions"><ul id="s-la-content-search-query-1618_list" role="listbox" aria-label="Suggested results" class="s-ui-autocomplete-list hidden"></ul><div id="s-la-content-search-query-1618_instructions" aria-live="polite" class="sr-only">0 options available. Use up and down arrows to browse available options and enter to select one.</div>
+            </div>
+            <div class="col-xs-3 s-la-searchform-buttoncol">
+                <button type="submit" class="btn btn-default s-la-searchform-button">
+                                    Search
+                                </button>
+            </div>
+        </div>
+    </form>
+<input type="hidden" name="instid" value="390">
+<input type="hidden" name="quid" value="138">
+<input type="hidden" name="qlog" value="0">
+<input type="hidden" name="source" value="1">
+<input type="hidden" name="alt_auth_id" value="0">
+<input type="hidden" name="ip" value="1">
+<input class="form-control" type="text" id="pquestion_30164" name="pquestion" value="" autocomplete="" required="">
+<input class="form-control" type="email" id="pemail_30164" name="pemail" value="" maxlength="100" autocomplete="email" required="">
+<input class="form-control" type="text" id="pname_30164" name="pname" value="" maxlength="100" autocomplete="name">
+<div class="form-group val1_wrap ">
+        <label for="val1_30164" class="control-label ">
+        Are you an undergraduate, graduate student, or faculty member, or Other?<span class="reqnote"> *</span>
+    </label>
+        
+    <select class="form-control" name="val1" id="val1_30164" required="">
+        <option value="">Select One</option>
+                                    <option value="1">Undergraduate</option>
+                                                <option value="2">Graduate student</option>
+                                                <option value="3">Faculty member</option>
+                                                <option value="4">Administrator</option>
+                                                <option value="5">Staff</option>
+                                                <option value="6">Alumna/Alumnus</option>
+                                                <option value="7">Other</option>
+                        </select>
+
+    </div>
+                                                    <div class="form-group confem_wrap">
+                <div class="checkbox">
+            <label for="confem_30164">
+                <input type="checkbox" name="confem" id="confem_30164" value="1">
+                Receive an email confirmation of your submission.
+            </label>
+        </div>
+            </div>
+                                        </fieldset>
+        
+                <div class="sr-only s-la-askform-capt">
+            <label for="contact_me_by_fax_only">Leave this field blank</label>
+            <input id="contact_me_by_fax_only" type="text" value="" name="contact_me_by_fax_only" tabindex="-1" autocomplete="off">
+        </div>
+        
+        <div id="s-la-askform-reqnote_30164" class="s-la-askform-reqnote">
+            Fields marked with <span class="reqnote"> *</span> are required.
+        </div>
+        <div class="formlibcpt hidden">
+                    </div>
+
+                <div id="s-la-askform-buttons" class="form-group ">
+            <button id="s-la-askform-submit-30164" class="btn btn-primary s-la-askform-button" type="submit">
+                Submit Your Question
+            </button>
+                                </div>
+            </form>
+</div>
+
+<script>
+    var askform_30164_config = {
+        form_action: "https:\/\/libanswers.hofstra.edu\/form\/138\/ticket",
+        content_id: 30164,
+        queue_id: 138,
+        errormsg: {"emailaddress":"Invalid email address.","emailnotmatch":"The email addresses don't match. Please try again.","reqfields":"Please answer all required questions.","general":"Error: Please try again."},
+        translations: {"max_file_size":"Maximum file size"},
+        libauth_enabled: false,
+        libauth_authed: true,
+        autoReplySettings: {"type":0,"start":null,"end":null,"offhours":null,"captchaAlwaysOn":false,"libauth_enabled":false},
+        rules: []
+    };
+    var askform_30164 = new springSpace.la.askform(askform_30164_config);
+</script>
+
+<div id="s-la-footer-brand">Powered by <a href="https://springshare.com">Springshare</a>; All rights reserved.</div>

@@ -1,0 +1,8 @@
+<meta property="og:image" content="http://pct.wipo.int/ePCT//images/home/common/ogpImage.jpg">
+<title>ePCT</title>
+<input type="hidden" id="curtTime" name="curtTime" value="1755038203735">
+<input type="hidden" id="gvTimeZone" name="gvTimeZone" value="7200000">
+<button id="j_idt96:login_epct" name="j_idt96:login_epct" class="b-button b-button--is-type_primary" onclick="PrimeFaces.ab({s:&quot;j_idt96:login_epct&quot;});return false;" style="width: 200px;" type="submit"><span class="ui-button-text ui-c">Login to ePCT</span></button>
+<button id="get_started" name="get_started" class="b-button" onclick="document.location.href='/ePCT/about-newusers.xhtml?faces-redirect=true';" style="width: 200px;margin-right: 0" type="button"><span class="ui-button-text ui-c">Get started</span></button>
+<form id="j_idt248" name="j_idt248" method="post" action="/ePCT/about-epct.xhtml;jsessionid=8E8EF0B93BCB3C4C80953C2A3C55EA8B?jfwid=bb925773-3a5d-4fa4-9250-28f1d981c72d:0" enctype="application/x-www-form-urlencoded">
+<button id="j_idt248:btn_logout" name="j_idt248:btn_logout" class="b-button" data-pfconfirmcommand="PrimeFaces.bcn(this,event,[function(event){PrimeFaces.ab({s:&quot;j_idt248:btn_logout&quot;,f:&quot;j_idt248&quot;});return false;}]);" onclick="PrimeFaces.confirm({source:&quot;j_idt248:btn_logout&quot;,type:&quot;dialog&quot;,escape:true,header:&quot;Confirmation required&quot;,message:&quot;Do you want to logout from ePCT? Any unsaved changes will be lost.&quot;,icon:&quot;ui-icon-alert&quot;,beforeShow:&quot;&quot;});return false;" style="display:none;" type="submit"><span class="ui-button-text ui-c"></span></button>

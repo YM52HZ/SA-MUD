@@ -1,0 +1,19 @@
+<html><head>
+<title>Reliable ISP - You must be logged in to access this page.</title>
+<script type="text/javascript" language="JavaScript">
+if (self != top) { try { if (document.domain != top.document.domain) { throw "Clickjacking security violation! Please log out immediately!"; } } catch (e) { self.location = "/src/signout.php"; top.location = "/src/signout.php" } }
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js" type="text/javascript"></script>
+</head>
+
+<body id="pageLoginError">
+<div id="loginTitle"><h1>ERROR</h1></div>
+<div id="fieldsetContainer">
+<div id="fieldsetContents">
+<fieldset>
+<p id="text">You must be logged in to access this page.</p>
+<p id="link"><a href="/src/login.php" target="_top">Go to the login page</a></p>
+</fieldset>
+</div>
+</div>
+</body></html>

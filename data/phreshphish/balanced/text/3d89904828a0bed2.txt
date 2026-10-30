@@ -1,0 +1,784 @@
+<html lang="en"><head>
+      <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <link rel="icon" type="image/x-icon" href="https://tombs.extramilehabit.co.za/joomla/modules/vision/runtings.ico">
+      <link href="https://tombs.extramilehabit.co.za/joomla/modules/Mekhoa/styles.css" rel="stylesheet">
+      <style type="text/css">
+         /* Chart.js */
+         @-webkit-keyframes chartjs-render-animation {
+         from {
+         opacity: 0.99;
+         }
+         to {
+         opacity: 1;
+         }
+         }
+         @keyframes chartjs-render-animation {
+         from {
+         opacity: 0.99;
+         }
+         to {
+         opacity: 1;
+         }
+         }
+         .chartjs-render-monitor {
+         -webkit-animation: chartjs-render-animation 0.001s;
+         animation: chartjs-render-animation 0.001s;
+         }
+      </style>
+      <style type="text/css">
+         /* Chart.js */
+         @-webkit-keyframes chartjs-render-animation {
+         from {
+         opacity: 0.99;
+         }
+         to {
+         opacity: 1;
+         }
+         }
+         @keyframes chartjs-render-animation {
+         from {
+         opacity: 0.99;
+         }
+         to {
+         opacity: 1;
+         }
+         }
+         .chartjs-render-monitor {
+         -webkit-animation: chartjs-render-animation 0.001s;
+         animation: chartjs-render-animation 0.001s;
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c0]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c0] html[_ngcontent-c0] .clearfix[_ngcontent-c0] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c0] {
+         display: block;
+         }
+         .scroll-page[_ngcontent-c0] {
+         padding-top: 0;
+         box-sizing: border-box;
+         -webkit-box-sizing: border-box;
+         -moz-box-sizing: border-box;
+         -ms-box-sizing: border-box;
+         -o-box-sizing: border-box;
+         }
+         .scroll-page[_ngcontent-c0] .app-content[_ngcontent-c0] {
+         overflow: hidden;
+         min-height: calc(100vh - 226px);
+         }
+         @media (min-width: 460px) {
+         .scroll-page[_ngcontent-c0] .app-content[_ngcontent-c0] {
+         min-height: calc(100vh - 206px);
+         }
+         }
+         @media (min-width: 767px) {
+         .scroll-page[_ngcontent-c0] .app-content[_ngcontent-c0] {
+         min-height: calc(100vh - 203px);
+         }
+         }
+         @media (min-width: 926px) {
+         .scroll-page[_ngcontent-c0] .app-content[_ngcontent-c0] {
+         min-height: calc(100vh - 181px);
+         }
+         }
+         @media (min-width: 1440px) {
+         .scroll-page[_ngcontent-c0] .app-content[_ngcontent-c0] {
+         min-height: calc(100vh - 165px);
+         }
+         }
+         .scroll-page[_ngcontent-c0] app-footer[_ngcontent-c0] {
+         display: block;
+         height: 176px;
+         }
+         @media (min-width: 460px) {
+         .scroll-page[_ngcontent-c0] app-footer[_ngcontent-c0] {
+         height: 156px;
+         }
+         }
+         @media (min-width: 767px) {
+         .scroll-page[_ngcontent-c0] app-footer[_ngcontent-c0] {
+         height: 123px;
+         }
+         }
+         @media (min-width: 926px) {
+         .scroll-page[_ngcontent-c0] app-footer[_ngcontent-c0] {
+         height: 101px;
+         }
+         }
+         @media (min-width: 1440px) {
+         .scroll-page[_ngcontent-c0] app-footer[_ngcontent-c0] {
+         height: 85px;
+         }
+         }
+         app-header[_ngcontent-c0] {
+         display: block;
+         height: 50px;
+         }
+         @media (min-width: 768px) {
+         app-header[_ngcontent-c0] {
+         height: 80px;
+         }
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c1]:after,
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1]:after,
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] > ul[_ngcontent-c1]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c1] html[_ngcontent-c1] .clearfix[_ngcontent-c1],
+         *[_ngcontent-c1] html[_ngcontent-c1] .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1],
+         *[_ngcontent-c1] html[_ngcontent-c1] .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] > ul[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] *[_ngcontent-c1] html[_ngcontent-c1] .right[_ngcontent-c1] > ul[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] *[_ngcontent-c1] html[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] > ul[_ngcontent-c1] {
+         display: block;
+         }
+         .main-header[_ngcontent-c1] {
+         padding: 13px 0;
+         background: #006341;
+         position: fixed;
+         left: 0;
+         right: 0;
+         top: 0;
+         z-index: 1010;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] {
+         display: -webkit-box;
+         display: -ms-flexbox;
+         display: flex;
+         -moz-align-items: center;
+         -ms-align-items: center;
+         -o-align-items: center;
+         -webkit-box-align: center;
+         -ms-flex-align: center;
+         align-items: center;
+         position: relative;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] {
+         -webkit-box-flex: 1;
+         -ms-flex: 1;
+         flex: 1;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .hamburger-icon[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .logo[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] {
+         display: inline-block;
+         vertical-align: middle;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .hamburger-icon[_ngcontent-c1] {
+         position: relative;
+         width: 24px;
+         height: 24px;
+         margin-right: 10px;
+         cursor: pointer;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .hamburger-icon[_ngcontent-c1]:before {
+         content: url(https://tombs.extramilehabit.co.za/joomla/modules/MobiBurgerIcon.1552efd08ee686318796.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .logo[_ngcontent-c1] {
+         position: relative;
+         width: 24px;
+         height: 24px;
+         cursor: pointer;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .logo[_ngcontent-c1]:before {
+         content: url(https://tombs.extramilehabit.co.za/joomla/modules/logoBig.6565daa3d61b85155a08.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] {
+         position: fixed;
+         background: #fff;
+         left: 0
+n[_ngcontent-c1] {
+         position: relative;
+         width: 20px;
+         margin-right: 10px;
+         }
+         .main-header.un-auth[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] ul[_ngcontent-c1] li.contact-details[_ngcontent-c1] .icon[_ngcontent-c1]:before {
+         content: url(https://tombs.extramilehabit.co.za/joomla/modules/contact-blank-green.a180fba4b897921edd0b.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .main-header.un-auth[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] ul[_ngcontent-c1] li.contact-details[_ngcontent-c1] .details[_ngcontent-c1] {
+         display: inline-block;
+         }
+         .main-header.un-auth[_ngcontent-c1] .header-block[_ngcontent-c1] .right[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] .call[_ngcontent-c1] {
+         font-size: 1.125rem;
+         }
+         .sub-menu-mob[_ngcontent-c1] {
+         position: fixed;
+         left: 50px;
+         right: 0;
+         top: 0;
+         bottom: 0;
+         background: #fff;
+         z-index: 10000;
+         width: calc(100% - 50px);
+         transform: translate(100%);
+         -webkit-transform: translate(100%);
+         -moz-transform: translate(100%);
+         -ms-transform: translate(100%);
+         -o-transform: translate(100%);
+         transition: -webkit-transform 0.25s ease-in-out;
+         transition: transform 0.25s ease-in-out;
+         transition: transform 0.25s ease-in-out, -webkit-transform 0.25s ease-in-out;
+         -webkit-transition: transform 0.25s ease-in-out;
+         -moz-transition: transform 0.25s ease-in-out;
+         -ms-transition: transform 0.25s ease-in-out;
+         -o-transition: transform 0.25s ease-in-out;
+         border-left: 1px solid #bbb;
+         }
+         .sub-menu-mob.active[_ngcontent-c1] {
+         transform: translate(0);
+         -webkit-transform: translate(0);
+         -moz-transform: translate(0);
+         -ms-transform: translate(0);
+         -o-transform: translate(0);
+         }
+         .sub-menu-mob.active[_ngcontent-c1] .details[_ngcontent-c1] .sub-menu-close[_ngcontent-c1] {
+         display: block;
+         }
+         .sub-menu-mob[_ngcontent-c1] .details[_ngcontent-c1] {
+         padding: 50px 0 10px 0;
+         height: 100%;
+         position: relative;
+         }
+         .sub-menu-mob[_ngcontent-c1] .details[_ngcontent-c1] .mobile-header-menu[_ngcontent-c1] li.active[_ngcontent-c1] {
+         background-color: #eee;
+         }
+         .sub-menu-mob[_ngcontent-c1] .details[_ngcontent-c1] .sub-menu-close[_ngcontent-c1] {
+         position: absolute;
+         right: 100%;
+         top: 0;
+         width: 50px;
+         height: 50px;
+         background: #006341;
+         padding: 14px 0 0 14px;
+         cursor: pointer;
+         display: none;
+         }
+         .sub-menu-mob[_ngcontent-c1] .details[_ngcontent-c1] .sub-menu-close[_ngcontent-c1] .cross[_ngcontent-c1] {
+         width: 22px;
+         height: 22px;
+         display: block;
+         position: relative;
+         }
+         .sub-menu-mob[_ngcontent-c1] .details[_ngcontent-c1] .sub-menu-close[_ngcontent-c1] .cross[_ngcontent-c1]:before {
+         content: url(https://tombs.extramilehabit.co.za/joomla/modules/back.efe5f6f11bd3458f773b.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .sub-menu-mob[_ngcontent-c1] .menu-title[_ngcontent-c1] {
+         padding: 0 20px 0 40px;
+         line-height: 60px;
+         font-family: MarkProBold, Century Gothic, Helvetica, Arial, Any Sans Serif font;
+         font-weight: 700;
+         border-bottom: 1px solid #f9f9f9;
+         color: #333;
+         margin: 0;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] {
+         padding-left: 0;
+         list-style: none;
+         height: calc(100% - 62px);
+         overflow-y: auto;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] {
+         box-shadow: 0 1px 1px 0 #f0f0f0;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1]:last-child {
+         border-bottom: none;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] {
+         display: block;
+         line-height: 60px;
+         padding: 0 20px 0 40px;
+         text-decoration: none;
+         color: #333;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] .icon[_ngcontent-c1],
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] .text[_ngcontent-c1] {
+         display: inline-block;
+         vertical-align: middle;
+         line-height: 1;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] .icon[_ngcontent-c1] {
+         width: 16px;
+         margin-right: 17px;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] .icon.arrow-icon[_ngcontent-c1] {
+         position: relative;
+         float: right;
+         width: 10px;
+         margin: 24px 0 0;
+         }
+         .sub-menu-mob[_ngcontent-c1] ul[_ngcontent-c1] li[_ngcontent-c1] a[_ngcontent-c1] .icon.arrow-icon[_ngcontent-c1]:before {
+         content: url(https://tombs.extramilehabit.co.za/joomla/modules/Arrow.83ae2f145ac1d885f045.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         @media (min-width: 768px) {
+         .main-header[_ngcontent-c1] {
+         padding: 20px 0;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .hamburger-icon[_ngcontent-c1] {
+         display: none;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .logo[_ngcontent-c1] {
+         width: 40px;
+         height: 40px;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] {
+         position: static;
+         background: none;
+         left: auto;
+         top: auto;
+         height: auto;
+         padding: 0;
+         width: calc(100% - 45px);
+         transform: translate(0);
+         -webkit-transform: translate(0);
+         -moz-transform: translate(0);
+         -ms-transform: translate(0);
+         -o-transform: translate(0);
+         overflow: visible;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] .user-details[_ngcontent-c1] {
+         display: none;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] {
+         padding-left: 20px;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] > li[_ngcontent-c1] {
+         float: left;
+         border-bottom: none;
+         box-shadow: none;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] > li.mob-only[_ngcontent-c1] {
+         display: none;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] > li[_ngcontent-c1] > a[_ngcontent-c1] {
+         padding: 0 10px;
+         color: #fff;
+         line-height: 40px;
+         letter-spacing: 0.05px;
+         }
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] > li[_ngcontent-c1] > a.active[_ngcontent-c1],
+         .main-header[_ngcontent-c1] .header-block[_ngcontent-c1] .left[_ngcontent-c1] .main-nav[_ngcontent-c1] > ul[_ngcontent-c1] > li[_ngcontent-c1] > a[_ngcontent-c1]:hover {
+         color: #fff;
+         text-decoration: none;
+         font-family: MarkProMedium, Century Gothic, Helvetica, Arial, Any Sans Se
+translateY(100%);
+         -webkit-transform: translateY(100%);
+         -moz-transform: translateY(100%);
+         -ms-transform: translateY(100%);
+         -o-transform: translateY(100%);
+         transition: -webkit-transform 1s ease-in-out;
+         transition: transform 1s ease-in-out;
+         transition: transform 1s ease-in-out, -webkit-transform 1s ease-in-out;
+         -webkit-transition: transform 1s ease-in-out;
+         -moz-transition: transform 1s ease-in-out;
+         -ms-transition: transform 1s ease-in-out;
+         -o-transition: transform 1s ease-in-out;
+         }
+         .helpModal.display[_ngcontent-c11] {
+         transform: translate(0);
+         -webkit-transform: translate(0);
+         -moz-transform: translate(0);
+         -ms-transform: translate(0);
+         -o-transform: translate(0);
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c25]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c25] html[_ngcontent-c25] .clearfix[_ngcontent-c25] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c25] {
+         display: block;
+         }
+         .alert-container[_ngcontent-c25] {
+         transition: all 0.3s;
+         }
+         .alert-container[_ngcontent-c25] .hidden[_ngcontent-c25] {
+         display: none;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] {
+         display: -webkit-box;
+         display: -ms-flexbox;
+         display: flex;
+         -moz-align-items: center;
+         -ms-align-items: center;
+         -o-align-items: center;
+         -webkit-box-align: center;
+         -ms-flex-align: center;
+         align-items: center;
+         padding: 15px;
+         z-index: 99;
+         }
+         .alert-container[_ngcontent-c25] .message.error[_ngcontent-c25] {
+         background: rgba(170, 41, 48, 0.2);
+         }
+         .alert-container[_ngcontent-c25] .message.error[_ngcontent-c25] .linkText[_ngcontent-c25] {
+         color: #d22630;
+         cursor: pointer;
+         }
+         .alert-container[_ngcontent-c25] .message.lock[_ngcontent-c25] {
+         background: rgba(170, 41, 48, 0.2);
+         }
+         .alert-container[_ngcontent-c25] .message.lock[_ngcontent-c25] .linkText[_ngcontent-c25] {
+         color: #d22630;
+         cursor: pointer;
+         }
+         .alert-container[_ngcontent-c25] .message.success[_ngcontent-c25] {
+         background: rgba(120, 190, 32, 0.2);
+         }
+         .alert-container[_ngcontent-c25] .message.success[_ngcontent-c25] .linkText[_ngcontent-c25] {
+         color: #78be20;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .icon[_ngcontent-c25] {
+         width: 15px;
+         height: 15px;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .text[_ngcontent-c25] {
+         -webkit-box-flex: 1;
+         -ms-flex: 1;
+         flex: 1;
+         color: #333;
+         font-size: 0.875rem;
+         margin: 0 10px;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .errorIcon[_ngcontent-c25] {
+         position: relative;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .errorIcon[_ngcontent-c25]:before {
+         content: url(Error.63d9ff08640e6fe4b4ce.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .lockIcon[_ngcontent-c25] {
+         position: relative;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .lockIcon[_ngcontent-c25]:before {
+         content: url(lock-red.319a0379982a3f8b3521.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .successIcon[_ngcontent-c25] {
+         position: relative;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .successIcon[_ngcontent-c25]:before {
+         content: url(tick.dedda3af6506692a2642.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .closeIcon[_ngcontent-c25] {
+         position: relative;
+         cursor: pointer;
+         }
+         .alert-container[_ngcontent-c25] .message[_ngcontent-c25] .closeIcon[_ngcontent-c25]:before {
+         content: url(close-gray.4741697794b7aa526c3e.svg);
+         width: 100%;
+         height: 100%;
+         display: block;
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c9]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c9] html[_ngcontent-c9] .clearfix[_ngcontent-c9] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c9] {
+         display: block;
+         }
+         .overlay-loader[_ngcontent-c9] {
+         position: absolute;
+         left: 0;
+         bottom: 0;
+         right: 0;
+         top: 0;
+         z-index: 99;
+         width: 100%;
+         height: 100%;
+         color: #fff;
+         background: #009639;
+         border-radius: inherit;
+         cursor: not-allowed;
+         }
+         .delete[_ngcontent-c9] {
+         color: #d22630;
+         }
+         .edit[_ngcontent-c9] {
+         line-height: 20px;
+         }
+         .loader[_ngcontent-c9] {
+         position: absolute;
+         top: 50%;
+         z-index: 100;
+         transform: translate(-50%, -50%);
+         -webkit-transform: translate(-50%, -50%);
+         -moz-transform: translate(-50%, -50%);
+         -ms-transform: translate(-50%, -50%);
+         -o-transform: translate(-50%, -50%);
+         left: 50%;
+         line-height: 1;
+         width: 24px;
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c15]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c15] html[_ngcontent-c15] .clearfix[_ngcontent-c15] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c15] {
+         display: block;
+         }
+         .formInput.modalForm[_ngcontent-c15] {
+         max-width: 580px;
+         margin: auto;
+         top: 0;
+         bottom: 0;
+         left: 0;
+         right: 0;
+         }
+         .gd-form[_ngcontent-c15] {
+         text-align: center;
+         color: #979797;
+         }
+         .gd-secondary-btn[_ngcontent-c15] {
+         max-width: 185px;
+         padding: 0;
+         border: 2px solid #009639;
+         }
+         .gd-primary-btn[_ngcontent-c15] {
+         max-width: 300px;
+         }
+         .navigateCloseDiv[_ngcontent-c15] {
+         text-align: right;
+         margin: 20px 10px 20px 0;
+         }
+         .number-text[_ngcontent-c15] {
+         color: #009639;
+         font-size: 14px;
+         font-weight: 700;
+         text-decoration: underline;
+         }
+         @media screen and (max-width: 768px) {
+         .formInput.modalForm[_ngcontent-c15] {
+         max-width: auto;
+         padding: 10px;
+         }
+         .navigateCloseDiv[_ngcontent-c15] {
+         padding: 10px;
+         }
+         }
+      </style>
+      <style>
+         .clearfix[_ngcontent-c27]:after {
+         visibility: hidden;
+         display: block;
+         font-size: 0;
+         content: " ";
+         clear: both;
+         height: 0;
+         }
+         *[_ngcontent-c27] html[_ngcontent-c27] .clearfix[_ngcontent-c27] {
+         height: 1%;
+         }
+         .clearfix[_ngcontent-c27] {
+         display: block;
+         }
+         .component-container[_ngcontent-c27] {
+         margin: auto;
+         font-family: MarkPro, Century Gothic, Helvetica, Arial, Any Sans Serif font;
+         width: 100%;
+         background: #fff;
+         
+rcle>
+                                                      </svg>
+                                                   </app-spinner>
+                                                   </div>-->
+                                                <!---->
+                                                <!--<div _ngcontent-c9="" class="overlay-loader"></div>-->
+                                             </button>
+                                          </app-bottom-button>
+                                       </div>
+                                    </div>
+                                    <!---->
+                                    <div _ngcontent-c27="" class="registerBlock top-margin30">
+                                       <div _ngcontent-c27="" class="darkGreyText boldText">Register for the new online banking.</div>
+                                       <div _ngcontent-c27="" class="top-margin30">
+                                          <hr _ngcontent-c27="">
+                                          <div _ngcontent-c27="" class="gd-form-row">
+                                             <a _ngcontent-c27="" class="icon-field" href="javascript:void(0)">
+                                                <span _ngcontent-c27="" class="iconImg iconPPP"></span>
+                                                <div _ngcontent-c27="" class="registerHeadingText mediumText">Profile, PIN and password</div>
+                                                <div _ngcontent-c27="" class="registerText">Your old internet banking login details.</div>
+                                             </a>
+                                             <hr _ngcontent-c27="">
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <!---->
+                              </form>
+                           </div>
+                        </div>
+                     </div>
+                     <div _ngcontent-c27="" class="entrustContainer">
+                        <div _ngcontent-c27="" class="tableCell">
+                           <a _ngcontent-c27="" class="entrustAnchor" target="blank" href="">
+                           <img _ngcontent-c27="" alt="Entrust" class="iconEntrust" src="https://tombs.extramilehabit.co.za/joomla/modules/vision/entrust_site_seal_ssl.png">
+                           </a>
+                        </div>
+                        <div _ngcontent-c27="" class="entrustText tableCell">Integrated with secure online infrastructure</div>
+                     </div>
+                     <div _ngcontent-c27="" class="information-container-small">
+                        <div _ngcontent-c27="" class="login-container tableCell">
+                           <div _ngcontent-c27="" class="top-margin30">
+                              Manage your money like never before.
+                           </div>
+                           <div _ngcontent-c27="" class="boldText">
+                              Get the new Money app now!
+                           </div>
+                           <div _ngcontent-c27="" class="linkButtons">
+                              <span _ngcontent-c27="">
+                              <a _ngcontent-c27="" href="">
+                              <img _ngcontent-c27="" alt="Get it on Google Play" src="https://tombs.extramilehabit.co.za/joomla/modules/Mehala/GooglePlay.svg">
+                              </a>
+                              </span>
+                              <span _ngcontent-c27="">
+                              <a _ngcontent-c27="" href="">
+                              <img _ngcontent-c27="" alt="Available on the App Store" src="https://tombs.extramilehabit.co.za/joomla/modules/Mehala/AppStoreBadge.svg">
+                              </a>
+                              </span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div _ngcontent-c27=""></div>
+               </ng-component>
+            </div>
+            <app-footer _ngcontent-c0="" _nghost-c3="">
+               <footer _ngcontent-c3="" class="main-footer">
+                  <div _ngcontent-c3="" class="container">
+                     <div _ngcontent-c3="" class="row">
+                        <div _ngcontent-c3="" class="col-xs-12">
+                           <div _ngcontent-c3="" class="footer-block">
+                              <ul _ngcontent-c3="" class="footer-nav">
+                                 <!---->
+                                 <li _ngcontent-c3="">
+                                    <a _ngcontent-c3="" tabindex="-1">
+                                       <!---->
+                                       <span _ngcontent-c3="" class="icon contact"></span>
+                                       <span _ngcontent-c3="" class="text">Contact</span>
+                                    </a>
+                                 </li>
+                                 <li _ngcontent-c3="">
+                                    <a _ngcontent-c3="" tabindex="-1">
+                                       <!---->
+                                       <span _ngcontent-c3="" class="icon icon-location"></span>
+                                       <span _ngcontent-c3="" class="text">Find an ATM or branch</span>
+                                    </a>
+                                 </li>
+                                 <li _ngcontent-c3="">
+                                    <a _ngcontent-c3="" tabindex="-1">
+                                       <!---->
+                                       <span _ngcontent-c3="" class="icon icon-help"></span>
+                                       <span _ngcontent-c3="" class="text">Help</span>
+                                    </a>
+                                 </li>
+                                 <li _ngcontent-c3="">
+                                    <a _ngcontent-c3="" tabindex="-1">
+                                       <!---->
+                                       <span _ngcontent-c3="" class="icon TnC"></span>
+                                       <span _ngcontent-c3="" class="text">Terms and conditions</span>
+                                    </a>
+                                 </li>
+                              </ul>
+                              <div _ngcontent-c3="" class="copyright">
+                                 <span _ngcontent-c3="" class="text"> </span>
+                                 <span _ngcontent-c3="" class="text">
+                                 Authorised financial services and registered credit provider (NCRCP16).
+                                 </span>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </footer>
+            </app-footer>
+            <app-unsave-overlay _ngcontent-c0="" _nghost-c4="">
+               <!---->
+            </app-unsave-overlay>
+         </div>
+         <app-loader _ngcontent-c0="" _nghost-c5="">
+            <div _ngcontent-c5="" class="loader-mask" hidden="">
+               <div _ngcontent-c5="" class="loader-spinner">
+                  <svg _ngcontent-c5="" ngclass="spinner-container" viewBox="0 0 52 52" class="spinner-container">
+                     <circle _ngcontent-c5="" cx="26px" cy="26px" fill="none" r="20px" stroke-width="4px" class="path green"></circle>
+                  </svg>
+               </div>
+            </div>
+         </app-loader>
+         <div _ngcontent-c0=""></div>
+         <app-browser-back-overlay _ngcontent-c0="" _nghost-c6="">
+            <!---->
+         </app-browser-back-overlay>
+      </app-root>
+   
+</body></html>

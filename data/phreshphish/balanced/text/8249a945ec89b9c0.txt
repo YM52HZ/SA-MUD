@@ -1,0 +1,45 @@
+<head>
+		<title>Login - Missouri State University</title>
+		<link rel="preconnect" href="https://s.brightspace.com/lib/bsi/2025.7.255/" crossorigin="">
+		<link rel="dns-prefetch" href="https://s.brightspace.com/lib/bsi/2025.7.255/">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/bsi-unbundled.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/navigation.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/navigation-main-header.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/navigation-link-image.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/html-block.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.7.255/unbundled/collapsible-panel.js" as="script" crossorigin="anonymous">
+		<script src="https://s.brightspace.com/lib/jqueryui/1.13.2/jquery-ui.min.js"></script>
+		<meta name="robots" content="noindex">
+		<link rel="icon" href="https://s.brightspace.com/lib/branding/1.0.0/brightspace/favicon.ico" sizes="any">
+		<link rel="icon" href="https://s.brightspace.com/lib/branding/1.0.0/brightspace/favicon.svg" type="image/svg+xml">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/lib/bsi/2025.7.255/bsi.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/lib/reset-css/1.1.0/reset.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/apps/brightspace/20.25.7.22571/web-packages/D2L.LP.Web.Desktop.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/apps/brightspace/20.25.7.22571/web-packages/D2L.LP.Auth.Web.Desktop.css">
+		<div class="d2l-labs-navigation-header-left" slot="left"><d2l-labs-navigation-link-image class="d2l-navigation-s-logo" src="/d2l/lp/navbars/6606/theme/viewimage/431/view?v=20.25.7" text="Missouri State University" tooltip-offset="0"></d2l-labs-navigation-link-image></div>
+		<h1 class="d2l-login-portal-heading d2l-page-title d2l-heading vui-heading-2" style="color: #565A5C;">Welcome to Missouri State University</h1>
+		<button type="button" primary="" class="d2l-button d2l-button-sso-1" id="d2l_1_2_303" style="width:100%;">Login with Missouri State Account</button>
+		<form data-method="post" data-scope="" data-location="/d2l/lp/auth/login/login.d2l" class="d2l-form d2l-form-primary" id="formId" onsubmit="return false;">
+			<input type="hidden" name="target" id="target" value="/d2l/lp/ouhome/home.d2l?ou=6606">
+			<input type="hidden" name="loginPath" id="loginPath" value="/d2l/login">
+			<div class="d2l-fieldgroup">
+				<label for="userName" class="d2l-field d2l-label d2l-label-required">Username</label>
+				<input type="text" class="d2l-edit d2l-edit-required" id="userName" name="userName" autocomplete="username" autocorrect="off" autocapitalize="none" aria-required="true">
+				<label for="password" class="d2l-field d2l-label d2l-label-required">Password</label>
+				<input type="password" class="d2l-edit d2l-edit-required" id="password" name="password" autocomplete="off" aria-required="true">
+			</div>
+			<button type="button" class="d2l-button" id="d2l_1_7_488">Log In</button>
+			<a class="d2l-link d2l-body-compact d2l_1_10_505" aria-label="" href="/d2l/lp/forgotPassword/forgotPassword.d2l">Forgot your password?</a>
+		</form>
+		<iframe src="/d2l/systemCheck/widget" style="border: medium; width: 100%; position: static; opacity: 1; height: 112px; transition: height 0.5s ease-in;" scrolling="no" frameborder="0" title="System Check"></iframe>
+		<img class="d2l-image" src="/d2l/lp/login/picture?fileSystemType=Database&amp;fileId=386&amp;v=20.25.7" alt="">
+		<script src="https://s.brightspace.com/lib/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://s.brightspace.com/lib/bsi/2025.7.255/bsi.js"></script>
+		<script>
+			window.__elasticRumOnload = function() {if (!window['elasticApm']) return;var apm = elasticApm.init({serviceName: 'LMS',serverUrl: 'https://d2l-elasticrum.apm.us-east-1.aws.cloud.es.io/',transactionSampleRate: 0.1,disableInstrumentations: ['xmlhttprequest','fetch','eventtarget','history']});apm.addLabels({ "orgName": "missourisu"});apm.addLabels({ "instanceName": "missourisu"});};
+		</script>
+		<script async="async" onload="window.__elasticRumOnload()" src="https://s.brightspace.com/lib/elastic-apm-rum/5.14.0/elastic-apm-rum.umd.min.js"></script>
+		<script>
+			D2L.LP.Web.UI.Html.Bsi.Init('prod', 'https://s.brightspace.com/lib/bsi/2025.7.255/', ['unbundled/navigation.js','unbundled/navigation-main-header.js','unbundled/navigation-link-image.js','unbundled/html-block.js','unbundled/collapsible-panel.js']);
+		</script>
+		<iframe style.backgroundcolor="transparent" frameborder="0" allowtransparency="true" id="chatFrame" src="https://s.brightspace.com/lib/eus-widget/1.14.2/forethoughtframe.html" style="bottom: 0px; right: 0px; position: fixed;" allowfullscreen="allowfullscreen" mozallowfullscreen="mozallowfullscreen" msallowfullscreen="msallowfullscreen" oallowfullscreen="oallowfullscreen" webkitallowfullscreen="webkitallowfullscreen"></iframe>

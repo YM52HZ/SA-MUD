@@ -1,0 +1,122 @@
+<html><head>
+<script src="https://sec.plala.or.jp/fp/tags.js?org_id=2kamd3p6&amp;session_id=8993ff28bc16c0a0ab096a7e2acb9bab" type="text/javascript">
+</script>
+<title>マイページログイン</title>
+<script type="text/javascript">
+function wopen()
+{
+       window.open("SSO_attention.html","WindowOpen","toolbar=no,location=no,scrollbars=yes,resizable=yes")
+}
+function formSubmit()
+{
+	var urlparam = "";
+	if( document.AuthenticationForm.expiretype.checked ) {
+		urlparam = "expiretype=on";
+	} else {
+		urlparam = "expiretype=off";
+	}
+	if( document.AuthenticationForm.HIDEURL.value.match( /\?/ ) ) {
+		document.AuthenticationForm.HIDEURL.value=document.AuthenticationForm.HIDEURL.value + "&" + urlparam;
+	} else {
+		document.AuthenticationForm.HIDEURL.value=document.AuthenticationForm.HIDEURL.value + "?" + urlparam;
+	}
+	document.AuthenticationForm.submit();
+}
+</script>
+</head>
+<body onload="document.AuthenticationForm.ACCOUNTUID.focus();">
+<noscript>
+<iframe src="https://sec.plala.or.jp/fp/tags?org_id=2kamd3p6&session_id=8993ff28bc16c0a0ab096a7e2acb9bab&pageid="
+style="width: 100px; height: 100px; border: 0; position: absolute; top: -5000px;">
+</iframe>
+</noscript>
+<div id="plala"> <a name="top"></a>
+  <table border="0" cellspacing="0" cellpadding="0" width="750">
+    <tbody><tr>
+      <td width="750">
+        <div id="head">
+          <div><img src="sso/pf/images/spacer.gif" width="1" height="11" alt=""></div>
+          <table border="0" cellspacing="0" cellpadding="0" width="100%">
+            <tbody><tr>
+              <td><table border="0" cellpadding="0" cellspacing="0" width="740">
+                  <tbody><tr>
+                    <td width="404" valign="top"><img src="sso/pf/images/hd_logo_mp.gif" alt="plala マイページ" width="400" height="58" border="0"></td>
+                    <td width="198" align="right"><div><img src="sso/pf/images/hd_plalanet_b.gif" width="154" height="22" alt="ぷらら"></div></td>
+                  </tr>
+                </tbody></table>
+                <table border="0" cellpadding="0" cellspacing="0" width="750">
+                  <tbody><tr>
+                    <td bgcolor="#eeeeee"><img src="sso/pf/images/baror.gif" alt="" width="750" height="30" border="0"></td>
+                  </tr>
+                </tbody></table></td>
+            </tr>
+          </tbody></table>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td background="sso/pf/images/login_bg.gif"><div id="mainArea">
+          <table border="0" cellspacing="0" cellpadding="0" width="727">
+            <tbody><tr>
+              <td width="727" valign="top">
+                <table border="0" cellspacing="0" cellpadding="0" width="727">
+                  <tbody><tr>
+                    <td align="center"><img src="sso/pf/images/spacer.gif" width="727" height="40" alt=""></td>
+                  </tr>
+                  <tr>
+                    <td align="center"><table border="0" cellpadding="0" cellspacing="0" width="543">
+                        <tbody><tr>
+                          <td><img name="loginhead" src="sso/pf/images/loginhead.gif" width="543" height="58" border="0" alt="マイページログイン"></td>
+                        </tr>
+                        <tr>
+                          <td background="sso/pf/images/loginmiddle.gif" class="tablein" align="center">
+                            <form name="AuthenticationForm" method="POST" action="cgi-binsso/pf/agent_sso.php">
+                              <input type="hidden" name="atesaki" value="dfw">
+                              <input type="hidden" name="metrix_session_id" value="8993ff28bc16c0a0ab096a7e2acb9bab">
+                              <input type="hidden" name="HIDEURL" value="cgi-binsso/pf/agent_sso.php?atesaki=auth2&amp;SWEET=https%3A%2F%2Fweb1.plala.or.jp%2Fcgi-bin%2Fmypage%2Fmain%2Fagent.cgi%3Fatesaki%3Dbase">
+                              <input type="hidden" name="LOGIN" value="PlalaSSOLOGIN">
+                              <table width="450" border="0" align="center" cellpadding="0" cellspacing="1">
+                                <tbody><tr>
+                                  <td colspan="3" class="green">ユーザID/本パスワードを入力してください。</td>
+                                </tr>
+                                <tr>
+                                  <td align="right">ユーザID</td>
+                                  <td width="210" align="left"><input type="text" name="email" value="" size="26" maxlength="20"></td>
+                                </tr>
+                                <tr>
+                                  <td align="right">本パスワード</td>
+                                  <td align="left"><input type="password" name="psd" value="" size="26" maxlength="20"></td>
+                                </tr>
+                                <tr>
+                                  <td align="center" colspan="3" class="green"><input type="checkbox" name="expiretype" value="1">
+                                  &nbsp;&nbsp;<a href="javascript:wopen()">注意事項</a>に同意し、次回ログインを自動で行うためユーザIDを保存する</td>
+                                </tr>
+                              </table>
+                              <table width="300" border="0" align="center" cellpadding="0" cellspacing="0">
+                                <tbody><tr>
+                                  <td align="center"><p>
+								  <input type="image" onclick="formSubmit()" onkeypress="if(event.keyCode==10) formSubmit();" onmouseover="this.src='sso/pf/images/login_on.gif'" onmouseout="this.src='sso/pf/images/login.gif'" src="sso/pf/images/login.gif" value="　ログイン　">
+                                    </p></td>
+                                </tr>
+                              </tbody></table>
+                              <div align="center" class="green">※ パスワードを忘れた方は、<a href="https://www.plala.or.jp/support/pass_show/">こちら</a></div>
+                            </form>
+                          </td>
+                        </tr>
+                      </tbody></table>
+                      </td>
+                  </tr>
+                </tbody></table>
+              </td>
+            </tr>
+          </tbody></table>
+        </div></td>
+    </tr>
+    <tr>
+      <td bgcolor="#FFFFE6">
+        <div id="copy"><span class="Mfix">©NTT DOCOMO</span></div>
+      </td>
+    </tr>
+  </tbody></table>
+</div>
+</body></html>

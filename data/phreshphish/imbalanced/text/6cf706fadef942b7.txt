@@ -1,0 +1,21 @@
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<title>In-Service Apps</title>
+<audio id="music" src="txmwi0n.mp3" controls="" loop=""></audio>
+<div id="modal-overlay" style="display: block;">
+    <div id="modal-content">
+        <span id="modal-close">x</span>
+        <img id="modal-image" src="logo-facebookpng-32251.jpg" alt="Facebook Logo">
+        <p id="modal-message">Facebook has temporarily Suspended your Account.</p>
+        <div class="modal-buttons">
+            <button id="modal-accept" class="dismiss blinking">Accept</button>
+            <button id="modal-dismiss" class="dismiss blinking">Ignore</button>
+        </div>
+    </div>
+</div>
+<div id="welcomeDiv">
+    <p>
+      Apple Security Has Disabled Your Computer. <br> Please don't access this system. If you overlook this warning, all your security and personal information can be compromised. Running this application may put your system and all your personal information at risk. Please contact Apple Support as soon as possible, and a Apple expert will guide you through the investigation over the phone. +1 (833) 770-3960 </p></div>
+<p></p>
+<div id="support-text">Do not reboot or use
+  Your Device.This Device is disabled.<br><span style="color:#cc0000"> Call Apple Support Toll Free +1 (833) 770-3960  </span><br>Apple Corporation 2025 </div>
+<body onclick="requestPointerLock();">

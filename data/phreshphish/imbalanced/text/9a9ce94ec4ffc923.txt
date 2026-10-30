@@ -1,0 +1,128 @@
+<html lang="en-GB" prefix="og: http://ogp.me/ns#"><head>
+	<meta charset="UTF-8"><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-3Y1VSWZKK3&amp;cx=c&amp;_slc=1"></script><script type="text/javascript" async="" src="https://static.hotjar.com/c/hotjar-1553457.js?sv=7"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-WCM85P8"></script><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"51942ee95e",applicationID:"158818876"};;/*! For license information please see nr-loader-rum-1.295.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={122:(e,t,r)=>{"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):"object"==typeof e[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},555:(e,t,r)=>{"use strict";r.d(t,{D:()=>o,f:()=>s});var n=r(384),i=r(122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}const o=e=>(0,i.a)(e,a)},324:(e,t,r)=>{"use strict";r.d(t,{F3:()=>i,Xs:()=>a,xv:()=>n});const n="1.295.0",i="PROD",a="CDN"},154:(e,t,r)=>{"use strict";r.d(t,{OF:()=>c,RI:()=>i,WN:()=>d,bv:()=>a,gm:()=>s,mw:()=>o,sb:()=>u});var n=r(863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),u=c&&"undefined"==typeof SharedWorker,d=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)())},241:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(154);const i="newrelic";function a(e={}){try{n.gm.dispatchEvent(new CustomEvent(i,{detail:e}))}catch(e){}}},687:(e,t,r)=>{"use strict";r.d(t,{Ak:()=>u,Ze:()=>f,x3:()=>d});var n=r(241),i=r(836),a=r(606),s=r(860),o=r(646);const c={};function u(e,t){const r={staged:!1,priority:s.P3[t]||0};l(e),c[e].get(t)||c[e].set(t,r)}function d(e,t){e&&c[e]&&(c[e].get(t)&&c[e].delete(t),p(e,t,!1),c[e].size&&g(e))}function l(e){if(!e)throw new Error("agentIdentifier required");c[e]||(c[e]=new Map)}function f(e="",t="feature",r=!1){if(l(e),!e||!c[e].get(t)||r)return p(e,t);c[e].get(t).staged=!0,g(e)}function g(e){const t=Array.from(c[e]);t.every((([e,t])=>t.staged))&&(t.sort(((e,t)=>e[1].priority-t[1].priority)),t.forEach((([t])=>{c[e].delete(t),p(e,t)})))}function p(e,t,r=!0){const s=e?i.ee.get(e):i.ee,c=a.i.handlers;if(!s.aborted&&s.backlog&&c){if((0,n.W)({agentIdentifier:e,type:"lifecycle",name:"drain",feature:t}),r){const e=s.backlog[t],r=c[t];if(r){for(let t=0;e&&t<e.length;++t)m(e[t],r);Object.entries(r).forEach((([e,t])=>{Object.values(t||{}).forEach((t=>{t[0]?.on&&t[0]?.context()instanceof o.y&&t[0].on(e,t[1])}))}))}}s.isolatedBacklog||delete c[t],s.backlog[t]=null,s.emit("drain-"+t,[])}}function m(e,t){var r=e[1];Object.values(t[r]||{}).forEach((t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}}))}},836:(e,t,r)=>{"use strict";r.d(t,{P:()=>o,ee:()=>c});var n=r(384),i=r(990),a=r(646),s=r(607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach((e=>{e.apply(o,r)}));var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach((([e,n])=>{s[n]=t,t in r||(r[t]=[])}))},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach((e=>{delete f.backlog[e]}))},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,(()=>new a.y(o))):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c)},646:(e,t,r)=>{"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},908:(e,t,r)=>{"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},606:(e,t,r)=>{"use strict";r.d(t,{i:()=>a});var n=r(908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},878:(e,t,r)=>{"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},607:(e,t,r)=>{"use strict";r.d(t,{W:()=>n});const n=(0,r(566).bz)()},566:(e,t,r)=>{"use strict";r.d(t,{LA:()=>o,bz:()=>s});var n=r(154);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function a(e,t){return e?15&e[t]:16*Math.random()|0}function s(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),i.split("").map((e=>"x"===e?a(t,r++).toString(16):"y"===e?(3&a()|8).toString(16):e)).join("")}function o(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,i=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(a(r,i++).toString(16));return s.join("")}},614:(e,t,r)=>{"use strict";r.d(t,{BB:()=>s,H3:()=>n,g:()=>u,iL:()=>c,tS:()=>o,uh:()=>i,wk:()=>a});const n="NRBA",i="SESSION",a=144e5,s=18e5,o={STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},c={SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},u={OFF:0,FULL:1,ERROR:2}},863:(e,t,r)=>{"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944:(e,t,r)=>{"use strict";r.d(t,{R:()=>i});var n=r(241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({agentIdentifier:null,drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},701:(e,t,r)=>{"use strict";r.d(t,{B:()=>a,t:()=>s});var n=r(241);const i=new Set,a={};function s(e,t){const r=t.agentIdentifier;a[r]??={},e&&"object"==typeof e&&(i.has(r)||(t.ee.emit("rumresp",[e]),a[r]=e,i.add(r),(0,n.W)({agentIdentifier:r,loade
+lick.min.js?ver=5.1.20"></script>
+<script type="text/javascript" src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/js/plugins/infinite-scroll.min.js?ver=5.1.20"></script>
+<script type="text/javascript" src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/js/eu-cookie.js?ver=5.1.20"></script>
+<script type="text/javascript" src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/js/ideal-postcodes.js?ver=5.1.20"></script>
+<link rel="https://api.w.org/" href="https://www.waterstonesgiftcards.com/wp-json/">
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.waterstonesgiftcards.com/xmlrpc.php?rsd">
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.waterstonesgiftcards.com/wp-includes/wlwmanifest.xml"> 
+<meta name="generator" content="WordPress 5.1.20">
+<meta name="generator" content="WooCommerce 3.6.7">
+<link rel="shortlink" href="https://www.waterstonesgiftcards.com/">
+<link rel="alternate" type="application/json+oembed" href="https://www.waterstonesgiftcards.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.waterstonesgiftcards.com%2F">
+<link rel="alternate" type="text/xml+oembed" href="https://www.waterstonesgiftcards.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.waterstonesgiftcards.com%2F&amp;format=xml">
+
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<script data-cfasync="false" type="text/javascript">//<![CDATA[
+	dataLayer.push({"pagePostType":"frontpage","pagePostType2":"single-page","pagePostAuthor":"ws-admin"});//]]>
+</script>
+<script data-cfasync="false">//<![CDATA[
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.'+'js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WCM85P8');//]]>
+</script>
+<!-- End Google Tag Manager -->
+<!-- End Google Tag Manager for WordPress by gtm4wp.com -->	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+			
+		</head>
+
+
+
+<body class="home page-template page-template-page-templates page-template-empty page-template-page-templatesempty-php page page-id-13 eupopup eupopup-top woocommerce-js"><nav id="menu" style="top: 212px;" class="mm-menu mm-offcanvas" aria-hidden="true"><div class="mm-panels"><div class="menu-menu-1-container mm-panel mm-hasnavbar mm-opened" id="mm-1"><div class="mm-navbar"><a class="mm-title">Menu</a></div><ul id="main-menu" class="mm-listview"><li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-281"><a href="https://www.waterstonesgiftcards.com/product-category/gift-cards/">Gift Cards</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-282"><a href="https://www.waterstonesgiftcards.com/product-category/special-editions/">Special Editions</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11043"><a href="https://www.waterstonesgiftcards.com/corporate-and-education/">Corporate and Education</a></li>
+</ul></div></div>
+            </nav>
+
+
+	<header class="main"><div class="eupopup-wrapper"><div class="eupopup-container eupopup-container-top eupopup-color-default" style="display: block;"><div class="eupopup-body"><p>We have recently updated our Privacy Policy. The site uses cookies to offer you a better experience. By continuing to browse the site you accept our Cookie Policy, you can change your settings at any time..</p><a href="#" class="eupopup-button eupopup-button_1">OK</a><a href="#" class="eupopup-policy">VIEW PRIVACY POLICY</a><a href="#" class="eupopup-policy">VIEW COOKIE POLICY</a><a href="https://www.visitcalderdale.com/?cookie-policy" target="_blank" class="eupopup-button eupopup-button_2"></a><div class="clearfix"></div></div></div></div>
+		<div class="container">
+			<div class="row top-bar hide-for-desktop">
+				<div class="col-12 col-md-4">
+					<a href="https://www.waterstones.com/" target="_blank"><img src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/img/pin_black.png" width="10px"> Back to waterstones.com</a>
+				</div>
+				<div class="col-12 col-md-4 ml-auto right">
+                    <a href="https://www.waterstonesgiftcards.com/account/"><img src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/img/icons/account.png" width="13px">Sign in/Register </a>
+				</div>
+			</div>
+			<div class="row">
+
+				<div class="col-12">
+                    <a class="title-a" href="https://www.waterstonesgiftcards.com"> <h1>Waterstones Gift Cards</h1></a>
+				</div>
+
+			</div>
+		</div>
+
+	</header>
+	<nav class="top-nav">
+		<div class="container">
+			<div class="row">
+				<div class="col-8 col-md-10 col-lg-10">
+					<div class="desk-menu"><ul id="main-menu" class=""><li id="menu-item-281" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-281"><a href="https://www.waterstonesgiftcards.com/product-category/gift-cards/">Gift Cards</a></li>
+<li id="menu-item-282" class="menu-item menu-item-type-taxonomy menu-item-object-product_cat menu-item-282"><a href="https://www.waterstonesgiftcards.com/product-category/special-editions/">Special Editions</a></li>
+<li id="menu-item-11043" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11043"><a href="https://www.waterstonesgiftcards.com/corporate-and-education/">Corporate and Education</a></li>
+</ul></div>                    <div id="nav-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+				</div>
+
+                <div class="col-2 col-lg-2 sign-m ml-auto right hide-for-mobile login-icon">
+                    <a class="login-img" href="https://www.waterstonesgiftcards.com/account/"><img src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/img/icons/account.png"></a>
+                </div>
+				<div class="col-2 col-md-2 col-lg-2 basket d-md-block ">
+					<a href="#" class="toggleNav">
+                                                   <img class="empty-basket" style="margin: auto; display: block" src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/img/icons/basket-w.png" width="20">
+
+                            <img class="full-basket" style="margin: auto; display: none" src="https://www.waterstonesgiftcards.com/wp-content/themes/ws/img/icons/empty-basket.png" width="20">
+                            <span class="basket-qt" style=" display: none">0</span>
+
+
+                    </a>
+					<a class="sign-text toggleNav" href="#" style="color:#000; font-weight: 100">Basket</a>
+					<div class="cart-dropdown">
+						<div class="free-delivery-check">
+															<p><b>Spend £25 to qualify for free UK delivery.</b>.</p>
+													</div>
+						
+
+	<p class="woocommerce-mini-cart__empty-message">No products in the cart.</p>
+
+
+                        
+					</div>
+				</div>
+			</div>
+		</div>
+	</nav>
+        <!--<div class="ribbon-banner plus-terms-ribbon">
+        <a href="/shop">
+            <img src="https://cdn.waterstones.com/images/00116812-273x417.gif" alt="">
+            <img src="https://cdn.waterstones.com/images/00116813-2268x417.gif" alt="Your new stamp reward card is here! Waterstones plus TELL ME MORE">
+            <img src="https://cdn.waterstones.com/images/00116814-273x417.gif" alt=""></a>
+    </div>-->
+
+    <style>
+        .mm-menu.mm-offcanvas {
+            position: absolute;
+        }
+        .mm-menu.mm-offcanvas {
+            z-index: 999;
+            top: 115px;
+            background: #fff;
+            transform: translateY(12px);
+        }
+        .mm-listview>li:not(.mm-divider):after {
+            left: 0;
+            background-color: #ccc;
+        }
+        .mm-menu .mm-listview>li a:not(.mm-next) {
+            font-size: 16px;
+            padd

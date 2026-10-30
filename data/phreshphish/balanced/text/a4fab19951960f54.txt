@@ -1,0 +1,13 @@
+<title>PMI Portal (Live)</title>
+<img class="mr-1" src="/student/images/pmilogo.png" alt="PMI" title="Pima Medical Institute" style="max-height:83px">
+<form id="login-form" action="/student/index.php" method="post" autocomplete="off" onsubmit="return false">
+<input type="hidden" name="action" value="login">
+<input type="hidden" id="command" name="command" value="submit">
+<input type="text" id="username" class="form-control" name="un" value="" size="20" maxlength="64" required="required" autofocus="autofocus">
+<input type="password" id="password" class="form-control" name="pw" value="" size="20" maxlength="70" required="required">
+<input type="text" id="passcode" class="form-control" value="" maxlength="16" autocomplete="off">
+<button type="submit" id="login-submit-btn" class="btn btn-primary">Submit</button>
+<div id="forgot-div" class="text-center mt-3">
+	<a class="mx-1 text-nowrap" href="/student/index.php?action=forgotuser"><small>Forgot your username?</small></a>
+	<a class="mx-1 text-nowrap" href="/student/index.php?action=forgotpass"><small>Forgot your password?</small></a>
+</div><!-- /.text-center -->

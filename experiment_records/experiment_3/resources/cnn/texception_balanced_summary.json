@@ -1,0 +1,88 @@
+{
+  "model": "texception",
+  "subset": "balanced",
+  "device": "cpu",
+  "torch_threads": 12,
+  "n_test": 400,
+  "rounds": 3,
+  "warmup": 50,
+  "timing_seed_per_round": 20261010,
+  "weights_path": "output\\baseline_model_only_20261004\\balanced_texception\\best.pt",
+  "weights_sha256": "3eb166006ed599dfa4cfba437090095b19fbb143c3c87f0c45fb1ddeebffa31b",
+  "weights_bytes": 3264495,
+  "params": 811585,
+  "vocab_sizes": [
+    82,
+    699
+  ],
+  "cold_start": {
+    "build_seconds": 0.039339000009931624,
+    "load_state_dict_seconds": 0.006945300032384694,
+    "first_inference_ms": 54.6225
+  },
+  "encode_ms": {
+    "n": 1200,
+    "mean_ms": 0.18929775,
+    "p50_ms": 0.18415,
+    "p95_ms": 0.2724,
+    "min_ms": 0.0928,
+    "max_ms": 0.764
+  },
+  "forward_ms": {
+    "n": 1200,
+    "mean_ms": 3.2234694999999998,
+    "p50_ms": 2.94195,
+    "p95_ms": 4.719169999999997,
+    "min_ms": 1.0749,
+    "max_ms": 112.8864
+  },
+  "total_ms": {
+    "n": 1200,
+    "mean_ms": 3.4127672500000004,
+    "p50_ms": 3.1296999999999997,
+    "p95_ms": 4.964879999999999,
+    "min_ms": 1.1772,
+    "max_ms": 113.1051
+  },
+  "throughput": {
+    "batch32": {
+      "seconds_per_pass": [
+        0.231875,
+        0.19857,
+        0.229564
+      ],
+      "samples_per_sec_mean": 1818.16,
+      "samples_per_sec_best": 2014.404
+    },
+    "batch128": {
+      "seconds_per_pass": [
+        0.304979,
+        0.197132,
+        0.235584
+      ],
+      "samples_per_sec_mean": 1626.689,
+      "samples_per_sec_best": 2029.093
+    }
+  },
+  "rss_before_model_bytes": 317624320,
+  "rss_peak_bytes": 434446336,
+  "check_vs_saved_predictions": {
+    "url_order_matches_baseline_test": true,
+    "n": 400,
+    "n_prob_within_tol": 400,
+    "max_abs_prob_diff": 1.751163482555107e-07,
+    "mean_abs_prob_diff": 1.032466402343619e-08,
+    "n_pred_diff": 0,
+    "pred_diff_urls": [],
+    "tolerance": 1e-06,
+    "old_source": "output\\baseline_model_only_20261004\\balanced_texception\\predictions.csv",
+    "saved_model_weights_used": "best.pt（原批次训练权重）",
+    "model_weights_bytes": 3264495,
+    "params": 811585
+  },
+  "timing_rounds_pred_check": {
+    "n_rows": 1200,
+    "n_pred_mismatch_vs_saved": 0
+  },
+  "done_at": "2026-10-10T00:41:32+0800"
+}

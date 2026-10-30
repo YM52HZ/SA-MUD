@@ -1,0 +1,128 @@
+<html class="no-js" lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta http-equiv="Content-Security-Policy" content="frame-ancestors 'self' *mi.gov *michigan.gov">
+<meta name="description" content="Mi Drive is a construction and traffic information website that allows users to view traffic cameras, speeds, locate incidents, and construction.">
+<title>MDOT - Mi Drive Camera Lists</title>
+<meta content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=1" name="viewport">
+<link rel="shortcut icon" type="image/png" href="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrivefaviconx32.png">
+<link rel="icon" type="image/png" href="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrivefaviconx32.png">
+<link rel="apple-touch-icon-precomposed" href="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrivefaviconx32.png">
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrivefaviconx48.png">
+<link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrivefaviconx120.png">
+<link rel="stylesheet" href="/MiDrive/style/layout.css">
+<link rel="stylesheet" href="/MiDrive/style/bootstrap.min.css">
+<link rel="stylesheet" href="/MiDrive/style/dataTables.bootstrap.css">
+<link rel="stylesheet" href="/MiDrive/style/dataTables.responsive.css">
+<link rel="stylesheet" href="/MiDrive/style/midriveDataTable.css">
+<link href="/MiDrive/style/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<script async="" src="//www.google-analytics.com/analytics.js"></script><script type="text/javascript" src="/MiDrive/js/jquery-2.1.0.min.js"></script>
+<script type="text/javascript" src="/MiDrive/js/jquery-ui-1.10.4.min.js"></script>
+<script type="text/javascript" src="/MiDrive/js/jquery.url.min.js"></script>
+<script type="text/javascript" src="/MiDrive/js/jquery.dataTables.min.js"></script>
+<script type="text/javascript" src="/MiDrive/js/SimpleStore.js"></script>
+<script type="text/javascript" src="/MiDrive/js/main.js"></script>
+<script type="text/javascript" src="/MiDrive/js/dataTables.responsive.js"></script>
+<script type="text/javascript" src="/MiDrive/js/dataTables.bootstrap.js"></script>
+<script type="text/javascript" src="/MiDrive/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="/MiDrive/style/bootstrap-select.css">
+<script type="text/javascript" src="/MiDrive/js/bootstrap-select.js"></script>
+<script type="text/javascript" src="/MiDrive/js/common.js?version=83"></script>
+<script type="text/javascript" src="/MiDrive/js/socialMedia.js"></script>
+</head>
+<body>
+	
+	<div role="navigation">
+		<a class="sr-only" href="#main">Skip Navigation</a>
+	</div>
+	<div class="thetop"></div>
+	<script type="text/javascript" src="/MiDrive/js/cameraList.js?version=83"></script>
+	<header class="header" role="banner"> <div id="pageHeader">
+	<div id="midrivebanner">
+		<a href="/MiDrive/map?reset=true" target="_self"><img src="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrive_whiteLogo206.png" alt="Mi Drive Banner"></a>
+	</div>
+
+	<div id="migovbanner">
+		<a href="https://mi.gov/" target="_blank"><img src="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/final_logo_migov_white350.png" alt="SOM - State of Michigan "></a>
+	</div>
+
+	<div id="specialMessId" class="specialMessage"></div>
+
+	<div class="headerForLengendInfoWindow">
+		<span role="status" aria-live="polite" class="ui-helper-hidden-accessible"></span><label id="zipLabel" for="cityAuto" style="display: none;">zipCity</label><input type="text" name="zipCity" id="cityAuto" data-role="none" style="display: none" placeholder="Enter City or Zip" class="ui-autocomplete-input" autocomplete="off">
+		<button class="legendIcon otherLayerBarIcon ui-btn ui-btn-inline ui-shadow ui-corner-all" onclick="openTwitter()">
+			<img src="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrive_SM_twitter25.png" alt="Mobile Menu">
+		</button>
+		<button class="legendIcon otherLayerBarIcon ui-btn ui-btn-inline ui-shadow ui-corner-all" onclick="openFacebook()">
+			<img src="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrive_SM_FacebookLogo_white_25.png" alt="Mobile Menu">
+		</button>
+		<button id="copyLink" class="legendIcon otherLayerBarIcon ui-btn ui-btn-inline ui-shadow ui-corner-all">
+			<img src="https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Mi-Drive/Mi-Drive-Buttons-Pins/MiDrive_SM_Linkchain_badge.png" alt="Mobile Menu">
+		</button>
+	</div>
+
+</div>
+<script type="text/javascript">
+ var responseObject= [];
+ 
+ (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	  ga('create', 'UA-18590017-1', 'auto');
+	  ga('send', 'pageview');
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-1041L79PWV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1041L79PWV');
+</script>
+
+
+ </header>
+		<main id="main" role="main">
+	<div class="container-fluid mainContainer">
+		<div id="content">
+		<section class="grid-layout" aria-label="content">
+			<h1 id="camerasId" style="color: #2a6c8c; margin-top: 0px; margin-bottom: 9px; font: 26px bold; font-family: Arial;">Cameras</h1>
+			<div class="row">
+				<div class="col-xs-6">
+					<button id="showAllCamera" class="btn btn-default pull-left" style="margin-bottom: 10px;">Show All Favorites</button>
+					<button id="listFilterBtnCamera" class="btn btn-default" style="margin-bottom: 10px;">
+						<span class="glyphicon glyphicon-filter"></span>Filter
+					</button>
+				</div>
+				<div class="col-xs-6" style="text-align: right;">
+					<button id="goToMapBtn" class="btn btn-default" style="margin-bottom: 10px;" onclick="location.href='/MiDrive/map';">
+						<span></span>&nbsp;Go to Map
+					</button>
+				</div>
+			</div>
+			<div id="cameraFilter" class="panel panel-info" style="display: none;">
+				<div class="row panel-body" style="background-color: #c7cbbd;margin-left: 0px;margin-right: 0px;">
+						<div class="col col-md-3 filter">
+							<span class="labelStyle">Route</span>
+							<div class="btn-group bootstrap-select">
+								<div class="btn-group bootstrap-select show-tick"><button type="button" class="btn dropdown-toggle bs-placeholder btn-default" data-toggle="dropdown" role="button" data-id="cameraRouteDropDown" title="No Route Selected" tabindex="0"><span class="filter-option pull-left">No Route Selected</span>&nbsp;<span class="bs-caret"><span class="caret"></span></span></button><div class="dropdown-menu open" role="listbox"><ul class="dropdown-menu inner" role="listbox" aria-expanded="false"><li data-original-index="0"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> 11 Mile</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="1"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> 44th Street</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="2"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Ash
+cted="false"><span class="text"> Oscoda County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="56"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Otsego County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="57"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Ottawa County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="58"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Presque Isle County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="59"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Roscommon County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="60"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Saginaw County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="61"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Schoolcraft County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="62"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> St. Clair County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="63"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> St. Joseph County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="64"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Van Buren County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="65"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Washtenaw County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="66"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Wayne County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="67"><a tabindex="0" class="" data-tokens="null" role="option" aria-disabled="false" aria-selected="false"><span class="text"> Wexford County</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li></ul></div><select id="cameraCountyDropDown" title="No County Selected" class="selectpicker" multiple="" aria-multiselectable="true" aria-selected="true" tabindex="0"><option value="Alcona" county=""> Alcona County</option><option value="Alger" county=""> Alger County</option><option value="Allegan" county=""> Allegan County</option><option value="Alpena" county=""> Alpena County</option><option value="Antrim" county=""> Antrim County</option><option value="Arenac" county=""> Arenac County</option><option value="Baraga" county=""> Baraga County</option><option value="Barry" county=""> Barry County</option><option value="Bay" county=""> Bay County</option><option value="Benzie" county=""> Benzie County</option><option value="Berrien" county=""> Berrien County</option><option value="Branch" county=""> Branch County</option><option value="Calhoun" county=""> Calhoun County</option><option value="Cass" county=""> Cass County</option><option value="Charlevoix" county=""> Charlevoix County</option><option value="Cheboygan" county=""> Cheboygan County</option><option value="Chippewa" county=""> Chippewa County</option><option value="Clare" county=""> Clare County</option><option value="Clinton" county=""> Clinton County</option><option value="Crawford" county=""> Crawford County</option><option value="Delta" county=""> Delta County</option><option value="Eaton" county=""> Eaton County</option><option value="Emmet" county=""> Emmet County</option><option value="Genesee" county=""> Genesee County</option><option value="Gogebic" county=""> Gogebic County</option><option value="Grand" traverse="" county=""> Grand Traverse County</option><option value="Houghton" county=""> Houghton County</option><option value="Ingham" county=""> Ingham County</option><option value="Iosco" county=""> Iosco County</option><option value="Iron" county=""> Iron County</option><option value="Isabella" county=""> Isabella County</option><option value="Jackson" county=""> Jackson County</option><option value="Kalamazoo" county=""> Kalamazoo County</option><option value="Kalkaska" county=""> Kalkaska County</option><option value="Kent" county=""> Kent County</option><option value="Keweenaw" county=""> Keweenaw County</option><option value="Leelanau" county=""> Leelanau County</option><option value="Livingston" county=""> Livingston County</option><option value="Luce" county=""> Luce County</option><option value="Mackinac" county=""> Mackinac County</option><option value="Macomb" county=""> Macomb County</option><option value="Manistee" county=""> Manistee County</option><option value="Marquette" county=""> Marquette County</option><option value="Mason" county=""> Mason County</option><option value="Mecosta" county=""> Mecosta County</option><option value="Menominee" county=""> Menominee County</option><option value="Monroe" county=""> Monroe County</option><option value="Montcalm" county=""> Montcalm County</option><option value="Montmorency" county=""> Montmorency County</option><option value="Muskegon" county=""> Muskegon County</option><option value="Oakland" county=""> Oakland County</option><option value="Oceana" county=""> Oceana County</option><option value="Ogemaw" county=""> Ogemaw County</option><option value="Ontonagon" county=""> Ontonagon County</option><option value="Osceola" county=""> Osceola County</option><option value="Oscoda" county=""> Oscoda County</option><option value="Otsego" county=""> Otsego County</option><option value="Ottawa" county=""> Ottawa County</option><option value="Presque" isle="" county=""> Presque Isle County</option><option value="Roscommon" county=""> Roscommon County</option><option value="Saginaw" county=""> Saginaw County</option><option value="Schoolcraft" county=""> Schoolcraft County</option><option value="St." clair="" county=""> St. Clair County</option><option value="St." joseph="" county=""> St. Joseph County</option><option value="Van" buren="" county=""> Van Buren County</option><option value="Washtenaw" county=""> Washtenaw County</option><option value="Wayne" county=""> Wayne County</option><option value="Wexford" county=""> Wexford County</option></select></div>
+							</div>
+						</div>
+						<div id="cameraSearchBtn" class="col col-xs-5 search" style="text-align: right; padding-top: 22px;">
+							<button id="listSearchBtnCamera" class="btn btn-default">
+								<span class="glyphicon glyphicon-search"></span>&nbsp;Search
+							</button>
+						</div>
+						<div id="cameraClearBtn" class="col col-xs-1 clear" style="text-align: right; padding-top: 22px;">
+							<button id="clearFilterBtnCamera" class="btn btn-default">
+								<span></span>&nbsp;Clear
+							</button>
+						</div>
+				</div>
+			</div>
+			<div style="width: 100%; padding-right: -10px;">
+				<div id="cameraError"></div>
+				<div id="cameraList_wrapper" class="dataTables_wrapper form-inline dt-bootstrap"><div class="row"><div class="col-xs-4"><div class="dataTables_length" id="cameraList_length" style="display: block;"><select name="cameraList_length" ar

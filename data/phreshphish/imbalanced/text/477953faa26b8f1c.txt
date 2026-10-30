@@ -1,0 +1,129 @@
+<html lang="en"><head>
+    <title>Marshfield Clinic Rehabilitative Services | Patient Portal</title>
+    <meta name="apple-itunes-app" content="app-id=1089747982">
+    <script language="javascript" type="text/javascript" src="https://cloudbridge.medbridgeeducation.com/assets/javascript/dist/all.1756155410.js"></script><script type="text/javascript">
+        $(document).ready(function() {
+        $('body').css('display', 'none');
+        if (self === top) {
+            document.body.style.display = "block";
+        }else{
+            top.location = self.location;
+        }
+    });
+        var csrf_token = "19e10424564d5c674e327d63c4ebafb6";
+    </script>
+    <script language="javascript" type="text/javascript" src="https://cloudbridge.medbridgeeducation.com/assets/javascript/patients.1756155410.js"></script>
+    <link rel="icon" type="image/png" href="/images/redesign/favicon-minimal-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/images/redesign/favicon-minimal-16x16.png" sizes="16x16">
+</head>
+
+<body style="display: block;">
+<script language="javascript" type="text/javascript" src="https://cloudbridge.medbridgeeducation.com/assets/javascript/dist/bootstrap.1756155410.js"></script>
+
+<div id="expire-modal-overlay" class="expire-modal-overlay">
+    <div class="expire-modal-wrapper">
+        <div class="expire-modal">
+            <h3 class="expire-modal-heading">
+                Session about to expire
+            </h3>
+            <p class="expire-modal-text">
+                Due to inactivity, you will be signed out in <strong id="time-till-logout">15 minutes</strong>. Do you want to stay signed in?
+            </p>
+            <div class="expire-modal-buttons">
+                <a href="https://marshfieldwi.medbridgego.com/sign_out" class="expire-button">Sign out</a>
+                <a onclick="removeWarningMessage()" class="expire-button">Stay signed in</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid">
+    <div class="header-image">
+        <div class="inner-header">
+            <img class="pull-left header-logo" src="https://medbridgeuploads.s3.amazonaws.com/Brand/23322/logo_filename_15357536965b89bde06fbd1." alt="Marshfield Clinic Rehabilitative Services Logo">
+            <div class="pull-right header-text">
+                Patient Portal
+            </div>
+        </div>
+    </div>
+    <div class="main-section">
+        <h1>Sign in</h1>
+        <form id="patient-signin-form" method="POST" action="/sign_in" novalidate="novalidate">
+            <input name="X-CSRF-Token" type="hidden" value="19e10424564d5c674e327d63c4ebafb6">
+            <div class="form-group ">
+            </div>
+
+            <div class="form-group ">
+                <label class="control-label" for="patient[username]">Username or Email Address</label>
+                <input type="text" class="form-control" id="patient[username]" name="patient[username]" value="">
+            </div>
+
+            <div class="form-group ">
+                <label class="control-label" for="patient[password]">Password</label>
+                <input type="password" class="form-control" id="patient[password]" name="patient[password]" value="">
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary patient-portal-form-submit mrm remove-chrome-highlight-border-radius">
+                    SIGN IN
+                </button>
+                <div id="forgot-password-link" style="margin-top:10px !important; font-size:0.9em;" class="help-block">
+                    <a href="/verify_account">Forgot your username or password?</a>
+                </div>
+                <span style="margin-top:10px !important; font-size:0.9em;" class="help-block">
+                    <a href="/access_token">Enter a new access code</a>
+                </span>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="patient-portal-footer">
+    <div class="row">
+        <div class="col-sm-12 col-md-8">
+            <div id="patient-footer-left">
+                <p class="patient-portal-footer__questions quiet">
+                    <i class="material-icons">help</i>
+                    Questions? View our
+                    <a href="https://support.medbridgego.com/" target="_blank">
+                        Patient Help Center
+                    </a>
+                </p>
+                <img src="https://cloudbridge.medbridgeeducation.com/images/lock@2x.png" height="16" alt="lock"><span style="vertical-align:bottom;margin-left:5px;">All data is securely encrypted.</span>
+            </div>
+        </div>
+        <div class="col-sm-12 col-md-4">
+            <div id="patient-footer-right">
+                <div class="footer-right-content">
+                    <img src="https://cloudbridge.medbridgeeducation.com/images/globe@2x.png" height="14" alt="globe">
+                    <a class="dropdown-toggle translation-dropdown" data-toggle="dropdown" href="#">Translation: English<span style="margin-left: 8px;" class="caret"></span></a>
+                    <ul class="dropdown-menu" style="right: 0;left: auto;">
+                        <li><a href="?lang=English">English</a></li>
+                        <li><a href="?lang=Spanish">Spanish</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr style="margin: 0; border-color: #ccc;">
+    <div class="row last-element footer-bottom">
+        <div class="col-xs-12 relative">
+            <div class="footer-info">
+                © 2025 MedBridge Inc. All rights reserved.
+                <div style="margin-top:10px;">
+                    <a style="margin-top:5px;" href="/terms_of_use">Terms of Use</a> and
+                    <a href="/privacy_policy">Privacy Policy</a>
+                </div>
+                <div style="margin-top:10px;">
+                    California residents know your rights. <a href="/privacy_policy#ca-residents-rights">Click here for details</a>
+                </div>
+            </div>
+            <div class="footer-logo">
+                <a href="https://medbridge.com">
+                    <img src="https://cloudbridge.medbridgeeducation.com/images/logo-footer@2x.png" alt="MedBridge" width="130">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+</body></html>

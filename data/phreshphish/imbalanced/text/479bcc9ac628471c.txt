@@ -1,0 +1,143 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="ctl00_Head1"><title>
+	KC - EFiling
+</title>
+    <script type="text/javascript" src="../includes/jquery-1.3.2.min.js"></script>
+    <script type="text/javascript">
+        function OpenNewWindow(thePage, theName)
+        {	
+	        window.open(thePage,theName, 'height=400,width=400,left=80,top=80,resizable');
+        }
+        var uploadControls = new Array();
+        function OpenValidatingDocWindow()
+        {
+            var bShowWindow = true;
+            if (uploadControls.length > 0)
+            {
+                bShowWindow = false;
+                for(var i=0; i<uploadControls.length; i++)
+                {
+                    var ctl = document.getElementById(uploadControls[i]);
+                    if (ctl != null && ctl.value)
+                    {
+                        bShowWindow = true;
+                    }
+                }
+            }
+            if (bShowWindow)
+            {
+                var ctls = document.getElementsByTagName("SELECT");
+                if (ctls)
+                {
+                    for (var i=0; i<ctls.length; i++)
+                    {
+                        ctls[i].style.display = "none";
+                    }
+                }
+                var win = document.getElementById("ValidatingWindow");
+                var innerWin = document.getElementById("ValidatingInnerBlock");
+                var innerShade = document.getElementById("ValidatingInnerShaded");
+                var width = document.body.offsetWidth ? document.body.offsetWidth : 1020;
+                var height = document.body.offsetHeight ? document.body.offsetHeight : 750;
+                innerWin.style.left = ((width / 2) - (parseInt(innerWin.style.width) / 2));
+                innerWin.style.top = ((height / 2) - (parseInt(innerWin.style.height) / 2));
+                win.style.display = "block";
+                innerShade.style.height = document.body.scrollHeight;
+            }
+        }
+        var windowOpen = false;
+        function CloseValidatingDocWindow()
+        {
+        }
+    </script>
+</head>
+<body id="ctl00_EFileBody">
+    <div id="header">
+        <div id="kclogo">
+            <div id="logo">
+                <a href="http://www.kingcounty.gov/" title="King County home" class="NOCLASS">
+                    <img src="../images/kclogo.gif" alt="King County" border="0">
+                </a>
+            </div>
+            <br>
+        </div>
+        <ul id="topnav">
+            <li class="first"><a class="kcBaseTopNavItem" href="http://www.kingcounty.gov">Home</a></li>
+            <li class="menuitem"><a class="kcBaseTopNavItem" href="http://www.kingcounty.gov/news/">News</a></li>
+            <li class="menuitem"><a class="kcBaseTopNavItem" href="http://directory.kingcounty.gov/ServiceSearch.asp">Services</a></li>
+            <li class="menuitem"><a class="kcBaseTopNavItem" href="http://directory.kingcounty.gov/">Directory</a></li>
+            <li class="last"><a class="kcBaseTopNavItem" href="http://info.kingcounty.gov/about/contact/default.aspx">Contact</a></li>
+        </ul>
+        <div id="searchbox">
+            <form method="get" id="seek" name="seek" action="http://search.kingcounty.gov/search">
+            <input maxlength="100" name="q" size="" class="textbox">
+            <input type="submit" name="btnG" value="Search" class="submit">
+            <input type="hidden" name="site" value="w">
+            <input type="hidden" name="client" value="w_frontend">
+            <input type="hidden" name="output" value="xml_no_dtd">
+            <input type="hidden" name="proxystylesheet" value="w_frontend">
+            </form>
+        </div>
+        <div id="sitename">
+            <a href="Logon.aspx" id="ctl00_SiteNameURL">Dept of Judicial Administration – E-Filing</a>
+        </div>
+        <div id="sitesubname">
+            <span id="ctl00_SiteSubNameText">Superior Court Clerk's Office</span>
+        </div>
+    </div>
+    <form name="aspnetForm" method="post" action="Logon.aspx?ReturnUrl=%2fefiling%2fexparte%2fexpartecheckout.aspx" id="aspnetForm">
+        <div>
+            <input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+            <input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+            <input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+            <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTE3MTk3Njc1MTQPZBYCZg9kFgICAw9kFggCAg9kFgICAQ9kFggCAQ9kFgoCAQ88KwALAQAPFggeCERhdGFLZXlzFgAeC18hSXRlbUNvdW50AgEeCVBhZ2VDb3VudAIBHhVfIURhdGFTb3VyY2VJdGVtQ291bnQCAWQWAmYPZBYCAgEPZBYCAgEPZBYCAgEPDxYEHgRUZXh0BUxQbGVhc2UgZW50ZXIgeW91ciBVc2VyIElEIGFuZCBQYXNzd29yZCB0byBzaWduIGludG8gdGhlIEUtRmlsaW5nIEFwcGxpY2F0aW9uHgdUb29sVGlwBS1QbGVhc2UgZW50ZXIgeW91ciBsb2dvbiBpbmZvcm1hdGlvbiB0byBsb2dvbi5kZAIDDw8WAh4HVmlzaWJsZWhkZAIFDw8WAh8GaGRkAgcPDxYCHwZoZGQCCQ8PFgIfBmhkZAIDDw8WAh8GaGQWAgIHDw8WAh8GaGRkAgUPZBYEAgEPDxYCHwZoZGQCAw8PFgIfBGVkZAIHD2QWCgIBDw8WAh8EBS1XZWxjb21lIHRvIEtpbmcgQ291bnR5IFN1cGVyaW9yIENvdXJ0IEVmaWxpbmdkZAIFDw8WAh8EBdQMPGIgc3R5bGU9ImNvbG9yOmJsYWNrOyBmb250LXNpemU6MTRwdCI+RS1GSUxJTkcgTk9USUNFUzo8L2I+DQo8cD48YiBzdHlsZT0iY29sb3I6YmxhY2s7IGZvbnQtc2l6ZToxMnB0Ij4qKipFLVNlcnZpY2UgaXMgTUFOREFUT1JZPC9iPiBmb3IgZG9jdW1lbnRzIHRoYXQgYXJlIGZpbGVkIHZpYSB0aGlzIGFwcGxpY2F0aW9uIGFuZCByZXF1aXJlIHNlcnZpY2UuIFlvdSA8YiBzdHlsZT0iY29sb3I6cmVkOyBzaXplOjQiPg0KbXVzdCByZWdpc3RlciA8L2I+IGZvciBlLXNlcnZpY2Ugb24gZWFjaCBjYXNlLiBGb3IgbW9yZSBpbmZvcm1hdGlvbiBhYm91dCB0aGlzIHJlcXVpcmVtZW50LCByZWZlciB0byBMb2NhbCBHZW5lcmFsIFJ1bGUgMzAgYXQNCjxhIGhyZWY9Imh0dHA6Ly9raW5nY291bnR5Lmdvdi9jb3VydHMvY2xlcmsvcnVsZXMvTEdSXzMwIiA+aHR0cDovL2tpbmdjb3VudHkuZ292L2NvdXJ0cy9jbGVyay9ydWxlcy9MR1JfMzA8L2E+LjwvcD4NCg0KPHA+PGIgc3R5bGU9ImNvbG9yOmJsYWNrOyBmb250LXNpemU6MTJwdCI+KioqU0lHTkFUVVJFUzwvYj4gYXJlIHRoZSByZXNwb25zaWJpbGl0eSBvZiB0aGUgZmlsaW5nIHBhcnR5IHBlciBHUiAzMC4gIElmIHlvdXIgZG9jdW1lbnQgaW5jbHVkZXMgZGlnaXRhbCBzaWduYXR1cmVzIGZyb20gRG9jdVNpZ24gb3Igb3RoZXIgc2ltaWxhciB2ZW5kb3JzLCB0aGUgZGlnaXRhbCBzaWduYXR1cmUgd2lsbCBub3QgYmUgYXV0aGVudGljYXRlZCBvciBwcmVzZXJ2ZWQgaW4gdGhlIGUtZmlsaW5nIHByb2Nlc3MuICBUaGlzIGRvZXMgbm90IGltcGFjdCB0aGUgaW1hZ2Ugb2YgdGhlIHNpZ25hdHVyZXMgb3IgdGhlIGRvY3VtZW50LjwvcD4NCg0KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+PGIgc3R5bGU9ImNvbG9yOmJsYWNrOyBmb250LXNpemU6MTJwdDsiPioqKlVOTEFXRlVMIERFVEFJTkVSIEFDVElPTlM6PC9iPiBHb3Zlcm5vciBJbnNsZWUgYW5kIGEgbnVtYmVyIG9mIE1heW9ycyBvZiBjaXRpZXMgaW4gS2luZyBDb3VudHkgaGF2ZSBpc3N1ZWQgbW9yYXRvcml1bXMgb24gZXZpY3Rpb25zLCBsYXRlIGZlZXMgYW5kIG90aGVyIHJlbGF0ZWQgaXNzdWVzLiAgS2luZyBDb3VudHkgU3VwZXJpb3IgQ291cnQgd2lsbCBmb2xsb3cgdGhlc2UgbW9yYXRvcmlhIG9uIHRoZXNlIGxlZ2FsIG1hdHRlcnMuPC9wPg0KDQo8cD5UbyByZWNlaXZlIGltcG9ydGFudCBub3RpY2VzIGZyb20gdGhlIENsZXJrIHNpZ24tdXAgdG8gcmVjZWl2ZSBDbGVyaydzIEFsZXJ0cyBoZXJlOiA8YSBocmVmPSJodHRwczovL3d3dy5raW5nY291bnR5Lmdvdi9jb3VydHMvY2xlcmsvcHJvZ3JhbXMvYWxlcnRzLmFzcHgiPmh0dHBzOi8vd3d3Lmtpbmdjb3VudHkuZ292L2NvdXJ0cy9jbGVyay9wcm9ncmFtcy9hbGVydHMuYXNweDwvYT48L3A+ZGQCGw8WAh4EaHJlZgVQIGh0dHBzOi8vZGphLWVmc3Aua2luZ2NvdW50eS5nb3Yva2NjbGVya3NlZmlsaW5nYXV0aGVudGljYXRpb24vcmVnaXN0cmF0aW9uLmFzcHhkAh0PFgIfBwVbIGh0dHBzOi8vZGphLWVmc3Aua2luZ2NvdW50eS5nb3Yva2NjbGVya3NlZmlsaW5nYXV0aGVudGljYXRpb24vZGVmYXVsdC5hc3B4P2FjdGlvbj1wYXNzd29yZGQCHw8WAh8HBUlodHRwczovL2RqYS1lZnNwLmtpbmdjb3VudHkuZ292L2tjY2xlcmtzZWZpbGluZ2F1dGhlbnRpY2F0aW9uL0ZvcmdvdC5hc3B4ZAIDDw8WAh8EBSZFLUZpbGluZyA0LjEuOCAtIDEyLzIxLzIwMjMgOToxNzo0NyBBTWRkAgQPDxYCHwQFBFBST0RkZAIFDxYCHglpbm5lcmh0bWwFBDIwMjVkZMkoOjHT2GN44B69CbJqFR1zV4rB">
+        </div>
+        <div id="ctl00_cph_New">
+            <table>
+                <tbody><tr>
+                    <td valign="top" style="border: solid 2px #004080; color: #004080">
+                        <span id="ctl00_cph_lblNotification" class="largeboldTEXT" style="display:inline-block;color:#C00000;height:12px;width:496px;">Welcome to King County Superior Court Efiling</span>
+                        <br>
+                        <img src="logo.gif" alt="E-Filing Logo"><br>
+                        <div style="Margin:20px;">
+                            <div style="border:solid 2px black; margin:10px; padding:10px;color:red;display:">
+                                <p><b>This E-Filing application is being replaced on November 12, 2024. For more information please visit our <a href="https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-services-resources/srp-news">SRP Project News page</a>.</b></p>
+                            </div>
+                        </div>
+                        <div style="Margin:20px;">
+                            <span id="ctl00_cph_lblNotificationBody"><b style="color:black; font-size:14pt">E-FILING NOTICES:</b>
+                                <p><b style="color:black; font-size:12pt">***E-Service is MANDATORY</b> for documents that are filed via this application and require service. You <b style="color:red; size:4">must register </b> for e-service on each case. For more information about this requirement, refer to Local General Rule 30 at
+                                <a href="http://kingcounty.gov/courts/clerk/rules/LGR_30">http://kingcounty.gov/courts/clerk/rules/LGR_30</a>.</p>
+                                <p><b style="color:black; font-size:12pt">***SIGNATURES</b> are the responsibility of the filing party per GR 30.  If your document includes digital signatures from DocuSign or other similar vendors, the digital signature will not be authenticated or preserved in the e-filing process.  This does not impact the image of the signatures or the document.</p>
+                                <p>To receive important notices from the Clerk sign-up to receive Clerk's Alerts here: <a href="https://www.kingcounty.gov/courts/clerk/programs/alerts.aspx">https://www.kingcounty.gov/courts/clerk/programs/alerts.aspx</a></p></span>
+                            <br>
+                        </div>
+                    </td>
+                    <td valign="top" style="border: solid 2px #004080">
+                        <table style="width: 258px; display:none">
+                            <tbody><tr>
+                                <td colspan="2">
+                                    <span id="ctl00_cph_lblMessg" style="color:#004080;font-size:12px;font-weight:normal;font-style:italic;">Please Complete to sign in</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span id="ctl00_cph_lblUsername" style="color:#004080;font-size:15px;font-weight:bold;">User ID</span>
+                                </td>
+                                <td>
+                                    <input name="ctl00$cph$txtUsername" type="text" id="ctl00_cph_txtUsername">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span id="ctl00_cph_lblPassword" style="color:#004080;font-size:15px;font-weight:bold;">Password</span>
+                                </td>
+                                <td>
+                                    <input name="ctl00$cph$txtPassword" type="password" id="ctl00_cph_txtPassword">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    &nbsp;
+                                </td>
+                                <td align="center">
+                                    <input type="submit" name="ctl00$cph$btnSubmit" value="Sign In" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$cph$btnSubmit&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ctl00_cph

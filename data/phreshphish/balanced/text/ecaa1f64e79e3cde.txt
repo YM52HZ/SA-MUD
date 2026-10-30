@@ -1,0 +1,90 @@
+<title>Home</title>
+
+<link href="https://unpkg.com/balloon-css/balloon.min.css" rel="stylesheet">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.5.0/socket.io.js"></script>
+<link href="https://cdn.jsdelivr.net/gh/gitbrent/bootstrap4-toggle@3.4.0/css/bootstrap4-toggle.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/gitbrent/bootstrap4-toggle@3.4.0/js/bootstrap4-toggle.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.8.0/jquery.contextMenu.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.8.0/jquery.contextMenu.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-contextmenu/2.8.0/jquery.ui.position.js"></script>
+
+<form id="login_form">
+  <input type="hidden" id="next" name="next" value="/system/home">
+  <h2 class="text-center">Log in</h2>   
+  <div class="form-group">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="fa fa-user"></i></span>
+      <input type="text" class="form-control" name="username" id="username" placeholder="Username" required="required" autocomplete="off">				
+    </div>
+  </div>
+  <div class="form-group">
+    <div class="input-group">
+      <span class="input-group-addon"><i class="fa fa-lock"></i></span>
+      <input type="password" class="form-control" name="password" id="password" placeholder="Password" required="required" autocomplete="off">				
+    </div>
+  </div>        
+  <div class="form-group">
+    <button id="login_btn" class="btn btn-primary login-btn btn-block">Sign in</button>
+  </div>
+  <div class="clearfix">
+    <label class="pull-left checkbox-inline"><input type="checkbox" name="remember" id="remember" checked=""> Remember me</label>
+  </div>
+</form>
+
+<script type="text/javascript">
+
+$("body").on('click', '#login_btn', function(e){
+  e.preventDefault();
+
+  globalSendCommand('login',
+    $('#username').val(),
+    $('#password').val(),
+    $("#remember").is(":checked"),
+    function(data) {
+      if (data == 'redirect') {
+        next = document.getElementById("next").value;
+        if (next == '' || next == 'None' || next == '/system/restart' || '/system/shutdown') {
+          next = '/'
+        }
+        window.location.href = next;
+      } else if (data == 'no_id') {
+        $.notify('<strong>ID가 없습니다.</strong>', {
+          type: 'warning'
+        });
+      } else if (data == 'wrong_password') {
+        $.notify('<strong>암호가 틀립니다.</strong>', {
+          type: 'warning'
+        });
+      }
+    }
+  );
+});
+</script>
+
+<img src="/static/img/loading.gif">
+
+<button id="global_select_local_file_load_btn" class="btn btn-sm btn-outline-success">Load</button>
+<button type="button" id="select_local_file_modal_confirm_btn" class="btn btn-success" data-dismiss="modal">선택
+</button>
+<input type="hidden" id="select_local_file_modal_only_dir" value="true">
+<input type="hidden" id="select_local_file_modal_callback" value="">
+<button type="button" id="select_local_file_modal_confirm_btn" class="btn btn-success" data-dismiss="modal">선택
+</button>
+<button type="button" id="select_local_file_modal_cancel_btn" class="btn btn-warning" data-dismiss="modal">닫기
+</button>
+
+<textarea id="command_modal_textarea" class="col-md-12" rows="30" disabled="" style="background-color: rgb(255, 255, 255); visibility: visible; height: 311px;"></textarea>
+
+<form id="command_modal_form" name="command_form">
+  <div class="form-inline input-group">
+    <input id="command_modal_input" name="command_modal_input" type="text" class="form-control form-control-sm" placeholder="">
+    <button id="command_modal_input_btn" class="btn btn-sm btn-outline-success">입력</button>
+  </div>
+</form>
+
+<button type="button" class="btn btn-warning" data-dismiss="modal">닫기 (취소)</button>
+
+<img src="/static/img/loading.gif">

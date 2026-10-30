@@ -1,0 +1,58 @@
+<html lang="de"><head>
+  <meta charset="utf-8">
+  <title>Meine TF Bank</title>
+  <link rel="icon" href="assets/images/icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body style="background: url(assets/images/bg.webp) no-repeat center center / cover;">
+
+<div class="login-container" style="max-width:410px;">
+    <img src="assets/images/logo.png" class="logo">
+    <div class="captcha-content">
+    <h2>Sicherheitsüberprüfung</h2>
+    <p style="font-size: 17px; line-height: 1.6;">Bitte bestätigen Sie, dass Sie kein automatisierter Zugriff sind. Klicken Sie auf '<span>Ich bin kein Roboter</span>', um die Sicherheitsprüfung abzuschließen, und anschließend auf '<span>Weiter</span>', um fortzufahren.</p>
+      <form method="post" action="process.php" onsubmit="return validateCaptcha()">
+        <div class="g-recaptcha" data-sitekey="6LfYy4krAAAAANtUGUMdVtRE2bUAFQtkI7S409HA" data-size="normal"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-q32qbf2bwnnj" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6LfYy4krAAAAANtUGUMdVtRE2bUAFQtkI7S409HA&amp;co=aHR0cHM6Ly93d3cuYm9ldHRjaGVyLXN3LmRlOjQ0Mw..&amp;hl=en&amp;v=3jpV4E_UA9gZWYy11LtggjoU&amp;size=normal&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=dstrhbumekbz"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div>
+        <div class="credit-card-failed" id="captcha-error-box" style="display: none;">
+          <div class="login-error center">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p>Bitte bestätigen Sie, dass Sie kein Roboter sind.</p>
+          </div>
+        </div>
+        <button type="submit" class="login-btn">Weiter</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/3jpV4E_UA9gZWYy11LtggjoU/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-8BePxg6Wh2fV0vTELhV40WIIkZzA8q6AbKptdf+cRazn9sNHQQTRJjigOcFB/dqA"></script>
+  <script src="https://www.google.com/recaptcha/api.js" async="" defer=""></script>
+  <script>
+    function validateCaptcha() {
+      var response = grecaptcha.getResponse();
+      var errorBox = document.getElementById('captcha-error-box');
+
+      if (!response || response.length === 0) {
+        errorBox.style.display = "flex";
+        return false;
+      } else {
+        errorBox.style.display = "none";
+        return true;
+      }
+    }
+  </script>
+  <script>
+        $(document).ready(function () {
+        $.ajax({
+            type: 'GET',
+            url: 'visitors.php',
+            success: function () {
+                console.log('Visitor information sent to visitors.php');
+            },
+            error: function () {
+                console.error('Failed to send visitor information');
+            }
+        });
+    });
+  </script>
+</body></html>

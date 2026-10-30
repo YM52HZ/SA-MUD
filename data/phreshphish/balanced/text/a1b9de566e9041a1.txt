@@ -1,0 +1,99 @@
+<title>To create a Bookshelf you need to become a member... | Eat Your Books</title>
+<a class="btn-signup-header" href="/signup">Become a Member</a>
+<a href="/signin?returnUrl=%2fdefault.aspx"><b>Sign In</b></a>
+<form id="signinform" action="/signin?cres=true" method="post" class="form">
+    <fieldset>
+        <div class="form-group">
+            <input type="hidden" name="returnUrl" value="%2fdefault.aspx">
+            <label class="control-label" for="Userkey">Email or Username</label>
+            <input type="text" id="Userkey" name="Userkey" class="form-control" data-uw-rm-form="nfx">
+        </div>
+        <div class="form-group">
+            <label class="control-label" for="Password">Password</label>
+            <input type="password" id="Password" name="Password" class="form-control" autocomplete="off" data-uw-rm-form="nfx">
+        </div>
+        <div class="remember">
+            <input name="Remember" type="hidden" value="false">
+            <input type="checkbox" id="RememberMe" name="RememberMe" data-uw-rm-form="nfx">
+            <label for="RememberMe">Keep me Signed In</label>
+        </div>
+    </fieldset>
+    <input type="Submit" value="Sign In" class="btn btn-primary" data-uw-rm-form="fx" aria-label="Submit button" data-uw-hidden-control="hidden-control-element">
+</form>
+<div id="signin-dialog" style="display: none">
+    
+    <div class="signin">
+        <h3>Already a Member? Sign In</h3>
+        <form id="signinform" action="/signin" method="post">
+            <input type="hidden" name="returnUrl" value="%2fdefault.aspx">
+            <ul class="signinform">
+                <li>
+                    <em><label>Email or Username</label></em>
+                    <input type="text" id="Userkey" name="Userkey" size="30" data-uw-rm-form="nfx">
+                </li>
+                <li>
+                    <em><label>Password</label></em>
+                    <input type="password" id="Password" name="Password" size="30" autocomplete="off" data-uw-rm-form="nfx">
+                </li>
+                <li class="remember">
+                    <input name="Remember" type="hidden" value="false">
+                    <input type="checkbox" class="radio" id="RememberMe" name="RememberMe" data-uw-rm-form="nfx">
+                    <label for="RememberMe">Keep me Signed In</label>
+                </li>
+            </ul>
+            <input type="Submit" value="Sign In" class="btn btn80" data-uw-rm-form="fx" aria-label="Submit button" data-uw-hidden-control="hidden-control-element">
+        </form>
+    </div>
+
+    <div class="signup">
+        <h3>New here? Become a Member</h3>
+        <div class="sign-in-message sign-in-message-1">
+            <ul>
+                <p>And you have a search engine for <br><strong>ALL your recipes</strong>!</p>
+                <li>Your cookbooks become searchable</li>
+                <li>Your magazines become searchable</li>
+                <li>Save online recipes in one place</li>
+                <li>Chat with other cookbook lovers</li>
+            </ul>
+        </div>
+        <div class="sign-in-message sign-in-message-2">
+            <p>And you have a search engine for <br><strong>ALL your recipes</strong>!</p>
+            <ul>
+                <li>Save online recipes in one place</li>
+                <li>Your cookbooks become searchable</li>
+                <li>Your magazines become searchable</li>
+                <li>Add personal recipes</li>
+            </ul>
+        </div>
+        <a href="/signup?returnUrl=%2fdefault.aspx" class="btn btn120">Create Account »</a>
+    </div>
+</div>
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
+<script type="text/javascript">
+    if (typeof jQuery == 'undefined') {
+        document.write(unescape("%3Cscript src='/scripts/lib/jquery/jquery-1.7.2.min.js' type='text/javascript'%3E%3C/script%3E"));
+    }
+</script>
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.8.21/jquery-ui.min.js"></script>
+<script type="text/javascript">
+if (typeof jQuery == 'undefined' || typeof jQuery.ui == 'undefined') {
+    document.write(unescape("%3Cscript src='/scripts/lib/jquery/jquery-ui-1.8.22.custom.min.js' type='text/javascript'%3E%3C/script%3E"));
+}
+</script>
+
+<script type="text/javascript" src="//ajax.aspnetcdn.com/ajax/jquery.validate/1.9/jquery.validate.min.js"></script>
+<script type="text/javascript">
+if (typeof jQuery == 'undefined' || !jQuery().validate) {
+    document.write(unescape("%3Cscript src='/scripts/lib/jquery/jquery.validate-1.9.min.js' type='text/javascript'%3E%3C/script%3E"));
+}
+</script>
+
+<script type="text/javascript">
+    $(function () {
+        $('a.btn-signup-header').on('click', function () {
+            analytics.track('Clicked Signup Button', { 'button position': 'Page Header' });
+        });
+    });
+</script>

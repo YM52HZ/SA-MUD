@@ -1,0 +1,97 @@
+<title>U.S. Senate: States in the Senate | Iowa</title>
+<script type="text/javascript">
+function MM_goToURL() { //v3.0
+  var i, args=MM_goToURL.arguments; document.MM_returnValue = false;
+  for (i=0; i<(args.length-1); i+=2) eval(args[i]+".location='"+args[i+1]+"'");
+}
+</script>
+<script type="text/javascript">
+function MM_jumpMenu(targ,selObj,restore){ //v3.0
+  eval(targ+".location='"+selObj.options[selObj.selectedIndex].value+"'");
+  if (restore) selObj.selectedIndex=0;
+}
+</script>
+<form name="findSenators" method="post">
+            <label for="findsenator">
+            <select name="stateName" class="arrow" id="findsenator" onchange="MM_jumpMenu('parent',this,0)">
+              <option value="/states/">Find Your Senators</option>
+              <option value="/states/AL/intro.htm">Alabama</option>
+              <option value="/states/AK/intro.htm">Alaska</option>
+              <option value="/states/AZ/intro.htm">Arizona</option>
+              <option value="/states/AR/intro.htm">Arkansas</option>
+              <option value="/states/CA/intro.htm">California</option>
+              <option value="/states/CO/intro.htm">Colorado</option>
+              <option value="/states/CT/intro.htm">Connecticut</option>
+              <option value="/states/DE/intro.htm">Delaware</option>
+              <option value="/states/FL/intro.htm">Florida</option>
+              <option value="/states/GA/intro.htm">Georgia</option>
+              <option value="/states/HI/intro.htm">Hawaii</option>
+              <option value="/states/ID/intro.htm">Idaho</option>
+              <option value="/states/IL/intro.htm">Illinois</option>
+              <option value="/states/IN/intro.htm">Indiana</option>
+              <option value="/states/IA/intro.htm">Iowa</option>
+              <option value="/states/KS/intro.htm">Kansas</option>
+              <option value="/states/KY/intro.htm">Kentucky</option>
+              <option value="/states/LA/intro.htm">Louisiana</option>
+              <option value="/states/ME/intro.htm">Maine</option>
+              <option value="/states/MD/intro.htm">Maryland</option>
+              <option value="/states/MA/intro.htm">Massachusetts</option>
+              <option value="/states/MI/intro.htm">Michigan</option>
+              <option value="/states/MN/intro.htm">Minnesota</option>
+              <option value="/states/MS/intro.htm">Mississippi</option>
+              <option value="/states/MO/intro.htm">Missouri</option>
+              <option value="/states/MT/intro.htm">Montana</option>
+              <option value="/states/NE/intro.htm">Nebraska</option>
+              <option value="/states/NV/intro.htm">Nevada</option>
+              <option value="/states/NH/intro.htm">New Hampshire</option>
+              <option value="/states/NJ/intro.htm">New Jersey</option>
+              <option value="/states/NM/intro.htm">New Mexico</option>
+              <option value="/states/NY/intro.htm">New York</option>
+              <option value="/states/NC/intro.htm">North Carolina</option>
+              <option value="/states/ND/intro.htm">North Dakota</option>
+              <option value="/states/OH/intro.htm">Ohio</option>
+              <option value="/states/OK/intro.htm">Oklahoma</option>
+              <option value="/states/OR/intro.htm">Oregon</option>
+              <option value="/states/PA/intro.htm">Pennsylvania</option>
+              <option value="/states/RI/intro.htm">Rhode Island</option>
+              <option value="/states/SC/intro.htm">South Carolina</option>
+              <option value="/states/SD/intro.htm">South Dakota</option>
+              <option value="/states/TN/intro.htm">Tennessee</option>
+              <option value="/states/TX/intro.htm">Texas</option>
+              <option value="/states/UT/intro.htm">Utah</option>
+              <option value="/states/VT/intro.htm">Vermont</option>
+              <option value="/states/VA/intro.htm">Virginia</option>
+              <option value="/states/WA/intro.htm">Washington</option>
+              <option value="/states/WV/intro.htm">West Virginia</option>
+              <option value="/states/WI/intro.htm">Wisconsin</option>
+              <option value="/states/WY/intro.htm">Wyoming</option>
+            </select>
+          
+        </label></form>
+<form name="search" id="search" action="/general/search/search_central_solr-js.htm" method="GET">
+          <label for="search"><span class="fa fa-search" onclick="document.getElementById('search').submit();"></span></label>
+          <input type="text" name="q" value="Search" id="search3" onfocus="this.value=''">
+</form>
+<form name="statesSelection" method="post">
+<select onchange="MM_jumpMenu('parent',this,0)" name="stateName" id="statesSelection" class="arrowcontent"><option value="">Choose a state</option><option value="/states/AL/intro.htm">Alabama</option><option value="/states/AK/intro.htm">Alaska</option><option value="/states/AZ/intro.htm">Arizona</option><option value="/states/AR/intro.htm">Arkansas</option><option value="/states/CA/intro.htm">California</option><option value="/states/CO/intro.htm">Colorado</option><option value="/states/CT/intro.htm">Connecticut</option><option value="/states/DE/intro.htm">Delaware</option><option value="/states/FL/intro.htm">Florida</option><option value="/states/GA/intro.htm">Georgia</option><option value="/states/HI/intro.htm">Hawaii</option><option value="/states/ID/intro.htm">Idaho</option><option value="/states/IL/intro.htm">Illinois</option><option value="/states/IN/intro.htm">Indiana</option><option value="/states/IA/intro.htm">Iowa</option><option value="/states/KS/intro.htm">Kansas</option><option value="/states/KY/intro.htm">Kentucky</option><option value="/states/LA/intro.htm">Louisiana</option><option value="/states/ME/intro.htm">Maine</option><option value="/states/MD/intro.htm">Maryland</option><option value="/states/MA/intro.htm">Massachusetts</option><option value="/states/MI/intro.htm">Michigan</option><option value="/states/MN/intro.htm">Minnesota</option><option value="/states/MS/intro.htm">Mississippi</option><option value="/states/MO/intro.htm">Missouri</option><option value="/states/MT/intro.htm">Montana</option><option value="/states/NE/intro.htm">Nebraska</option><option value="/states/NV/intro.htm">Nevada</option><option value="/states/NH/intro.htm">New Hampshire</option><option value="/states/NJ/intro.htm">New Jersey</option><option value="/states/NM/intro.htm">New Mexico</option><option value="/states/NY/intro.htm">New York</option><option value="/states/NC/intro.htm">North Carolina</option><option value="/states/ND/intro.htm">North Dakota</option><option value="/states/OH/intro.htm">Ohio</option><option value="/states/OK/intro.htm">Oklahoma</option><option value="/states/OR/intro.htm">Oregon</option><option value="/states/PA/intro.htm">Pennsylvania</option><option value="/states/RI/intro.htm">Rhode Island</option><option value="/states/SC/intro.htm">South Carolina</option><option value="/states/SD/intro.htm">South Dakota</option><option value="/states/TN/intro.htm">Tennessee</option><option value="/states/TX/intro.htm">Texas</option><option value="/states/UT/intro.htm">Utah</option><option value="/states/VT/intro.htm">Vermont</option><option value="/states/VA/intro.htm">Virginia</option><option value="/states/WA/intro.htm">Washington</option><option value="/states/WV/intro.htm">West Virginia</option><option value="/states/WI/intro.htm">Wisconsin</option><option value="/states/WY/intro.htm">Wyoming</option></select>
+</form>
+<a href="https://www.grassley.senate.gov" target="_blank">Chuck Grassley</a> (R)
+<a href="https://www.grassley.senate.gov"><img src="https://bioguide.congress.gov/bioguide/photo/G/G000386.jpg" alt="Photo of Senator Chuck Grassley" height="225"></a>
+<a href="https://www.grassley.senate.gov/contact" target="_blank">
+                Contact
+            </a>
+<a href="https://www.ernst.senate.gov" target="_blank">Joni Ernst</a> (R)
+<a href="https://www.ernst.senate.gov"><img src="https://bioguide.congress.gov/bioguide/photo/E/E000295.jpg" alt="Photo of Senator Joni Ernst" height="225"></a>
+<a href="https://www.ernst.senate.gov/public/index.cfm/contact" target="_blank">
+                Contact
+            </a>
+<a href="/states/statesmap.htm">Return to map</a>
+<img width="150" src="seal.png" class="seal" alt="State seal">
+<a href="/general/contacting.htm">Contact</a> &nbsp; | &nbsp; 
+<a href="/general/content_responsibility.htm">Content Responsibility</a> &nbsp; | &nbsp; 
+<a href="/usage/internetpolicy.htm">Usage Policy</a> &nbsp; | &nbsp; 
+<a href="/general/privacy.htm">Privacy Policy</a> &nbsp; | &nbsp; 
+<a href="/visiting/employment.htm">Employment &amp; Internships</a> &nbsp; | &nbsp; 
+<a href="/visiting/procurement.htm">Procurement</a> &nbsp; | &nbsp; 
+<a href="/index.htm">www.senate.gov</a>
+<iframe sandbox="allow-scripts allow-same-origin" title="Adobe ID Syncing iFrame" id="destination_publishing_iframe_senate_0" name="destination_publishing_iframe_senate_0_name" style="display: none; width: 0px; height: 0px;" src="https://senate.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.senate.gov" class="aamIframeLoaded"></iframe>

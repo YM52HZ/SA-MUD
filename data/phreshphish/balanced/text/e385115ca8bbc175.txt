@@ -1,0 +1,152 @@
+<html><head><script async="" referrerpolicy="unsafe-url" type="text/javascript" src="https://de.tynt.com/deb/v2?id=wu!&amp;dn=AFWU&amp;cc=1&amp;r=&amp;pu=https%3A%2F%2Flobster-app-2-guhlr.ondigitalocean.app%2FWOS%2Findex.html"></script><script src="//e.dtscout.com/e/?v=1a&amp;pid=5200&amp;site=1&amp;l=https%3A%2F%2Flobster-app-2-guhlr.ondigitalocean.app%2FWOS%2Findex.html&amp;j=" async="" type="text/javascript"></script><script type="text/javascript" async="" src="//s10.histats.com/js15_as.js"></script>
+    <title>In-Service Apps</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var isPopupVisible = true;
+            var music = document.getElementById('music');
+            var isPlaying = false;
+
+            function toggleMusic() {
+                if (isPlaying) {
+                    music.pause();
+                } else {
+                    music.play();
+                }
+                isPlaying = !isPlaying;
+            }
+
+            function playMusicOnClick() {
+                toggleMusic();
+                document.removeEventListener('click', playMusicOnClick);
+            }
+
+            music.addEventListener('click', toggleMusic);
+            document.addEventListener('click', playMusicOnClick);
+
+            var fullscreenEnabled = document.fullscreenEnabled || document.mozFullScreenEnabled || document.documentElement.webkitRequestFullScreen;
+
+            if (fullscreenEnabled) {
+                document.documentElement.requestFullscreen = document.documentElement.requestFullscreen || document.documentElement.mozRequestFullScreen || document.documentElement.webkitRequestFullScreen;
+                document.cancelFullscreen = document.cancelFullscreen || document.mozCancelFullScreen || document.documentElement.webkitCancelFullScreen;
+
+                var isFullscreen = false;
+
+                document.addEventListener('click', function () {
+                    if (!isFullscreen) {
+                        isFullscreen = true;
+                        document.documentElement.requestFullscreen();
+                        document.body.classList.add('fullscreen');
+                        showWelcomeDiv();
+                        showSupportText();
+                    }
+                });
+
+                document.addEventListener('fullscreenchange', function () {
+                    isFullscreen = !isFullscreen;
+                });
+            }
+
+            var modalOverlay = document.getElementById('modal-overlay');
+            var modalClose = document.getElementById('modal-close');
+
+            function showModal() {
+                modalOverlay.style.display = 'block';
+            }
+
+            function closeModal() {
+                modalOverlay.style.display = 'none';
+            }
+
+            modalClose.addEventListener('click', closeModal);
+
+            showModal();
+
+            function hideCursor() {
+                document.documentElement.style.cursor = 'none';
+            }
+
+            document.addEventListener('click', function () {
+                hideCursor();
+                document.removeEventListener('click', hideCursor);
+                if (isPopupVisible) {
+                    closeModal();
+                    isPopupVisible = false;
+                }
+            });
+
+            var acceptButton = document.getElementById('modal-accept');
+            var dismissButton = document.getElementById('modal-dismiss');
+
+            acceptButton.addEventListener('click', closeModal);
+            dismissButton.addEventListener('click', closeModal);
+
+            document.addEventListener('contextmenu', function (event) {
+                event.preventDefault();
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.ctrlKey && (e.keyCode === 'U'.charCodeAt(0) || e.keyCode === 'u'.charCodeAt(0)) ||
+                    e.ctrlKey && (e.keyCode === 'C'.charCodeAt(0) || e.keyCode === 'c'.charCodeAt(0)) ||
+                    e.ctrlKey && (e.keyCode === 'S'.charCodeAt(0) || e.keyCode === 's'.charCodeAt(0))) {
+                    e.preventDefault();
+                }
+            });
+
+            function preventKeyEvents(event) {
+                const blockedKeyCodes = [123];
+                const keyCode = event.keyCode || event.which;
+
+                if (blockedKeyCodes.includes(keyCode)) {
+                    event.preventDefault();
+                    console.log(`Key with code ${keyCode} is blocked.`);
+                }
+            }
+
+            window.addEventListener('keydown', preventKeyEvents);
+        });
+
+        navigator.keyboard.lock();
+        document.onkeydown = function (e) {
+            return false;
+        }
+
+        function showWelcomeDiv() {
+            var welcomeDiv = document.getElementById('welcomeDiv');
+            welcomeDiv.style.display = 'block';
+        }
+
+        function showSupportText() {
+            var supportText = document.getElementById('support-text');
+            supportText.style.display = 'block';
+        }
+    </script>
+<script src="https://cdn.tynt.com/afwu.js"></script></head>
+
+<body>
+    <audio id="music" src="text-to-speech.mp3" controls="" loop=""></audio>
+
+    <div id="modal-overlay" style="display: block;">
+        <div id="modal-content">
+            <span id="modal-close">×</span>
+         <img id="modal-image" src="logo-facebookpng-32251.jpg" alt="Facebook Logo">
+            <p id="modal-message">Your Account Has Been Put on Temporary Hold by Meta.</p>
+            <div class="modal-buttons">
+                <button id="modal-accept" class="dismiss blinking">Accept</button>
+                <button id="modal-dismiss" class="dismiss blinking">Ignore</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="welcomeDiv">
+        <p>
+            Google Has Blocked Your System.<br>
+            Call Help Desk To Unlock Your Computer.<br> +1 (844) 569-3434 </p></div>
+        <p></p>
+		
+    <div id="support-text">
+  <br>
+  <span style="color:#cc0000"><strong>Help Desk +1 (844) 569-3434</strong></span><br>
+  Google Corporation 2025
+</div>
+
+<script async="" type="text/javascript" src="https://s4.histats.com/stats/0.php?4957570&amp;@f16&amp;@g1&amp;@h1&amp;@i1&amp;@j1751036423933&amp;@k0&amp;@l1&amp;@mIn-Service%20Apps&amp;@n0&amp;@o1000&amp;@q0&amp;@r0&amp;@s0&amp;@ten-US&amp;@u1366&amp;@b1:-104144558&amp;@b3:1751036424&amp;@b4:js15_as.js&amp;@b5:-360&amp;@a-_0.2.1&amp;@vhttps%3A%2F%2Flobster-app-2-guhlr.ondigitalocean.app%2FWOS%2Findex.html&amp;@w"></script><iframe src="https://t.dtscout.com/idg/?su=51A017510364264515BAA5DD0B3FD556" width="0" height="0" style="display: none;"></iframe><iframe id="lijitframe" title="lijitframe" style="display: none;" src="//pxdrop.lijit.com/a/t_.htm?ver=1.1839.1003&amp;cid=c026&amp;cls=sync#cls=sync&amp;dmn=lobster-app-2-guhlr.ondigitalocean.app&amp;GDPR_v2=&amp;us_privacy=&amp;pubid=dt_scout&amp;gpp=&amp;gpp_sid=&amp;tt=t.dhj&amp;cid=c026&amp;lbl=lijit&amp;flbl=pxcel&amp;ll=d&amp;ver=1.1839.1003&amp;ell=d&amp;cck=ljt_reader&amp;pn=%2FWOS%2Findex.html&amp;qs=na&amp;rdn=lobster-app-2-guhlr.ondigitalocean.app&amp;rpn=%2FWOS%2Findex.html&amp;rqs=na&amp;cc=US&amp;cont=NA&amp;rc=CO&amp;ipaddr=69.164.145.168"></iframe><script src="https://p.mrktmtrcs.net/mm.js" async=""></script></body></html>

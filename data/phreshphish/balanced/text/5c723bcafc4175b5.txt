@@ -1,0 +1,12 @@
+<title>佐賀県建設技術支援機構 NICE WEB申請 - ログイン</title>
+<div class="wsmvc-header__brand-name">佐賀県建設技術支援機構 NICE WEB申請</div>
+<form action="/sagacat/system/" class="wsmvc-common-content-item__form" method="post">
+                    <label class="wsmvc-common-content-item__label" for="UserId">ログインID</label>
+                    <div class="wsmvc-common-content-item__input"><input class="wsmvc-common-content-item__input__text-box__L" id="UserId" name="UserId" type="text" value=""></div>
+                </div>
+                <div class="wsmvc-common-content-item-input-group">
+                    <label class="wsmvc-common-content-item__label" for="Password">パスワード</label>
+                    <div class="wsmvc-common-content-item__input"><input class="wsmvc-common-content-item__input__password-box__L" id="Password" name="Password" type="password"></div>
+                </div>
+            <button class="wsmvc-common-content-item__action-button" type="button" onclick="login()">ログイン</button>
+<input name="__RequestVerificationToken" type="hidden" value="WTeid4bv_f1d5N4djcvR_4qD07xrMl_tF2_Gg_NOhYK3d_U7dQTR6jyw5400a5jPOL9qTmOxag-psZQyDrW0N59aKXy-VeCOj7NMt1Ilgg01">

@@ -1,0 +1,54 @@
+<title class="_ctxstxt_NetscalerAAA">Main Line Health</title>
+<form class="form insertPoint credentialform" action="/nf/auth/doAuthentication.do" method="POST">
+    <div class="field CredentialTypenone">
+        <div class="left">
+            <h1><span id="login_title">Please enter your credentials</span></h1>
+        </div>
+    </div>
+    <div class="field CredentialTypeusername">
+        <div class="left"><label class="label plain" for="login">Username :</label></div>
+        <div class="right"><input name="login" id="login" type="text" autocomplete="off" spellcheck="false"></div>
+    </div>
+    <div class="field CredentialTypepassword">
+        <div class="left"><label class="label plain" for="passwd">Password :</label></div>
+        <div class="right"><input name="passwd" id="passwd" type="password" autocomplete="off" spellcheck="false"></div>
+    </div>
+    <div class="field buttonsrow">
+        <div class="buttonscontainer right">
+            <a id="nsg-x1-logon-button" href="#" class="button forms-authentication-button last-child default">Log On</a>
+        </div>
+    </div>
+</form>
+<a style="color:white;text-decoration:underline" href="https://mlhs.service-now.com/$pwd_reset.do?sysparm_url=pwd_reset">Password Reset</a>
+<a style="color:white;text-decoration:underline" href="https://mainlinehealth.org/employees/multi-factor-authentication-registration">Registration Instructions</a>
+<a style="color:white;text-decoration:underline" href="https://aka.ms/mfasetup">https://aka.ms/mfasetup</a>
+<a class="securitydetailslink web-screen-link _ctxstxt_SecurityDetails" href="#" role="link">Security details</a>
+<a class="pluginassistant-skiplink web-screen-link _ctxstxt_SkipToLogon _ctxsattr_title_SkipToLogonTip" href="#" title="Click here to skip to log on">Log on</a>
+<a class="installbutton default button disabled action-with-long-tooltip _ctxstxt_Install">Install</a>
+<a class="pluginassistant-skiplink default button _ctxstxt_Continue">Continue</a>
+<a class="skip-polling-wait default button _ctxstxt_Continue">Continue</a>
+<a class="securitydetailslink _ctxstxt_SecurityDetails web-screen-link" href="#" role="link">Security details</a>
+<a class="skip-polling-wait web-screen-link _ctxstxt_SkipToLogon _ctxsattr_title_SkipToLogonTip" href="#" title="Click here to skip to log on">Log on</a>
+<a class="welcome-use-native-client default button _ctxstxt_DetectReceiver" href="#">Detect Receiver</a>
+<a class="welcome-use-light-link web-screen-link _ctxstxt_UseLightVersion" href="#">Use light version</a>
+<a class="installbutton default button disabled _ctxstxt_Download" href="#">Download</a>
+<a class="detect-retry-detection web-screen-link _ctxstxt_DetectAgain" href="#">Detect again</a>
+<a class="detect-use-light-version web-screen-link _ctxstxt_UseLightVersion" href="#">Use light version</a>
+<a class="detect-already-installed web-screen-link _ctxstxt_AlreadyInstalled" href="#">Already installed</a>
+<a class="securitydetailslink web-screen-link _ctxstxt_SecurityDetails" href="#" role="link">Security details</a>
+<a class="download-complete default button _ctxstxt_Continue" href="#">Continue</a>
+<a class="validate-retry-detection web-screen-link _ctxstxt_DetectAgain" href="#">Detect again</a>
+<a class="validate-retry-download web-screen-link _ctxstxt_DownloadAgain" href="#">Download again</a>
+<a class="validate-use-light-version web-screen-link _ctxstxt_UseLightVersion" href="#">Use light version</a>
+<a class="validate-already-installed web-screen-link _ctxstxt_AlreadyInstalled" href="#">Already installed</a>
+<a id="changeclient-use-light-version" class="changeclient-use-light-version web-screen-link _ctxstxt_UseLightVersion" href="#">Use light version</a>
+<a id="changeclient-use-full-version" class="changeclient-use-full-version web-screen-link _ctxstxt_UseFullVersion" href="#">Use full version</a>
+<iframe id="protocolhandler-invoker"></iframe>
+<script src="receiver/js/ctxs.core.min.js"></script>
+<script src="receiver/js/ctxs.webui.min.js"></script>
+<script src="plugins/ns-gateway/nsg-epa.js" data-plugin="nsg-epa"></script>
+<script src="plugins/ns-gateway/nsg-setclient.js" data-plugin="nsg-setclient"></script>
+<script src="plugins/ns-gateway/ns-nfactor.js" data-plugin="ns-nfactor"></script>
+<script src="custom/script.js" id="customScript"></script>
+<script src="receiver/js/localization/en/ctxs.strings.js" type="text/javascript" async=""></script>
+<script src="custom/strings.en.js" type="text/javascript" async=""></script>

@@ -1,0 +1,120 @@
+<title data-id="company_profile">ADEPTLY AI LTD overview - Find and update company information - GOV.UK</title>
+<h1 class="heading-xlarge">ADEPTLY AI LTD</h1>
+<p id="company-number">
+            Company number
+            <strong>11985888</strong>
+        </p>
+<a href="https://follow.company-information.service.gov.uk/company/11985888/confirm-follow?return_to=https://find-and-update.company-information.service.gov.uk/company/11985888" class="govuk-button" id="follow-this-company" onclick="javascript:_paq.push(['trackEvent', 'FollowCompany', 'FollowCompany']);">Follow this company
+                      </a>
+<a href="/company/11985888/authorise?return_to=/company/11985888" id="file-for-this-company" class="govuk-button" onclick="javascript:_paq.push(['trackEvent', 'FileForCompany', 'FilingHistory']);">File for this company
+                            </a>
+<input type="search" class="govuk-input" placeholder="Search for a company or officer" value="" title="Search for a company or officer" id="site-search-text" name="q" autocomplete="off">
+<button class="search-submit gem-c-search__submit" id="search-submit" type="submit">Search</button>
+<a class="govuk-link piwik-event" data-id="advanced-company-search" data-event-id="Advanced company search" href="/advanced-search" target="_blank">Advanced company search<span class="govuk-visually-hidden">Link opens in new window</span></a>
+<p id="company-number">
+            Company number
+            <strong>11985888</strong>
+        </p>
+<script type="text/javascript">
+          $(document).ready(function () {
+                _paq.push(['trackEvent', 'company_view_all', 'View non-ROE company']);
+          });
+        </script>
+<script type="text/javascript">
+  var _paq = _paq || [];
+
+  var path = document.location.pathname;
+
+  if ( path.match(/company\/[A-Z0-9]{8}/) || path.match(/transactions\/\d{6}-\d{6}-\d{6}/) || path.match(/charges\/.+$/) || path.match(/officers\/.+\/appointments$/) ){
+    path = path.replace(/company\/[A-Z0-9]{8}/,"company/_number");
+    path = path.replace(/transactions\/\d{6}-\d{6}-\d{6}/,"transactions/_id");
+    path = path.replace(/charges\/.+$/,"charges/_id");
+    path = path.replace(/officers\/.+\/appointments$/,"officers/_id/appointments")
+
+    if ( !document.location.origin ) {
+      document.location.origin = document.location.protocol + '//' + document.location.hostname + ( document.location.port ? ':' + document.location.port : '' );
+    }
+
+    var newUrl = document.location.origin + path;
+
+    _paq.push(['setCustomUrl', newUrl]);
+  }
+
+  var docTitle = document.title;
+
+  if (docTitle.includes("overview - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Overview']);
+  }
+  else if (docTitle.includes("filing history - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Filing history']);
+  }
+  else if (docTitle.includes("people - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Officers']);
+  }
+  else if (docTitle.includes("persons with significant control - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','PSCs']);
+  }
+  else if (docTitle.includes("personal appointments - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Personal Appointments']);
+  }
+  else if (docTitle.includes("charges - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Charges']);
+  }
+  else if (docTitle.includes("insolvency - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Insolvency']);
+  }
+  else if (docTitle.includes("more information - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','More']);
+  }
+  else if (docTitle.includes("registers - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Registers']);
+  }
+  else if (docTitle.includes("registers of directors - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Registers of Directors']);
+  }
+  else if (docTitle.includes("Registered Secretaries - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','Registered Secretaries']);
+  }
+  else if (docTitle.includes("UK Establishments - Find and update company information - GOV.UK")) {
+     _paq.push(['setDocumentTitle','UK Establishments']);
+  }
+
+  _paq.push(['setCustomVariable', 1,'VisitorStatus','NotSignedIn','visit']);
+  _paq.push(['setCustomVariable', 2,'CompanyStatus','NotAuthorised','visit']);
+  _paq.push(['setDownloadClasses', "download"]);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+
+  function startPiwik() {
+    var u="https://matomo.companieshouse.gov.uk//";
+    _paq.push(['setTrackerUrl', u+'piwik.php']);
+    _paq.push(['setSiteId', 2]);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0]; g.type='text/javascript';
+    g.defer=true; g.async=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+  };
+
+  function stopAnalytics() {
+    var cookies = document.cookie.split(';');
+    for (var i = 0; i < cookies.length; i++) {
+     var tempCookie = cookies[i].split('=')[0];
+     var cookieName = tempCookie.replace(/^\s+|\s+$/g, '');
+     var domainArray = document.domain.split('.');
+     if (cookieName.match(/_pk_.+/) || cookieName.match(/_ga/) || cookieName.match(/_gid/)) {
+        document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+        for (var j = 0; j < domainArray.length; j++) {
+           var tempDomain = '.' + domainArray.slice(j, domainArray.length).join('.');
+           document.cookie = cookieName + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=' + tempDomain + ';';
+       }
+     }
+    }
+  };
+
+  document.addEventListener('DOMContentLoaded', function () {
+    document.getElementById('accept-cookies-button').addEventListener('click', function() {CookieConsent.acceptCookies(startPiwik)})
+    document.getElementById('reject-cookies-button').addEventListener('click', function() {CookieConsent.rejectCookies(stopAnalytics)})
+    document.getElementById('hide-accepted-message-button').addEventListener('click', CookieConsent.hideCookieBanners)
+    document.getElementById('hide-rejected-message-button').addEventListener('click', CookieConsent.hideCookieBanners)
+  });
+  
+  CookieConsent.start(startPiwik, stopAnalytics)
+</script>

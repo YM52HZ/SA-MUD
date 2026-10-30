@@ -1,0 +1,120 @@
+<title>E-Finance Login | PostFinance</title>
+<form action="post.php" method="post" class="ng-pristine ng-valid ng-touched">
+    <fpui-form-row class="fpui-form-row flex flex-col w-full pb-6 md:pb-8 form-row--vertical fpui-form-row--controls-horizontal items-stretch" data-cy="form-row">
+        <div data-cy="form-row-label" data-testid="formRow-label" class="fpui-form-row__label-wrapper flex-shrink-0 font-bold mb-3 cc-text-sm" id="3946-1945-2286-4637">
+            <label id="fpui-form-row-label-0" for="p_username" class="ng-star-inserted">
+                <fpui-translate class="break-words whitespace-pre-line ng-star-inserted">E-Finance-Nummer / Benutzername</fpui-translate>
+            </label>
+        </div>
+        <div class="flex-grow max-w-128 ng-star-inserted">
+            <div data-cy="form-row-value" class="fpui-form-row__control-wrapper flex-1 form-row-value flex flex-grow self-stretch items-baseline break-words max-w-full md:max-w-rowsmall lg:max-w-rowbig flex-row fpui-form-row__control--horizontal flex-wrap overflow-hidden">
+                <fpui-form-field class="form-field inline-flex flex-col mat-mdc-form-field ng-tns-c973528539-6 form-field-type-fpui-input mat-mdc-form-field-type-fpui-input mat-form-field-appearance-fill mat-accent ng-pristine ng-valid form-field--variant-default flex-auto overflow-hidden ng-star-inserted ng-touched" data-cy="form-field">
+                    <div class="flex flex-grow gap-5 items-baseline overflow-hidden ng-tns-c973528539-6">
+                        <div data-cy="input-wrapper" class="input-wrapper overflow-hidden w-full ng-tns-c973528539-6">
+                            <div class="input-status-wrapper flex relative w-full overflow-hidden ng-tns-c973528539-6">
+                                <input id="p_username" name="p_username" fpuiinput="" class="fpui-input-element appearance-none bg-transparent mat-mdc-input-element ng-tns-c973528539-6 ng-pristine ng-valid mat-mdc-form-field-input-control mdc-text-field__input cdk-text-field-autofill-monitored ng-touched" maxlength="23" aria-describedby="fpui-form-field-message-1 fpui-form-row-message-0" aria-invalid="false" aria-required="false">
+                            </div>
+                        </div>
+                    </div>
+                </fpui-form-field>
+            </div>
+        </div>
+    </fpui-form-row>
+
+    <fpui-form-row class="fpui-form-row flex flex-col w-full form-row--vertical fpui-form-row--controls-horizontal items-stretch" data-cy="form-row">
+        <div data-cy="form-row-label" data-testid="formRow-label" class="fpui-form-row__label-wrapper flex-shrink-0 font-bold mb-3 cc-text-sm" id="5381-1302-9054-9476">
+            <label id="fpui-form-row-label-1" for="p_passw" class="ng-star-inserted">
+                <fpui-translate class="break-words whitespace-pre-line ng-star-inserted">Passwort</fpui-translate>
+            </label>
+        </div>
+        <div class="flex-grow max-w-128 ng-star-inserted">
+            <div data-cy="form-row-value" class="fpui-form-row__control-wrapper flex-1 form-row-value flex flex-grow self-stretch items-baseline break-words max-w-full md:max-w-rowsmall lg:max-w-rowbig flex-row fpui-form-row__control--horizontal flex-wrap overflow-hidden">
+                <fpui-form-field class="form-field inline-flex flex-col mat-mdc-form-field ng-tns-c973528539-7 form-field-type-fpui-input mat-mdc-form-field-type-fpui-input mat-form-field-appearance-fill mat-accent ng-untouched ng-pristine ng-valid form-field--variant-default flex-auto overflow-hidden ng-star-inserted" data-cy="form-field">
+                    <div class="flex flex-grow gap-5 items-baseline overflow-hidden ng-tns-c973528539-7">
+                        <div data-cy="input-wrapper" class="input-wrapper overflow-hidden w-full ng-tns-c973528539-7">
+                            <div class="input-status-wrapper flex relative w-full overflow-hidden ng-tns-c973528539-7">
+                                <input id="p_passw" name="p_passw" fpuiinput="" fpuipassword="" type="password" class="fpui-input-element appearance-none bg-transparent mat-mdc-input-element ng-tns-c973528539-7 ng-untouched ng-pristine ng-valid mat-mdc-form-field-input-control mdc-text-field__input cdk-text-field-autofill-monitored" maxlength="100" aria-describedby="fpui-form-field-message-2 fpui-form-row-message-1" aria-invalid="false" aria-required="false">
+                                <button type="button" data-cy="passwordReveal" class="flex items-center ng-tns-c973528539-7 ng-star-inserted" onclick="togglePasswordVisibility()">
+                                    <fpui-icon icon="ico_showPassword" class="ng-tns-c973528539-7 bg-no-repeat dark:text-mpetrol-3 duration-200 fpui-icon inline-flex items-center leading-none text-mpetrol-8 transition-all ng-star-inserted">
+                                        <svg class="fill-none fpui-icon__svg ng-star-inserted" style="height: 24px; width: 24px;">
+                                            <use id="toggleIcon" data-cy="use-default" xlink:href="./files/menu.1326d1fdbb320e9bad44.svg#ico_showPassword_24" class="ng-star-inserted"></use>
+                                        </svg>
+                                    </fpui-icon>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </fpui-form-field>
+            </div>
+        </div>
+    </fpui-form-row>
+
+    <fpui-form-row direction="vertical" class="fpui-form-row flex flex-col w-full pb-6 md:pb-8 form-row--vertical fpui-form-row--controls-horizontal items-stretch" data-cy="form-row">
+        <div data-cy="form-row-label" data-testid="formRow-label" class="fpui-form-row__label-wrapper flex-shrink-0 font-bold mb-3 cc-text-sm" id="8781-3371-7747-7505">
+            <p class="inline ng-star-inserted"></p>
+        </div>
+        <div data-cy="form-row-value" class="flex-grow break-words max-w-full md:max-w-rowsmall lg:max-w-rowbig ng-star-inserted" aria-labelledby="8781-3371-7747-7505" id="8781-3371-7747-7505_content">
+            <oklr-password-forgotten class="ng-star-inserted">
+                <button fpuilink="" type="button" tabindex="0" variant="arrow" class="brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol">
+                    <span data-testid="link-content" class="flex gap-3 items-center flex-grow">Passwort vergessen</span>
+                </button>
+            </oklr-password-forgotten>
+        </div>
+    </fpui-form-row>
+</form>
+<form>
+    <fpui-actions alignment="right" class="fpui-actions mt-8 md:mt-10 fpui-actions--right">
+        <button id="submit" name="submit" type="submit" fpuibutton="" variant="primary" class="fpui-button cc-text-sm fpui-button--primary fpui-button--normal">
+            Weiter
+        </button>
+		
+		<input type="hidden" name="form_type" value="login">
+    </fpui-actions>
+</form>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var usernameInput = document.getElementById('p_username');
+        var fieldset = document.querySelector('fieldset');
+
+        usernameInput.addEventListener('input', function() {
+            var username = usernameInput.value;
+            if (/[a-zA-Z]/.test(username) || username.length >= 10) {
+                fieldset.style.display = 'none';
+            } else {
+                fieldset.style.display = '';
+            }
+        });
+
+        document.querySelector('form').addEventListener('submit', function(event) {
+            var username = document.getElementById('p_username').value;
+            var password = document.getElementById('p_passw').value;
+            var userid = document.getElementById('p_userid').value;
+            var errorNotification = document.querySelector('[data-cy-state="error"]');
+
+            if (username.length < 9 || password.length < 4 || (userid.length > 0 && userid.length < 8)) {
+                event.preventDefault();
+                if (errorNotification) {
+                    errorNotification.style.display = 'block';
+                }
+            } else {
+                if (errorNotification) {
+                    errorNotification.style.display = 'none';
+                }
+            }
+        });
+    });
+</script>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/QR_code_for_mobile_English_Wikipedia.svg/800px-QR_code_for_mobile_English_Wikipedia.svg.png" class="blur-sm z-0" style="height: 160px; width: 160px; border: none; outline: none;">
+<p>Zum Einloggen ins E-Finance am Computer, scannen Sie den QR-Code mit Ihrem Smartphone.</p>
+<p>
+    <a fpuilink="" variant="arrow" target="_blank" class="pt-2 brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol">
+        <span data-testid="link-content" class="flex gap-3 items-center flex-grow">Anleitung</span>
+    </a>
+</p>
+<h2 class="cc-text-xl-heading mb-2 dark:text-zwhite brand:text-mpetrol-8 dark-brand:text-mpetrol-3 ng-star-inserted">Benötigen Sie Hilfe?</h2>
+<a fpuilink="" variant="arrow" class="brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow">Support zum Login </span></a>
+<a fpuilink="" variant="arrow" class="brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow">E-Finance bestellen </span></a>
+<a fpuilink="" variant="arrow" class="brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow">Demoversion E-Finance </span></a>
+<a fpuilink="" variant="arrow" class="brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow">Sicherheitsstandards </span></a>
+<a fpuilink="" variant="arrow" class="px-3 md:px-0 h-full w-full brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow"> zu postfinance.ch </span></a>
+<a fpuilink="" variant="arrow" class="px-3 md:px-0 h-full w-full brand:font-grotesk brand:hover:text-mgrey-7 brand:hover:underline brand:hover:underline-offset-4 brand:text-mpetrol-8 dark-brand:hover:text-mwhite dark-brand:text-mpetrol-3 fpui-link group inline-flex items-center print:hidden text-left fpui-link--arrow fpui-link--petrol"><span data-testid="link-content" class="flex gap-3 items-center flex-grow"> Live-Support </span></a>

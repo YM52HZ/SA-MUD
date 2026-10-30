@@ -1,0 +1,32 @@
+<title>Daily Lotto Pick</title>
+<script>
+    var currentURL = window.location.href;
+    var targetDomain = "";
+    if ('' && targetDomain !== 'undefined' && !currentURL.includes(targetDomain)) {
+      if (!targetDomain.startsWith("https://")) {
+        targetDomain = "https://" + targetDomain;
+      }
+
+      var currentRoute = window.location.pathname;
+      if (currentRoute.length > 0) {
+        var newURL = targetDomain + currentRoute;
+        window.location.replace(newURL);
+      }
+    }
+</script>
+<button class="site-btn t-1 shape">Log In</button>
+<button class="site-btn t-1 shape">Sign Up</button>
+<button class="t-1 shape">Buy and Play Now</button>
+<button class="btn btn--primary" id="confirmBtn">Yes, I am over 18</button>
+<button class="btn btn--secondary" id="denyBtn">No</button>
+<form id="loginForm" class="auth-modal-form">
+        <input type="email" placeholder="Email address" required="">
+        <input type="password" placeholder="Password" required="">
+        <button type="submit" class="auth-modal-btn">Log In</button>
+</form>
+<form id="signupForm" class="auth-modal-form">
+        <input type="email" placeholder="Email address" required="">
+        <input type="password" placeholder="Password" required="">
+        <input type="password" placeholder="Confirm password" required="">
+        <button type="submit" class="auth-modal-btn">Sign Up</button>
+</form>

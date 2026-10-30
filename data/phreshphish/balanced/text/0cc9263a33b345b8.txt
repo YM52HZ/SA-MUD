@@ -1,0 +1,39 @@
+<title>Stardew Checkup</title>
+<meta property="og:image" content="https://mouseypounds.github.io/stardew-checkup/og-embed-image.png">
+<meta property="twitter:image" content="https://mouseypounds.github.io/stardew-checkup/og-embed-image.png">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/js-cookie@2.2.1/src/js.cookie.min.js"></script>
+<script src="./stardew-checkup.js?v=5.0.5"></script>
+<script src="./pako.min.js"></script>
+<p>This app checks a <a href="https://stardewvalley.net/">Stardew Valley</a> save file for various achievements and milestones and lets you know what is missing. Currently it checks for progress on 46 achievements as well as other progression and completion mechanics including Grandpa's evaluation, Ginger Island upgrades, Perfection, and social relationships.</p>
+<p>Please use the full save file named with your farmer's name (or farm name) and an ID number (e.g. <span class="path">Fred_148093307</span>); do not use the <span class="path">SaveGameInfo</span> file as it does not contain all the necessary information.</p>
+<p>Default save file locations are:</p>
+<ul><li>Windows: <span class="path">%AppData%\StardewValley\Saves\</span></li>
+<li>Mac OSX &amp; Linux: <span class="path">~/.config/StardewValley/Saves/</span></li>
+<li>Proton Steam (Ubuntu): <span class="path">~/.steam/debian-installation/steamapps/compatdata/413150/pfx/drive_c/users/steamuser/AppData/Roaming/StardewValley/Saves/</span></li>
+</ul>
+<p>Select a save file to check: <input type="file" id="file_select"></p>
+<div id="progress-container" class="panel">
+<h2 id="sec_working">Working...</h2>
+<progress id="progress" value="0" max="100"></progress>
+<div id="parse-error"></div>
+</div>
+<div id="output-container" class="panel">
+<h2 id="sec_results">Results</h2>
+<output id="out"> </output>
+</div>
+<div id="footer" class="panel">
+Stardew Apps by MouseyPounds: <a href="https://mouseypounds.github.io/stardew-checkup/">Stardew Checkup</a> ||
+<a href="https://mouseypounds.github.io/stardew-predictor/">Stardew Predictor</a> || 
+<a href="https://mouseypounds.github.io/stardew-fair-helper/">Stardew Fair Helper</a>
+<br>
+Other Stardew Valley resources: <a href="https://stardewvalley.net/">Website</a> || 
+<a href="https://store.steampowered.com/app/413150/Stardew_Valley/">Steam Page</a> ||
+<a href="https://www.gog.com/game/stardew_valley">GOG Page</a> ||
+<a href="https://www.stardewvalleywiki.com/">Wiki</a> || 
+<a href="https://forums.stardewvalley.net/index.php">Forums</a> ||
+<a href="https://www.reddit.com/r/StardewValley">Subreddit</a> ||
+<a href="https://discordapp.com/invite/StardewValley">Discord</a>
+<br>
+Stardew Valley is developed by <a href="https://twitter.com/concernedape">ConcernedApe</a> and self-published on most platforms.
+</div>

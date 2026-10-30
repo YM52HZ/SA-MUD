@@ -1,0 +1,213 @@
+<html><head>
+	 <script data-cookieconsent="ignore">
+         window.dataLayer = window.dataLayer || [];
+         dataLayer = [{
+             'environment': 'prod', // dev | staging | test | prod
+             'platform': 'panel', // site | cart | panel | keyclock
+             'lang': 'it' // it | en | es | de
+        }];
+
+     </script>
+	
+	<title>
+	Aruba.it - Control Panel Login
+</title><meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <link rel="stylesheet" type="text/css" href="Login.css?v=1.0.393">
+    <link rel="stylesheet" type="text/css" href="UI/Style/ArubaButtons.css?v=1.0.393">
+    <script type="text/javascript" src="Scripts/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="Scripts/Shared/Utility.js?v=1.0.393"></script>
+    <script type="text/javascript" src="Scripts/Pages/Login.js?v=1.0.393"></script>
+  </head>
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+
+	<div class="navbar-top">
+		<div class="containerCer">
+			<div id="languageIt">
+				<ul class="langselector">
+					<li class="lifirst"><a class="first" href="#IT" onclick="SetLingua('IT');">Italiano <b class="caret"></b></a>
+					</li>
+				</ul>
+			</div>
+			
+			
+			<div class="navbar-top">
+				<ul id="navbar" class="nav navbar-nav">
+					
+					<li class="borderListSeparator insideCustomerArea"><a href="https://webmail.aruba.it" target="_blank">
+						<span id="Label31">webmail</span></a></li>
+					<li class="borderListSeparator insideCustomerArea"><a href="https://managehosting.aruba.it/Rinnovi/InsDatiRinnovo.asp?Lang=IT" target="_blank">
+						<span id="Label32">rinnovi</span></a></li>
+					<li class="borderListSeparator insideCustomerArea"><a href="https://pagamenti.aruba.it/Home/Default.aspx?Lang=it" target="_blank">
+						<span id="Label33">pagamenti</span></a></li>
+					<li class="borderListSeparator insideCustomerArea"><a href="https://managehosting.aruba.it/AreaUtenti.asp?Lang=IT" target="_blank" id="areaClientiOrange">
+						<span id="Label35">area clienti</span></a></li>
+					<li><a href="https://assistenza.aruba.it" id="A6" target="_blank" class="assistenzaGreen">
+						<span id="Label36">assistenza 24/7</span></a></li>
+					</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="toplogo">
+        <a href="./Login.aspx" title="Home">
+            <div id="svgLogoMultilanguage"><svg class="navbar-brand-svg" height="60" id="logo-hosting" viewBox="0 0 447.4 201.6" width="130">
+                <image alt="Aruba Hosting e Domini" src="/images/layout/logo-aruba-hosting-domini.png" xlink:href=""></image>
+                <path class="p-line" d="M0 149.7h447.4v4H0z" fill="#999"></path>
+
+<path class="p-bl" d="M1.9 176.5h3.5v10.9h12.8v-10.9h3.5v24.7h-3.5v-10.9H5.4v10.9H1.9v-24.7zm37.5-.4c7.1 0 12.7 5.5 12.7 12.6 0 7.3-5.5 13-12.7 13-7.1 0-12.7-5.7-12.7-13 0-7.1 5.6-12.6 12.7-12.6zm0 22.4c5 0 9.1-4.2 9.1-9.8 0-5.4-4.1-9.5-9.1-9.5s-9.1 4.1-9.1 9.5c0 5.6 4.1 9.8 9.1 9.8zm17.8-2.7s2.6 2.7 6.3 2.7c2.3 0 4.3-1.3 4.3-3.6 0-5.4-12-4.2-12-11.8 0-3.9 3.3-6.9 8-6.9 4.6 0 7 2.5 7 2.5l-1.6 2.9s-2.3-2.1-5.4-2.1c-2.6 0-4.5 1.6-4.5 3.6 0 5.1 12 3.7 12 11.8 0 3.8-2.9 7-7.8 7-5.3 0-8.2-3.3-8.2-3.3l1.9-2.8zm24.3-16.3H73v-3h20.4v3H85v21.7h-3.5v-21.7zm15.5-3h3.5v24.7H97v-24.7zm10.2 0h3.4l11 16.1c.9 1.3 2.1 3.6 2.1 3.6h.1s-.2-2.2-.2-3.6v-16.1h3.5v24.7h-3.4l-11-16c-.9-1.4-2.1-3.6-2.1-3.6h-.1s.2 2.2.2 3.6v16h-3.5v-24.7zm37.4-.4c5.9 0 9 3 9 3l-1.8 2.6s-2.8-2.4-7-2.4c-5.8 0-9.3 4.2-9.3 9.5 0 5.7 3.9 9.7 9.1 9.7 4.3 0 7-3.1 7-3.1v-3.6h-4v-3h7.2v12.4h-3v-2.6h-.1s-2.7 3-7.6 3c-6.7 0-12.1-5.3-12.1-12.8 0-7.1 5.4-12.7 12.6-12.7zm24.7.4h14.4v3h-10.9v7.7h8.9v3h-8.9v7.9h11.5v3h-14.9v-24.6zm29 0h8.2c7.6 0 12.5 4.5 12.5 12.3 0 7.8-5 12.4-12.5 12.4h-8.2v-24.7zm7.9 21.7c5.6 0 9.2-3.3 9.2-9.4 0-6.1-3.7-9.3-9.2-9.3h-4.5v18.7h4.5zm29-22.1c7.1 0 12.7 5.5 12.7 12.6 0 7.3-5.5 13-12.7 13s-12.7-5.7-12.7-13c0-7.1 5.6-12.6 12.7-12.6zm0 22.4c5 0 9.1-4.2 9.1-9.8 0-5.4-4.1-9.5-9.1-9.5s-9.1 4.1-9.1 9.5c0 5.6 4.1 9.8 9.1 9.8zm19-22h3.6l5.7 13.4c.6 1.4 1.2 3.3 1.2 3.3h.1s.7-2 1.2-3.3l5.7-13.4h3.6l2 24.7h-3.4l-1.2-15.6c-.1-1.5 0-3.6 0-3.6h-.1s-.7 2.3-1.3 3.6l-4.9 11.1h-3.1l-4.9-11.1c-.6-1.3-1.3-3.7-1.3-3.7h-.1s0 2.2-.1 3.7l-1.2 15.6h-3.5l2-24.7zm29 0h3.5v24.7h-3.5v-24.7zm10.2 0h3.4l11 16.1c.9 1.3 2.1 3.6 2.1 3.6h.1s-.2-2.2-.2-3.6v-16.1h3.5v24.7h-3.4l-11-16c-.9-1.4-2.1-3.6-2.1-3.6h-.1s.2 2.2.2 3.6v16h-3.5v-24.7zm26.5 0h3.5v24.7h-3.5v-24.7z"></path>
+
+                <g class="g-aruba">
+                    <g fill="#e35205">
+                        <path d="M57.3 45.9c-.5 0-1 0-1.4.1-3.9.5-7.2 2.7-9 6.1-.8-.2-1.6-.4-2.5-.7-3.6-.9-6.6-1.4-9.1-1.6h-1.5c-2.7 0-5.6.5-8.5 1.5-2.3.8-4.3 1.6-6 2.3-2.3 1-4.4 2.2-6.2 3.6-2.6 2-4.6 4.9-6.1 8.9-.9 2.3-1.7 4.3-2.5 6.2-1.1 2.7-1.8 5.9-2.2 9.3-.3 2.5-.5 5.1-.6 7.4-.2 2.5-.2 5.1 0 7.6.2 3.9 1.3 7.3 3.3 10.3l3.1 4.6c1.7 2.6 4.3 5 7.6 7.2 3.5 2.3 6.5 3.7 9.5 4.2 1.6.3 3.8.6 6.5 1 2.5.4 4.6.5 6.5.5.7 0 1.4 0 2.1-.1 3-.2 6-1.2 9.1-2.8.6-.3 1.1-.6 1.7-1a11 11 0 0 0 8.6 4c4.1 0 9.4-2.5 10.8-9.6.4-2.1.5-5 .4-9.7-.1-3.6-.3-10.6-.4-20.7-.1-10.4-.3-17.5-.6-21.3-.4-5-.9-8-1.9-10.3-2-4.3-6.1-7-10.7-7zM32.5 74.7h4.3c1.1 0 2.4.1 3.6.3 1.2 1.1 1.8 1.8 2 2 .1.2.7 1.1 2 4.1.8 1.8 1.3 3.5 1.3 4.9.1 1.6-.1 3.1-.5 4.6-.4 1.5-1.1 3-2.1 4.6C42 97 41 98 40.4 98.5c-.8.6-1.8 1.1-2.8 1.4-.3.1-.6.1-.9.1-.2 0-.5 0-.7-.1-1.8-.4-3.5-.9-5.2-1.6-1.5-.6-2.2-1-2.4-1.2L25.7 95c-.1-1.4-.2-3.6-.2-7.2 0-2.9.4-5.5 1.2-7.8.5-1.3 1.5-2.7 3.1-4.1 1.1-.3 2-.8 2.7-1.2zm-6.7 21.5z"></path>
+                        <path d="M81.9 48.1c-2 0-3.9.5-5.7 1.5-3.5 2-5.9 5.8-6.3 10l-.2 1.6v2.1c1.2 29 2 46.5 2.1 48.7.5 6.9 3.8 9.9 6.6 11.3 1.6.8 3.3 1.2 5 1.2 3.3 0 6.5-1.5 8.7-4.2 2.5-3 3.2-6.8 3-16.8-.1-6.1-.2-12.7-.2-19.6 0-4.2 0-6.7-.1-8.5.6-.8 1.3-1.6 2.2-2.3.6-.5 1.4-.8 2.5-1 .8-.2 1.6-.3 2.2-.3.4 0 .6 0 .8.1.3.1.4.1.5.2 1.9 1.8 3.3 2.9 4.6 3.6.3.2.8.5 1.7 1.1 2.5 1.8 5.2 2.7 7.8 2.7 3.5 0 6.8-1.6 9.1-4.5 2.1-2.7 3.1-6.1 2.6-9.6-.5-3.7-2.7-6.9-6.1-9-.4-.2-1.2-.8-2.7-2a24.3 24.3 0 0 0-9-4.7c-2.5-.7-5.4-1.1-8.6-1.3h-1.7c-2.9 0-5.8.4-8.7 1.1-.9.2-1.8.5-2.6.8a13.5 13.5 0 0 0-7.5-2.2z"></path>
+                        <path d="M146.9 41.9c-2.7 0-5.4.9-8.1 2.7l-.3.2c-1.1.8-2 1.8-2.6 3l-.2.3c-4.3 8.6-6.5 14.1-7.4 17.8-.7 3.2-1.3 6.6-1.7 10.1-.4 3.6-.5 6.9-.4 9.8.2 4.2 1.5 8.2 4 11.9 2.2 3.3 4.8 5.9 7.6 7.8 2.2 1.5 4.6 2.7 6.9 3.8 3.1 1.4 6.2 2.1 9.3 2.1h7c3.8 0 6.6-.3 8.8-.8 2.5-.6 5.3-2 9.1-4.4 4.4-2.8 7.5-6.2 9.3-10.2 1.3-2.9 2.3-6 2.9-9.1.6-3.1 1-6.8 1-10.8 0-4.6-1.1-10-3.4-16.1-2.8-7.7-5.5-12.4-10.7-14a13.66 13.66 0 0 0-11 1.3 12 12 0 0 0-5.1 5.6c-1 2.3-1.6 5.9.4 10.6.9 2.1 2.1 4.6 3.4 7.3.6 1.3 1 2.9 1 4.7 0 2.6-.2 4.9-.6 6.6-.4 2-.8 2.7-.8 2.7 0 .1-.5.8-1.9 2.1-.5.5-1.1.8-1.9 1-1.5.4-2.8.6-4 .6-1.1 0-2.2-.2-3.3-.5-.9-.3-1.7-.7-2.4-1.2-.6-.5-1-.9-1.1-1-.1-.3-.3-1.4-.5-3.5-.2-2.3 0-4.4.5-6.3.7-2.6 1.6-5.3 2.7-8.1 1.3-3.1 1.9-4.2 2-4.4 1.7-2.3 2.7-4.8 3-7.3.4-3-.1-5.8-1.5-8.3-2-3.8-5.8-6-10-6z"></path>
+                        <path d="M204.3 0c-2.7 0-5.2.9-7.2 2.6-3 2.6-3.5 5.7-3.9 9.4-.3 3.9-.5 11.1-.6 22.6-.2 19.6-.4 26.4-.6 28.7-.3 3.7-.5 10.9-.6 21.3-.1 10.1-.3 17.1-.4 20.7-.2 4.7-.1 7.6.4 9.7 1.4 7 6.7 9.6 10.8 9.6 3.3 0 6.4-1.5 8.6-4 .6.3 1.1.7 1.7 1 3.1 1.6 6.1 2.6 9.1 2.8.7.1 1.4.1 2.1.1 1.9 0 4-.2 6.5-.5 2.8-.4 5-.7 6.6-1 2.9-.5 5.9-1.8 9.5-4.1 3.3-2.2 5.9-4.7 7.6-7.2l3.1-4.6c2-3 3.1-6.4 3.3-10.3a96.3 96.3 0 0 0-.6-15.1c-.3-3.4-1.1-6.6-2.2-9.3-.8-1.9-1.6-4-2.5-6.2-1.5-4-3.5-6.9-6.1-8.8a28.8 28.8 0 0 0-6.2-3.6c-1.7-.7-3.7-1.5-6-2.3-2.9-1-5.7-1.5-8.5-1.5h-1.4c-2.5.2-5.5.7-9.1 1.6-.6.2-1.2.3-1.8.5 0-3.4.1-7.5.2-12.8.3-19.9.6-23.5.7-24.1.6-4.9-.9-11.1-7-13.7-2-1.1-3.8-1.5-5.5-1.5zm17.1 74.8c1.3-.2 2.5-.3 3.6-.3h4.3c.8.4 1.7.9 2.7 1.3 1.6 1.4 2.7 2.8 3.1 4.1.8 2.3 1.2 4.9 1.2 7.8 0 3.5-.1 5.8-.2 7.2l-2.7 2.1c-.2.2-.9.6-2.4 1.2-1.7.6-3.4 1.2-5.2 1.6-.2.1-.5.1-.7.1-.3 0-.6 0-.9-.1-1-.3-1.9-.8-2.8-1.4-.6-.5-1.6-1.5-2.8-3.4-1-1.6-1.7-3.2-2.1-4.6-.4-1.5-.5-3-.5-4.6.1-1.4.5-3.1 1.3-4.9 1.3-2.9 1.9-3.9 2-4.1.4-.2.9-.9 2.1-2z"></path>
+rollo</span>
+							</span>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<div>
+							<span>
+								Inserisci le tue credenziali per accedere e gestire il dominio, lo spazio web e le impostazioni del sito web. Puoi caricare i contenuti attraverso il File Manager, i database e gli altri servizi collegati al tuo dominio.
+							</span>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						
+					</td>
+				</tr>
+				<tr>
+					<td class="PannelloAdminLoginMiddle2">
+						<table class="PannelloAdminLoginTableCampi2">
+							<tbody><tr>
+								<td>
+									<span id="lblLogin" style="line-height: 30px; font-weight: 400;">Username</span>
+								</td>
+								<td class="textRight"><a href="https://gestioneaccessi.aruba.it/it/Recover-Login/Login-Resend">Non ricordi lo username?</a></td>
+							</tr>
+							<tr>
+								<td colspan="2" style="position:relative;">
+									<input name="login" type="text" id="login" tabindex="1" title="xxxxxxx@aruba.it" class="AdminPanelLoginField loginTooltip" placeholder="12345@aruba.it" data-monitoring-name="login_AdminPanel">
+									<div id="tooltipInfo">
+										<img id="info" class="info infoIconSize" src="UI/Images/info-information-circle.svg">
+									</div>
+									<div class="tt_container">
+										<div class="tooltipUsername">
+											<span>Per accedere devi inserire il tuo username esempio '12345@aruba.it'.</span>
+										</div>
+									</div>
+								</td>
+							</tr>
+							<tr>
+								<td>&nbsp;</td>
+							</tr>
+							<tr>
+								<td>
+									<span id="lblPassword" style="line-height: 30px; font-weight: 400;">Password</span>
+								</td>
+								<td class="textRight"><a href="https://gestioneaccessi.aruba.it/it/Recover-Access-Data/Insert-Login/ARUBA">Non ricordi la password?</a></td>
+							</tr>
+							<tr>
+								<td colspan="2">
+									<input name="password" type="password" id="password" tabindex="2" title="Password" class="AdminPanelLoginField" data-monitoring-name="password_AdminPanel">
+									<img class="imgEyeWeb" id="eye-passwordWeb" onclick="showPasswordWeb()" src="UI/Images/eye-show.svg">
+									<img class="imgEyeWeb hidden" id="eye-no-passwordWeb" onclick="showPasswordWeb()" src="UI/Images/eye-hide.svg">
+								</td>
+							</tr>
+							<tr>
+								<td>&nbsp;</td>
+							</tr>
+													
+							<tr>
+								<td colspan="2">
+									
+
+										<input type="submit" name="access" value="Accedi" onclick="toggleLoader(true);" id="access" tabindex="4" class="btn-aruba-primary" onkeypress="return clickButton(event,'access')" data-monitoring-name="access_AdminPanel" style="width: 100%; 
+												text-transform:uppercase;">
+								</td>
+							</tr>
+							<tr>
+								<td>&nbsp;</td>
+							</tr>
+							<tr>
+								<td>
+									Sei un nuovo cliente?
+								</td>
+								<td align="right">
+									<a href="https://signup.aruba.it/Startarea/Aruba/NewCustomerReg/IT" class="btn-aruba-action">
+										Crea il tuo account Aruba
+									</a>
+								</td>
+							</tr>
+						</tbody></table>
+					</td>
+				</tr>
+				<tr style="visibility: collapse;">
+					<td class="PannelloAdminLoginBottom">
+						<table>
+							<tbody><tr>
+								<td class="BottomLeftBox">
+									<div>
+										<div class="SecureVersionBox">
+											<a href="javascript:cda()" class="BottomLink">
+												<img class="imgBottom" alt="Secure Version" src="image_pannello_controllo/imgCaratteristicheAccesso.png">
+												<span>
+													<span>Caratteristiche d'accesso</span>
+												</span>
+											</a>
+										</div>
+									</div>
+								</td>
+								<td class="HaiPersoDatiBox">
+									<div>
+										<a href="https://managehosting.aruba.it/Domini/SpedisciDatiDominio.asp?lang=IT" target="_blank" class="BottomLink">
+											<span>
+												<span>Hai perso i dati?</span>
+											</span>
+											<img class="imgBottomUp" alt="Secure Version" src="image_pannello_controllo/imgHaiPersoDati.png"></a>
+									</div>
+								</td>
+							</tr>
+						</tbody></table>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						
+					</td>
+				</tr>
+			</tbody></table>
+		</form>		
+
+	</div>
+
+	<table class="fibraBannerTable">
+		<tbody><tr>
+			<td>
+				<br>
+				<br>
+				<div id="placement-1" style="width: 542px; height: 90px;">
+				</div>
+			</td>
+		</tr>
+	</tbody></table>
+	
+
+	<div class="footer" style="position: static; margin-bottom: 20px; margin-top: 0px;">
+		<span class="copyrightBottomDescription">© 2025 Aruba S.p.A. - P.IVA 01573850516 - REA: BG-434483- All rights reserved</span>
+		<br>
+
+	</div>
+	
+	<div class="loader-wrapper" style="display: none;"><div class="loader-circle"></div></div>
+
+	
+
+
+</body></html>

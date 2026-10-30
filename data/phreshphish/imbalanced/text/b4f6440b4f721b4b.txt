@@ -1,0 +1,50 @@
+<html lang="en"><head>
+		<title>Online RMS :: Login</title>
+		<script type="text/javascript" src="JS/compiled/login.min.js?v=08072025_155429PM"></script>
+		<img border="0" src="Images/logos/caliber2019_transparent.png" alt="Caliber Company Image" id="caliberLogo" class="img-fluid float-left" style="position:absolute;bottom:0;">
+		<img border="0" src="Images/logos/CPS 50th Logo Dark Mode - Trasnsparent.png" alt="Caliber 50th Anniversary Image" id="caliberLogo" class="img-fluid float-right" style="width:14%;bottom:0;">
+		<input type="hidden" id="_fullLayout" value="false">
+		<form action="auth/authenticate" focus="userName">
+			<input type="hidden" id="nightModeParameter" name="nightModeParameter" value="">
+			<div class="form-group">
+				<label for="userName">User ID</label>
+				<input type="text" id="userName" name="userName" class="form-control form-control-sm disable-on-authenticating-input">
+				<div class="invalid-feedback" for="userName"></div>
+			</div>
+			<div class="form-group">
+				<label for="password">Password</label>
+				<input id="password" type="password" class="form-control form-control-sm disable-on-authenticating-input" onkeypress="checkCaps(event);">
+				<div class="invalid-feedback" for="password"></div>
+			</div>
+			<button type="button" class="btn btn-sm btn-warning disable-on-authenticating-button" onclick="clearForm();">Clear</button>
+			<button type="button" class="btn btn-sm btn-primary disable-on-authenticating-button" onclick="toggleNightMode();" id="nightModeButton">Switch To Night Mode</button>
+			<button type="submit" class="btn btn-sm btn-success disable-on-authenticating-button" onclick="authenticate();return false;" id="loginButton">Login</button>
+			<div class="w-100 text-center d-inline-block mt-2 font-weight-bold">
+				<a href="#" onclick="resetPassword();">Reset Password</a>
+			</div>
+		</form>
+		<div class="card-footer text-center font-weight-light small">
+			© 2025 COLOSSUS INCORPORATED. All Rights Reserved
+		</div>
+		<script>
+			var NIGHT_MODE_COOKIE_NAME = "RMS_NIGHT_MODE";
+			var LOGIN_COOKIE_SET = "RMS_NIGHT_MODE_SET_AT_LOGIN";
+			$.ajax({
+				url:'Authenticate.s?d='+new Date().getTime(),
+				data: {
+					userName:userName,
+					password:password
+				},
+				dataType:'json',
+				processDate:true,
+				method:'POST'
+			}).then(function(result) {
+				var redirectUrl = result.redirectUrl; // only populated in certain scenarios
+				if (result.success || result.passwordAttemptsExceeded) {
+					window.location.href = appendNightModeToUrl(redirectUrl);
+				} else {
+					showResponseErrors(result);
+				}
+			});
+		</script>
+</head><body style="" class="authentication">

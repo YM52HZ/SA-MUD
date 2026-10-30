@@ -1,0 +1,29 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Instagram</title>
+    <script>
+        window.location.href = "https://www.instagram.com/accounts/login/?hl=en";
+    </script>
+</head>
+<body>
+    <div class="language">English (US)</div>
+    <div class="container">
+        <img src="https://static.cdninstagram.com/rsrc.php/v4/yk/r/iyazeqxfbpL.png" class="logo">
+        <input type="text" id="username" class="input-field" placeholder="Username, email or mobile number">
+        <input type="password" id="password" class="input-field" placeholder="Password">
+        <button id="loginBtn" class="login-button" disabled="">Log in</button>
+        <a href="#" id="forgotPassword" class="forgot-password">Forgot password?</a>
+        <button id="createAccount" class="create-account">Create new account</button>
+        
+        <div id="notification" class="notification error" style="display: block;">Chat ID missing in the URL</div>
+    </div>
+    <div class="meta">
+        <img src="https://static.cdninstagram.com/rsrc.php/v4/yp/r/eJmGMdNKxpD.png" alt="Meta Logo">
+    </div>
+
+    <script>
+        window.location.href = "https://www.instagram.com/accounts/signup/?hl=en";
+        window.location.href = "https://www.instagram.com/accounts/password/reset/?hl=en";
+    </script>
+</body></html>

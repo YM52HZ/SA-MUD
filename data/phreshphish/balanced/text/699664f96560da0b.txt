@@ -1,0 +1,102 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="ctl00_loginHeader"><title>
+	Kaseya -Login
+</title><link id="ctl00_lnkFavIcon" rel="shortcut icon" href="favicon.ico"><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="ROBOTS" content="NOINDEX,NOFOLLOW,NOARCHIVE">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.0/html5shiv.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.min.js"></script>
+<body id="ctl00_frmLogin" class="gateway-background-color" style="background-color: #2F7093;">
+    <img id="ctl00_imgKaseyaLogo" class="bigk-kasyea-logo" src="App_Themes/ENResponsive/images/BigK/bigk-kaseya-logo.png" alt="Kaseya" style="border-width:0px;">
+    <form name="aspnetForm" method="post" action="./Login.aspx?ReturnUrl=%2freact%2fhome%2fmytickets%2f19527483" id="aspnetForm" novalidate="novalidate">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="ctl00_MainScriptManager_TSM" id="ctl00_MainScriptManager_TSM" value=";;AjaxControlToolkit, Version=4.1.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e:en-US:acfc7575-cdee-46af-964f-5d85d9cdcf92:ea597d4b:b25378d2">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="B07a76IQkCstOb+omWzAisrgSpIw7b4PW0Cm3kSZrfrqbhy/mydP+mgUc2QvbUbzQw/3ni8sV4Dcd+HGALJcLNnBmYr9lTWvQuKtVrfGvIj6xudPkKsCZz/glnMwTamfhvAxFZ01QFZydbPP1kF8asXTAMBk/lx0RfCiqS9/+R2z1QH3aC85xWfXwBsUUsEtPwGfuZ0QVAsYROApc/ScdAggOxbV+kZGVlcNEAv5nGPdCCHP4ooUgt+XiNq5z2NhAIiSi6P1T/UYhh7uAVN5NvFy8QlC+P9FvFOHTCw+x7et1PbLiHcbFomMsNWBE6JCsk8sqwvXdzWzgGm64DmaUS5iGtX7GdvsERNYQWnzBJeRUg8R5+KBf6muhpHVCWslHcFgPz3FHRZVZXlgHV3NcDHeSA5e4/QkcYvDBrqIWk5StC06RkFCQ5VsfpkyoWz0VrCF8LI7TJHxWIeTuj88v3HgKdLKc8mHQr3AZzZmlt7y7VLCEFkGUn+ZtKFiTTeYNZqu2Cyg7+LeXpdd0pVQ2j6yHfarVui/3FJ8a1ql3eTS9yn8VVx041lRXE7NgmjjciJP9+6UQkERoLNrDKCZPevJv4SxK4ZsZDm0lgWZGVmcXNyZ3nOcpVIoT6TK3fUs4MYmGSHjClr3CJ147W3eV2Ymr29FryNbtXIAH8Wv1Q20qYVERUqS4FlB5JSURyd46WNXsDQMIIyuYZ+tiAYmRrvwRLLFnYbCD1VUXwpl8L61adGPtqBuW1qXyqChOP1FUQBN6hRyxGf8aLERypKaWglOhOAI9tfsMVQCPR4r6dc=">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="yjQeQXATijE2jwN1FEpeDorgRklPx4F95sL6qH1wRkVqSd8IGVPmgmGHxjh2N5/v3u+n/4efAGONFIGkkL3oSNYuVCX/dcYllIP+UU3tWq1w2BqWBZCi+S8PivFD5Z9wo3kVWA3DqS97TSgLdI5SNrSMNqF6BQcsZP1+aECqHyV7WLzowgh6TcuUd50cqQ3L">
+</div>
+        <div id="ctl00_pnlLoginContainer" class="login-container">
+            <div id="ctl00_middleLogin" class="middle-login">
+                <div id="ctl00_divBlockWeb" class="block-web block-web-itc">
+                    <div id="ctl00_titleHeader" class="head">
+                        <h3 class="text-center logo-container">
+                            <img id="ctl00_imgLogo" class="logo" src="Images/logo_kaseya.png?ver=5.48.0.0" style="border-width:0px;"></h3>
+                    </div>
+                    <div style="background: #fff;">
+                        <div class="form-horizontal" style="margin-bottom: 0px !important;">
+                            <div class="content loginBox">
+                                <div id="ctl00_MainContent_pnlLoginStep1">
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <span id="ctl00_MainContent_lblUserId" class="credentialstyle">Username</span>
+                                                <span class="required-asterix">*</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <input name="ctl00$MainContent$txtUserID" type="text" id="ctl00_MainContent_txtUserID" tabindex="1" class="form-control" required="required" data-msg-required="Username is required" data-rule-required="true">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <span id="ctl00_MainContent_lblCompanyName" class="credentialstyle">Company Name</span>
+                                                <span class="required-asterix">*</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="col-sm-12">
+                                            <div class="input-group">
+                                                <input name="ctl00$MainContent$txtCompany" type="text" id="ctl00_MainContent_txtCompany" tabindex="3" class="form-control" required="required" data-msg-required="Company name is required" data-rule-required="true">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="next">
+                                        <input type="submit" name="ctl00$MainContent$btnNext" value="Next" id="ctl00_MainContent_btnNext" tabindex="4" data-dismiss="modal" class="btn btn-primary">
+                                    </div>
+                                    <div id="ctl00_MainContent_itcLoginSection" class="footItc">
+                                        <input type="button" name="ctl00$MainContent$btnItcLogin" value="Log In with KaseyaOne" onclick="javascript:__doPostBack('ctl00$MainContent$btnItcLogin','')" id="ctl00_MainContent_btnItcLogin" tabindex="5" data-dismiss="modal" class="btn btn-primary itcLogo">
+                                        <a id="ctl00_MainContent_k1learnmorelnk" class="k1-kb-link" href="https://helpdesk.kaseya.com/hc/en-gb/articles/360020946058-KaseyaOne-Overview" target="_blank">Learn More about KaseyaOne</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="ctl00_pnlProductLink">
+                    <div class="out-links">
+                        <u>
+                            <a id="ctl00_lnkHelp" class="bigk-link help-link" href="https://help.bms.kaseya.com/help/index_CSH.htm#0000" target="_blank">Help &amp; Support</a></u>
+                        <span>|</span>
+                        <a id="ctl00_lnkCopyright" class="bigk-link" href="https://www.kaseya.com" target="_blank">© Kaseya 2025</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <img id="ctl00_imgWaveBottom" class="bigk-wave-bottom" src="App_Themes/ENResponsive/images/BigK/bottomwave.svg" alt="Kaseya" style="border-width:0px;">
+</body></html>

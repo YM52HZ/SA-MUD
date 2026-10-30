@@ -1,0 +1,13 @@
+<title>simPRO Login - itm</title>
+<form autocomplete="on" action="/staff/" method="post" name="loginForm" id="loginForm">
+                                    <input data-cy="Login_Username" type="text" autocomplete="username" autofocus="autofocus" name="loginUsername" placeholder="Username">
+                                    <input data-cy="Login_Password" type="password" name="loginPassword" autocomplete="current-password" placeholder="Password">
+                                    <input type="hidden" name="csrfToken" value="c7582e545e616d5b31f5f9d081678c0cc3111a235fb4a3be7546ed52afb38186">
+                                    <input type="hidden" name="sessionTimestamp" value="1756494362">
+                                    <button data-cy="Login" class="btnLogin loginPage__btnLogin" id="login_x" type="button" tabindex="10000">Login</button>
+                                    <a href="https://login.simprosuite.com/?fromBuild=itm" class="loginPage__googleLoginBtn"></a>
+                                    <p class="span9 licenseText">
+                                    By logging into the software you are agreeing to the Terms and Conditions, Personal Data Protection Notice (general) and End-User License Agreement located
+<a href="https://www.simprogroup.com/au/legal/eula" target="_blank" rel="noopener noreferrer">here</a>.
+                                </p>
+<iframe id="imgboxIframe" frameborder="0" scrolling="no" width="500px" height="580px" src="https://www.simprogroup.com/uk/loginAdvertising" name="imgbox" sandbox="allow-same-origin allow-scripts allow-forms allow-top-navigation allow-popups allow-popups-to-escape-sandbox allow-modals"></iframe>

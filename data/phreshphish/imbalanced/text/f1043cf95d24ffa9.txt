@@ -1,0 +1,192 @@
+<html class="win firefox firefox1 gecko gecko1"><head>
+    <base href="/nscrs-viewer/" target="_self">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+    <link href="https://novascotia.ca/clf/ignition/favicon.ico" rel="icon" type="image/x-icon">
+
+    <title>Nova Scotia Coordinate Referencing System Viewer</title>
+    <!-- Link to our own stylesheet for map layout. In this case, it sets the map to full screen. -->
+    <link rel="stylesheet" href="https://js.arcgis.com/4.31/esri/css/main.css">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/clf/saltire/css/saltire.css" media="all">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/saltire-header-footer.css" media="all">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/styles.css" media="all">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/popup.css" media="all">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/jquery.reject.css">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/all.css">
+    <link rel="stylesheet" href="/nscrs-viewer/css/datepicker.min.css">
+    <link rel="stylesheet" href="/nscrs-viewer/css/reports.css">
+    <link href="/nscrs-viewer/css/unobtrusive-validation.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/nscrs-viewer/css/layoutHelper.css" media="all">
+       
+    <link rel="stylesheet" href="/nscrs-viewer/css/DataTables_Map.css">
+
+    <script src="/nscrs-viewer/lib/jquery/dist/jquery.min.js"></script>
+    <script type="text/javascript" src="/nscrs-viewer/js/datepicker.min.js"></script>
+    <script type="text/javascript" src="/nscrs-viewer/js/jquery.reject.min.js"></script>
+    <script src="/nscrs-viewer/js/unobtrusive-validation.js"></script>
+
+    <script type="text/javascript" src="/nscrs-viewer/js/feedback-dialog-v1.2.3.js"></script>
+    <link rel="stylesheet" href="/nscrs-viewer/css/feedback-dialog-v1.2.1.css" type="text/css" media="screen, projection">
+
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-WCTZRRD11Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-WCTZRRD11Z');
+    </script>
+
+    <script type="text/javascript">
+        let environmentSetting = "PRODUCTION";
+
+        $(document).ready(function () {
+            if (!checkBrowser()) {
+                $("#uncompatibleBrowserText")[0].style.visibility = "visible";
+                $("body")[0].style.visibility = "hidden";
+            }
+
+            initPageFunctions(environmentSetting);
+        });
+    </script>
+
+    <script type="text/javascript" src="/nscrs-viewer/js/pageFunctions.js"></script>
+
+    <script type="module" src="/nscrs-viewer/assets/js/index.js"></script>
+
+    <script type="text/javascript" src="js/config/config.js"></script>
+    <script type="text/javascript" src="js/tslib.js"></script>
+    <script type="text/javascript" src="/nscrs-viewer/js/supportFunctions.js"></script>
+<link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/calcite-button.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/button.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/form.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/dom.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/interactive.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/label.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/component.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/loadable.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/locale.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/key.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/observers.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/t9n.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/icon.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/loader.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/guid.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/webglDeps.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/BufferObject.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/Program.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/NestedMap.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/ProgramTemplate.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/VertexArrayObject.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/mapViewDeps.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/fontUtils.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/FeatureCommandQueue.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/CIMSymbolHelper.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/BidiEngine.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/Rect.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/BoundingBox.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/UpdateTracking2D.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/BindType.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/Util.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/LabelMetric.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/constants.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/WGLContainer.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/vec3f32.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/Container.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/config.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/earcut.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/SDFHelper.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/floatRGBA.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/PieChartMeshWriter.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/TurboLine.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/GridShader.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/CircularArray.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/testSVGPremultipliedAlpha.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/AttributeStore.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/TimeOnly.js"><link rel="modulepreload" as="script" crossorigin="" href="/nscrs-viewer/assets/js/centroid.js"><link rel="modulepreload" as="script" cross
+  </span>
+                                </button>
+                                <span class="tooltiptext">Search</span>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnMeasureDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-ruler"></i>
+                                    </span>
+                                    <span class="tooltiptext">Measure</span>
+                                </button>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnCoordinateViewerDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-map-marked"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Coordinate Viewer</span>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnPrintDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-print"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Print</span>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnClearDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-eraser"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Clear Map</span>
+                            </li>
+                            <li class="toolListItem">
+                                <button id="btnLayerList" type="button">
+                                    <span>
+                                        <i class="fas fa-layer-group"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Layer List</span>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnLegendDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-list"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Legend</span>
+                            </li>
+                            <li class="toolListItem mobileHiddenListItem">
+                                <button id="btnHelpDesktop" class="mobileHiddenButton" type="button">
+                                    <span>
+                                        <i class="fas fa-question-circle"></i>
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Help</span>
+                            </li>
+                            <li class="toolListItem">
+                                <button id="btnSignIn" type="button">
+                                    <span>
+                                        <i class="fas fa-sign-in-alt"></i>
+                                        Sign In
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Sign In</span>
+                            </li>
+                            <li class="toolListItem hidden">
+                                <button id="btnSignOut" type="button">
+                                    <span>
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        Sign Out
+                                    </span>
+                                </button>
+                                <span class="tooltiptext">Sign Out</span>
+                            </li>
+                            <li class="toolListItem hidden dropdown desktopVisible">
+                                <div class="dropdown-container">
+                                    <button id="btnUserProfile" type="button">
+                                        <span>
+                                            <i class="fas fa-user-circle"></i>
+                                        </span>
+                                    </button>
+
+                                    <div id="dropdownContainerProfile" class="dropdown-content w3-border">
+                                        <div id="userInfo"></div>
+                                        <button id="btnMyMouments" type="button" class="textButton hidden">
+                                            <span>
+                                                My Monuments
+                                            </span>
+                                        </button>
+                                        <br>
+                                        <button id="btnChangePassword" type="button" class="textButton">
+                                            <span>
+                                                Change Password
+                                            </span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="toolListItem dropdown">
+                                <div class="dropdown-container">
+                                    <button id="btnDropdown" type="button">
+                                        <span>
+                                            <i class="fas fa-bars"></i>
+                                        </span>
+                                    </button>
+                                    <div id="dropdownContainer" class="dropdown-content w3-border">
+                                        <a href="#" class="dropdown-button">
+                                            <button id="btnBasemapMobile" type="button">
+                                                <span>
+                                                    <img src="img/basemap_20.png" alt="Change Basemap">
+                                                </span>
+                                            </button>
+                                            <button id="btnLegendMobile" type="button">
+                                                <span>
+                                                    <i class="fas fa-list"></i>
+                                                </span>
+                                            </button>
+                                            <button id="btnPrintMobile" type="button">
+                                                <span>
+                                                    <i class="fas fa-print"></i>
+                                                </span>
+                                            </button>
+                                        </a>
+                                        <a href="#" class="dropdown-button">
+                                            <button id="btnCoordinateViewerMobile" type="button">
+                                                <span>
+                                                    <i class="fas  fa-map-marked"></i>
+                                                </span>

@@ -1,0 +1,13 @@
+<title>Sign in to Skip</title>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async="" defer=""></script>
+<form id="kc-form-login" class="mt-8" onsubmit="return submitForm(event)" action="https://api.skipthedishes.com/auth/realms/SkipTheDishes/login-actions/authenticate?session_code=f774IE8tPEABPIV6Gki8DdSD-b1iUX3Jx1EaL_fuLEM&amp;execution=de8571c3-1705-4324-b3a5-f64481d1c3e9&amp;client_id=restaurant-portal&amp;tab_id=8JnxLykOpxQ&amp;client_data=eyJydSI6Imh0dHBzOi8vcmVzdGF1cmFudHMuc2tpcHRoZWRpc2hlcy5jb20vcmVzdGF1cmFudC8xN2Y2OTQxZC0zM2E5LTRmOTAtODZkOS0yMjQyYTk5OTcyMWIvaG9tZSIsInJ0IjoiY29kZSIsInJtIjoiZnJhZ21lbnQiLCJzdCI6ImNiMzNhNGIyLTdkYjktNGE0Yi04NDdmLWE2MWJmOWM1ZDQ5YyJ9" method="post">
+                <input type="hidden" class="hidden" id="id-hidden-input" name="credentialId">
+                <button name="login" id="kc-login" class="transition w-full mt-6 rounded-full bg-orange text-xl font-bold text-white py-3.5 px-4 border-none hover:bg-orange-55 active:bg-orange-90" type="submit">
+                    Login
+                </button>
+                <a href="https://partners.skipthedishes.com" class="ml-1 text-blue font-bold hover:underline cursor-pointer sm:order-2">Become a Skip partner</a>
+                <a href="/auth/realms/SkipTheDishes/login-actions/reset-credentials?client_id=restaurant-portal&amp;tab_id=8JnxLykOpxQ&amp;client_data=eyJydSI6Imh0dHBzOi8vcmVzdGF1cmFudHMuc2tpcHRoZWRpc2hlcy5jb20vcmVzdGF1cmFudC8xN2Y2OTQxZC0zM2E5LTRmOTAtODZkOS0yMjQyYTk5OTcyMWIvaG9tZSIsInJ0IjoiY29kZSIsInJtIjoiZnJhZ21lbnQiLCJzdCI6ImNiMzNhNGIyLTdkYjktNGE0Yi04NDdmLWE2MWJmOWM1ZDQ5YyJ9" class="text-blue font-bold hover:underline cursor-pointer sm:order-1">Forgot password?
+                        </a>
+                </div>
+                <div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-y11kb_response"></div>
+                <div class="cf-turnstile" data-theme="light" data-language="en" data-sitekey="0x4AAAAAAAL2Kh8DU7s3jURi"></div>

@@ -1,0 +1,66 @@
+<html lang="en"><!--<![endif]--><head>
+    <meta charset="UTF-8">
+    <title>JA Canada - Sign In</title>
+    <script src="https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.32.0/js/okta-sign-in.min.js" type="text/javascript" integrity="sha384-xu1bWTHOuZZvmcsb06fAdQWF3Mh5VO8P8Llo+8ohnS2GX3fnHxanKsRxADGDbubl" crossorigin="anonymous"></script>
+    <link href="https://ok14static.oktacdn.com/assets/js/sdk/okta-signin-widget/7.32.0/css/okta-sign-in.min.css" type="text/css" rel="stylesheet" integrity="sha384-BkMkRN4QIU9BrZI9cC62jAat0eEZqMnykP67tCJEVQ5xJIFXzcq18qiSZGWxLvtg" crossorigin="anonymous">
+    <link rel="shortcut icon" href="https://ok14static.oktacdn.com/bc/image/fileStoreRecord?id=fs0eucdfrjaSQmfTz697" type="image/x-icon">
+    <form action="/login/cert" method="post" id="x509_login" name="x509_login" class="hide">
+        <input type="hidden" id="fromURI" name="fromURI" class="hidden" value="/app/jaamer_jamoodlelogin_1/exk6em3i98pFw6gEA697/sso/saml">
+    </form>
+    <div class="content">
+        <div class="applogin-banner">
+            <div class="applogin-container">
+                <h1>
+                    <span class="applogin-app-title">
+                    Connecting to</span>
+                    <div class="applogin-app-logo">
+                        <img src="https://ok14static.oktacdn.com/fs/bcg/4/gfs6hj0kcuFnpXNQH697" alt="CA JA Campus Learning Management System" class="logo jaamer_jamoodlelogin_1"></div>
+                </h1>
+                <p>Sign in with your account to access CA JA Campus Learning Management System</p>
+            </div>
+        </div>
+        <div id="signin-container">
+            <main data-se="auth-container" tabindex="-1" id="okta-sign-in" class="auth-container main-container no-beacon" style="">
+                <div class="okta-sign-in-header auth-header">
+                    <h1><img src="https://ok14static.oktacdn.com/fs/bco/1/fs0eucjbucsSDmAGz697" class="auth-org-logo" alt="JA Canada logo logo" aria-label="JA Canada logo logo"></h1>
+                </div>
+                <div class="auth-content">
+                    <div class="auth-content-inner">
+                        <div class="siw-main-view identify primary-auth">
+                            <form method="POST" action="/app/jaamer_jamoodlelogin_1/exk6em3i98pFw6gEA697/sso/saml" data-se="o-form" slot="content" id="form20" class="ion-form o-form o-form-edit-mode">
+                                <h2 data-se="o-form-head" class="okta-form-title o-form-head">Sign In</h2>
+                                <div class="o-form-fieldset-container" data-se="o-form-fieldset-container">
+                                    <div data-se="o-form-fieldset-identifier" class="o-form-fieldset o-form-label-top">
+                                        <div data-se="o-form-label" class="okta-form-label o-form-label"><label for="input28">Username&nbsp;</label></div>
+                                        <div data-se="o-form-input-container" class="o-form-input">
+                                            <span data-se="o-form-input-identifier" class="o-form-input-name-identifier o-form-control okta-form-input-field input-fix"><input type="text" placeholder="" name="identifier" id="input28" value="" aria-label="" autocomplete="username"></span>
+                                        </div>
+                                    </div>
+                                    <div data-se="o-form-fieldset-rememberMe" class="o-form-fieldset o-form-label-top">
+                                        <div class="o-form-input">
+                                            <span data-se="o-form-input-rememberMe" class="o-form-input-name-rememberMe">
+                                                <div class="custom-checkbox">
+                                                    <input type="checkbox" name="rememberMe" id="input36">
+                                                    <label for="input36" data-se-for-name="rememberMe">Keep me signed in</label>
+                                                </div>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="o-form-button-bar">
+                                    <input class="button button-primary" type="submit" value="Next" data-type="save">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-container clearfix">
+            <p class="privacy-policy"><a href="/privacy" target="_blank" class="inline-block margin-l-10">Privacy Policy</a></p>
+        </div>
+    </div>
+    <iframe id="account-chooser-iframe" data-se="account-chooser" class="hide" src="https://login.okta.com/discovery/iframe.html"></iframe>
+</body></html>

@@ -1,0 +1,270 @@
+<title>Click Speed Test - Clicks Per Second (Dexter CPS test)</title>
+<script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202508120101/show_ads_impl_fy2021.js"></script><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202508120101/slotcar_library_fy2021.js"></script><script id="CleverCoreLoader94675" src="https://scripts.cleverwebserver.com/8a9c463958a5a8207e0f5ce6168973b4.js" async="" type="text/javascript" data-target="null" data-callback="put-your-callback-function-here" data-callback-url-click="put-your-click-macro-here" data-callback-url-view="put-your-view-macro-here"></script><script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9965367238122612" crossorigin="anonymous" data-checked-head="true"></script>
+<iframe src="https://www.clickspeedtest.info/dexter/" width="100%" height="560px"></iframe>
+<button ng-show="testDone" class="btn btn-primary hidit btn-lg ng-hide" ng-click="reset()" style="display: block;">Play Again!! <i class="fa fa-refresh fa-spin" style="font-size:22px" aria-hidden="true"></i></button>
+<p><a class="btn btn-info btn-lg" href="https://www.clickspeedtest.info/dexter/">Play Dexter Version <i class="fa fa-mouse-pointer" aria-hidden="true"></i>
+</a></p>
+<a href="https://www.clickspeedtest.info/spin-the-wheel/"><i class="fa fa-keyboard" aria-hidden="true"></i> Space Bar Counter</a>
+<a href="https://www.clickspeedtest.info/mouse-accuracy-tester/"><i class="fa fa-mouse-pointer" aria-hidden="true"></i> Mouse Accuracy test</a>
+<a href="https://www.clickspeedtest.info/aim-trainer"> <i class="fa fa-bullseye" aria-hidden="true"></i> Aim Trainer</a>
+<a href="https://www.clickspeedtest.info/spin-the-wheel/">☸ Spin Wheel ︎</a>
+<a href="https://www.clickspeedtest.info/reaction-time-test/">🚀 Reaction Test</a>
+<a href="https://www.clickspeedtest.info/scroll-test"><i class="fa fa-scroll" aria-hidden="true"></i> Scroll Test</a>
+<a href="https://www.clickspeedtest.info/mouse-test"><i class="fa fa-mouse" aria-hidden="true"></i> Mouse Test</a>
+<p><strong><span class="colorRed">Notification:</span></strong> Do you want us to make more such games? Write your suggestions on contact us page. <span class="colorRed">New Games are coming...</span></p>
+<div class="info">
+<i class="fa fa-star" style="color:blue;" aria-hidden="true"></i>  Note: You know, the world record for 5 second click test is 16.5 Now!! Can You beat it? Challenge yourself. Click the above box as much as you can in limited time of 5 seconds and see your Clicking test score.
+</div>
+<h2 style="font-weight: lighter; font-size:24px;">Right/Left Fast Clicks in 5 Seconds</h2>
+<p>To start the game, click the below box as fast as you can. How Fast can you click within 5 seconds? <b>Note:</b> Select any timespan and start test!! </p>
+<h2><strong>Click Speed Test Game: The Clicking Challenge</strong></h2>
+<p>Challenge yourself, how many clicks you can do in specific time limit. You can invite your friends too to play with him. Clicking speed test is challenging game.</p>
+<p>I think that <span class="colorRed"><strong>the click speed test</strong></span> is a self-defining thing. You click, click and click for the limited period of time. In this test, you check your clicking speed (CPS rate). Make click until your hand, arm or wrist starts to vibrate. The average time for the CPS is about 60 second. Make hit fast and maximum as you can. The number of hits will define your success or loss.</p>
+<p>We have added option to choose keyborad buttons to test your clicking speed or you can choose mouse. Follow the options above.</p>
+<h3>About Mobile Friendly &amp; Social Sharing</h3>
+<p>No doubt, the game is <a href="https://search.google.com/test/mobile-friendly">mobile friendly</a>. The users can measure their speed in the specific timespan. The web version is similar to the mobile web view, that is why mobile users can test their skills the same way. There are many such third-party applications but our game is giving everything that every player is looking for.</p>
+<p>Tell you what, If you wanna download third party apps, you should make sure it is legitimate. There are some click games have virus or adware in them which can harm your devices.</p>
+<p>We made some wanted features on our website like our players can share the URL of their CPS scores and ask your friend to give you a challenge.</p>
+<h3><strong>How to measure Click Speed test?</strong></h3>
+<p>You can examine your click speed on your own by the following method:</p>
+<div>
+<ul class="experiences">
+<li>STEP1: Start the game, hit the clicks as more as you can through mouse or Keyboard.</li>
+<li>STEP2: Now, multiply the earned scores by 6.</li>
+<li>STEP3:
+<p><img class="img-fluid cps-test" src="img/cps-test.jpg" alt="CPS Photo" width="300" height="200" ezimgfmt="rs rscb1 src ng ngcb1" data-ezsrc="https://www.clickspeedtest.info/img/cps-test.jpg"></p>
+<h5><b><a href="https://www.clickspeedtest.info/clicker-games">Use Online Clicker Games BEST</a></b></h5>
+<h5><b><a href="https://www.clickspeedtest.info/kohi-click-test">Kohi click test</a></b></h5>
+<ul class="nav justify-content-center">
+    <li class="nav-item">
+<a class="nav-link new" href="privacy-policy">Privacy Policy</a>
+</li>
+</ul>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.9/angular.min.js"></script>
+<script type="text/javascript">
+        var app = angular.module('clickspeedtestinfo', []);
+    </script>
+<script type="text/javascript">
+      var x = window.matchMedia("(max-width: 800px)");
+    app.controller('clickTestController', function ($scope, $http) {
+        $scope.clickCount = 0;
+        $scope.testDone = false;
+        $scope.testRunning = false;
+        $scope.timeElapsed = 0;
+        $scope.adVersion = 2;
+		$scope.cps=0;
+
+        $scope.isBlockedRegion = true;
+
+        $http.get("/isBlockedRegion?nocache=" + new Date().getTime(), function (data) {
+            if (data != null) {
+                $scope.isBlockedRegion = data.isBlocked;
+            }
+        });
+        $(".hidit").css("display","block");
+
+        $scope.buttonClick = function () {
+        
+            if (!$scope.testRunning) {
+                $scope.start();
+				$scope.clickCount=0;
+            }
+            else{
+                $scope.clickCount++;
+				
+				}
+        }
+		      var clickArea = document.getElementById("clickarea");
+
+		clickArea.addEventListener("click", function(e) {
+		
+		 $scope.clickCount++;
+		});
+
+        $scope.start = function () {
+		$("#mainTestingButton").css("display","none");
+            $scope.started = new Date().getTime();
+            $scope.testRunning = true;
+            
+            $scope.timerID = setInterval(function () {
+                $scope.$apply(function () {
+                    $scope.timeElapsed = (new Date().getTime() - $scope.started) / 1000.0;
+$scope.cps=$scope.clickCount/$scope.timeElapsed;
+                    if ($scope.timeElapsed >= 5)
+                        $scope.stop();
+                });
+            }, 5);
+        };
+
+        $scope.stop = function () {
+        		$("#rank").modal('show');
+            $totalclicks=$scope.clickCount;
+            $totaltime=5;
+            $cps=$totalclicks/$totaltime;
+            $cps= Math.round($cps * 100) / 100;
+         //   $("#cps").html($cps);
+$("#cps-popup").html($cps+" CPS");
+$("#cps-p").html($cps);
+$("#clicks").html($totalclicks);
+$("#time").html($totaltime);
+
+if($cps<=4){
+  $rank="Turtle";
+  $rankNu=4;
+  }else if($cps>4 && $cps<=7){
+  $rank="Sloth";
+  $rankNu=3;
+  }else if($cps>7 && $cps<=9){
+  $rank="Falcon";
+  $rankNu=2;
+  }else{
+  $rank="Cheetah";
+  $rankNu=10;
+  }
+  moreRanks($rankNu);
+  $img="img/"+$rank+".png";
+  $imgcode="<img src='"+$img+"'>";
+  $(".rank-header").html($imgcode);
+  $("#rankNameHead").html($rank);
+  $("#rankName").html($rank);
+  $("#cps-time").html($totaltime+" sec");
+  $("#cps-clicks").html($totalclicks+" clicks");
+  
+            socialLinks();
+
+            $scope.testRunning = false;
+            $scope.testDone = true;
+            $scope.cps = $scope.clickCount / 5;
+            clearInterval($scope.timerID);
+			$( ".resultlive" ).hide( 1000 );
+           
+			$(".myRipple").css("display","none");
+            setTimeout(function () {
+                createButton();
+
+            }, 5);
+        }
+
+        $scope.reset = function () {
+            $scope.testRunning = false;
+            $scope.testDone = false;
+            $scope.clickCount = 0;
+            $scope.timeElapsed = 0;
+			$scope.cps=0;
+			$("#mainTestingButton").css("display","block");
+			
+			$( ".resultlive" ).show( 1000 );
+			$(".myRipple").css("display","block");
+        };
+    });
+</script>
+<div class="modal fade" id="rank" tabindex="-1" role="dialog" aria-labelledby="rank" aria-hidden="true">
+  <div class="modal-dialog modal-lg-s modal-dialog-centered" role="document">
+  <div class="modal-content">
+  <div class="modal-body">
+  <div class="top-modal">
+  <div class="modal-padding">
+  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+  <span aria-hidden="true">×</span>
+  </button>
+  <div class="rank-header">
+  </div>
+  <center>
+  <div id="rankDetail">Your Rank is
+  <span id="rankNameHead" class="font-special">Cheetah</span>
+  <br>
+  Your CPS is <span id="cps-p" class="font-special">7</span>. You clicked <span id="clicks" class="font-special">7</span>
+  in <span id="time" class="font-special">1</span> second.
+  </div>
+  </center>
+  <br clear="all">
+  </div>
+  </div>
+  <div class="modal-padding">
+  <div id="nextRanks">
+  WoW You are Faster Like <span id="rankName">Cheetah</span> Click Harder to become:
+  </div>
+  <div id="nameedit">
+  <br>
+  </div>
+  <table id="rankTable">
+  <tbody><tr>
+  <td>
+  <div class="leftTd"><i class="fa fa-mouse-pointer" aria-hidden="true"></i></div>
+  <div class="rightTd" id="cps-clicks">30 clicks</div>
+  </td>
+  <td>
+  <div class="leftTd"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
+  <div class="rightTd" id="cps-time">5 sec</div>
+  </td>
+  <td>
+  <div class="leftTd"><i class="fa fa-rocket" aria-hidden="true"></i></div>
+  <div class="rightTd" id="cps-popup">6 CPS</div>
+  </td>
+  </tr>
+  </tbody></table>
+  <div id="share-links">
+  <center>
+  Challange Your Friends NOW!!
+  <br>
+  <div class="socil">
+  <a href="#" id="fb-link" target="blank"><img src="img/fb.png"></a>
+  <a href="#" id="tw-link" target="blank"><img src="img/tw.png"></a>
+  <a href="#" id="rd-link" target="blank"><img src="img/rd.png"></a>
+  <a href="#" id="wp-link" target="blank"><img src="img/wp.png"></a>
+  <a href="#" id="tl-link" target="blank"><img src="img/tl.png"></a>
+  </div>
+  </center>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Click Speed Test",
+  "url": "https://www.clickspeedtest.info/",
+  "description": "The Click speed test game to measure your clicking speed on required period of time!! This is very interesting Click test challenge and mouse clicking test. Choose a specific time (CPS) and start clicking.",
+  "applicationCategory": "Game",
+  "genre": "Utility",
+  "about": {
+    "@type": "Thing",
+    "description": "Click, Speed, Mouse"
+  },
+  "browserRequirements": "Requires JavaScript. Requires HTML5.",
+  "softwareVersion": "1.0",
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://www.clickspeedtest.info/contact-us"
+  },
+  "operatingSystem": [
+    "Windows 95 98 2000 XP 2003 Vista 7 10",
+    "Mac",
+    "Linux"
+  ],
+  "aggregateRating": {
+    "@type" : "AggregateRating",
+    "ratingValue" : "4.7",
+    "bestRating" : "5",
+    "worstRating" : "1",
+    "ratingCount" : "202"
+  },
+  "Offers": {
+    "@type" : "Offer",
+    "price" : "0.00",
+    "priceCurrency" : "USD"
+ }
+}
+</script>
+<script type="application/ld+json"> 
+{
+  "@context": "https://www.schema.org",
+  "@type": "WebSite",
+  "name": "Click Speed Test",
+  "alternateName": "Clicks Per Second",
+  "url": "https://www.clickspeedtest.info/"}
+}
+</script>

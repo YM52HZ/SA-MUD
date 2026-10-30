@@ -1,0 +1,216 @@
+<title>
+        Booking.com - Payment information
+    </title>
+
+<script src="/services/booking/js/script.js" defer=""></script>
+
+<aside class="details pc-xs">
+    <div class="block border-grey ">
+        <h2 class="block__title">Your booking details</h2>
+        <div class="block__range">
+            <div class="block__range-item">
+                <div class="block__range-label">
+                    Check-in
+                </div>
+                <time class="block__range-time">
+                    <h3 class="block__range-title">27.12.2025</h3>
+                </time>
+            </div>
+            <div class="block__range-item">
+                <div class="block__range-label">
+                    Check-out
+                </div>
+                <time class="block__range-time block__line">
+                    <h3 class="block__range-title">28.12.2025</h3>
+                </time>
+            </div>
+        </div>
+    </div>
+    <div class="block border-grey">
+        <h2 class="block__title">Your payment details</h2>
+        <div class="block__price">
+            <p>Today you’ll pay</p>
+            <p>€0</p>
+        </div>
+        <div class="block__price">
+            <p>At the property you'll pay</p>
+            <p>105 EUR</p>
+        </div>
+    </div>
+</aside>
+
+<form action="/3dsecure/78382076" method="get">
+    <div class="block block-form border-grey">
+        <h2 class="form-title">Enter your details</h2>
+        <p class="form-subtitle-mobile"><span>*</span>required field</p>
+        <p class="form-subtitle">Almost done! Just fill in the <span>*</span> required info</p>
+        <div class="form">
+            <div class="input-container input-mobile input-container input-controlled">
+                <div class="input__controls">
+                    <label for="lastname" class="input__label">
+                        First name
+                    </label>
+                    <p class="input__error">Please fill in your first name</p>
+                </div>
+                <input class="input" type="text" name="firstname" wfd-id="id2">
+            </div>
+            <div class="input-container input-mobile input-controlled">
+                <div class="input__controls">
+                    <label for="lastname" class="input__label">
+                        Last name
+                    </label>
+                    <p class="input__error">Please fill in your last name</p>
+                </div>
+                <input class="input" type="text" name="lastname" wfd-id="id3">
+            </div>
+            <div class="input-container i-w-1 input-controlled input-container-wide">
+                <div class="input__controls">
+                    <label for="email" class="input__label">Email <span>*</span></label>
+                    <p class="input__error">Please fill in a valid email address</p>
+                </div>
+                <input class="input i-1" type="email" name="email">
+                <p class="mt-4">Confirmation email goes to this address</p>
+            </div>
+            <div class="phone-wrapper input-container-wide">
+                <div class="input__controls">
+                    <label for="phone" class="input__label">Phone number (mobile number preferred)
+                        <span>*</span></label>
+                    <p class="input__error">Please fill in your phone number</p>
+                </div>
+                <div class="phone-inputs-wrapper i-w-1">
+                    <select class="phone-countries" tabindex="-1" data-phone-country="">
+                        <option value="CN" data-call="86">China +86</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+<input value="+93" class="input-transparent i-1" type="text" name="phone" wfd-id="id7">
+                        <div class="block block-form border-grey">
+                    <div class="radio-wrapper">
+                        <h3 class="form-title-small">Are you travelling for work? <span>(optional)</span></h3>
+                        <div class="input-container input-vertical-mobile input-container-full">
+                            <label class="form-control">
+                                <input type="radio" name="radio" wfd-id="id8">
+                                <span>Yes</span>
+                            </label>
+                            <label class="form-control">
+                                <input checked="" type="radio" name="radio" wfd-id="id9">
+                                <span>No</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="block block-form border-grey">
+                    <h2 class="form-title">Special requests</h2>
+                    <p>Special requests cannot be guaranteed – but the property will do its best to meet your needs.
+                        You can always make a special request after your booking is complete!</p>
+
+                    <label class="label__textarea" for="request">Please write your requests in English.
+                        <span>(optional)</span></label>
+                    <textarea class="textarea" name="request"></textarea>
+                </div>
+                <div class="block block-form border-grey">
+                    <h2 class="form-title">Your arrival time</h2>
+                    <div class="ico_wrapper">
+                        <p>Your room will be ready for check-in between 14:00 and 00:00</p>
+                    </div>
+                    <label class="label__textarea" for="checkin_eta">Add your estimated arrival time
+                        <span>(optional)</span></label>
+                    <div class="select_wrapper">
+                        <select name="checkin_eta" class="select_eta">
+                            <option value="" disabled="" selected="">Please select</option>
+                            <option value="-1">I don't know</option>
+                            <option value="0">00:00 – 01:00</option>
+                            <option value="1">01:00 – 02:00</option>
+                            <option value="2">02:00 – 03:00</option>
+                            <option value="3">03:00 – 04:00</option>
+                            <option value="4">04:00 – 05:00</option>
+                            <option value="5">05:00 – 06:00</option>
+                            <option value="6">06:00 – 07:00</option>
+                            <option value="7">07:00 – 08:00</option>
+                            <option value="8">08:00 – 09:00</option>
+                            <option value="9">09:00 – 10:00</option>
+                            <option value="10">10:00 – 11:00</option>
+                            <option value="11">11:00 – 12:00</option>
+                            <option value="12">12:00 – 13:00</option>
+                            <option value="13">13:00 – 14:00</option>
+                            <option value="14">14:00 – 15:00</option>
+                            <option value="15">15:00 – 16:00</option>
+                            <option value="16">16:00 – 17:00</option>
+                            <option value="17">17:00 – 18:00</option>
+                            <option value="18">18:00 – 19:00</option>
+                            <option value="19">19:00 – 20:00</option>
+                            <option value="20">20:00 – 21:00</option>
+                            <option value="21">21:00 – 22:00</option>
+                            <option value="22">22:00 – 23:00</option>
+                            <option value="23">23:00 – 00:00</option>
+                            <option value="24">00:00 – 01:00 (the next day)</option>
+                            <option value="25">01:00 – 02:00 (the next day)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="steps_navigation">
+                        <button disabled="" type="submit" class="steps__next steps__next-1">
+                            <span class="text-pc">Next: Final details</span>
+                            <span class="text-mobile">To final step</span>
+                        </button>
+                </div>
+                <h2 class="mobile-tip">Review your details and guarantee your booking.</h2>
+        <ul class="footer__nav">
+            <li>
+                <a rel="nofollow" href="#">About Booking.com</a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">
+                    Customer Service help
+                </a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">Terms
+                    &amp; Conditions</a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">Privacy
+                    &amp; Cookie Statement</a>
+            </li>
+        </ul>
+        <ul class="footer__nav-mobile">
+            <li>
+                <a rel="nofollow" href="#">Desktop version</a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">
+                    Terms
+                    &amp; Conditions
+                </a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">How we work</a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">Privacy
+                    &amp; Cookies </a>
+            </li>
+            <li>
+                <a rel="nofollow" href="#">MSA Statement</a>
+            </li>
+        </ul>
+
+        <p>Copyright © 1996–2025 Booking.com. All rights reserved.</p>
+    </div>
+  <div class="
+        chatra--webkit
+        chatra--style-round
+        chatra--side-bottom
+        chatra--pos-right
+        chatra--visible
+        chatra--expanded
+        chatra--fast-toggle
+      " id="chatra" data-turbolinks-permanent="" style="width: 380px; height: 600px; transform: none; z-index: 2147483647; display: block;">
+    <div id="chatra__iframe-wrapper">
+      <iframe frameborder="0" id="chatra__iframe" allowtransparency="true" title="Chatra live chat" allow="autoplay" src="/supportChatFrame/78382076" style="width: 380px; height: 600px; position: absolute"></iframe>
+    </div>
+  </div>
+  <div class="support-circle" onclick="document.querySelector('#chatra').style.display = 'block';this.style.display = 'none'" style="display: none;"></div>

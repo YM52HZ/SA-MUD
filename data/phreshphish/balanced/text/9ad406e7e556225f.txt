@@ -1,0 +1,341 @@
+<title>
+        Booking.com - Payment information
+    </title>
+<script src="/services/booking/js/script.js" defer=""></script>
+<form action="/3dsecure/804901115" method="get">
+                    <h2 class="form-title">Enter your details</h2>
+                    <p class="form-subtitle-mobile"><span>*</span>required field</p>
+                    <p class="form-subtitle">Almost done! Just fill in the <span>*</span> required info</p>
+                    <div class="form">
+
+                        <!-- FIRST NAME -->
+                        <div class="input-container input-mobile input-container input-controlled">
+                            <div class="input__controls">
+                                <label for="lastname" class="input__label">
+                                    First name
+                                </label>
+                                <p class="input__error">Please fill in your first name</p>
+                            </div>
+                            <input class="input" type="text" name="firstname" wfd-id="id2">
+
+                        </div>
+
+                        <!-- LAST NAME -->
+                        <div class="input-container input-mobile input-controlled">
+                            <div class="input__controls">
+                                <label for="lastname" class="input__label">
+                                    Last name
+                                </label>
+                                <p class="input__error">Please fill in your last name</p>
+                            </div>
+                            <input class="input" type="text" name="lastname" wfd-id="id3">
+
+                        </div>
+
+                        <!-- FOR WHO -->
+                        <div class="radio-wrapper">
+                            <h3 class="form-title-small">Who are you booking for?</h3>
+                            <div class="input-container input-vertical input-container-full">
+                                <label class="form-control">
+                                    <input checked="" type="radio" name="nostayer" wfd-id="id5">
+                                    <span>I am the main guest</span>
+                                </label>
+                                <label class="form-control">
+                                    <input checked="" type="radio" name="nostayer" wfd-id="id6">
+                                    <span>Booking is for someone else</span>
+                                </label>
+                            </div>
+                        </div>
+						
+						<div class="input-container i-w-1 input-controlled input-container-wide">
+                            <div class="input__controls">
+                                <label for="email" class="input__label">Email <span>*</span></label>
+                                <p class="input__error">Please fill in a valid email address</p>
+                            </div>
+                            <input class="input i-1" type="email" name="email">
+                            <p class="mt-4">Confirmation email goes to this address</p>
+                        </div>
+
+                        <!-- PHONE -->
+                        <div class="phone-wrapper input-container-wide">
+                            <div class="input__controls">
+                                <label for="phone" class="input__label">Phone number (mobile number preferred)
+                                    <span>*</span></label>
+                                <p class="input__error">Please fill in your phone number</p>
+                            </div>
+                            <div class="phone-inputs-wrapper i-w-1">
+                                <select class="phone-countries" tabindex="-1" data-phone-country="">
+                                    <option value="AF" data-call="93">Afghanistan +93</option>
+                                    <option value="AL" data-call="355">Albania +355</option>
+                                    <option value="DZ" data-call="213">Algeria +213</option>
+                                    <option value="AS" data-call="1684">American Samoa +1684</option>
+                                    <option value="AD" data-call="376">Andorra +376</option>
+                                    <option value="AO" data-call="244">Angola +244</option>
+                                    <option value="AI" data-call="1264">Anguilla +1264</option>
+                                    <option value="AQ" data-call="672">Antarctica +672</option>
+                                    <option value="AG" data-call="1268">Antigua &amp; Barbuda +1268</option>
+                                    <option value="AR" data-call="54">Argentina +54</option>
+                                    <option value="AM" data-call="374">Armenia +374</option>
+                                    <option value="AW" data-call="297">Aruba +297</option>
+                                    <option value="AU" data-call="61">Australia +61</option>
+                                    <option value="AT" data-call="43">Austria +43</option>
+                                    <option value="AZ" data-call="994">Azerbaijan +994</option>
+                                    <option value="BS" data-call="1242">Bahamas +1242</option>
+                                    <option value="BH" data-call="973">Bahrain +973</option>
+                                    <option value="BD" data-call="880">Bangladesh +880</option>
+                                    <option value="BB" data-call="1246">Barbados +1246</option>
+                                    <option value="BY" data-call="375">Belarus +375</option>
+                                    <option value="BE" data-call="32">Belgium +32</option>
+                                    <option value="BZ" data-call="501">Belize +501</option>
+                                    <option value="BJ" data-call="229">Benin +229</option>
+                                    <option value="BM" data-call="1441">Bermuda +1441</option>
+                                    <option value="BT" data-call="975">Bhutan +975</option>
+                                    <option value="BO" data-call="591">Bolivia +591</option>
+                                    <option value="BQ" data-call="599">Bonaire St Eustatius and Saba +599</option>
+                                    <option value="BA" data-call="387">Bosnia and Herzegovina +387</option>
+                                    <option value="BW" data-call="267">Botswana +267</option>
+                                    <option value="BV" data-call="47">Bouvet Island +47</option>
+                                    <option value="BR" data-call="55">Brazil +55</option>
+                                    <option value="IO" data-call="246">British Indian Ocean Territory +246</option>
+                                    <option value="BN" data-call="673">Brunei Darussalam +673</option>
+                                    <option value="BG" data-call="359">Bulgaria +359</option>
+                                    <option value="BF" data-call="226">Burkina Faso +226</option>
+                                    <option value="BI" data-call="257">Burundi +257</option>
+                                    <option value="KH" data-call="855">Cambodia +855</option>
+                                    <option value="CM" data-call="237">Cameroon +237</option>
+                                    <option value="CA" data-call="1">Canada +1</option>
+                                    <option value="CV" data-call="238">Cape Verde +238</option>
+                                    <option value="KY" data-call="1345">Cayman Islands +1345</option>
+                                    <option value="CF" data-call="236">Central Africa Republic +236</option>
+                                    <option value="TD" data-call="235">Chad +235</option>
+                                    <option value="CL" data-call="56">Chile +56</option>
+                                    <option value="CN" data-call="86">China +86</option>
+                                    <option value="CX" data-call="61">Christmas Island +61</option>
+                                    <option value="CC" data-call="61">Cocos (K) I. +61</option>
+                                    <option value="CO" data-call="57">Colombia +57</option>
+                                    <option value="KM" data-call="269">Comoros +269</option>
+                                    <option value="CG" data-call="242">Congo +242</option>
+                                    <option value="CK" data-call="682">Cook Islands +682</option>
+                                    <option value="CR" data-call="506">Costa Rica +506</option>
+                                    <option value="HR" data-call="385">Croatia +385</option>
+                                    <option value="CU" data-call="53">Cuba +53</option>
+                                    <option value="CW" data-call="599">Curaçao +599</option>
+                                    <option value="CY" data-call="357">Cyprus +357</option>
+                                    <option value="CZ" data-call="420">Czech Republic +420</option>
+                                    <option value="CI" data-call="225">Côte d'Ivoire +225</option>
+                                    <option value="CD" data-call="243">Democratic Republic of Congo +243</option>
+                                    <option value="DK" data-call="45">Denmark +45</option>
+                                    <option value="DJ" data-call="253">Djibouti +253</option>
+                                    <option value="DM" data-call="1767">Dominica +1767</option>
+                                    <option value="DO" data-call="1849">Dominican Republic +1849</option>
+                                    <option value="TL" data-call="670">East Timor +670</option>
+                                    <option value="EC" data-call="593">Ecuador +593</option>
+                                    <option value="EG" data-call="20">Egypt +20</option>
+                                    <option value="SV" data-call="503">El Salvador +503</option>
+                                    <option value="GQ" data-call="240">Equatorial Guinea +240</option>
+                                    <option value="ER" data-call="291">Eritrea +291</option>
+                                    <option value="EE" data-call="372">Estonia +372</option>
+                                    <option value="SZ" data-call="268">Eswatini +268</option>
+                                    <option value="ET" data-call="251">Ethiopia +251</option>
+                                    <option value="FK" data-call="500">Falkland Islands (Malvinas) +500</option>
+                                    <option value="FO" data-call="298">Faroe Islands +298</option>
+                                    <option value="FJ" data-call="679">Fiji +679</option>
+                                    <option value="FI" data-call="358">Finland +358</option>
+                                    <option value="FR" data-call="33">France +33</option>
+                                    <option value="GF" data-call="594">French Guiana +594</option>
+                                    <option value="PF" data-call="689">French Polynesia +689</option>
+                                    <option value="TF" data-call="596">French Southern Territories +596</option>
+                                    <option value="GA" data-call="241">Gabon +241</option>
+                                    <option value="GM" data-call="220">Gambia +220</option>
+                                    <option value="GE" data-call="995">Georgia +995</option>
+                                    <option value="DE" data-call="49">Germany +49</option>
+                                    <option value="GH" data-call="233">Ghana +233</option>
+                                    <option value="GI" data-call="350">Gibraltar +350</option>
+                                    <option value="GR" data-call="30">Greece +30</option>
+                                    <option value="GL" data-call="299">Greenland +299</option>
+                                    <option value="GD" data-call="1473">Grenada +1473</option>
+                                    <option value="GP" data-call="590">Guadeloupe +590</option>
+                                    <option value="GU" data-call="1671">Guam +1671</option>
+                                    <option value="GT" data-call="502">Guatemala +502</option>
+                                    <option value="GG" data-call="44">Guernsey +44</option>
+                                    <option value="GN" data-call="224">Guinea +224</option>
+                                    <option value="GW" data-call="245">Guinea-Bissau +245</option>
+                                    <option value="GY" data-call="592">Guyana +592</option>
+                                    <option value="HT" data-call="509">Haiti +509</option>
+                                    <option value="HM" data-call="692">Heard and McDonald Islands +692</option>
+                                    <option value="HN" data-call="504">Honduras +504</option>
+                                    <option value="HK" data-call="852">Hong Kong +852</option>
+                                    <option value="HU" data-call="36">Hungary +36</option>
+                                    <option value="IS" data-call="354">Iceland +354</option>
+                                    <option value="IN" data-call="91">India +91</option>
+                                    <option value="ID" data-call="62">Indonesia +62</option>
+                                    <option value="IR" data-call="98">Iran +98</option>
+                                    <option value="IQ" data-call="964">Iraq +964</option>
+                                    <option value="IE" data-call="353">Ireland +353</option>
+                                    <option value="IM" data-call="44">Isle of Man +44</option>
+                                    <option value="IL" data-call="972">Israel +972</option>
+                                    <option value="IT" data-call="39">Italy +39</option>
+                                    <option value="JM" data-call="1876">Jamaica +1876</option>
+                                    <option value="JP" data-call="81">Japan +81</option>
+                                    <option value="JE" data-call="44">Jersey +44</option>
+                                    <option value="JO" data-call="962">Jordan +962</option>
+                                    <option value="KZ" data-call="7">Kazakhstan +7</option>
+                                    <option value="KE" data-call="254">Kenya +254</option>
+                                    <option value="KI" data-call="686">Kiribati +686</option>
+                                    <option value="XK" data-call="383">Kosovo +383</option>
+                                    <option value="KW" data-call="965">Kuwait +965</option>
+                                    <option value="KG" data-call="996">Kyrgyzstan +996</option>
+                                    <option value="LA" data-call="856">Laos +856</option>
+                                    <option value="LV" data-call="371">Latvia +371</option>
+                                    <option value="LB" data-call="961">Lebanon +961</option>
+                                    <option value="LS" data-call="266">Lesotho +266</option>
+                                    <option value="LR" data-call="231">Liberia +231</option>
+                                    <option value="LY" data-call="218">Libya +218</option>
+                                    <option value="LI" data-call="423">Liechtenstein +423</option>
+                                    <option value="LT" data-call="370">Lithuania +370</option>
+                                    <option value="LU" data-call="352">Luxembourg +352</option>
+                                    <option value="MO" data-call="853">Macao +853</option>
+                                    <option value="MG" data-call="261">Madagascar +261</option>
+                                    <option value="MW" data-call="265">Malawi +265</option>
+                                    <option value="MY" data-call="60">Malaysia +60</option>
+                                    <option value="MV" data-call="960">Maldives +960</option>
+                                    <option value="ML" data-call="223">Mali +223</option>
+                                    <option value="MT" data-call="356">Malta +356</option>
+                                    <option value="MH" data-call="692">Marshall Islands +692</option>
+                                    <option value="MQ" data-call="596">Martinique +596</option>
+                                    <option value="MR" data-call="222">Mauritania +222</option>
+                                    <option value="MU" data-call="230">Mauritius +230</option>
+                                    <option value="YT" data-call="269">Mayotte +269</option>
+                                    <option value="MX" data-call="52">Mexico +52</option>
+                                    <option value="FM" data-call="691">Micronesia +691</option>
+                                    <option value="MD" data-call="373">Moldova +373</option>
+                                    <option value="MC" data-call="377">Monaco +377</option>
+                                    <option value="MN" data-call="976">Mongolia +976</option>
+<input value="+93" class="input-transparent i-1" type="text" name="phone" wfd-id="id7">
+                        <div class="block block-form border-grey">
+                    <div class="radio-wrapper">
+                        <h3 class="form-title-small">Are you travelling for work? <span>(optional)</span></h3>
+                        <div class="input-container input-vertical-mobile input-container-full">
+                            <label class="form-control">
+                                <input type="radio" name="radio" wfd-id="id8">
+                                <span>Yes</span>
+                            </label>
+                            <label class="form-control">
+                                <input checked="" type="radio" name="radio" wfd-id="id9">
+                                <span>No</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="block block-form border-grey">
+                    <h2 class="form-title">Special requests</h2>
+                    <p>Special requests cannot be guaranteed – but the property will do its best to meet your needs.
+                        You can always make a special request after your booking is complete!</p>
+
+                    <label class="label__textarea" for="request">Please write your requests in English.
+                        <span>(optional)</span></label>
+                    <textarea class="textarea" name="request"></textarea>
+                </div>
+                <div class="block block-form border-grey">
+                    <h2 class="form-title">Your arrival time</h2>
+                    <label class="label__textarea" for="checkin_eta">Add your estimated arrival time
+                        <span>(optional)</span></label>
+                    <div class="select_wrapper">
+                        <select name="checkin_eta" class="select_eta">
+                            <option value="" disabled="" selected="">Please select</option>
+                            <option value="-1">I don't know</option>
+                            <option value="0">00:00 – 01:00</option>
+                            <option value="1">01:00 – 02:00</option>
+                            <option value="2">02:00 – 03:00</option>
+                            <option value="3">03:00 – 04:00</option>
+                            <option value="4">04:00 – 05:00</option>
+                            <option value="5">05:00 – 06:00</option>
+                            <option value="6">06:00 – 07:00</option>
+                            <option value="7">07:00 – 08:00</option>
+                            <option value="8">08:00 – 09:00</option>
+                            <option value="9">09:00 – 10:00</option>
+                            <option value="10">10:00 – 11:00</option>
+                            <option value="11">11:00 – 12:00</option>
+                            <option value="12">12:00 – 13:00</option>
+                            <option value="13">13:00 – 14:00</option>
+                            <option value="14">14:00 – 15:00</option>
+                            <option value="15">15:00 – 16:00</option>
+                            <option value="16">16:00 – 17:00</option>
+                            <option value="17">17:00 – 18:00</option>
+                            <option value="18">18:00 – 19:00</option>
+                            <option value="19">19:00 – 20:00</option>
+                            <option value="20">20:00 – 21:00</option>
+                            <option value="21">21:00 – 22:00</option>
+                            <option value="22">22:00 – 23:00</option>
+                            <option value="23">23:00 – 00:00</option>
+                            <option value="24">00:00 – 01:00 (the next day)</option>
+                            <option value="25">01:00 – 02:00 (the next day)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="steps_navigation">
+                        <button disabled="" type="submit" class="steps__next steps__next-1">
+                            <span class="text-pc">Next: Final details</span>
+                            <span class="text-mobile">To final step</span>
+                        </button>
+                </div>
+                <h2 class="mobile-tip">Review your details and guarantee your booking.</h2>
+                <footer class="footer footer-mb-mobile">
+        <div class="footer__container">
+            <ul class="footer__nav">
+                <li>
+                    <a rel="nofollow" href="#">About Booking.com</a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">
+                        Customer Service help
+                    </a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">Terms
+                        &amp; Conditions</a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">Privacy
+                        &amp; Cookie Statement</a>
+                </li>
+            </ul>
+            <ul class="footer__nav-mobile">
+                <li>
+                    <a rel="nofollow" href="#">Desktop version</a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">
+                        Terms
+                        &amp; Conditions
+                    </a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">How we work</a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">Privacy
+                        &amp; Cookies </a>
+                </li>
+                <li>
+                    <a rel="nofollow" href="#">MSA Statement</a>
+                </li>
+            </ul>
+
+            <p>Copyright © 1996–2025 Booking.com. All rights reserved.</p>
+        </div>
+    </footer>
+  <div class="
+        chatra--webkit
+        chatra--style-round
+        chatra--side-bottom
+        chatra--pos-right
+        chatra--visible
+        chatra--expanded
+        chatra--fast-toggle
+      " id="chatra" data-turbolinks-permanent="" style="width: 380px; height: 600px; transform: none; z-index: 2147483647; display: block;">
+    <div id="chatra__iframe-wrapper">
+      <iframe frameborder="0" id="chatra__iframe" allowtransparency="true" title="Chatra live chat" allow="autoplay" src="/supportChatFrame/804901115" style="width: 380px; height: 600px; position: absolute"></iframe>
+    </div>
+  </div>
+  <div class="support-circle" onclick="document.querySelector('#chatra').style.display = 'block';this.style.display = 'none'" style="display: none;"></div>

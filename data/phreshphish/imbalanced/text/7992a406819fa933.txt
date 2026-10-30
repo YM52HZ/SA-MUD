@@ -1,0 +1,279 @@
+<html lang="en" style="" class="js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths k-ff k-ff131 js "><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1">
+    <meta name="format-detection" content="telephone=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>eSuite 2.0</title>
+    <link rel="icon" href="/content/images/icons-ico/favicon.png">
+
+    <!--[if lt IE 10]>
+        <link href="/bundles/css/bootstrap?v=SIKBFLBNT_r4_i0XTl4ErnL0rrZS9G-PWO1x73WDRVk1" rel="stylesheet"/>
+
+        <link href="/bundles/css/kendoCommon?v=T3Ak-xXsRyyVrDGeTgqq8T3ukG-DDrRFA52imJxHJn41" rel="stylesheet"/>
+
+        <link href="/bundles/css/kendoCommon2?v=VpMh0vF5-8tH2XoxedrSdF9AJY4-KkcbcTMVwz3CxQ81" rel="stylesheet"/>
+
+        <link href="/bundles/css/kendo?v=2QNj4_lTp2e6iB2DQ9rxAYrWiD9Gle6_SXkCaP2ZuYQ1" rel="stylesheet"/>
+
+        <link href="/bundles/css/esuite?v=hAU-xWc-AjyS7YwWOqQYvTzLAYm_HoTphxqvqvPBQQk1" rel="stylesheet"/>
+
+    <![endif]-->
+    <!--[if (gte IE 10)|!(IE)]><!-->
+    <!--[if (gte IE 10)|!(IE)]><!-->
+    <link href="/bundles/css?v=mWlLuEN6Wh9bfRAeqTByU9YPC8UwTAhii5FTn_BB_Xo1" rel="stylesheet">
+
+    <!--<![endif]-->
+
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-950932849&amp;cx=c&amp;gtm=45He58d1v6415089za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105033763~105033765~105103161~105103163~105231383~105231385~105330666"></script><script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-T7WDZ5"></script><script src="/bundles/js/modernizr?v=NwLAwh7iUU64SJClxqDPCDBBsgjI0nIJlRiJp5_Br641"></script>
+<script src="/bundles/js/kendo?v=USMlqMjlGeM2wAWL0Ychralzry8fnE7vmzWpm2wAXM81"></script>
+<script src="/bundles/js/bootstrap?v=OXTqUHZFY5sR4uqoKYLMjlDkWuhwmG2ir4ccyQjNZkM1"></script>
+
+    <script src="/bundles/js/authorizedandnot?v=qv-kgsC7D6W8Ww_gaT5Lmumd_J3rY7KV_pXRfu-9B1s1"></script>
+
+
+    <script src="/bundles/js/signalr?v=gyf67EoaStrwIbOvdj4zMgqdsXtNbRKjSuAmXtPCrEM1"></script>
+
+    <script src="/signalr/hubs"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            kendo.cultures.current.numberFormat.currency.pattern[0] = "-$n";
+        });
+    </script>
+    <script src="/Scripts/kendo/2020.3.1118/jszip.min.js"></script>
+<script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/950932849/?random=1755405137234&amp;cv=11&amp;fst=1755405137234&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;gtm=45be58d1z86415089za200zb6415089zd6415089xea&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104527907~104528500~104684208~104684211~104948811~104948813~105033766~105033768~105103161~105103163~105231383~105231385&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fesuite.adt.com%2FAccount%2FLogin&amp;_ng=1&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=eSuite%202.0&amp;npa=0&amp;pscdl=noapi&amp;_tu=Cg&amp;rfmt=3&amp;fmt=4"></script></head>
+<body>
+    
+
+    <noscript>
+        <iframe src="//www.googletagmanager.com/ns.html?id=GTM-T7WDZ5" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+
+
+        })(window, document, "script", "dataLayer", "GTM-T7WDZ5");
+    </script>
+
+    
+<header data-role="tooltip">
+    <nav class="navbar flex-nowrap navbar-light d-flex align-content-between navbar-anonymous">
+        <div class="d-inline-flex align-items-center left-part">
+            <a class="navbar-brand" href="https://www.adt.com/commercial/" target="_blank" rel="noopener noreferrer">
+                <img src="/Content/img/header/adt-commercial.svg" height="32" width="128">
+            </a>
+            <a id="homeNavbar" class="navbar-brand" href="/">
+                <img src="/Content/img/header/eSuite.svg" height="32" width="87">
+            </a>
+        </div>
+    </nav>
+</header>
+
+<script>
+	kendo.syncReady(function(){jQuery("header").kendoTooltip({"filter":".sign-out","callout":false,"animation":{"open":{"duration":200,"effects":"slideIn:up"},"close":{"duration":50,"effects":"slideIn:up","reverse":true}},"width":70,"content":kendo.template(jQuery('#SignOutToolTipTemplate').html())});});
+</script>
+
+        <div class="container es-login-form">
+            <div class="row h-100">
+                <div class="col-md-10 offset-md-1 d-flex flex-column">
+                    <div class="login-content">
+                        
+
+
+<div id="loginForm" class="row bg-container login-form" style="display: none;">
+    <div class="col-sm-6 input-fields">
+        <h1>Sign In</h1>
+        <form action="/Account/Login" autocomplete="off" class="form-horizontal login-form-container" id="loginForm" method="post" role="form"><input id="returnUrl" name="returnUrl" type="hidden" value="">
+<input name="__RequestVerificationToken" type="hidden" value="RSNRMh2wmL42-6Qighc2SwOukyjUbTDNsVt7A6C3anXNG022O6kEsB1dep1BZVpLeUJWyuon7xmcsdv5CDzUKheqDZI1">
+<div class="form-group">
+    <div class="col-xs-12">
+        <label for="UserName">Username</label>
+        <span class="k-widget k-textbox form-control username-input" style=""><input autocomplete="off" class="form-control username-input k-input" data-internal-admin-redirect-url="/Account/SignAzure" data-val="true" data-val-required="The Username field is required." id="UserName" name="UserName" placeholder="Enter Username" type="text" data-role="textbox" style="width: 100%;" aria-disabled="false"></span><script>
+	kendo.syncReady(function(){jQuery("#UserName").kendoTextBox({});});
+</script>
+
+
+    </div>
+</div>
+
+<div class="form-group">
+    <div class="col-xs-12">
+        <label for="Password">Password</label>
+        
+
+<div class="password-input-container">
+    <input autocompete="new-password" autocomplete="off" class="form-control k-textbox" data-val="true" data-val-required="The Password field is required." id="Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6" name="Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6" placeholder="Enter Password" type="password" value="">
+    <input id="Password" name="Password" type="hidden" value="">
+    <button type="button" data-role="none" class="password-input-toggler">
+        <span class="icon-visible"></span>
+    </button>
+</div>
+
+<script>
+    $("#" + "Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6").attr("name", "Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6");
+    $("#" + "Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6").on("input",
+        function () {
+            $("[name='" + "Password" + "']").val($("#" + "Password_aa00f21d-b9ac-4fdf-bfaa-7c4fad1889f6").val());
+            if ($("[name='" + "Pa
+ Report Name.</p>
+        <ul>
+            <li>Use alphanumeric value with max length of 3 symbols.</li>
+        </ul>
+    </div>
+</script>
+
+<script id="specialLocationGroupsTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Locations already added to a special group are displayed in red</div>
+</script>
+
+<script id="permissionRoleTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Permission role for any new users that will be created</div>
+</script>
+
+<script id="excelFileTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Please, select Excel file that contains your Location Group updates</div>
+</script>
+
+<script id="scheduleManagerFileUploadTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Please, select Excel file that contains your schedules. During file upload please consider processing time - it depends on file size.</div>
+</script>
+
+<script id="scheduleManagerAboutTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Schedule Management feature is designed to calculate total amount of trouble events on BAM Power BI dashboard. In case no schedule is added to the zone it means all zone's events will be considered as trouble ones. In the result the info by locations with defined zones' schedules will be more accurate than by locations without zone's schedules.</div>
+</script>
+
+<script id="alarmIncidentReportCCTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">To add additional recipients enter their email addresses (separate multiple addresses with semicolons - 5,000 character limit)</div>
+</script>
+
+<script id="userLocationAccessTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Select a login to view group/location access</div>
+</script>
+
+<script id="requestServiceTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Do you want this Service Request to be created on one or multiple locations?</div>
+</script>
+
+<script id="alarmServiceTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Select type of Service you want to subscribe for</div>
+</script>
+
+<script id="sigupPasscodeTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">A passcode will be used for identification to network operators. Please choose a 4 digit code, numbers only</div>
+</script>
+
+<script id="signupPasscodeTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">
+        A passcode will be used for identification to ADT operators. Please choose a 4 digit code, numbers only. Please note: Your 4 digit verbal code is not to be confused with your panel code
+    </div>
+</script>
+
+<script id="lookupValuesTooltipTemplate" type="text/x-kendo-template">
+    <div class="tooltip-padding-default">
+        <ul class="text-left mb-0">
+            <li>'Lookup Values' and 'Lookup Values Display' should be added in the same order</li>
+            <li>Click <span class="lookup-values-btn">'Edit Parent Lookup Values'</span> to group Lookup Values</li>
+        </ul>
+    </div>
+</script>
+
+<script id="contactTypeLockedTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">It's forbidden to change contact type of locked contact.</div>
+</script>
+
+<script id="parentLookupTipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Right click on child lookup value to remove it.</div>
+</script>
+
+<script id="childLookupTipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Right click on Lookup Parameters root level to add new lookup parameter. Drag and drop Lookup Parameters to configure parent lookup values.</div>
+</script>
+
+<script id="contactIsLockedTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">The contact is locked. It's forbidden to Merge or Delete locked contact(s)</div>
+</script>
+
+<script id="scheduleEventTemplate" type="text/x-kendo-template">
+    #var element = target;#
+    #var uid = element.attr("data-uid");#
+    #var scheduler = target.closest("[data-role=scheduler]").data("kendoScheduler");#
+    #var model = scheduler.occurrenceByUid(uid);#
+    <div class="p-2 text-left">
+        #if(model) {#
+        <strong>Title:</strong> #=model.title#
+        <br />
+        <strong>Start:</strong> #=formatterModule.dateTimeTt(model.start)#
+        <br />
+        <strong>End:</strong> #=formatterModule.dateTimeTt(model.end)#
+        <br />
+        #} else {#
+        <strong>No event data is available</strong>
+        #}#
+    </div>
+</script>
+
+<script id="zoneScheduleEventTemplate" type="text/x-kendo-template">
+    #var element = target;#
+    #var uid = element.attr("data-uid");#
+    #var scheduler = target.closest("[data-role=scheduler]").data("kendoScheduler");#
+    #var model = scheduler.occurrenceByUid(uid);#
+    <div class="p-2 text-left">
+        #if(model) {#
+        #if(model.ShowDescription) {#
+        #= model.description #
+        <br />
+        #}#
+        #=model.StartTimeWithoutGrace# - #=model.EndTimeWithoutGrace#
+        <br />
+        ALLOWED DOOR’S OPENINGS: #=model.DoorsLimit === null ? "Unlimited" : model.DoorsLimit#
+        <br />
+        #for(var i = 0;i < model.Zones.length;i++){#
+        <br />
+        #= model.Zones[i] #
+        #}#
+        #} else {#
+        <strong>No event data is available</strong>
+        #}#
+    </div>
+</script>
+
+<script id="TestMaxDurationTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Test duration cannot pass more than 30 days</div>
+</script>
+
+<script id="PasswordTestTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Password is your personal identificator (it is usually up to 25 characters)</div>
+</script>
+
+<script id="issuerTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Please insert your Identity Provider Issuer</div>
+</script>
+
+<script id="certificateTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Please upload your Identity Provider public Certificate</div>
+</script>
+
+<script id="ssoUrlTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Please copy Single Sign On URL and insert it into your SAML Identity Provider</div>
+</script>
+
+<script id="copyCertificateTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Copy eSuite Certificate to clipboard</div>
+</script>
+
+<script id="copySsoUrlTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Copy URL to clipboard</div>
+</script>
+
+<script id="downloadCertificateTooltipTemplate" type="text/x-kendo-template">
+    <div class="text-center tooltip-padding-default">Download eSuite Certificate</div>
+</script>
+
+
+<div class="k-widget k-window" tabindex="0" style="visibility: visible; display: none; padding-top: 46px; min-width: 90px; min-height: 50px; width: 370px; top: 523px; left: 214.483px;"><div class="k-window-titlebar" style="margin-top: -46px;"><span class="k-window-title" id="browserRequirementsPopup_wnd_title"></span><div class="k-window-actions"><a role="button" href="#" class="k-button k-flat k-button-icon k-window-action" aria-label="Close"><span class="k-icon k-i-close"></span></a></div></div><div id="browserRequirementsPopup" style="" data-role="window" class="k-window-content" role="dialog" aria-labelledby="browserRequirementsPopup_wnd_title">

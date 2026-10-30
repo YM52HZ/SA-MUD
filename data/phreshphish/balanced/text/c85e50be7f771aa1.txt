@@ -1,0 +1,157 @@
+<html lang="en-US" style="--tn-scrollbar-width: 17px;" class="hydrated"><head>
+
+	
+	<title>Log In | TherapyNotes®</title>
+
+	<meta charset="utf-8"><style data-styles="">psy-rich-text-editor,psy-drop-zone,psy-drag-handle,psy-banner,psy-line-graph,psy-tab-list,psy-toggle,psy-rich-text-viewer,psy-tab,psy-tab-panel,psy-svg,psy-button,psy-tooltip,psy-rich-text-editor-link-popup,psy-popover-menu,psy-tool-button,psy-toolbar,psy-key-command,psy-icon-button,psy-loading-spinner,psy-inline-message{visibility:hidden}.hydrated{visibility:inherit}</style>
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover">
+	<meta name="description" content="Welcome back! Log in to your TherapyNotes account
+				with your practice code, username, and password. Don't have an
+				account? Sign up to use TherapyNotes free for 30 days.">
+	<meta name="theme-color" content="#036EA4">
+
+	
+	<link rel="icon" type="image/ico" href="/static/favicon.ico?v=2" sizes="any"><!-- 32x32 -->
+	<link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=2"><!-- 180x180 -->
+	<link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=2">
+
+	<link rel="stylesheet" type="text/css" href="/static/css/thirdparty/bootstrap.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/thirdparty/fontawesome.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/common/dialog.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/public/Dialog.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/public/bootstrapoverride.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/public/tooltips.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/css/public/CookieConsent.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/javascript/tsbin/packages/psy-components/psy-components.css?v=2025.6.2.20.547740">
+	<link rel="stylesheet" type="text/css" href="/static/javascript/tsbin/packages/psy-themes/therapynotes.css?v=2025.6.2.20.547740">
+
+	
+	 
+
+	
+	<meta name="robots" content="noindex">
+	
+
+	<script type="module">
+		import { DotLottieWorker } from "/static/javascript/tsbin/@lottiefiles/dotlottie-web/index.js";
+		DotLottieWorker.setWasmUrl(new URL("/static/javascript/tsbin/@lottiefiles/dotlottie-web/dotlottie-player.wasm", import.meta.url).href);
+		LottieWorker = DotLottieWorker;
+	</script>
+
+	
+	
+
+	<script type="text/javascript" charset="utf-8" src="/static/vendor/js/purify.min.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" src="/static/javascript/common/trustedtypes.js?v=2025.6.2.20.547740"></script>
+
+	
+		<script type="text/javascript" charset="utf-8" src="/static/javascript/tsbin/@datadog/datadog-rum-slim.js?v=2025.6.2.20.547740"></script>
+	
+	<script type="text/javascript" charset="utf-8" src="/static/javascript/util/utils.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" src="/static/javascript/common/formchangewatcher.js?v=2025.6.2.20.547740"></script>
+	<script>
+
+		var siteVersion = "2025.6.2.20.547740",
+			cacheBustingUrlArgs = "v=2025.6.2.20.547740",
+			TherapyNotesTopLevelDomain = "therapynotes.com",
+			TherapyPortalTopLevelDomain = "therapyportal.com",
+			displaySelfXssAttackWarningInDebugConsole = "true" === "true",
+			ResetClientStaticContentCacheOnError = "true" === "true",
+			siteEnvironment = "east2";
+
+		try {
+
+			
+
+				/*
+				* Datadog RUM configuration variables
+				*/
+				var datadogRumAppId = "cebcadeb-92c0-4594-a9bd-ba8231905ec0",
+					datadogRumClientToken = "pub0cce5acc78c6472f95ad118fc66a31ed",
+					datadogRumSite = "us3.datadoghq.com",
+					datadogRumService = "therapynotes.web",
+					datadogRumSessionSampleRate = 10,
+					datadogRumSessionReplaySampleRate = 0,
+					datadogRumTrackUserInteractions = "True".toLowerCase() === "true",
+					datadogRumTrackResources = "True".toLowerCase() === "true",
+					datadogRumTrackLongTasks = "True".toLowerCase() === "true",
+					datadogRumDefaultPrivacyLevel = "mask-user-input",
+					datadogRumUseSecureSessionCookie = "True".toLowerCase() === "true",
+					datadogRumAllowedTracingUrls = ["https://www.therapynotes.com","https://www.therapyportal.com"],
+					datadogRumTraceSampleRate = 100;
+
+				/*
+				* Datadog RUM initialization
+				*/
+				DD_RUM.init({
+					applicationId: datadogRumAppId,
+					clientToken: datadogRumClientToken,
+					site: datadogRumSite,
+					service: datadogRumService,
+					env: siteEnvironment,
+					version: siteVersion,
+					sessionSampleRate: datadogRumSessionSampleRate,
+					sessionReplaySampleRate: datadogRumSessionReplaySampleRate,
+					trackUserInteractions: datadogRumTrackUserInteractions,
+					trackResources: datadogRumTrackResources,
+					trackLongTasks: datadogRumTrackLongTasks,
+					defaultPrivacyLevel: datadogRumDefaultPrivacyLevel,
+					useSecureSessionCookie: datadogRumUseSecureSessionCookie,
+					allowedTracingUrls: datadogRumAllowedTracingUrls,
+					traceSampleRate: datadogRumTraceSampleRate,
+					beforeSend: (event, context) => {
+						if (event.type === 'error') {
+							event.context = GetFileContextFromRumError(event, context);
+						}
+						return true
+					},
+				});
+
+			
+
+		} catch (ex) {
+			// Datadog may be off and will throw an error.
+		}
+
+		if (displaySelfXssAttackWarningInDebugConsole) {
+			setTimeout(
+				function() {
+					console.log("%cStop!", "color:red;font-size:xx-large;font-face:open_sanssemibold;");
+					console.log(
+						"%cThis is a browser feature intended for developers. If someone told you to copy-paste something here, it is a scam and may give them access to your account. If you have previously pasted something here, you should reset your password and contact our support team.",
+						"font-size:medium;font-face:open_sans;");
+				},
+				1000);
+		}
+
+	</script>
+	<script type="text/javascript" charset="utf-8" src="/static/javascript/util/ajax.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" src="/static/javascript/common/shared.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" src="/static/vendor/js/require.min.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" defer="" src="/static/javascript/public/init.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" defer="" src="/static/javascript/publicsite/keyboardshortcuts.js?v=2025.6.2.20.547740"></script>
+	<script type="text/javascript" charset="utf-8" defer="" src="/static/javascript/common/formchangewatcher.js?v=2025.6.2.20.547740"></script>
+	<script id="psycheComponentLibrary" src="/static/javascript/tsbin/packages/psy-components/psy-components.esm.js?v=2025.6.2.20.547740" type="module"></script>
+	
+	<script>
+		if (ResetClientStaticContentCacheOnError) {
+			window.onerror = AddEventHandler(window.onerror, CheckNeedForCacheResetOnError);
+		}
+	</script>
+
+	
+	<script>
+		window.onload = (event) => {
+			if (window.Beacon) {
+				window.Beacon('prefill', {
+					subject: 'TherapyNotes Web Request',
+				});
+			}
+		};
+	</script>
+
+	<meta property="og:image" content="https://www.therapynotes.com/images/public/og_image_1200x630.png">
+	<meta property="og:image:width" content="1200px">
+	<meta property="og:image:height" content="630px">
+<script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Controllers/Public/PublicSiteController" src="/static/javascript/tsbin/Controllers/Public/PublicSiteController.js?v=2025.6.2.20.547740"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Controllers/Public/MainMenu/MainMenuController" src="/static/javascript/tsbin/Controllers/Public/MainMenu/MainMenuController.js?v=2025.6.2.20.547740"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-require
+Dialog #TFAWIZ input[type=text]:focus{color:#495057;background-color:#fff;border-color:#80bdff;outline:0;box-shadow:0 0 0 .2rem rgba(0,123,255,.25)}.Dialog #TFAWIZ .dialog-buttons{position:relative!important;right:auto!important;bottom:auto!important;text-align:right;margin-top:16px}.Dialog #Modal-Dialog{width:auto!important;max-width:540px!important}.Dialog #Modal-Dialog .Button-save,.Dialog #Modal-Dialog .button-save{margin-top:16px!important;margin-right:16px!important}.Dialog #Modal-Dialog .Button-save input,.Dialog #Modal-Dialog .button-save input,.Dialog #TFAWIZ .button-save input{background-color:#95cf22;border:1px solid transparent;border-radius:.25rem;padding:.375rem .75rem;color:#fff;font-weight:600;font-size:1rem!important;line-height:1.5!important;cursor:pointer;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}.Dialog #TFAWIZ .button-save input:disabled{opacity:.5;cursor:default;pointer-events:none;transition:opacity .2s}.Dialog #Modal-Dialog .Button-save input:focus,.Dialog #Modal-Dialog .Button-save input:hover,.Dialog #Modal-Dialog .button-save input:focus,.Dialog #Modal-Dialog .button-save input:hover,.Dialog #TFAWIZ .button-save input:focus,.Dialog #TFAWIZ .button-save input:hover{background-color:#a5df32;border-color:#a5df32}.Dialog #Modal-Dialog .button-save input:focus .Dialog #Modal-Dialog .Button-save input:focus,.Dialog #TFAWIZ .button-save input:focus{box-shadow:0 0 0 .2rem rgba(40,167,69,.5);outline:0}.Dialog #TFAWIZ .buttonCover{height:auto!important}.Dialog #TFAWIZ .button-default{margin-right:16px!important}.Dialog #Modal-Dialog .button-default input,.Dialog #TFAWIZ .button-default input{background-color:#909090;border:1px solid transparent;border-radius:.25rem;padding:.375rem .75rem;color:#fff;font-weight:600;font-size:1rem!important;line-height:1.5!important;cursor:pointer;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}.Dialog #Modal-Dialog .button-default input:hover,.Dialog #TFAWIZ .button-default input:hover{background-color:#818181;border-color:#818181}.Dialog #Modal-Dialog .button-default input:focus,.Dialog #TFAWIZ .button-default input:focus{box-shadow:0 0 0 .2rem rgba(108,117,125,.5);outline:0}.input-clear-button{top:0;right:0}.input-clear-button .btn{background:0 0;color:#999;color:rgba(0,0,0,.25)}.input-clear-button .btn:focus,.input-clear-button .btn:hover{color:#e60b00}</style><style type="text/css">@keyframes fade-in-opacity{0%{opacity:0}to{opacity:1}}@keyframes rise-up{0%{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes bounce-delay{0%,80%,to{transform:scale(0)}40%{transform:scale(1)}}#StepIndicator{height:24px;width:200px;display:flex;align-items:center;position:relative;margin-bottom:16px}#StepIndicator .line{background-color:#d0d2d4;height:2px;width:100%;display:block}#StepIndicator .progress-line{height:2px;display:block;background-color:#95cf22;position:absolute;width:0;transition:width .4s ease}#StepIndicator .steps{position:absolute;top:0;left:0;width:100%;display:flex;justify-content:space-between}#StepIndicator .steps .step a{font:600 12px/24px Open Sans;height:24px;width:24px;display:block;border-radius:100%;user-select:none;box-shadow:none;transition:background-color .2s,color .2s,box-shadow .2s}#StepIndicator .steps .step a[aria-disabled=true]{pointer-events:none}#StepIndicator .steps a{text-decoration:none}#StepIndicator .steps .step a:active{transition:none}#StepIndicator .steps a:active .step.active{background-color:#58b6d5}#StepIndicator .steps .step.complete a:active{background-color:#b0e93f}#StepIndicator .steps .step:not(.active) a{box-shadow:inset 0 0 0 2px #d0d2d4;color:#d0d2d4;background-color:#fff}#StepIndicator .steps .step.active a{box-shadow:none;background-color:#09c;color:#fff}#StepIndicator .steps .step.complete a{box-shadow:none;background-color:#95cf22;color:#fff}.footer-links{text-align:center;gap:16px}#Account #TrustPilotReviewsBox{border:1px solid #d0d2d4;border-radius:8px;margin-bottom:24px;font:16px/24px Open Sans;color:#333}#SignupQuoteIconSvg{height:18px}#RatingTextWrapper{display:flex;justify-content:center;align-items:center}.fade-in,.fade-out{opacity:1;animation-name:fade-in-opacity;animation-iteration-count:1;animation-timing-function:ease-in;animation-duration:.5s}.fade-out{animation-direction:reverse;animation-timing-function:ease-out;animation-duration:.51s}.SignUpFooter__TrustPilotImage{margin-bottom:4px;width:96px;height:24px}.btn-link{color:#09c}.btn-link:hover{color:#3ebafc;cursor:pointer;text-decoration:underline}.location-text{color:#666;margin-top:.25rem}.edit-location-link{border:0;padding:0}#SignUp button[type=submit][aria-disabled=true].btn-success,.Dialog button[type=submit][aria-disabled=true]{opacity:.5;cursor:default;pointer-events:none;transition:opacity .2s}.password-strength[data-strength=none] .password-strength-value,.suggestions{display:none}.suggestions.show{display:block;position:absolute;z-index:5000;background:#fff;padding:4px 1px;min-width:304px;width:max-content;box-shadow:0 2px 4px rgba(0,0,0,.2);border:1px solid #d2d2d2;border-radius:4px;margin-top:2px;animation:rise-up .15s ease-out}.suggestions .small,.suggestions-buttons>div{color:#4f4f4f;font-size:14px;line-height:25px;font-weight:400;padding:1px 5px;border-radius:4px;white-space:nowrap;overflow:hidden;word-wrap:normal;overflow-wrap:normal;margin-left:4px;margin-right:4px}.suggestions .small{font-size:70%;pointer-events:none}.suggestions div[role=button].highlight,.suggestions div[role=button]:hover{color:#2097d7;background-color:#eee;padding:1px 5px;cursor:pointer}.suggestions div[role=button]:active{opacity:.7}#ActivePromotionContainer{background-color:#ecfbe9;border:1px solid #aad951;border-radius:8px;max-width:540px;width:100%;margin-bottom:16px;padding-top:8px;padding-bottom:8px;text-align:center}#SignUpOfferIcon{height:18px;width:18px;margin-right:4px}.password-strength{--grey:#d0d2d4;--red:#b81818;--yellow:#956e09;--green:#448217}.password-strength .progress{height:8px}.password-strength .progress>div{transition:all .6s ease-out}.password-strength .password-strength-value{display:inline;margin-top:.25rem}.password-strength[data-strength=none] .progress>div{background-color:var(--grey);width:0%}.password-strength[data-strength=poor] .progress>div{background-color:var(--red);width:15%}.password-strength[data-strength=poor] .password-strength-value{color:var(--red)}.password-strength[data-strength=ok] .progress>div{background-color:var(--yellow);width:50%}.password-strength[data-strength=ok] .password-strength-value{color:var(--yellow)}.password-strength[data-strength=great] .progress>div{background-color:var(--green);width:100%}.password-strength[data-strength=great] .password-strength-value{color:var(--green)}.content-transition-outer{border:0;padding:0;margin:0;height:0;opacity:0;overflow:hidden;visibility:hidden;transition:height .3s ease-out,opacity .15s ease-out,visibility .3s}.no-transition .content-transition-outer,.no-transition.content-transition-outer{transition:none!important;height:initial!important;overflow:visible;visibility:visible;display:none}.no-transition .content-transition-outer.show,.no-transition.content-transition-outer.show{display:block;height:var(--content-height);transition:none!important}.content-transition-outer.show{transition:height .3s ease-out,opacity .2s ease-out .1s,overflow .3s;height:var(--content-height);opacity:1;overflow:visible;visibility:visible}.content-transition-outer>.content-transition-inner{margin:0!important;border:0!important;padding:.01em!important}.content-transition-fade-in{animation-name:fade-in-opacity;animation-iteration-count:1;animation-timing-function:ease-in;animation-duration:.3s;animation-fill-mode:forwards;opacity:0;position:relative}#Account{--side-gutter:2rem}#Account .loading #AccountBody,#Account .loading #FormContainer

@@ -1,0 +1,26 @@
+<title> User : Login
+ | HealthBoxHR </title>
+<form class="form-horizontal" method="POST" action="https://app.healthboxhr.com/login">
+    <input type="hidden" name="_token" value="9k8t6HOycP23c1omQVCTVRNFMwHSKZfezbyWwEFl" autocomplete="off">
+    <input name="email" type="email" class="form-control" value="" id="username" placeholder="Enter Email" autocomplete="email" autofocus="">
+    <input type="password" name="password" class="form-control  " id="userpassword" value="" placeholder="Enter password" aria-label="Password" aria-describedby="password-addon">
+    <button class="btn btn-primary w-100 mb-2 mt-2 font-size-16" type="submit">Log In</button>
+    <a href="https://app.healthboxhr.com/login/organisation" class="btn btn-primary w-100 mt-2 font-size-16">Log In via your organisation</a>
+<script>
+    $.ajax({
+        url: "https://app.healthboxhr.com/update-password" + "/" + Id,
+        type: "POST",
+        data: {
+            "current_password": current_password,
+            "password": password,
+            "password_confirmation": password_confirm,
+            "_token": "9k8t6HOycP23c1omQVCTVRNFMwHSKZfezbyWwEFl",
+        },
+        success: function(response) {
+            // ...
+        },
+        error: function(response) {
+            // ...
+        }
+    });
+</script>

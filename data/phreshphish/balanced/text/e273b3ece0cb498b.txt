@@ -1,0 +1,32 @@
+<title>Log in</title>
+<img src="/images/Hi_logo.png" style="height:50px; margin: 10px;">
+<form action="/Identity/Account/Login" method="post">
+                        <button type="submit" class="btn btn-link btnColour3 navbar-btn navbar-link" style="text-decoration: none;">
+                            <div>
+                                <span class="cynare-glyph cynare-glyph-log-in"></span>
+                                <span style="display:block;">Log in</span>
+                            </div>
+                        </button>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8E0CDwdShglAnQmCproH415Fa8Cfjg74OTzLm0mo-kjEUktrj25yhhGnVsTEKRq1xuCysbvQ3t2JI_WeRbrZ4vF9cVwl0gEApdzGISBZVU9Xqi4Vud-C4KPe_76hivtV90N_QnSdfs69mpvACjsmnkw"></form>
+<button type="button" class="btn btn-default" id="consent">I agree</button>
+<button type="button" class="btn btn-primary btnInfoCookie" data-bs-toggle="modal" data-bs-target="#CookieModalInfo">More information</button>
+<h4 style="text-align:center;">Welcome to the Hillier Hopkins Client portal.</h4>
+<form method="post" novalidate="novalidate">
+                    <h4 style="text-align:center;">Sign in</h4>
+                    <hr>
+                    <div class="form-group">
+                        <label for="Input_Email">Email</label>
+                        <input class="form-control" type="email" data-val="true" data-val-email="The Email field is not a valid e-mail address." data-val-required="The Email field is required." id="Input_Email" name="Input.Email" value="">
+                    </div>
+                    <div class="form-group">
+                        <label for="Input_Password">Password</label>
+                        <input class="form-control" autocomplete="off" type="password" data-val="true" data-val-required="The Password field is required." id="Input_Password" name="Input.Password">
+                    </div>
+                    <div class="form-group" style="display:table-row;">
+                        <button id="btnSubmit" type="submit" class="btn btn-default" style="width:max-content; display:table-cell;" disabled="disabled">Sign in</button>
+                        <p style="font-size:x-small; width:100%; display:table-cell; text-align:right;">
+                            <a href="/Identity/Account/ForgotPassword">Forgot password?</a>
+                        </p>
+                    </div>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8E0CDwdShglAnQmCproH415Fa8Cfjg74OTzLm0mo-kjEUktrj25yhhGnVsTEKRq1xuCysbvQ3t2JI_WeRbrZ4vF9cVwl0gEApdzGISBZVU9Xqi4Vud-C4KPe_76hivtV90N_QnSdfs69mpvACjsmnkw"></form>
+<p style="padding-left: 5px; margin-top: 0.4rem; margin-bottom: 0.4rem;">© 2023 - Cynare</p>

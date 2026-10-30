@@ -1,0 +1,89 @@
+<html lang="en"><head><script type="text/javascript" src="https://bam.nr-data.net/1/f195a090fc?a=3006323&amp;v=1216.487a282&amp;to=MVQHYEoCDBAEAE1fXggeKGJ7TDAGAgpKQkMHRQxbVjVQIAoNTUReCl0ARhcgEAYEF1w%3D&amp;rst=3356&amp;ck=1&amp;ref=https://www.payspanhealth.com/ProviderPortal/Registration&amp;ap=3&amp;be=1083&amp;fe=3162&amp;dc=1911&amp;af=err,xhr,stn,ins,spa&amp;perf=%7B%22timing%22:%7B%22of%22:1752546870418,%22n%22:0,%22r%22:0,%22re%22:264,%22f%22:265,%22dn%22:265,%22dne%22:265,%22c%22:265,%22s%22:265,%22ce%22:265,%22rq%22:270,%22rp%22:380,%22rpe%22:463,%22dl%22:1002,%22di%22:1890,%22ds%22:1908,%22de%22:1944,%22dc%22:3161,%22l%22:3161,%22le%22:3163%7D,%22navigation%22:%7B%22rc%22:1%7D%7D&amp;fcp=1923&amp;jsonp=NREUM.setToken"></script><script src="https://js-agent.newrelic.com/nr-spa-1216.min.js"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-FEDBD5CM1W&amp;cx=c&amp;gtm=457e57b1za200&amp;tag_exp=101509157~102015666~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104732253~104732255~104909302~104909304"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_cn5mBoBXIA0_T7xBjxkUqUA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-/ILBq7Rf7jA0CLWzfC5SIIkhImlHzZiEPgrCxq+PnZmvQGn/khw81itGKoHNsX5D"></script><script src="/goe-your-Gracultie-all-buffe-I-keen-his-toyle-as" async=""></script><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"f195a090fc","applicationID":"3006323","transactionName":"MVQHYEoCDBAEAE1fXggeKGJ7TDAGAgpKQkMHRQxbVjVQIAoNTUReCl0ARhcgEAYEF1w=","queueTime":0,"applicationTime":3,"agent":"","atts":""}</script><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={xpid:"UA4BU1JUGwAAVFdRBQI=",licenseKey:"f195a090fc",applicationID:"3006323"};window.NREUM||(NREUM={}),__nr_require=function(t,e,n){function r(n){if(!e[n]){var o=e[n]={exports:{}};t[n][0].call(o.exports,function(e){var o=t[n][1][e];return r(o||e)},o,o.exports)}return e[n].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<n.length;o++)r(n[o]);return r}({1:[function(t,e,n){function r(t){try{s.console&&console.log(t)}catch(e){}}var o,i=t("ee"),a=t(31),s={};try{o=localStorage.getItem("__nr_flags").split(","),console&&"function"==typeof console.log&&(s.console=!0,o.indexOf("dev")!==-1&&(s.dev=!0),o.indexOf("nr_dev")!==-1&&(s.nrDev=!0))}catch(c){}s.nrDev&&i.on("internal-error",function(t){r(t.stack)}),s.dev&&i.on("fn-err",function(t,e,n){r(n.stack)}),s.dev&&(r("NR AGENT IN DEVELOPMENT MODE"),r("flags: "+a(s,function(t,e){return t}).join(", ")))},{}],2:[function(t,e,n){function r(t,e,n,r,s){try{l?l-=1:o(s||new UncaughtException(t,e,n),!0)}catch(f){try{i("ierr",[f,c.now(),!0])}catch(d){}}return"function"==typeof u&&u.apply(this,a(arguments))}function UncaughtException(t,e,n){this.message=t||"Uncaught error with no additional information",this.sourceURL=e,this.line=n}function o(t,e){var n=e?null:c.now();i("err",[t,n])}var i=t("handle"),a=t(32),s=t("ee"),c=t("loader"),f=t("gos"),u=window.onerror,d=!1,p="nr@seenError";if(!c.disabled){var l=0;c.features.err=!0,t(1),window.onerror=r;try{throw new Error}catch(h){"stack"in h&&(t(14),t(13),"addEventListener"in window&&t(7),c.xhrWrappable&&t(15),d=!0)}s.on("fn-start",function(t,e,n){d&&(l+=1)}),s.on("fn-err",function(t,e,n){d&&!n[p]&&(f(n,p,function(){return!0}),this.thrown=!0,o(n))}),s.on("fn-end",function(){d&&!this.thrown&&l>0&&(l-=1)}),s.on("internal-error",function(t){i("ierr",[t,c.now(),!0])})}},{}],3:[function(t,e,n){var r=t("loader");r.disabled||(r.features.ins=!0)},{}],4:[function(t,e,n){function r(){U++,L=g.hash,this[u]=y.now()}function o(){U--,g.hash!==L&&i(0,!0);var t=y.now();this[h]=~~this[h]+t-this[u],this[d]=t}function i(t,e){E.emit("newURL",[""+g,e])}function a(t,e){t.on(e,function(){this[e]=y.now()})}var s="-start",c="-end",f="-body",u="fn"+s,d="fn"+c,p="cb"+s,l="cb"+c,h="jsTime",m="fetch",v="addEventListener",w=window,g=w.location,y=t("loader");if(w[v]&&y.xhrWrappable&&!y.disabled){var x=t(11),b=t(12),E=t(9),R=t(7),O=t(14),T=t(8),S=t(15),P=t(10),M=t("ee"),C=M.get("tracer"),N=t(23);t(17),y.features.spa=!0;var L,U=0;M.on(u,r),b.on(p,r),P.on(p,r),M.on(d,o),b.on(l,o),P.on(l,o),M.buffer([u,d,"xhr-resolved"]),R.buffer([u]),O.buffer(["setTimeout"+c,"clearTimeout"+s,u]),S.buffer([u,"new-xhr","send-xhr"+s]),T.buffer([m+s,m+"-done",m+f+s,m+f+c]),E.buffer(["newURL"]),x.buffer([u]),b.buffer(["propagate",p,l,"executor-err","resolve"+s]),C.buffer([u,"no-"+u]),P.buffer(["new-jsonp","cb-start","jsonp-error","jsonp-end"]),a(T,m+s),a(T,m+"-done"),a(P,"new-jsonp"),a(P,"jsonp-end"),a(P,"cb-start"),E.on("pushState-end",i),E.on("replaceState-end",i),w[v]("hashchange",i,N(!0)),w[v]("load",i,N(!0)),w[v]("popstate",function(){i(0,U>1)},N(!0))}},{}],5:[function(t,e,n){function r(){var t=new PerformanceObserver(function(t,e){var n=t.getEntries();s(v,[n])});try{t.observe({entryTypes:["resource"]})}catch(e){}}function o(t){if(s(v,[window.performance.getEntriesByType(w)]),window.performance["c"+p])try{window.performance[h](m,o,!1)}catch(t){}else try{window.performance[h]("webkit"+m,o,!1)}catch(t){}}function i(t){}if(window.performance&&window.performance.timing&&window.performance.getEntriesByType){var a=t("ee"),s=t("handle"),c=t(14),f=t(13),u=t(6),d=t(23),p="learResourceTimings",l="addEventListener",h="removeEventListener",m="resourcetimingbufferfull",v="bstResource",w="resource",g="-start",y="-end",x="fn"+g,b="fn"+y,E="bstTimer",R="pushState",O=t("loader");if(!O.disabled){O.features.stn=!0,t(9),"addEventListener"in window&&t(7);var T=NREUM.o.EV;a.on(x,function(t,e){var n=t[0];n instanceof T&&(this.bstStart=O.now())}),a.on(b,function(t,e){var n=t[0];n instanceof T&&s("bst",[n,e,this.bstStart,O.now()])}),c.on(x,function(t,e,n){this.bstStart=O.now(),this.bstType=n}),c.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),this.bstType])}),f.on(x,function(){this.bstStart=O.now()}),f.on(b,function(t,e){s(E,[e,this.bstStart,O.now(),"requestAnimationFrame"])}),a.on(R+g,function(t){this.time=O.now(),this.startPath=location.pathname+location.hash}),a.on(R+y,function(t){s("bstHist",[location.pathname+location.hash,this.startPath,this.time])}),u()?(s(v,[window.performance.getEntriesByType("resource")]),r()):l in window.performance&&(window.performance["c"+p]?window.performance[l](m,o,d(!1)):window.performance[l]("webkit"+m,o,d(!1))),document[l]("scroll",i,d(!1)),document[l]("keypress",i,d(!1)),document[l]("click",i,d(!1))}}},{}],6:[function(t,e,n){e.exports=function(){return"PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver}},{}],7:[function(t,e,n){function r(t){for(var e=t;e&&!e.hasOwnProperty(u);)e=Object.getPrototypeOf(e);e&&o(e)}function o(t){s.inPlace(t,[u,d],"-",i)}function i(t,e){return t[1]}var a=t("ee").get("events"),s=t("wrap-function")(a,!0),c=t("gos"),f=XMLHttpRequest,u="addEventListener",d="removeEventListener";e.exports=a,"getPrototypeOf"in Object?(r(document),r(window),r(f.prototype)):f.prototype.hasOwnProperty(u)&&(o(window),o(f.prototype)),a.on(u+"-start",function(t,e){var n=t[1];if(null!==n&&("function"==typeof n||"object"==typeof n)){var r=c(n,"nr@wrapped",function(){function t(){if("function"==typeof n.handleEvent)return n.handleEvent.apply(n,arguments)}var e={object:t,"function":n}[typeof n];return e?s(e,"fn-",null,e.name||"anonymous"):n});this.wrapped=t[1]=r}}),a.on(d+"-start",function(t){t[1]=this.wrapped||t[1]})},{}],8:[function(t,e,n){function r(t,e,n){var r=t[e];"function"==typeof r&&(t[e]=function(){var t=i(arguments),e={};o.emit(n+"before-start",[t],e);var a;e[m]&&e[m].dt&&(a=e[m].dt);var s=r.apply(this,t);return o.emit(n+"start",[t,a],s),s.then(function(t){return o.emit(n+
+ <ul id="progressbar-register" class="progress-bar-tasks no-bullets">
+            <li id="breadcrumb-register-1" class="active progress-bar-task">
+                <span class="inactive progress-bar-icon">
+                    <svg class="icon-inactive" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0)">
+                            <circle cx="9.3335" cy="9" r="8" stroke="#98A9BC" stroke-width="2"></circle>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0">
+                                <rect width="18" height="18" fill="white" transform="translate(0.333496)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <svg class="icon-active" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.4375 8.71875C17.4375 13.534 13.534 17.4375 8.71875 17.4375C3.9035 17.4375 0 13.534 0 8.71875C0 3.9035 3.9035 0 8.71875 0C13.534 0 17.4375 3.9035 17.4375 8.71875ZM7.71026 13.3353L14.179 6.86651C14.3987 6.64685 14.3987 6.29068 14.179 6.07103L13.3835 5.27555C13.1639 5.05586 12.8077 5.05586 12.588 5.27555L7.3125 10.551L4.84949 8.08801C4.62983 7.86836 4.27366 7.86836 4.05397 8.08801L3.25849 8.88349C3.03884 9.10315 3.03884 9.45932 3.25849 9.67897L6.91474 13.3352C7.13443 13.5549 7.49057 13.5549 7.71026 13.3353Z" fill="#0181CA"></path>
+                    </svg>
+                </span>
+                <span class="active progress-bar-task-text">Get Started</span>
+            </li>
+            <li id="breadcrumb-register-2" class="inactive progress-bar-task">
+                <span class="inactive progress-bar-icon">
+                    <svg class="icon-inactive" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0)">
+                            <circle cx="9.3335" cy="9" r="8" stroke="#98A9BC" stroke-width="2"></circle>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0">
+                                <rect width="18" height="18" fill="white" transform="translate(0.333496)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <svg class="icon-active" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.4375 8.71875C17.4375 13.534 13.534 17.4375 8.71875 17.4375C3.9035 17.4375 0 13.534 0 8.71875C0 3.9035 3.9035 0 8.71875 0C13.534 0 17.4375 3.9035 17.4375 8.71875ZM7.71026 13.3353L14.179 6.86651C14.3987 6.64685 14.3987 6.29068 14.179 6.07103L13.3835 5.27555C13.1639 5.05586 12.8077 5.05586 12.588 5.27555L7.3125 10.551L4.84949 8.08801C4.62983 7.86836 4.27366 7.86836 4.05397 8.08801L3.25849 8.88349C3.03884 9.10315 3.03884 9.45932 3.25849 9.67897L6.91474 13.3352C7.13443 13.5549 7.49057 13.5549 7.71026 13.3353Z" fill="#0181CA"></path>
+                    </svg>
+                </span>
+                <span class=" progress-bar-task-text">Personal Info</span>
+            </li>
+            <li id="breadcrumb-register-4" class="inactive progress-bar-task">
+                <span class="inactive progress-bar-icon">
+                    <svg class="icon-inactive" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0)">
+                            <circle cx="9.3335" cy="9" r="8" stroke="#98A9BC" stroke-width="2"></circle>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0">
+                                <rect width="18" height="18" fill="white" transform="translate(0.333496)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <svg class="icon-active" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.4375 8.71875C17.4375 13.534 13.534 17.4375 8.71875 17.4375C3.9035 17.4375 0 13.534 0 8.71875C0 3.9035 3.9035 0 8.71875 0C13.534 0 17.4375 3.9035 17.4375 8.71875ZM7.71026 13.3353L14.179 6.86651C14.3987 6.64685 14.3987 6.29068 14.179 6.07103L13.3835 5.27555C13.1639 5.05586 12.8077 5.05586 12.588 5.27555L7.3125 10.551L4.84949 8.08801C4.62983 7.86836 4.27366 7.86836 4.05397 8.08801L3.25849 8.88349C3.03884 9.10315 3.03884 9.45932 3.25849 9.67897L6.91474 13.3352C7.13443 13.5549 7.49057 13.5549 7.71026 13.3353Z" fill="#0181CA"></path>
+                    </svg>
+                </span>
+                <span class=" progress-bar-task-text">Payment Preference</span>
+            </li>
+            <li id="breadcrumb-register-5" class="inactive progress-bar-task">
+                <span class="inactive progress-bar-icon">
+                    <svg class="icon-inactive" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0)">
+                            <circle cx="9.3335" cy="9" r="8" stroke="#98A9BC" stroke-width="2"></circle>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0">
+                                <rect width="18" height="18" fill="white" transform="translate(0.333496)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <svg class="icon-active" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.4375 8.71875C17.4375 13.534 13.534 17.4375 8.71875 17.4375C3.9035 17.4375 0 13.534 0 8.71875C0 3.9035 3.9035 0 8.71875 0C13.534 0 17.4375 3.9035 17.4375 8.71875ZM7.71026 13.3353L14.179 6.86651C14.3987 6.64685 14.3987 6.29068 14.179 6.07103L13.3835 5.27555C13.1639 5.05586 12.8077 5.05586 12.588 5.27555L7.3125 10.551L4.84949 8.08801C4.62983 7.86836 4.27366 7.86836 4.05397 8.08801L3.25849 8.88349C3.03884 9.10315 3.03884 9.45932 3.25849 9.67897L6.91474 13.3352C7.13443 13.5549 7.49057 13.5549 7.71026 13.3353Z" fill="#0181CA"></path>
+                    </svg>
+                </span>
+                <span class=" progress-bar-task-text">Account Setup</span>
+            </li>
+            <li id="breadcrumb-register-6" class="inactive progress-bar-task">
+                <span class="inactive progress-bar-icon">
+                    <svg class="icon-inactive" width="19" height="18" viewBox="0 0 19 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0)">
+                            <circle cx="9.3335" cy="9" r="8" stroke="#98A9BC" stroke-width="2"></circle>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0">
+                                <rect width="18" height="18" fill="white" transform="translate(0.333496)"></rect>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    <svg class="icon-active" width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.4375 8.71875C17.4375 13.534 13.534 17.4375 8.71875 17.4375C3.9035 17.4375 0 13.534 0 8.71875C0 3.9035 3.9035 0 8.71875 0C13.534 0 17.4375 3.9035 17.4375 8.71875ZM7.71026 13.3353L14.179 6.86651C14.3987 6.64685 14.3987 6.29068 14.179 6.07103L13.3835 5.27555C13.1639 5.05586 12.8077 5.05586 12.588 5.27555L7.3125 10.551L4.84949 8.08801C4.62983 7.86836 4.27366 7.86836 4.05397 8.08801L3.25849 8.88349C3.03884 9.10315 3.03884 9.45932 3.25849 9.67897L6.91474 13.3352C7.13443 13.5549 7.49057 13.5549 7.71026 13.3353Z" fill="#0181CA"></path>
+                    </svg>

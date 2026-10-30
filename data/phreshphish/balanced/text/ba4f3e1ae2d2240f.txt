@@ -1,0 +1,190 @@
+<html lang="en"><head>
+        <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-HSG19CDKYR&amp;cx=c&amp;gtm=45He56r1v78243917za200&amp;tag_exp=101509157~103116026~103200004~103233427~103308216~103308218~103351869~103351871~104684208~104684211~104718208~104784387~104784389"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-T7XJNMJ"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script>
+    var LOCALE = 'en\u002DUS';
+    var BASE_URL = 'https\u003A\u002F\u002Fwww.gunpartscorp.com\u002F';
+    var require = {
+        'baseUrl': 'https\u003A\u002F\u002Fwww.gunpartscorp.com\u002Fstatic\u002Fversion1751004681\u002Ffrontend\u002FBrainvire\u002Fgunparts\u002Fen_US'
+    };</script>        <meta charset="utf-8"><script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:true},ajax:{deny_list:["bam.nr-data.net"]},distributed_tracing:{enabled:true}};(window.NREUM||(NREUM={})).loader_config={agentID:"1120155907",accountID:"3763061",trustKey:"1322840",xpid:"VwEBUlZVCRABVFNRAQQEVFYH",licenseKey:"NRJS-9ee85b635337f44b6a5",applicationID:"1023653226"};;/*! For license information please see nr-loader-spa-1.292.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={8122:(e,t,r)=>{"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),o=0===Object.keys(r).length?e:r;for(let a in o)if(void 0!==e[a])try{if(null===e[a]){r[a]=null;continue}Array.isArray(e[a])&&Array.isArray(t[a])?r[a]=Array.from(new Set([...e[a],...t[a]])):"object"==typeof e[a]&&"object"==typeof t[a]?r[a]=i(e[a],t[a]):r[a]=e[a]}catch(e){r[a]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555:(e,t,r)=>{"use strict";r.d(t,{D:()=>s,f:()=>a});var n=r(384),i=r(8122);const o={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function a(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}const s=e=>(0,i.a)(e,o)},9324:(e,t,r)=>{"use strict";r.d(t,{F3:()=>i,Xs:()=>o,Yq:()=>a,xv:()=>n});const n="1.292.0",i="PROD",o="CDN",a="^2.0.0-alpha.18"},6154:(e,t,r)=>{"use strict";r.d(t,{A4:()=>s,OF:()=>d,RI:()=>i,WN:()=>h,bv:()=>o,gm:()=>a,lR:()=>f,m:()=>u,mw:()=>c,sb:()=>l});var n=r(1863);const i="undefined"!=typeof window&&!!window.document,o="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),a=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),s="complete"===a?.document?.readyState,c=Boolean("hidden"===a?.document?.visibilityState),u=""+a?.location,d=/iPad|iPhone|iPod/.test(a.navigator?.userAgent),l=d&&"undefined"==typeof SharedWorker,f=(()=>{const e=a.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);return Array.isArray(e)&&e.length>=2?+e[1]:0})(),h=Date.now()-(0,n.t)()},7295:(e,t,r)=>{"use strict";r.d(t,{Xv:()=>a,gX:()=>i,iW:()=>o});var n=[];function i(e){if(!e||o(e))return!1;if(0===n.length)return!0;for(var t=0;t<n.length;t++){var r=n[t];if("*"===r.hostname)return!1;if(s(r.hostname,e.hostname)&&c(r.pathname,e.pathname))return!1}return!0}function o(e){return void 0===e.hostname}function a(e){if(n=[],e&&e.length)for(var t=0;t<e.length;t++){let r=e[t];if(!r)continue;0===r.indexOf("http://")?r=r.substring(7):0===r.indexOf("https://")&&(r=r.substring(8));const i=r.indexOf("/");let o,a;i>0?(o=r.substring(0,i),a=r.substring(i)):(o=r,a="");let[s]=o.split(":");n.push({hostname:s,pathname:a})}}function s(e,t){return!(e.length>t.length)&&t.indexOf(e)===t.length-e.length}function c(e,t){return 0===e.indexOf("/")&&(e=e.substring(1)),0===t.indexOf("/")&&(t=t.substring(1)),""===e||e===t}},3241:(e,t,r)=>{"use strict";r.d(t,{W:()=>o});var n=r(6154);const i="newrelic";function o(e={}){try{n.gm.dispatchEvent(new CustomEvent(i,{detail:e}))}catch(e){}}},1687:(e,t,r)=>{"use strict";r.d(t,{Ak:()=>u,Ze:()=>f,x3:()=>d});var n=r(3241),i=r(7836),o=r(3606),a=r(860),s=r(2646);const c={};function u(e,t){const r={staged:!1,priority:a.P3[t]||0};l(e),c[e].get(t)||c[e].set(t,r)}function d(e,t){e&&c[e]&&(c[e].get(t)&&c[e].delete(t),p(e,t,!1),c[e].size&&h(e))}function l(e){if(!e)throw new Error("agentIdentifier required");c[e]||(c[e]=new Map)}function f(e="",t="feature",r=!1){if(l(e),!e||!c[e].get(t)||r)return p(e,t);c[e].get(t).staged=!0,h(e)}function h(e){const t=Array.from(c[e]);t.every((([e,t])=>t.staged))&&(t.sort(((e,t)=>e[1].priority-t[1].priority)),t.forEach((([t])=>{c[e].delete(t),p(e,t)})))}function p(e,t,r=!0){const a=e?i.ee.get(e):i.ee,c=o.i.handlers;if(!a.aborted&&a.backlog&&c){if((0,n.W)({agentIdentifier:e,type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=c[t];if(r){for(let t=0;e&&t<e.length;++t)g(e[t],r);Object.entries(r).forEach((([e,t])=>{Object.values(t||{}).forEach((t=>{t[0]?.on&&t[0]?.context()instanceof s.y&&t[0].on(e,t[1])}))}))}}a.isolatedBacklog||delete c[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function g(e,t){var r=e[1];Object.values(t[r]||{}).forEach((t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],o=e[2];n.apply(i,o)}}))}},7836:(e,t,r)=>{"use strict";r.d(t,{P:()=>s,ee:()=>c});var n=r(384),i=r(8990),o=r(2646),a=r(5607);const s="nr@context:".concat(a.W),c=function e(t,r){var n={},a={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,o){!1!==o&&(o=!0);if(c.aborted&&!i)return;t&&o&&t.emit(e,r,n);for(var s=h(n),u=g(e),d=u.length,l=0;l<d;l++)u[l].apply(s,r);var p=v()[a[e]];p&&p.push([f,e,r,s]);return s},get:m,listeners:g,context:h,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach((([e,n])=>{a[n]=t,t in r||(r[t]=[])}))},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach((e=>{delete f.backlog[e]}))},isBuffering:function(e){return!!v()[a[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function h(e){return e&&e instanceof o.y?e:e?(0,i.I)(e,s,(()=>new o.y(s))):new o.y(s)}function p(e,t){n[e]=g(e).concat(t)}function g(e){return n[e]||[]}function m(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c)},2646:(e,t,r)=>{"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908:(e,t,r)=>{"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,o){o?(o.buffer([e],i),o.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606:(e,t,r)=>{"use strict";r.d(t,{i:()=>o});var n=r(9908);o.on=a;var i=o.handlers={};function o(e,t,r,o){a(o||n.d,i,e,t,r)}function a(e,t,r,i,o){o||(o="feature"),e||(e=n.d);var a=t[o]=t[o]||{};(a[r]=a[r]||[]).push([e,i])}},3878:(e,t,r)=>{"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function o(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>o,jT:()=>n,sp:()=>i})},5607:(e,t,r)=>{"use strict";r.d(t,{W:()=>n});const n=(0,r(9566).bz)()},9566:(e,t,r)=>{"use strict";r.d(t,{LA:()=>s,ZF:
+bortHandler=this.#r,this.importAggregator(e,(()=>i.e(478).then(i.bind(i,5928))))}#r(){this.removeOnAbort?.abort(),this.abortHandler=void 0}}var q=i(8990);let X=1;function Y(e){const t=typeof e;return!e||"object"!==t&&"function"!==t?-1:e===y.gm?0:(0,q.I)(e,"nr@id",(function(){return X++}))}function J(e){if("string"==typeof e&&e.length)return e.length;if("object"==typeof e){if("undefined"!=typeof ArrayBuffer&&e instanceof ArrayBuffer&&e.byteLength)return e.byteLength;if("undefined"!=typeof Blob&&e instanceof Blob&&e.size)return e.size;if(!("undefined"!=typeof FormData&&e instanceof FormData))try{return(0,k.A)(e).length}catch(e){return}}}var Q=i(8139),ee=i(7836),te=i(3434);const re={},ne=["open","send"];function ie(e){var t=e||ee.ee;const r=function(e){return(e||ee.ee).get("xhr")}(t);if(void 0===y.gm.XMLHttpRequest)return r;if(re[r.debugId]++)return r;re[r.debugId]=1,(0,Q.u)(t);var n=(0,te.YM)(r),i=y.gm.XMLHttpRequest,o=y.gm.MutationObserver,a=y.gm.Promise,s=y.gm.setInterval,c="readystatechange",u=["onload","onerror","onabort","onloadstart","onloadend","onprogress","ontimeout"],d=[],f=y.gm.XMLHttpRequest=function(e){const t=new i(e),o=r.context(t);try{r.emit("new-xhr",[t],o),t.addEventListener(c,(a=o,function(){var e=this;e.readyState>3&&!a.resolved&&(a.resolved=!0,r.emit("xhr-resolved",[],e)),n.inPlace(e,u,"fn-",b)}),(0,O.jT)(!1))}catch(e){(0,l.R)(15,e);try{r.emit("internal-error",[e])}catch(e){}}var a;return t};function h(e,t){n.inPlace(t,["onreadystatechange"],"fn-",b)}if(function(e,t){for(var r in e)t[r]=e[r]}(i,f),f.prototype=i.prototype,n.inPlace(f.prototype,ne,"-xhr-",b),r.on("send-xhr-start",(function(e,t){h(e,t),function(e){d.push(e),o&&(p?p.then(v):s?s(v):(g=-g,m.data=g))}(t)})),r.on("open-xhr-start",h),o){var p=a&&a.resolve();if(!s&&!a){var g=1,m=document.createTextNode(g);new o(v).observe(m,{characterData:!0})}}else t.on("fn-end",(function(e){e[0]&&e[0].type===c||v()}));function v(){for(var e=0;e<d.length;e++)h(0,d[e]);d.length&&(d=[])}function b(e,t){return t}return r}var oe="fetch-",ae=oe+"body-",se=["arrayBuffer","blob","json","text","formData"],ce=y.gm.Request,ue=y.gm.Response,de="prototype";const le={};function fe(e){const t=function(e){return(e||ee.ee).get("fetch")}(e);if(!(ce&&ue&&y.gm.fetch))return t;if(le[t.debugId]++)return t;function r(e,r,n){var i=e[r];"function"==typeof i&&(e[r]=function(){var e,r=[...arguments],o={};t.emit(n+"before-start",[r],o),o[ee.P]&&o[ee.P].dt&&(e=o[ee.P].dt);var a=i.apply(this,r);return t.emit(n+"start",[r,e],a),a.then((function(e){return t.emit(n+"end",[null,e],a),e}),(function(e){throw t.emit(n+"end",[e],a),e}))})}return le[t.debugId]=1,se.forEach((e=>{r(ce[de],e,ae),r(ue[de],e,ae)})),r(y.gm,"fetch",oe),t.on(oe+"end",(function(e,r){var n=this;if(r){var i=r.headers.get("content-length");null!==i&&(n.rxSize=i),t.emit(oe+"done",[null,r],n)}else t.emit(oe+"done",[e],n)})),t}var he=i(7485);class pe{constructor(e){this.agentRef=e}generateTracePayload(t){const r=this.agentRef.loader_config;if(!this.shouldGenerateTrace(t)||!r)return null;var n=(r.accountID||"").toString()||null,i=(r.agentID||"").toString()||null,o=(r.trustKey||"").toString()||null;if(!n||!i)return null;var a=(0,e.ZF)(),s=(0,e.el)(),c=Date.now(),u={spanId:a,traceId:s,timestamp:c};return(t.sameOrigin||this.isAllowedOrigin(t)&&this.useTraceContextHeadersForCors())&&(u.traceContextParentHeader=this.generateTraceContextParentHeader(a,s),u.traceContextStateHeader=this.generateTraceContextStateHeader(a,c,n,i,o)),(t.sameOrigin&&!this.excludeNewrelicHeader()||!t.sameOrigin&&this.isAllowedOrigin(t)&&this.useNewrelicHeaderForCors())&&(u.newrelicHeader=this.generateTraceHeader(a,s,c,n,i,o)),u}generateTraceContextParentHeader(e,t){return"00-"+t+"-"+e+"-01"}generateTraceContextStateHeader(e,t,r,n,i){return i+"@nr=0-1-"+r+"-"+n+"-"+e+"----"+t}generateTraceHeader(e,t,r,n,i,o){if(!("function"==typeof y.gm?.btoa))return null;var a={v:[0,1],d:{ty:"Browser",ac:n,ap:i,id:e,tr:t,ti:r}};return o&&n!==o&&(a.d.tk=o),btoa((0,k.A)(a))}shouldGenerateTrace(e){return this.agentRef.init?.distributed_tracing&&this.isAllowedOrigin(e)}isAllowedOrigin(e){var t=!1;const r=this.agentRef.init?.distributed_tracing;if(e.sameOrigin)t=!0;else if(r?.allowed_origins instanceof Array)for(var n=0;n<r.allowed_origins.length;n++){var i=(0,he.D)(r.allowed_origins[n]);if(e.hostname===i.hostname&&e.protocol===i.protocol&&e.port===i.port){t=!0;break}}return t}excludeNewrelicHeader(){var e=this.agentRef.init?.distributed_tracing;return!!e&&!!e.exclude_newrelic_header}useNewrelicHeaderForCors(){var e=this.agentRef.init?.distributed_tracing;return!!e&&!1!==e.cors_use_newrelic_header}useTraceContextHeadersForCors(){var e=this.agentRef.init?.distributed_tracing;return!!e&&!!e.cors_use_tracecontext_headers}}var ge=i(9300),me=i(7295),ve=["load","error","abort","timeout"],be=ve.length,ye=(0,_.dV)().o.REQ,Re=(0,_.dV)().o.XHR;const we="X-NewRelic-App-Data";class xe extends T{static featureName=ge.T;constructor(e){super(e,ge.T),this.dt=new pe(e),this.handler=(e,t,r,n)=>(0,s.p)(e,t,r,n,this.ee);try{const e={xmlhttprequest:"xhr",fetch:"fetch",beacon:"beacon"};y.gm?.performance?.getEntriesByType("resource").forEach((t=>{if(t.initiatorType in e&&0!==t.responseStatus){const r={status:t.responseStatus},i={rxSize:t.transferSize,duration:Math.floor(t.duration),cbTime:0};Te(r,t.name),this.handler("xhr",[r,i,t.startTime,t.responseEnd,e[t.initiatorType]],void 0,n.K7.ajax)}}))}catch(e){}fe(this.ee),ie(this.ee),function(e,t,r,i){function o(e){var t=this;t.totalCbs=0,t.called=0,t.cbTime=0,t.end=A,t.ended=!1,t.xhrGuids={},t.lastSize=null,t.loadCaptureCalled=!1,t.params=this.params||{},t.metrics=this.metrics||{},e.addEventListener("load",(function(r){E(t,e)}),(0,O.jT)(!1)),y.lR||e.addEventListener("progress",(function(e){t.lastSize=e.loaded}),(0,O.jT)(!1))}function a(e){this.params={method:e[0]},Te(this,e[1]),this.metrics={}}function u(t,r){e.loader_config.xpid&&this.sameOrigin&&r.setRequestHeader("X-NewRelic-ID",e.loader_config.xpid);var n=i.generateTracePayload(this.parsedOrigin);if(n){var o=!1;n.newrelicHeader&&(r.setRequestHeader("newrelic",n.newrelicHeader),o=!0),n.traceContextParentHeader&&(r.setRequestHeader("traceparent",n.traceContextParentHeader),n.traceContextStateHeader&&r.setRequestHeader("tracestate",n.traceContextStateHeader),o=!0),o&&(this.dt=n)}}function d(e,r){var n=this.metrics,i=e[0],o=this;if(n&&i){var a=J(i);a&&(n.txSize=a)}this.startTime=(0,c.t)(),this.body=i,this.listener=function(e){try{"abort"!==e.type||o.loadCaptureCalled||(o.params.aborted=!0),("load"!==e.type||o.called===o.totalCbs&&(o.onloadCalled||"function"!=typeof r.onload)&&"function"==typeof o.end)&&o.end(r)}catch(e){try{t.emit("internal-error",[e])}catch(e){}}};for(var s=0;s<be;s++)r.addEventListener(ve[s],this.listener,(0,O.jT)(!1))}function l(e,t,r){this.cbTime+=e,t?this.onloadCalled=!0:this.called+=1,this.called!==this.totalCbs||!this.onloadCalled&&"function"==typeof r.onload||"function"!=typeof this.end||this.end(r)}function f(e,t){var r=""+Y(e)+!!t;this.xhrGuids&&!this.xhrGuids[r]&&(this.xhrGuids[r]=!0,this.totalCbs+=1)}function p(e,t){var r=""+Y(e)+!!t;this.xhrGuids&&this.xhrGuids[r]&&(delete this.xhrGuids[r],this.totalCbs-=1)}function g(){this.endTime=(0,c.t)()}function m(e,r){r instanceof Re&&"load"===e[0]&&t.emit("xhr-load-added",[e[1],e[2]],r)}function v(e,r){r instanceof Re&&"load"===e[0]&&t.emit("xhr-load-removed",[e[1],e[2]],r)}function b(e,t,r){t instanceof Re&&("onload"===r&&(this.onload=!0),("load"===(e[0]&&e[0].type)||this.onload)&&(this.xhrCbStart=(0,c.t)()))}function R(e,r){this.xhrCbStart&&t.emit("xhr-cb-time",[(0,c.t)()-this.xhrCbStart,this.onload,r],r)}function w(e){var t,r=e[1]||{};if("string"==typeof e[0]?0===(t=e[0]).length&&y.RI&&(t=""+y.gm.location.href):e[0]&&e[0].url?t=e[0].url:y.gm?.URL&&e[0]&&e[0]instanceof URL?t=e[0].href:"function"==typeof e[0].toString&&(t=e[0].toString()),"string"==typeof t&&0!==t.length){t&&(this.parsedOrigin=(0,he.D)(t),this.sameOrigin=this.parsedOrigin.sameOrigin);var n=i.generat
+/mage/common.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/dataPost" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/dataPost.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/bootstrap" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/bootstrap.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/core/app" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/core/app.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_PageCache/js/form-key-provider" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_PageCache/js/form-key-provider.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="domReady" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/requirejs/domReady.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/template" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/template.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/modal/confirm" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/modal/confirm.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery/ui-modules/widget" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/jquery/ui-modules/widget.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Translation/js/mage-translation-dictionary" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Translation/js/mage-translation-dictionary.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Theme/js/theme" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Theme/js/theme.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Cms/js/about-fancybox" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Cms/js/about-fancybox.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="magentoStorefrontEvents" src="https://unpkg.com/@adobe/magento-storefront-events-sdk@^1/dist/index.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/apply/main" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/apply/main.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/knockout/bootstrap" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/lib/knockout/bootstrap.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/url" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/url.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_ReCaptchaWebapiUi/js/jquery-mixin" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_ReCaptchaWebapiUi/js/jquery-mixin.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_PageBuilder/js/resource/slick/slick" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_PageBuilder/js/resource/slick/slick.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/core/renderer/types" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/core/renderer/types.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/core/renderer/layout" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/core/renderer/layout.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="underscore" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/underscore.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/translate" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/translate.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/modal/modal" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/modal/modal.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="text" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/requirejs/text.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/smart-keyboard-handler" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/smart-keyboard-handler.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/mage" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/mage.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="knockoutjs/knockout" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/knockoutjs/knockout.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="knockoutjs/knockout-es5" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/knockoutjs/knockout-es5.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery/ui-modules/version" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/jquery/ui-modules/version.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="mage/apply/scripts" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/mage/apply/scripts.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/knockout/template/engine" src="https://www.gunpartscorp.com/static/version1751004681/frontend/Brainvire/gunparts/en_US/Magento_Ui/js/lib/knockout/template/engine.min.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/knockout/bindings/bootstrap" src="https://www.gunpartscorp.com/sta
+th_borders","baseUrl":"https:\/\/www.gunpartscorp.com\/","minicartMaxItemsVisible":5,"websiteId":"1","maxItemsToDisplay":10,"storeId":"1","storeGroupId":"1","customerLoginUrl":"https:\/\/www.gunpartscorp.com\/customer\/account\/login\/referer\/aHR0cHM6Ly93d3cuZ3VucGFydHNjb3JwLmNvbS9jaGVja291dC9jYXJ0L2luZGV4Lw~~\/","isRedirectRequired":false,"autocomplete":"off","captcha":{"user_login":{"isCaseSensitive":false,"imageHeight":50,"imageSrc":"","refreshUrl":"https:\/\/www.gunpartscorp.com\/captcha\/refresh\/","isRequired":false,"timestamp":1751326841}}}</script>    
+</div>
+<script>
+    var config_val = 1;
+</script>
+<ul class="header links"><li class="link authorization-link" data-label="or">
+    <a href="https://www.gunpartscorp.com/customer/account/login/referer/aHR0cHM6Ly93d3cuZ3VucGFydHNjb3JwLmNvbS9jaGVja291dC9jYXJ0L2luZGV4Lw~~/">Sign In</a>
+</li>
+</ul></div>        <script type="application/javascript" async="" src="https://static.klaviyo.com/onsite/js/UTSAg3/klaviyo.js"></script>
+
+    
+    <div class="sections nav-sections">
+                <div class="section-items nav-sections-items">
+                                            <div class="section-item-content nav-sections-item-content" id="store.menu">
+                    <nav class="navigation" data-action="navigation" role="navigation">
+    <ul id="menu">
+        <div class="nav-menu" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><li class="level0 level-top ui-menu-item fullwidth parent">
+        <a class="level-top" href="https://www.gunpartscorp.com/gun-manufacturer/index/index" aria-haspopup="true" aria-expanded="false">SHOP BY BRAND</a>
+        <div class="level0 submenu ui-menu ui-widget ui-widget-content ui-corner-all">
+            <div class="submenu-wraper shop-by-brand">
+                <div class="submenu-left">
+                    <h3 class="menu-title">Browse by Brand Name</h3>
+                        <ul class="manufacturers-alphabet-main">
+                   <li class="category-first-title ui-menu-item" id="A">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-A">A</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="B">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-B">B</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="C">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-C">C</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="D">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-D">D</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="E">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-E">E</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="F">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-F">F</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="G">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-G">G</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="H">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-H">H</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="I">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-I">I</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="J">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-J">J</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="K">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-K">K</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="L">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-L">L</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="M">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-M">M</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="N">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-N">N</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="O">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-O">O</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="P">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-P">P</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="Q">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-Q">Q</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="R">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-R">R</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="S">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-S">S</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="T">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-T">T</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="U">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-U">U</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="V">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-V">V</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="W">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-W">W</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="X">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-X">X</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="Y">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-Y">Y</a>
+            </li>
+                    <li class="category-first-title ui-menu-item" id="Z">
+                <a href="https://www.gunpartscorp.com/gun-manufacturer/index/index?letter-Z">Z</a>
+            </li>
+            </ul>
+    
+<script type="text/javascript">
+    require(["jquery"],function($) {
+        $(document).ready(function() {
+            $( ".manufacturers-alphabet .category-first-title" ).on( "click keypress", function(event) {
+                if (event.type === "click" || (event.type === "keypress" && event.which === 13)) {
+                    $(".category-first-title").removeClass("active");
+                    $(this).addClass("active");
+                    var category_id = $(this).attr('id');
+                    var parent_id = $(".manufacturers-category").attr('init-parent');
+                    var customurl = "https://www.gunpartscorp.com/gun-manufacturer/index/ajax";
+                    $.ajax({
+                        url: customurl,
+                        type: 'POST',
+                        dataType: 'json',
+                        showLoader: true,
+                        data: {
+                            category_id: category_id,
+                            parent_id: parent_id,
+                        },
+ 
+ data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div class="footer-support">SUPPORT</div>
+<ul class="links">
+    <li><a href="https://www.gunpartscorp.com/help">Help</a></li>
+    <li><a href="https://www.gunpartscorp.com/brand-cross-reference">Brand Cross Reference</a></li>
+    <li><a href="https://www.gunpartscorp.com/shipping">Shipping</a></li>
+    <li><a href="https://www.gunpartscorp.com/returns">Returns</a></li>
+    <li><a href="https://www.gunpartscorp.com/dealers">Dealer Discount</a></li>
+    <li><a href="https://www.gunpartscorp.com/blog">Firearms Articles</a></li>
+    <li><a href="https://www.gunpartscorp.com/privacy">Privacy Policy</a></li>
+    <li><a href="https://www.gunpartscorp.com/terms">Terms &amp; Conditions</a></li>
+</ul></div></div></div></div></div></div><div class="block newsletter">
+    <div class="title"><strong role="heading">NEWSLETTER SIGN UP</strong></div>
+    <div class="content">
+        <form class="form subscribe" novalidate="" action="https://www.gunpartscorp.com/newsletter/subscriber/new/" method="post" id="newsletter-validate-detail">
+            <div class="field newsletter">
+                <div class="control">
+                    <label for="newsletter">
+                        <span class="label">
+                            Sign Up for Our Newsletter:                        </span>
+                        <input name="email" type="email" id="newsletter" placeholder="Enter your email address" data-validate="{required:true, 'validate-email':true}" aria-required="true">
+                    </label>
+                </div>
+            </div>
+            <div class="actions">
+                <button class="action subscribe primary" title="Join" type="submit" aria-label="Join">
+                    <span>Join</span>
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="footer-bottom"><small class="copyright">
+    <span>© 2024 Numrich Gun Parts Corporation. All Rights Reserved.</span>
+</small>
+<div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><ul class="footer-social">
+    <li><a href="https://www.facebook.com/Numrich" title="Facebook" target="_blank" aria-label="link to facebook" class="icon-facebook"></a></li>
+    <li><a href="https://www.instagram.com/numrichgunparts" title="Instagram" target="_blank" aria-label="link to instagram" class="icon-instagram"></a></li>
+    <li><a href="https://www.gunpartscorp.com/rss.xml" title="RSS" target="_blank" aria-label="link to rss" class="icon-rss"></a></li>
+    <li><a href="https://twitter.com/numrichgunparts" title="Twitter" target="_blank" aria-label="link to twitter" class="icon-twitter"></a></li>
+</ul></div></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a class="help-button-right" href="https://www.gunpartscorp.com/help"><span class="icon-question" role="presentation"></span> Help</a></div><div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div class="back-to-top" tabindex="0"><span class="icon-arrow-right"></span> <span class="back-text">Back to top</span></div></div></div></footer>
+
+<script>    require(['magentoStorefrontEvents'], function (magentoStorefrontEvents) {
+        if(!magentoStorefrontEvents) return;
+        
+        magentoStorefrontEvents.context.setPage({
+            pageType: "Cart"
+        });
+        magentoStorefrontEvents.context.setContext("pageExtended", {
+            action: "cart-view"
+        });
+        magentoStorefrontEvents.context.setShoppingCart(
+            []
+        );
+    });</script></div>    <script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"NRJS-9ee85b635337f44b6a5","applicationID":"1023653226","transactionName":"NFEDMRZTCEtTW01YCg0bIAYQWwlWHVtRVAYIWxQRS1EHSkYXUF8BBkw=","queueTime":0,"applicationTime":276,"atts":"GBYUR15JGxQQWRsLHh5J","errorBeacon":"bam.nr-data.net","agent":""}</script>
+
+</body></html>

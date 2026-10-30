@@ -1,0 +1,99 @@
+<html lang="en" style="display: block; visibility: visible;"><head><script nonce="" src="/assets/scripts/global/6c8322c7341eac98645c10e3d1d3c7ae.js?seed=AIB0qqiYAQAA9umm0jt-jduc9eQn0chBwq5zaHNuU3w93nFBh2czc44eVLe1&amp;X-soz9htCz--z=q" id="14b88a6238a4a2f890df5851060b23a3"></script><script nonce="" src="/assets/scripts/global/6c8322c7341eac98645c10e3d1d3c7ae.js?seed=AIB0qqiYAQAA9umm0jt-jduc9eQn0chBwq5zaHNuU3w93nFBh2czc44eVLe1&amp;X-soz9htCz--z=q" id="14b88a6238a4a2f890df5851060b23a3"></script>
+  <title>Online Credit Card Application</title>
+  <base href="/apply/">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Apply today and discover the benefits your new card has to offer.">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script type="text/javascript" src="assets/js/mergedLibraries.min.js" nonce=""></script>
+  <script nonce="">
+    if (self == top) {
+      document.documentElement.style.display = 'block';
+      document.documentElement.style.visibility = 'visible';
+    } else {
+      document.documentElement.style.display = 'block';
+      document.documentElement.style.visibility = 'visible';
+      //top.location = self.location;
+    }
+  </script>
+  <script nonce="">
+    var validbrowser = isBrowserSupported();
+    if (!validbrowser) {
+      var queryString = window.location.search;
+      var vars = queryString.split('&');
+      var lang = "en";
+      for (var i = 0; i < vars.length; i++) {
+        var pair = vars[i].split('=');
+        if (pair[0] === 'langId') {
+          if (pair[1].toLowerCase() == "esp") {
+            lang = "esp";
+          } else if (pair[1].toLowerCase() == "fr") {
+            lang = "fr";
+          }
+        }
+      }
+      if (lang == "esp") {
+        window.location.href = 'assets/html/unsupportedbrowser_es.html';
+      } else if (lang == "fr") {
+        window.location.href = 'assets/html/unsupportedbrowser_fr.html';
+      } else {
+        window.location.href = 'assets/html/unsupportedbrowser.html';
+      }
+    }
+  </script>
+  <script type="text/javascript" nonce="">
+    var ensightenPartners = ['PLCN_MEIJER', 'PLOC_EXXONMOBIL', 'PLOC_SUNOCO', 'PLOC_SHELL', 'PLCN_HOMEDEPOT', 'SEARS', 'PLCN_SYW', 'PLCN_LLBEAN','PLCN_HOME','PLCN_DRIVECARD_04405', 'PLCN_JEWELRY', 'PLCN_ROSSSIMONS', 'PLCN_BRANDSOURCE','CACN_HOMEDEPOT', 'PLCN_MACYS', 'PLCN_BLOOMINGDALES', 'PLCN_BROOKSBROTHERS', 'PLCN_JUSTIRES', 'PLCN_AMERICAN', 'PLCN_GOODYEAR','PLCN_TRACTORSUPPLY','PLCN_DRIVECARD', 'PLCN_ELECAPPL','PLCN_CPAY_61005','PLCN_CPAY_61000','PLCN_CPAY_61001','PLCN_CPAY_61011','PLCN_CPAY_61012', 'PLCN_DILLARDS'];
+        var sc=''
+        var sc_available= window.location.search
+          .slice(1)
+          .split('sc=')[1]!=undefined
+        var siteId = window.location.search
+          .slice(1)
+          .split('siteId=')[1]
+          .split('&')[0]
+          .toUpperCase();
+          if(sc_available)
+          {
+            sc = window.location.search
+          .slice(1)
+          .split('sc=')[1]
+          .split('&')[0]
+          }
+
+      function ensightenApplicable() { 
+        const siteId_ScBool = ensightenPartners.includes(`${siteId}_${sc}`);
+        const sitedId_Bool = ensightenPartners.includes(siteId);
+        return siteId_ScBool || sitedId_Bool;
+      }
+      var env = window.location.hostname.toString();
+      let urlEnsighten = '';
+      if (env.indexOf('citiretailservices') > -1) {
+        if (ensightenApplicable()) {
+          urlEnsighten = 'na_crs_prod';      
+        } else {
+          urlEnsighten = 'na_fsn_prod';      
+        }
+      } else if (env.indexOf('uat') > -1) {
+        if (ensightenApplicable()) {
+          urlEnsighten = 'na_crs_stage';     
+        } else {
+          urlEnsighten = 'na_fsn_stage';      
+        }
+      } else {
+        if (ensightenApplicable()) {
+          urlEnsighten = 'na_crs_dev';      
+        } else {
+          urlEnsighten = 'na_fsn_dev';       
+        }
+      }
+      let ensightenScript = document.createElement('script');
+      ensightenScript.src = `//nexus.ensighten.com/citi/${urlEnsighten}/Bootstrap.js`;
+      ensightenScript.async = true;
+      ensightenScript.type = 'text/javascript';
+      document.head.appendChild(ensightenScript);
+  </script>
+  <link rel="alternate" hreflang="en-us" href="https://citiretailservices.citibankonline.com/apply/undefined">
+  <script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202508120101/pubads_impl.js?cb=31094060" nonce="" async=""></script>
+  <script async="async" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" nonce=""></script> 
+  <script id="serverApp-state" type="application/json">{&q;SERVER_ENV_CONFIG&q;:{&q;production&q;:true,&q;showTestBanner&q;:false,&q;needE2eEncryption&q;:true,&q;useExactDomain&q;:true,&q;baseHref&q;:&q;/apply/&q;,&q;nonceVal&q;:&q;dO4lMUYsAG7IQ+cwerFFMg==&q;,&q;useMockForBureauUnfreeze&q;:&q;&q;,&q;iframeEligibleFlow&q;:false,&q;pageDefs&q;:{&q;mobile&q;:{&q;preapp&q;:&q;jCARDS_acq_cui_prequalified_form&q;,&q;unsol&q;:&q;jCARDS_acq_cui_mobile_application_form&q;,&q;popup&q;:&q;jCARDS_acq_cui_content_modals&q;,&q;tnc&q;:&q;jCARDS_acq_cui_terms_and_conditions&q;,&q;aod&q;:&q;jCARDS_acq_cui_terms_and_conditions&q;,&q;cardChoice&q;:&q;jCARDS_acq_cui_mobile_customer_choice&q;,&q;feeCard&q;:&q;jCARDS_acq_cui_mobile_fee_card&q;,&q;kiq&q;:&q;jCARDS_acq_cui_kiq&q;,&q;otp&q;:&q;jCARDS_acq_cui_mobile_one_time_password&q;,&q;pending&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;decline&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;loanNote&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;inlinePrequal&q;:&q;jCARDS_acq_cui_prequalified_form&q;,&q;screening&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;preference&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;approve&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;,&q;existingUser&q;:&q;jCARDS_acq_cui_mobile_existing_card_holder&q;,&q;error&q;:&q;jCARDS_acq_cui_system_failure&q;,&q;inq&q;:&q;jCARDS_acq_cui_inquiry_form&q;,&q;ssr&q;:&q;jCARDS_acq_cui_mobile_self_service&q;,&q;additionalCardOffer&q;:&q;jCARDS_acq_cui_mobile_additional_card&q;,&q;pq01&q;:&q;jCARDS_acq_cui_mobile_pqofone_form&q;,&q;efx&q;:&q;jCARDS_acq_cui_mobile_application_form&q;,&q;verify&q;:&q;jCARDS_acq_cui_mobile_application_form&q;,&q;daoInq&q;:&q;jCARDS_acq_cui_inquiry_form&q;,&q;land&q;:&q;jCARDS_acq_cui_landing_page&q;,&q;tncoptout&q;:&q;jCARDS_acq_cui_terms_and_conditions&q;,&q;bureauFreeze&q;:&q;jCARDS_acq_cui_mobile_consumer_application_decision&q;},&q;desktop&q;:{&q;pq01&q;:&q;jCARDS_acq_cui_pre_qualified_pq01_desktop_form&q;,&q;unsol&q;:&q;jCARDS_acq_cui_desktop_application_form&q;,&q;screening&q;:&q;jCARDS_acq_cui_desktop_consumer_application_decision&q;,&q;popup&q;:&q;jCARDS_acq_cui_content_modals&q;,&q;footerTnc&q;:&q;jCARDS_acq_cui_desktop_terms_and_conditions&q;,&q;cardChoice&q;:&q;jCARDS_acq_cui_desktop_card_choice&q;,&q;additionalCardOffer&q;:&q;jCARDS_acq_cui_desktop_additional_card_offer&q;,&q;existingUser&q;:&q;jCARDS_acq_cui_desktop_existing_card_holder&q;,&q;kiq&q;:&q;jCARDS_acq_cui_kiq&q;,&q;otp&q;:&q;jCARDS_acq_cui_desktop_one_time_password&q;,&q;decision&q;:&q;jCARDS_acq_cui_desktop_consumer_application_decision&q;,&q;error&q;:&q;jCARDS_acq_cui_system_failure&q;,&q;inq&q;:&q;jCARDS_acq_cui_desktop_inquiry_form&q;,&q;feeCard&q;:&q;jCARDS_acq_cui_desktop_fee_card_form&q;,&q;selfService&q;:&q;jCARDS_acq_cui_desktop_selfservice_form&q;,&q;preapp&q;:&q;jCARDS_acq_cui_desktop_prequalification_form&q;,&q;daoInq&q;:&q;jCARDS_acq_cui_desktop_inquiry_form&q;,&q;calc&q;:&q;jCARDS_acq_cui_landing_page&q;}},&q;api&q;:{&q;headers&q;:{&q;countryCode&q;:&q;US&q;,&q;businessCode&q;:&q;CRS&q;,&q;channelId&q;:&q;FACQ&q;,&q;client_id&q;:&q;75f257cc-9e96-49d7-8224-03638e4afa79&q;},&q;headers2&q;:{&q;countryCode&q;:&q;US&q;,&q;businessCode&q;:&q;CRS&q;,&q;channelId&q;:&q;FACQ&q;,&q;client_id&q;:&q;75f257cc-9e96-49d7-8224-03638e4afa79&q;},&q;creditUnfreezeApi&q;:{&q;experian&q;:&q;https://cpa.experian.com/&q;,&q;equifax&q;:&q;https://allow-access.equifax.com/status/block&q;},&q;tmxOrgId&q;:&q;530q7tul&q;,&q;host&q;:&q;https://citiretailservices.citibankonline.com/&q;,&q;path&q;:&q;gcgapi/prod/&q;,&q;launchEndPoints&q;:{&q;fetchPdfURL&q;:&q;v1/prelogin/retailCards/onboarding/applications/{sourceCode}/{langId}/pdfUrl&q;,&q;launchServiceURL&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/validation&q;,&q;contentServiceURL&q;:&q;v1/content/subBusinessID/BUSID/applicationID/CARDS/contentType/page_def/viewID/PAGEDEF?isStaticRequired=true&q;,&q;tncHtmlFromContent&q;:&q;public/v1/staticcms/USCRSGBL/Acq/TnC/PARTNER_SPECIFIC_PATH?isStaticRequired=true&q;,&q;cardImageFromContent&q;:&q;public/v1/staticcms/USCRSGBL/Acq/images/PARTNER_SPECIFIC_PATH&q;,&q;retrieveFieldListURL&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/displayFields/partnerFeatures/retrieve&q;},&q;emailAccuracyEndPoints&q;:{&q;validateMail&q;:&q;v1/contactUtility/edqData/emailValidation/retrieve&q;},&q;merchantIds&q;:{&q;PLCN_HOMEDEPOT&q;:&q;citi_thduc&q;,&q;PLOC_EXXONMOBIL&q;:&q;citi_exmoc&q;,&q;PLOC_SUNOCO&q;:&q;citi_sunoc&q;,&q;PLOC_SHELL&q;:&q;citi_shlpl&q;},&q;sessionTimerEndPoints&q;:{&q;stayAlive&q;:&q;v1/user/session&q;,&q;endSession&q;:&q;v1/user/auth/del&q;,&q;cookieClearance&q;:&q;api/v1/prelogin/retailCards/landingPage/applicationData/user/session/cookieClearance&q;},&q;ssrEndPoints&q;:{&q;inquiry&q;:&q;v1/retailCards/accounts/applications/dataInquiry/retrieve&q;,&q;submit&q;:&q;v1/retailCards/accounts/applications/userData&q;,&q;request&q;:&q;v1/retailCards/accounts/applications/status/inquiryAttempts/retrieve&q;},&q;flowEndPoints&q;:{&q;preapp&q;:{&q;launch&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/displayFields/partnerFeatures/retrieve&q;,&q;e2eKey&q;:&q;public/v1/security/e2e/key&q;,&q;submit&q;:&q;v1/prelogin/retailCards/onboarding/prequalApplication/submit&q;},&q;pq01&q;:{&q;launch&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/displayFields/partnerFeatures/retrieve&q;,&q;e2eKey&q;:&q;public/v1/security/e2e/key&q;,&q;submit&q;:&q;v1/prelogin/retailCards/onboarding/prequalApplication/eligibility/retrieve&q;},&q;unsol&q;:{&q;launch&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/displayFields/partnerFeatures/retrieve&q;,&q;e2eKey&q;:&q;public/v1/security/e2e/key&q;,&q;submit&q;:&q;v1/prelogin/retailCards/onboarding/applications/submission&q;,&q;initialHandShake&q;:&q;v1/prelogin/retailCards/accounts/applications/prefill/initiateHandshake/&q;,&q;mdnCall&q;:&q;v1/prelogin/retailCards/accounts/applications/prefill/mdn/&q;,&q;retrieveInstaIndentity&q;:&q;v1/prelogin/retailCards/accounts/applications/prefill/instaIdentity/retrieve&q;,&q;authenticateByRedirect&q;:&q;public/v1/digital/security/users/mobileAuth&q;,&q;demographic&q;:&q;public/v1/digital/security/users/prefill/demographic&q;,&q;instantLink&q;:&q;public/v1/digital/security/users/instantLink&q;,&q;buildOffer&q;:&q;v1/prelogin/retailCards/onboarding/prequalApplication/eligibility/retrieve&q;,&q;saveforLater&q;:&q;v1/prelogin/retailCards/onboarding/prequalApplication/presentedData/retrieve&q;,&q;updateSession&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/user/session&q;,&q;offerSelection&q;:&q;v1/retailCards/onboarding/applications/offerChoice&q;},&q;prequal&q;:{&q;launch&q;:&q;v1/prelogin/retailCards/landingPage/applicationData/displayFields/partnerFeatures/retrieve&q;,&q;e2eKey&q;:&q;public/v1/security/e2e/key&q;,&q;submit&q;:&q;v1/prelogin/retail

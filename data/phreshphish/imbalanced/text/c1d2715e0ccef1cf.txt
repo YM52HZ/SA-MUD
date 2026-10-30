@@ -1,0 +1,80 @@
+<title>JavaScript | MDN</title>
+<a href="/users/fxa/login/authenticate/?next=%2Fja%2Fdocs%2FWeb%2FJavaScript" class="login-link" rel="nofollow">Log in</a>
+<a href="/users/fxa/login/authenticate/?next=%2Fja%2Fdocs%2FWeb%2FJavaScript" target="_self" rel="nofollow" class="button primary mdn-plus-subscribe-link"><span class="button-wrap">Sign up for free</span></a>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-36116321-5"></script>
+<meta property="og:url" content="https://developer.mozilla.org/ja/docs/Web/JavaScript">
+<meta property="og:title" content="JavaScript | MDN">
+<meta property="og:description" content="JavaScript (JS) は軽量でインタープリター型（あるいは実行時コンパイルされる）第一級関数を備えたプログラミング言語です。ウェブページでよく使用されるスクリプト言語として知られ、多くのブラウザー以外の環境、例えば Node.js や Apache CouchDB や Adobe Acrobat などでも使用されています。 JavaScript はプロトタイプベースで、マルチパラダイムで、シングルスレッドで、動的な言語であり、オブジェクト指向、命令型、宣言型（関数プログラミングなど）といったスタイルに対応しています。">
+<meta property="og:image" content="https://developer.mozilla.org/mdn-social-share.d893525a4fb5fb1f67a2.png">
+<form action="/ja/search" class="search-form search-widget" id="top-nav-search-form" role="search">
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="top-nav-search-menu" aria-expanded="false" aria-labelledby="top-nav-search-label" autocomplete="off" id="top-nav-search-input" role="combobox" type="search" class="search-input-field" name="q" placeholder="   " required="" value="">
+<button type="submit" class="button action has-icon search-button"><span class="button-wrap"><span class="icon icon-search "></span><span class="visually-hidden">Search</span></span></button>
+</form>
+<main id="content" class="main-content  ">
+<article class="main-page-content" lang="ja">
+<header><h1>JavaScript</h1></header>
+<div class="section-content"><p><strong>JavaScript</strong> (<strong>JS</strong>) は軽量でインタープリター型（あるいは<a href="https://ja.wikipedia.org/wiki/実行時コンパイラ" class="external" target="_blank">実行時</a>コンパイルされる）<a href="/ja/docs/Glossary/First-class_Function">第一級関数</a>を備えたプログラミング言語です。ウェブページでよく使用されるスクリプト言語として知られ、<a href="https://ja.wikipedia.org/wiki/JavaScript#その他の環境での利用" class="external" target="_blank">多くのブラウザー以外の環境</a>、例えば <a href="/ja/docs/Glossary/Node.js">Node.js</a> や <a href="https://couchdb.apache.org/
+### 
+
+#### JavaScript 概述
+- **名称**: JavaScript (JS)
+- **类型**: 轻量级、解释型（或运行时编译）、第一类函数的编程语言
+- **用途**: 常用于网页脚本语言，也可在多种环境中使用，如 Node.js、Apache CouchDB、Adobe Acrobat 等。
+- **特性**:
+  - 原型基础
+  - 多范式
+  - 单线程
+  - 动态类型
+  - 支持面向对象、命令式、声明式（如函数式编程）风格
+
+#### 动态功能
+- 构建运行时对象
+- 可变参数列表
+- 函数变量
+- 动态脚本创建（使用 `eval`）
+- 对象内包（使用 `for...in` 和 `Object` 实用工具）
+- 源代码恢复（使用 `toString()`）
+
+#### 规范
+- **ECMAScript 语言规范**: [ECMAScript Language Specification](https://tc39.es/ecma262/)
+- **国际化 API 规范**: [ECMAScript Internationalization API specification (ECMA-402)](https://tc39.es/ecma402/)
+- **新功能提案**: [ECMAScript 的新功能提案](https://github.com/tc39/proposals)
+
+#### 学习资源
+- **JavaScript 文档**:
+  - [JavaScript 指南](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide)
+  - [JavaScript 参考](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
+- **JavaScript 技术概述**: [JavaScript 技术概要](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/JavaScript_technologies_overview)
+
+#### 教程
+- **完全的初学者**:
+  - [JavaScript 学习区域的主题](https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Scripting)
+  - 模块包括:
+    - [JavaScript 的第一步](https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Scripting)
+    - [JavaScript 的构成要素](https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Scripting)
+    - [JavaScript 的对象的介绍](https://developer.mozilla.org/ja/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects)
+    - [非同步 JavaScript](https://developer.mozilla.org/ja/docs/Learn_web_development/Extensions/Async_JS)
+    - [客户端 Web API](https://developer.mozilla.org/ja/docs/Learn_web_development/Extensions/Client-side_APIs)
+
+#### 中级学习
+- [客户端 JavaScript 框架的理解](https://developer.mozilla.org/ja/docs/Learn_web_development/Core/Frameworks_libraries)
+- [JavaScript 语言概述](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Language_overview)
+- [JavaScript 的数据结构](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Data_structures)
+- [等值比较和同一性](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness)
+- [属性的列举和所有权](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties)
+- [闭包](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Closures)
+
+#### 高级学习
+- [继承和原型链](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain)
+- [内存管理](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Memory_management)
+- [事件循环](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Execution_model)
+
+#### 参考
+- [JavaScript 参考文档](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
+- 标准对象、表达式和运算符、语句和声明、函数、类等的详细信息。
+
+#### 最后修改
+- **日期**: 2025年3月21日
+- **贡献者**: [MDN contributors](https://developer.mozilla.org/ja/docs/Web/JavaScript/contributors.txt)
+and_operators\">式と演算子</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Numbers_and_strings\">数値と文字列</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Representing_dates_times\">日付と時刻の表現</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Regular_expressions\">正規表現</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Indexed_collections\">インデックス付きコレクション</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Keyed_collections\">キー付きコレクション</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Working_with_objects\">オブジェクトの利用</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Using_classes\">クラスの使用</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Using_promises\">プロミスの使用</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Typed_arrays\">JavaScript 型付き配列</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Iterators_and_generators\">イテレーターとジェネレーター</a></li><li><a href=\"/en-US/docs/Web/JavaScript/Guide/Resource_management\" class=\"only-in-en-us\">リソース管理</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Internationalization\">国際化</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Modules\">JavaScript モジュール</a></li></ol></details></li><li><details><summary><span>中級編</span></summary><ol><li><a href=\"/ja/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects\">Advanced JavaScript objects</a></li><li><a href=\"/ja/docs/Learn_web_development/Extensions/Async_JS\">Asynchronous JavaScript</a></li><li><a href=\"/ja/docs/Learn_web_development/Extensions/Client-side_APIs\">Client-side web APIs</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Language_overview\">言語概要</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Data_structures\">JavaScript のデータ構造</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness\">等値比較と同一性</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties\">プロパティの列挙可能性と所有権</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Closures\">クロージャ</a></li></ol></details></li><li><details><summary><span>上級編</span></summary><ol><li><a href=\"/ja/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain\">継承とプロトタイプチェーン</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Meta_programming\">メタプログラミング</a></li><li><a href=\"/ja/docs/Web/JavaScript/Guide/Memory_management\">メモリー管理</a></li></ol></details></li><li class=\"section\"><a href=\"/ja/docs/Web/JavaScript/Reference\">リファレンス</a></li><li><details><summary><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects\">組み込みオブジェクト</a></summary><ol><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/AggregateError\">AggregateError</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Array\">Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer\">ArrayBuffer</a></li><li><a href=\"/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncDisposableStack\" class=\"only-in-en-us\">AsyncDisposableStack</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/AsyncFunction\">AsyncFunction</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator\">AsyncGenerator</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/AsyncGeneratorFunction\">AsyncGeneratorFunction</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/AsyncIterator\">AsyncIterator</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Atomics\">Atomics</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/BigInt\">BigInt</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/BigInt64Array\">BigInt64Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/BigUint64Array\">BigUint64Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Boolean\">Boolean</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/DataView\">DataView</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Date\">Date</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/decodeURI\">decodeURI()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/decodeURIComponent\">decodeURIComponent()</a></li><li><a href=\"/en-US/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack\" class=\"only-in-en-us\">DisposableStack</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/encodeURI\">encodeURI()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent\">encodeURIComponent()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Error\">Error</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/escape\">escape()</a><abbr class=\"icon icon-deprecated\" title=\"Deprecated. Not for use in new websites.\">\n<span class=\"visually-hidden\">非推奨;</span>\n</abbr></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/eval\">eval()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/EvalError\">EvalError</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/FinalizationRegistry\">FinalizationRegistry</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Float16Array\">Float16Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Float32Array\">Float32Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Float64Array\">Float64Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Function\">Function</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Generator\">Generator</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/GeneratorFunction\">GeneratorFunction</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/globalThis\">globalThis</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Infinity\">Infinity</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Int8Array\">Int8Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Int16Array\">Int16Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Int32Array\">Int32Array</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/InternalError\">InternalError</a><abbr class=\"icon icon-nonstandard\" title=\"Non-standard. Check cross-browser support before using.\">\n<span class=\"visually-hidden\">非標準</span>\n</abbr></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Intl\">Intl</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/isFinite\">isFinite()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/isNaN\">isNaN()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Iterator\">Iterator</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON\">JSON</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Map\">Map</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Math\">Math</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/NaN\">NaN</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Number\">Number</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Object\">Object</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/parseFloat\">parseFloat()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/parseInt\">parseInt()</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Promise\">Promise</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Proxy\">Proxy</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/RangeError\">RangeError</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/ReferenceError\">ReferenceError</a></li><li><a href=\"/ja/docs/Web/JavaScript/Reference/Global_Objects/Reflect\">Reflect</a></li><li>
+<title>JavaScript</title>

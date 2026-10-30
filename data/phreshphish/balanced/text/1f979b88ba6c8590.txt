@@ -1,0 +1,342 @@
+<html lang="en"><head><style id="__funBackdropStyles">.fun-widget-backdrop-holder {
+  left: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  transition: opacity 0.2s ease-in-out !important;
+  transform: translateZ(99px) !important;
+  animation: fun-widget-backdrop 0.2s ease-in-out !important;
+}
+
+.fun-widget-backdrop {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  animation:
+    fun-widget-backdrop-rotate 1.5s infinite linear,
+    fun-widget-backdrop-fadein 0.6s ease-in-out !important;
+  padding: 0 !important;
+  margin: -30px 0 0 -30px !important;
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+  height: 60px !important;
+  min-height: 60px !important;
+  max-height: 60px !important;
+  border-radius: 50% !important;
+  border: 4px solid !important;
+  border-color: #e3e3e3 #e3e3e3 #666666 #666666 !important;
+}
+
+@keyframes fun-widget-backdrop {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-fadein {
+  0% {
+    opacity: 0;
+  }
+  33% {
+    opacity: 0;
+  }
+  66% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-rotate {
+  0% {
+    rotate: 0deg;
+  }
+  100% {
+    rotate: 359deg;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9wcmVsb2FkZXIvYmFja2Ryb3AuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0Usa0JBQWtCO0VBQ2xCLGlCQUFpQjtFQUNqQixvQkFBb0I7RUFDcEIsbUJBQW1CO0VBQ25CLHNCQUFzQjtFQUN0Qix1QkFBdUI7RUFDdkIseUJBQXlCO0VBQ3pCLDBCQUEwQjtFQUMxQiw4QkFBOEI7RUFDOUIsK0NBQStDO0VBQy9DLHNDQUFzQztFQUN0QywwREFBMEQ7QUFDNUQ7O0FBRUE7RUFDRSw2QkFBNkI7RUFDN0Isb0JBQW9CO0VBQ3BCLG1CQUFtQjtFQUNuQjs7MERBRXdEO0VBQ3hELHFCQUFxQjtFQUNyQixrQ0FBa0M7RUFDbEMsc0JBQXNCO0VBQ3RCLDBCQUEwQjtFQUMxQiwwQkFBMEI7RUFDMUIsdUJBQXVCO0VBQ3ZCLDJCQUEyQjtFQUMzQiwyQkFBMkI7RUFDM0IsNkJBQTZCO0VBQzdCLDRCQUE0QjtFQUM1Qix3REFBd0Q7QUFDMUQ7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0FBQ0Y7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0VBQ0E7SUFDRSxVQUFVO0VBQ1o7RUFDQTtJQUNFLFVBQVU7RUFDWjtBQUNGOztBQUVBO0VBQ0U7SUFDRSxZQUFZO0VBQ2Q7RUFDQTtJQUNFLGNBQWM7RUFDaEI7QUFDRiIsInNvdXJjZXNDb250ZW50IjpbIi5mdW4td2lkZ2V0LWJhY2tkcm9wLWhvbGRlciB7XG4gIGxlZnQ6IDAgIWltcG9ydGFudDtcbiAgdG9wOiAwICFpbXBvcnRhbnQ7XG4gIGJvdHRvbTogMCAhaW1wb3J0YW50O1xuICByaWdodDogMCAhaW1wb3J0YW50O1xuICB3aWR0aDogMTAwJSAhaW1wb3J0YW50O1xuICBoZWlnaHQ6IDEwMCUgIWltcG9ydGFudDtcbiAgZGlzcGxheTogYmxvY2sgIWltcG9ydGFudDtcbiAgcG9zaXRpb246IGZpeGVkICFpbXBvcnRhbnQ7XG4gIHotaW5kZXg6IDIxNDc0ODM2NDYgIWltcG9ydGFudDtcbiAgdHJhbnNpdGlvbjogb3BhY2l0eSAwLjJzIGVhc2UtaW4tb3V0ICFpbXBvcnRhbnQ7XG4gIHRyYW5zZm9ybTogdHJhbnNsYXRlWig5OXB4KSAhaW1wb3J0YW50O1xuICBhbmltYXRpb246IGZ1bi13aWRnZXQtYmFja2Ryb3AgMC4ycyBlYXNlLWluLW91dCAhaW1wb3J0YW50O1xufVxuXG4uZnVuLXdpZGdldC1iYWNrZHJvcCB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZSAhaW1wb3J0YW50O1xuICBsZWZ0OiA1MCUgIWltcG9ydGFudDtcbiAgdG9wOiA1MCUgIWltcG9ydGFudDtcbiAgYW5pbWF0aW9uOlxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3Atcm90YXRlIDEuNXMgaW5maW5pdGUgbGluZWFyLFxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3AtZmFkZWluIDAuNnMgZWFzZS1pbi1vdXQgIWltcG9ydGFudDtcbiAgcGFkZGluZzogMCAhaW1wb3J0YW50O1xuICBtYXJnaW46IC0zMHB4IDAgMCAtMzBweCAhaW1wb3J0YW50O1xuICB3aWR0aDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4td2lkdGg6IDYwcHggIWltcG9ydGFudDtcbiAgbWF4LXdpZHRoOiA2MHB4ICFpbXBvcnRhbnQ7XG4gIGhlaWdodDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4taGVpZ2h0OiA2MHB4ICFpbXBvcnRhbnQ7XG4gIG1heC1oZWlnaHQ6IDYwcHggIWltcG9ydGFudDtcbiAgYm9yZGVyLXJhZGl1czogNTAlICFpbXBvcnRhbnQ7XG4gIGJvcmRlcjogNHB4IHNvbGlkICFpbXBvcnRhbnQ7XG4gIGJvcmRlci1jb2xvcjogI2UzZTNlMyAjZTNlM2UzICM2NjY2NjYgIzY2NjY2NiAhaW1wb3J0YW50O1xufVxuXG5Aa2V5ZnJhbWVzIGZ1bi13aWRnZXQtYmFja2Ryb3Age1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAxMDAlIHtcbiAgICBvcGFjaXR5OiAxO1xuICB9XG59XG5cbkBrZXlmcmFtZXMgZnVuLXdpZGdldC1iYWNrZHJvcC1mYWRlaW4ge1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAzMyUge1xuICAgIG9wYWNpdHk6IDA7XG4gIH1cbiAgNjYlIHtcbiAgICBvcGFjaXR5OiAwO1xuICB9XG4gIDEwMCUge1xuICAgIG9wYWNpdHk6IDE7XG4gIH1cbn1cblxuQGtleWZyYW1lcyBmdW4td2lkZ2V0LWJhY2tkcm9wLXJvdGF0ZSB7XG4gIDAlIHtcbiAgICByb3RhdGU6IDBkZWc7XG4gIH1cbiAgMTAwJSB7XG4gICAgcm90YXRlOiAzNTlkZWc7XG4gIH1cbn1cbiJdLCJzb3VyY2VSb290IjoiIn0= */</style>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<meta name="description" content="The Rail Passengers Association is the largest national organization that serves as a voice for the more than 40 million rail passengers in the US. Our mission is to improve and expand conventional intercity &amp; regional passenger train services, support higher speed rail initiatives, increase connectivity among all forms of transportation and ensure safety for our country's trains and passengers.">
+	<title>Home - Rail Passengers Association</title>
+	<link rel="stylesheet" href="/site/templates/assets/css/main.css">
+	<link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png?v=eE5MKaqdA5">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png?v=eE5MKaqdA5">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16x16.png?v=eE5MKaqdA5">
+<link rel="manifest" href="/favicons/manifest.json?v=eE5MKaqdA5">
+<link rel="mask-icon" href="/favicons/safari-pinned-tab.svg?v=eE5MKaqdA5" color="#5ba2d5">
+<link rel="shortcut icon" href="/favicons/favicon.ico?v=eE5MKaqdA5">
+<meta name="msapplication-TileColor" content="#2b5797">
+<meta name="msapplication-TileImage" content="/favicons/mstile-144x144.png?v=eE5MKaqdA5">
+<meta name="msapplication-config" content="/favicons/browserconfig.xml?v=eE5MKaqdA5">
+<meta name="theme-color" content="#ffffff">
+	
+<link rel="image_src" href="https://www.railpassengers.org/site/templates/img/logo_rail_passengers--on-blue.png">
+<meta property="og:url" content="https://www.railpassengers.org/">
+<meta property="og:title" content="Stand Up for A Connected America! | Rail Passengers Association">
+<meta property="og:description" content="The Rail Passengers Association is the largest national organization that serves as a voice for the more than 40 million rail passengers in the US. Our mission is to improve and expand conventional intercity &amp; regional passenger train services, support higher speed rail initiatives, increase connectivity among all forms of transportation and ensure safety for our country's trains and passengers.">
+<meta property="og:image" content="https://www.railpassengers.org/site/templates/img/logo_rail_passengers--on-blue.png">
+
+	<!-- Fundraise Up: world-class checkout experience for serious online fundraising -->
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-HR963455G1&amp;cx=c&amp;_slc=1"></script><script async="" src="//www.google-analytics.com/analytics.js"></script><script async="" src="https://cdn.fundraiseup.com/widget/AJYBTGFD"></script><script>(function(w,d,s,n,a){if(!w[n]){var l='call,catch,on,once,set,then,track'
+.split(','),i,o=function(n){return'function'==typeof n?o.l.push([arguments])&&o
+:function(){return o.l.push([n,arguments])&&o}},t=d.getElementsByTagName(s)[0],
+j=d.createElement(s);j.async=!0;j.src='https://cdn.fundraiseup.com/widget/'+a;
+t.parentNode.insertBefore(j,t);o.s=Date.now();o.v=4;o.h=w.location.href;o.l=[];
+for(i=0;i<7;i++)o[l[i]]=o(l[i]);w[n]=o}
+})(window,document,'script','FundraiseUp','AJYBTGFD');</script>
+<!-- End Fundraise Up -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-63594802-1', 'auto');
+  ga('send', 'pageview');
+
+</s
+hat_we_are__copy">
+								Improved &amp; expanded passenger train services
+							</p>
+						</div>
+					
+						<div class="what_we_are__item">
+							<img class="what_we_are__img" src="/site/assets/files/12640/what_we_are_img-2.svg" alt="">
+							<p class="what_we_are__copy">
+								Higher speed rail initiatives
+							</p>
+						</div>
+					
+						<div class="what_we_are__item">
+							<img class="what_we_are__img" src="/site/assets/files/12641/what_we_are_img-3.svg" alt="">
+							<p class="what_we_are__copy">
+								Increased connectivity among all forms of transportation
+							</p>
+						</div>
+					
+						<div class="what_we_are__item">
+							<img class="what_we_are__img" src="/site/assets/files/12642/what_we_are_img-4.svg" alt="">
+							<p class="what_we_are__copy">
+								The safety of our nation's trains and passengers
+							</p>
+						</div>
+							</div>
+	</div>
+</section>
+		</div>
+	
+		<div class="content_landing__item">
+			
+<section class="stats">
+	<div class="container">
+		
+		<div class="row">
+			<div class="col-lg-6 pl-0 pr-0">
+				
+				<div class="stats__title-container d-flex align-items-center">
+					<h3 class="stats__title">
+						It is essential that we defend and fight for a modern, national passenger rail network					</h3>
+				</div>
+				
+				<div class="row">
+					<div class="col-md-6 pl-0 pr-0">
+						<img class="stats__img w-100" src="/site/assets/files/12643/0098e0c4-33d9-4f7c-86d9-ee7043bd1063-8318-00002e3bc88da7b1.325x325.png" alt="">
+					</div>
+					<div class="col-md-6 pl-0 pr-0">
+						<div class="stats__box bg-terciary d-flex flex-column align-items-center justify-content-center text-center">
+							<h4 class="stats__box-title text-white">
+								8.8 billion hours							</h4>
+							<p class="stats__box-copy text-white">
+								how much time Americans waste each year due to congestion on urban roads							</p>
+						</div>
+					</div>
+				</div>
+				
+				<div class="row stats__row">
+					
+					<div class="col-md-6 pl-0 pr-0 order-12 order-md-1">
+						<div class="stats__box bg-primary-color d-flex flex-column align-items-center justify-content-center text-center">
+							<h4 class="stats__box-title text-white">
+								3.3 billion gallons							</h4>
+							<p class="stats__box-copy text-white">
+								how much extra fuel is burned annually crawling in traffic							</p>
+						</div>
+					</div>
+					
+					<div class="col-md-6 pl-0 pr-0 order-1 order-md-12">
+						<img class="stats__img w-100" src="/site/assets/files/12643/ee0d4789-6b78-49b8-afd9-6da222ee003c-8318-00002e3b935ccdfb.325x325.png" alt="">
+					</div>
+				</div>
+			</div>
+			
+			<div class="stats__right-side col-lg-6 pl-0 pr-0">
+				<div class="row">
+					
+					<div class="stats__right-side-box-and-image col-md-6 pl-0 pr-0 d-flex flex-column">
+						<div class="stats__box bg-primary-color d-flex flex-column align-items-center justify-content-center text-center order-12 order-lg-1">
+							<h4 class="stats__box-title text-white">
+								$166 billion							</h4>
+							<p class="stats__box-copy text-white">
+								the annual cost of congestion to Americans							</p>
+						</div>
+						<img class="stats__img w-100 order-1 order-lg-12" src="/site/assets/files/12643/286fd929-a0c5-421b-8172-1b5fc4640cdd-8318-00002e3be1ee8d61.325x325.png" alt="">
+					</div>
+					
+					<div class="col-md-6 pl-0 pr-0">
+						<img class="stats__img--state-large w-100" src="/site/assets/files/12643/566ee7f4-64df-42ee-a173-0f6a65419d4d-8318-00002e3b8a05fb61.325x650.png" alt="">
+					</div>
+				</div>
+				
+				<div class="row stats__text-and-cta">
+					<p class="stats__text-and-cta-copy">
+						There is a lack of leadership in developing world class passenger trains in America. And our transit system is failing to meet growing demand. With your support, we can build a rail network that serves all Americans.					</p>
+					<div class="stats__text-and-cta-container d-md-flex align-items-center justify-content-start w-100">
+						
+									<a class="stats__text-and-cta-btn btn btn--state-secondary d-flex align-items-center justify-content-center" href="/all-aboard/donate/">
+										Donate
+									</a>
+													</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+		</div>
+	
+		<div class="content_landing__item">
+			
+<section class="become_a_member">
+	<div class="container">
+		<div class="row">
+			
+			<div class="become_a_member__left-side col-lg-6 bg-terciary d-flex justify-content-center flex-column order-12 order-lg-1 text-center text-lg-left">
+				
+				<h4 class="become_a_member__title text-white">
+					For the cost of one latte a month, you can help us improve America’s rail system and enjoy these exclusive member benefits.
+				</h4>
+				
+				<div class="become_a_member__content">
+					<div class="become_a_member__content-item">
+						<h5 class="become_a_member__content-item-title text-capitalize text-white">
+							Amtrak Rail fare discounts
+						</h5>
+						<p class="become_a_member__content-item-copy">
+							10% off Amtrak fares and up to 20% off select regional railways
+						</p>
+					</div>
+					<div class="become_a_member__content-item">
+						<h5 class="become_a_member__content-item-title text-capitalize text-white">
+							Travel Deals
+						</h5>
+						<p class="become_a_member__content-item-copy">
+							Discounts and special offers on hotels, theme parks, and more
+						</p>
+					</div>
+					<div class="become_a_member__content-item">
+						<h5 class="become_a_member__content-item-title text-capitalize text-white">
+							Exclusive content
+						</h5>
+						<p class="become_a_member__content-item-copy">
+							Access to our newsletter and the Rail Passengers staff
+						</p>
+					</div>
+				</div>
+				
+				<div class="become_a_member__cta-container d-flex align-items-center flex-column flex-xl-row">
+					<a href="/all-aboard/join/" class="become_a_member__cta btn btn--state-primary">
+						Become a member
+					</a>
+					<div class="become_a_member__cta-link d-flex align-items-center">
+						<h6 class="become_a_member__cta-link-copy text-white">
+							or
+						</h6>
+						<a class="become_a_member__cta-link-main text-underline text-white" href="/all-aboard/donate/">
+							Make a Donation
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-6 pl-0 pr-0 order-1 order-lg-12 become_a_member__img-container">
+				<img class="w-100 h-100 d-sm-none" src="/site/templates/assets/img/home/become_a_member/become_a_member__img.jpg" alt="Become a member">
+				<div class="become_a_member__img w-100 h-100 d-none-sm-block"></div>
+			</div>
+		</div>
+	</div>
+</section>
+		</div>
+	
+		<div class="content_landing__item">
+			
+<section class="our_impact">
+	<div class="container text-center">
+		
+		<div class="our_impact__title-container">
+			<h2 class="our_impact__title">
+				Our Impact			</h2>
+			<p class="our_impact__copy">
+				We're making a difference for rail passengers across the United States.			</p>
+		</div>
+		
+		<div class="our_impact__content">
+			<div class="row justify-content-between">
+				
+							<div class="our_impact__item col-md-4 pl-0 text-left">
+								<a href="/resources/reports/" title="Reports">
+									<img class="our_impact__item-img w-100" src="/site/assets/files/5819/autumn-leaves.406x228.jpg" alt="" title="">
+									<h5 class="our_impact__item-title">
+										Reports
+									</h5>
+								</a>
+							</div>
+						
+							<div class="our_impact__item col-md-4 pl-0 text-left">
+								<a href="/happening-now/news/blog/this-is-how-grassroots-works/" title="THIS Is How Grassroots Works!">
+									<img class="our_impact__item-img w-100" src="/site/assets/files/1052/db2efbd9-d1de-404f-9a29-65fa13d8711f_-_josh_s.406x228.jpeg" alt="" title="Colorado River from the California Zephyr, Member Josh S.">
+									<h5 class="our_impact__item-title">
+										THIS Is How Grassroots Works!
+									</h5>
+								</a>
+							</div>
+						
+							<div class="our_impact__item col-md-4 pl-0 text-left">
+								<a href="/happening-now/news/rele
+0-1.39-.26A13 13 0 0 0 115 39a12 12 0 0 0-2.3.22 8.1 8.1 0 0 0-2.42 1 3.37 3.37 0 0 0-1.69 1.93 11 11 0 0 0-.36 3.12v7a5.8 5.8 0 0 0 .85 3.43 5.4 5.4 0 0 0 2.25 1.73m14.01-18.25v18.64h3.94v-8.31h5.03v8.31h3.94V39.18h-3.94v7.18h-5.03v-7.18zm24.21 14.12 1.12 4.52h4.05l-4.23-18.64h-5.89l-3.88 18.64h4l1-4.52Zm-2.07-10.89 1.5 7.91h-2.8ZM169.1 48a3.2 3.2 0 0 0 .9-1.4 5.8 5.8 0 0 0 .26-1.71 6.5 6.5 0 0 0-.06-.92 7 7 0 0 0-.2-.88 4.3 4.3 0 0 0-.38-1 7 7 0 0 0-.68-1.08 4 4 0 0 0-2.59-1.49 23 23 0 0 0-4.55-.38h-4.28v18.68h3.94v-7.39h2.44a1.36 1.36 0 0 1 1.35.91 5.9 5.9 0 0 1 .39 2.31l.09 2.05a7 7 0 0 0 .09 1q.09.6.18 1.08h4.26a9 9 0 0 1-.32-2.31v-2.02a8.4 8.4 0 0 0-.36-2.71 3.5 3.5 0 0 0-1.37-1.74 1.1 1.1 0 0 0 .47-.32Zm-3.25-1.86a2.43 2.43 0 0 1-.85.89 2.1 2.1 0 0 1-1 .22h-2.51v-5.03h.68a9 9 0 0 1 1.09.07c.39 0 .76.1 1.09.16a2.44 2.44 0 0 1 1.38.79 2.55 2.55 0 0 1 .47 1.65 2.23 2.23 0 0 1-.35 1.28Zm8.43-6.96h3.95v18.64h-3.95zm14.79 18.69v-15.6h4.06v-3.04h-12.22v3.04h4.21v15.6zm15.6-.05v-6.64l5.29-12h-4.2l-3.05 7.62-3.05-7.62h-4.22l5.29 12.01v6.63zm25.28.01 4.32-.01V39.18h-3.94v12.19l-5.4-12.19h-4.36v18.64h3.94V45.59zm15.91-4.53 1.14 4.52h4l-4.2-18.64h-5.89L237 57.82h4l1-4.52Zm-2.07-10.89 1.5 7.91h-2.8Zm22.61-3.23h-4.15l-2.98 14.05-3.07-14.05h-4.23l4.69 18.64h5.33zm2.79 0h3.95v18.64h-3.95zm11.4 5.82a5 5 0 0 1 .25-1.66 1.76 1.76 0 0 1 .88-1 3.45 3.45 0 0 1 1.57-.32 4.1 4.1 0 0 1 1.49.29 1.57 1.57 0 0 1 1 1 7.4 7.4 0 0 1 .24 2.15h3.93l-.05-1.66a3.6 3.6 0 0 0-.14-.9c-.08-.34-.22-.76-.39-1.27a3.51 3.51 0 0 0-2.56-2.11 12.4 12.4 0 0 0-3.37-.58 9 9 0 0 0-1.13.07c-.4 0-.78.1-1.13.17a8.8 8.8 0 0 0-2.51 1 3.26 3.26 0 0 0-1.67 1.9 11 11 0 0 0-.36 3.12v7a7 7 0 0 0 .65 3.1 3.88 3.88 0 0 0 2 1.89 15 15 0 0 0 2 .74 7 7 0 0 0 1.57.15L284 58a4.15 4.15 0 0 0 2.93-1.83l2.78 1.71V47.35h-6.83v3H286v1.85a8 8 0 0 1-.17 1.49 1.41 1.41 0 0 1-1 1.11 4.4 4.4 0 0 1-1.35.27 3.74 3.74 0 0 1-1.78-.41 1.72 1.72 0 0 1-.94-1.12 8 8 0 0 1-.17-1.86zm20.91 8.3 1.11 4.52h4.06l-4.23-18.64h-5.89l-3.88 18.64h4l.95-4.52Zm-2.07-10.89 1.5 7.91h-2.81Zm15.87 15.46v-15.6h4.06v-3.04h-12.21v3.04h4.21v15.6zm13.35.18c2.64 0 4.4-.59 5.3-1.79a8 8 0 0 0 1.34-4.88v-5.81a7.75 7.75 0 0 0-1.36-4.87q-1.35-1.76-5.28-1.75a8 8 0 0 0-4.9 1.34Q322 41.64 322 45.57v5.81a8.07 8.07 0 0 0 1.32 4.86q1.33 1.82 5.33 1.81m-2.71-13.3a3.3 3.3 0 0 1 .55-2.15 3.81 3.81 0 0 1 4.3 0 3.35 3.35 0 0 1 .55 2.14v7.43a3.27 3.27 0 0 1-.59 2.14 2.65 2.65 0 0 1-2.11.7 2.73 2.73 0 0 1-2.15-.65 3.6 3.6 0 0 1-.55-2.19Zm24.42-3.7a4 4 0 0 0-2.59-1.49 23 23 0 0 0-4.55-.38h-4.28v18.64h3.95v-7.39h2.43a1.36 1.36 0 0 1 1.35.91 5.9 5.9 0 0 1 .39 2.31l.09 2.05a7 7 0 0 0 .09 1q.09.6.18 1.08h4.26a9.5 9.5 0 0 1-.32-2.31v-2.02a8.4 8.4 0 0 0-.36-2.71 3.5 3.5 0 0 0-1.39-1.74 1.1 1.1 0 0 0 .47-.32l.42-.64a3.2 3.2 0 0 0 .92-1.43 5.8 5.8 0 0 0 .26-1.71 6.5 6.5 0 0 0-.06-.92 7 7 0 0 0-.19-.88 5 5 0 0 0-.39-1 7 7 0 0 0-.68-1.05m-3.11 5.12a2.43 2.43 0 0 1-.85.89 2.1 2.1 0 0 1-1 .22h-2.5v-5.06h.68a9 9 0 0 1 1.08.07c.4 0 .76.1 1.09.16a2.47 2.47 0 0 1 1.39.79 2.55 2.55 0 0 1 .46 1.65 2.16 2.16 0 0 1-.35 1.28"></path><path d="M360.12 0H.12A.12.12 0 0 0 0 .12v92.4a.12.12 0 0 0 .12.12h360a.12.12 0 0 0 .12-.12V.12a.12.12 0 0 0-.12-.12M20.44.24l6.07 14.96L11.38.24ZM.24.24h.39a.3.3 0 0 0 0 .08l5.26 8a.34.34 0 0 0 .16.13l.33.14v.05L.24 10Zm0 10.81 6.11-1.3 19.58 8H.24Zm0 15.23 6.05 1.32L.24 37Zm0 12.33a.35.35 0 0 0 .26-.15L7.22 28.3 26.66 20 .24 46.39Zm0 14.8a.5.5 0 0 0 .16 0l2.41-1.57 16.74-10.78 7.35 33.81 1.1 5.19A61.2 61.2 0 0 1 .37 73H.24Zm0 20.3a62.1 62.1 0 0 0 27.89 7.08l.38 1.86A62.9 62.9 0 0 1 .36 75.87H.24ZM28.67 92.4H.24V76.61a63.66 63.66 0 0 0 28.43 6.77Zm0-12.81-1.06-4.88-7-33.8 8.06-19.71ZM90.7.24a64.8 64.8 0 0 1 2.49 17.55l-1.86-.41A63 63 0 0 0 88.76.24Zm-39 26.53L32 18.58h58.06Zm38.9-7.55a61.9 61.9 0 0 1-17.33 41.94L62.74 44.9l-11-17.22ZM45.68 35.45l26.2 26.47-2.33-1.51-30.49-20.16L31 20.58Zm-7.23 5.69L69.15 61l2.58 1.7A61.16 61.16 0 0 1 30 80.05Zm33.89 22 1.6 1.05a63.78 63.78 0 0 1-44.48 18.47l.41-1.88a61.88 61.88 0 0 0 42.47-17.66Zm1.34-1.34a62.7 62.7 0 0 0 17.64-42.74l1.87-.41a64.53 64.53 0 0 1-18.47 44.74ZM57.25.31V.24H88a62 62 0 0 1 2.59 17L51.85 8.76Zm-10 .06s0-.08.06-.13h8.89l-5.07 7.89-19.72 8.12ZM29.39.24h6.26l-6.26 14.94ZM360 92.4H29.39v-9a64.5 64.5 0 0 0 45.16-18.8l.2.13a.36.36 0 0 0 .2.06.4.4 0 0 0 .25-.1.36.36 0 0 0 0-.46l-.13-.2a65.25 65.25 0 0 0 18.84-45.45H125a.36.36 0 0 0 0-.72H94A66 66 0 0 0 91.45.24H360Z"></path></g></svg>				</a>
+			</div>
+		</div>
+	</div>
+	<!-- Mobile buttons -->
+	<div class="footer__mobile-container d-flex d-sm-none justify-content-between" id="mobile_footer_buttons">
+		
+				<a href="/all-aboard/join/" class="footer__mobile-btn btn btn--state-secondary text-uppercase">
+					Join Us
+				</a>
+			
+				<a href="/all-aboard/donate/" class="footer__mobile-btn btn btn--state-secondary text-uppercase">
+					Donate
+				</a>
+				</div>
+	<script type="text/javascript" src="/site/templates/assets/js/jquery-3.4.1.min.js"></script>
+	<script type="text/javascript" src="/site/templates/assets/js/slick.min.js"></script>
+	<script type="text/javascript" src="/site/templates/assets/js/main.js"></script>
+</footer>
+	<div class="scripts">
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.1/js.cookie.min.js"></script>
+		<script src="/site/templates/scripts/main.js"></script>
+	</div>
+
+
+</body><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/bfbe2b787772.elementsApi.js"></script><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/checkout.40c9df24d1610d1ff440.js"></script><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/checkout-vendors.552ca36924511c014a86.js"></script><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/checkout-styles.316bacd5f545089970fa.js"></script><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/checkout-sentry-vendor.3e622619be4cd541fdff.js"></script><script type="text/javascript" charset="UTF-8" async="" src="https://static.fundraiseup.com/sentry.46b6f0102ca61d57107d.js"></script></html>

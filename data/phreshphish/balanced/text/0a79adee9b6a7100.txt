@@ -1,0 +1,475 @@
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+      <meta name="ulp-version" content="1.70.0">
+    
+    
+    
+    <meta name="robots" content="noindex, nofollow">
+    
+    
+    <link rel="stylesheet" href="https://cdn.auth0.com/ulp/react-components/1.147.0/css/main.cdn.min.css">
+    <style id="custom-styles-container">
+      
+        
+
+
+
+
+        
+          :root, .af-custom-form-container .af-form {
+    --primary-color: #635dff;
+  }
+        
+      
+
+        
+          :root, .af-custom-form-container .af-form {
+    --button-font-color: #ffffff;
+  }
+        
+      
+
+        
+          :root {
+    --secondary-button-border-color: #c9cace;
+    --social-button-border-color: #c9cace;
+    --radio-button-border-color: #c9cace;
+  }
+        
+      
+
+        
+          :root {
+    --secondary-button-text-color: #1e212a;
+  }
+        
+      
+
+        
+      
+
+        
+          :root {
+    --link-color: #635dff;
+  }
+        
+      
+
+        
+          :root {
+    --title-font-color: #1e212a;
+  }
+        
+      
+
+        
+          :root {
+    --font-default-color: #1e212a;
+  }
+        
+      
+
+        
+          :root {
+    --widget-background-color: #ffffff;
+  }
+        
+      
+
+        
+          :root {
+    --box-border-color: #c9cace;
+  }
+        
+      
+
+        
+          :root {
+    --font-light-color: #65676e;
+  }
+        
+      
+
+        
+          :root {
+    --input-text-color: #000000;
+  }
+        
+      
+
+        
+          :root {
+    --input-border-color: #c9cace;
+    --border-default-color: #c9cace;
+  }
+        
+      
+
+        
+          :root {
+    --input-background-color: #ffffff;
+  }
+        
+      
+
+        
+          :root {
+    --icon-default-color: #65676e;
+  }
+        
+      
+
+        
+          :root {
+    --error-color: #d03c38;
+    --error-text-color: #ffffff;
+  }
+        
+      
+
+        
+          :root {
+    --success-color: #13a688;
+  }
+        
+      
+
+        
+          :root {
+    --base-focus-color: #635dff;
+    --transparency-focus-color: rgba(99,93,255, 0.15);
+  }
+        
+      
+
+        
+          :root {
+    --base-hover-color: #000000;
+    --transparency-hover-color: rgba(0,0,0, var(--hover-transparency-value));
+  }
+        
+      
+
+        
+      
+
+
+
+
+        
+          
+        
+      
+
+        
+          html, :root, .af-custom-form-container .af-form {
+    font-size: 16px;
+    --default-font-size: 16px;
+  }
+        
+      
+
+        
+          body {
+    --title-font-size: 1.5rem;
+    --title-font-weight: var(--font-default-weight);
+  }
+        
+      
+
+        
+          .ce52febd3 {
+    font-size: 0.875rem;
+    font-weight: var(--font-default-weight);
+  }
+        
+      
+
+        
+          .c8663e6dc {
+    font-size: 0.875rem;
+    font-weight: var(--font-default-weight);
+  }
+  .ulp-passkey-benefit-heading {
+    font-size: 1.025rem;
+  }
+        
+      
+
+        
+          .ca768e8e3, .caed46cc2 {
+    font-size: 1rem;
+    font-weight: var(--font-default-weight);
+  }
+        
+      
+
+        
+          body {
+    --ulp-label-font-size: 1rem;
+    --ulp-label-font-weight: var(--font-default-weight);
+  }
+        
+      
+
+        
+          .c99f0490f, .c9e764a77, [id^='ulp-container-'] a {
+    font-size: 0.875rem;
+    font-weight: var(--font-bold-weight) !important;
+  }
+        
+      
+
+        
+          
+        
+      
+
+
+
+
+        
+          :root {
+    --button-border-width: 1px;
+    --social-button-border-width: 1px;
+    --radio-border-width: 1px;
+  }
+        
+      
+
+        
+          body {
+    --button-border-radius: 3px;
+    --radio-border-radius: 3px;
+  }
+        
+      
+
+        
+          :root {
+    --input-border-width: 1px;
+  }
+        
+      
+
+        
+          body {
+    --input-border-radius: 3px;
+  }
+
+  .af-custom-form-container .af-form {
+    --border-radius: 3px;
+  }
+        
+      
+
+        
+          :root {
+    --border-radius-outer: 5px;
+  }
+        
+      
+
+        
+          :root {
+    --box-border-width: 0px;
+  }
+        
+      
+
+        
+          
+        
+      
+
+
+
+
+        
+          
+    body {
+      --logo-alignment: 0 auto;
+    }
+  
+        
+      
+
+        
+          
+    .c8b615011 {
+      content: url('https://covetrus.com/wp-content/uploads/COVETRUS-LOGO-2.svg');
+    }
+  
+        
+      
+
+        
+          body {
+    --logo-height: 52px;
+  }
+  .c8b615011 {
+    height: var(--logo-height);
+  }
+  
+        
+      
+
+        
+          
+    body {
+      --header-alignment: center;
+    }
+  
+        
+      
+
+        
+          
+        
+      
+
+
+
+
+        
+          .c4ebee5e9 {
+    --page-background-alignment: center;
+  }
+        
+      
+
+        
+          body {
+    --page-background-color: #FFFFFF;
+  }
+        
+      
+
+        
+          
+        
+      
+
+
+
+
+      
+    </style>
+    <style>
+    /* By default, hide features for javascript-disabled browsing */
+    /* We use !important to override any css with higher specificity */
+    /* It is also overriden by the styles in <noscript> in the header file */
+    .no-js {
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      height: 1px;
+      overflow: hidden;
+      position: absolute;
+      white-space: nowrap;
+      width: 1px;
+    }
+  </style>
+  <noscript>
+    <style>
+      /* We use !important to override the default for js enabled */
+      /* If the display should be other than block, it should be defined specifically here */
+      .js-required { display: none !important; }
+      .no-js {
+        clip: auto;
+        clip-path: none;
+        height: auto;
+        overflow: auto;
+        position: static;
+        white-space: normal;
+        width: 100%;
+      }
+      .no-js-container {
+        width: var(--prompt-width);
+      }
+    </style>
+  </noscript>
+    
+<meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>
+      Sign In  - eVetPractice
+    </title>
+    <link rel="icon" href="https://provisioning-portal-prod.cvetgss.io/images/favicon.ico">
+    <style>
+      /* If prompt is email-verification */
+      body.email-verification {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <style type="text/css">
+        body.cvet-other-app {
+            background: #ffffff !important;
+            height: auto;
+        }
+
+        .cvet-auth0-logo {
+            margin: 4rem;
+        }
+
+        .cvet-auth0-container {
+            height: 100%;
+            padding: 0;
+            margin: 0;
+            display: -webkit-box;
+            display: -moz-box;
+            display: -ms-flexbox;
+            display: -webkit-flex;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cvet-auth0-container-image {
+            height: 37.5rem;
+            /* width: 37.5rem; */
+            display: flex;
+            align-items: center;
+            margin-right: 4.5rem;
+        }
+        .kruuse{
+          justify-content: flex-end;
+        }
+
+        .kruuse > .cvet-auth0-image {
+          max-width: fit-content;
+          height: 100%;
+          width: 100%;
+        }
+
+        .backto-link {
+          display:block;
+          margin:2rem 0;
+        }
+
+        .cvet-auth0-image {
+          width: 100%;
+        }
+
+        .cvet-auth0-form {
+            height: 37.5rem;
+            /* width: 37.5rem; */
+            display: flex;
+            align-items: center;
+            margin-left: 4.5rem;
+            flex-wrap: wrap;
+        }
+
+        .cvet-auth0-seperator {
+            border-left: 0.0625rem solid #E8E8E8;
+            height: 1rem;
+        }
+
+        .cvet-auth0-login-header {
+            font-family: 
+E().submit()},onError:function(e){return fetch("https://status.arkoselabs.com/api/v2/status.json").then(function(e){return e.json()}).then(function(e){var t=e.status.indicator;return"none"===t}).catch(function(e){return!1}).then(function(e){if(e&&h<p)return t.reset(),new Promise(function(e){setTimeout(function(){e(t.run())},d),h++});y("BYPASS_CAPTCHA"),E().removeEventListener("submit",r)})}})};t===L&&(a=function(){C()}),window[e]=a}else window[e]=function(){delete window[e],C()},t===T&&(c(b(),"frc-captcha"),s(b(),"data-sitekey",x()),r.onload=window[e]);i(n,r)}()}function g(){switch(_()){case S:return window.grecaptcha;case A:return window.grecaptcha.enterprise;case F:return window.hcaptcha;case T:return window.friendlyChallenge;case k:return window.arkose;case L:return window.turnstile}}function b(){return a(function(){switch(_()){case S:case A:return"#ulp-recaptcha";case F:return"#ulp-hcaptcha";case T:return"#ulp-friendly-captcha";case k:return"#ulp-arkose";case L:return"#ulp-auth0-v2-captcha"}}())}function w(){return v.getAttribute("data-captcha-lang")}function _(){return v.getAttribute("data-captcha-provider")}function x(){return v.getAttribute("data-captcha-sitekey")}function E(){return a('form[data-form-primary="true"]')}function y(e){return t.value=e}function C(){var e=g(),t=l("--ulp-captcha-widget-theme")||"light";if(_()===T)"dark"===t&&c(a(".frc-captcha"),"dark"),(n=e.autoWidget).opts.language=w(),n.opts.doneCallback=function(e){y(e)};else{var r={sitekey:x(),theme:t,"expired-callback":function(){y(""),c(v,"c7cf794f8"),e.reset(n)},callback:function(e){y(e),u(v,"c7cf794f8")}};_()===L&&(r.language=w(),r.retry="never",r.size="flexible",r["response-field"]=!1,r["error-callback"]=function(e){return console.error("ERROR: Auth Challenge Error Code",e),y(""),h<p?(h++,g().reset(n)):(m.innerHTML=m.innerHTML.replace("#{errorCode}",f(e)),c(v,"c7cf794f8"),u(m,"hide")),!0});var n=e.render(b(),r)}}},n.exports)(u.loadScript,u.removeScript,u.querySelector,u.addClass,u.removeClass,u.getCSSVariable,u.setAttribute,u.htmlEncode,c),(q="recaptcha_v2",P="recaptcha_enterprise",N="hcaptcha",j="friendly_captcha",R="arkose",O="auth0_v2",(a={}).exports=function(i,o,a,c,u,l,s,f,e){if(e.enable_ulp_rtl_support){var d=500,p=3,h=0,v=a("div[data-captcha-sitekey]"),m=a(".ulp-captcha-client-error"),t=a("div[data-captcha-sitekey] input");v&&function(){var e="captchaCallback_"+Math.floor(1000001*Math.random()),t=_(),r={async:!0,defer:!0},n=function(e,t,r,n){switch(_()){case q:return"https://www.recaptcha.net/recaptcha/api.js?render=explicit&hl="+e+"&onload="+t;case P:return"https://www.recaptcha.net/recaptcha/enterprise.js?render=explicit&hl="+e+"&onload="+t;case N:return"https://js.hcaptcha.com/1/api.js?render=explicit&hl="+e+"&onload="+t;case j:return"https://cdn.jsdelivr.net/npm/friendly-challenge@0.9.14/widget.min.js";case R:return"https://"+r+".arkoselabs.com/v2/"+n+"/api.js";case O:return"https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload="+t}}(w(),e,v.getAttribute("data-captcha-client-subdomain"),x());if(t===R||t===O){r["data-callback"]=e,r.onerror=function(){if(h<p)return o(n),i(n,r),void h++;o(n),y("BYPASS_CAPTCHA")};var a=function(e){var t,r;t=e,r=function(e){setTimeout(function(){t.run()},d),e.preventDefault()},E().addEventListener("submit",r),t.setConfig({language:w(),onCompleted:function(e){y(e.token),E().submit()},onError:function(e){return fetch("https://status.arkoselabs.com/api/v2/status.json").then(function(e){return e.json()}).then(function(e){var t=e.status.indicator;return"none"===t}).catch(function(e){return!1}).then(function(e){if(e&&h<p)return t.reset(),new Promise(function(e){setTimeout(function(){e(t.run())},d),h++});y("BYPASS_CAPTCHA"),E().removeEventListener("submit",r)})}})};t===O&&(a=function(){C()}),window[e]=a}else window[e]=function(){delete window[e],C()},t===j&&(c(b(),"frc-captcha"),s(b(),"data-sitekey",x()),s(b(),"data-lang",w()),r.onload=window[e]);i(n,r)}()}function g(){switch(_()){case q:return window.grecaptcha;case P:return window.grecaptcha.enterprise;case N:return window.hcaptcha;case j:return window.friendlyChallenge;case R:return window.arkose;case O:return window.turnstile}}function b(){return a(function(){switch(_()){case q:case P:return"#ulp-recaptcha";case N:return"#ulp-hcaptcha";case j:return"#ulp-friendly-captcha";case R:return"#ulp-arkose";case O:return"#ulp-auth0-v2-captcha"}}())}function w(){return v.getAttribute("data-captcha-lang")}function _(){return v.getAttribute("data-captcha-provider")}function x(){return v.getAttribute("data-captcha-sitekey")}function E(){return a('form[data-form-primary="true"]')}function y(e){return t.value=e}function C(){var e=g(),t=l("--ulp-captcha-widget-theme")||"light";if(_()===j)"dark"===t&&c(a(".frc-captcha"),"dark"),(n=e.autoWidget).opts.language=w(),n.opts.doneCallback=function(e){y(e)};else{var r={sitekey:x(),theme:t,"expired-callback":function(){y(""),c(v,"c7cf794f8"),e.reset(n)},callback:function(e){y(e),u(v,"c7cf794f8")}};_()===O&&(r.language=w(),r.retry="never",r.size="flexible",r["response-field"]=!1,r["error-callback"]=function(e){return console.error("ERROR: Auth Challenge Error Code",e),y(""),h<p?(h++,g().reset(n)):(m.innerHTML=m.innerHTML.replace("#{errorCode}",f(e)),c(v,"c7cf794f8"),u(m,"hide")),!0});var n=e.render(b(),r)}}},a.exports)(u.loadScript,u.removeScript,u.querySelector,u.addClass,u.removeClass,u.getCSSVariable,u.setAttribute,u.htmlEncode,c),((i={}).exports=function(n,e,a,i,o,c,u,l,r,s,t){if(!t.enable_ulp_wcag_compliance){if(n("body._simple-labels"))return e(".c964e0ce7.no-js").forEach(function(e){o(e,"no-js")}),void e(".c964e0ce7.js-required").forEach(function(e){i(e,"hide")});e(".c95658709:not(.c53dc55db):not(disabled)").forEach(function(e){i(e,"c74bcfba6");var t,r=n(e,".input");r.value&&i(e,"c773bd164"),a(e,"change",f),a(r,"blur",f),a(r,"animationstart",d),t=r,u(function(){t.value&&l(t,"change",!0)},100)})}function f(e){var t=e.target,r=c(t);t.value||s(t,"data-autofilled")?i(r,"c773bd164"):o(r,"c773bd164")}function d(e){var t=e.target;"onAutoFillStart"===e.animationName&&(r(t,"data-autofilled",!0),l(e.target,"change",!0),a(t,"keyup",p,{once:!0}))}function p(e){var t=e.target;r(t,"data-autofilled","")}},i.exports)(u.querySelector,u.querySelectorAll,u.addEventListener,u.addClass,u.removeClass,u.getParent,u.setTimeout,u.dispatchEvent,u.setAttribute,u.getAttribute,c),{exports:function(e,t,n,a,i,o,c,u){function r(e){var t=n("submitted"),r=i("submittedForm");a("submitted",!0),o("submittedForm",e.currentTarget),t&&r&&r===e.currentTarget?c(e):"apple"===u(e.target,"data-provider")&&setTimeout(function(){a("submitted",!1)},2e3)}var l=e("form");l&&l.forEach(function(e){t(e,"submit",r)})}}.exports(u.querySelectorAll,u.addEventListener,u.getGlobalFlag,u.setGlobalFlag,u.getSubmittedForm,u.setSubmittedForm,u.preventFormSubmit,u.getAttribute),{exports:function(r,e,n,a,i,o,c,u,l,t,s,f){if(f.enable_ulp_wcag_compliance){var d=e("[id^='ulp-container-']");if(d&&d.length){var p=t(x);if(p)for(var h=0;h<d.length;h++)p.observe(d[h],{childList:!0,subtree:!0})}x()}function v(e){var t=e.target,r=o(t);t.value||u(t,"data-autofilled")?a(r,"c773bd164"):i(r,"c773bd164")}function m(e){var t=e.target,r=o(t);a(r,"focus"),_(t,r)}function g(e){var t=e.target,r=o(t);i(r,"focus"),v(e),_(t,r)}function b(e){var t=e.target;l(t,"data-autofilled","")}function w(e){var t=e.target;"onAutoFillStart"===e.animationName&&(l(t,"data-autofilled",!0),dispatchEvent(e.target,"change",!0),n(t,"keyup",b,{once:!0}))}function _(e,t){e.value?a(t,"c773bd164"):i(t,"c773bd164")}function x(){e(".ulp-field").forEach(function(e){if(!c(e,"c74bcfba6")){var t=r(e,s);t&&(a(e,"c74bcfba6"),_(t,e),setTimeout(function(){_(t,e)},50),t===document.activeElement&&a(e,"focus"),n(t,"change",v),n(t,"focus",m),n(t,"blur",g),n(t,"animationstart",w))}})}}}.exports(u.querySelector,u.querySelectorAll,u.addEventListener,u.addClass,u.removeClass,u.getParent,u.hasClass,u.getAttribute,u.setAttribute,u.createMutationObserver,u.ELEMEN

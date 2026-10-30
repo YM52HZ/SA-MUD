@@ -1,0 +1,12 @@
+<script src="https://cdn.cookielaw.org/consent/0c1d39b6-c47a-4bbb-b834-e263b78f57d6/OtAutoBlock.js"></script>
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="0c1d39b6-c47a-4bbb-b834-e263b78f57d6"></script>
+<title>Trade - Sign In</title>
+<form name="logon" id="loginForm" method="post" action="/trade/login.do" class="form-horizontal frm-trade" novalidate="novalidate">
+    <input type="hidden" name="valueChanged" value="false" id="valueChanged">
+    <input type="text" class="form-control" name="userId" id="userId" maxlength="20" value="" autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Customer ID">
+    <input type="password" class="form-control" name="password" id="password" maxlength="30" value="" autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Password">
+    <input type="text" class="form-control" name="initials" id="initials" maxlength="20" value="" autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Initials">
+    <button id="loginSubmit" type="submit" class="btn-hpi-md btn-primary-hpi col-xs-12 f-open-sans" name="logon-submit">
+        SIGN IN
+    </button>
+</form>

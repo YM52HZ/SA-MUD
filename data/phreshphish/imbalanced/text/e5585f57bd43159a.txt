@@ -1,0 +1,7 @@
+<title>Basic Search</title>
+<base href="https://www.bttaxpayerportal.com/itspublicjo">
+<li id="salessearch"><a href="https://www.bttaxpayerportal.com/TaxJO/Sales.aspx">Sales Search</a></li>
+<a id="open-help-window" href="https://www.bttaxpayerportal.com/itspublicjo/HelpPages/Helpbasic.html" target="_blank" style="margin-left: 10px;"><span class="glyphicon glyphicon-question-sign" style="color: rgb(28, 148, 196);"></span></a>
+<input type="hidden" class="pre-populate" id="ParcelNumberSearch">
+<input type="hidden" class="form-control search-value" id="ParcelSearch" value="false">
+<input type="submit" id="select-search-type" value="Next" class="ui-button ui-widget ui-state-default ui-corner-all" role="button" aria-disabled="false">

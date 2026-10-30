@@ -1,0 +1,24 @@
+<title>Log in — Shopify</title>
+<img alt="Log in to Shopify" src="https://shopify-assets.shopifycdn.com/accounts/production/theme_configuration/logo/oauth_provider/merchant/logo.svg?v=1631025778">
+<form id="account_lookup" novalidate="novalidate" action="/lookup?rid=972a7b5a-dc75-4aa9-a125-b59174a5c479" accept-charset="UTF-8" method="post">
+<input type="hidden" name="authenticity_token" value="wPu4MIMOhKYtMDZwMrgxRW6E3zJ-_4ffV4P-etx8-YtQ9n17xFfZFJxSksxayimUk2myiyelnsOGiL8Zid77hg" autocomplete="off">
+<input class="next-input email-typo-input" type="email" autocomplete="username" aria-required="true" aria-invalid="false" autofocus="autofocus" aria-describedby="help-51741e696ba3ba97c5a09223b4da46b9" size="30" name="account[email]" id="account_email">
+<input type="password" autocomplete="current-password" tabindex="-1" class="next-input transferable-input" size="30" name="account[password]" id="account_password">
+<button class="ui-button ui-button--primary ui-button--full-width ui-button--size-large login-button ui-button--has-hover-icon captcha__submit" type="submit" name="commit" data-disable="true" data-bind-disabled="captchaDisabled" enable_submit_onload="true" disabled="">
+<span class="ui-button__text">Continue with email</span>
+</button>
+<a href="/login/external/apple/login?rid=972a7b5a-dc75-4aa9-a125-b59174a5c479" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Apple</span>
+</a>
+<a href="/login/external/facebook/login?rid=972a7b5a-dc75-4aa9-a125-b59174a5c479" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Facebook</span>
+</a>
+<a href="/login/external/google/login?rid=972a7b5a-dc75-4aa9-a125-b59174a5c479" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Google</span>
+</a>
+<a class="login-footer__link" target="_blank" href="https://www.shopify.com/legal/privacy" title="Privacy Policy">Privacy</a>
+<a class="login-footer__link" target="_blank" href="https://www.shopify.com/legal/terms" title="Terms of service">Terms</a>
+<iframe aria-hidden="true" style="display: none;" data-hcaptcha-widget-id="0mi5nqd5c6n8" data-hcaptcha-response="" src="https://newassets.hcaptcha.com/captcha/v1/3e0b7a613e13b0f543b2d89eafad8c9e2b16024a/static/hcaptcha.html#frame=checkbox-invisible"></iframe>
+<textarea id="g-recaptcha-response-0mi5nqd5c6n8" name="g-recaptcha-response" style="display: none;"></textarea>
+<textarea id="h-captcha-response-0mi5nqd5c6n8" name="h-captcha-response" style="display: none;"></textarea>
+<iframe src="https://newassets.hcaptcha.com/captcha/v1/3e0b7a613e13b0f543b2d89eafad8c9e2b16024a/static/hcaptcha.html#frame=challenge&amp;id=0mi5nqd5c6n8&amp;host=accounts.shopify.com&amp;sentry=true&amp;reportapi=https%3A%2F%2Faccounts.hcaptcha.com&amp;recaptchacompat=true&amp;custom=false&amp;hl=en&amp;tplinks=on&amp;andint=off&amp;pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&amp;sitekey=cceb8ca4-854a-4a77-a355-1480a3a79274&amp;size=invisible&amp;theme=light&amp;origin=https%3A%2F%2Faccounts.shopify.com" frameborder="0" scrolling="no" title="Main content of the hCaptcha challenge" style="border: 0px; z-index: 2000000000; position: relative;"></iframe>

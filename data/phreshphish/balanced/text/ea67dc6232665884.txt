@@ -1,0 +1,98 @@
+<meta property="og:title" content="Infobutton">
+<meta property="og:url" content="http://vhlib.staywellsolutionsonline.com/infobutton/search.pg">
+<title>
+	Infobutton
+</title>
+<form name="Form1" method="post" action="./search.pg" id="Form1">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="Lvt00ZzMy7bZ3YJTnZba/hgl0wEz1nuEJMC3RBeJmOXEFgsGjCka059Qu85WlmE5L7EAbi+M5iTpwHUt58e6NZTiEMG0C+oLQs6rRId5MfaJupRY1AzkVGfbRf6mNOkoCy3ucyaBcDWpNnXemMj248+Wwj4=">
+</div>
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+</div>
+<div id="swContainer">
+    <div id="skipLink"><a href="#mainContent" tabindex="0" title="Skip to main content">Skip to main content</a></div>
+    <div class="container">
+        <div class="staywellLogo">
+            <img src="VA_logo.jpg" alt="Krames Patient Education - A Solution of StayWell" title="Krames Patient Education - A Solution of StayWell" data-kswid="headerLogo">
+        </div>
+        <div id="contentMenu"></div>
+        <div id="siteContent">
+            <div class="row">
+                <div class="col-xs-12">
+<div class="BreadCrumbs">
+	<a href="/" title="Home">Home</a>
+	<span class="separator"></span>
+	<a href="/InfoButton/" title="Infobutton">Infobutton</a>
+</div>
+                </div>
+            </div>
+            <div id="contentBody">
+                <div class="row" id="contentBodyHeader">
+                    <div class="col-xs-12 col-sm-12 col-md-4">
+                        <div class="contentHeader">Search Results</div>
+                        <div class="socialTranslate clearfix">
+                            <div class="printIcon">
+                                <a href="javascript:window.print();" title="Print"><i class="fa fa-print" aria-hidden="true"></i><span class="printText">Print</span></a>
+                            </div>
+                            <div class="translateWrap">
+                                <div id="lang_select_wrap">
+	<nav data-kswid="translateMenuMainButton" role="navigation" title="Translate" class="megamenu">
+		<ul class="accessible-megamenu">
+			<li class="accessible-megamenu-top-nav-item">
+				<h2>
+					<a id="lang_select" href="#" title="Translate Options">Translate</a>
+				</h2>
+				<div id="accessible-megamenu-1752248038945-2" role="group" aria-expanded="false" aria-hidden="true" class="accessible-megamenu-panel">
+					<ul>
+						<li class="ddDL">
+						</li>
+					</ul>
+				</div>
+			</li>
+		</ul>
+	</nav>
+</div>
+                            </div>							
+                        </div>
+                    </div>
+                    <div class="col-xs-12 col-sm-12 col-md-8">
+                        <div id="searchControlMainWrap">
+                            <div id="searchControlInnerWrap">
+<script language="javascript" type="text/javascript">
+	function Global_ctl05DoSearch() {
+		if (typeof encodeURIComponent != "function") {
+			alert('Your web browser does not support this function. Please upgrade to the latest version of your current browser.');
+			return;
+		}
+				
+		var searchPhrase = $("#Global_ctl05QuickSearch").promptBox("getValue");
+        if (searchPhrase.length == 0) {
+        	alert('You must enter a search phrase.');
+        	return;
+        }
+	    
+        searchPhrase = global.cleanInputString(searchPhrase, " ");
+
+        var searchType = $('input:radio[name=searchType]:radio:checked').val();
+
+        if(searchType == "Patient"){
+        	window.open(window.location.protocol + '//' + document.domain.replace('infobuttonportal', 'provider35') + '/Search/SearchResults.pg?SearchPhrase=' + encodeURIComponent(searchPhrase) + '&SearchType=text&SearchOperator=And');
+        }
+        else{
+        	document.location.href = '/Search/SearchResults.pg?SearchPhrase=' + encodeURIComponent(searchPhrase) + '&SearchType=text&SearchOperator=And';
+        }
+	}
+</script>
+		<div class="SearchBoxWrap">
+            <div class="SearchBox">
+                <label for="Global_ctl05QuickSearch">Search Library:</label>
+				<input type="text" id="Global_ctl05QuickSearch" name="Global_ctl05QuickSearch" maxlength="200" onkeypress="return Global_ctl05KeyCheck(event)" data-kswid="searchText" class="form-control ui-autocomplete-input textBoxPrompt" autocompl
+<input type="hidden" id="contentTypeImageMapHidden" value="[{&quot;Id&quot;:1,&quot;Image&quot;:&quot;ct_ico_1.png&quot;,&quot;Title&quot;:&quot;Wellness Library&quot;},{&quot;Id&quot;:3,&quot;Image&quot;:&quot;ct_ico_3.png&quot;,&quot;Title&quot;:&quot;Healthsheets&quot;},{&quot;Id&quot;:6,&quot;Image&quot;:&quot;ct_ico_6.png&quot;,&quot;Title&quot;:&quot;Daily News&quot;},{&quot;Id&quot;:19,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Nutritional Supplement Advisor&quot;},{&quot;Id&quot;:22,&quot;Image&quot;:&quot;ct_ico_22.png&quot;,&quot;Title&quot;:&quot;&quot;},{&quot;Id&quot;:23,&quot;Image&quot;:&quot;ct_ico_23.png&quot;,&quot;Title&quot;:&quot;About This Site&quot;},{&quot;Id&quot;:26,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Drug Reference&quot;},{&quot;Id&quot;:30,&quot;Image&quot;:&quot;ct_ico_30.png&quot;,&quot;Title&quot;:&quot;Healthy Recipes&quot;},{&quot;Id&quot;:31,&quot;Image&quot;:&quot;ct_ico_31.png&quot;,&quot;Title&quot;:&quot;Online Resources&quot;},{&quot;Id&quot;:34,&quot;Image&quot;:&quot;ct_ico_34.png&quot;,&quot;Title&quot;:&quot;Cancer Source&quot;},{&quot;Id&quot;:35,&quot;Image&quot;:&quot;ct_ico_34.png&quot;,&quot;Title&quot;:&quot;Cancer FAQs&quot;},{&quot;Id&quot;:40,&quot;Image&quot;:&quot;ct_ico_40.png&quot;,&quot;Title&quot;:&quot;Quizzes&quot;},{&quot;Id&quot;:41,&quot;Image&quot;:&quot;ct_ico_41.png&quot;,&quot;Title&quot;:&quot;Calculators&quot;},{&quot;Id&quot;:42,&quot;Image&quot;:&quot;ct_ico_42.png&quot;,&quot;Title&quot;:&quot;Risk Assessments&quot;},{&quot;Id&quot;:43,&quot;Image&quot;:&quot;ct_ico_43.png&quot;,&quot;Title&quot;:&quot;Prevention Planner&quot;},{&quot;Id&quot;:56,&quot;Image&quot;:&quot;ct_ico_85.png&quot;,&quot;Title&quot;:&quot;Disease Management&quot;},{&quot;Id&quot;:76,&quot;Image&quot;:&quot;ct_ico_30.png&quot;,&quot;Title&quot;:&quot;Nutrition Facts&quot;},{&quot;Id&quot;:82,&quot;Image&quot;:&quot;ct_ico_82.png&quot;,&quot;Title&quot;:&quot;Discharge Instructions&quot;},{&quot;Id&quot;:85,&quot;Image&quot;:&quot;ct_ico_85.png&quot;,&quot;Title&quot;:&quot;Adult Health Info&quot;},{&quot;Id&quot;:88,&quot;Image&quot;:&quot;ct_ico_88.png&quot;,&quot;Title&quot;:&quot;Newsletters&quot;},{&quot;Id&quot;:89,&quot;Image&quot;:&quot;ct_ico_31.png&quot;,&quot;Title&quot;:&quot;Online Resources&quot;},{&quot;Id&quot;:90,&quot;Image&quot;:&quot;ct_ico_90.png&quot;,&quot;Title&quot;:&quot;Pediatrics&quot;},{&quot;Id&quot;:92,&quot;Image&quot;:&quot;ct_ico_92.png&quot;,&quot;Title&quot;:&quot;Tests and Procedures&quot;},{&quot;Id&quot;:95,&quot;Image&quot;:&quot;ct_ico_95.png&quot;,&quot;Title&quot;:&quot;Podcasts&quot;},{&quot;Id&quot;:109,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:121,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Patient Education Sheets&quot;},{&quot;Id&quot;:122,&quot;Image&quot;:&quot;ct_ico_122.png&quot;,&quot;Title&quot;:&quot;Adult Symptom Checker&quot;},{&quot;Id&quot;:123,&quot;Image&quot;:&quot;ct_ico_123.png&quot;,&quot;Title&quot;:&quot;Pediatric Symptom Checker&quot;},{&quot;Id&quot;:130,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:134,&quot;Image&quot;:&quot;ct_ico_85.png&quot;,&quot;Title&quot;:&quot;Adult Health Info&quot;},{&quot;Id&quot;:135,&quot;Image&quot;:&quot;ct_ico_92.png&quot;,&quot;Title&quot;:&quot;Tests and Procedures&quot;},{&quot;Id&quot;:138,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:192,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:193,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:194,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;},{&quot;Id&quot;:153,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Natural Standard Herbs and Supplements&quot;},{&quot;Id&quot;:154,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Natural Standard Conditions&quot;},{&quot;Id&quot;:155,&quot;Image&quot;:&quot;ct_ico_121.png&quot;,&quot;Title&quot;:&quot;Natural Standard Therapies&quot;},{&quot;Id&quot;:156,&quot;Image&quot;:&quot;ct_ico_95.png&quot;,&quot;Title&quot;:&quot;Podcasts&quot;},{&quot;Id&quot;:160,&quot;Image&quot;:&quot;ct_ico_90.png&quot;,&quot;Title&quot;:&quot;Pediatrics&quot;},{&quot;Id&quot;:161,&quot;Image&quot;:&quot;ct_ico_92.png&quot;,&quot;Title&quot;:&quot;Tests and Procedures&quot;},{&quot;Id&quot;:167,&quot;Image&quot;:&quot;ct_ico_92.png&quot;,&quot;Title&quot;:&quot;Tests and Procedures&quot;},{&quot;Id&quot;:142,&quot;Image&quot;:&quot;ct_ico_3.png&quot;,&quot;Title&quot;:&quot;Healthsheets&quot;},{&quot;Id&quot;:165,&quot;Image&quot;:&quot;ct_ico_138.png&quot;,&quot;Title&quot;:&quot;Videos&quot;}]">
+<script type="text/javascript">
+	$(document).ready(function () {
+		$(this).KSInfoButtonSearch('init');
+	});
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'95d95cbc0838e991',t:'MTc1MjI0ODAzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;"></iframe>

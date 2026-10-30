@@ -1,0 +1,85 @@
+<html id="html_tag" lang="en" style="" class=" js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths no-isie no-isie11 no-isedge no-ismicrosoft no-ischrome">
+<head>
+<title>
+	BenSelect (Assurity Life)
+</title>
+<script type="text/javascript">
+var __applicationRoot = '/admin/', __clientRoot = './', __environment = 'PRODUCTION', __cdnRoot = '';
+</script>
+<script type="text/javascript" src="https://assurity.benselect.com/admin/selerix_common/lib/requirejs/require.min.js?ts=638745500305792970"></script>
+<script type="text/javascript" src="https://assurity.benselect.com/admin/selerix_common/lib/requirejs/require.config.js?ts=638858807021342748"></script>
+</head>
+
+<body class="SiteBody">
+    <form method="post" action="./login.aspx" id="login" autocomplete="off">
+<div class="aspNetHidden">
+<input type="hidden" name="timezone" id="timezone" value="6">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="AKpm0eWEULj2WVU8nJhz9C36cGXRl9e9A0IewDhCsCA9dN9TLbTnsaIvjijW9nA9pzsa51BsNRDnWzkzPPa488a51fPuWJ5KoUWCRWNvQsA=">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['login'];
+if (!theForm) {
+    theForm = document.login;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="1D3207DC">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="0D4yA8gM+UvdHlsE1X0h0NvD9ENWbJLqwlhAGVFaFH8Mz+p8hjoLZ6BqzJO1LK/7zUMcFyFn29as0/G92AUu5N1gB/UGhz9utEaFhGd2mrc/9PvWrU2D/Tk8u1Lk1gPid1OtKrnz5vi7lm0jdvouQLGaAGUla24AFKVntEIhdCiG50l2iML3+VR/IVC58NQ/ytvvd2XWxf0PpgRnUgMjcw==">
+</div>
+                <input type="hidden" name="forgeryToken" id="forgeryToken" value="8e89d8c0-0c24-4018-84ae-520a9c482153">
+                <input type="hidden" name="LoginCtrl$pageTitle" id="LoginCtrl_pageTitle" value="BenSelect (Assurity Life)">
+                <div class="form-group">
+                    <label for="LoginCtrl_txtUserName" id="LoginCtrl_lblUserName" class="control-label">User Name</label>
+                    <input name="LoginCtrl$txtUserName" type="text" autocomplete="off" id="LoginCtrl_txtUserName" tabindex="1" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="LoginCtrl_txtPassword" id="LoginCtrl_lblPassword" class="control-label">Password</label>
+                    <input name="LoginCtrl$txtPassword" type="password" autocomplete="off" id="LoginCtrl_txtPassword" tabindex="2" class="form-control">
+                </div>
+                <div class="row">
+                    <div class="col-xs-4 text-right">
+                         <input type="submit" name="LoginCtrl$cmdLogon" value="Log in" id="LoginCtrl_cmdLogon" class="btn btn-main">
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 text-right">
+                <button type="button" class="btn btn-link" id="securityInfoLink" data-toggle="modal" data-target="#security-information-dialog">
+                    <span class="glyphicons glyphicons-lock"></span>Security Info
+                </button>
+                <button type="button" class="btn btn-link" id="privacyPolicyLink" data-toggle="modal" data-target="#privacy-policy-dialog">
+                    <span class="glyphicons glyphicons-eye-open"></span> Privacy Policy
+                </button>
+                <a href="/enroll" id="siteLink" class="btn btn-link">
+                    <span class="glyphicons glyphicons-circle-arrow-right"></span> Employee Site 
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="container">
+    <address>
+        <p class="p-1 m-0">© Selerix Systems, Inc. All rights reserved.</p>
+        <p class="p-1 m-0">© Assurity Life. All rights reserved.</p>
+    </address>
+</div>
+</body>
+</html>

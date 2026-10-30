@@ -1,0 +1,122 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNAPS | Login Page</title>
+
+    <link id="layout-css" rel="stylesheet" href="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/atlantis/assets/layout/css/blue/layout-light.css?v5.27">
+
+    <link rel="stylesheet" href="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/atlantis/styles.css?v5.27">
+
+    <link rel="stylesheet" href="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/css/custom/login.css?v5.27">
+    <link rel="shortcut icon" href="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/new-favicon.ico?v5.27">
+
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-js/angular.min.js?v1.8.0"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-js/angular-sanitize.min.js?v1.8.0"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-js/angular-messages.min.js?v1.8.0"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-js/angular-animate.min.js?v1.8.0"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-js/ui-bootstrap-tpls-2.5.0.min.js?v1.8.0"></script>
+
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/ioselect/select.min.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/ioselect/select-tpls.min.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/select.min.js?v5.27"></script>
+
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/ngStorage.min.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/js/angular-growl.js?v5.27"></script>
+
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/angular-helpers/helpers.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/global-angular/global-app.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/login/user-module.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/login/login-app.js?v5.27"></script>
+    <script type="text/javascript" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/login/controllers/main-controller.js?v5.27"></script>
+
+</head>
+
+<body ng-app="login-app" ng-controller="LoginController as ctrl" ng-init="checkExtension(&quot;nkpbcdenmgagedfnbdpdppiobafajflo&quot;)" class="ng-scope">
+
+<div ng-show="extensionError" class="flex justify-content-center align-items-center ng-hide" style="width: 100%; min-height: 200px;">
+    
+<div class="flex align-items-start p-4 border-round" style="background-color: #FBD3E6">
+    <i class="pi pi-times-circle text-pink-900 text-2xl mr-3"></i>
+    <div class="mr-3">
+        <div class="text-green-900 md:font-bold text-xl mb-2 line-height-1">Chrome Extension Required</div>
+        <p class="m-0 p-0 text-green-700 line-height-3">
+            The Chrome extension is not installed. Please follow this
+            <strong>
+                <a href="https://chrome.google.com/webstore/detail/knaps-pos-extension/nkpbcdenmgagedfnbdpdppiobafajflo" class="alert-link">link
+                </a>
+            </strong> to install the required extension.
+        </p>
+    </div>
+</div>
+
+</div>
+
+<div ng-show="duplicateError" class="flex justify-content-center align-items-center ng-hide" style="width: 100%; min-height: 200px;">
+    <div class="flex align-items-start p-4 border-round" style="background-color: #FBD3E6">
+    <i class="pi pi-times-circle text-pink-900 text-2xl mr-3"></i>
+    <div class="mr-3">
+        <div class="text-green-900 md:font-bold text-xl mb-2 line-height-1">Duplicate Tab Detected</div>
+        <p class="m-0 p-0 text-green-700 line-height-3">
+            This page has been opened in another tab, please close one of them.
+        </p>
+    </div>
+</div>
+
+</div>
+
+<div ng-hide="extensionError || duplicateError || loading" class="main flex justify-content-center align-items-center flex-column">
+    <div class="container mt-8">
+        <div class="container-imgs">
+            <img class="login-footer-logo" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/atlantis/assets/layout/images/logo-dark.png" alt="knapsLogoText" width="50" height="50">
+            <img class="login-footer-appname" src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/atlantis/assets/layout/images/appname-dark.png" alt="knapsLogoImg">
+        </div>
+
+        <form class="box ng-pristine ng-valid" name="loginForm" role="form" method="post" action="">
+            <input type="hidden" name="csrfmiddlewaretoken" value="UxsR4z8K7qQx8eRD0cpvWA8FKFJm5k9CHPcvXhRrjDINvC6t26AIMpVN4iQTEwOV" autocomplete="off">
+            <h5 class="welcome-text">Welcome to KNAPS</h5>
+            <p class="desc-login">Your portal to stock management,<br> sales and store management</p>
+            <p class="desc-login"><strong>Log in to see it in action</strong></p>
+
+            <div class="col-md-10">
+                <input type="text" name="username" class="form-control" placeholder="Enter your username" autofocus="true" required="" id="id_username">
+                
+            </div>
+
+            <div class="col-md-10">
+                <input type="password" name="password" class="form-control" placeholder="Enter your password" ng-keydown="checkCaps($event)" required="" id="id_password">
+                
+            </div>
+
+            <div class="show-forget-password-container flex justify-content-between">
+                <div class="checkbox-wrapper-13 ml-5">
+                    <input id="show-password" type="checkbox">
+                    <label for="show-password" class="mt-1 md:font-bold">Show Password</label>
+                </div>
+                <div class="flex align-items-center mr-5 md:font-bold ">
+                    <a href="/access/password_reset/">
+                        Reset Password
+                    </a>
+                </div>
+            </div>
+            <div>
+                <button type="submit" class="btn1 mb-4 border-round-3xl cursor-pointer"> Log In</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="footer">
+        <div class="surface-section px-4 md:px-6 lg:px-8 text-center">
+            <img src="https://s3.ap-southeast-2.amazonaws.com/knaps.bi-rite/static/img/celtis-logo-dark.png" alt="Image" height="50">
+            <div class="font-medium text-900 mt-4 mb-3">
+                KNAPS ERP powered by
+                <a href="https://celtisaustralis.com" target="_blank">Celtis Australis</a>
+                © 2025 All rights reserved
+            </div>
+            <p class="text-600 line-height-3 mt-0 mb-4">
+                Version: v5.27
+            </p>
+        </div>
+    </div>
+</div>
+
+</body></html>

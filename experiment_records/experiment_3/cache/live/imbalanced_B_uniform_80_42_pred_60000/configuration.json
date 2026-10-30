@@ -1,0 +1,11 @@
+{
+  "dataset": "imbalanced",
+  "part": "B",
+  "mode": "uniform",
+  "rate": 80,
+  "seed": 42,
+  "arm": "pred",
+  "budget": 60000,
+  "phase": "live",
+  "endpoint": "https://api.holdai.top/v1/chat/completions"
+}

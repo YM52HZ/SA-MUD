@@ -1,0 +1,14 @@
+<title>MOT Manager | Admin</title>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-DGQKXVQ1SP&amp;cx=c&amp;_slc=1"></script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+<form method="post" action="index_27.pl" id="eform">
+	<input type="hidden" name="trylogin" value="1">
+	<div class="pad" style="margin-top:30px;">
+		 <div style="padding-bottom:20px"><span class="sub" onclick="Login()">✓ Log In</span></div>
+	</div>
+	<div id="RegError" style="display:none">
+		<p class="bluep pad" style="font-weight:bold;font-size:22px;color:red" id="RegErrorText"></p>
+	</div>	
+</form>
+<img src="/images/mot_logo_new.png" class="TheLogo">
+<div class="fb-like" data-href="https://www.facebook.com/motmanager/" data-layout="standard" data-action="like" data-show-faces="true"></div>

@@ -1,0 +1,41 @@
+<html lang="en"><head>
+    <title>Naver Sign in</title>
+    <script async="" src="https://ntm.pstatic.net/ex/nlog.js"></script><script async="" src="https://ntm.pstatic.net/scripts/ntm_109a32482d88.js"></script><script type="text/javascript" src="/login/js/srcOnError.js"></script>
+<script type="text/javascript" crossorigin="anonymous" integrity="sha384-sVqD2tLy9vWqRKHw5dJ6NDdWqsZ+zEP14BrIZyIwqeZ/TdJJ68GVvuSlgqnateal" src="https://wtm.pstatic.net/7108599/a4c2f3db5af71d33ee20.js"></script></head>
+<body>
+    <form id="frmNIDLogin" name="frmNIDLogin" target="_top" autocomplete="off" action="https://nid.naver.com/nidlogin.login" method="POST">
+        <input type="hidden" id="localechange" name="localechange" value="">
+        <input type="hidden" name="dynamicKey" id="dynamicKey" value="J8UBkpSkRPNmuuMQrDbFwOGdv-H5i_9sa9Xd631BTlX_h2M0tuM_Hpw5eMbvYBTVj_TlVSf5tNrnjVfz3AKtaXP_B92-JyQGsSBXbyF_Tcc">
+        <input type="hidden" name="eccpw" id="eccpw" value="">
+        <input type="hidden" name="sessionKey" id="sessionKey" value="">
+        <input type="hidden" name="enctp" id="enctp" value="19">
+        <input type="hidden" name="next_step" id="next_step" value="true">
+        <input type="hidden" name="show_pk" id="show_pk" value="true">
+        <input type="hidden" name="wtoken" id="wtoken" value="">
+        <input type="hidden" name="fbOff" id="fbOff" value="true">
+        <input type="hidden" name="svctype" id="svctype" value="1">
+        <input type="hidden" name="smart_LEVEL" id="smart_LEVEL" value="1">
+        <input type="hidden" name="bvsd" id="bvsd" value="">
+        <input type="hidden" name="locale" id="locale" value="en_US">
+        <input type="hidden" name="url" id="url" value="https://mail.naver.com/">
+        <div class="btn_login_wrap">
+            <button type="submit" class="btn_login off next_step nlog-click" id="log.login">
+                <span class="btn_text" id="log.login.text">Sign in</span>
+                <span class="blind" id="log.login.blind">비활성화 된 로그인 버튼</span>
+            </button>
+        </div>
+    </form>
+    <ul class="find_wrap" id="find_wrap">
+        <li><div class="find_text">Forgot your <a target="_blank" id="pwinquiry" href="https://nid.naver.com/user2/api/route?m=routePwInquiry&amp;lang=en_US" class="en_find_text">Password</a> or <a target="_blank" id="idinquiry" href="https://nid.naver.com/user2/api/route?m=routeIdInquiry&amp;lang=en_US" class="en_find_text">ID</a>?</div></li><li><a target="_blank" id="join" href="https://nid.naver.com/user2/V2Join?m=agree&amp;lang=en_US&amp;realname=N" class="en_find_text">Sign up</a></li>
+    </ul>
+    <div class="footer">
+        <div class="footer_inner">
+            <div class="footer_copy">
+                <a id="fot.naver" target="_blank" href="https://www.navercorp.com" class="nlog-click">
+                    <span class="footer_logo"><span class="blind">네이버</span></span>
+                </a>
+                <span class="corp">© NAVER Corp.</span>
+            </div>
+        </div>
+    </div>
+</body></html>

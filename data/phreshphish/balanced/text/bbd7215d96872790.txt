@@ -1,0 +1,316 @@
+<html lang="en-EMEA"><head><style type="text/css">@font-face {font-family: "Source Sans Pro";src: url(https://consent.trustarc.com/get?name=SourceSansPro-Regular.ttf) format("truetype"),url(https://consent.trustarc.com/get?name=SourceSansPro-Regular.woff) format("woff"),url(https://consent.trustarc.com/get?name=SourceSansPro-Regular.otf) format("opentype"),url(https://consent.trustarc.com/get?name=SourceSansPro-Regular.eot) format("embedded-opentype");}.truste_cursor_pointer {cursor: pointer;}.truste_border_none {border: none;}.truste_accessible_link {font-family: "Source Sans Pro", sans-serif;color: #1D4ED8;font-size: 14px;font-weight: 600;text-decoration: underline;}.truste_accessible_link:hover {color: #1D4ED8;text-decoration: none !important;}.truste_accessible_link:focus-visible {outline: none;border-radius: 4px;box-shadow: 0 0 0 1px #FFFFFF, 0 0 0 4px #3699F1;}</style><style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Pro";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Pro";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-regular: normal 400 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-light: normal 300 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-thin: normal 100 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-duotone-solid: normal 900 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-regular: normal 400 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-light: normal 300 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-thin: normal 100 1em/1 "Font Awesome 6 Sharp Duotone";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-counter-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(-1 * var(--fa-li-width, 2em));
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  animation-name: fa-beat;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  animation-name: fa-bounce;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  animation-name: fa-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-beat-fade {
+  animation-name: fa-beat-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-flip {
+  animation-name: fa-flip;
+  animation-delay: va
+s="shrinkThis" style="text-decoration:none"><span style="width: 124px;">Invisalign Solutions</span></a><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" class="svg-inline--fa fa-angle-down fa-fw fa-lg ml-1 text-primary" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="cursor:pointer;width:1em"><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg></div></div><div class="TopNavigation_menuElem__e6DYS"><div><a data-tracking-key="professional-development" href="/gp/professional-development" target="" class="shrinkThis" style="text-decoration:none"><span style="width: 166px;">Professional Development</span></a><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="angle-down" class="svg-inline--fa fa-angle-down fa-fw fa-lg ml-1 text-primary" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" style="cursor:pointer;width:1em"><path fill="currentColor" d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"></path></svg></div></div></div><div class="TopNavigation_sideSection___x5dJ"><a data-tracking-key="[object-object]" href="/gp/choose-your-geography" target="" style="text-decoration:none"><div class="CountryFlag_container__Je4sq"><img src="/provider/_next/static/images/eu.svg" alt="eu"></div></a><div class="TopNavigation_headerLinks__ohuGP"><a href="/provider/fr">Français</a><a href="/provider/nl">Dutch</a></div><div class="TopNavigation_headerButtonContainer__V7LE4"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="provider-login" href="https://vip.invisalign.com/" target="_blank" style="text-decoration:none"><button data-tracking-key="provider-login" text="Provider Login" slug="https://vip.invisalign.com/" style="--btnHeight:var(--btnHeight-sm);--btnPadding:var(--btnPadding-sm);--btnFontSize:var(--btnFontSize-sm)" aria-label="Provider Login" type="button" class="Button_styledButton__BmnGB Button_secondary__Zdod1 btn btn-secondary btn-sm"><span>Provider Login</span></button></a></div><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="become-a-provider" href="/gp/become-a-provider" target="" style="text-decoration:none"><button data-tracking-key="become-a-provider" text="Become a provider" slug="gp/become-a-provider" style="--btnHeight:var(--btnHeight-sm);--btnPadding:var(--btnPadding-sm);--btnFontSize:var(--btnFontSize-sm)" aria-label="Become a provider" type="button" class="Button_styledButton__BmnGB Button_primary__6IXAY btn btn-primary btn-sm"><span>Become a provider</span></button></a></div></div><div class="TopNavigation_headerLinks__ohuGP TopNavigation_bottom__xk2jx"></div><div class="TopNavigation_headerButtonContainer__V7LE4 d-none"><div style="opacity:1;pointer-events:unset"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="" href="/ortho" style="--btnHeight:var(--btnHeight-xs);--btnPadding:var(--btnPadding-xs);--btnFontSize:var(--btnFontSize-xs)" aria-label="button" class="Button_styledButton__BmnGB Button_primary__6IXAY btn btn-primary btn-xs">I am an Orthodontist </a></div></div><div style="opacity:0.5;pointer-events:none"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="" href="/gp" style="--btnHeight:var(--btnHeight-xs);--btnPadding:var(--btnPadding-xs);--btnFontSize:var(--btnFontSize-xs)" aria-label="button" class="Button_styledButton__BmnGB Button_secondary__Zdod1 btn btn-secondary btn-xs">I am a General Dental Practitioner</a></div></div></div></div></div><div class="TopNavigation_hamburger__ai95L"><div><span></span><span></span><span></span><span></span></div></div><div class=""></div></nav><div style="--position:fixed" class="TopNavigation_mobileButtonContainer__ADNJY"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="become-a-provider" href="/gp/become-a-provider" target="" style="text-decoration:none"><button data-tracking-key="become-a-provider" text="Become a provider" slug="gp/become-a-provider" style="--btnHeight:var(--btnHeight-md);--btnPadding:var(--btnPadding-md);--btnFontSize:var(--btnFontSize-md)" aria-label="Become a provider" type="button" class="Button_styledButton__BmnGB Button_primary__6IXAY btn btn-primary btn-md"><span>Become a provider</span></button></a></div></div><div class="TopNavigation_optionSwitchRule__waH3t TopNavigation_hideOnMobile___GZMc"><div style="opacity:1;pointer-events:unset"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="" href="/ortho" style="--btnHeight:var(--btnHeight-xs);--btnPadding:var(--btnPadding-xs);--btnFontSize:var(--btnFontSize-xs)" aria-label="button" class="Button_styledButton__BmnGB Button_primary__6IXAY btn btn-primary btn-xs">I am an Orthodontist </a></div></div><div style="opacity:0.5;pointer-events:none"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="" href="/gp" style="--btnHeight:var(--btnHeight-xs);--btnPadding:var(--btnPadding-xs);--btnFontSize:var(--btnFontSize-xs)" aria-label="button" class="Button_styledButton__BmnGB Button_secondary__Zdod1 btn btn-secondary btn-xs">I am a General Dental Practitioner</a></div></div></div><main class="default DefaultPage_margin_top__fV1O_"><section class="ContentBlock_section__g8_al"><div class="ContainerBg_bg__g0P0G " style="--bkgColorRow:transparent"><div><div style="position:relative"> <div><div class="HeroSection_mainContainer__995sT "><div><div class="HeroSection_imageContainer__UwZzI"><div class="HeroSection_image__s6I_8" style="--image: url('//images.ctfassets.net/vh25xg5i1h5l/4AWbnBnbqX3scsRuIMWLsn/08eaa66d4e0919d501feea1e5301359b/25yrsInvisalignProviderWebsite-desktop.jpeg'); --mobileImage: url('//images.ctfassets.net/vh25xg5i1h5l/580SuIVLxteF6Avkq6NX56/bc4ffcc2f6095a68a2e44e6e21da4962/Picture_1.png');"></div></div></div><div class="HeroSection_content__17gF9 HeroSection_carouselElement__wa13g HeroSection_noSmall__JAyXY"><div class="container"><div class="HeroSection_column__f3J6L" style="--smWidth:380;--smOffset:0;--lgWidth:415;--lgOffset:0;--xlWidth:415;--xlOffset:0"><div><h1><strong>invis is </strong>17 million smiles transformed.</h1>
+
+<p>Join the thousands of providers changing lives around the world.</p>
+</div><div class="CTAList_styling__3xGxm"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="become-a-provider" href="/gp/become-a-provider" target="" style="text-decoration:none"><button data-tracking-key="become-a-provider" slug="gp/become-a-provider" text="Become a Provider" aria-label="Become a Provider" type="button" class="Button_styledButton__BmnGB Button_primary__6IXAY btn btn-primary"><span>Become a Provider</span></button></a></div></div></div></div></div></div><div style="display:none"><div class="HeroSection_mainContainer__995sT "><div><div class="HeroSection_imageContainer__UwZzI"><div class="HeroSection_image__s6I_8"></div><div class="swiper-lazy-preloader ContentfulImage_placeholder__Fj3ZE ContentfulImage_absolute__VRP6r"></div></div></div><div class="HeroSection_content__17gF9 HeroSection_noSmall__JAyXY"><div class="container"><div class="HeroSection_column__f3J6L" style="--smWidth:380;--smOffset:0;--lgWidth:415;--lgOffset:0;--xlWidth:415;--xlOffset:0"><div><h1><strong>invis is </strong>17 million smiles transformed.</h1>
+
+<p>Join the thousands of providers changing lives around the world.</p>
+</div><div class="CTAList_styling__3xGxm"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="become-a-provider" href="/gp/become-a-provider" target="" style="text-decoration:none"><button data-tracking-key="become-a-provider" slug="gp/be
+nc" data-nimg="responsive" class="show-on-mobile" style="position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%"><noscript><img alt="[ORTHO] Home &gt; Cards &gt; #3 &gt; IPA" sizes="100vw" srcSet="https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=640 640w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=750 750w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=828 828w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=1080 1080w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=1200 1200w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=1920 1920w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=2048 2048w, https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=3840 3840w" src="https://images.ctfassets.net/vh25xg5i1h5l/t9euPymfQF6NnVpofti7D/b1eb97bead39ba735e4299d509d5e83f/banner_IPA_430x341px.jpg?fm=webp&amp;w=3840" decoding="async" data-nimg="responsive" style="position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%" class="show-on-mobile" loading="lazy"/></noscript></span></div></div><div class="Card_content__Z3zLP  Card_notTransparent__8Vdk7"><div><h4>Invisalign™ Practice App</h4>
+
+<p>The Invisalign™ Practice app is integrated with the Invisalign<sup>®</sup>&nbsp;Doctor Site to help streamline your workflow.</p>
+</div><div class="CTAList_styling__3xGxm"><div class="Button_container__hEbDw" style="--borderRadius:5px"><a data-tracking-key="learn-more" href="/gp/professional-development/practice-app" target="" style="text-decoration:none"><button data-tracking-key="learn-more" slug="gp/professional-development/practice-app" text="Learn more" aria-label="Learn more" type="button" class="Button_styledButton__BmnGB Button_secondary__Zdod1 btn btn-secondary"><span>Learn more</span></button></a></div></div></div></div></div></div></div></div></div></section><section class="ContentBlock_section__g8_al"><div class="  container"><div class="CardRow_wrap__54c7E" style="--bkgColor:var(--bkgColor-grey);--bkgHoverColor:var(--bkgHoverColor-grey);--borderRadius:5px"><div class="CardRow_imageContainer__brbwM CardRow_mobileAfterContent__1co5W CardRow_afterContent__9Cgtf CardRow_withShadow__ZrZ6o"><div class="show-on-desktop"><span style="box-sizing:border-box;display:block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative"><span style="box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;padding-top:100%"></span><img alt="Home page > 17M smiles" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" decoding="async" data-nimg="responsive" class="show-on-desktop" style="position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%"><noscript><img alt="Home page &gt; 17M smiles" sizes="100vw" srcSet="https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=640 640w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=750 750w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=828 828w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1080 1080w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1200 1200w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1920 1920w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=2048 2048w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=3840 3840w" src="https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=3840" decoding="async" data-nimg="responsive" style="position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%" class="show-on-desktop" loading="lazy"/></noscript></span></div><div class="show-on-mobile"><span style="box-sizing:border-box;display:block;overflow:hidden;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;position:relative"><span style="box-sizing:border-box;display:block;width:initial;height:initial;background:none;opacity:1;border:0;margin:0;padding:0;padding-top:100%"></span><img alt="Home page > 17M smiles" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" decoding="async" data-nimg="responsive" class="show-on-mobile" style="position:absolute;top:0;left:0;bottom:0;right:0;box-sizing:border-box;padding:0;border:none;margin:auto;display:block;width:0;height:0;min-width:100%;max-width:100%;min-height:100%;max-height:100%"><noscript><img alt="Home page &gt; 17M smiles" sizes="100vw" srcSet="https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=640 640w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=750 750w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=828 828w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1080 1080w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1200 1200w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=1920 1920w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=2048 2048w, https://images.ctfassets.net/vh25xg5i1h5l/4An5VM5Smq9aSAp6vbRlMJ/d7c9b23dc3032127fc5c8b06da6c930a/Updated_Provider_17_Million_Smiles_HP_Image.webp?fm=webp&amp;w=3840 3840w" src="https://images.ctfassets.net/vh25xg5i1h5l/4An
+estion":"Online behavioural advertising cookies","description":"These cookies are used on the Align website which may sometimes feature advertising campaigns. They are used to tailor the advertising to each user."}],"translations":{"accept_all":"Accept all","reject_all":"Reject all"},"customContent":"\u003ch3\u003eCookies settings\u003c/h3\u003e\n\n\u003cp\u003eMost websites you visit will use cookies in order to improve your user experience by enabling that website to \u0026lsquo;remember\u0026rsquo; you, either for the duration of your visit (using a \u0026lsquo;session cookie\u0026rsquo;) or for repeat visits (using a \u0026lsquo;persistent cookie\u0026rsquo;).\u003cbr /\u003e\nIf you don\u0026#39;t want to receive certain categories of cookies on the Align website, you can use this tool to opt-out of them. We will need to set a cookie so that we can remember your choices when you next visit the website from the same browser (Internet Explorer, Google Chrome, Mozilla Firefox, Safari, Opera, etc.). At the present time it is not technically possible for us to allow you to carry your settings with you between your browsers and devices so you will need to change these settings from each browser you use.\u003cbr /\u003e\nPlease also be aware that we make every effort to respect your choices, however, there is the possibility that not all cookies will be captured. If this is a concern then we would recommend that you change your cookie settings via your browser; your browser help function will tell you how.\u003cbr /\u003e\nNote: the Align website does work without cookies, but you will lose some features and functionality if you choose to disable cookies. For example, you won\u0026#39;t be able to set your country of choice between visits or complete the smile assessment.\u003c/p\u003e\n\n\u003ch4\u003eWhen you move away from this page, your settings will be saved.\u003c/h4\u003e\n"},"dividerBelow":true}}],"navi":{"NAVIGATION":{"id":"T24tGeevz6wgqVX2Nk54Z","title":"NAVIGATION","url":null,"slug":null,"linkTitle":"","childNodes":[{"id":"22u9SEMvEH9lgI9T6WD4ym","title":"Digital Transformation","url":"/ortho/digital-transformation","slug":"ortho/digital-transformation","linkTitle":"","childNodes":[{"id":"7ryxSE6VWXX81yg2B7S3E0","title":"Going Digital","url":"/ortho/digital-transformation/going-digital","slug":"ortho/digital-transformation/going-digital","linkTitle":"","childNodes":[]},{"id":"65TOFh4KnWBCTbg9AlR3e8","title":"Why Invisalign?","url":"/ortho/digital-transformation/why-invisalign","slug":"ortho/digital-transformation/why-invisalign","linkTitle":"","childNodes":[]},{"id":"3bQcHWbGGlT0C7QmDbm2ZO","title":"Treatable Cases","url":"/ortho/digital-transformation/treatable-cases","slug":"ortho/digital-transformation/treatable-cases","linkTitle":"","childNodes":[]}],"rules":["ortho"]},{"id":"2i3dPyZMgn2qBgRDKZQsI4","title":"Treatment Solutions","url":"/ortho/treatment-solutions","slug":"ortho/treatment-solutions","linkTitle":"","childNodes":[{"id":"5fl0CtJIVkOVqBBIYDFCe8","title":"Solution Finder","url":"/ortho/treatment-solutions/solution-finder","slug":"ortho/treatment-solutions/solution-finder","linkTitle":"","childNodes":[]},{"id":"77eJS6sKoCBQpoMKTsiuTe","title":"Invisalign Treatment","url":"/ortho/treatment-solutions/invisalign-treatment","slug":"ortho/treatment-solutions/invisalign-treatment","linkTitle":"","childNodes":[]},{"id":"1zxKaavPTgNCUq1tQFTWuC","title":"Invisalign Go","url":null,"slug":null,"linkTitle":"","childNodes":[],"rules":["gp"]},{"id":"1PuvYrqbwJzeV1wUgDT3J4","title":"Invisalign Go Plus","url":null,"slug":null,"linkTitle":"","childNodes":[],"rules":["gp"]},{"id":"37JD2nE1C58RPCRXZEsVwt","title":"Invisalign First","url":"/ortho/treatment-solutions/invisalign-first","slug":"ortho/treatment-solutions/invisalign-first","linkTitle":"","childNodes":[],"rules":["default","ortho"]},{"id":"3dhU6NVGzHdrjtAfwGiWcS","title":"Mandibular Advancement","url":"/ortho/treatment-solutions/mandibular-advancement","slug":"ortho/treatment-solutions/mandibular-advancement","linkTitle":"","childNodes":[],"rules":["default","ortho"]},{"id":"2h0mzijD1mb9zSyoCfux2U","title":"Mandibular Advancement featuring Occlusal Blocks","url":null,"slug":null,"linkTitle":"","childNodes":[],"rules":["default","ortho"]},{"id":"8SH1WfJX7wcNYn4KRIbLs","title":"Vivera Retainers","url":"/ortho/treatment-solutions/retainers","slug":"ortho/treatment-solutions/retainers","linkTitle":"","childNodes":[]},{"id":"OZM4WlLpugDgVYAADlXdF","title":"Professional Whitening","url":"/ortho/treatment-solutions/whitening","slug":"ortho/treatment-solutions/whitening","linkTitle":"","childNodes":[]},{"id":"3emxRYiK1lRKYpcuRwsVKT","title":"Invisalign Palatal Expander","url":"/ortho/invisalign-palatal-expander","slug":"ortho/invisalign-palatal-expander","linkTitle":"","childNodes":[]}],"rules":["ortho"]},{"id":"5bk10TBcrShvlcxalZNsxD","title":"Professional Development","url":"/ortho/professional-development","slug":"ortho/professional-development","linkTitle":"","childNodes":[{"id":"19QLp651O44V0M2JIcU1TU","title":"Clinical Education","url":"/ortho/professional-development/clinical-education","slug":"ortho/professional-development/clinical-education","linkTitle":"","childNodes":[]},{"id":"7qaB8HSD22p3mRbla1LS9H","title":"Educational Events","url":"ortho/professional-development/educational-events","slug":null,"linkTitle":"","childNodes":[]},{"id":"6mQ5BfxkZSVH7E6xde8s4W","title":"Training Courses","url":"/ortho/professional-development/training-courses","slug":"ortho/professional-development/training-courses","linkTitle":"","childNodes":[]},{"id":"IjJfuLpq0ttXGBI5YPWB9","title":"Practice Support","url":"/ortho/professional-development/practice-support","slug":"ortho/professional-development/practice-support","linkTitle":"","childNodes":[]},{"id":"2um5Tf6iRpaljwV07tJUku","title":"Digital Tools","url":"/ortho/professional-development/practice-app","slug":"ortho/professional-development/practice-app","linkTitle":"","childNodes":[]},{"id":"3cNdpZjyvBcX0GifrUwdBk","title":"FAQ","url":"/ortho/professional-development/faq","slug":"ortho/professional-development/faq","linkTitle":"","childNodes":[]}],"rules":["ortho"]},{"id":"rEGCRWMFtkgoQ3jUh9uzT","title":"Why clear aligners?","url":"/gp/why-clear-aligners","slug":"gp/why-clear-aligners","linkTitle":"","childNodes":[{"id":"3Lc5A1h54DaQRjZxiozKHh","title":"Why Invisalign?","url":"/gp/why-clear-aligners/why-invisalign","slug":"gp/why-clear-aligners/why-invisalign","linkTitle":"","childNodes":[]},{"id":"4yPD3je8rc2visJh8pq3cV","title":"Treatable Cases","url":"/gp/why-clear-aligners/treatable-cases","slug":"gp/why-clear-aligners/treatable-cases","linkTitle":"","childNodes":[]},{"id":"DQlFiPKgnBGyY3WrMewtR","title":"Going Digital","url":"/gp/why-clear-aligners/going-digital","slug":"gp/why-clear-aligners/going-digital","linkTitle":"","childNodes":[]},{"id":"2uiWRcrYfvqQIJUF8Ixjd6","title":"","url":null,"slug":null,"linkTitle":"","childNodes":[]}],"rules":["gp"]},{"id":"5sOZTfFeIsJuajGa7fOzNU","title":"Invisalign Solutions","url":"/gp/invisalign-solutions","slug":"gp/invisalign-solutions","linkTitle":"","childNodes":[{"id":"g1D2hcKTtFXHXLr5nXIdL","title":"Invisalign Go","url":"/gp/invisalign-solutions/invisalign-go","slug":"gp/invisalign-solutions/invisalign-go","linkTitle":"","childNodes":[]},{"id":"7gGNXTwbSZ7yFrFIljJta9","title":"Retainers","url":"/gp/invisalign-solutions/retainers","slug":"gp/invisalign-solutions/retainers","linkTitle":"","childNodes":[]},{"id":"4KqxrLbszbKTgMZaSpyHIe","title":"Invisalign Smile Architect","url":"/gp/invisalign-solutions/smilearchitect","slug":"gp/invisalign-solutions/smilearchitect","linkTitle":"","childNodes":[]},{"id":"2pyyc8CgK6kNIq0ECtpnnH","title":"Professional Whitening","url":"/gp/invisalign-solutions/whitening","slug":"gp/invisalign-solutions/whitening","linkTitle":"","childNodes":[]}],"rules":["gp"]},{"id":"1iAvFzRYb0mgl88378m2rI","title":"Professional Development","url":"/gp/professional-development","slug":
+1371ad29f5bb5086144409/Invisalign_First_Whitepaper___Garlington.pdf","details":{"size":6843717},"fileName":"Invisalign_First_Whitepaper___Garlington.pdf","contentType":"application/pdf"},"Invisalign First \u003e Case Study 2":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/3DDv1VTFeuW8bjChq6FGZk/e2c75404fe4bd448cc5f5ffae483d3a5/Invisalign_First_Dr_Gurelle_Ortho_WhitePaper_M21165_Rev_A_Q42018.pdf","details":{"size":158581},"fileName":"Invisalign_First_Dr_Gurelle_Ortho_WhitePaper_M21165_Rev_A_Q42018.pdf","contentType":"application/pdf"},"Invisalign First \u003e Case Study 3":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/2VFnVVwPrGjnwFr4RZW2lb/5a3778439dad9dcaa73f3ed0347c1c8e/AW-0001262_Rev_C_White_Paper_Dr_Boschken_and_Nicole_Pruitt_The_Added_Value_Provided_to_Patients_w__Invisalign_Folder_MKT-000.pdf","details":{"size":1592818},"fileName":"AW-0001262 Rev C White Paper Dr Boschken and Nicole Pruitt The Added Value Provided to Patients w_ Invisalign_Folder_MKT-0004373.pdf","contentType":"application/pdf"},"My Invisalign App \u003e Treatment Plan":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/2uYbgs9728ypbskwRMFQI4/7ff0588325a5fa9167203e36d30ee620/MKT-0005343_Rev_A_Guide_Share_Treatment_Plan_Doctor_3.pdf","details":{"size":208622},"fileName":"MKT-0005343 Rev A Guide Share Treatment Plan Doctor_3.pdf","contentType":"application/pdf"},"Brochure_iTero_Plus_Series":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/76AjoCCt3s7LDf23xB2wZL/6e931b8ece551b773d9db230fb3b7563/Brochure__iTero_Plus_Series_GP.pdf","details":{"size":1031112},"fileName":"Brochure,_iTero_Plus_Series_GP.pdf","contentType":"application/pdf"},"UKI Orthodontic Summit 2022 MOST TRANSFORMED SMILE AWARD":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/2KLqWyyHE153lBGTgOEjNy/ce43c0fa7f7de1ff43af046cbdbc3a55/DESCRIPTION_FORM_MOST_TRANSFORMED_SMILE_AWARD.pdf","details":{"size":201459},"fileName":"DESCRIPTION FORM_MOST TRANSFORMED SMILE AWARD.pdf","contentType":"application/pdf"},"UKI Orthodontic Summit 2022 MOST TRANSFORMED PRACTICE AWARD":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/7ei6ULvZUL9pf8hr8DzdiH/9641477bb8d84c6fa0d0089ff9180f5a/DESCRIPTION_FORM_MOST_TRANSFORMED_PRACTICE_AWARD.pdf","details":{"size":197448},"fileName":"DESCRIPTION FORM_MOST TRANSFORMED PRACTICE AWARD.pdf","contentType":"application/pdf"},"UKI Orthodontic Summit 2022 MOST INSPIRATIONAL ADULT CASE":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/2tTuMASwXrAhaIBG5Asmd2/2ebb1cf2aef9213fa05590e7954925e6/DESCRIPTION_FORM_MOST_INSPIRATIONAL_ADULT_CASE.pdf","details":{"size":200444},"fileName":"DESCRIPTION FORM_MOST INSPIRATIONAL ADULT CASE.pdf","contentType":"application/pdf"},"UKI Orthodontic Summit 2022 MOST INSPIRATIONAL TEEN CASE":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/73WpHlZ23wAFnTpiGL1piY/935012d51f1f40747a70a6d0f5b6acba/DESCRIPTION_FORM_MOST_INSPIRATIONAL_TEEN_CASE.pdf","details":{"size":201561},"fileName":"DESCRIPTION FORM_MOST INSPIRATIONAL TEEN CASE.pdf","contentType":"application/pdf"},"UKI Forum Live Submission Form - Best Practice Team":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/7MVerGymJMsT6qHKReYjhd/2a56b2c01c3c51f3ea3f37025d797908/UKI_Forum_Live_Submission_Form_-_Best_Practice_Team.pdf","details":{"size":137646},"fileName":"UKI_Forum_Live_Submission_Form_-_Best_Practice_Team.pdf","contentType":"application/pdf"},"UKI Forum Live Submission Form - Most Transformed Smile":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/7ffUPQugfDmTS9xjTLGLIX/e3045a9046fa6f2c0c524d4973c61065/UKI_Forum_Live_Submission_Form_-_Most_Transformed_Smile.pdf","details":{"size":132298},"fileName":"UKI_Forum_Live_Submission_Form_-_Most_Transformed_Smile.pdf","contentType":"application/pdf"},"UKI Forum Live Submission Form - Most Transformed Practice":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/3GcPKRPe2O7GbmXE0S2hsY/768824e0d4d35b57290535d606c92775/UKI_Forum_Live_Submission_Form_-_Most_Transformed_Practice.pdf","details":{"size":129186},"fileName":"UKI_Forum_Live_Submission_Form_-_Most_Transformed_Practice.pdf","contentType":"application/pdf"},"UKI Forum Live Submission Form - Best use of iTero":{"url":"//assets.ctfassets.net/vh25xg5i1h5l/406sSbuXFAYOql4N8vX157/daf59353455b925dcf735e9b8c77f552/UKI_Forum_Live_Submission_Form_-_Best_use_of_iTero.pdf","details":{"size":118556},"fileName":"UKI_Forum_Live_Submission_Form_-_Best_use_of_iTero.pdf","contentType":"application/pdf"}},"urlParams":{},"extraData":{},"clientSiteConfig":[{"id":"en-US","domain":"www.invisalign.com","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-CA","domain":"www.invisalign.ca","slugPrefix":"provider/","defaultHrefLang":""},{"id":"fr-CA","domain":"www.invisalign.ca","slugPrefix":"fr/provider/","defaultHrefLang":""},{"id":"pt-BR","domain":"www.invisalign.com.br","slugPrefix":"doutor/","defaultHrefLang":""},{"id":"en-HK","domain":"www.invisalign.com.hk","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-SG","domain":"www.invisalign.com.sg","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-MY","domain":"www.invisalign.com.my","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-PH","domain":"www.invisalign.com.ph","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-ID","domain":"www.invisalign.co.id","slugPrefix":"provider/","defaultHrefLang":""},{"id":"vi-VN","domain":"www.invisalign.com.vn","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-TH","domain":"www.invisalign.co.th","slugPrefix":"provider/","defaultHrefLang":""},{"id":"zh-Hant-TW","domain":"www.invisalign-doctor.com.tw","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-IN","domain":"www.invisalign.in","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-AU","domain":"www.invisalign.com.au","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-NZ","domain":"www.invisalign.co.nz","slugPrefix":"provider/","defaultHrefLang":""},{"id":"ko-KR","domain":"www.invisalign.co.kr","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-EMEA","domain":"www.invisalign.eu","slugPrefix":"provider/","defaultHrefLang":""},{"id":"fr-EU","domain":"www.invisalign.eu","slugPrefix":"provider/fr/","defaultHrefLang":""},{"id":"nl-EU","domain":"www.invisalign.eu","slugPrefix":"provider/nl/","defaultHrefLang":""},{"id":"en-GB","domain":"www.invisalign.co.uk","slugPrefix":"provider/","defaultHrefLang":""},{"id":"de-DE","domain":"www.invisalign.de","slugPrefix":"provider/","defaultHrefLang":""},{"id":"es-ES","domain":"www.invisalign.es","slugPrefix":"provider/","defaultHrefLang":""},{"id":"it-IT","domain":"www.invisalign.it","slugPrefix":"provider/","defaultHrefLang":""},{"id":"fr-FR","domain":"www.invisalign.fr","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-IL","domain":"www.invisalign.co.il","slugPrefix":"provider/","defaultHrefLang":""},{"id":"pl-PL","domain":"www.invisalign.pl","slugPrefix":"provider/","defaultHrefLang":""},{"id":"nl-NL","domain":"www.invisalign.nl","slugPrefix":"provider/","defaultHrefLang":""},{"id":"de-CH","domain":"www.invisalign.ch","slugPrefix":"provider/","defaultHrefLang":""},{"id":"fr-CH","domain":"www.invisalign.ch","slugPrefix":"provider/fr/","defaultHrefLang":""},{"id":"it-CH","domain":"www.invisalign.ch","slugPrefix":"provider/it/","defaultHrefLang":""},{"id":"nb-NO","domain":"www.invisalign.no","slugPrefix":"provider/","defaultHrefLang":""},{"id":"sv-SE","domain":"www.invisalign.se","slugPrefix":"provider/","defaultHrefLang":""},{"id":"da-DK","domain":"www.invisalign.dk","slugPrefix":"provider/","defaultHrefLang":""},{"id":"fi-FI","domain":"www.invisalign.fi","slugPrefix":"provider/","defaultHrefLang":""},{"id":"en-AF","domain":"www.invisalignafrica.com","slugPrefix":"provider/","defaultHrefLang":"en-ZA"},{"id":"fr-AF","domain":"www.invisalignafrica.com","slugPrefix":"provider/fr/","defaultHrefLang":""}],"globalSiteGtagKey":"","hotjarKey":"","gtmKey":"GTM-P7J44JW","optimizelyKey":"","geoData":{"city":"Castle Rock","continent":"North America","country":"US","countryName":"United States","lat":39.371,"lng":-104.859,"zip":"80104","state":"Colorado"},"cookies":{},"env":

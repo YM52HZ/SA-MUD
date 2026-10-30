@@ -1,0 +1,45 @@
+<title>Solve Lone Tree jigsaw puzzle online with 84 pieces</title>
+<meta property="og:site_name" content="Jigidi - Free online jigsaw puzzles">
+<meta property="og:title" content="Lone Tree">
+<meta property="og:url" content="https://www.jigidi.com/solve/tru4v5wo/lone-tree/">
+<meta property="og:description" content="A 84 pieces jigsaw puzzle from Jigidi">
+<a id="sign-in-button" href="/login.php">Sign In</a>
+<a class="button small" href="/solve/tru4v5wo/lone-tree/"><span>Solve puzzle</span></a>
+<a class="button small edit-hide" href="/solve/tru4v5wo/lone-tree/"><span>Solve puzzle</span></a>
+<form id="share_email_form" action="/ajax/share_email.php" method="post">
+    <input type="hidden" name="id" value="TRU4V5WO">
+    <input type="hidden" name="type" value="puzzle">
+    <div>
+        <label>Recipient's email address<input type="text" id="share_email_to_email" name="to_email"></label>
+        <label>Your name<input type="text" id="share_email_from_name" name="from_name"></label>
+        <label>Your email address<input type="text" id="share_email_from_email" name="from_email"></label>
+    </div>
+    <div>
+        <label>Write a nice message
+            <textarea id="share_email_message" name="message"></textarea>
+        </label>
+    </div>
+</form>
+<input type="hidden" name="pid" id="pid" value="TRU4V5WO">
+<div id="report_submit">
+    <input type="submit" value="Submit" class="button" disabled="">
+</div>
+<div id="comments" class="section">
+				<div class="header">
+					
+					<h2>Comments</h2>
+				</div>
+				<div class="content">	
+												<div id="join_to_post">
+								<p>Please <a href="/login.php">sign in</a> to comment. Don't have a profile? <a href="/join.php">Join now</a>! Joining is absolutely free and no personal information is required.</p>
+							</div>
+											</div>
+			</div>		
+			<div id="footer">
+				<div class="legal">
+					<a href="/a/terms-of-service/">Terms of Service</a>
+					<a href="/a/privacy-policy/">Privacy Policy</a>
+										<a class="gdpr-only" onclick="cmpPrompt('gdpr')">Consent Settings</a>
+					<a class="ccpa-only" onclick="cmpPrompt('ccpa')">Do Not Sell My Data</a>
+				</div>
+			</div>

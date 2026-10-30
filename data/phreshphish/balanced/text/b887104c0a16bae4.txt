@@ -1,0 +1,143 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>carel-pjez-field-guide.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="1">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="splitToolbarButton toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="2" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="3" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="4" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="5" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="6" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="findbar hidden doorHanger" id="findbar">
+          <div id="findbarInputContainer">
+            <span class="loadingInput end">
+              <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="91" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+            </span>
+            <div class="splitToolbarButton">
+              <button id="findPrevious" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="92" data-l10n-id="pdfjs-find-previous-button">
+                <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+              </button>
+              <div class="splitToolbarButtonSeparator"></div>
+              <button id="findNext" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="93" data-l10n-id="pdfjs-find-next-button">
+                <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="findbarOptionsOneContainer">
+            <input type="checkbox" id="findHighlightAll" class="toolbarField" tabindex="94">
+            <label for="findHighlightAll" class="toolbarLabel" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+            <input type="checkbox" id="findMatchCase" class="toolbarField" tabindex="95">
+            <label for="findMatchCase" class="toolbarLabel" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+          </div>
+          <div id="findbarOptionsTwoContainer">
+            <input type="checkbox" id="findMatchDiacritics" class="toolbarField" tabindex="96">
+            <label for="findMatchDiacritics" class="toolbarLabel" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+            <input type="checkbox" id="findEntireWord" class="toolbarField" tabindex="97">
+            <label for="findEntireWord" class="toolbarLabel" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+          </div>
+
+          <div id="findbarMessageContainer" aria-live="polite">
+            <span id="findResultsCount" class="toolbarLabel"></span>
+            <span id="findMsg" class="toolbarLabel"></span>
+          </div>
+        </div>  <!-- findbar -->
+
+        <div class="editorParamsToolbar hidden doorHangerRight" id="editorHighlightParamsToolbar">
+          <div id="highlightParamsToolbarContainer" class="editorParamsToolbarContainer">
+            <div id="editorHighlightColorPicker" class="colorPicker">
+              <span id="highlightColorPickerLabel" class="editorParamsLabel" data-l10n-id="pdfjs-editor-highlight-colorpicker-label">Highlight color</span>
+            <div class="dropdown" role="listbox" aria-multiselectable="false" aria-orientation="horizontal" data-l10n-id="pdfjs-editor-colorpicker-dropdown" aria-labelledby="highlightColorPickerLabel" aria-label="Color choices"><button tabindex="0" role="option" data-color="#FFFF98" title="Yellow" data-l10n-id="pdfjs-editor-colorpicker-yellow" aria-selected="true"><span class="swatch" style="background-color: rgb(255, 255, 152);"></span></button><button tabindex="0" role="option" data-color="#53FFBC" title="Green" data-l10n-id="pdfjs-editor-colorpicker-green" aria-selected="false"><span class="swatch" style="background-color: rgb(83, 255, 188);"></span></button><button tabindex="0" role="option" data-color="#80EBFF" title="Blue" data-l10n-id="pdfjs-editor-colorpicker-blue" aria-selected="false"><span class="swatch" style="background-color: rgb(128, 235, 255);"></span></button><button tabindex="0" role="option" data-color="#FFCBE6" title="Pink" data-l10n-id="pdfjs-editor-colorpicker-pink" aria-selected="false"><span class="swatch" style="background-color: rgb(255, 203, 230);"></span></button><button tabindex="0" role="option" data-color="#FF4F5F" title="Red" data-l10n-id="pdfjs-editor-colorpicker-red" aria-selected="false"><span class="swatch" style="background-color: rgb(255, 79, 95);"></span></button></div></div>
+            <div id="editorHighlightThickness">
+              <label for="editorFreeHighlightThickness" class="edit
+x); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.867438);" role="presentation" dir="ltr">PJEZC* Models</span><span style="left: calc(var(--scale-factor)*456.69px); top: calc(var(--scale-factor)*379.14px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*459.07px); top: calc(var(--scale-factor)*379.14px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif;" role="presentation" dir="ltr">–</span><span style="left: calc(var(--scale-factor)*464.03px); top: calc(var(--scale-factor)*379.14px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*466.30px); top: calc(var(--scale-factor)*379.14px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.928703);" role="presentation" dir="ltr">Low Temp</span></span><span class="markedContent" id="p3R_mc5"><br role="presentation"><span style="left: calc(var(--scale-factor)*36.00px); top: calc(var(--scale-factor)*511.64px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.934167);" role="presentation" dir="ltr">Carefully note the following connections available on your model, and connect the wires accordingly.</span></span><span class="markedContent" id="p3R_mc6"><br role="presentation"><span style="left: calc(var(--scale-factor)*84.98px); top: calc(var(--scale-factor)*528.40px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.942464);" role="presentation" dir="ltr">Temperature probe input</span><span style="left: calc(var(--scale-factor)*199.01px); top: calc(var(--scale-factor)*528.40px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr">(</span><span style="left: calc(var(--scale-factor)*202.37px); top: calc(var(--scale-factor)*528.40px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr">s</span><span style="left: calc(var(--scale-factor)*206.57px); top: calc(var(--scale-factor)*528.40px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr">)</span></span><span class="markedContent" id="p3R_mc7"></span><span class="markedContent" id="p3R_mc8"><span style="left: calc(var(--scale-factor)*209.92px); top: calc(var(--scale-factor)*528.40px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*253.73px); top: calc(var(--scale-factor)*529.59px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.969743);" role="presentation" dir="ltr">Control probe (AMB) and optional</span><span style="left: calc(var(--scale-factor)*378.24px); top: calc(var(--scale-factor)*529.59px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*380.35px); top: calc(var(--scale-factor)*529.59px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.918923);" role="presentation" dir="ltr">defrost probe (DEF)</span><span style="left: calc(var(--scale-factor)*452.11px); top: calc(var(--scale-factor)*529.59px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.94625);" role="presentation" dir="ltr">, with a common</span></span><span class="markedContent" id="p3R_mc9"></span><span class="markedContent" id="p3R_mc10"><br role="presentation"><span style="left: calc(var(--scale-factor)*84.98px); top: calc(var(--scale-factor)*547.00px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.941227);" role="presentation" dir="ltr">Digital input</span></span><span class="markedContent" id="p3R_mc11"></span><span class="markedContent" id="p3R_mc12"><span style="left: calc(var(--scale-factor)*139.57px); top: calc(var(--scale-factor)*547.00px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*253.73px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.936667);" role="presentation" dir="ltr">Configura</span><span style="left: calc(var(--scale-factor)*289.13px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(1.0052);" role="presentation" dir="ltr">ble input for</span><span style="left: calc(var(--scale-factor)*334.36px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*336.43px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.945665);" role="presentation" dir="ltr">alarm, defrost, curtain etc. (Parameter</span><span style="left: calc(var(--scale-factor)*477.14px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*479.26px); top: calc(var(--scale-factor)*548.07px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.942955);" role="presentation" dir="ltr">A4)</span></span><span class="markedContent" id="p3R_mc13"></span><span class="markedContent" id="p3R_mc14"><br role="presentation"><span style="left: calc(var(--scale-factor)*84.98px); top: calc(var(--scale-factor)*565.48px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.920097);" role="presentation" dir="ltr">Compressor output</span></span><span class="markedContent" id="p3R_mc15"></span><span class="markedContent" id="p3R_mc16"><span style="left: calc(var(--scale-factor)*171.81px); top: calc(var(--scale-factor)*565.48px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*253.73px); top: calc(var(--scale-factor)*566.55px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.941685);" role="presentation" dir="ltr">Contact points may vary across different control models</span></span><span class="markedContent" id="p3R_mc17"></span><span class="markedContent" id="p3R_mc18"><br role="presentation"><span style="left: calc(var(--scale-factor)*84.98px); top: calc(var(--scale-factor)*583.96px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.927077);" role="presentation" dir="ltr">Fan output</span></span><span class="markedContent" id="p3R_mc19"></span><span class="markedContent" id="p3R_mc20"><span style="left: calc(var(--scale-factor)*134.16px); top: calc(var(--scale-factor)*583.96px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*253.73px); top: calc(var(--scale-factor)*585.03px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.938531);" role="presentation" dir="ltr">Contact points may vary across different</span><span style="left: calc(var(--scale-factor)*401.27px); top: calc(var(--scale-factor)*585.03px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*403.39px); top: calc(var(--scale-factor)*585.03px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX
+-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.910693);" role="presentation" dir="ltr">10.</span><span style="left: calc(var(--scale-factor)*50.04px); top: calc(var(--scale-factor)*689.10px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*54.96px); top: calc(var(--scale-factor)*689.10px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif; transform: scaleX(0.94177);" role="presentation" dir="ltr">Not Starting / Skipping Defrost:</span><span style="left: calc(var(--scale-factor)*198.42px); top: calc(var(--scale-factor)*689.10px); font-size: calc(var(--scale-factor)*11.04px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*200.93px); top: calc(var(--scale-factor)*689.99px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.924207);" role="presentation" dir="ltr">check if defrost has been disabled by parameter</span></span><span class="markedContent" id="p38R_mc37"></span><span class="markedContent" id="p38R_mc38"><span style="left: calc(var(--scale-factor)*395.82px); top: calc(var(--scale-factor)*689.99px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*413.47px); top: calc(var(--scale-factor)*689.99px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.942016);" role="presentation" dir="ltr">(operating mode) [0 = direct+defrost;</span><br role="presentation"><span style="left: calc(var(--scale-factor)*36.00px); top: calc(var(--scale-factor)*704.63px); font-size: calc(var(--scale-factor)*9.96px); font-family: sans-serif; transform: scaleX(0.934682);" role="presentation" dir="ltr">1 = direct (cooling only, no defrost); 2 = reverse (heating)] Also, check the defrost parameters decsibed above.</span><br role="presentation"><span style="left: calc(var(--scale-factor)*46.20px); top: calc(var(--scale-factor)*718.73px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.876818);" role="presentation" dir="ltr">Is</span></span><span class="markedContent" id="p38R_mc39"></span><span class="markedContent" id="p38R_mc40"><span style="left: calc(var(--scale-factor)*51.99px); top: calc(var(--scale-factor)*718.73px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*69.50px); top: calc(var(--scale-factor)*718.73px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.933048);" role="presentation" dir="ltr">set to terminate defrost by TEMPERATURE? If so, check that the defrost probe is accurate and paramter</span></span><span class="markedContent" id="p38R_mc41"></span><span class="markedContent" id="p38R_mc42"><span style="left: calc(var(--scale-factor)*448.51px); top: calc(var(--scale-factor)*718.73px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*465.82px); top: calc(var(--scale-factor)*718.73px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.922385);" role="presentation" dir="ltr">is correct.</span><br role="presentation"><span style="left: calc(var(--scale-factor)*46.20px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.876818);" role="presentation" dir="ltr">Is</span></span><span class="markedContent" id="p38R_mc43"></span><span class="markedContent" id="p38R_mc44"><span style="left: calc(var(--scale-factor)*51.99px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*69.02px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.95256);" role="presentation" dir="ltr">set to terminate defrost by TIME? If so, confirm paramters</span></span><span class="markedContent" id="p38R_mc45"></span><span class="markedContent" id="p38R_mc46"><span style="left: calc(var(--scale-factor)*282.21px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*299.33px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.953125);" role="presentation" dir="ltr">and</span></span><span class="markedContent" id="p38R_mc47"></span><span class="markedContent" id="p38R_mc48"><span style="left: calc(var(--scale-factor)*313.06px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif;" role="presentation" dir="ltr"> </span><span style="left: calc(var(--scale-factor)*330.05px); top: calc(var(--scale-factor)*731.57px); font-size: calc(var(--scale-factor)*9.00px); font-family: sans-serif; transform: scaleX(0.957139);" role="presentation" dir="ltr">are correct. (A value of 0 in either will disable defrost.)</span></span><span class="markedContent" id="p38R_mc49"></span><div class="endOfContent"></div></div><div class="annotationLayer" hidden=""></div><div class="annotationEditorLayer disabled" hidden="" dir="ltr" tabindex="0" style="width: round(var(--scale-factor) * 612px, 1px); height: round(var(--scale-factor) * 792px, 1px);" data-main-rotation="0"></div></div></div>
+        </div>
+      </div> <!-- mainContainer -->
+
+      <div id="dialogContainer">
+        <dialog id="passwordDialog">
+          <div class="row">
+            <label for="password" id="passwordText" data-l10n-id="pdfjs-password-label">Enter the password to open this PDF file.</label>
+          </div>
+          <div class="row">
+            <input type="password" id="password" class="toolbarField">
+          </div>
+          <div class="buttonRow">
+            <button id="passwordCancel" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-cancel-button">Cancel</span></button>
+            <button id="passwordSubmit" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-ok-button">OK</span></button>
+          </div>
+        </dialog>
+        <dialog id="documentPropertiesDialog">
+          <div class="row">
+            <span id="fileNameLabel" data-l10n-id="pdfjs-document-properties-file-name">File name:</span>
+            <p id="fileNameField" aria-labelledby="fileNameLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="fileSizeLabel" data-l10n-id="pdfjs-document-properties-file-size">File size:</span>
+            <p id="fileSizeField" aria-labelledby="fileSizeLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="titleLabel" data-l10n-id="pdfjs-document-properties-title">Title:</span>
+            <p id="titleField" aria-labelledby="titleLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="authorLabel" data-l10n-id="pdfjs-document-properties-author">Author:</span>
+            <p id="authorField" aria-labelledby="authorLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="subjectLabel" data-l10n-id="pdfjs-document-properties-subject">Subject:</span>
+            <p id="subjectField" aria-labelledby="subjectLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="keywordsLabel" data-l10n-id="pdfjs-document-properties-keywords">Keywords:</span>
+            <p id="keywordsField" aria-labelledby="keywordsLabel">-</p>
+          </div>
+          <div class="row"

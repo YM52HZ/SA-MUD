@@ -1,0 +1,826 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" dir="ltr" class="notile" style="--wp-header-height: 0px; --wp-main-padding-top: 8.66667px; --wp-footer-height: 81.0333px;"><head>
+		<title>Smile Generation MyChart - Login Page</title>
+		<link rel="canonical" href="https://www.smilegenerationmychart.com/MyChart/Authentication/Login">
+		<meta http-equiv="content-type" content="text/html; charset=utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta property="og:title" content="Smile Generation MyChart - Login Page">
+		<meta property="og:image" content="/MyChart/en-US/images/MyChart_city.png">
+		<meta property="og:site_name" content="PDS Health">
+			<meta name="apple-itunes-app" content="app-id=382952264, app-argument=epicmychart://orgselect?orgID=1079">
+		<meta name="format-detection" content="telephone=no">
+					<noscript><meta http-equiv="refresh" content="0;url=/MyChart/nojs.asp" /></noscript>
+
+
+		
+		<link rel="icon" href="/MyChart/en-US/images/favicon.ico" type="image/x-icon">
+		<link type="text/css" rel="stylesheet" media="All" href="/MyChart/localization/requiredoptionalindicators?updateDt=1755805723">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/common.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/prelogin.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/menu.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/mobile_responsivemenu.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/component.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/colors.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/themes.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/externalcolors.css?updateDt=1745896882">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/calendars.css?updateDt=1755805720">
+<link type="text/css" rel="alternate stylesheet" media="All" href="/MyChart/en-us/styles/highcontrast.css?updateDt=1755805720" disabled="" title="High Contrast">
+
+<link href="/MyChart/en-US/styles/bundles/sdk?v=idN6q-t4164oqbDj0Co4vgvclOytZncMEldCDwxtdkE1" rel="stylesheet">
+		
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/loginpage.css?updateDt=1755805719">
+
+		<!-- -->
+<meta name="viewport" content="initial-scale=1, width=device-width">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/mobile_responsivesite.css?updateDt=1755805720">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/mobile_gridadapter.css?updateDt=1755805720">
+
+		<link type="text/css" rel="stylesheet" media="All" href="/MyChart/en-us/styles/override.css?updateDt=1722260798">
+<link type="text/css" rel="stylesheet" media="Print" href="/MyChart/en-us/styles/print.css?updateDt=1755805720">
+
+
+				<!-- -->
+				
+				<script>//# sourceURL=jsSdk.js
+
+var telmeSdk =
+
+{
+
+    sessionIdentifier: null,
+
+    timer: null,
+
+    replaceAllNumberDetail: {},
+
+    options: {"isIntl":false,"trackPage":false,"formTrack":false,"formDataTrack":true,"enableHtmlListener":true,"enableDynamicEntireDomListener":false,"debugMode":false},
+
+    timeOutMs: 5000000,
+
+    hasErrorTracking: window.Sentry && document.getElementById("telme-error-handler") !== null,
+
+    isSafariOnIOS: false,
+
+    cacheKey: "telme.js.session",
+
+    pooledCookieKey: "telme.js.poolNumbers",
+
+    numbersCookieKey: "telme.js.numbers",
+
+    sessionCookieKey: "telme.js.session",
+
+    contextArray: null,
+
+    replacedNumbers: null,
+
+    replacedImages: null,
+
+    replacedTexts: null,
+
+    contextExactURLs: null,
+
+    currentPage: null,
+
+    lookUpPhoneNumberRgx: null,
+
+    alreadyViewedNumbers: {},
+
+    elementReplacedAttr: "dni-replaced",
+
+    gaConfigIds: null,
+
+
+
+    escape: function (text) {
+
+        return text.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+
+    },
+
+    createDocumentFragment: function (content) {
+
+        var frag = document.createDocumentFragment(), tmp = document.createElement('body'), child;
+
+        tmp.innerHTML = content;
+
+        while (child = tmp.firstChild) {
+
+            frag.appendChild(child);
+
+        }
+
+        tmp = null;
+
+        return frag;
+
+    },
+
+    purgeNode: function (d) {
+
+        var a = d.attributes, i, l, n;
+
+        if (a) {
+
+            for (i = a.length - 1; i >= 0; i -= 1) {
+
+                n = a[i].name;
+
+                if (typeof d[n] === 'function') {
+
+                    d[n] = null;
+
+                }
+
+            }
+
+        }
+
+        a = d.childNodes;
+
+        if (a) {
+
+            l = a.length;
+
+            for (i = 0; i < l; i += 1) {
+
+                telmeSdk.purgeNode(d.childNodes[i]);
+
+            }
+
+        }
+
+    },
+
+    encodeBase64: function (value) {
+
+        if (typeof (btoa) !== 'function') {
+
+            return telmeBase64.encode(value);
+
+        } else {
+
+            return btoa(value);
+
+        }
+
+    },
+
+    decodeBase64: function (value) {
+
+        if (typeof (atob) !== 'function') {
+
+            return telmeBase64.decode(value);
+
+        } else {
+
+            return atob(value);
+
+        }
+
+    },
+
+    createLocalStorageEntry: function (value) {
+
+        telmeSdk.setLocalStorageData(value);
+
+    },
+
+
+
+    createJSONP: function (URL, success) {
+
+        var ud = 'telmeJson' + (Math.random() * 100).toString().replace(/\./g, '');
+
+        window[ud] = function (o) {
+
+            success && success(o);
+
+        };
+
+        document.getElementsByTagName('body')[0].appendChild((function () {
+
+            var s = document.createElement('script');
+
+            s.type = 'text/javascript';
+
+            s.src = URL.replace('cb=?', 'cb=' + ud);
+
+            return s;
+
+        })());
+
+    },
+
+
+
+    clearCaches: function () {
+
+        localStorage.removeItem(telmeSdk.cacheKey);
+
+    },
+
+
+
+    processForm: function (e) {
+
+        var sessionId = telmeSdk.sessionIdentifier;
+
+
+
+        var form = e.target;
+
+        var formData = { attributes: [], fields: [] };
+
+        for (var i = 0; i < form.attributes.length; i++) {
+
+            if (form.attributes[i].name) {
+
+                formData.attributes.push({ name: form.attributes[i].name, value: form.attributes[i].value });
+
+            }
+
+        }
+
+        var formTrackQueryVal = 0;
+
+        if (telmeSdk.options.formDataTrack === true) {
+
+            formTrackQueryVal = 1;
+
+            for (var i = 0; i < form.elements.length; i++) {
+
+                if (form.elements[i].name) {
+
+                    cleanVal = form.elements[i].value.replace(/[^\w]/gi, '');
+
+                    var digitPattern = /^\d\d\d\d\d\d\d\d\d\d\d\d+$/;
+
+                    if (cleanVal.match(digitPattern))
+
+                        continue;
+
+
+
+                    formData.fields.push({ name: form.elements[i].name, value: form.elements[i].value });
+
+                }
+
+            }
+
+        }
+
+        var data = {
+
+            sessionIdentifier: sessionId,
+
+            pageUrl: encodeURIComponent(document.URL),
+
+            jsonSessionForm: telmeBase64.J.serialize(formData),
+
+            captureData: formTrackQueryVal
+
+        };
+
+        //var data = `sessionIdentifier=${sessionId}&pageUrl=${encodeURIComponent(document.URL)}&jsonSessionForm=${telmeBase64.J.serialize(formData)}&captureData=${formTrackQueryVal}`;
+
+        var url = "https://js.web-2-tel.com/org-jdnisf";
+
+        var xhr = new XMLHttpRequest();
+
+        xhr.open('POST', url, true);
+
+        xhr.setRequestHeader("Content-type", "application/json");
+
+        xhr.timeout = telmeSdk.timeOutMs;
+
+        xhr.ontimeout = function () { console.log("Web2Tel import has failed."); };
+
+        xhr.send(telmeBase64.J.serialize(data));
+
+        xhr.onreadystatechange = 
+eturn;
+
+            }
+
+            if (type === 'text') {
+
+                var searchPatternParent = document.createElement('div');
+
+                searchPatternParent.appendChild(telmeSdk.createDocumentFragment(searchPattern));
+
+                telmeSdk.replaceText(html, searchPatternParent.cloneNode(true), replacementPattern);
+
+                telmeSdk.purgeNode(searchPatternParent);
+
+                searchPatternParent = null;
+
+                return;
+
+            }
+
+
+
+        } else {
+
+            setTimeout(function () {
+
+                telmeSdk.replaceWhenDOMReady(searchPattern, replacementPattern, type);
+
+            }, 1);
+
+        }
+
+    },
+
+
+
+    replaceTexts: function (texts) {
+
+        if (!texts) {
+
+            return;
+
+        }
+
+        for (var contextKey in texts) {
+
+            if (telmeSdk.contextMatched(contextKey)) {
+
+                for (var key in texts[contextKey]) {
+
+                    var matched = telmeSdk.replacedTexts.indexOf(key);
+
+                    if (matched != -1) {
+
+                        continue;
+
+                    }
+
+                    telmeSdk.replaceWhenDOMReady(key, texts[contextKey][key], 'text');
+
+                }
+
+            }
+
+        }
+
+        if (!texts['[default]']) {
+
+            return;
+
+        }
+
+        for (var key in texts['[default]']) {
+
+            var matched = telmeSdk.replacedTexts.indexOf(key);
+
+            if (matched != -1) {
+
+                continue;
+
+            }
+
+            telmeSdk.replaceWhenDOMReady(key, texts['[default]'][key], 'text');
+
+        }
+
+    },
+
+
+
+
+
+    contextsMatches: function (dniNumber) {
+
+        var contexts = telmeSdk.getContextArray();
+
+        var exactMatched = dniNumber.exactMatched;
+
+
+
+        if (!exactMatched && (!dniNumber.contexts || dniNumber.contexts?.length === 0)) {
+
+            return true;
+
+        }
+
+        else if (!exactMatched && dniNumber.contexts?.length > contexts.length) {
+
+            return false;
+
+        }
+
+        else if (exactMatched && contexts.length !== dniNumber.contexts?.length) {
+
+            return false;
+
+        }
+
+        else if (exactMatched && dniNumber.contexts?.length === 0 && contexts.length === 0) {
+
+            return true;
+
+        }
+
+
+
+        for (var i = 0; i < dniNumber.contexts?.length; i++) {
+
+            if (dniNumber.contexts[i] !== contexts[i]) {
+
+                return false;
+
+            }
+
+        }
+
+        return true;
+
+    },
+
+
+
+
+
+    contextMatched: function (contextKey) {
+
+        var matched = false;
+
+        for (var i = 0; i < telmeSdk.contextArray.length; i++) {
+
+            var exactMatched = telmeSdk.contextExactURLs != null && telmeSdk.contextExactURLs[contextKey] ? telmeSdk.contextExactURLs[contextKey] : false;
+
+            if (exactMatched) {
+
+                return contextKey === telmeSdk.contextArray[i];
+
+            } else {
+
+                matched = contextKey === telmeSdk.contextArray[i];
+
+                if (matched)
+
+                    return matched;
+
+            }
+
+        }
+
+        return matched;
+
+    },
+
+
+
+
+
+    getContextArray: function () {
+
+        var contexts = [];
+
+        var pathArray = window.location.pathname.split('/');
+
+        for (var i = 0; i < pathArray.length; i++) {
+
+            if (pathArray[i]) {
+
+                contexts.push(pathArray[i].toLowerCase());
+
+            }
+
+        }
+
+        return contexts
+
+    },
+
+
+
+    setContextArray: function () {
+
+        var pathArray = window.location.pathname.split('/');
+
+        for (var i = 0; i < pathArray.length; i++) {
+
+            if (pathArray[i]) {
+
+                telmeSdk.contextArray.push(pathArray[i].toLowerCase());
+
+            }
+
+        }
+
+    },
+
+
+
+    traverseJson: function (jsonObject) {
+
+        if (telmeSdk.patterns.length === 0)
+
+            return;
+
+        for (var property in jsonObject) {
+
+            if (!jsonObject.hasOwnProperty(property) || typeof jsonObject[property] === 'function')
+
+                continue;
+
+            if (typeof jsonObject[property] === 'object') {
+
+                telmeSdk.traverseJson(jsonObject[property]);
+
+            } else {
+
+                if (typeof jsonObject[property] === 'string') {
+
+                    for (var i = 0; i < telmeSdk.patterns.length; i++) {
+
+                        jsonObject[property] = jsonObject[property].replace(telmeSdk.patterns[i].searchPattern, telmeSdk.patterns[i].replacementPattern);
+
+                    }
+
+                }
+
+            }
+
+
+
+        }
+
+    },
+
+
+
+    getGeoCoors: function (sessionId, origins) {
+
+        if (navigator.geolocation) {
+
+            navigator.geolocation.getCurrentPosition(function (position) {
+
+                telmeSdk.sendGeoCoors(sessionId, origins, position);
+
+            });
+
+        } else {
+
+            console.log("Geolocation is not supported by this browser.");
+
+        }
+
+    },
+
+
+
+    sendGeoCoors: function (sessionId, origins, p) {
+
+        var data = { 'sessionIdentifier': sessionId, 'origins': origins, 'latitude': p.coords.latitude, 'longitude': p.coords.longitude }
+
+        var url = "https://js.web-2-tel.com/org-ssgc";
+
+        var xhr = new XMLHttpRequest();
+
+        xhr.open('POST', url);
+
+        xhr.setRequestHeader("Content-Type", "application/json");
+
+        xhr.timeout = this.timeOutMs;
+
+        xhr.ontimeout = function () { console.log("Web2Tel import has failed."); };
+
+        xhr.send(telmeBase64.J.serialize(data));
+
+    },
+
+
+
+    observeDOM: function (obj, scanner, callback) {
+
+        var mutationObserver = window.MutationObserver || window.WebKitMutationObserver || window.MozMutationObserver;
+
+        eventListenerSupported = window.addEventListener;
+
+        if (mutationObserver) {
+
+            var obs = new MutationObserver(function (mutations, observer) {
+
+                var numbers = [];
+
+                var htmlNodesWithNumber = [];
+
+                for (var i = 0; i < mutations.length; i++) {
+
+                    if (!mutations[i].addedNodes || mutations[i].addedNodes.length === 0) {
+
+                        continue;
+
+                    }
+
+                    for (var j = 0; j < mutations[i].addedNodes.length; j++) {
+
+                        var element = mutations[i].addedNodes[j];
+
+                        var found = scanner(element);
+
+                        if (found.newNumbersFound && found.newNumbersFound.length && found.newNumbersFound.length > 0) {
+
+                            for (var k = 0; k < found.newNumbersFound.length; k++) {
+
+                                var entry = found.newNumbersFound[k];
+
+                                if (numbers.indexOf(entry) === -1) {
+
+                                    numbers.push(entry);
+
+                                }
+
+                            }
+
+                        }
+
+                        htmlNodesWithNumber = htmlNodesWithNumber.concat(found.elementsWithNumbers);
+
+                    }
+
+                }
+
+                callback(numbers, htmlNodesWithNumber);
+
+            });
+
+            obs.observe(obj, { childList: true, subtree: true });
+
+        }
+
+    },
+
+
+
+    observeEntireDOM: function (obj, scanner, callback) {
+
+        var mutationObserver = window.MutationObserver || window.WebKitMutationObserver || window.MozMutationObserver;
+
+        eventListenerSupported = window.addEventListener;
+
+        if (mutationObserver) {
+
+            var obs = new MutationObserver(function (mutations, observer) {
+
+                MARCHEX_DNI_SCANNER.nodesWithNumbers = [];
+
+                MARCHEX_DNI_SCANNER.searchDOM(MARCHEX_DNI_SCANNER._searchOptions.isIntl, MARCHEX_DNI_SCANNER._VANITY_RGX_LIST);
+
+                var numbers = MARCHEX_DNI_SCANNER.getAllFoundNumbers();
+
+                var htmlNodesWithNumber = MARCHEX_DNI_SCANNER.getAllNodesWithNumbers();
+
+
+
+                callback(numbers, htmlNodesWithNumber);
+
+            });
+
+            obs.observe(obj, { childList: true, subtree: true });
+
+        }
+
+    },
+
+
+
+    stripPhoneNumber: function (number) {
+
+        if (typeof number !=
+meSdk.replaceNumbersInNodes(MARCHEX_DNI_SCANNER.getAllNodesWithNumbers());
+
+        telmeSdk.replaceTexts(collection.TextReplacements);
+
+        telmeSdk.replaceHtmlAttributes(collection.HtmlAttributes);
+
+        telmeSdk.sendCookieSessionData();
+
+
+
+        window.addEventListener('scroll', telmeSdk.onViewPortChange, false);
+
+        window.addEventListener('resize', telmeSdk.onViewPortChange, false);
+
+    }
+
+
+
+};
+
+
+
+function safeWrap(service, fn) {
+
+    var ogFn = service[fn];
+
+    service[fn] = function () {
+
+        try { return ogFn.apply(service, arguments); }
+
+        catch (ex) {
+
+            // doh.
+
+            window.Sentry && window.Sentry.captureException(ex);
+
+        }
+
+    };
+
+};
+
+
+
+function wrapObj(service) {
+
+    if (!document.getElementById("telme-error-handler") || !window.Sentry) {
+
+        return;
+
+    }
+
+    for (var fn in service) {
+
+        var type = typeof (service[fn]);
+
+        if (type === 'function') {
+
+            safeWrap(service, fn);
+
+        }
+
+    }
+
+};
+
+wrapObj(telmeSdk);telmeSdk.clearCaches();telmeSdk.init({"SessionIdentifier":"e7156e72-0f52-4941-9d81-7507b7930561","PreviousSessionIdentifier":null,"GeoEnabled":false}, {"isPooled":false,"SessionIdentifier":"e7156e72-0f52-4941-9d81-7507b7930561","UseCachedReplacementCollection":false,"Numbers":{"[default]":{}},"Images":{},"TextReplacements":{},"HtmlAttributes":[],"ContextExactURLs":{},"TriggeredRules":[],"ReplaceAll":null,"VanityNumbers":[],"Ga4MeasurementIds":[]})</script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TBFXC59"></script><script nonce="30beaa81094d493ca33029e0f517d792" type="text/javascript">
+					if (self === top) 
+					{
+						var InitialBodyClass = document.getElementById("initialBodyClass");
+						if (InitialBodyClass) 
+						{ 
+							InitialBodyClass.parentNode.removeChild(InitialBodyClass); 
+						}
+					} 
+					else 
+					{ 
+						top.location = "/MyChart/Home/LogOut"; 
+					}
+				</script>
+				<!-- -->		<script nonce="30beaa81094d493ca33029e0f517d792" type="application/ld+json">
+						{
+							"@context" : "https://schema.org",
+							"@type" : "WebSite",
+							"name" : "PDS Health",
+							"url": "https://www.smilegenerationmychart.com/MyChart/Authentication/Login",
+							"alternateName" : ["PDS Health Smile Generation MyChart", "Smile Generation MyChart", "PH Smile Generation MyChart", "PH"]
+						}
+					  </script>
+		
+					<script nonce="30beaa81094d493ca33029e0f517d792" type="text/javascript">
+						if (typeof WP === 'undefined') {
+							WP = {};
+						}
+						WP.myPath = '/MyChart/';
+					</script>
+	<script type="text/javascript" src="https://assets.adobedtm.com/917b6ef75c3b/de3bab3a1b8b/launch-1d27eb559f4c.min.js"></script><script type="text/javascript" src="//js.web-2-tel.com/org-sdk?identifier=b155c9a5a6444246bd89e2b30c882e8f"></script><script src="https://assets.adobedtm.com/917b6ef75c3b/de3bab3a1b8b/ed2d6cb2e2fc/RCcd981d97b9af49deb580bfe92243aa9e-source.min.js" async=""></script></head>
+	<body class="loginPage isPrelogin hasNoCommunityLinks color1 md_login_login ready" =="">
+		<div id="mychartHiddenImage" class="hidden"><img id="hiddenImage" alt="" src="/MyChart/en-US/images/MyChart_city.png"></div> 
+		
+<div id="jsdisabled" class="overlay" style="display: none;"><div class="lightbox_overlay"></div><div class="jsdisabled"><p><span class="clearlabel">Error: </span>Please enable JavaScript in your browser before using this site.</p></div><script nonce="30beaa81094d493ca33029e0f517d792" type="text/javascript">document.getElementById('jsdisabled').style.display = 'none';</script></div>		<div id="appPopupRoot" class="overlayContainer"></div>
+<div id="classicPopupRoot" class="overlayContainer">
+<div id="onboarding-content" class="jqHidden"></div>
+<div id="lightbox" class="lb_content jqHidden"></div>
+<div id="lightbox_overlay" class="lightbox_overlay lb_overlay jqHidden" onclick="$$WP.Utilities.HideLightbox(this);"></div>
+</div>
+
+		
+		
+		
+		<div id="wrap" data-hide-during-popup="true">
+			<div class="hidden" id="__CSRFContainer"><input name="__RequestVerificationToken" type="hidden" value="w_z_rr_pNt_oGeVSb8fnHrjcQfo1RLci4pbrYqvaW7LArpJbBp-FDa8YWPyDPhXhINHAtXzCRBAZdqgHq9Sh60zFEvcTDXGtE3c9epo82mA1" autocomplete="off"></div>  
+
+			
+
+			
+			<div id="toastWrapper" class="fitme width animToast" role="status" aria-live="polite" aria-atomic="true"></div>
+			<div id="content" class="hasSidebar"><main id="main"><a href="/MyChart/" class="logo" title="" aria-label="Smile Generation MyChart - Your secure online health connection"></a><div id="LoginNoCookies"><div id="noCookies" class="noCookies jqHidden"><div class="verticalCenter"><div class="icon"></div><div><p id="noCookiesButtonContainer"><a href="#" target="_top" id="noCookiesButton" role="button" class="button">Log in to Smile Generation MyChart</a></p></div></div></div><div id="noCookiesError" class="noCookies jqHidden"><div class="verticalCenter"><div class="icon"></div><div><span><span class="clearlabel">Error: </span>Please <a href="/MyChart/Help/Cookies" target="_blank">enable cookies</a> to log in to Smile Generation MyChart.
+					</span></div></div></div></div><div class="mainLoginContent beforeLoginFields">
+	<div class="mainLoginContentBody"><div class="featureGridWrapper grid insulated"><ul class="features row"><li class="icon-advice col-6"><h2 class="header">
+Communicate with your doctor			</h2><span class="info">
+Get answers to your medical questions from the comfort of your own home			</span></li><li class="icon-testResults col-6"><h2 class="header">
+Access your test results			</h2><span class="info">
+No more waiting for a phone call or letter – view your results and your doctor's comments within days			</span></li><li class="icon-medications col-6"><h2 class="header">
+Request prescription refills			</h2><span class="info">
+Send a refill request for any of your refillable medications			</span></li><li class="icon-calendar col-6"><h2 class="header">
+Manage your appointments			</h2><span class="info">
+Schedule your next appointment, or view details of your past and upcoming appointments			</span></li></ul></div></div></div><div id="appRoot" class="section"></div></main><aside id="sidebar"><div id="locale_container" class="prelogin"><div id="localeswitch"><a lang="es-US" class="morelocalesitemlink" href="#"><span lang="es-US" class="localename">Ver en español</span><abbr class="abbreviatedname" title="Ver en español">
+							Esp
+						</abbr></a></div></div><div class="loginBackButtonWrapper"><a class="button tall jsreq tertiary neutral loginBackButton hidden" name="loginBackButton" id="loginBackButton"><svg class="icon size-20 " focusable="false" aria-hidden="true"><use xlink:href="/MyChart/en-US/images/library.svg#login_goback"></use></svg><span>Back</span></a></div><div class="loginHeader"><div class="localLoginMessage hidden " id="localLoginMessage"><span>Log in with your password for <b>PDS Health</b>.</span></div></div><div class="login "><form autocomplete="off" method="post" action="#" id="loginForm" target="_top"><div class="formcontents"><input class="hidden" type="hidden" id="jsenabled" name="jsenabled" value="0" autocomplete="off"><span class="exteriorLabel loginLabel usernameLabel subtle hidden hidden" aria-hidden="true">Smile Generation MyChart Username</span><div class="usernameOrEpicIdSection hidden" aria-hidden="true"><div class="usernameOrEpicIdLabel exteriorLabel" aria-hidden="true"><span class="loginLabel subtle hidden" aria-hidden="true">Smile Generation MyChart Username or</span><img class="epicIdLogo hidden" src="/MyChart/en-US/images/central/epicid-gray.svg" alt="" aria-hidden="true"></div></div><div class="legacyLabelledField "><div class="legacyLabelInputContainer"><label for="Login" class="required  ">Smile Generation MyChart Username</label><input data-permissive="true" class="jsreq withAutoComplete _input " type="text" id="Login" name="Login" maxlength="128" autocomplete="username webauthn" aria-describedby="errorMessage " value=
+ne!uiWIZSpfO7xKHclcJFO2EROJ37JMHy1dEsutdnOpNncPHMpypk3FfF4F51pNGpA0",'bedside-requests': "none!X/HUp2WUwzd9BwfEmZ/GaqyeK43j34ZARc06v1svaHzkw0a3KVyMWyNdUwLiHoLs",'bedside-tv-async': "none!u9WlHTjcuIFqDJVH3MmxobGR4cmqTdOP7gguhLFXRTW2CIGsZbcyksm7ZpWK/KYD",'bedside-tv-client-async': "none!Mj9x7AAoOu+9rNHdJWysp8Fy4lN/P73z7M4J+3z9ha5jUAVAHpqXti3a4Z5tnYb0",'bedside-tv-client': "none!dCcqDA6Qq0fhKWt1qhgH9557UeQtaSyq0j77Q3VLJdgCNVjTTvKTTWG8v4NZSDo9",'bedside-tv-settings-panel-async': "none!gf33LQbUv8ONoP8kT08WSuz36HYLNYyfj/J0LFLr7NjPuZsYOYnl+zgnX1q66Fxh",'bedside-tv-settings-panel': "none!rhpPL+CCHQ+aBc0QH8gw3z3NJd05ox8zvG/tbJY/Mu2ZWQJ9i0jxe6RDHVD9VJ4v",'bedside-tv-video-visit-info-async': "none!xNfLw9qn7WrII/AGhaKK4q4T+8C9dIcmrKsawqr8HiB2dpmoGwcOgUtLjRfp4ohk",'bedside-tv-video-visit-info': "none!WcYRvrrFFX3jmwrGTDSlqAaylnaI8H3twqcXwoDmfISIx4wgF4//HGr+ysACgPKy",'bedside-tv': "none!+eHnMz6+NjrBpIzUCrKKX72q2hZcUab3rJnaBvbWzadaGvn2ox5XsCTG72lSrpm9",'bedside-updates-async': "none!ys5xumE76bu3CdT/lvQmteu1VUTMtwDa1usilf61MdiS4ht8DJFtbeedV49XlrQy",'bedside-updates': "none!ww+kYiBMnvUuDVhyeqpypysjDqUwLcNUpqYFv6tcbTrYXTeZhEjiVtr6tNvq7UGF",'billing-core-async': "none!sC78r0Us4ynVZe7s7tQEwWSKbz7wGE/xwVKZRSSGuTeGe+s7BN6luIkePPD3DXQY",'billing-core': "none!/RPiEu6bqsYIrCP2LGmGLM4sFyl2SSlrlhqHAIo/crERbElRO3wg5BNnY8mso71I",'billing-customer-service-async': "none!NAc1DN91sMP7QRW+8NTh4k7f7uWhYXCUEhKVxkfuoKZQJDeXuYG0hPWO0MsbMsTW",'billing-customer-service': "none!9oqLpNw58JIeQllC6R7jBAT8jt/1rLTiHdRzbIZr6oE6KtDvJGuLbL2raWn5I1dL",'billing-details-async': "none!l9+KIyL0R2MFt3Ng8eVpe3CGy+pDsSDdztsKSYVXrAs+hUbKjuqO+P16sAm14MIV",'billing-details': "none!OtnWbWgiTwQPVjxQWEBx6hQnFoFbuU/w5YJm8VrpzwmBatFslMxBOVqfpqW+Awc7",'branding-async': "none!hU353Nr0hoCrLQDH1LuyvHcixO6WOFa/byWwrUZYmaxjNeGt4UFVb9MSjTTPjg+7",'branding': "none!fkR8+KSc87lCiMhdk6u81peyMNFwk3eNYWmHn9z4w5i98tVQc9konTgiPVDRHnYJ",'camera-utilities-async': "none!aCWU7qJFKeKPpZZb+UIRjPMFT4jV+916HizmQVNAzE3e1U+8/q5YG8aGI/y7L5X4",'camera-utilities': "none!0ZYroQBRH2IharR5oKYtyOILomyUADCikA1GMYvwIZmJCT9s7LTT614W4LJTCZRo",'campaigns-async': "none!v95CiP65jVmglmIZaI+kY33536h7/bjr5tpn+cI5s4VZNPcuBACjParfIZKpDAdf",'campaigns': "none!/QRO0JRwR2ZjzR9ssUnARfaPGIJB22oKK9zK0iXB63OAgZFqFxxlqJGFZfGvSLDo",'captured-workflow-async': "none!3q3QZA+4YWilMiwIzwrD83rKtCIKiRLxcbvGlCLMerP04VAT6nLp7vzftR9dEiG+",'captured-workflow': "none!TOMTUylskkVmoQiYtLzqjZrpJ8BOFNhpnjTgH/WDWLwsuECk8+0tGHYFdix93rS7",'care-journey-enrollment-async': "none!UCk0RZaH2FNxOOb3NmzObvfQ2NERPtU5+50zVypcpZaubttUSrj/BPq4wHiTwG13",'care-journey-enrollment': "none!VUr+pOS+peFtrotu2E8Zd6Hc9+euDge9TypZTYDihGVu4mVwfLG8sosg/0qM5KuU",'care-journeys-async': "none!RVmOZX4/3nN4qdtYrOfMC4zmi+sKInfLXGgJPTUfwTzFwSWYq1iZ+yPyuDCDLtY8",'care-journeys': "none!R/X2+gZJTgSR+DfJZzQI+t5wzhGZHzry5sZibFmJFbNMuMWUrKKu1e0/XmGAHBRy",'care-plans-async': "none!ggII2vp8GRgOIviKFBFaTnD5TJs3ZBc6FlGfmRGjkcPvLxbyUSs1wd9JNgXZQhic",'care-plans': "none!U8TUm7t78inh979rovTWFL3KUXMGqg0Sbzq71EoFAajmMqgBaMZ+TO3G1+vPjCjk",'change-password-async': "none!E6uzaxBLw/2/JGoucIZ5yQG++8efrFR5kDIuDgUUwYDZctqdT/H+s98hnh0KGbTt",'change-password': "none!dsjEZCOpLc1JXjfHsRbdLSv05y5+cV/M2rQv7yD2bQQDUIhv3Pd0gb/tOX/3dNBb",'change-pcp-async': "none!PZ4c6IP4ZR46RTcHmwhoqLB9czidBMYSks8dWgYz/X37xjs5vTHHo3lNrBpSzhQ8",'change-pcp': "none!FUpA98hsgDRWXEI0PQQ0s2isuzGqH+TyUUdWb/qf3d+HchOykVeEGdDibT/xrlcM",'clinical-references-async': "none!uEpcmYEtHXySMJR7vC5c0PBMLjSqTevIwo1yvklDnFJl0vL76WuQaZ6zSVoKPTtb",'clinical-references': "none!8pxSaLAZrvobwnBwnXU76XW1hw573QTkHo7jdgGAjyBPYr3ScoE8ADhaxVB7jdGq",'clinical-updates-async': "none!F+bvkt7FUVRGPMzyxmAoooozVcduMBNPcg8AzbkOkl+dlGVcCQ8U5iHtVbh0RQS1",'clinical-updates': "none!4+QuYTQpDBfzTrXsYGGsT5ZaXQVc5W8nsvYnP6sgLKgH8b1l8jkG0RaXg7u8AJLz",'clinician-info-async': "none!KS/DT1gNZdDmGB17VpoC4JaLrB7HE/w3Y+R3bU5+qV8DhctkZxZsDEH7QljFmLDy",'clinician-info': "none!32iPzo0/Q5itg9FnTFC4WMmt3dD07kqn8W13EySKG5SjWpkrDTh8BCtOOGBfiUjA",'communication-center-async': "none!YxJ22TFV0Jd866780O4E4lH9UyJXs9v0KeLoignzdkT4CoIrxwMU+EQGI9NYcZ/h",'communication-center': "none!I3CAu4QoqsJaWPvzmPYAGfFkJPvAcsuRgvCIjFwMK2nCbB5pgKwFeDVRixMJ2APw",'communication-preferences-async': "none!xocnkdEnfCW7Sv1dl/VKuPll/NHqamcj+2fU8yMSfWARsB/Cj91rjbMm+ODRIUEn",'communication-preferences': "none!tf+29D16Gghgj3LPhwe7wTBzgWVkAVcsPR5Y3j9asF0lhVCFwrdYwahgpgXlUg27",'community-resources-async': "none!hbWPQ63VUQYe92lMuv3+7DK1I1/NWyxj00R7P/HBS7d9fRqmkKHoGpXAnQ3jTpPB",'community-resources': "none!bsWa18UCBTlA/ze17yrOuWZp0sebmMQvXGXMrH8v1s1i/6uv9t/Y6l/zG/3sILXH",'continuing-care-async': "none!20hJKh1bCgERiPHyyTAZcI1ft0b5ZQiasnRFEu1CSwM7SkjIvPorFzjnkZedNxst",'continuing-care': "none!vmNO2FiUyRLyUdQ82+xL3tr7ds2klCL/+Pwhxm1UCMfDpzFBe1gaubZeSWRjq6xC",'conversations-async': "none!zDVEwW7PWPyIlwu2wetq5lTvip/bV3uv0l4rLdNyIkl5EmSKbulwv7Ta7VceztxW",'conversations': "none!igkGijTF+1xWnudt4GrK6naXMe5piQxX6fErZg6rG+UTqkAQdAfGsaMDAklsrM2/",'cost-calculator-async': "none!r9bNe+twtm5PlsWsnmryddV8zyPSUUJ+kXhXBWCmjsMkFbbLl9rGp8SXlgr8Gwas",'cost-calculator': "none!VrrtXCqdSXyUB7nDCIq/hfWxsCkl3rMuyAXlLsALwlPDtwb+OfhhNBxCfZH2vHMh",'coverage-change-requests-async': "none!9JAo91H4055myZcrqQpTemp448HE95HXKzSGokFAAm0tWw3sxLkDTf9QlAWmp2ys",'coverage-change-requests': "none!4I8V6gj5QwGawYrh6XdyhXiLgBltGQ4pQzgfYKMsVYhRFPMddlTh2Josoi8WOF62",'credentials-async': "none!fQpG9v0FU8TWboj/7dFh8xfqOBL2AhWq6KkS5bflS/nhsWfKKL+BXNagZKrWuQw6",'credentials': "none!sfFbcxuiHXmWtewOXMkeR5W4bh45HJDC6M3i9l/MjSN2MIJ5bmCne1bb1At3jYG7",'custom-entry-controls-async': "none!80AW4gozBQxBrQ/jxMCIEw2bDSZmRpyXoYp6s8xd1pu9o+w5pDjGn3RxHadMMGKG",'custom-entry-controls': "none!aSh1PKEAWq+xDI/VyTxBfs9cfbby76puq+vfAFOoisdCCvbGsYrlfpbvqnKipZQY",'customer-service-async': "none!61vg/hK7BJLiM5P747CCbt6YV7HTOL7bpVI5m1a4NPq4VdeZC3s580n6Jl+BtjPD",'customer-service': "none!EBlj0PUG2cT4PD99wxWIK6IBC3rZwpDbHhmCwf7S7xTSQ/o3H6tPJhu24kBF6kO4",'day-at-a-glance-async': "none!qqWJKNm6F9t+nlyg9jprkMKokWCc9SO0tlu7ysO3EUNi7VlZK/r/oGgVaC66CBFm",'day-at-a-glance': "none!qYyeKJxRFV+BCQxfgVQDCtJVa+MFGXY3KcuzuP+mynUP066DfoEh6xC2nT9Fzvqb",'demographics-async': "none!FMVe9QtD7f8PDQqqYy+obRlpLVYEBu5eoA+drYr0878DxK7uuv89zwcm3dzwwJ5e",'demographics': "none!CdbdHBLnkNCdCSbhmm12IrXK6yMtyPLEsFcBZpfv/0n+hBCoYtcpmMw5p1ORlbEB",'device-assignment-async': "none!CWYIVSyDHSUl+pcPaMWsGgFGkXdjy2Bz/A8a9kcUvwZxxfyqCYqOeWu10ih+pNBC",'device-assignment': "none!EjXmAS5jecawg+lrganOEY2EA+p/997JIrz1PXAMQlgjePwehjaaRi/GS79+VuLt",'document-center-async': "none!NvZklWdlpvbXCyMhgtbcSBHPLw6wwdHeocNY0WwVJxkgzM5aF+ZGEpK+2zURkENV",'document-center': "none!W0XTV+v32lW/Xa4vCjf5FfIwTu9u/bJ4AcGXV5oD/1W/6AD1/10+UTub0l8b+OoQ",'document-scanning-async': "none!Lb81FaYS/bf1A85nINGN0yt47EADJI4Sxp5B9De1T+0PeEp6vdNs5734v1Y+hhzd",'document-scanning': "none!Sl2EyBuEGromooGJXx/rzZz6qj/R/f8YGmVC23CB+MC9cN/tXmfRZFQQ0xQQx1gQ",'document-viewer-async': "none!95mfDUFDQYKVKfAr4So56CD4J23vp/5u+F7g+/E+vusTHjYRNFfqyjKaZgUsb9uq",'document-viewer': "none!ZsgnJ44BXJtpV9/WKU3lWwqLlzEVTkbcF8nI3hNfHu7BqkZrXJyJQVt32iB6DZE0",'e-signature-async': "none!FRF4ZYN9PgMchwNAKl8qHFyfenH5h2R4ZYQIMssOS5aRpnd5Ef2SBp2xf6gr5bpp",'e-signature': "none!KRRAiLJCCpIOlGy9NYVUNs/GlFFJLlSAwDFhqt+gpOsPDJYlKrxoav13+UWjjO8o",'echeck-in-async': "none!hD0KC0kFlS4sxvQFRHtTVTXXut7e1cO6FfjB2s5nK6FI1vIwVBSrqsIsmijIh+vF",'echeck-in': "none!ZoIlIHy0r9s0ubj74iEF1gG8QTzAu7mjoUQE6qifcLPr8GDbv9FAskucfE2IDHKC",'education-async': "none!0TPO7RxVslFTe0AIbIzMaDjFTRLlylxSv3jxPLSP1OiOUcs8D9XoI7FBoTTsg3zk",'education-task-question-async': "none!cht/Z3uj6xqC/63xXG9PBRhq9oivIpUgl1ZTnDW45IMdUhAJwTpyhhtO6TOEqpd+",'education-task-question': "none!1GbJrgErkhAHpgC5p5wUvoPJcHvOn03RYMYDb4mieaPNmEcXJdNyvMD6e9M07lob",'education': "none!FW+0fqpaPx9dHNfc2Vs9j/r6gbNqduIDEngGqj6dNVigt2YKrrIxNTYtk4n+jqET",'emergency-contacts-async': "none!k1kjjGQhtjT2xpxF+f7JiW6Xi1dnm01jO/6TK+kWdg3ZbrOirm56easDJgi3zuwm",'emergency-contacts': "none!KwYDqn/viz52C06tfBqSf1RzWLWQq9mrLqphk+0VPQqhHjiuB4yb1KOYJX53CQ5H",'enrollment-async': "none!NCVx4QcN/tGo4ICrGesRxGrEy
+ent, target, Promise) {
+function appendCampaingToExternalLinks(){var e=_satellite.getVar("sc_cid param");null==e&&(e=_satellite.cookie.get("campaign"));var l,n=_satellite.cookie.get("vsrefdom");n&&(l="_vsrefdom="+n,console.log("fromMarcheX = "+l)),$("body > div a").each((function(){var n=$(this).attr("href");if(null!=n&&n.includes("//")&&!n.includes("//"+document.location.host)){var a=n.split("#");a.length>1&&(n=a[0]),n.includes("sc_cid")||$(this).hasClass("dtm-ignore")||(n.includes("?")?n+="&":n+="?",null!=e&&(n+="sc_cid="+e)),null==l&&null==l||(n.includes("?")?n+="&"+l:n+="?"+l),a.length>1&&(n+="#"+a[1]),$(this).attr("href",n)}}))}appendCampaingToExternalLinks();
+});</script></body></html>

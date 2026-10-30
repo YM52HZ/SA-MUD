@@ -1,0 +1,9 @@
+<title>로그인</title>
+<input type="hidden" id="behavior_token" name="behavior_token" value="">
+<button type="submit" class="btn_login" id="btn_login">
+    <span class="btn_text">로그인</span>
+</button>
+<input type="hidden" id="nclicks_nsc" name="nclicks_nsc" value="nid.login_kr">
+<input type="hidden" id="nid_buk" name="nid_buk" value="exist">
+<input type="hidden" id="id_error_msg" name="id_error_msg" value="<strong>아이디 또는 전화번호</strong>를 입력해주세요.">
+<input type="hidden" id="pw_error_msg" name="pw_error_msg" value="<strong>비밀번호</strong>를 입력해주세요.">

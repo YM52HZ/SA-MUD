@@ -1,0 +1,191 @@
+<html dir="ltr" lang="en-US" class="js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths wf-opensans-n3-active wf-opensans-n4-active wf-opensans-n6-active wf-opensans-n7-active wf-opensans-n8-active wf-opensans-i7-active wf-droidserif-n4-active wf-droidserif-n7-active wf-overpass-n1-active wf-overpass-n2-active wf-overpass-n3-active wf-overpass-n4-active wf-overpass-n6-active wf-overpass-n7-active wf-overpass-n8-active wf-overpass-n9-active wf-opensans-i8-active wf-overpass-i2-active wf-overpass-i3-active wf-overpass-i4-active wf-overpass-i6-active wf-overpass-i7-active wf-overpass-i8-active wf-overpass-i9-active wf-notoserif-i4-active wf-notoserif-n7-active wf-droidserif-i4-active wf-droidserif-i7-active wf-opensans-i6-active wf-overpass-i1-active wf-opensans-i4-active wf-opensans-i3-active wf-active no-mobile webkit_browser" style=""><head>
+    <meta charset="utf-8">
+    <!-- https://developer.mozilla.org/en-US/docs/Web/Performance/dns-prefetch -->
+    <style data-tippy-stylesheet="">.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#363637;color:#fff;border-radius:4px;font-size:18px;line-height:1.4;white-space:normal;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(.54,1.5,.38,1.11)}.tippy-arrow{width:16px;height:16px;color:#363637}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}</style><link rel="dns-prefetch" href="https://ajax.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://api.tiles.mapbox.com">
+    <link rel="dns-prefetch" href="https://fast.wistia.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://d31y97ze264gaa.cloudfront.net">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://ajax.aspnetcdn.com">
+    <link rel="dns-prefetch" href="https://s3.amazonaws.com">
+
+    <!-- Hotjar Tracking Code for https://www.nm.org -->
+    <script type="text/javascript" async="" src="//img.en25.com/i/elqCfg.min.js"></script><script type="text/javascript" async="" defer="" src="https://nm.containers.piwik.pro/ppms.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-NQF59F"></script><script async="" src="https://nm.containers.piwik.pro/4abb1e4c-f063-4207-8488-64f5e44dc7cf.js"></script><script>
+        (function (h, o, t, j, a, r) {
+            h.hj = h.hj || function () { (h.hj.q = h.hj.q || []).push(arguments) };
+            h._hjSettings = { hjid: 1968954, hjsv: 6 };
+            a = o.getElementsByTagName('head')[0];
+            r = o.createElement('script'); r.async = 1;
+            r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+    </script><script async="" src="https://static.hotjar.com/c/hotjar-1968954.js?sv=6"></script>
+    <!-- End Hotjar Tracking Code -->
+
+        <!-- P Pro Tag Manager -->
+        <script type="text/javascript">
+            if (window.location.hostname === "uat.nm.org") {
+                window.PiwikPROappID = 'a6dc63e3-eb9a-4640-bedc-ab0733b4c928';
+            } else if (window.location.hostname === "www.nm.org" || window.location.hostname === "nm.org") {
+                window.PiwikPROappID = '4abb1e4c-f063-4207-8488-64f5e44dc7cf';
+            }
+
+            (function (window, document, dataLayerName, id) {
+                window[dataLayerName] = window[dataLayerName] || [], window[dataLayerName].push({ start: (new Date).getTime(), event: "stg.start" }); var scripts = document.getElementsByTagName('script')[0], tags = document.createElement('script');
+                function stgCreateCookie(a, b, c) { var d = ""; if (c) { var e = new Date; e.setTime(e.getTime() + 24 * c * 60 * 60 * 1e3), d = "; expires=" + e.toUTCString(); f = "; SameSite=Strict" } document.cookie = a + "=" + b + d + f + "; path=/" }
+                var isStgDebug = (window.location.href.match("stg_debug") || document.cookie.match("stg_debug")) && !window.location.href.match("stg_disable_debug"); stgCreateCookie("stg_debug", isStgDebug ? 1 : "", isStgDebug ? 14 : -1);
+                var qP = []; dataLayerName !== "dataLayer" && qP.push("data_layer_name=" + dataLayerName), isStgDebug && qP.push("stg_debug"); var qPString = qP.length > 0 ? ("?" + qP.join("&")) : "";
+                tags.async = !0, tags.src = "https://nm.containers.piwik.pro/" + id + ".js" + qPString, scripts.parentNode.insertBefore(tags, scripts);
+                !function (a, n, i) { a[n] = a[n] || {}; for (var c = 0; c < i.length; c++)!function (i) { a[n][i] = a[n][i] || {}, a[n][i].api = a[n][i].api || function () { var a = [].slice.call(arguments, 0); "string" == typeof a[0] && window[dataLayerName].push({ event: n + "." + i + ":" + a[0], parameters: [].slice.call(arguments, 1) }) } }(i[c]) }(window, "ppms", ["tm", "cm"]);
+            })(window, document, 'dataLayer', window.PiwikPROappID);
+        </script>
+        <!-- End P Pro Tag Manager -->
+        <!-- Google Tag Manager -->
+        <script>
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push(
+                    { 'gtm.start': new Date().getTime(), event: 'gtm.js' }
+                );
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-NQF59F');
+        </script>
+        <!-- End Google Tag Manager -->
+    
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0">
+<meta name="referrer" content="unsafe-url">
+
+
+<title>Breast Imaging and Mammography | Northwestern Medicine</title>
+
+
+
+<meta name="author" content="Northwestern Medicine">
+<meta name="description" content="Northwestern Medicine provides various breast imaging services, including mammograms and ultrasounds.">
+
+<!-- Bookmark Icons -->
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/Content/Northwestern/img/apple-touch-icon.png">
+
+<!-- Facebook Open Graph --
+your top for the test.</li>
+    <li>Do not use deodorant, perfume, powder, creams or lotions on your breast or underarm area. Residue from the products may interfere with mammogram results.</li>
+    <li>Plan to arrive 15 minutes prior to your scheduled appointment time.</li>
+    <li>Bring your most recent previous mammogram to your appointment for comparison with new pictures, as the radiologist looks for changes in breast tissue.</li>
+    <li>Tell the technologist if you have implants or any pain, lumps or nipple discharge.</li>
+    <li>Depending on the view of your breast to be taken, you will be asked to sit or stand. Some women may experience slight discomfort, but the procedure is not harmful and will not damage breast tissue.</li>
+</ul>
+<p>If your breast exam results in a diagnosis that requires treatment, Northwestern Medicine offers comprehensive care and support to help you achieve the best outcome. You’ll have services to help you heal in body, mind and spirit.</p>
+<h2>Mammography/Breast Imaging Authorization Form</h2>
+<p>In order for our radiologists to complete the reading of your mammography exam, we will need your prior outside mammography/breast images and reports to include the last 5 years. This should include reports and images on film/CD (original analog films or digital images on CD). Reports should include mammography exam reports and pathology reports of any breast procedures done (biopsies, needle localizations, cyst aspirations, breast surgeries, etc.)</p>
+<p>Please complete an <a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-roi-mammography.pdf">Authorization Form</a>&nbsp;for each of the facilities where you have had your prior mammography/breast imaging. It is crucial for you to send the completed form to the facility/facilities right away so that they can send us the requested information before your scheduled exam date. Failure to send the completed authorization form and prior imaging will result in a delay in getting your results from your mammography exam.</p>
+<p><strong>If you need help completing the form or have any questions/concerns</strong>, please contact your location's film library:</p>
+<ul>
+    <li>Northwestern Memorial Hospital film library: <a href="tel:312.472.0469">312.472.0469</a></li>
+    <li>Lake Forest Hospital film library: <a href="tel:847.535.6469">847.535.6469</a></li>
+    <li>Central DuPage Hospital film library: <a href="tel:630.933.3118">630.933.3118</a></li>
+    <li>Delnor Hospital film library: <a href="tel:630.938.8410">630.938.8410</a></li>
+    <li>Kishwaukee Hospital film library: <a href="tel:815.766.7353">815.766.7353</a></li>
+    <li>Valley West Hospital film library: <a href="tel:815.981.7130">815.981.7130</a></li>
+    <li>Northwest Region film library: <a href="tel:815.759.4151">815.759.4151</a></li>
+    <li>Palos Hospital film library: <a href="tel:708.923.5122">708.923.5122</a></li>
+</ul>
+            </div>
+        </div>
+    </article>
+
+    
+
+
+
+    <section class="section component-locations-map w-100 py-4" id="conditions-and-services-container"><a id="top_of_map" href="javascript:void(0)"></a>
+            <div class="row">
+                <div class="col">
+                    <div id="conditions-and-services-locations-loader" class="loader-icon-wrapper">
+                        <div class="loader-icon">
+                            <div class="la-ball-clip-rotate la-dark la-3x">
+                                <div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <header class="section-header">
+                        <h2 class="caca-location-search-header">Locations &amp; Contact Information</h2>
+                        <button id="toggle-view" class="toggle-view btn-link btn-toggle uppercase right bold">
+                            <span class="toggle-icon mr-2"></span>
+                            <span class="toggle-title"></span>
+                            <span class="assistive-text">toggle view</span>
+                        </button>
+                        <div class="caca-location-search">
+                            <form class="search-form" onsubmit="return false;" novalidate="novalidate">
+                                <div class="form-group">
+                                    <label for="caca-location-search" class="filter-search-tip">Search by City or ZIP Code</label>
+                                    <div class="search-bar-full">
+                                        <input autocomplete="off" type="search" id="caca-location-search" name="caca-location-search" class="input-change-location" placeholder="City or ZIP Code">
+                                        <button type="button" class="fal-search-btn btn btn-search-alt" id="global-map-search-button">
+                                            <span class="assistive-text">Change current location</span>
+                                            <span class="material-icons" aria-hidden="true">search</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <span class="location-search-validation" id="location-search-validator">
+                                    <span for="caca-location-search">Please enter a valid City or ZIP Code</span>
+                                </span>
+                            </form>
+                            <button id="use-current-location" class="btn btn-link p-0 px-sm-1 use-current tpd-hideOnClickOutside"><span class="material-icons icon-left">my_location</span>Use current location</button>
+                            <span class="tool-tip-container"><button id="caca-locations-tooltip" class="btn btn-link p-0 tooltip-trigger icon material-icons tooltip-trigger-icon tpd-hideOnClickOutside" aria-hidden="true">info_outline</button></span>
+                        </div>
+                    </header>
+                    <div class="d-flex mt-2">
+                        <div id="locations-list" class="locations-list flex-grow-1">
+                            <ol class="list-unstyled" id="service-line-locations-list"></ol>
+                        </div>
+                        <div id="locations-map" class="locations-map active">
+                            <div id="map">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+
+    
+    <section class="section row row-narrow no-print">
+        <div class="col">
+            <div class="card card-callout">
+                <div class="card-content">
+                    <h2 class="panel-title">Related Resources</h2>
+                    <ul>
+    <li><a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-roi-mammography.pdf">Mammogram/Breast Imaging Authorization Form</a></li>
+    <li><a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-lynn-sage-breast-screening-center.pdf">Lynn Sage Breast Screening Center</a></li>
+    <li><a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-lynn-sage-comprehensive-breast-center-imaging.pdf">Lynn Sage Comprehensive Breast Center</a></li>
+</ul>
+<strong>Central DuPage Hospital and Delnor Hospital Patient Information</strong>
+<ul>
+    <li><a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-breast-accreditation.pdf">Raising the Bar on Breast Health</a></li>
+    <li><a href="/-/media/northwestern/resources/care-areas/imaging-services/northwestern-medicine-3d-mammography.pdf">3D Mammography</a></li>
+</ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="section row row-narrow no-print">
+            <div class="col">
+                <div class="panel">
+
+                    <div class="panel-co
+</div><div class="ppms_cm_popup_wrapper top" id="ppms_cm_popup_wrapper" data-disable-select="true"><div class="ppms_cm_popup" id="ppms_cm_popup" data-disable-select="true"><div class="ppms_cm_popup_main" id="ppms_cm_popup_main_id" data-disable-select="true"><div class="ppms_cm_popup_responsive_wrapper" id="ppms_cm_popup_responsive_wrapper_id" data-disable-select="true"><span class="ppms_cm_header1" id="ppms-c82aad35-d2b5-43c7-a333-edb976261bb7">Privacy</span><div class="ppms_cm_main_content" id="ppms-c5578703-0386-4f6a-adac-b60b97d64768"><div class="ppms_cm_description_wrapper" id="ppms-b7c59e10-b9fb-43fc-a5bb-d32b96068a56"><p class="ppms_cm_paragraph" id="c733c44f-37b5-4202-b2ed-5273ab8d2a96">This website may use cookies and other tools to collect information about how visitors use this site and to improve the overall user experience. If you click Accept, you consent to Northwestern Medicine’s (and our service providers’) usage of cookies and similar tools in accordance with our Cookies Policy.</p><div class="ppms_cm_consents_list" id="ppms_cm_consents_list"><div class="ppms_cm_consent_item" data-consent-type="analytics" id="ppms_cm_consent_item-analytics"><span class="ppms_cm_consent_item-dot" id="ppms-9140cc8e-eaac-42f6-aa94-80e2ad010fd5"></span><span class="ppms_cm_consent_item-text" id="ppms-fe3080a6-3cb0-4c64-87de-944db8bcd9b4">Analytics</span></div><div class="ppms_cm_consent_item" data-consent-type="conversion_tracking" id="ppms_cm_consent_item-conversion_tracking"><span class="ppms_cm_consent_item-dot" id="ppms-f79b9da0-dfee-431e-806d-4aacd9d1032c"></span><span class="ppms_cm_consent_item-text" id="ppms-69e874da-f65e-4c4b-a3a6-fa6949cb21ae">Conversion tracking</span></div></div></div><div class="ppms_agree_button_wrapper" data-disable-select="true" id="ppms-11c5795d-8223-468c-aa09-9889bb5ef03a"><button class="ppms_cm_agree-to-all" id="ppms_cm_agree-to-all">Accept All</button><button class="ppms_cm_reject-all" id="ppms_cm_reject-all">Decline All</button></div></div><div class="ppms_cm_data_uses" id="ppms-0f941433-2b7a-4e97-92d6-9661cf495080"><button class="ppms_cm_content_expander_show_btn" id="ppms_cm_content_expander_show_btn" data-content-expander="true">Consent Details</button><button class="ppms_cm_content_expander_hide_btn" id="ppms_cm_content_expander_hide_btn" data-disable-select="true" data-content-expander="true">Hide consent details</button><a class="ppms_cm_link" id="popup-link" target="_blank" href="https://www.nm.org/patients-and-visitors/patient-rights-policies/cookies-policy" rel="noopener">Cookies Policy</a><div class="ppms_cm_consent_wrapper" data-disable-select="true" id="ppms_cm_consent_wrapper"><div class="ppms_cm_card_section" data-consent-type="analytics" id="bc932673-e94a-427a-ba48-07161339a013"><div class="ppms_cm_switcher_wrapper" data-disable-select="true" id="ppms-42a5fa30-eca4-4b43-b875-ea5459f03565"><div class="ppms_cm_consent_switcher" data-type="customSwitcher" id="consent-switcher--analytics"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" id="ppms_cm_consent_switcher_toggle-checkmark--analytics" class="ppms_cm_consent_switcher_toggle-checkmark" data-disable-select="true"><path fill="#ffffff" d="M6.6,9.5l5.7-5.7l1.4,1.4l-5.7,5.7l-1.4,1.4L2.4,8.1l1.4-1.4L6.6,9.5z" id="ppms-85deb528-e6dc-43df-9823-51aa9d9f5ee4"></path></svg><div class="ppms_cm_consent_switcher_toggle" id="ppms_cm_consent_switcher_toggle--analytics"></div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" id="ppms_cm_consent_switcher_toggle-cross--analytics" class="ppms_cm_consent_switcher_toggle-cross" data-disable-select="true"><path fill="#ffffff" fillrule="evenodd" d="M8,6.125 L11.125,3 L13,4.875 L9.875,8 L13,11.125 L11.125,13 L8,9.875 L4.875,13 L3,11.125 L6.125,8 L3,4.875 L4.875,3 L8,6.125 Z" id="ppms-99d34825-a1bf-41c2-bc7d-62b14131ed07"></path></svg></div></div><div class="ppms_cm_content_wrapper" data-disable-select="true" id="ppms-b1890b36-b742-435f-8ee4-39f921420c21"><span class="ppms_cm_header4" id="ppms-4ea89aea-84bf-48cc-8bda-5bbbfc79da85">Analytics</span><span class="ppms_cm_span" id="f5da2895-583f-433c-b312-d1a383f0351e">We'll collect information about your visit to our site. It helps us understand how the site is used – what's working, what might be broken and what we should improve.</span></div></div><div class="ppms_cm_card_section" data-consent-type="conversion_tracking" id="ppms-49b4fb65-3110-49f6-a5d4-913b4e611bd9"><div class="ppms_cm_switcher_wrapper" data-disable-select="true" id="ppms-d891a515-f584-4973-9a27-784e840fb215"><div class="ppms_cm_consent_switcher" data-type="customSwitcher" id="consent-switcher--conversion"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" id="ppms_cm_consent_switcher_toggle-checkmark--conversion" class="ppms_cm_consent_switcher_toggle-checkmark" data-disable-select="true"><path fill="#ffffff" d="M6.6,9.5l5.7-5.7l1.4,1.4l-5.7,5.7l-1.4,1.4L2.4,8.1l1.4-1.4L6.6,9.5z" id="ppms-450ee2be-5368-45dd-8ff5-f56f5e35e4f8"></path></svg><div class="ppms_cm_consent_switcher_toggle" id="ppms_cm_consent_switcher_toggle--conversion"></div><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" id="ppms_cm_consent_switcher_toggle-cross--conversion" class="ppms_cm_consent_switcher_toggle-cross" data-disable-select="true"><path fill="#ffffff" fillrule="evenodd" d="M8,6.125 L11.125,3 L13,4.875 L9.875,8 L13,11.125 L11.125,13 L8,9.875 L4.875,13 L3,11.125 L6.125,8 L3,4.875 L4.875,3 L8,6.125 Z" id="ppms-c6408490-9759-4503-b01c-bef88ea1d78a"></path></svg></div></div><div class="ppms_cm_content_wrapper" data-disable-select="true" id="ppms-a38a49de-fa1d-4458-b36e-694eb605fae4"><span class="ppms_cm_header4" id="ppms-a65ca07c-868a-427c-902c-5d38ceb80919">Conversion tracking</span><span class="ppms_cm_span" id="c1b3ae53-0f74-4730-91ae-8d1edbb4f295">We'll use your data to measure how effective our ads and on-site campaigns are.</span></div></div><div class="ppms_cm_centered_buttons" data-disable-select="true" id="ppms-9d90da1c-ec6b-418b-a52b-852841b5ec27"><button class="ppms_cm_save-choices" id="ppms_cm_save-choices">Save and close</button></div></div></div></div></div></div></div></div></div><style id="ppms_cm_consent_popup_4abb1e4c-f063-4207-8488-64f5e44dc7cf_styles">div.ppms_cm_popup_overlay,div.ppms_cm_popup_wrapper top,div.ppms_cm_popup,div.ppms_cm_popup_main,div.ppms_cm_popup_responsive_wrapper,div.ppms_cm_data_uses,div.ppms_cm_consent_wrapper,div.ppms_cm_centered_buttons,button.ppms_cm_save-choices,div.ppms_cm_card_section,div.ppms_cm_content_wrapper,span.ppms_cm_span,span.ppms_cm_header4,div.ppms_cm_switcher_wrapper,div.ppms_cm_consent_switcher,svg.ppms_cm_consent_switcher_toggle-cross,div.ppms_cm_consent_switcher_toggle,svg.ppms_cm_consent_switcher_toggle-checkmark,div.ppms_cm_card_section,div.ppms_cm_content_wrapper,span.ppms_cm_span,span.ppms_cm_header4,div.ppms_cm_switcher_wrapper,div.ppms_cm_consent_switcher,svg.ppms_cm_consent_switcher_toggle-cross,div.ppms_cm_consent_switcher_toggle,svg.ppms_cm_consent_switcher_toggle-checkmark,div.ppms_cm_card_section,div.ppms_cm_content_wrapper,span.ppms_cm_span,span.ppms_cm_header4,div.ppms_cm_switcher_wrapper,div.ppms_cm_consent_switcher,svg.ppms_cm_consent_switcher_toggle-cross,div.ppms_cm_consent_switcher_toggle,svg.ppms_cm_consent_switcher_toggle-checkmark,div.ppms_cm_card_section,div.ppms_cm_content_wrapper,span.ppms_cm_span,span.ppms_cm_header4,div.ppms_cm_switcher_wrapper,div.ppms_cm_consent_switcher,svg.ppms_cm_consent_switcher_toggle-cross,div.ppms_cm_consent_switcher_toggle,svg.ppms_cm_consent_switcher_toggle-checkmark,div.ppms_cm_card_section,div.ppms_cm_content_wrapper,span.ppms_cm_span,span.ppms_cm_header4,div.ppms_cm_switcher_wrapper,div.ppms_cm_consent_switcher,svg.ppms_cm_consent_switcher_toggle-cross,div.ppms_cm_consent_switcher_toggle,svg.ppms_cm_consent_switcher_toggle-checkmark,div.ppms_cm_card_section,div.ppms_cm_content_wrapper
+r:hover,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper.expanded div.ppms_agree_button_wrapper,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper.expanded div.ppms_agree_button_wrapper:focus,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper.expanded div.ppms_agree_button_wrapper:hover {bottom: 40px !important; } div.ppms_cm_popup_overlay.mobile-lg div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices,div.ppms_cm_popup_overlay.mobile-lg div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices:focus,div.ppms_cm_popup_overlay.mobile-lg div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices:hover,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices:focus,div.ppms_cm_popup_overlay.mobile-sm div:last-of-type.ppms_cm_popup_wrapper button.ppms_cm_save-choices:hover {bottom: 16px !important; } div.ppms_cm_popup_overlay button.ppms_cm_reject-all,div.ppms_cm_popup_overlay button.ppms_cm_reject-all:focus,div.ppms_cm_popup_overlay button.ppms_cm_reject-all:hover {margin-left: 0 !important; margin-right: 40px !important; border-color: rgb(0, 102, 136) !important; background-color: rgb(0, 102, 143) !important; color: #fff !important; min-width: 162px !important; padding-top: 7px !important; padding-right: 8px !important; padding-bottom: 7px !important; padding-left: 8px !important; font-weight: 400 !important; font-size: 14px !important; line-height: 17px !important; text-align: center !important; border-width: 1px !important; border-style: solid !important; border-radius: 2px !important; outline: 0 !important; cursor: pointer !important; font-family: BlinkMacSystemFont, -apple-system, Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important; } div.ppms_cm_popup_overlay button.ppms_cm_save-choices,div.ppms_cm_popup_overlay button.ppms_cm_save-choices:focus,div.ppms_cm_popup_overlay button.ppms_cm_save-choices:hover {cursor: pointer !important; font-family: BlinkMacSystemFont, -apple-system, Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important; color: #107EF1 !important; font-size: 14px !important; line-height: 16px !important; text-decoration: none !important; margin-top: 32px !important; margin-bottom: 8px !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_reject-all,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_reject-all:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_reject-all:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_reject-all,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_reject-all:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_reject-all:hover {padding-top: 0 !important; padding-right: 8px !important; padding-bottom: 0 !important; padding-left: 8px !important; box-sizing: border-box !important; height: 32px !important; margin-top: 0 !important; margin-right: 8px !important; margin-bottom: 0 !important; margin-left: 8px !important; min-width: auto !important; word-break: break-word !important; } div.ppms_cm_popup_overlay button.ppms_cm_agree-to-all,div.ppms_cm_popup_overlay button.ppms_cm_agree-to-all:focus,div.ppms_cm_popup_overlay button.ppms_cm_agree-to-all:hover {margin-left: 0 !important; margin-right: 40px !important; margin-bottom: 8px !important; border-color: rgb(0, 102, 136) !important; background-color: rgb(0, 102, 143) !important; color: #fff !important; min-width: 162px !important; padding-top: 7px !important; padding-right: 8px !important; padding-bottom: 7px !important; padding-left: 8px !important; font-weight: 400 !important; font-size: 14px !important; line-height: 17px !important; text-align: center !important; border-width: 1px !important; border-style: solid !important; border-radius: 2px !important; outline: 0 !important; cursor: pointer !important; font-family: BlinkMacSystemFont, -apple-system, Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_close_popup,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_close_popup:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_close_popup:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_close_popup,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_close_popup:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_close_popup:hover {top: 0 !important; right: 0 !important; position: absolute !important; cursor: pointer !important; z-index: 100000 !important; padding-top: 12px !important; padding-bottom: 12px !important; padding-right: 12px !important; padding-left: 12px !important; } div.ppms_cm_popup_overlay.mobile-lg svg.ppms_cm_close_popup,div.ppms_cm_popup_overlay.mobile-lg svg.ppms_cm_close_popup:focus,div.ppms_cm_popup_overlay.mobile-lg svg.ppms_cm_close_popup:hover {cursor: pointer !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn:hover,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn:hover {cursor: pointer !important; text-decoration: none !important; padding-top: 0 !important; padding-right: 12px !important; padding-bottom: 0 !important; padding-left: 12px !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn:hover {display: table !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn.expanded,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn.expanded,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn.expanded:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn.expanded:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_show_btn.expanded:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_show_btn.expanded:hover {display: none !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn:focus,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn:focus,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn:hover,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn:hover {display: none !important; } div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_content_expander_hide_btn.expanded,div.ppms_cm_popup_overlay.mobile-sm button.ppms_cm_content_expander_hide_btn.expanded,div.ppms_cm_popup_overlay.mobile-lg button.ppms_cm_conte

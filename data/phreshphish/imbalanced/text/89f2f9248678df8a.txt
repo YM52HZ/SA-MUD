@@ -1,0 +1,147 @@
+<html lang="en" style="--site-header-offset: 150px;"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>Québec, Quebec, Canada 14 day weather forecast</title><meta name="description" content="Forecasted weather conditions the coming 2 weeks for Québec"><meta name="robots" content="max-image-preview:large"><meta property="og:image" content="https://www.timeanddate.com/scripts/cityog.php?title=14-Day%20Weather%20Forecast%20for&amp;tint=0x007b7a&amp;city=Qu%c3%a9bec&amp;state=Quebec&amp;country=Canada&amp;image=qubec1"><meta property="og:image:width" content="1366"><meta property="og:image:height" content="768"><meta property="og:type" content="website"><style>
+@font-face{font-family:iconfont;src:url("/common/fonts/iconfont.woff2?v8") format("woff2"),url("/common/fonts/iconfont.woff?v8") format("woff"),url("/common/fonts/iconfont.ttf?v8") format("truetype"),url("/common/fonts/iconfont.svg?v8#iconfont") format("svg");font-weight:400;font-style:normal}
+</style>
+
+<link rel="preload" href="/common/fonts/iconfont.woff2?v8" as="font" type="font/woff2" crossorigin="">
+<link rel="preconnect" href="https://c.tadst.com" crossorigin="">
+<link rel="preload" href="//c.tadst.com/com/common/global_46.css" as="style">
+<link rel="preload" href="/common/prebidtad.top.desk_28.js" as="script">
+<script src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" async=""></script>
+<script src="https://c.amazon-adsystem.com/aax2/apstag.js" async=""></script>
+<script src="https://btloader.com/tag?o=5174239513018368&amp;upapi=true" async=""></script>
+<script>
+
+AdMgr=(function(){var isLog=0,isSent=0,slots=[],slotsR=[],techs={"pb":1,"aps":1},isResent=0,techsR={"pb":1,"aps":1},vals={"gdpr":"na"};
+function isSecond(){return(document.referrer||'').indexOf('timeanddate')>0}
+function logAds(){if(isLog){return}
+if(!window.jcb||!window.TADhba){setTimeout(logAds,1000);
+return}
+isLog=1;
+jcb("/scripts/logads.php?d=d"+"&"+TADhba(),function(){})}
+AD={s:[],o:0};
+googletag=window.googletag||{};
+googletag.cmd=googletag.cmd||[];
+function push(f){googletag.cmd.push(f)}
+function set(n,v){vals[n]=v}
+function get(n){return vals[n]}
+function setTargeting(n,v){if(v){push(function(){googletag.pubads().setTargeting(n,v)})}}
+function send(){if(isSent)return;
+isSent=true;
+setTargeting("pbv",window.pbv);
+setTargeting("si",isSecond()?"2":"1");
+setTargeting("gdpr",get("gdpr"));
+if(!AdMgr.get('p1')){setTargeting('pf','073')}
+slots.forEach(function(o){if(o.t){for(let j=0;j<o.t.length;j++){t=o.t[j];
+if (t[0]!="pf"||!AdMgr.get('p1')){o.S && o.S.setTargeting(t[0],t[1])}}}});
+push(function(){googletag.enableServices();
+googletag.pubads().refresh(AD.s)})}
+function resend(){if(isResent)return;
+isResent=true;
+let o=slotsR[0];
+o.S.setTargeting('rot',''+o.r);
+googletag.pubads().refresh([o.S])}
+function rendered(g){setTimeout(logAds,1000)}
+function bidsIn(i){delete techs[i];
+if(Object.keys(techs).length==0){sendAdserverRequest()}}
+function bidsInR(i){delete techsR[i];
+if(Object.keys(techsR).length==0){resend()}}
+function addSlot(o){if (o.wm&&o.wm>window.innerWidth){o.wf.i=o.i;
+o=o.wf}
+o.r=0;
+o.a9=function(){return{slotID:o.i,slotName:o.n,sizes:o.s}}
+slots.push(o);
+if(o.css){let s=document.createElement('style');
+s.textContent=o.css;
+document.head.append(s)}}
+function refresh(o){if (o.r<3 && AdMgr.highBid){o.r++;
+slotsR=[o];
+setTimeout(resend,3000);
+pbjs.requestBids({timeout:2300,
+adUnitCodes:[o.n],
+bidsBackHandler:function(){try{pbjs.setTargetingForGPTAsync([o.n])}catch(e){}
+AdMgr.bidsInR('pb')}});
+TADaps.t=+new Date();apstag.fetchBids({slots:[o.a9()],timeout:2000,params:{adRefresh:'1'}},
+function(bids){AdMgr.push(function(){TADaps.b=[];
+TADaps.e=+new Date();
+apstag.setDisplayBids();
+AD.s.forEach(function(o){let c=0,z=o.getTargeting('amznbid');
+if(z&&z.length>0){c=z[0]}
+TADaps.b.push(c)});
+AdMgr.bidsInR('aps')})})}}
+function slot(i){return slots[i]}
+function a9slot(i){return slot(i).a9()}
+function gptSlot(i){let o=slot(i),j;
+if(o){o.S=googletag.defineSlot(o.n,o.s,o.i);
+o.S.addService(googletag.pubads());
+AD.s.push(o.S);
+if (o.ro){let e=document.getElementById(o.i);
+if(e){addEventListener("impressionViewableRotate",function(){refresh(o)}, true)}}}}
+function dispSlot(i){let o=slot(i);
+push(function(){googletag.display(o.i)})}
+push(function(){googletag.pubads().disableInitialLoad();
+googletag.pubads().addEventListener('slotRenderEnded',rendered)});
+return {addSlot:addSlot,
+slot:slot,
+a9slot:a9slot,
+gptSlot:gptSlot,
+dispSlot:dispSlot,
+bidsIn:bidsIn,
+bidsInR:bidsInR,
+push:push,
+setTargeting:setTargeting,
+send:send,
+set:set,
+get:get,
+rendered:rendered,
+isSecond:isSecond,
+done:function(){return isLog}}})();
+AdMgr.addSlot({n:'/1004254/tadcom_300x600',s:[[300,600],[300,250],[160,600],[120,600]],i:'div-gpt-com-300x600',t:[['pf','065']],wm:1440,wf:{n:'/1004254/com_160',s:[[160,600],[120,600]],i:'div-gpt-com-160x600',ro:1},ro:1,css:":root{--advert-sky-size:300px}"});AdMgr.addSlot({n:'/1004254/tadcom_970',s:[[970,90],[728,90]],i:'div-gpt-com-970x90-head',t:[['pf','066']],wm:1320,wf:{n:'/1004254/com728',s:[[728,90]],i:'div-gpt-com-728x90-head'}});
+var pbjs=pbjs||{};pbjs.que=pbjs.que||[];
+pbjs.bidderSettings={standard:{storageAllowed:true}};
+!function(a9,a,p){if(a[a9])return;function q(c,r){a[a9]._Q.push([c,r])}a[a9]={init:function(){q("i",arguments)},fetchBids:function(){q("f",arguments)},setDisplayBids:function(){},targetingKeys:function(){return[]},_Q:[]}}("apstag",window,document);
+function cmpEvent(t,s){if(s){let e=t.eventStatus;
+if(e=='useractioncomplete'||e=='tcloaded'){if (t.purpose.consents[1]){AdMgr.set("gdpr","acc")}else{AdMgr.set("gdpr","rej");
+AdMgr.set('p1',1)}
+consentDataReady()}}}
+function consentDataReady(){consentDataReady=function(){};
+pbjs.que.push(function(){if(AdMgr.get('p1')){pbjs.setConfig({'deviceAccess':false})}
+pbjs.addAdUnits([{code:AdMgr.slot(0).n,mediaTypes:{banner:{sizes:AdMgr.slot(0).s}},ortb2Imp:{ext:{gpid:'/1004254/tadcom_300x600#a3722'}},bids:[{bidder:'amx',params:{tagId:'dGltZWFuZGRhdGUuY29t'}},{bidder:'criteo',params:{zoneId:1698495}},{bidder:'medianet',params:{cid:'8CU692DPW',crid:'465741218'}},{bidder:'minutemedia',params:{org:'01h7zfmy49py',placementId:'300x600'}},{bidder:'oms',params:{publisherId:20895}},{bidder:'pubmatic',params:{adSlot:'4851007',publisherId:'157610'}},{bidder:'rise',params:{org:'6516aab5dd00540001482f61'}},{bidder:'rubicon',params:{accountId:'16448',siteId:'127484',zoneId:'2653396'}},{bidder:'sharethrough',params:{pkey:'xPWGnDqXZnqMeoflOGHfguLL'}},{bidder:'sovrn',params:{tagid:'422106'}}]},{code:AdMgr.slot(1).n,mediaTypes:{banner:{sizes:AdMgr.slot(1).s}},ortb2Imp:{ext:{gpid:'/1004254/tadcom_970#a3722'}},bids:[{bidder:'amx',params:{tagId:'dGltZWFuZGRhdGUuY29t'}},{bidder:'criteo',params:{zoneId:1702571}},{bidder:'medianet',params:{cid:'8CU692DPW',crid:'635764783'}},{bidder:'minutemedia',params:{org:'01h7zfmy49py',placementId:'970x90'}},{bidder:'oms',params:{publisherId:20895}},{bidder:'pubmatic',params:{adSlot:'4851008',publisherId:'157610'}},{bidder:'rise',params:{org:'6516aab5dd00540001482f61'}},{bidder:'rubicon',params:{accountId:'16448',siteId:'127484',zoneId:'2677290'}},{bidder:'sharethrough',params:{pkey:'MP4upq7RPYEkCaVYtECVCddt'}},{bidder:'sovrn',params:{tagid:'422101'}}]}]);
+pbjs.requestBids({bidsBackHandler:function(){var c=0,a,b,i,h=0,r=pbjs.getBidResponses();
+AdMgr.push(function(){pbjs.setTargetingForGPTAsync()});
+for(a in r){if(r.hasOwnProperty(a)){b=r[a].bids;
+for(i=0;i<b.length;i++){if(b[i].cpm){c++;
+h=Math.max(h,b[i].cpm)}}}}
+AdMgr.setTargeting("tadbid",""+c);
+AdMgr.highBid=h;
+AdMgr.bidsIn('pb')}}
+)});
+TADaps.t=+new Date();apstag.fetchBids({slots:[AdMgr.a9slot(0),AdMgr.a9slot(1)],timeout:1933,params:{adRefresh:'0'}},
+function(bids){AdMgr.push(function(){TADaps.e=+new Date();
+apstag.setDisplayBids();
+AD.s.forEach(function(o){let c=0,z=o.getTargeting('amznbid');
+if(z&&z.length>0){c=z[0]}
+TADaps.b.push(c)});
+AdMgr.bidsIn('aps')})})}
+pbjs.que.push(function(){pbjs.setConfig({s2sConfig:{accountId:'1',
+bidders:["amx","pubmatic","sovrn"],
+a
+15 pm</td></tr><tr><th><span class="smaller soft">Sun</span><br>Aug 3</th><td class="wt-ic"><img class="mtt" title="Cloudy." src="//c.tadst.com/gfx/w/svg/wt-7.svg" width="40" height="40"></td><td>83 / 58&nbsp;°F</td><td class="small">Cloudy.</td><td class="sep">82&nbsp;°F</td><td>12 mph</td><td><span class="comp sa4" title="Wind blowing from 230° Southwest to Northeast">↑</span></td><td>53%</td><td class="sep">4%</td><td>0.00"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:27 am</td><td>8:13 pm</td></tr><tr><th><span class="smaller soft">Mon</span><br>Aug 4</th><td class="wt-ic"><img class="mtt" title="Showers late. Mostly cloudy." src="//c.tadst.com/gfx/w/svg/wt-33.svg" width="40" height="40"></td><td>80 / 61&nbsp;°F</td><td class="small">Showers late. Mostly cloudy.</td><td class="sep">80&nbsp;°F</td><td>7 mph</td><td><span class="comp sa6" title="Wind blowing from 250° West-southwest to East-northeast">↑</span></td><td>61%</td><td class="sep">45%</td><td>0.13"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:29 am</td><td>8:12 pm</td></tr><tr><th><span class="smaller soft">Tue</span><br>Aug 5</th><td class="wt-ic"><img class="mtt" title="Overcast." src="//c.tadst.com/gfx/w/svg/wt-7.svg" width="40" height="40"></td><td>84 / 60&nbsp;°F</td><td class="small">Overcast.</td><td class="sep">82&nbsp;°F</td><td>3 mph</td><td><span class="comp sa24" title="Wind blowing from 100° East to West">↑</span></td><td>53%</td><td class="sep">14%</td><td>0.01"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:30 am</td><td>8:10 pm</td></tr><tr><th><span class="smaller soft">Wed</span><br>Aug 6</th><td class="wt-ic"><img class="mtt" title="Isolated tstorms late. Overcast." src="//c.tadst.com/gfx/w/svg/wt-21.svg" width="40" height="40"></td><td>87 / 62&nbsp;°F</td><td class="small">Isolated tstorms late. Overcast.</td><td class="sep">88&nbsp;°F</td><td>3 mph</td><td><span class="comp sa0" title="Wind blowing from 190° South to North">↑</span></td><td>51%</td><td class="sep">47%</td><td>0.05"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:31 am</td><td>8:09 pm</td></tr><tr><th><span class="smaller soft">Thu</span><br>Aug 7</th><td class="wt-ic"><img class="mtt" title="Passing showers. Overcast." src="//c.tadst.com/gfx/w/svg/wt-33.svg" width="40" height="40"></td><td>79 / 60&nbsp;°F</td><td class="small">Passing showers. Overcast.</td><td class="sep">82&nbsp;°F</td><td>1 mph</td><td><span class="comp sa22" title="Wind blowing from 70° East-northeast to West-southwest">↑</span></td><td>79%</td><td class="sep">53%</td><td>0.09"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:32 am</td><td>8:07 pm</td></tr><tr><th><span class="smaller soft">Fri</span><br>Aug 8</th><td class="wt-ic"><img class="mtt" title="Isolated tstorms. Decreasing cloudiness." src="//c.tadst.com/gfx/w/svg/wt-21.svg" width="40" height="40"></td><td>77 / 60&nbsp;°F</td><td class="small">Isolated tstorms. Decreasing cloudiness.</td><td class="sep">79&nbsp;°F</td><td>5 mph</td><td><span class="comp sa22" title="Wind blowing from 70° East-northeast to West-southwest">↑</span></td><td>71%</td><td class="sep">44%</td><td>0.05"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:34 am</td><td>8:06 pm</td></tr><tr><th><span class="smaller soft">Sat</span><br>Aug 9</th><td class="wt-ic"><img class="mtt" title="Afternoon clouds." src="//c.tadst.com/gfx/w/svg/wt-4.svg" width="40" height="40"></td><td>76 / 61&nbsp;°F</td><td class="small">Afternoon clouds.</td><td class="sep">78&nbsp;°F</td><td>7 mph</td><td><span class="comp sa24" title="Wind blowing from 90° East to West">↑</span></td><td>66%</td><td class="sep">6%</td><td>0.00"</td><td class="sep"><span title="Moderate">5</span> <span class="smaller">(Moderate)</span></td><td>5:35 am</td><td>8:04 pm</td></tr><tr><th><span class="smaller soft">Sun</span><br>Aug 10</th><td class="wt-ic"><img class="mtt" title="Thunderstorms. Breaks of sun late." src="//c.tadst.com/gfx/w/svg/wt-22.svg" width="40" height="40"></td><td>77 / 62&nbsp;°F</td><td class="small">Thunderstorms. Breaks of sun late.</td><td class="sep">78&nbsp;°F</td><td>4 mph</td><td><span class="comp sa24" title="Wind blowing from 100° East to West">↑</span></td><td>69%</td><td class="sep">69%</td><td>0.40"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:36 am</td><td>8:03 pm</td></tr><tr><th><span class="smaller soft">Mon</span><br>Aug 11</th><td class="wt-ic"><img class="mtt" title="Flash floods. Overcast." src="//c.tadst.com/gfx/w/svg/wt-32.svg" width="40" height="40"></td><td>80 / 64&nbsp;°F</td><td class="small">Flash floods. Overcast.</td><td class="sep">80&nbsp;°F</td><td>3 mph</td><td><span class="comp sa0" title="Wind blowing from 190° South to North">↑</span></td><td>90%</td><td class="sep">99%</td><td>3.24"</td><td class="sep"><span title="Low">0</span> <span class="smaller">(Low)</span></td><td>5:37 am</td><td>8:01 pm</td></tr><tr><th><span class="smaller soft">Tue</span><br>Aug 12</th><td class="wt-ic"><img class="mtt" title="Showers late. Mostly cloudy." src="//c.tadst.com/gfx/w/svg/wt-33.svg" width="40" height="40"></td><td>79 / 63&nbsp;°F</td><td class="small">Showers late. Mostly cloudy.</td><td class="sep">78&nbsp;°F</td><td>9 mph</td><td><span class="comp sa8" title="Wind blowing from 260° West to East">↑</span></td><td>70%</td><td class="sep">44%</td><td>0.02"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:39 am</td><td>7:59 pm</td></tr><tr><th><span class="smaller soft">Wed</span><br>Aug 13</th><td class="wt-ic"><img class="mtt" title="Isolated tstorms. Overcast." src="//c.tadst.com/gfx/w/svg/wt-21.svg" width="40" height="40"></td><td>77 / 63&nbsp;°F</td><td class="small">Isolated tstorms. Overcast.</td><td class="sep">76&nbsp;°F</td><td>10 mph</td><td><span class="comp sa22" title="Wind blowing from 60° East-northeast to West-southwest">↑</span></td><td>70%</td><td class="sep">42%</td><td>0.02"</td><td class="sep"><span title="Moderate">3</span> <span class="smaller">(Moderate)</span></td><td>5:40 am</td><td>7:58 pm</td></tr></tbody><tfoot><tr><td colspan="13" class="tc" style="width: 1143px;"><span class="img-caption">* Updated Tuesday, July 29, 2025 11:24:15 pm Québec time - Weather by CustomWeather, © 2025</span></td></tr></tfoot></table></div></div><p class="lk-block"><a href="/weather/canada/quebec/hourly" class="read-more">Hour-by-hour weather for Québec next 7 days</a></p></div><script type="text/javascript">
+TAD.dec=".";TAD.sep=",";et=1754034785;
+cks={};
+
+</script><div class="fixed"><p class="help-link noprint"><a href="/weather/ext-help.html"> Need some help?</a></p></div></article><aside class="layout-grid__sky layout-grid__sky--sticky tpl-banner__sky"><fieldset id="ad1"><legend>Advertising</legend><div id="div-gpt-com-300x600"><script>
+AdMgr.dispSlot(0);
+</script>
+</div></fieldset></aside></main><script src="//c.tadst.com/com/common/wcommon_34.js"></script><script src="//c.tadst.com/com/common/weathergraph_28.js"></script><script type="text/javascript">
+mtt=1;
+var st = new Sticky("wt-ext");
+</script> </div><iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="13eb8bfe4c82e1" width="0" height="0" src="about:blank" style="display: none; height: 0px; width: 0px; border: 0px;" name="__pb_locator__"></iframe>
+
+
+<footer class="footer">
+ <section class="feedback-bar">
+ <div class="fixed feedback-bar__wrap">
+ <section id="instant-feedback" class="feedback-bar__instant-feedback">
+ <span class="feedback-bar__msg">How was your experience?</span>
+ <span class="feedback-bar__thankyou">Thank you for your feedback!</span>
+ <a href="#" onclick="ret

@@ -1,0 +1,82 @@
+<title>Login - Online Taxpayer Application</title>
+<script type="text/javascript" language="javascript">
+    var errorPageUrl = '/TaxRegistration/Error/Index';
+    var autoLogoutUrl = '/TaxRegistration/Account/AutoLogout';
+    var extendSessionTimeoutUrl = '/TaxRegistration/Account/ExtendSessionTimeout';
+    var sessionTimeoutInMinutes = 20;
+    var sessionTimeoutWarningMessage = "Your session is about to expire. Click <b>Continue</b> to extend your session, or click <b>Logout</b> to end your session.</br></br>Otherwise, you will be automatically logged out after <b>{0}</b> seconds.";
+    var technicalErrorMessage = "Technical error occurred. Please try again later.";
+    var confirmDeleteMessage = "Are you sure you want to delete this record? This action cannot be undone.";
+    var unsavedChangesMessage = "You have unsaved changes on this page. If you continue those changes will be lost. Do you wish to leave this page?";
+</script>
+<div class="top_right hidden-sm hidden-xs">
+        an official Florida government website
+</div>
+<img src="/TaxRegistration/Content/Images/DorLogo.png" alt="Florida Department of Revenue" title="Florida Department of Revenue">
+<a class="navbar-brand">Florida Department of Revenue</a>
+<h1>Florida Business Tax Application</h1>
+<form action="/TaxRegistration/" id="form" method="post" novalidate="novalidate">
+<input name="__RequestVerificationToken" type="hidden" value="6XsxuFe2rVwfshFx5PVdwQ-DYPoGWQgnx0ilj0TtxRE7uwKL9umKE20QO5WWAP3NC-FwC0WInvNHDMtoNotMggLa2oiG9MxMc9-63aeE6QU1">
+<div class="form-group">
+    <div class="col-sm-4 control-label">
+        <label for="UserName">Username</label>
+    </div>
+    <div class="col-sm-8">
+        <input class="k-textbox textboxValidation" data-val="true" data-val-required="Username is a required field." id="UserName" name="UserName" placeholder="Username">
+        <br>
+        <span class="field-validation-valid text-danger" data-valmsg-for="UserName" data-valmsg-replace="true"></span>
+    </div>
+</div>
+<div class="form-group">
+    <div class="col-sm-4 control-label">
+        <label for="Password">Password</label>
+    </div>
+    <div class="col-sm-8">
+        <input class="k-textbox textboxValidation" data-val="true" data-val-required="Password is a required field." id="Password" name="Password" placeholder="Password" type="password">
+        <br>
+        <span class="field-validation-valid text-danger" data-valmsg-for="Password" data-valmsg-replace="true"></span>
+    </div>
+</div>
+<div class="btn-toolbar" role="toolbar">
+    <div class="btn-group" role="group" style="float: left">
+        <div class="text-right">
+            <input type="button" id="btnRegister" value="Create User Profile" title="Click here to create a new user profile." class="btn btn-primary" onclick="goToRegistrationPage()" data-loading-text="Please Wait...">
+        </div>
+    </div>
+    <div class="btn-group" role="group" style="float: right">
+        <div class="text-right">
+            <input type="button" id="btnLogin" value="Login" title="Click here to login." class="btn btn-primary" onclick="loginUser()" data-loading-text="Please Wait...">
+        </div>
+    </div>
+</div>
+<a href="http://floridarevenue.com/pages/default.aspx">
+    <input type="button" class="btn btn-info" value="DOR Home" title="Department of Revenue homepage" data-loading-text="Please Wait...">
+</a>
+<script type="text/javascript">
+    $(function() {
+        $("#Password").keypress(function(e) {
+            var key = e.which;
+            if (key === 13) // the enter key code
+            {
+                e.preventDefault();
+                e.stopPropagation();
+                loginUser();
+                return false;
+            }
+        });
+    });
+    function loginUser() {
+        submitFormToServer();
+    }
+    function goToRegistrationPage() {
+        location.href = '/TaxRegistration/Account/Register';
+    }
+</script>
+<img src="/TaxRegistration/Content/Images/rev_logo.png" alt="Florida Department of Revenue" title="Florida Department of Revenue Logo">
+<a href="https://www.myflorida.com" title="Link to www.myflorida.com">
+    <img src="/TaxRegistration/Content/Images/MyFloridaLogo.png" alt="MyFlorida.com" title="MyFlorida.com Logo">
+</a>
+<a href="https://floridarevenue.com/faq/Pages/FAQSearch.aspx" title="Questions and Answers ">Questions and Answers</a>|
+<a href="https://taxapp2.floridarevenue.com/survey/tech_problems.cfm" title="Report Technical Problems">Report Technical Problems</a>|
+<a href="https://floridarevenue.com/Pages/viewers.aspx" title="Help with Downloading Files">Help with Downloading Files</a>|
+<a href="https://floridarevenue.com/Pages/privacy.aspx" title="Privacy Notice">Privacy Notice</a>

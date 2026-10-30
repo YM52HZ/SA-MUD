@@ -1,0 +1,41 @@
+<script type="text/javascript" src="/shinsei/resources/app/js/jquery-3.5.0.min.js"></script>
+<script type="text/javascript" src="/shinsei/resources/app/js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/shinsei/resources/app/js/picturefill.min.js"></script>
+<script type="text/javascript" src="/shinsei/resources/app/js/common.js"></script>
+<title>石綿事前調査結果報告システム｜ログイン</title>
+<p class="service-logo">
+    <a href="/shinsei/top"><img src="/shinsei/resources/app/images/common/isiwata.png" alt="石綿"></a>
+</p>
+<p class="u-mhlw -pc">
+    <a target="_blank" rel="noopener noreferrer" href="https://www.mhlw.go.jp/index.html"><img src="/shinsei/resources/app/images/common/img_header_001_pc.png" alt="厚生労働省" style="max-height: 59px; min-height: 59px;"></a>
+</p>
+<p class="u-mhlw -pc">
+    <a target="_blank" rel="noopener noreferrer" href="https://www.env.go.jp/"><img src="/shinsei/resources/app/images/common/img_header_002_pc.png" alt="環境省" style="max-height: 59px; min-height: 59px;"></a>
+</p>
+<form action="/shinsei/login" method="get">
+    <div>
+        <h2 class="text--medium text--center text-margen-wide">登録済みの方</h2>
+        <div class="text--center">
+            <button type="submit" class="btn btn--main process_open">GビズIDでログイン</button>
+        </div>
+    </div>
+</form>
+<a href="https://gbiz-id.go.jp/top/" class="gbiz-top" target="_blank" rel="noopener noreferrer">
+    <div class="text--center">
+        <button type="button" class="btn btn--main">GビズIDを作成</button>
+    </div>
+</a>
+<input id="authInfo" type="hidden" value="">
+<input type="hidden" name="_csrf" value="LM_FtHfg4T2jd0vZrb8nCJ0H_cRFWQtjeKblDXYnekH4L7XXGvemhBWB0V6OQHjsyZITOK4z0KZ1bGhOG5HWOkEWGSeeHIXv">
+<a href="javascript:document.gbizServiceAssignmentForm.submit()">・メンバーアカウントのサービス登録方法等</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.ishiwata.mhlw.go.jp/result-reporting-system/">石綿総合情報ポータルサイト（厚生労働省）</a>
+<a target="_blank" rel="noopener noreferrer" href="http://www.env.go.jp/air/asbestos/post_87.html">石綿事前調査結果の報告について（環境省）</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.mhlw.go.jp/kouseiroudoushou/shozaiannai/roudoukyoku/index.html">・労働基準監督署（労働安全衛生法・石綿障害予防規則）</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.env.go.jp/air/osen/law/contact.html">・都道府県等大気汚染防止法所管部局（大気汚染防止法）</a>
+<img src="https://faq-bot.ai/./api/v1/widget/resources/faq/bot-header.png">
+<iframe src="https://faq-bot.ai/widget/#tenantName=6e5929af9560b6ace550dc49551fe48c&amp;resourceId=faq&amp;categories=&amp;widgetExtensionTime=&amp;referrerUrl=https%3A%2F%2Fwww.ishiwata-houkoku.mhlw.go.jp%2Fshinsei%2F&amp;style=%7B%22option%22%3A%7B%22bg%22%3A%22%23808080%22%7D%2C%22genOption%22%3A%7B%22bg%22%3A%22%23808080%22%7D%2C%22input%22%3A%7B%22bg%22%3A%22%23ff9933%22%7D%2C%22navigateOption%22%3A%7B%22bg%22%3A%22%23808080%22%7D%2C%22answerOption%22%3A%7B%22fg%22%3A%22%23feffea%22%7D%7D&amp;isDebug=&amp;isMaintenance=undefined&amp;uid=&amp;waitTime=3000&amp;isAutoLinkConfig=true"></iframe>
+<div class="footer__link footer__link_margin">
+    <form action="/shinsei/download/termsOfService" method="post" name="termsOfServiceForm"><input type="hidden" name="_csrf" value="LM_FtHfg4T2jd0vZrb8nCJ0H_cRFWQtjeKblDXYnekH4L7XXGvemhBWB0V6OQHjsyZITOK4z0KZ1bGhOG5HWOkEWGSeeHIXv">
+        <a href="javascript:document.termsOfServiceForm.submit()">利用規約</a>
+    </form>
+</div>

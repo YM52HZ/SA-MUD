@@ -1,0 +1,63 @@
+<head>
+  <script async="" crossorigin="anonymous" src="https://public.cdn.appfolio.com/public/assets/scripts/snowfolio/4.3.1/snowfolio.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-NSCVP9F"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DBIsSQ0s2djD_akThoRUDeHa/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-1WKYge3dK2/UTDzhSp5yz67wCBmi0z81tX6M3swiQAxIbgepbnchtTZFPr6x5sGi"></script><script src="https://public.cdn.appfolio.com/public/assets/scripts/ios12-array-reverse-fix-polyfill.js"></script>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6Lcy0jclAAAAAIwnicjW9eug0K-QpmH9S9cb9zA2"></script>
+  <title>AppFolio Property Manager</title>
+  <link rel="icon" type="image/x-icon" href="https://public.cdn.appfolio.com/public/favicons/favicon.ico" id="favicon" sizes="16x16 24x24 32x32 48x48 64x64"><link rel="apple-touch-icon" type="image/png" href="https://public.cdn.appfolio.com/public/favicons/apple-touch-icon.png" sizes="180x180"><link rel="apple-touch-icon" type="image/png" href="https://public.cdn.appfolio.com/public/favicons/apple-touch-icon-120x120.png" sizes="120x120"><link rel="apple-touch-icon-precomposed" type="image/png" href="https://public.cdn.appfolio.com/public/favicons/apple-touch-icon-120x120-precomposed.png" sizes="120x120"><link rel="apple-touch-icon" type="image/png" href="https://public.cdn.appfolio.com/public/favicons/apple-touch-icon-152x152.png" sizes="152x152"><link rel="apple-touch-icon-precomposed" type="image/png" href="https://public.cdn.appfolio.com/public/favicons/apple-touch-icon-152x152-precomposed.png" sizes="152x152"><link rel="mask-icon" type="image/svg" href="https://public.cdn.appfolio.com/public/favicons/safari-pinned-tab.svg" color="#00afdb"><link rel="manifest" type="application/json" href="https://property.cdn.appfolio.com/assets/property/manifest-e3e422eff9a50c6ef894398508e052cc94d08a117cb0265378e563f600a55550.json"><link rel="msapplication-config" type="application/xml" href="https://public.cdn.appfolio.com/public/favicons/browserconfig.xml">
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id="GTM-NSCVP9F"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="container px-sm-0 px-md-1">
+  <div class="row mt-sm-5 mb-0">
+    <div class="col-12 col-sm-9 col-md-7 col-lg-6 col-xl-5 px-0 mx-auto pt-sm-5">
+      <div class="card p-3 p-sm-5">
+        <div class="mt-4 d-flex justify-content-center">
+          <img alt="AppFolio Property Manager" height="56" src="https://public.cdn.appfolio.com/public/images/apm-primary-skyblue.svg">
+        </div>
+        <section class="bg-white overflow-hidden mx-1 mx-sm-3">
+          <div id="login_content" class="w-100 mt-5 mb-3 mx-sm-auto">
+            <div class="mx-4 mx-sm-1">
+<h1 class="heading-login">Log in to your account</h1>
+<form class="form" id="new_user" data-type="html" novalidate="novalidate" action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="Bv_BOzyPoHD3hk5b1DLdixDb42mGGqFVyJ_FN85N-KgVQfxOHLLfB08dYk9Uadd6QR2ki1zWOi3vD_liRogKNA" autocomplete="off">
+  <input type="hidden" name="require_reverification" id="require_reverification" value="true" autocomplete="off">
+  <input type="hidden" name="fingerprint" id="fingerprint">
+  <input type="hidden" name="nfo" id="nfo">
+    <div class="form-group mb-3 my-4">
+      <label class="col-form-label" for="user_email">Email</label>
+      <input class="form-control string js-autofocus" type="email" value="" name="user[email]" id="user_email">
+    </div>
+    <div class="form-group mb-3">
+      <label class="col-form-label" for="user_password">Password</label>
+      <input class="form-control" type="password" name="user[password]" id="user_password">
+    </div>
+  <p class="d-block pt-2">
+    <a href="/users/password/new">Forgot your password?</a>
+  </p>
+  <div class="btn-toolbar mt-4 pt-2">
+    <input type="submit" name="commit" value="Log In" class="btn btn-primary w-100" data-disable-with="Please Wait..." id="log_in_button">
+  </div>
+  <div class="d-flex flex-column pt-2">
+    <div id="resident-owner-help"></div>
+    <div class="row justify-content-around mt-3">
+      <div class="col-12 col-xs-12 col-sm-6 mb-2">
+        <a id="resident-hoa-portal-link" class="btn btn-secondary w-100" href="https://capitalrg.appfolio.com/connect">Resident/HOA Portal</a>
+      </div>
+      <div class="col-12 col-xs-12 col-sm-6 mb-2">
+        <a id="owner-portal-link" class="btn btn-secondary w-100" href="https://capitalrg.appfolio.com/oportal">Owner Portal</a>
+      </div>
+    </div>
+  </div>
+</form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="feedback-footer" class="text-center w-100 login-feedback" data-site-key="6Lcy0jclAAAAAIwnicjW9eug0K-QpmH9S9cb9zA2">
+<script>
+//<![CDATA[
+window._token = 'RiD1ToSV5zj1-E2OtgxQZ5O_RUYlhaVGJPU8xoGGErtVnsg7pKiYT01jYZo2V1qWwnkCpP9JPj4DZQCTCUPgJw';
+//]]>
+</script>
+</div>

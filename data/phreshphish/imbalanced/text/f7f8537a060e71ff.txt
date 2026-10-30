@@ -1,0 +1,61 @@
+<html><head><title>
+	InEnasarco 
+</title>
+<link rel="shortcut icon" href="https://webresource.enasarco.it/web_framework/_myenasarco/img/tools/favicon.ico">
+<link rel="stylesheet" href="https://webresource.enasarco.it/web_framework/_myenasarco/css/application/in_main.css" type="text/css" media="screen, projection">
+<script type="text/javascript" src="https://webresource.enasarco.it/web_framework/_myenasarco/js/application/myenasarco_form.js"></script>
+<script type="text/javascript">
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://ingestion.webanalytics.italia.it/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', 'aW3gLympDR']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<body role="document">
+    <form method="post" action="./login?ReturnUrl=%2festratto_conto%2fprevidenza" id="ASPNETFORM">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTIwMjY5MzY3MzgPZBYCAgMPZBYCAgQPZBYCAgEPD2QWAh4IcmVxdWlyZWRlZBgCBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUKY2hrX2V4cGlyZQUaaW5PTDNBdnZpc2lMb2dpbjEkbGlzdE5ld3MPPCsADgMIZgxmDQL/////D2RaAV0KJpKt9u/krHo1QJ64oAHKBLg8DuJRs0HPS5pUFg==">
+</div>
+<script type="text/javascript">
+var theForm = document.forms['ASPNETFORM'];
+if (!theForm) {
+    theForm = document.ASPNETFORM;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+</script>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAWJ0RfSM+NYp774gltc4JFkktNBIrSrqyh2yMSt5e3+ZrREMQWUuPCBrs5QEg7lphUC0pvN962JGn1LiwqYZ3AWDFCbheME0HZV4tfNP7oAtQiiJ1YB2BlhmL9lkFhZpoEgKlBlI6sOjhLwHLTMbuV7">
+</div>
+            <div id="divLoginContainer" class="container">
+                <div id="enaRegistrationForm" name="enaRegistrationForm" class="form-signin" role="form">
+                    <input name="ValidUid" id="ValidUid" type="text" placeholder="Nome utente" class="form-control placeholder">
+                    <input name="ValidPwd" id="ValidPwd" type="password" placeholder="Password" class="form-control placeholder" required="">
+                    <label class="checkbox">
+                        <input name="chk_expire" type="checkbox" id="chk_expire" value="remember-me">
+                        Resta connesso
+                    </label>
+                    <p id="forgot">
+                        <a href="https://in2.enasarco.it/RecuperoCodici/InRecuperoCodici.aspx">
+                            Problemi di accesso?</a></p>
+                    <input type="submit" name="btnAccedi" value="Accedi" id="btnAccedi" class="btn btn-lg btn-primary btn-block" style="margin: 7px;">
+                    <p id="register">
+                        <a href="https://in2.enasarco.it/Registrazione/reg_default.aspx">
+                            Non sei registrato?</a></p>
+                </div>
+            </div>
+    </form>
+</body></html>

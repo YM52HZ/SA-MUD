@@ -1,0 +1,9 @@
+<title>Encrypted Email Login</title>
+<input type="hidden" name="dialog" value="dialog">
+<input id="dialog:resetTime" type="hidden" name="dialog:resetTime" value="180000">
+<div class="logoPanel"><img src="Image?i=2" alt="Proofpoint"></div>
+<h1 id="dialog:step" class="pageHeading">Secure Email</h1>
+<label for="dialog:username">Email Address</label><input id="dialog:username" type="text" name="dialog:username" autocomplete="off" class="floaterInputField">
+<input id="dialog:continueButton" type="submit" name="dialog:continueButton" value="Continue" class="floaterButton" onclick="continueSession()">
+<input id="pfptEndSessionBtn" type="submit" name="pfptEndSessionBtn" value="Log Out" style="margin-right: 1em;" class="endSessionBtn" onclick="endSession()">
+<input id="pfptContinueSessionBtn" type="submit" name="pfptContinueSessionBtn" value="Continue" class="continueSessionBtn" onclick="continueSession()">

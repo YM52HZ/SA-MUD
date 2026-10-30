@@ -1,0 +1,158 @@
+<title>Login - Müven</title>
+<link type="text/css" rel="stylesheet" href="https://www.clarkscloud.co.uk/assets/../../unsecure/branding" media="screen">
+<link type="text/css" rel="stylesheet" href="https://www.clarkscloud.co.uk/assets/cache/1652955133facdb2a5f352767487ddb526afbf9ffd.css" media="screen">
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.clarkscloud.co.uk/assets/ico/apple-touch-icon-144-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.clarkscloud.co.uk/assets/ico/apple-touch-icon-114-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.clarkscloud.co.uk/assets/ico/apple-touch-icon-72-precomposed.png">
+<link rel="apple-touch-icon-precomposed" href="https://www.clarkscloud.co.uk/assets/ico/apple-touch-icon-57-precomposed.png">
+<link rel="shortcut icon" href="https://www.clarkscloud.co.uk/assets/ico/favicon.png">
+
+<a id="buorgul" href="https://browser-update.org/update-browser.html#3.3.60:www.clarkscloud.co.uk" target="_blank" rel="noopener">Update browser</a>
+
+<a href="javascript:void(0)" onclick="open_nav()" style="display: none;" class="control_centre_toggle xs-hidden"><span class="fa fa-chevron-left"></span></a>
+
+<a href="javascript:void(0)" class="refreshbtn" onclick="refresh_widgets()"><span class="fa fa-refresh"></span></a>
+<a href="javascript:void(0)" class="closebtn" onclick="close_nav()"><span class="fa fa-times"></span></a>
+
+<form id="login_form" class="form-signin" method="post" action="login/check" novalidate="novalidate">
+    <div class="row">
+        <div class="col-md-12">
+            <h3 class="form-signin-heading">Please sign in</h3>
+
+             <div name="error" class="alert alert-danger" style="display: none;">
+                <h6>Warning!</h6>
+                <ul name="errors" style="display: none;"></ul>
+            </div>
+
+            <input name="redirect" type="hidden" value="applicant/view/1236142">
+            <input name="valid" type="hidden" value="true" class="valid" aria-invalid="false">
+
+            <div class="form-group">
+                <input name="username" type="text" autofocus="" class="form-control" placeholder="Username">
+            </div>
+            <div class="form-group">
+                <input name="password" type="password" class="form-control" placeholder="Password">
+            </div>
+
+            <button class="btn btn-lg btn-primary" type="submit">Sign in</button>
+        </div>
+    </div>
+</form>
+
+<div class="clarksbranding" style="float: left; color: #000000; font-weight: bold;">
+    <img src="/assets/custom/img/logo-dark-16.png" alt="" height="16">
+</div>
+<div style="float:left; color: #000000 !important; font-weight: bold !important; margin-left: 2px;">
+    &nbsp;<span style="color: #000000">|</span>&nbsp;Support:
+    <i class="fa fa-phone"></i> <a style="color: #000000" href="tel:01344 867170">01344 867170</a> <span style="color: #000">|</span>
+    <i class="fa fa-envelope"></i> <a style="color: #000000" href="mailto:support@muven.co.uk">support@muven.co.uk</a>&nbsp;
+</div>
+<div style="float: right; color: #000;">
+    <span style="font-weight: bold">© Copyright - Müven Ltd - 2025</span>
+</div>
+
+<div class="clarksbranding" style="text-align: center; color: #000000; text-shadow: 0 0 6px #000; font-weight: bold;">
+    <img src="/assets/custom/img/logo-dark.png" alt="" height="16">
+</div>
+
+<table border="0" width="100%" style="color: #000000 !important; font-weight: bold !important; margin-left: 10px;">
+    <tbody><tr>
+        <td style="text-align: center;">
+            Support:
+            <i class="fa fa-phone"></i> <a style="color: #000000" href="tel:01344 867170">01344 867170</a>
+            <span style="padding-left: 4px;"></span>
+            <i class="fa fa-envelope"></i> <a style="color: #000000" href="mailto:support@muven.co.uk">support@muven.co.uk</a>
+        </td>
+    </tr>
+
+    <tr>
+        <td style="text-align: center;"><span style="font-weight: bold">© Copyright - Müven Ltd - 2025</span></td>
+    </tr>
+
+    <tr>
+        <td style="text-align: center; padding-bottom: 12px;">
+            <a href="https://muven.freshstatus.io" id="freshstatus-badge-root" data-banner-style="compact" style="top: 12px; left: 12px;">
+                <img src="https://public-api.freshstatus.io/v1/public/badge.svg/?badge=d49d7abe-3fc0-49d4-9a7d-a2c4e7c41aa2">
+            </a>
+        </td>
+    </tr>
+</tbody></table>
+
+<a href="http://status.muven.co.uk/" target="blank" id="freshstatus-badge-root" data-banner-style="compact" style="top: 10px; left: 12px; margin-right: 12px;">
+    <img src="https://public-api.freshstatus.io/v1/public/badge.svg/?badge=d49d7abe-3fc0-49d4-9a7d-a2c4e7c41aa2">
+</a>
+
+<script type="text/javascript">
+    var base_url = "https://www.clarkscloud.co.uk/";
+    var media_url = "https://clarks-cloud.s3.amazonaws.com/";
+    var agent_id = "";
+    var branch_id = "";
+    var user_id = "";
+    var group_id = "";
+    var plan_id = "";
+    var match_branch = "";
+
+    var trial = "";
+
+    var show_seasonal_effects = "";
+    var bcc_me_by_default = "";
+
+    var company = "";
+    var branch = "";
+    var username = "";
+
+    var domain = "";
+
+    var viewing_duration = "";
+    var valuation_duration = "";
+
+    var informal_name = "";
+
+    var archive_pwd = "";
+
+    var environment = "production";
+
+    var s3_bucket = "clarks-cloud";
+    var vat_rate = "20";
+
+    var tooltip_required = "This Field is Required";
+
+    var tooltip_can_be_required = "This Field can be Required Under Specific Configurations";
+
+    var tooltip_required_once = "You are Required to Enter at Least One Contact Detail into One of the Fields";
+
+    var file_as_person_default = "";
+    var file_as_company_default = "";
+</script>
+
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery/js/jquery-3.1.1.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_datatables/js/datatables.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_ui/js/jquery-ui.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_ui/js/jquery.ui.touch-punch.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.google.com/jsapi" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/typeahead/js/typeahead.bundle.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/handlebars/js/handlebars-v4.0.5.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/bootstrap/js/bootstrap.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/bootstrap_datetimepicker/js/bootstrap-datetimepicker.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/bootstrap_tokenfield/js/bootstrap-tokenfield.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_file_upload/js/tmpl.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_file_upload/js/load-image.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_file_upload/js/canvas-to-blob.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_validation/js/jquery.validate.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_datatables/js/jquery.dataTables.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/user_signature/jsignature/libs/jSignature.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/user_signature/jsignature/libs/modernizr.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/ckeditor/ckeditor.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/ckeditor/adapters/jquery.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/calendar/js/moment.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/calendar/js/fullcalendar.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/calendar/js/gcal.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/calendar/js/scheduler.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/calendar/js/locale-all.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/jquery_news_ticker/js/jquery.newsTicker.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/hopscotch/js/hopscotch.min.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/pdfjs/build/pdf.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.clarkscloud.co.uk/assets/cache/174971994706337c1f6e606eb9d89117d392023b01.js" charset="UTF-8"></script>
+
+<script src="//browser-update.org/update.min.js"></script>
+<script src="//browser-update.org/update.show.min.js"></script>

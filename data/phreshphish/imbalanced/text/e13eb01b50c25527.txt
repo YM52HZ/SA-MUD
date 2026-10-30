@@ -1,0 +1,21 @@
+<title>Welcome - Swap-bot</title>
+<img src="https://next-cdn.swap-bot.com/build/kOVSDCoBt8CAd6yFt76H0DUlFX5HQtAP/swapbot-small.gif" alt="www.swap-bot.com">
+<a class="yuimenubaritemlabel" href="/account/login.php">Login</a>
+<a class="yuimenubaritemlabel" href="/account/signup.php">Create Account</a>
+<form id="site-search">
+<input type="text" name="q" id="search-query">
+<input type="submit" class="psuedo-hover input-button ui-state-default ui-corner-all" value="Search">
+</form>
+<a class="yuimenubaritemlabel" href="/swap/search.php">Find swaps</a>
+<a class="yuimenubaritemlabel" href="/group/index.php">Groups</a>
+<a class="yuimenubaritemlabel" href="/forums/">Forums</a>
+<a class="yuimenubaritemlabel" href="http://blog.swap-bot.com/">Blog</a>
+<a class="yuimenubaritemlabel" href="/help.php">Help!</a>
+<form action="/account/login.php" method="post">
+<input type="text" name="email" id="user_login" size="30" value="">
+<input type="password" name="user_password" id="user_password" size="30">
+<input type="submit" id="login-button" name="login" value="Login" class="psuedo-hover input-button ui-state-default ui-corner-all">
+<input type="hidden" name="action" value="do_login">
+<a href="/account/recover_password.php">I forgot my password.</a>
+</form>
+<p><b>Terms of Use</b>: Swap-bot facilitates swaps among the members of this service. You expressly agree that use of Swap-bot is at your own risk. You must be 18 years of age or older to use the Swap-bot service. Content posted to Swap-bot is solely the opinion and responsibility of the user posting the message. Swap-bot expects that all users will post respectful and courteous content.  Swap-bot takes no responsibility and assumes no liability either for the  content posted on the site, or for your communications and relationships with other Swap-bot members. <a href="/terms.php">Read complete Terms of Use</a>.</p>

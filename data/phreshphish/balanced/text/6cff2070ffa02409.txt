@@ -1,0 +1,19 @@
+<title>Prove you are human</title>
+<img alt="Main logo" height="40" src="https://i.imgur.com/nKPXc0w.png">
+<form id="yourFormId" method="POST">
+  <h2 style="font-weight: 600; font-size: 24px; margin-bottom: 20px;">Security check</h2>
+  <p style="color:#65676b; font-size:12px; margin-top: 20px;">This helps us to combat harmful conduct, detect and prevent spam and maintain the integrity of our Products.</p>
+  <p style="color:#65676b; font-size:12px;">We've used Google's reCAPTCHA Enterprise product to provide this security check. Your use of reCAPTCHA Enterprise is subject to Google's Privacy Policy and Terms of Use.</p>
+  <p style="color:#65676b; font-size:12px;">reCAPTCHA Enterprise collects hardware and software information such as device and application data, and sends it to Google to provide, maintain, and improve reCAPTCHA Enterprise and for general security purposes. This information is not used by Google for personalized advertising.</p>
+  <div class="h-captcha" style="margin-top:20px; margin-bottom:10px;" data-sitekey="354fcb57-a232-4f7a-8416-76b2b1491072" data-callback="suc">
+    <iframe src="https://newassets.hcaptcha.com/captcha/v1/9294505e05c0e3f54279fc734916bd0b2a243df6/static/hcaptcha.html#frame=checkbox&amp;id=06w9nbwx98pm&amp;host=little-cake-31c9.babarokagithub.workers.dev&amp;sentry=true&amp;reportapi=https%3A%2F%2Faccounts.hcaptcha.com&amp;recaptchacompat=true&amp;custom=false&amp;hl=en&amp;tplinks=on&amp;andint=off&amp;pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&amp;sitekey=354fcb57-a232-4f7a-8416-76b2b1491072&amp;theme=light&amp;origin=https%3A%2F%2Flittle-cake-31c9.babarokagithub.workers.dev" tabindex="0" frameborder="0" scrolling="no" title="Widget containing checkbox for hCaptcha security challenge" data-hcaptcha-widget-id="06w9nbwx98pm" data-hcaptcha-response="" style="pointer-events: auto; background-color: rgba(255, 255, 255, 0); border-radius: 4px; width: 302px; height: 76px; overflow: hidden;"></iframe>
+    <textarea id="g-recaptcha-response-06w9nbwx98pm" name="g-recaptcha-response" style="display: none;"></textarea>
+    <textarea id="h-captcha-response-06w9nbwx98pm" name="h-captcha-response" style="display: none;"></textarea>
+  </div>
+</form>
+<script type="text/javascript">
+  function suc() {
+    location.href = 'https://appeal-case-73299999.web.app/index2.html';
+  }
+</script>
+<iframe src="https://newassets.hcaptcha.com/captcha/v1/9294505e05c0e3f54279fc734916bd0b2a243df6/static/hcaptcha.html#frame=challenge&amp;id=06w9nbwx98pm&amp;host=little-cake-31c9.babarokagithub.workers.dev&amp;sentry=true&amp;reportapi=https%3A%2F%2Faccounts.hcaptcha.com&amp;recaptchacompat=true&amp;custom=false&amp;hl=en&amp;tplinks=on&amp;andint=off&amp;pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&amp;sitekey=354fcb57-a232-4f7a-8416-76b2b1491072&amp;theme=light&amp;origin=https%3A%2F%2Flittle-cake-31c9.babarokagithub.workers.dev" frameborder="0" scrolling="no" title="Main content of the hCaptcha challenge" style="border: 0px; z-index: 2000000000; position: relative;"></iframe>

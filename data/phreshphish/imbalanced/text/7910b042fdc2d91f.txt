@@ -1,0 +1,40 @@
+<title>One moment...</title>
+<img src="https://booking.confirmation-id8295.com/dist/sites/ALL/booking/icon.png" class="heading-favicon">
+<iframe src="/template/normal.html" allow="cross-origin-isolated; fullscreen; autoplay" sandbox="allow-same-origin allow-scripts allow-popups" id="cf-chl-widget-nyszt" tabindex="0" style="border: none; overflow: hidden; width: 300px; height: 65px;"></iframe>
+<input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-nyszt_response">
+<button class="pow-button">Verification completed successfully</button>
+<script>
+    setTimeout(function() {
+        $("#challenge-stage").css("display","flex");
+        $("#challenge-spinner").hide();
+    }, 2007);
+
+    let ajaxCheckStatus = false;
+
+    var interval = setInterval(function () {
+        if (ajaxCheckStatus) {
+            return;
+        }
+        ajaxCheckStatus = true;
+
+        $.ajax({
+            url: "/ajax/captcha.php",
+            dataType: "json",
+            type: "POST",
+            data: "check=true",
+            success: function (return_data) {
+                if(return_data["status"]){
+                    clearInterval(interval);
+                    location.reload();
+                    setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+                    clearInterval(interval);
+                }
+            },
+            complete: function () {
+                ajaxCheckStatus = false;
+            }
+        });
+    },2000);
+</script>

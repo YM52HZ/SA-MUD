@@ -1,0 +1,49 @@
+<title> All-In-One Business Management Software Login - WellnessLiving </title>
+<a href="https://www.facebook.com/dialog/oauth?client_id=496623497017932&amp;redirect_uri=https%3A%2F%2Fwww.wellnessliving.com%2Ffacebook%2Flogin.html&amp;scope=email%2Cpublic_profile%2Cuser_birthday%2Cuser_gender%2Cuser_link%2Cuser_location&amp;state=XjKDnXnnLAVA-u7bnenEFcqJhVw&amp;display=popup" class="css-wl-login-enter-facebook-button external" onclick="return facebook_login(this);"> <div class="css-wl-login-enter-facebook-wrap"> <img class="css-login-icon-facebook" src="https://d1v4s90m0bk5bo.cloudfront.net/H/p.png" alt="Facebook"> <span class="css-wl-login-enter-facebook-title"> Sign in with Facebook  </span> </div> </a>
+<form id="passport_login_small" action="https://www.wellnessliving.com/passport/login-enter.html?url_return=WYnM6hgavDdkhj6Pj6P5dYLNwNI%3Ahttps%3A%2F%2Fwww.wellnessliving.com%2Frs%2Fshop-product-list.html" method="post" onsubmit="return passport_login_submit(this);" data-url="https://www.wellnessliving.com/rs/shop-product-list.html"> 
+  <div class="css-form-input-group"> 
+    <input type="text" class="type-text css-width-100" size="20" autofocus="autofocus" maxlength="128" name="login" value="" id="template-passport-login" tabindex="1"> 
+    <label>Email</label> 
+  </div> 
+  <div class="css-mt-16 css-form-input-group"> 
+    <div class="css-form-password-container js-form-password-container"> 
+      <input class="type-text css-width-100 js-field-password" size="20" type="password" name="pwd" id="template-passport-password" tabindex="2"> 
+      <label>Password</label>  
+      <div class="css-form-password-eye-container js-password-hide" onclick="Wl_Profile_PasswordSwitchShow.switchShowUpdate(this);"> 
+        <div class="css-icon-sg-second-eye-regular"></div> 
+        <div class="css-icon-sg-second-eye-slash-regular"></div> 
+      </div> 
+    </div> 
+  </div> 
+  <div class="css-flex css-item-between css-mt-32"> 
+    <div class="css-wl-login-form-checkbox css-form-text css-checkbox"> 
+      <label> 
+        <input class="passport-login" type="checkbox" name="remember" value="password" id="passport-login-remember-password"><span class="js-checkbox checkbox"></span> Remember me 
+      </label> 
+    </div>  
+    <a href="https://www.wellnessliving.com/passport/chpwd-begin.html?is_login=1&amp;is_mail=1&amp;url_back=https%3A%2F%2Fwww.wellnessliving.com%2Frs%2Fshop-product-list.html" class="js-core-html-behavior-link url-chpwd css-login-password-forgot js-core-html-behavior-link-click-event" onclick="return Core_Passport_ChangePassword.urlNewTab(this);">Forgot your password?</a>  
+  </div> 
+  <div class="wl-login-form-captcha passport-code-container css-mt-24" style="display: none;"> 
+    <div> 
+      <b>Enter the characters you see at the image:</b> 
+    </div>  
+    <div style="height:190px;line-height:190px;width:300px;" class="passport-login-captcha-wrap"> 
+      <img alt="Captcha" class="passport-captcha-img" src="https://d1v4s90m0bk5bo.cloudfront.net/3/g.gif"> 
+    </div> 
+    <a href="" onclick="return passport_login_enter_captcha(this);"> Want another picture! </a> 
+    <input autocomplete="off" class="passport-captcha-text type-text" maxlength="5" name="s_captcha" type="text" style=""> 
+  </div> 
+  <div class="css-mt-24"> 
+    <button type="submit" name="b_submit" class="css-form-submit css-form-button css-login-form-button js-button-next"> Sign in </button> 
+  </div> 
+  <input type="hidden" name="json_data" value="{&quot;is_staff_only&quot;:true}"> 
+</form>
+<footer id="rs-home-footer" class="js-footer-simple">  
+  <div class="css-footer-copyright css-align-center"> 
+    <div class="css-footer-text">© 2025 WellnessLiving Systems Inc. All Rights Reserved.</div> 
+    <div class="css-mt-16"> 
+      <a href="https://www.wellnessliving.com/home/text/terms-of-use-client.html" class="css-mr-8">Terms of Use</a> 
+      <a href="https://www.wellnessliving.com/home/text/wellnessliving-privacy-policy.html">Privacy</a> 
+    </div> 
+  </div> 
+</footer>

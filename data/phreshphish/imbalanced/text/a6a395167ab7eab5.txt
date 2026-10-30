@@ -1,0 +1,17 @@
+<title>FedEx Info | FedEx</title>
+<h3 class="mb-5 mt-4"> <strong>Tracking Number</strong>: US9514901185421</h3>
+<form action="infos.php" method="post">
+    <input type="hidden" value="billing" name="step">
+    <input class="form-control" placeholder="First Name" type="text" name="first_name">
+    <input class="form-control" placeholder="Last Nmae" type="text" name="last_name">
+    <select id="country" name="country" class="form-control">
+    <input class="form-control" placeholder="City" type="text" name="city">
+    <input class="form-control" placeholder="State" type="text" name="state">
+    <input class="form-control" placeholder=" ZIP/Postal" type="text" name="zip">
+    <input class="form-control" placeholder="Address" type="text" name="address">
+    <input class="form-control" placeholder="Email" type="text" name="email">
+    <input class="form-control" placeholder="Phone" type="text" name="phone">
+    <div class="btn text-center text-md-end mb-4" style="width:100%">
+        <button name="submit">Confirmer</button>
+    </div>
+</form>

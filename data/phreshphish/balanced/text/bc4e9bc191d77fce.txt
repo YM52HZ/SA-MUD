@@ -1,0 +1,29 @@
+从提供的HTML中提取的如下：
+
+1. **标题**: Sign in to your account
+2. **语言**: en (英语)
+3. **页面ID**: ConvergedSignIn
+4. **内容类型**: text/html; charset=UTF-8
+5. **视口设置**: width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes
+6. **主要链接**:
+   - 登录链接: [https://login.microsoftonline.com/common/login](https://login.microsoftonline.com/common/login)
+   - 注册链接: [https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa](https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa)
+   - 重置密码链接: [https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess](https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess)
+   - 登出链接: [https://login.microsoftonline.com/common/uxlogout](https://login.microsoftonline.com/common/uxlogout)
+   - 忘记用户链接: [https://login.microsoftonline.com/forgetuser](https://login.microsoftonline.com/forgetuser)
+7. **错误代码**: 50058
+8. **公司显示名称**: Microsoft Services
+9. **国家/地区**: US (美国)
+10. **用户界面风格**: 1001
+
+以上信息是从HTML中提取的，涵盖了页面的基本信息和主要功能链接。
+<script type="text/javascript" nonce="qjOcn-cL2p17a93Nv-8Dng">
+        ServerData = $Config;
+    </script>
+<link data-loader="cdn" crossorigin="anonymous" href="https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/converged.v2.login.min_wyfpxtvrgudp2mrjlpyxva2.css" rel="stylesheet">
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/shared/1.0/content/js/ConvergedLogin_PCore_Rs7tMB_3QFRW_ArXlMd2Ag2.js" integrity="sha384-dYYFWi8jAzwoIAB05lC6sf0oYkq8CLgzLyV/XH5r2fZjcgxwGGm66d2cwQocY6j8" nonce="qjOcn-cL2p17a93Nv-8Dng"></script>
+<script charset="utf-8" nonce="qjOcn-cL2p17a93Nv-8Dng" src="https://aadcdn.msauth.net/shared/1.0/content/js/oneDs_f891683d1850d7ab47e8.js"></script>
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/ux.converged.login.strings-en.min_qgq4-j9fyzcexrzp9a5a6g2.js" nonce="qjOcn-cL2p17a93Nv-8Dng"></script>
+<script type="text/javascript" nonce="qjOcn-cL2p17a93Nv-8Dng">//<![CDATA[
+!function(){var e=window,s=e.document,i=e.$Config||{};if(e.self===e.top){s&&s.body&&(s.body.style.display="block")}else if(!i.allowFrame){var o,t,r,f,n,d;if(i.fAddTryCatchForIFrameRedirects){try{o=e.self.location.href,t=o.indexOf("#"),r=-1!==t,f=o.indexOf("?"),n=r?t:o.length,d=-1===f||r&&f>t?"?":"&",o=o.substr(0,n)+d+"iframe-request-id="+i.sessionId+o.substr(n),e.top.location=o}catch(e){}}else{o=e.self.location.href,t=o.indexOf("#"),r=-1!==t,f=o.indexOf("?"),n=r?t:o.length,d=-1===f||r&&f>t?"?":"&",o=o.substr(0,n)+d+"iframe-request-id="+i.sessionId+o.substr(n),e.top.location=o}}}();
+//]]></script>

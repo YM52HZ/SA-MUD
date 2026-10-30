@@ -1,0 +1,70 @@
+<html lang="en" class="" style="--backgroundColor: #03070d; --sidebarBgColor: #0a111b; --sidebarTextColor: #dfe2e4; --sidebarVersionColor: #8d9b9e; --inputBgColor: #0a111b; --submenuBgColor: #03070d; --contentBackgroundColor: #1c2631; --headerBgColor: #1c2631   ; --color: #f4f5f5; --headerColor: #3ca2d5; --colorDark: #031623; --placeholderTextColor: #8d9b9e; --autoCompleteTextColor: #fff; --modalBackgroundColor: #1c2631; --linkColor: #3ca2d5; --inputShadow: inset 2px 2px 2px 0 #0a0a0a; --tableHoverBg: #03070d; --paymentDetailBg: #0a111b; --spinnerBgColor: #03070d; --expandableTableHeader: #193343; --expandableTableBorder: 1px solid #0f5f7d; --sectionBorder: 2px solid #03070d; --sidebarIconColor: #414a54; --tabHoverColor: #20333f; --chartGridLineColor: #2d343b; --gold: #d29c37; --silver: #a6acb2; --widgetBoxShadow: 2px 2px 5px #151d26; --widgetBoxShadowFull: 10px 10px 20px #151d26; --stickyHeaderShadow: 0 5px 15px #151d26; --nestedContentBkg: #18212b; --nestedContentBorder: #131921; --pillContentBkg: #0a111b; --signInColor: #bababa; --lightGray2: #bababa; --virtualCardBgColor: #03070d; --virtualCardInputColor: #fff;">
+<head>
+    <meta charset="utf-8">
+    <title>...</title>
+    <link id="favicon" rel="shortcut icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAAEEfUpiAAAAAXNSR0IArs4c6QAAAIRlWElmTU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAABIAAAAAQAAAEgAAAABAAOgAQADAAAAAQABAACgAgAEAAAAAQAAACCgAwAEAAAAAQAAACAAAAAAX7wP8AAAAAlwSFlzAAALEwAACxMBAJqcGAAAAVlpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IlhNUCBDb3JlIDUuNC4wIj4KICAgPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICAgICAgPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIKICAgICAgICAgICAgeG1sbnM6dGlmZj0iaHR0cDovL25zLmFkb2JlLmNvbS90aWZmLzEuMC8iPgogICAgICAgICA8dGlmZjpPcmllbnRhdGlvbj4xPC90aWZmOk9yaWVudGF0aW9uPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KTMInWQAAACpJREFUWAnt0IEAAAAAw6D5U5/gBoVQYcCAAQMGDBgwYMCAAQMGDBj4AwMQPAABKhsAmAAAAABJRU5ErkJggg==">
+    <link href="/0.afe308f609584f46d604.css" rel="stylesheet">
+    <link href="/76.0a7ee130d4c307aa8fe8.css" rel="stylesheet">
+    <script charset="utf-8" src="/en-US-strings.9a5419502ea8fb44b71c.bundle.js"></script>
+    <link rel="stylesheet" type="text/css" href="/30.2fabf8df814a1c59fe81.css">
+    <script charset="utf-8" src="/30.98deae183b881c9f833c.bundle.js"></script>
+</head>
+<body>
+<div id="root">
+    <div>
+        <div class="src-pages-login-styles--signIn src-pages-login-styles--signInContainer">
+            <div class="src-pages-login-styles--signInHeader">
+                <div class="src-pages-login-styles--signInVLogo">
+                    <img style="min-width: 0px;" src="/public/images/cpx_logo.png" alt="CPX">
+                </div>
+            </div>
+            <div class="src-pages-login-styles--contentContainer">
+                <div class="src-pages-login-styles--signInFormArea">
+                    <form class="src-pages-login-styles--signInForm" name="signinform" id="signinform" autocomplete="off" novalidate="">
+                        <div class="src-pages-login-styles--signInFormGroup">
+                            <input class="src-pages-login-styles--signInInput" name="username" placeholder="Username" required="" type="text" tabindex="1" value="">
+                            <a class="src-pages-login-styles--forgotPassword">Forgot?</a>
+                        </div>
+                        <div class="src-pages-login-styles--signInFormGroup">
+                            <input class="src-pages-login-styles--signInInput" name="password" placeholder="Password" required="" type="password" tabindex="2" value="">
+                            <a class="src-pages-login-styles--forgotPassword">Forgot?</a>
+                        </div>
+                        <div class="src-pages-login-styles--signInFormGroup">
+                            <label><input type="checkbox" tabindex="3">Remember my username</label>
+                        </div>
+                        <div class="src-pages-login-styles--signInFormGroup">
+                            <button class="src-pages-login-styles--signInButton" type="submit" tabindex="4">
+                                <div>Sign In</div>
+                            </button>
+                            <div>
+                                <br>
+                                <span>By signing in, you accept the following:</span>
+                                <br>
+                                <a rel="noopener noreferrer" target="_blank" href="https://prth.com/privacy-policy/">Privacy Policy</a>
+                                <br>
+                                <a rel="noopener noreferrer" href="#">Issuing Bank Terms and Conditions.</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <span class="redux-toastr" aria-live="assertive">
+            <span>
+                <div class="top-left"></div>
+                <div class="top-right"></div>
+                <div class="top-center"></div>
+                <div class="bottom-left"></div>
+                <div class="bottom-right"></div>
+                <div class="bottom-center"></div>
+            </span>
+        </span>
+    </div>
+</div>
+<script src="enterprise-config.js"></script>
+<script src="/runtime.f2a2b69885f974aecbf4.js"></script>
+<script src="/duo.b85d62164c3efef8ec90.bundle.js"></script>
+<script src="/vendors.a28f578c73de3e44a3ea.bundle.js"></script>
+<script src="/index.72a8ee77ff6089ec77f8.bundle.js"></script>
+</body>
+</html>

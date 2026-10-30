@@ -1,0 +1,133 @@
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml"><head><script type="text/javascript" async="" src="https://www.nestpensions.org.uk/schemeweb/NestWeb/includes/common/js/adrum/adrum-ext.4a8dd0f950e3f613a821c330eb081cdc.js"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DBIsSQ0s2djD_akThoRUDeHa/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-1WKYge3dK2/UTDzhSp5yz67wCBmi0z81tX6M3swiQAxIbgepbnchtTZFPr6x5sGi"></script><script>window['adrum-start-time'] = new Date().getTime();</script> <script>(function(config){ config.appKey='EUM-AAB-AUM'; config.navComplete = {}; config.navComplete.maxResourceQuietTime=10000; config.navComplete.maxXhrQuietTime=5000; config.navComplete.maxInactiveTime=5000;})(window['adrum-config'] || (window['adrum-config'] = {})); </script><script src="//www.nestpensions.org.uk/schemeweb/NestWeb/includes/common/js/adrum/adrum-latest.js"></script>
+	<title>Login Page
+	</title>
+	<input type="hidden" value="yes" name="gtmAvailable">
+	<div id="body_left_content"><form id="j_id_4b" name="j_id_4b" method="post" action="/schemeweb/NestWeb/faces/public/MUA/pages/loginPage.xhtml;jsessionid=h1FbX8PycLJBRPeUSFB0nqgCBTPr-KEzenI4la6ZRmYgu6Xs2WDE!-2081670221" enctype="application/x-www-form-urlencoded"><div></div><input type="hidden" name="j_id_4b_SUBMIT" value="1"><input type="hidden" name="javax.faces.ViewState" id="j_id__v_0:javax.faces.ViewState:1" value="AB8brgHXQ9hohqk5hsxa5pwz281pKWdhdSwHT2dQlM+t13Jh" autocomplete="off"><input id="webSecurityKey" name="webSecurityKey" type="hidden" value=""><input id="empRefKey" name="empRefKey" type="hidden" value=""></form>
+			<div id="user_registration"><div class="info_updated_msg">Please make sure you have entered your user name and password.</div>
+			<h1>Log into your NEST account</h1>
+			<p>NEST is a secure system and you can only access it if you have your own NEST username and password. If you’ve already set up 
+			your NEST online account you can log in below.</p>
+			<p>If you’re new to NEST and haven’t set up your online account yet, you can sign up now using the option below.</p>
+			<div class="login-tabs">
+				<ul class="tab-links">
+					<li class="active-logTab"><a href="#tab1">Logged in before?</a></li>
+						<li><a href="#tab2">New to NEST? Sign up</a></li>
+				</ul>
+			<div class="tab-content">
+				<div id="tab1" class="logTabCon active-logTab">
+					<div class="login-con-wrapper">
+					<p class="mobile_login">Log in</p>
+			<p>Enter your username and password to log into your NEST online account.</p>
+						<div class="userReg_layout login-form-wrapper">			
+				<form method="post" action="./../../../../../../mga/sps/authsvc?PolicyId=urn:ibm:security:authentication:asf:login" id="loginFormId" onsubmit="return trimUsername()">
+					<fieldset>
+						<div class="field_layout" id="form_activate_acc_field1">
+							<div class="labelDiv">
+								<label for="username">Username</label>
+							</div>
+							<div class="field_element div_float_left">
+											<input id="username" name="username" type="text" value="" size="15" tabindex="0" autocomplete="on">
+								<div class="clear_both">
+									<a class="float_right normalLink forgotten_usrname" href="forgotUserName.xhtml" title="You can get the username in email by providing the security details." onclick="doTagElement('MUA_loginPage_link_forgotusername');">Forgotten username</a>						
+								</div>
+							</div>
+						</div>
+						<div class="field_layout field_margin_bottom_reset" id="form_activate_acc_field2">
+							<div class="labelDiv">
+								<label for="password">Password</label>
+							</div>
+							<div class="field_element div_float_left new_field">
+														<div class="password_container ">
+															<input type="password" name="password" id="password" size="15" tabindex="0" autocomplete="off" onblur="blurHandler()" onfocus="focusHandler();ModalPopupsAlert_marketCrash('modal_background','modal_cancel_user_reg','830');"> 
+															<a onkeypress="toggleVisibilityWithKeyboard(event)" tabindex="0">
+																<img id="visible_password" alt="show password" src="/schemeweb/NestWeb/includes/common/images/Show-password.svg" onclick="toggleVisibility()">
+																<img id="invisible_password" alt="show password" src="/schemeweb/NestWeb/includes/common/images/Hide_password.svg" onclick="toggleVisibility()">
+															</a>
+														</div>
+														<a class="help_img help_icon " title="Help message for login password" onclick="showContextualHelp(this,helpmsg.new_helpmsg_icon)" href="JavaScript:void(0);" onblur="closeHelp();"> <img src="/schemeweb/NestWeb/includes/common/images/Icn_help_new.png" alt="Help message for login password" id="img_activation_id" role="menuitem" aria-haspopup="true" aria-label="Your password will be case sensitive and 6 to 20 characters long, will include atleast one letter and one number, may include a special                character !, double quotes, £, $, %, cap, semicolon, *, hyphen, @, #, |, /.                Your password will not contain any of the other details we hold about you such as your username, date of birth, Nest ID, email address.">
+														</a>
+														<div class="clear_both">
+															<a class="float_right normalLink forgotten_passlink" href="forgotPassword.xhtml" title="You can change the password by providing the security details." onclick="doTagElement('MUA_loginPage_link_forgotpassword');">Forgotten
+																password</a>
+														</div>
+													</div>
+												</div>
+						<input type="hidden" name="login-form-type" value="pwd"><div id="form_user_emp_field_secrt1" class="small_margin_bottom clear_float_effect">
+							<label class="float_left loginCaptcha" for="activateYourAccount:captchaId">Tick
+											the box to confirm you're not a robot.<em class="mandatory ">*</em></label>
+							<div id="activateYourAccountRecapId" class="float_left">
+								<div class="g-recaptcha" data-sitekey="6Lfh8CgTAAAAALs8tHjaOCuYw8eHLENDd8z54RkV"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-v9rdw7qm1fit" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6Lfh8CgTAAAAALs8tHjaOCuYw8eHLENDd8z54RkV&amp;co=aHR0cHM6Ly93d3cubmVzdHBlbnNpb25zLm9yZy51azo0NDM.&amp;hl=en&amp;v=DBIsSQ0s2djD_akThoRUDeHa&amp;size=normal&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=axdk7vooqst"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div>
+							</div></div><div class="captchaMessage field_error_msg margin_btm_0 clear_both disp_none">
+							<div class="error_box_sub margin_btm_0" role="alert" aria-live="assertive" aria-atomic="true">
+							Tick the box to confirm you're not a robot.
+							</div></div>
+						<div class="clear_both">
+							<div class="float_right user_reg_button_div"><input id="lockLnk12" name="lockLnk12" type="submit" value="Login" onclick="var cf = function(){doTagElement('MUA_loginPage_action_login'); pushLoginEventDataToGTM('Login');};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="You can login by providing the username and password and click login." class="orange_button" tabindex="0">
+							</div>
+						</div>
+					</fieldset>
+				</form>
+			</div>
+				<div class="unlock_link_update"><form id="j_id_4s" name="j_id_4s" method="post" action="/schemeweb/NestWeb/faces/public/MUA/pages/loginPage.xhtml;jsessionid=h1FbX8PycLJBRPeUSFB0nqgCBTPr-KEzenI4la6ZRmYgu6Xs2WDE!-2081670221" enctype="application/x-www-form-urlencoded">
+								<span class="unlock_acc">Locked out of your account?</span><script type="text/javascript" src="/schemeweb/NestWeb/faces/javax.faces.resource/oamSubmit.js?ln=org.apache.myfaces"></script><script type="text/javascript" src="/schemeweb/NestWeb/faces/javax.faces.resource/jsf.js?ln=javax.faces"></script><a href="#" onclick="return jsf.util.chain(this, event,'doTagElement(\'MUA_loginPage_link_unlockmyaccount\');', 'return myfaces.oam.submitForm(\'j_id_4s\',\'unlockAccLnk\');');" id="unlockAccLnk" name="unlockAccLnk" title="You can unlock your account by providing the security details.">Unlock account</a><input type="hidden" name="j_id_4s_SUBMIT" value="1"><input type="hidden" name="javax.faces.ViewState" id="j_id__v_0:javax.faces.ViewState:2" value="AB8brgHXQ9hohqk5hsxa5pwz281pKWdhdSwHT2dQlM+t13Jh" autocomplete="off"><input id="webSecurityKey" name="webSecurityKey" type="hidden" value=""><input id="empRefKey" name="empRefKey" type="hidden" value=""></form>
+			</div>
+					</div>
+					<div class="impMsgBanner-wrapper">
+						<p class="default_p secMessage">
+							<span class="impMark"><strong>Important</strong></span> - always click <em>Logout</em>
+									when you’ve finished your session to protect the security of
+									your NEST account.<span class="morecontent">
+								<span style="display: inline;"> For more information read our
+									<a href="/schemeweb/nest/nestcorporation/online-security.html" title="NEST online security">NEST online security</a> guidance.
+								</span>
+							</span>
+				</p>
+					</div>
+				</div>	
+				<div id="tab2" class="logTabCon"><form id="loginFrm" name="loginFrm" method="post" action="/schemeweb/NestWeb/faces/public/MUA/pages/loginPage.xhtml;jsessionid=h1FbX8PycLJBRPeUSFB0nqgCBTPr-KEzenI4la6ZRmYgu6Xs2WDE!-2081670221" enctype="application/x-www-form-urlencoded">
+							<div class="signUp-tab-wrapper">
+								<p>Choose the option that applies to you:</p>
+							<div class="login_display_flex">
+							<p class="mobile_login">Sign up</p>
+								<p class="choose_option">Choose the option that applies to you:</p>
+								<div class="signUp-block">
+									<div class="signUp-block-contents">
+										<p>Log in as a member for the first time</p>
+										<p>If you’ve been enrolled by your employer and you’ve received your welcome pack you can log into your account for
+											the first time here. We’ll ask for your NEST ID and National Insurance number.</p>
+									</div>
+									<div class="sign-page-buttons"><input id="startSignUpForMember" name="startSignUpForMember" type="submit" value="Log in" onclick="var cf = function(){doTagElement('mua_loginpage_action_membersignup')};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="Switch on your NEST online account as a member" class="orange_button" tabindex="0">
+									</div>
+								</div>
+								<div class="signUp-block">
+									<div class="signUp-block-contents">
+										<p>Employer sign-up</p>
+										<p>If you have workers you want to enroll into NEST you can create your employer NEST account here.</p>
+									</div>
+									<div class="sign-page-buttons"><input id="startSignUpForEmployer" name="startSignUpForEmployer" type="submit" value="Sign up" onclick="var cf = function(){doTagElement('mua_loginpage_action_employersign')};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="Register for sign up as an employer" class="orange_button" tabindex="0">
+									</div>
+								</div>
+								<div class="signUp-block">
+									<div class="signUp-block-contents">
+										<p>Self-employed sign-up</p>
+										<p>If you’re self-employed and don’t employ anyone else, you can create your self-employed NEST member account here.</p>
+									</div>
+									<div class="sign-page-buttons"><input id="signupSelfEmployedButId" name="signupSelfEmployedButId" type="submit" value="Sign up" onclick="var cf = function(){doTagElement('mua_loginpage_action_selfemployedsignup')};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="You can sign up as a self-employed member" class="orange_button" tabindex="0">
+									</div>
+								</div>	
+								<div class="signUp-block">
+									<div class="signUp-block-contents">
+										<p>NEST Connect sign-up</p>
+										<p>If you want to manage NEST on behalf of employers, you can create your NEST Connect account here. You’ll set up as a ‘delegate organisation’ that employers can authorise to
+											access their account.</p>
+									</div>
+									<div class="sign-page-buttons"><input id="startSignUpForTPA" name="startSignUpForTPA" type="submit" value="Sign up" onclick="var cf = function(){doTagElement('mua_loginpage_action_delegatesignup')};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="You can sign up as a delegate organisation" class="orange_button" tabindex="0">
+									</div>
+								</div>
+								</div>
+							</div>	
+							<div class="recivd-dlgt-mail">
+								<p class="small_padding">Received a delegate invitation email?</p>
+								<p>If you’ve received an email inviting you to act on behalf of an employer, member or a delegate organisation, you can
+									accept the invitation here. You’ll need the temporary code from the email.</p><input id="startSignForDelegateMember" name="startSignForDelegateMember" type="submit" value="Accept your delegate role" onclick="var cf = function(){doTagElement('mua_loginpage_action_acceptdelegaterole');};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="You can sign up as someone representing an employer or a member" class="orange_button">
+							</div><input type="hidden" name="loginFrm_SUBMIT" value="1"><input type="hidden" name="javax.faces.ViewState" id="j_id__v_0:javax.faces.ViewState:3" value="AB8brgHXQ9hohqk5hsxa5pwz281pKWdhdSwHT2dQlM+t13Jh" autocomplete="off"><input id="webSecurityKey" name="webSecurityKey" type="hidden" value

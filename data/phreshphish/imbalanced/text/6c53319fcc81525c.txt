@@ -1,0 +1,59 @@
+<script type="text/javascript" async="" src="https://www.nestpensions.org.uk/schemeweb/NestWeb/includes/common/js/adrum/adrum-ext.4a8dd0f950e3f613a821c330eb081cdc.js"></script>
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/2sJvksnKlEApLvJt2btz_q7n/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-LemK5f1mYuwn+DuidBucDgDYKJdVkYJ6e33AxSMj6dqtdFjUZx6FY4ZyOY9nFK23"></script>
+<title>Login Page
+	</title>
+<form method="post" action="/schemeweb/NestWeb/faces/public/MUA/pages/loginPage.xhtml;jsessionid=1zITKPrvsA7yd5aXLReBLm11jbYbLI81ELSxS6_nLx0y0UKkDgIU!946801510" enctype="application/x-www-form-urlencoded"><div></div><input type="hidden" name="j_id_4b_SUBMIT" value="1"><input type="hidden" name="javax.faces.ViewState" id="j_id__v_0:javax.faces.ViewState:1" value="aMx42f0AG2sI8AAIPaWr2tdBOhqZ6pMsN/oaJjljceuH3CEL" autocomplete="off"><input id="webSecurityKey" name="webSecurityKey" type="hidden" value=""><input id="empRefKey" name="empRefKey" type="hidden" value=""></form>
+<form method="post" action="./../../../../../../mga/sps/authsvc?PolicyId=urn:ibm:security:authentication:asf:login" id="loginFormId" onsubmit="return trimUsername()">
+	<fieldset>
+		<div class="field_layout" id="form_activate_acc_field1">
+			<div class="labelDiv">
+				<label for="username">Username</label>
+			</div>
+			<div class="field_element div_float_left">
+				<input id="username" name="username" type="text" value="" size="15" tabindex="0" autocomplete="on">
+				<div class="clear_both">
+					<a class="float_right normalLink forgotten_usrname" href="forgotUserName.xhtml" title="You can get the username in email by providing the security details." onclick="doTagElement('MUA_loginPage_link_forgotusername');">Forgotten username</a>						
+				</div>
+			</div>
+		</div>
+		<div class="field_layout field_margin_bottom_reset" id="form_activate_acc_field2">
+			<div class="labelDiv">
+				<label for="password">Password</label>
+			</div>
+			<div class="field_element div_float_left new_field">
+				<div class="password_container ">
+					<input type="password" name="password" id="password" size="15" tabindex="0" autocomplete="off" onblur="blurHandler()" onfocus="focusHandler();ModalPopupsAlert_marketCrash('modal_background','modal_cancel_user_reg','830');"> 
+					<a onkeypress="toggleVisibilityWithKeyboard(event)" tabindex="0">
+						<img id="visible_password" alt="show password" src="/schemeweb/NestWeb/includes/common/images/Show-password.svg" onclick="toggleVisibility()">
+						<img id="invisible_password" alt="show password" src="/schemeweb/NestWeb/includes/common/images/Hide_password.svg" onclick="toggleVisibility()">
+					</a>
+				</div>
+				<div class="clear_both">
+					<a class="float_right normalLink forgotten_passlink" href="forgotPassword.xhtml" title="You can change the password by providing the security details." onclick="doTagElement('MUA_loginPage_link_forgotpassword');">Forgotten
+						password</a>
+				</div>
+			</div>
+			<input type="hidden" name="login-form-type" value="pwd">
+			<div id="form_user_emp_field_secrt1" class="small_margin_bottom clear_float_effect">
+				<label class="float_left loginCaptcha" for="activateYourAccount:captchaId">Tick
+					the box to confirm you're not a robot.<em class="mandatory ">*</em></label>
+				<div id="activateYourAccountRecapId" class="float_left">
+					<div class="g-recaptcha" data-sitekey="6Lfh8CgTAAAAALs8tHjaOCuYw8eHLENDd8z54RkV"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-vdypjhslhrh9" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6Lfh8CgTAAAAALs8tHjaOCuYw8eHLENDd8z54RkV&amp;co=aHR0cHM6Ly93d3cubmVzdHBlbnNpb25zLm9yZy51azo0NDM.&amp;hl=en&amp;v=2sJvksnKlEApLvJt2btz_q7n&amp;size=normal&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=nx3xy77ivxq8"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div>
+				</div>
+			</div>
+			<div class="clear_both">
+				<div class="float_right user_reg_button_div"><input id="lockLnk12" name="lockLnk12" type="submit" value="Login" onclick="var cf = function(){doTagElement('MUA_loginPage_action_login'); pushLoginEventDataToGTM('Login');};var oamSF = function(){};return (cf.apply(this, [])==false)? false : oamSF.apply(this, []); " title="You can login by providing the username and password and click login." class="orange_button" tabindex="0">
+				</div>
+			</div>
+		</fieldset>
+	</form>
+<div class="footer-links">
+	<li><a href="/schemeweb/nest/nestcorporation/privacy-policy.html" onclick="doTagElement('footer_link_Privacy policy');">Privacy policy</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/legal.html" onclick="doTagElement('footer_link_legal');">Legal</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/cookies-policy.html" onclick="doTagElement('footer_link_Cookies Policy');">Cookie policy</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/online-security.html" onclick="doTagElement('footer_link_staysafe');">Stay safe online</a></li>
+	<li><a href="https://www.nestpensions.org.uk/schemeweb/dam/nestlibrary/modern-slavery-statement-2024-25.pdf" target="_blank" onclick="doTagElement('footer_link_Modern slavery statement');">Modern slavery statement</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/accessibility.html" onclick="doTagElement('footer_link_accessibility');">Accessibility</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/sitemap.html" onclick="doTagElement('footer_link_Site map');">Site map</a></li>
+	<li><a href="/schemeweb/nest/nestcorporation/cymraeg.html" onclick="doTagElement('footer_link_Cymraeg');">Cymraeg</a></li>
+</div>

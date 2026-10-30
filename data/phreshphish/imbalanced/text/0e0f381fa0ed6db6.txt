@@ -1,0 +1,14 @@
+<title>Plex Login</title>
+<form class="plex-form loginForm" action="javascript:submit();" id="loginForm" autocomplete="off">
+                <input type="hidden" id="returnUrl" name="returnUrl">
+                <div class="plex-form-content" style="border:inherit;position:inherit;background-color:inherit;padding:inherit;">
+                  <div class="plex-filter-searchactions button-wrapper">
+                    <div>Log in with Single Sign On</div>
+                    <button data-bind="click: navigateToIam" class="btn iamBtn" id="iamButton" type="button" tabindex="5">IAM Login</button>
+                  </div>
+                </div>
+              </form>
+<a href="https://www.plex.com/utility/pmc-privacy-policy.html">
+                  <i class="login-icon-privacy-policy"></i>
+                  <span class="plex-login-footer-text">Privacy Policy</span>
+                </a>

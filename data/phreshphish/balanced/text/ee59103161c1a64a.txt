@@ -1,0 +1,9 @@
+<title>Monta Identity</title>
+<img src="https://cdn.monta.nl/publicfiles/montaidentity/background/42.jpg" class="bg-img">
+<img src="/img/monta-logo-text-white.svg" class="monta-logo">
+<form action="/Account/Login" method="post">
+    <input type="hidden" id="ReturnURL" name="ReturnURL" value="/connect/authorize/callback?client_id=MontaPortal&amp;redirect_uri=https%3A%2F%2Fwww.montaportal.nl%2Fsignin-oidc&amp;response_type=code&amp;scope=openid%20profile%20IdentityServerApi%20offline_access%20tenant&amp;code_challenge=vMaaVxwHewbDkwUcHSrbKC8DBJo2g32ZzVjpiwvhSBo&amp;code_challenge_method=S256&amp;state=OpenIdConnect.AuthenticationProperties%3DsF4EHuS7gazDZmlpLDjpJHHPZhB82g285iF8t5-fw1_hlnBZqMfmY4l4-sgYw_O7d6rX8YRVR0SL-BRPu7U5aYrEHSCtAMS3xkmNURxLYI5XbBVrE8l0n-50UxfsfQAev9jPTjIAI-a9E7byId_ITNQ7Qf9xzrhPjI1_KHIy4UVcNkKcjQNFBo_-tSFMn9IZh6lDsUeWMGhTGBPu05mADHpSmeWfiVQYXUVKjIFwxs_XKQg9h2o2hoWuysJOGlqBgVb-u2lC5xp7xpXBBjF0Clqfo2fXeM7M9uQbCOX2kEdQA_Es_-LPiLexplHerB4N&amp;nonce=638867399049661757.YWZhMzBjNGEtYzQzZS00OWJhLThjNGEtYzI3NWRhMzYxMDg3YzgyNzE3YjYtY2IyYS00NzI2LThlYjQtMzA4NjU2ZDYwYWEz&amp;x-client-SKU=ID_NET462&amp;x-client-ver=7.5.1.0">
+    <input class="form-control input-login" placeholder="Username" autofocus="" type="text" data-val="true" data-val-required="The Username field is required." id="UserName" name="UserName" value="">
+    <button class="btn btn-primary btn-monta">Next</button>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8LqQ4j5uU6NAq5RXgtjLOUezDxd9UynAY5Lnl534pQEkucQb5-hsQjAWsUm5sj23-HaOEyDJ9KQh_Q6HmdxAc8SgCGIqwYhhC16nioGXtuKMyZmeHq1sa9WFKNT1PHEyyZ7TALH4XtQsL9NCUye54Ig">
+</form>

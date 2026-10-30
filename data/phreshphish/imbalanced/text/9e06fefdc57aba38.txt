@@ -1,0 +1,66 @@
+**：**
+
+- **网页标题**: Can I use more than one gym? | PureGym Help Centre
+- **描述**: Of course! Choose your list of gyms during the join process.
+- **主要内容**:
+  - 用户可以在加入过程中选择多个健身房。
+  - Plus 会员可以访问与其主健身房价格相同或更低的任何健身房。
+  - 如果想添加不在自动包含的健身房（价格更高），可以在加入过程中选择“添加更多健身房”。
+  - 选择“国家访问”可以访问所有健身房。
+  - 成为会员后，可以在会员区域的“您的健身房”部分更改健身房列表。
+
+- **推荐文章**:
+  1. [How do I add more gyms to my membership?](https://api.shelf-eu.com/ssp/libraries/da04d4ca-94d1-4f83-9e6b-17e9557f8233/gems/89aa047f-f257-4743-924d-a767fab0c051/portal/redirect?useReferer=true)
+  2. [Can I use another gym for a day?](https://api.shelf-eu.com/ssp/libraries/da04d4ca-94d1-4f83-9e6b-17e9557f8233/gems/445cc703-0f30-4b5e-935c-b93c4c4c83a3/portal/redirect?useReferer=true)
+  3. [Can I get a tour of the gym?](https://api.shelf-eu.com/ssp/libraries/da04d4ca-94d1-4f83-9e6b-17e9557f8233/gems/2e6d5398-7893-4149-ab5c-d52d4bc6b7e6/portal/redirect?useReferer=true)
+
+- **网站链接**: [Puregym.com](https://www.puregym.com/)
+<a class="FolderHref" href="https://api.shelf-eu.com/ssp/libraries/da04d4ca-94d1-4f83-9e6b-17e9557f8233/gems/1dce7a50-f3a4-4f3c-8444-08a623d3ee14/portal/redirect?useReferer=true">Can I freeze my Fixed Term membership?</a>
+<a rel="noreferrer" class="FooterLink FooterLink--social-icon" href="https://www.facebook.com/puregym/" target="_blank">
+            <img class="SmallLogo SmallLogo--bigger" src="https://static.shelf.io/images/ssp-themes/default-modern/Facebook-icon.svg" alt="Facebook">
+            <img class="SmallLogo SmallLogo--bigger SmallLogo--active" src="https://static.shelf.io/images/ssp-themes/default-modern/Facebook-active-icon.svg" alt="Facebook">
+          </a><a rel="noreferrer" class="FooterLink FooterLink--social-icon" href="https://www.instagram.com/puregymofficial/?hl=en" target="_blank">
+            <img class="SmallLogo SmallLogo--bigger" src="https://static.shelf.io/images/ssp-themes/default-modern/Instagram-icon.svg" alt="Instagram">
+            <img class="SmallLogo SmallLogo--bigger SmallLogo--active" src="https://static.shelf.io/images/ssp-themes/default-modern/Instagram-active-icon.svg" alt="Instagram">
+          </a><a rel="noreferrer" class="FooterLink FooterLink--social-icon" href="http://www.linkedin.com/company/pure-gym" target="_blank">
+            <img class="SmallLogo SmallLogo--bigger" src="https://static.shelf.io/images/ssp-themes/default-modern/Linkedin-icon.svg" alt="Linkedin">
+            <img class="SmallLogo SmallLogo--bigger SmallLogo--active" src="https://static.shelf.io/images/ssp-themes/default-modern/Linkedin-active-icon.svg" alt="Linkedin">
+          </a><a rel="noreferrer" class="FooterLink FooterLink--social-icon" href="https://twitter.com/PureGym" target="_blank">
+            <img class="SmallLogo SmallLogo--bigger" src="https://static.shelf.io/images/ssp-themes/default-modern/Twitter-icon.svg" alt="Twitter">
+            <img class="SmallLogo SmallLogo--bigger SmallLogo--active" src="https://static.shelf.io/images/ssp-themes/default-modern/Twitter-active-icon.svg" alt="Twitter">
+          </a>
+<div style="display:flex;color:#727272;font-size:14px"><div style="flex:1 1 10%;padding:10px;margin-left:5px;text-align:left;color:#727272;font-size:14px">©2009-2024 Pure Gym Limited</div><div style="flex:1 1 33.33%;padding:10px;margin-left:5px;text-align:right">Registered in England No: 6690189 Reg. Office: Pure Gym Ltd, Town Centre House, Merrion Centre, Leeds LS2 8LY</div></div>
+<input type="hidden" name="page" value="1" />
+<form className={'SearchHolder'} method="get" action={RouteData.searchURL} onSubmit={HeaderComponentSettings.handlers.onSubmit} role={'search'}>
+          <input type="hidden" name="page" value="1" />
+          <label className={'Search Search--top'} ref={HeaderComponentSettings.searchRef} role={'search'} htmlFor={'ssp-search'}>
+            <span className={'LabelHeading'}>{RouteData.searchInputPlaceholder}</span>
+            <span className={'MagnifyingLabel MagnifyingLabel--top'} onClick={HeaderComponentSettings.handlers.onLabelClick}>
+              <ColoredIcon color={'#2a303b'} icon={'search'} iconSize={14} holderSize={30} />
+            </span>
+            <input
+              className={'SearchInput'}
+              ref={HeaderComponentSettings.searchInputRef}
+              defaultValue={RouteData.searchResults.term}
+              name="term"
+              type="text"
+              id={'ssp-search'}
+              maxLength={256}
+              placeholder={RouteData.searchInputPlaceholder}
+            />
+            <span className={'CrossIcon CrossIcon--padded'} onClick={HeaderComponentSettings.handlers.onCrossIconClick}>
+              <ColoredIcon
+                icon={'cross'}
+                holderSize={30}
+                iconSize={7}
+                color={'#939393'}
+                hoverColor={'#2a303b'}
+              />
+            </span>
+          </label>
+        </form>
+<title></title>
+<button class="button">支付</button>
+<button class="button">登录</button>
+<input type="hidden" name="order_id" value="123456789">
+ {\r\n  text-decoration: underline;\r\n}\r\n\r\n.FooterLink--social-icon:hover .SmallLogo {\r\n  display: none;\r\n}\r\n\r\n.SmallLogo--active {\r\n  display: none;\r\n}\r\n\r\n.FooterLink--social-icon:hover .SmallLogo--active {\r\n  display: block;\r\n}\r\n\r\n.FooterLink--icon {\r\n  padding: 0 8px;\r\n  line-height: 15px;\r\n}\r\n\r\n.FooterLink--small {\r\n  color: #2a303b;\r\n  margin-left: 3px;\r\n  margin-right: 0;\r\n}\r\n\r\n.FooterHtmlHolder {\r\n  width: 100%;\r\n  font-size: 14px;\r\n  color: #2a303b;\r\n  margin-bottom: 13px;\r\n  text-align: center;\r\n}\r\n\r\n.FooterHtmlHolder p {\r\n  line-height: 16px;\r\n}\r\n\r\n.FooterCell {\r\n  display: flex;\r\n  padding: 15px;\r\n}\r\n\r\n.FooterEmptyBlock {\r\n  width: 100%;\r\n  height: 45px;\r\n}\r\n\r\n.FooterCell:last-child {\r\n  padding-top: 10px;\r\n}\r\n\r\n@media (max-width: 768px) {\r\n  .FooterEmptyBlock {\r\n    height: 38px;\r\n  }\r\n\r\n  .FooterCell--social + .FooterCell--powered {\r\n    margin-top: 20px;\r\n  }\r\n\r\n  .FooterHtmlHolder + .FooterCell--powered {\r\n    margin-top: 12px;\r\n  }\r\n}\r\n\r\n@media (max-width: 420px) {\r\n  .FooterHtmlHolder {\r\n    margin-top: 12px;\r\n  }\r\n\r\n  .FooterEmptyBlock {\r\n    height: 50px;\r\n  }\r\n}\r\n\r\n.FooterLink--with-paddings {\r\n  padding: 5px 0;\r\n}\r\n\r\n.FooterCell--links {\r\n  flex-grow: 1;\r\n  line-height: 28px;\r\n  flex-wrap: wrap;\r\n  max-width: calc(\r\n    100% - 260px\r\n  ); /* 230 of social icons + 30 of horizontal paddings */\r\n  padding: 10px 0 10px 15px;\r\n}\r\n\r\n.FooterCell--social {\r\n  flex-shrink: 0;\r\n  justify-content: flex-end;\r\n  min-width: 230px;\r\n  padding: 15px 0;\r\n}\r\n\r\n.FooterCell--powered {\r\n  align-items: center;\r\n  display: flex;\r\n  flex-grow: 1;\r\n  flex-shrink: 0;\r\n  justify-content: center;\r\n  margin-top: 13px;\r\n  padding: 0;\r\n  width: 100%;\r\n}\r\n\r\n@media (max-width: 767px) {\r\n  .FooterCell--links {\r\n    padding-left: 15px;\r\n    padding-right: 15px;\r\n    width: 100%;\r\n    max-width: 100%;\r\n  }\r\n  .FooterCell--social {\r\n    width: 100%;\r\n    justify-content: center;\r\n  }\r\n  .FooterCell--links a {\r\n    max-width: 90%;\r\n  }\r\n}\r\n\r\n@media (max-width: 420px) {\r\n  .FooterCell--links {\r\n    width: 100%;\r\n  }\r\n\r\n  .FooterCell--social {\r\n    padding: 8px 0;\r\n  }\r\n}\r\n\r\n.BeforeMetaSectionNoAuthor {\r\n  margin-top: -5px;\r\n}\r\n\r\n.MetaBlock {\r\n  display: flex;\r\n  align-items: center;\r\n  min-height: 30px;\r\n  flex-wrap: wrap;\r\n  margin: 20px 0;\r\n  margin-top: 15px;\r\n  width: 100%;\r\n}\r\n\r\n.MetaBlock--small {\r\n  min-height: 5px;\r\n  margin-top: 10px;\r\n  margin-bottom: -5px;\r\n}\r\n\r\n.MetaItemWrapper {\r\n  display: flex;\r\n  align-items: center;\r\n  overflow: hidden;\r\n}\r\n\r\n.MetaItemWrapper--next {\r\n  flex-shrink: 0;\r\n}\r\n\r\n.MetaBlock span {\r\n  line-height: 20px;\r\n}\r\n\r\n.MetaWrapper {\r\n  display: flex;\r\n  align-items: center;\r\n  flex-wrap: wrap;\r\n  width: 100%;\r\n  max-width: 100%;\r\n\r\n  \u0026--showAvatar {\r\n    max-width: calc(100% - 49px);\r\n  }\r\n\r\n  \u0026--small {\r\n    margin-left: 0;\r\n\r\n    span {\r\n      line-height: 16px;\r\n      font-size: 14px;\r\n    }\r\n    .MetaItemWrapper {\r\n      margin-bottom: 0px;\r\n    }\r\n  }\r\n}\r\n\r\n.AvatarHolder + .MetaWrapper {\r\n  margin-left: 9px;\r\n}\r\n\r\n.MetaList {\r\n  display: flex;\r\n  align-items: center;\r\n  flex-wrap: wrap;\r\n  width: 100%;\r\n  max-width: 100%;\r\n}\r\n\r\n.MetaItem {\r\n  font-size: 16px;\r\n  color: #757575;\r\n  max-width: 100%;\r\n}\r\n\r\n.MetaItem--small {\r\n  font-size: 14px;\r\n}\r\n\r\n@media (max-width: 420px) {\r\n  .Description {\r\n    margin-bottom: 15px;\r\n  }\r\n\r\n  .MetaBlock {\r\n    margin-top: 15px;\r\n  }\r\n\r\n  .AvatarHolder {\r\n    margin-top: 6px;\r\n  }\r\n\r\n  .MetaList {\r\n    display: block;\r\n  }\r\n\r\n  .MetaItemWrapper {\r\n    margin-top: 7px;\r\n  }\r\n\r\n  .Dot--hideOnmobile {\r\n    display: none;\r\n  }\r\n}\r\n\r\n.PreloaderHolder {\r\n  margin-bottom: 20px;\r\n}\r\n\r\n.PreloaderItemLine {\r\n  position: relative;\r\n  border-radius: 3px;\r\n  margin-top: 10px;\r\n  height: 12px;\r\n  background-color: #f4f4f4;\r\n}\r\n\r\n.PreloaderItemLine:before {\r\n  content: \"\";\r\n  position: absolute;\r\n  border-radius: 3px;\r\n  left: 0;\r\n  right: 0;\r\n  top: 0;\r\n  bottom: 0;\r\n  background: linear-gradient(90deg, #eee 8%, #fff 18%, #eee 33%);\r\n  animation: sunbeamMove 7s linear infinite;\r\n}\r\n\r\n@keyframes sunbeamMove {\r\n  0% {\r\n    background-position: -2000px 0;\r\n  }\r\n  50% {\r\n    background-position: 0 0;\r\n  }\r\n  100% {\r\n    background-position: 2000px 0;\r\n  }\r\n}\r\n\r\n.Main {\r\n  display: flex;\r\n  flex-direction: column;\r\n  margin: 30px 0;\r\n  padding-left: 0;\r\n  max-width: 100%;\r\n  padding-right: 10px;\r\n}\r\n\r\n.List {\r\n  list-style: none;\r\n  padding: 0;\r\n  margin: 0;\r\n}"},"searchQuery":{},"stringifiedCategory":""}},"statusCode":200,"logEmitter":{"_events":{},"_eventsCount":1}},"page":"/","query":{},"buildId":"HYdoDtrK_LqRCTOtaFoBV","assetPrefix":"https://source.shelf-ssp-eu.com","runtimeConfig":{},"isFallback":false,"gip":true,"appGip":true,"scriptLoader":[]}</script><next-route-announcer><p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p></next-route-announcer></body></html>

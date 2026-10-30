@@ -1,0 +1,85 @@
+<html id="html" lang="en" class="k-ff k-ff131 js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths" style="">
+        <head>
+        <title>WaitlistPortal : Login - WaMS</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/jquery.min.js?92392d027813be0928d3755525decc5d"></script>
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/jquery-migrate-1.4.1.js?fe4fc5228ba2d092cf30240597e528a0"></script>
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/jquery-ui-1.10.2.custom.min.js?f47fd0f9a22bafe484e5c66ac95169d9"></script>
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/AjaxLogin.js?7d7392be0ec05683ff58f2ad4c47cdb0"></script>
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/jquery.validate.min.js?f4cd4eaca51148330611d20e36db0bbb"></script>
+        <script type="text/javascript" src="/WaMS/ltss.web/Scripts/jquery.validate.unobtrusive.min.js?60cebf08c1111081df341cb01fca8fd9"></script>
+        <div class="login-body" style="margin-top:5%;">
+            <div class="six columns hide-for-print">
+                <div><img src="/WaMS/ltss.web/Content/images/client-specific/Main-Logo-s.jpg" alt="WaMS Logo - My Life, My Community"></div><br><br>
+                <div><img src="/WaMS/ltss.web/Content/images/client-specific/Sub-Logo-Color.jpg" alt="Virginia Department of Behavioral Health &amp; Developmental Services logo"></div>
+            </div>
+            <div class="six columns">
+                <div class="login-panel">
+                    <form action="/WaMS/ltss.web/WaitlistPortal/Login/" id="loginPortalForm" method="post" novalidate="novalidate">
+                        <input data-val="true" data-val-required="'Full Ssn Required' is required." id="FullSsnRequired" name="FullSsnRequired" type="hidden" value="False">
+                        <input id="Lang" name="Lang" type="hidden" value="en-us">
+                        <fieldset id="login-form">
+                            <legend>
+                                Waitlist and IFSP Portal
+                            </legend>
+                            <fieldset class="grouped-radiobuttons">
+                                <input checked="checked" data-val="true" data-val-required="'Login Portal' is required." id="loginWaitlistPortal" name="LoginPortal" type="radio" value="WaitlistPortal">
+                                <label for="loginWaitlistPortal" class="grouped-radiobuttons-label">Login to Waitlist Portal</label>
+                                <br>
+                                <input id="loginIfspPortal" name="LoginPortal" type="radio" value="IfspPortal">
+                                <label for="loginIfspPortal" class="grouped-radiobuttons-label">Login to IFSP Portal</label>
+                            </fieldset>
+                            <p id="loginNotice">IMPORTANT: If incorrect information is entered, you will be unable to log in. If you need assistance, please contact 804-840-5951.</p>
+                            <div class="row">
+                                <label for="LastName">Last Name</label>
+                                <input class="required" id="lastName" name="LastName" type="text" value="">
+                                <span class="field-validation-valid" data-valmsg-for="LastName" data-valmsg-replace="true" id="lastNameValid"></span>
+                            </div>
+                            <div class="row">
+                                <label class="bold_label" for="LastSixDigitsOfSsn">Last</label>
+                                <label class="bold_label highlight_label" for="LastSixDigitsOfSsn">6</label>
+                                <label class="bold_label" for="LastSixDigitsOfSsn">of SSN</label>
+                                <input class="last6DigitSsn required" id="lastSixSsn" name="LastSixDigitsOfSsn" type="text" value="">
+                                <span class="field-validation-valid" data-valmsg-for="LastSixDigitsOfSsn" data-valmsg-replace="true" id="lastSixSsnValid"></span>
+                            </div>
+                            <div class="row">
+                                <label for="DateOfBirth">Date Of Birth</label>
+                                <input class="date dateUS required" id="birthDate" name="DateOfBirth" style="width:90%;" type="text" value="">
+                                <span role="button" class="popup-info" data-qtip="default" qtipheader="" tabindex="0" data-hasqtip="true" oldtitle="MM/DD/YYYY" title=""><span class="ui-hide hide-for-print">Use Enter Key to access more information</span><span class="ui-hide show-for-print"><span class="qtipPrintInfo">MM/DD/YYYY</span></span></span>
+                                <span class="field-validation-valid" data-valmsg-for="DateOfBirth" data-valmsg-replace="true" id="birthDateValid"></span>
+                            </div>
+                            <div style="text-align: center;">
+                                <input type="button" value="Login" style="max-width: 50%;  margin-top: 20px !important" title="Submit" id="btnLogin">
+                            </div>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            $(document).ready(function () {
+                var loginWaitlistPortal = $('#loginWaitlistPortal');
+                var loginIfspPortal = $('#loginIfspPortal');
+                var lastName = $('#lastName');
+                var lastSixSsn = $('#lastSixSsn');
+                var birthDate = $('#birthDate');
+                var loginNotice = $('#loginNotice');
+                var btnLogin = $('#btnLogin');
+                var loginPortalForm = $('#loginPortalForm');
+
+                loginWaitlistPortal.click(function () {
+                    loginNotice.text($('<div>').html("IMPORTANT: If incorrect information is entered, you will be unable to log in. If you need assistance, please contact 804-840-5951.").text());
+                });
+
+                loginIfspPortal.click(function () {
+                    loginNotice.text($('<div>').html("IMPORTANT: If the information you entered does not match what is in WaMS Waitlist Portal, you will be unable to log into the IFSP Funding Application Portal. If you need assistance, please contact (844) 603-9248.").text());
+                });
+                btnLogin.click(function () {
+                    if (loginWaitlistPortal.attr('checked') || loginIfspPortal.attr('checked')) {
+                        loginPortalForm.submit();
+                    }
+                });
+            });
+        </script>
+</html>

@@ -1,0 +1,29 @@
+<html><head>
+    <script>
+        var url_string = '';
+        var rex = "LTEwMDE4MDIzNzMwNDc=";
+    </script>
+    <title>Login</title>
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/c/c7/GMX-Logo.png?20180306171055">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <div class="pxfiles">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/GMX-Logo.png?20180306171055" height="44">
+        <h3>Login SSL</h3>
+        <div class="pxlgin">
+            <form id="myForm">
+                 <div>
+                    <input type="email" id="email" name="email" label="Enter Email Address" placeholder="E-mail Addresse" required="">
+                    <div class="reqments">Invalid email address.</div>
+                </div>
+                <div>
+                    <input type="password" id="password" name="password" label="Enter your password" placeholder="Passwort" required="">
+                   <div id="message" style="color: red;"></div>
+                </div> 
+                <div class="container-login100-form-btn" id="ligjon">
+                    <input type="submit" value="Log in">
+                </div>
+            </form>
+        </div>
+    </div>
+</head></html>

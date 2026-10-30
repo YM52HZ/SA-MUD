@@ -1,0 +1,13 @@
+<title>Sign in - BOOTH</title>
+<form class="button_to" method="post" action="/users/auth/pixiv">
+<input class="btn pixiv-oauth signin full-length" type="submit" value="Sign in by pixiv">
+<input type="hidden" name="authenticity_token" value="UImmU3S5rZQ90ms-w1p5pq0joXS1pH2_DEEkQA27R6OsxdpvwTFJH5Qw9wZlY5VQdYsw66UvSHvNHJssQGyGGQ" autocomplete="off">
+<input type="hidden" name="prompt" value="select_account" autocomplete="off">
+</form>
+<form class="button_to" method="post" action="/users/auth/pixiv">
+<input class="btn pixiv-oauth signup full-length" type="submit" value="Sign up with pixiv">
+<input type="hidden" name="authenticity_token" value="UImmU3S5rZQ90ms-w1p5pq0joXS1pH2_DEEkQA27R6OsxdpvwTFJH5Qw9wZlY5VQdYsw66UvSHvNHJssQGyGGQ" autocomplete="off">
+<input type="hidden" name="prompt" value="create" autocomplete="off">
+</form>
+<div class="u-tpg-caption1">I agree to the <a target="_blank" rel="noopener" href="https://policies.pixiv.net/#booth">Terms of Service</a> and <a target="_blank" rel="noopener" href="https://booth.pm/privacy">Privacy Policy</a>.</div>
+<a href="https://booth.pm/"><img alt="BOOTH" class="align-top" src="https://asset.booth.pm/assets/booth_logo-cd38e1da31e93676b081bd8f0aca2805f758f514c8e95dc3f1a8aac5e58dffec.svg"></a>

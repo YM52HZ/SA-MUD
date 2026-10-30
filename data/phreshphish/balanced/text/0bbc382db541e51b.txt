@@ -1,0 +1,152 @@
+<title>Paired t-Test | Introduction to Statistics | JMP</title>
+<script src="/scripts/aem.js" type="module"></script>
+<script src="/scripts/scripts.js" type="module"></script>
+<script type="text/javascript"> 
+  let vwoTrackingMetaTag = document.head.querySelector('meta[name="vwotracking"]');
+  if (vwoTrackingMetaTag) {
+    const enableRegexPattern = /enable(d)*/g;
+    if (vwoTrackingMetaTag.getAttribute('content').match(enableRegexPattern)) {
+      const decodedCookie = decodeURIComponent(document.cookie);
+      const functionalCookieRegex = /cmapi_cookie_privacy=permit 1,2(.*)/;
+      if (decodedCookie && decodedCookie.match(functionalCookieRegex)) {
+        console.log('found functional cookie consent');
+        const vwoLink = document.createElement('link', {
+          rel: 'preconnect',
+          href: 'https://dev.visualwebsiteoptimizer.com',
+        });
+        const vwoTracking = document.createElement('script', {
+          type: 'text/javascript',
+          id: 'vwoCode',
+        });
+        vwoTracking.innerText = 'window._vwo_code || (function() {'
+        + 'var account_id=486089,'
+        + 'version=2.1,'
+        + 'settings_tolerance=2000,'
+        + 'hide_element="body",'
+        + 'hide_element_style="opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;transition:none !important;",'
+        + '/* DO NOT EDIT BELOW THIS LINE */'
+        + 'f=false,w=window,d=document,v=d.querySelector("#vwoCode"),cK="_vwo_"+account_id+"_settings",cc={};try{var c=JSON.parse(localStorage.getItem("_vwo_"+account_id+"_config"));cc=c&&typeof c==="object"?c:{}}catch(e){}var stT=cc.stT==="session"?w.sessionStorage:w.localStorage;'
+        + 'code={nonce:v&&v.nonce,library_tolerance:function(){return typeof library_tolerance!=="undefined"?library_tolerance:undefined},settings_tolerance:function(){return cc.sT||settings_tolerance},hide_element_style:function(){return"{"+(cc.hES||hide_element_style)+"}"},hide_element:function(){if(performance.getEntriesByName("first-contentful-paint")[0]){return""}return typeof cc.hE==="string"?cc.hE:hide_element},getVersion:function(){return version},finish:function(e){if(!f){f=true;var t=d.getElementById("_vis_opt_path_hides");if(t)t.parentNode.removeChild(t);if(e)(new Image).src="https://dev.visualwebsiteoptimizer.com/ee.gif?a="+account_id+e}},finished:function(){return f},addScript:function(e){var t=d.createElement("script");t.type="text/javascript";'
+        + 'if(e.src){t.src=e.src}else{t.text=e.text}v&&t.setAttribute("nonce",v.nonce);d.getElementsByTagName("head")[0].appendChild(t)},load:function(e,t){var n=this.getSettings(),i=d.createElement("script"),r=this;t=t||{};if(n){i.textContent=n;d.getElementsByTagName("head")[0].appendChild(i);if(!w.VWO||VWO.caE){stT.removeItem(cK);r.load(e)}}else{var o=new XMLHttpRequest;o.open("GET",e,true);o.withCredentials=!t.dSC;o.responseType=t.responseType||"text";o.onload=function(){if(t.onloadCb){return t.onloadCb(o,e)}if(o.status===200||o.status===304){_vwo_code.addScript({text:o.responseText})}else{_vwo_code.finish("&e=loading_failure:"+e)}};o.onerror=function(){if(t.onerrorCb){return t.onerrorCb(e)}_vwo_code.finish("&e=loading_failure:"+e)};o.send()}},getSettings:function(){try{var e=stT.getItem(cK);if(!e){return}e=JSON.parse(e);'
+        + 'if(Date.now()>e.e){stT.removeItem(cK);return}return e.s}catch(e){return}},init:function(){if(d.URL.indexOf("__vwo_disable__")>-1)return;var e=this.settings_tolerance();w._vwo_settings_timer=setTimeout(function(){_vwo_code.finish();stT.removeItem(cK)},e);var t;if(this.hide_element()!=="body"){t=d.createElement("style");var n=this.hide_element(),i=n?n+this.hide_element_style():"",r=d.getElementsByTagName("head")[0];t.setAttribute("id","_vis_opt_path_hides");v&&t.setAttribute("nonce",v.nonce);t.setAttribute("type","text/css");if(t.styleSheet)t.styleSheet.cssText=i;else t.appendChild(d.createTextNode(i));r.appendChild(t)}else{t=d.getElementsByTagName("head")[0];var i=d.createElement("div");i.style.cssText="z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;display: block !important;";'
+        + 'i.setAttribute("id","_vis_opt_path_hides");i.classList.add("_vis_hide_layer");t.parentNode.insertBefore(i,t.nextSibling)}var o=window._vis_opt_url||d.URL,s="https://dev.visualwebsiteoptimizer.com/j.php?a="+account_id+"&u="+encodeURIComponent(o)+"&vn="+version;if(w.location.search.indexOf("_vwo_xhr")!==-1){this.addScript({src:s})}else{this.load(s+"&x=true")}}};'
+        + 'w._vwo_code=code;code.init();})();'
+        document.head.appendChild(vwoLink);
+        document.head.appendChild(vwoTracking);
+        const scriptTag = document.createElement('script');
+        scriptTag.innerHTML = `window.VWO = window.VWO || [];
+          window.VWO.init = window.VWO.init || function(state) { window.VWO.consentState = state; }
+          window.VWO.init(${1});`;
+        document.head.appendChild(scriptTag);
+      }
+    }
+  }
+
+</script>
+<script type="application/ld+json">{"keywords":"2017,2017-08,matched pairs,ugc,jmp,t-test","thumbnailUrl":"https://play.vidyard.com/pqQtMWcpgecX2sz7FeDQ3Z.jpg","contentUrl":"https://cdn.vidyard.com/videos/M8TPPODm4KmxUq9B8uYdBA/hd.mp4?qi-PyAh0YqssmjrvBKqDdqsi9iC6UkVcmSDuWUXyFiryK8mSM2Qj50XzCaNbcW321TGxFIK7fRGMfVs-PTxLZoJupMF7zMfy5aRDL3ZM","@context":"http://schema.org/","@type":"VideoObject","id":"pqQtMWcpgecX2sz7FeDQ3Z","description":"Paired t-Test and confidence interval for the difference between paired means.","name":"Paired t-Test and CI","transcript":"","uploadDate":"2024-09-13T20:39:33.000Z","duration":"T3M16S","embedUrl":"https://play.vidyard.com/pqQtMWcpgecX2sz7FeDQ3Z","height":360,"width":640}</script>
+<div class="nav-knowledgeportal">
+  <h3 id="statistics-knowledge-portal">Statistics Knowledge Portal</h3>
+  <p>A free online introduction to statistics</p>
+</div>
+<div class="nav-sections">
+  <ul>
+    <li><a href="/en/download-jmp-free-trial" title="Try JMP">Try JMP</a></li>
+  </ul>
+</div>
+<h1 id="the-paired-t-test"><strong>The Paired&nbsp; <em>t</em>-Test</strong></h1>
+<h2 id="what-is-the-paired-t-test"><strong>What is the paired <em>t</em>-test?</strong></h2>
+<p>The paired <em>t</em>-test is a method used to test whether the mean difference between pairs of measurements is zero or not.</p>
+<h2 id="when-can-i-use-the-test"><strong>When can I use the test?</strong></h2>
+<p>You can use the test when your data values are paired measurements. For example, you might have before-and-after measurements for a group of people. Also, the distribution of differences between the paired measurements should be normally distributed.</p>
+<h2 id="what-are-some-other-names-for-the-paired-t-test"><strong>What are some other names for the paired <em>t</em>-test?</strong></h2>
+<p>The paired <em>t</em>-test is also known as the dependent samples <em>t</em>-test, the paired-difference <em>t</em>-test, the matched pairs <em>t</em>-test and the repeated-samples <em>t</em>-test.</p>
+<h2 id="what-if-my-data-isnt-nearly-normally-distributed"><strong>What if my data isn’t nearly normally distributed?</strong></h2>
+<p>If your sample sizes are very small, you might not be able to test for normality. You might need to rely on your understanding of the data. Or, you can perform a <em>nonparametric</em> test that doesn’t assume normality.</p>
+<h2 id="using-the-paired-t-test">Using the paired <em>t</em>-test</h2>
+<h3 id="what-do-we-need"><strong>What do we need?</strong></h3>
+<p>For the paired <em>t</em>-test, we need two variables. One variable defines the pairs for the observations. The second variable is a measurement. Sometimes, we already have the paired differences for the measurement variable. Other times, we have separate variables for “before” and “after” measurements&nbsp; for each pair and need to calculate the differences.</p>
+<p>We also have an idea, or hypothesis, that the differences between pairs is zero. Here are three examples:</p>
+<ul>
+  <li>A group of people with dry skin use a medicated lotion on one arm and a non-medicated lotion on their other arm. After a week, a doctor measures the redness on each arm. We want to know if the medicated lotion is better than the non-medicated lotion. We do this by finding out if the arm with medicated lotion has less redness than the other arm. Since we have pairs of measurements for each person, we find the differences. Then we test if <a href="/en/statistics-knowledge-portal/measures-of-central-tendency-and-variability/mean-median-and-mode" title="the mean">the mean</a> difference is zero or not.</li>
+  <li>We measure weights of people in a program to quit smoking. For each person, we have the weight at the start and end of the program. We want to know if the mean weight change for people in the program is zero or not.</li>
+  <li>An instructor gives students an exam and the next day gives students a different exam on the same material. The instructor wants to know if the two exams are equally difficult. We calculate the difference in exam scores for each student. We test if the mean difference is zero or not.</li>
+</ul>
+<h3 id="see-how-to-perform-a-paired-t-test-using-statistical-software"><strong>See how to perform a paired&nbsp; <em>t</em>-test using <a href="/en/home" title="statistical software">statistical software</a></strong></h3>
+<p class="embed embed-ceros"><div> 
+      <div class="vidyard-player-container" uuid="pqQtMWcpgecX2sz7FeDQ3Z" style="margin: auto; width: 100%; height: auto; overflow: hidden; display: block;"><div class="vidyard-div-pqQtMWcpgecX2sz7FeDQ3Z" role="region" aria-label="Vidyard media player" style="position: relative; padding-bottom: 62.5%; height: 0px; overflow: hidden; max-width: 100%; background-color: transparent;"><div class="vidyard-inner-container-pqQtMWcpgecX2sz7FeDQ3Z" style="position: absolute;height: 100%; width: 100%; " data-pl="false"> <iframe allow="autoplay; fullscreen; picture-in-picture; camera; microphone; display-capture; clipboard-write" allowfullscreen="" allowtransparency="true" referrerpolicy="no-referrer-when-downgrade" class="vidyard-iframe-pqQtMWcpgecX2sz7FeDQ3Z" frameborder="0" height="100%" width="100%" scrolling="no" src="https://play.vidyard.com/pqQtMWcpgecX2sz7FeDQ3Z?disable_popouts=1&amp;v=4.3.15&amp;autoplay=0&amp;type=inline&amp;cc=" title="Paired t-Test and CI" style="opacity: 1; background-color: transparent; position: absolute; top: 0px; left: 0px;"></iframe><img class="vidyard-player-embed inserted" src="https://play.vidyard.com/pqQtMWcpgecX2sz7FeDQ3Z.jpg" data-uuid="pqQtMWcpgecX2sz7FeDQ3Z" data-v="4" data-autoplay="0" data-type="inline" data-cc="" data-rendered="true" style="display: none;"></div> </div></div>
+    </div></p>
+<h4 id="paired-t-test-assumptions">Paired <em>t</em>-test assumptions</h4>
+<p>To apply the paired <em>t</em>-test to test for differences between paired measurements, the following assumptions need to hold:</p>
+<ul>
+  <li>Subjects must be independent. Measurements for one subject do not affect measurements for any other subject.</li>
+  <li>Each of the paired measurements must be obtained from the same subject. For example, the before-and-after weight for a smoker in the example above must be from the same person.</li>
+  <li>The measured differences are <a href="/en/statistics-knowledge-portal/measures-of-central-tendency-and-variability/normal-distribution" title="normally distributed">normally distributed</a>.</li>
+</ul>
+<h2 id="paired-t-test-example">Paired <em>t</em>-test example</h2>
+<p>An instructor wants to use two exams in her classes next year. This year, she gives both exams to the students. She wants to know if the exams are equally difficult and wants to check this by looking at the differences between scores. If the mean difference between scores for students is “close enough” to zero, she will make a practical conclusion that the exams are equally difficult. Here is the data:</p>
+<p>Table 1: Exam scores for each student</p>
+<div class="table-wrapper"><div class="table striped block" data-block-name="table" data-block-status="loaded"><table><thead><tr><th scope="col">
+              <h3 id="student"><strong>Student</strong></h3>
+            </th><th scope="col">
+              <h3 id="exam-1-score"><strong>Exam 1 Score</strong></h3>
+            </th><th scope="col">
+              <h3 id="exam-2-score"><strong>Exam 2 Score</strong></h3>
+            </th><th scope="col">
+              <h3 id="difference"><strong>Difference</strong></h3>
+            </th></tr></thead><tbody><tr><td><p>Bob</p></td><td><p>63</p></td><td><p>69</p></td><td><p>6</p></td></tr><tr><td><p>Nina</p></td><td><p>65</p></td><td><p>65</p></td><td><p>0</p></td></tr><tr><td><p>Tim</p></td><td><p>56</p></td><td><p>62</p></td><td><p>6</p></td></tr><tr><td><p>Kate</p></td><td><p>100</p></td><td><p>91</p></td><td><p>-9</p></td></tr><tr><td><p>Alonzo</p></td><td><p>88</p></td><td><p>78</p></td><td><p>-10</p></td></tr><tr><td><p>Jose</p></td><td><p>83</p></td><td><p>87</p></td><td><p>4</p></td></tr><tr><td><p>Nikhil</p></td><td><p>77</p></td><td><p>79</p></td><td><p>2</p></td></tr><tr><td><p>Julia</p></td><td><p>92</p></td><td><p>88</p></td><td><p>-4</p></td></tr><tr><td><p>Tohru</p></td><td><p>90</p></td><td><p>85</p></td><td><p>-5</p></td></tr><tr><td><p>Michael</p></td><td><p>84</p></td><td><p>92</p></td><td><p>8</p></td></tr><tr><td><p>Jean</p></td><td><p>68</p></td><td><p>69</p></td><td><p>1</p></td></tr><tr><td><p>Indra</p></td><td><p>74</p></td><td><p>81</p></td><td><p>7</p></td></tr><tr><td><p>Susan</p></td><td><p>87</p></td><td><p>84</p></td><td><p>-3</p></td></tr><tr><td><p>Allen</p></td><td><p>64</p></td><td><p>75</p></td><td><p>11</p></td></tr><tr><td><p>Paul</p></td><td><p>71</p></td><td><p>84</p></td><td><p>13</p></td></tr><tr><td><p>Edwina</p></td><td><p>88</p></td><td><p>82</p></td><td><p>-6</p></td></tr></tbody></table></div></div>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/png" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=png&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="" src="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=png&amp;optimize=medium" width="1920" height="480">
+          </picture>
+        </p>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1e43db36f04245838806607ba6cd7feaeefa47135.jpg?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1e43db36f04245838806607ba6cd7feaeefa47135.jpg?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/jpeg" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1e43db36f04245838806607ba6cd7feaeefa47135.jpg?width=2000&amp;format=jpg&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="Statistical Thinking for Industrial Problem Solving" src="https://www.jmp.com/en/statistics-knowledge-portal/media_1e43db36f04245838806607ba6cd7feaeefa47135.jpg?width=750&amp;format=jpg&amp;optimize=medium" width="3072" height="2048">
+          </picture>
+        </p>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1453a9389e58fd9c92c0b12568d9fca1a9ee6086c.jpg?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1453a9389e58fd9c92c0b12568d9fca1a9ee6086c.jpg?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/jpeg" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_1453a9389e58fd9c92c0b12568d9fca1a9ee6086c.jpg?width=2000&amp;format=jpg&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="Statistical Thinking for Industrial Problem Solving" src="https://www.jmp.com/en/statistics-knowledge-portal/media_1453a9389e58fd9c92c0b12568d9fca1a9ee6086c.jpg?width=750&amp;format=jpg&amp;optimize=medium" width="3072" height="2048">
+          </picture>
+        </p>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/png" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=png&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="" src="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=png&amp;optimize=medium" width="1920" height="480">
+          </picture>
+        </p>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_124fad6d785f0d4aecf4055eb10ddc245f4e48f5e.png?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_124fad6d785f0d4aecf4055eb10ddc245f4e48f5e.png?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/png" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_124fad6d785f0d4aecf4055eb10ddc245f4e48f5e.png?width=2000&amp;format=png&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="" src="https://www.jmp.com/en/statistics-knowledge-portal/media_124fad6d785f0d4aecf4055eb10ddc245f4e48f5e.png?width=750&amp;format=png&amp;optimize=medium" width="626" height="541">
+          </picture>
+        </p>
+<p>
+          <picture>
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_15b980659b27cfc93e004ecf54d3a9113bb5753b3.png?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+            <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_15b980659b27cfc93e004ecf54d3a9113bb5753b3.png?width=750&amp;format=webply&amp;optimize=medium">
+            <source type="image/png" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_15b980659b27cfc93e004ecf54d3a9113bb5753b3.png?width=2000&amp;format=png&amp;optimize=medium" media="(min-width: 600px)">
+            <img loading="lazy" alt="" src="https://www.jmp.com/en/statistics-knowledge-portal/media_15b980659b27cfc93e004ecf54d3a9113bb5753b3.png?width=750&amp;format=png&amp;optimize=medium" width="626" height="541">
+          </picture>
+        </p>
+<div class="background-img-wrapper"><div class="background-img block" data-block-name="background-img" data-block-status="loaded"><picture>
+          <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=webply&amp;optimize=medium" media="(min-width: 600px)">
+          <source type="image/webp" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=webply&amp;optimize=medium">
+          <source type="image/png" srcset="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=2000&amp;format=png&amp;optimize=medium" media="(min-width: 600px)">
+          <img loading="lazy" alt="" src="https://www.jmp.com/en/statistics-knowledge-portal/media_10f70b2ffded4199f8bcfbc82e77c17a9aff65d5d.png?width=750&amp;format=png&amp;optimize=medium" width="1920" height="480">
+        </picture></div></div>
+<li><a href="https://www.sas.com/en_us/legal/copyright.html" title="Terms of Use">Terms of Use</a></li>
+<li><a href="https://www.sas.com/privacy/" title="Privacy Statement">Privacy Statement</a></li>

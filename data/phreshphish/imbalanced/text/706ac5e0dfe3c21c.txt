@@ -1,0 +1,496 @@
+<html><head>
+<meta charset="UTF-8">
+<meta name="authoring-tool" content="Adobe_Animate_CC">
+<title>adobe_300x250</title>
+<!-- write your code here -->
+<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+<script>
+(function (cjs, an) {
+var p; // shortcut to reference prototypes
+var lib={};var ss={};var img={};
+lib.ssMetadata = [];
+(lib.AnMovieClip = function(){
+	this.actionFrames = [];
+	this.ignorePause = false;
+	this.gotoAndPlay = function(positionOrLabel){
+		cjs.MovieClip.prototype.gotoAndPlay.call(this,positionOrLabel);
+	}
+	this.play = function(){
+		cjs.MovieClip.prototype.play.call(this);
+	}
+	this.gotoAndStop = function(positionOrLabel){
+		cjs.MovieClip.prototype.gotoAndStop.call(this,positionOrLabel);
+	}
+	this.stop = function(){
+		cjs.MovieClip.prototype.stop.call(this);
+	}
+}).prototype = p = new cjs.MovieClip();
+// symbols:
+(lib.Desktop_Acrobat_ARed_FullBleedVERB = function() {
+	this.initialize(img.Desktop_Acrobat_ARed_FullBleedVERB);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,1006,1006);
+(lib.gradient_300x250 = function() {
+	this.initialize(img.gradient_300x250);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+(lib.Group171472 = function() {
+	this.initialize(img.Group171472);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,802,802);
+(lib.MaskGroup171153 = function() {
+	this.initialize(img.MaskGroup171153);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,642,674);// helper functions:
+function mc_symbol_clone() {
+	var clone = this._cloneProps(new this.constructor(this.mode, this.startPosition, this.loop, this.reversed));
+	clone.gotoAndStop(this.currentFrame);
+	clone.paused = this.paused;
+	clone.framerate = this.framerate;
+	return clone;
+}
+function getMCSymbolPrototype(symbol, nominalBounds, frameBounds) {
+	var prototype = cjs.extend(symbol, cjs.MovieClip);
+	prototype.clone = mc_symbol_clone;
+	prototype.nominalBounds = nominalBounds;
+	prototype.frameBounds = frameBounds;
+	return prototype;
+	}
+(lib.highlight = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#0064E3").s().p("Ag/CrIAAlVIB/AAIAAFVg");
+	this.shape.setTransform(6.4,17.05);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.highlight, new cjs.Rectangle(0,0,12.8,34.1), null);
+(lib.Symbol46 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer 1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AhcBUIgDgHQgCgGABgDIAVhNQACgFAHgCIA3gfIAXglQACgFAFAAIAGABIACACIAAAEQABADgBACIgBABIgTAfIAgAfIAfgTIAFgBQAGAAABAGQACACgBADQgBADgDACIgmAWIggA6QgCAEgFACIhNAVIgDABQgHAAgHgGgAhIBHIBAgRQAEgBADgDIAbgyIgdggIg1AdIgFAFIgRA/IApglQgEgEABgGQABgEAEgEIACgBQAQgDACAJIABAFQAAAGgEADQgEAFgFAAIgDAAQgBAAAAAAQAAAAgBgBQAAAAAAAAQAAgBgBAAgABLBYQgFgBgEgFQgFAGgIAAQgHgBgDgFIgFgJQgIALgLAEIgIgNQAEABAIgHQAHgGADgFIAAgBQgEgPANACQANAAgHAPIAAADQAEAKABAAIADAAQABAAAAAAQAAgBABAAQAAAAAAgBQAAAAAAAAQgDgHAEgJQAFgLAHACQAEAAADAIQABAKgGAIQABADAEAAQAHAAADgRIAJALIgBAEQgFARgMAAIgEgBg");
+	this.shape.setTransform(11.6786,13.1398,1.4499,1.4499);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol46, new cjs.Rectangle(-2.4,0.2,28.2,25.900000000000002), null);
+(lib.Symbol44 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#1B1718").s().p("AoQCCQgVgHAGgSQAFgMAJgHQAQgOAWgLQAOgIAdgNIAugVQA4gYA3gMIASgDQASgZAXgaQgfAOgbAIQg6ASg0gBQgFAAgBgGQAAgGAGgBQAgABAegGQAvgJA4gZIAhgQQAJgGAJgFQAPgIAfgOQAFgDAEAGQADAFgGADIg4AeIgHAEQgOAKgNAOQgNAOgUAbQAlgEAlADQAvAEArAXQASAKANARQATgMAWgIQAugPAwAJQAvALAtACQARAAAdgDIAtgEQAmgBAmAEQAoADA5AIQAdAGAbgFQAagIAVgRQAFgEAFAEQAEAFgFAEQgSAQgZAJQgXAJgZgDIg3gIQgkgEgugEQgkgDgoADQgpAGgrAAQgqgEgtgLQgvgHgpARQgSAGgPAKQAGAMAEAPQAEAWgNAUQgNAWgXgCQgKgBgIgGQgIgHgCgLQgDgMAFgMQAEgKAJgJQAOgOAPgLQgTgbgzgNQgxgNgxAFIgZADQgaAigfAeQgmAggqAVQgpAWgxAEIgEAAQgTAAgNgFgAlYAKQgXAIgeANIgrAUIgoATQgXALgPAMIgJAKIgBABIgBABIgBADIgBAEIABADQAFAEAHABQAjAHAxgSQBYgiA6hLIADgEQgeAEgdAKgAhfBMQgJAHAAANQgBAKAHAHQAHAFAJgBQAIgBAGgHQAQgQgEgWQgDgMgFgLQgRAMgOAQg");
+	this.shape.setTransform(54.5911,13.5132);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol44, new cjs.Rectangle(0,0,109.2,27), null);
+(lib.Symbol42 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AjQGpQgRgOgBgWQgCgWAOgQIEvlfIkvleQgOgQACgWQABgWARgOQAQgOAWACQAVABAPARIFpGiIlpGkQgPAQgVACIgEAAQgUAAgOgNg");
+	this.shape.setTransform(22.7129,43.7451);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol42, new cjs.Rectangle(0,0,45.5,87.5), null);
+(lib.Symbol41 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AitFiQgOgMgBgRQgCgTAMgNID8klIj8kkQgMgNACgSQABgSAOgMQANgMATABQARACAMANIEuFdIkuFeQgMAOgRABIgEAAQgQAAgMgLg");
+	this.shape.setTransform(18.9417,36.475);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol41, new cjs.Rectangle(0,0,37.9,73), null);
+(lib.Symbol40 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AiQEnQgMgKgBgPQgBgPAKgMIDSjzIjSjzQgKgLABgPQABgPAMgKQALgKAQABQAOABAKAMID7EiIj7EkQgKALgOABIgDAAQgOAAgKgJg");
+	this.shape.setTransform(15.7955,30.4);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol40, new cjs.Rectangle(0,0,31.6,60.8), null);
+(lib.Symbol39 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("Ah4D2QgKgJAAgMQgBgMAIgKICujLIiujKQgIgKABgMQAAgNAKgIQAKgIAMABQANABAIAJIDQDyIjQDzQgJAJgMA
+AAAAAQAAAAAAABQAAAAAAAAIAAAMIAAABIgBAAIg1AAIAAAtIA+AAIABAAIAAABIgCANIAAABIgBAAg");
+	this.shape_16.setTransform(2.1625,15.65);
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_16},{t:this.shape_15},{t:this.shape_14},{t:this.shape_13},{t:this.shape_12},{t:this.shape_11},{t:this.shape_10},{t:this.shape_9},{t:this.shape_8},{t:this.shape_7},{t:this.shape_6},{t:this.shape_5},{t:this.shape_4},{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol20, new cjs.Rectangle(-5.5,0,163.2,29.1), null);
+(lib.Symbol19 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#449300").s().p("AhdBfQgogoAAg3QAAg2AogoQAngnA2AAQA3AAAoAnQAnAoAAA2QAAA3gnAoQgoAng3AAQg2AAgngngAhGgJIgNAMQgCACAAAEQAAADACADIA4A4QAHAGAGgGIBihiQACgDAAgDQAAgEgCgDIgMgMQgDgCgDAAQgEAAgDACIhPBQIgmglQgDgCgDAAQgEAAgCACg");
+	this.shape.setTransform(13.375,13.375);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol19, new cjs.Rectangle(0,0,26.8,26.8), null);
+(lib.Symbol14 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_3
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("Aq2L1IAA3pIVtAAIAAXpg");
+	this.shape.setTransform(197.825,412.125);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	// Layer_1
+	this.instance = new lib.Group171472();
+	this.instance.setTransform(0,0,0.5,0.5);
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol14, new cjs.Rectangle(0,0,401,487.8), null);
+(lib.Symbol13copy = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// SOURCE VECTOR [GUIDED]
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FA0F00").s().p("AgOAjIgIgDIgBAAIAAgBIAAgOIAAgBIABAAQAFAEAFABIAKABQAEAAADgBQADgCAAgDQAAgCgDgCQgCgDgGgDQgLgDgFgFQgEgFAAgHQAAgGADgEQADgFAFgDQAGgDAIAAIAKABQAFAAACACIABABIAAAAIAAANIAAAAIgBAAIgIgCIgJgCQgFABgCABQgBABAAAAQgBABAAABQAAAAAAABQAAAAAAABQAAAAAAABQAAAAAAABQAAAAABABQAAABABAAIAIAFQALAEAFAEQAFAFAAAHQAAALgHAFQgHAGgMAAIgMgBg");
+	this.shape.setTransform(61.325,12.6);
+	this.shape_1 = new cjs.Shape();
+	this.shape_1.graphics.f("#FA0F00").s().p("AgGAxIgCAAIAAgBIAAhCIAAgBIABAAIAPAAIAAAAIABABIAABCIgBABIgBAAgAgGgfQgDgDABgEQgBgFADgCQADgDADAAQAFAAACADQACACAAAFQAAAEgCADQgCADgFgBQgDABgDgDg");
+	this.shape_1.setTransform(56.65,11.15);
+	this.shape_2 = new cjs.Shape();
+	this.shape_2.graphics.f("#FA0F00").s().p("AgFApQgFgFAAgKIAAgkIgJAAIAAAAIgBgBIAAgMIABgBIAAAAIAJAAIAAgGIABgGIABgGIAAAAIABgBIANgBIABAAIAAAAIgBAJIAAALIAOAAIABAAIAAABIAAAMIAAABIgBAAIgOAAIAAAgQAAAFACACQACACAEAAIADAAIACAAIABAAIAAAAIAAALIAAABIgBABIgFABIgHAAQgHAAgFgEg");
+	this.shape_2.setTransform(52.525,11.65);
+	this.shape_3 = new cjs.Shape();
+	this.shape_3.graphics.f("#FA0F00").s().p("AgOAhQgGgCgEgFQgDgFAAgIQAAgHADgFQAFgFAHgCQAHgDAIAAIAGABIACAAIAAgCIAAgEQgBgDgDgBQgEgCgEAAIgKABIgIADIgBAAIgBgBIAAgNIABAAIAAgBQAEgCAGgBIAKgBQAKAAAGAEQAHAEACAFQADAHAAAIIAAAbIAAAEIAAAFIAAABIAAAAIgPAEIgNACQgIAAgGgDgAgHAGQgEADAAAEQAAAEADADQAEACAGAAIAFAAIAEgBIAAgRIgCAAIgFAAQgHgBgEADg");
+	this.shape_3.setTransform(46.75,12.6);
+	this.shape_4 = new cjs.Shape();
+	this.shape_4.graphics.f("#FA0F00").s().p("AgRAjIgBAAIAAgBIAAgvIAAgHIgBgGIAAgGIAAgBIABAAIANAAIABAAIAAABIABAEIABAFQACgFAGgDQAGgDAHAAIABAAIAAABIAAAPIAAAAIgBABQgHAAgGACQgGACgBADIAAAsIgBABIgBAAg");
+	this.shape_4.setTransform(41.525,12.525);
+	this.shape_5 = new cjs.Shape();
+	this.shape_5.graphics.f("#FA0F00").s().p("AgTAvQgIgDgDgFQgEgFAAgFQAAgDAEgFIAKgKIgCgFIgBgFIABgEIACgFQgFgCgDgFQgCgEAAgHQgBgHAEgFQADgFAGgDQAHgEAJAAIAGABIAFAAIABABIACAAIAUAAIAAAAIABABIAAALIgBABIAAAAIgGAAIgGgBIADAEIABAHQAAAHgEAFQgDAFgHADQgFACgHAAIgDAAIgDAAIgBACIABABIAAACIABADIAOAAQAOABAHAFQAGAFABAJQgBAHgEAGQgEAGgJADQgHAEgLAAQgLAAgHgEgAgQAYIgCAEQAAACACADQACACAFACQAEABAFAAQAHAAADgBQAEgCADgCQACgDAAgCQAAgFgFgCQgEgBgHgBIgOAAIgFAFgAgLgiQgDADAAAFQAAAFADADQADADAGAAQAEAAADgDQADgDAAgFQAAgFgDgDQgDgDgEAAQgGAAgDADg");
+	this.shape_5.setTransform(35.25,14.075);
+	this.shape_6 = new cjs.Shape();
+	this.shape_6.graphics.f("#FA0F00").s().p("AgRAjIgBAAIAAgBIAAgvIAAgHIgBgGIAAgGIAAgBIABAAIANAAIABAAIAAABIABAEIABAFQACgFAGgDQAGgDAHAAIABAAIAAABIAAAPIAAAAIgBABQgHAAgGACQgGACgBADIAAAsIgBABIgBAAg");
+	this.shape_6.setTransform(26.275,12.525);
+	this.shape_7 = new cjs.Shape();
+	this.shape_7.graphics.f("#FA0F00").s().p("AgOAhQgGgCgEgFQgDgFAAgIQAAgHADgFQAFgFAHgCQAHgDAIAAIAGABIACAAIAAgCIAAgEQgBgDgDgBQgEgCgEAAIgKABIgIADIgBAAIgBgBIAAgNIABAAIAAgBQAEgCAGgBIAKgBQAKAAAGAEQAHAEACAFQADAHAAAIIAAAbIAAAEIAAAFIAAABIAAAAIgPAEIgNACQgIAAgGgDgAgHAGQgEADAAAEQAAAEADADQAEACAGAAIAFAAIAEgBIAAgRIgCAAIgFAAQgHgBgEADg");
+	this.shape_7.setTransform(19.75,12.6);
+	this.shape_8 = new cjs.Shape();
+	this.shape_8.graphics.f("#FA0F00").s().p("AgTAyIgKgCIgBgBIAAgBIAAheIAAgBIABAAIAOAAIABAAIABABIAAAdIAGgBIAGAAQAKAAAHAEQAHAEAEAIQAEAGAAAKQAAAJgDAIQgDAHgGAFQgGAEgHADQgHACgHAAIgLAAgAgJgFIgEABIAAAnIADABIADAAQAGAAAEgDQAFgCADgFQADgFAAgHQAAgLgFgEQgFgFgIAAIgFABg");
+	this.shape_8.setTransform(12.825,11.15);
+	this.shape_9 = new cjs.Shape();
+	this.shape_9.graphics.f("#FA0F00").s().p("AgSAfQgIgFgDgJQgEgIAAgJQAAgJAEgIQAEgIAIgFQAIgFAJAAQALAAAHAFQAIAFAEAIQAEAIAAAJQAAAKgFAJQgEAIgIAFQgHAEgKAAQgLgBgHgEgAgLgPQgFAGAAAJQAAAKAFAFQAEAHAHAAQAFgBADgCQAEgCACgFQACgFAAgHQAAgFgBgFQgCgFgEgDQgEgCgFgBQgHABgEAFg");
+	this.shape_9.setTransform(5.025,12.6);
+	this.shape_10 = new cjs.Shape();
+	this.shape_10.graphics.f("#FA0F00").s().p("AgRAjIgBAAIAAgBIAAgvIAAgHIgBgGIAAgGIAAgBIABAAIANAAIABAAIAAABIABAEIABAFQACgFAGgDQAGgDAHAAIABAAIAAABIAAAPIAAAAIgBABQgHAAgGACQgGACgBADIAAAsIgBABIgBAAg");
+	this.shape_10.setTransform(-0.975,12.525);
+	this.shape_11 = new cjs.Shape();
+	this.shape_11.graphics.f("#FA0F00").s().p("AgeAuIgBAAIAAgBIAAhYIAAgBIABgBIALAAIAPAAQAMAAAJAEQAHAFAEAHQAEAHAAAIQAAALgFAGQgGAHgIADQgJADgKAAIgDAAIgDAAIgCAAIAAAdIgBABIgBAAgAgOABIAEABIAEAAQAGAAAEgCQAGAAACgEQADgEABgGQAAgIgGgEQgFgEgJAAIgGAAIgEAAg");
+	this.shape_11.setTransform(-7.35,11.425);
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_11},{t:this.shape_10},{t:this.shape_9},{t:this.shape_8},{t:this.shape_7},{t:this.shape_6},{t:this.shape_5},{t:this.shape_4},{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol13copy, new cjs.Rectangle(-13.7,-0.1,79.9,21.5), null);
+(lib.Symbol13 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// SOURCE VECTOR [GUIDED]
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AgOAjIgIgDIgBAAIAAgBIAAgOIAAgBIABAAQAFADAFABIAKACQAEAAADgCQADgBAAgDQAAgCgDgDQgCgCgGgCQgLgEgFgEQgEgGAAgIQAAgEADgGQADgEAFgDQAGgDAIAAIAKABQAFABACABIABABIAAABIAAAMIAAAAIgBAAIgIgCIgJgBQgFAAgCACQgBAAAAAAQAAABgBAAQAAABAAAAQAAABAAAAQAAABAAABQAAAAAAABQABAAAAABQAAAAABABIAIAEQALAEAFAFQAFAFAAAIQAAAKgHAFQgHAFgMABIgMgBg");
+	this.shape.setTransform(61.275,12.75);
+	this.shape_1 = 
+AIAGgDIAEgCIANgIQAEgCAEAAIACAAQACgDAFgDQAIgFASgHIANgHIA2gVIAVgHQAHgCAEADQAEABABAFQACAEgDAEQgDAEgMACQgKADgNAGIgXAKIgbAMQABAEgCAEIgHAFQgIAJgFADIgLAIIgEAFIgIAMIgCAEIgCACIAMgCIBYABIA7AWQANAGADACQAEAEADAEQAEAEABAEIABAEIAVgJQAJgDAEABIACAAIAGgEQAYgKAQgCQALgCAOABQASAAANACIAtALIAHADIARACQARACAjgBQAQAAANgCIAZgFQAYgEAiACIA7ADQAZAAAMADQAJACAFAFIAhABQAgACANgFIALgFIAFgCIAJgFIAGgFQAGgEAGACQAHACACAGQAEAHgFAJQgFAHgIAEQgFADgFABIgIAFQgTAIgXABQgIABgYgDIgiAAQgLAAgEgCQgFgDgCgDIgUgCIhSgEQgRAAgFABIgNAFQgGACgNABIgyACQgcABgWgEIgLgDQgGgBgJgDQgLgFgYgEQgWgDgSABQgXACgOAKIgJAFQgEACgFgCIgDACIgKADIgHADQAEAEADAKIABAHIABAKQABAMgDALIgGAQQgFAKgJAGQgJAGgLADQgHACgFAAQgFgBgDgFQgPAAgJgNQgEgGgBgMQAAgUAKgRQAFgIAUgTIAJgHIAAAAQgGgCgEgGIgFgGIgIgDIgrgQQgGgCgEgBIgIAAIg/AAIgrAIQgBADgCADIgIAHQgLAIgFAIIgIAKIgGAEIgHADIgJAIIgNAHIgIAHQgfAdgoASQgBAGgGAEIgEABIglALIgMACIgLABIgQgCgAnnBwQAKAAAUgGIALgEQALgDAHABQAkgPAdgbQAIgIAHgEIAUgNIAHgFQAEgDAIgJIAGgGIgKACQgNABgEACQgHAHgFABQgDACgEAAQgVAGgXAKIgPAGIgoAOQgXAIgOAKIgKAGIgIAGIgSARIAFAAIAIACIACABIAEAAIAPABgAhRBoIADACQAHgCADgDIADgHQAGgOgEgRIgBgEIgDADQgMALgFAGQgIAMABALIACAAQAEAAAEACg");
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:54.4842,y:13.8627}).wait(1).to({graphics:mask_graphics_1,x:15.525,y:9.8}).wait(1).to({graphics:mask_graphics_2,x:20.1917,y:8.6311}).wait(1).to({graphics:mask_graphics_3,x:28.4781,y:5.2347}).wait(1).to({graphics:mask_graphics_4,x:28.4781,y:5.5306}).wait(1).to({graphics:mask_graphics_5,x:26.6,y:12.9931}).wait(1).to({graphics:mask_graphics_6,x:26.6,y:12.9931}).wait(1).to({graphics:mask_graphics_7,x:22.9381,y:13.8627}).wait(1).to({graphics:mask_graphics_8,x:21.2781,y:13.8627}).wait(1).to({graphics:mask_graphics_9,x:21.2781,y:13.8627}).wait(1).to({graphics:mask_graphics_10,x:23.7944,y:13.8627}).wait(1).to({graphics:mask_graphics_11,x:25.0893,y:13.8627}).wait(1).to({graphics:mask_graphics_12,x:26.1368,y:13.8627}).wait(1).to({graphics:mask_graphics_13,x:33.8667,y:13.8627}).wait(1).to({graphics:mask_graphics_14,x:48.25,y:13.8627}).wait(1).to({graphics:mask_graphics_15,x:53.4891,y:13.8627}).wait(1).to({graphics:mask_graphics_16,x:54.4842,y:13.8627}).wait(160));
+	// Layer_1
+	this.instance = new lib.Symbol44();
+	this.instance.setTransform(54.55,13.45,1,1,0,0,0,54.6,13.5);
+	var maskedShapeInstanceList = [this.instance];
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({_off:true},143).wait(33));
+	this._renderFirstFrame();
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,109.1,27);
+(lib.Symbol36 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.instance = new lib.Symbol33();
+	this.instance.setTransform(75,35.8,1,1,0,0,0,75,35.8);
+	this.instance.shadow = new cjs.Shadow("rgba(0,0,0,1)",0,5,10);
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol36, new cjs.Rectangle(-11,-6,176,97), null);
+(lib.Symbol35 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// timeline functions:
+	this.frame_0 = function() {
+		this.gotoAndPlay(1);
+	}
+	this.frame_63 = function() {
+		this.stop();
+	}
+	// actions tween:
+	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(63).call(this.frame_63).wait(14));
+	// Layer_3
+	this.instance = new lib.Symbol46();
+	this.instance.setTransform(33,31,1,1,0,0,0,12.6,14.8);
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({_off:true},1).wait(2).to({_off:false,scaleX:0.3066,scaleY:0.3066,x:32.95,y:31.05,alpha:0},0).wait(1).to({regX:11.7,regY:13.1,scaleX:0.3218,scaleY:0.3218,x:32.65,y:30.45,alpha:0.0219},0).wait(1).to({scaleX:0.3885,scaleY:0.3885,x:32.6,y:30.35,alpha:0.1182},0).wait(1).to({scaleX:0.693,scaleY:0.693,x:32.35,y:29.85,alpha:0.5573},0).wait(1).to({scaleX:0.8624,scaleY:0.8624,x:32.2,y:29.5,alpha:0.8015},0).wait(1).to({scaleX:0.9407,scaleY:0.9407,x:32.1,y:29.35,alpha:0.9145},0).wait(1).to({scaleX:0.964,scaleY:0.964,x:32.15,alpha:0.9481},0).wait(1).to({scaleX:0.9765,scaleY:0.9765,x:32.1,y:29.3,alpha:0.9661},0).wait(1).to({scaleX:0.985,scaleY:0.985,x:32.05,alpha:0.9784},0).wait(1).to({scaleX:0.9911,scaleY:0.9911,x:32.1,alpha:0.9872},0).wait(1).to({scaleX:0.9956,scaleY:0.9956,alpha:0.9936},0).wait(1).to({scaleX:0.9986,scaleY:0.9986,alpha:0.998},0).wait(1).to({regX:12.6,regY:14.8,scaleX:1,scaleY:1,x:33,y:31,alpha:1},0).wait(62));
+	// Symbol 34
+	this.instance_1 = new lib.Symbol34();
+	this.instance_1.setTransform(32.6,32.6,1,1,0,0,0,32.6,32.6);
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(1).to({scaleX:0.1761,scaleY:0.1761,x:32.65,y:32.65},0).wait(1).to({scaleX:0.1894,scaleY:0.1894},0).wait(1).to({scaleX:0.2383,scaleY:0.2383,x:32.6,y:32.6},0).wait(1).to({scaleX:0.4409,scaleY:0.4409},0).wait(1).to({scaleX:0.7461,scaleY:0.7461,x:32.55,y:32.55},0).wait(1).to({scaleX:0.8696,scaleY:0.8696,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9354,scaleY:0.9354},0).wait(1).to({scaleX:0.9573,scaleY:0.9573,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9704,scaleY:0.9704,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9797,scaleY:0.9797},0).wait(1).to({scaleX:0.9866,scaleY:0.9866,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9919,scaleY:0.9919,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9959,scaleY:0.9959,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9987,scaleY:0.9987},0).wait(1).to({scaleX:1,scaleY:1,x:32.6,y:32.6},0).wait(62));
+	this._renderFirstFrame();
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,65.3,65.3);
+(lib.Symbol28 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_1
+	this.instance = new lib.highlight();
+	this.instance.setTransform(2.75,17.1,1,1,0,0,0,6.4,17.1);
+	this.instance.alpha = 0.1992;
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+	this._renderFirstFrame();
+}).prototype = getMCSymbolPrototype(lib.Symbol28, new cjs.Rectangle(-3.6,0,12.799999999999999,34.1), null);
+(lib.Symbol27 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// Layer_3
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#0164E3").s().p("AgyAzQgWgVAAgeQAAgeAWgUQAUgWAeAAQAeAAAVAWQAWAUAAAeQAAAegWAVQgVAWgeAAQgeAAgUgWgAgggfQgNANAAASQAAATANANQAOAOASAAQATAAANgOQAOgNAAgTQAAgSgOgNQgNgOgTAAQgSAAgOAOg");
+	this.shape.setTransform(7.3,64.35);
+	this.shape_1 = new cjs.Shape();
+	this.shape_1.graphics.f("#FFFFFF").s().p("AgyAzQgWgVAAgeQAAgeAWgUQAUgWAeAAQAeAAAVAWQAWAUAAAeQAAAegWAVQgVAWgeAAQgeAAgUgWg");
+	this.shape_1.setTransform(7.3,64.35);
+	this.shape_2 = new cjs.Shape();
+	this.shape_2.graphics.f("#0164E3").s().p("AgyAzQgWgVAAgeQAAgeAWgUQAUgWAeAAQAeAAAVAWQAWAUAAAeQAAAegWAVQgVAWgeAAQgeAAgUgWgAggggQgNAOAAASQAAATANANQAOAOASAAQATAAANgOQAOgNAAgTQAAgSgOgOQgNgNgTAAQgSAAgOANg");
+	this.shape_2.setTransform(7.3,7.3);
+	this.shape_3 = new cjs.Shape();
+	this.shape_3.graphics.f("#FFFFFF").s().p("AgyAzQgWgVAAgeQAAgeAWgUQAUgWAeAAQAeAAAVAWQAWAUAAAeQAAAegWAVQgVAWgeAAQge
+(1).to({scaleX:0.985,scaleY:0.985,y:33.15,alpha:0.9784},0).wait(1).to({scaleX:0.9911,scaleY:0.9911,x:32.5,alpha:0.9872},0).wait(1).to({scaleX:0.9956,scaleY:0.9956,alpha:0.9936},0).wait(1).to({scaleX:0.9986,scaleY:0.9986,y:33.2,alpha:0.998},0).wait(1).to({regX:12.6,regY:14.8,scaleX:1,scaleY:1,x:33,y:31,alpha:1},0).wait(62));
+	// Symbol 34
+	this.instance_1 = new lib.Symbol34copy();
+	this.instance_1.setTransform(32.6,32.6,1,1,0,0,0,32.6,32.6);
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(1).to({scaleX:0.1761,scaleY:0.1761,x:32.65,y:32.65},0).wait(1).to({scaleX:0.1894,scaleY:0.1894},0).wait(1).to({scaleX:0.2383,scaleY:0.2383,x:32.6,y:32.6},0).wait(1).to({scaleX:0.4409,scaleY:0.4409},0).wait(1).to({scaleX:0.7461,scaleY:0.7461,x:32.55,y:32.55},0).wait(1).to({scaleX:0.8696,scaleY:0.8696,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9354,scaleY:0.9354},0).wait(1).to({scaleX:0.9573,scaleY:0.9573,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9704,scaleY:0.9704,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9797,scaleY:0.9797},0).wait(1).to({scaleX:0.9866,scaleY:0.9866,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9919,scaleY:0.9919,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9959,scaleY:0.9959,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9987,scaleY:0.9987},0).wait(1).to({scaleX:1,scaleY:1,x:32.6,y:32.6},0).wait(62));
+	this._renderFirstFrame();
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,65.3,65.3);
+(lib.Symbol35_1 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// timeline functions:
+	this.frame_0 = function() {
+		this.gotoAndPlay(1);
+	}
+	this.frame_63 = function() {
+		this.stop();
+	}
+	// actions tween:
+	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(63).call(this.frame_63).wait(14));
+	// Layer_3
+	this.instance_2 = new lib.Symbol46_1();
+	this.instance_2.setTransform(33,31,1,1,0,0,0,12.6,14.8);
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).to({_off:true},1).wait(2).to({_off:false,scaleX:0.3066,scaleY:0.3066,x:32.95,y:31.05,alpha:0},0).wait(1).to({regX:13.4,regY:15.2,scaleX:0.3218,scaleY:0.3218,x:33.2,y:31.15,alpha:0.0219},0).wait(1).to({scaleX:0.3885,scaleY:0.3885,x:33.25,alpha:0.1182},0).wait(1).to({scaleX:0.693,scaleY:0.693,x:33.55,y:31.3,alpha:0.5573},0).wait(1).to({scaleX:0.8624,scaleY:0.8624,x:33.65,alpha:0.8015},0).wait(1).to({scaleX:0.9407,scaleY:0.9407,x:33.7,y:31.35,alpha:0.9145},0).wait(1).to({scaleX:0.964,scaleY:0.964,x:33.75,alpha:0.9481},0).wait(1).to({scaleX:0.9765,scaleY:0.9765,alpha:0.9661},0).wait(1).to({scaleX:0.985,scaleY:0.985,alpha:0.9784},0).wait(1).to({scaleX:0.9911,scaleY:0.9911,x:33.8,alpha:0.9872},0).wait(1).to({scaleX:0.9956,scaleY:0.9956,y:31.4,alpha:0.9936},0).wait(1).to({scaleX:0.9986,scaleY:0.9986,alpha:0.998},0).wait(1).to({regX:12.6,regY:14.8,scaleX:1,scaleY:1,x:33,y:31,alpha:1},0).wait(62));
+	// Symbol 34
+	this.instance_3 = new lib.Symbol34_1();
+	this.instance_3.setTransform(32.6,32.6,1,1,0,0,0,32.6,32.6);
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(1).to({scaleX:0.1761,scaleY:0.1761,x:32.65,y:32.65},0).wait(1).to({scaleX:0.1894,scaleY:0.1894},0).wait(1).to({scaleX:0.2383,scaleY:0.2383,x:32.6,y:32.6},0).wait(1).to({scaleX:0.4409,scaleY:0.4409},0).wait(1).to({scaleX:0.7461,scaleY:0.7461,x:32.55,y:32.55},0).wait(1).to({scaleX:0.8696,scaleY:0.8696,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9354,scaleY:0.9354},0).wait(1).to({scaleX:0.9573,scaleY:0.9573,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9704,scaleY:0.9704,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9797,scaleY:0.9797},0).wait(1).to({scaleX:0.9866,scaleY:0.9866,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9919,scaleY:0.9919,x:32.6,y:32.6},0).wait(1).to({scaleX:0.9959,scaleY:0.9959,x:32.55,y:32.55},0).wait(1).to({scaleX:0.9987,scaleY:0.9987},0).wait(1).to({scaleX:1,scaleY:1,x:32.6,y:32.6},0).wait(62));
+	this._renderFirstFrame();
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,65.3,65.3);
+(lib.Symbol10 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// timeline functions:
+	this.frame_0 = function() {
+		this.gotoAndPlay(1);
+	}
+	this.frame_173 = function() {
+		this.stop();
+	}
+	// actions tween:
+	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(173).call(this.frame_173).wait(23));
+	// Layer 1
+	this.instance = new lib.Symbol26();
+	this.instance.setTransform(118.7,311.6,1.2051,1.2051,0,0,0,75.1,35.8);
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({_off:true},1).wait(4).to({_off:false},0).wait(27).to({regX:75.2,scaleX:1.1,scaleY:1.1,x:118.75,alpha:0},3,cjs.Ease.get(-1)).to({_off:true},1).wait(160));
+	// page (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	mask.graphics.p("AyQbNIAA7JMAymAAAIAAbJg");
+	mask.setTransform(207,174.1295);
+	// page
+	this.instance_1 = new lib.Symbol1();
+	this.instance_1.setTransform(250.5,332,1,1,0,0,0,162.5,168.5);
+	var maskedShapeInstanceList = [this.instance_1];
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(37).to({regX:163,x:251,y:327.45},0).wait(1).to({y:299.15},0).wait(1).to({y:229},0).wait(1).to({y:205.1},0).wait(1).to({y:198.3},0).wait(1).to({y:195.35},0).wait(1).to({y:193.5},0).wait(1).to({y:192.2},0).wait(1).to({y:191.35},0).wait(1).to({regX:162.5,x:250.5,y:191},0).wait(150));
+	// laptop
+	this.instance_2 = new lib.Symbol9();
+	this.instance_2.setTransform(251.5,251.5,1,1,0,0,0,251.5,251.5);
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(196));
+	this._renderFirstFrame();
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,503,503);
+(lib._TEMPLATE_all_300600 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+	// timeline functions:
+	this.frame_156 = function() {
+		this.stop();
+	}
+	// actions tween:
+	this.timeline.addTween(cjs.Tween.get(this).wait(156).call(this.frame_156).wait(13));
+	// BORDER
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f().s("rgba(0,0,0,0.298)").ss(1,1,1).p("AXczhMAAAAnDMgu3AAAMAAAgnDg");
+	this.shape.setTransform(150,125);
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(169));
+	// LOGO
+	this.instance = new lib.Symbol2();
+	this.instance.setTransform(34.5,209.9,0.7681,0.7681,0,0,0,18.9,26.2);
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(169));
+	// CTA
+	this.instance_1 = new lib.Symbol3();
+	this.instance_1.setTransform(66.1,109.5,1,1,0,0,0,45.1,17);
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(169));
+	// Work with PDFs in
+	this.instance_2 = new lib.Symbol21copy();
+	this.instance_2.setTransform(117.8,136.2,1,1,0,0,0,99.8,18.2);
+	this.instance_2.alpha = 0;
+	this.instance_2._off = true;
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(40).to({_off:false},0).wait(1).to({regX:63.4,regY:-48.5,x:81.4,y:69.2,alpha:0.0187},0).wait(1).to({y:68.1,alpha:0.0928},0).wait(1).to({y:62.85,alpha:0.4431},0).wait(1).to({y:58.25,alpha:0.7487},0).wait(1).to({y:56.25,alpha:0.8808},0).wait(1).to({y:55.45,alpha:0.9361},0).wait(1).to({y:55.1,alpha:0.9574},0).wait(1).to({y:54.9,alpha:0.9714},0).wait(1).to({y:54.75,alpha:0.9814},0).wait(1).to({y:54.65,alpha:0.9889},0).wait(1).to({y:54.55,alph

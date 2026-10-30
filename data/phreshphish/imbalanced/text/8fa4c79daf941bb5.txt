@@ -1,0 +1,125 @@
+<html lang="en" data-theme="light"><head><meta charset="utf-8" data-next-head=""><title data-next-head="">Lakuha@FANBOX - pixiv</title><meta name="viewport" content="width=1366" data-next-head=""><meta name="description" content="pixiv" data-next-head=""><meta property="twitter:title" content="JUMP!!" data-next-head=""><meta property="twitter:description" content="無防備な果穂" data-next-head=""><meta property="twitter:site" content="@pixiv" data-next-head=""><meta property="twitter:image" content="https://embed.pixiv.net/decorate.php?illust_id=101745937&amp;mdate=1665132472" data-next-head=""><meta property="twitter:card" content="summary_large_image" data-next-head=""><meta property="og:site_name" content="pixiv" data-next-head=""><meta property="og:title" content="Lakuha@FANBOX - pixiv" data-next-head=""><meta property="og:description" content="pixiv" data-next-head=""><meta property="og:image" content="https://embed.pixiv.net/decorate.php?illust_id=101745937&amp;mdate=1665132472" data-next-head=""><meta property="og:type" content="article" data-next-head=""><link href="https://www.pixiv.net/en/artworks/101745937" data-next-head=""><meta property="twitter:url" content="https://www.pixiv.net/en/artworks/101745937?ref=twitter_summary_card" data-next-head=""><meta property="fb:app_id" content="140810032656374" data-next-head=""><link rel="apple-touch-icon" sizes="180x180" href="https://s.pximg.net/common/images/apple-touch-icon.png?20250206" data-next-head=""><link rel="manifest" href="/manifest.json" data-next-head=""><link rel="shortcut icon" href="https://www.pixiv.net/favicon20250122.ico" data-next-head=""><meta name="rating" content="RTA-5042-1996-1400-1577-RTA" data-next-head=""><meta name="robots" content="noindex" data-next-head=""><link rel="alternate" type="application/json+oembed" href="https://embed.pixiv.net/oembed.php?url=https%3A%2F%2Fwww.pixiv.net%2Fen%2Fartworks%2F101745937" data-next-head=""><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-11051030714&amp;cx=c&amp;gtm=45je56q0v879686543za200zb6129840&amp;tag_exp=101509157~103116026~103200004~103233427~103308216~103308218~103351869~103351871~104684208~104684211~104718208~104784387~104784389"></script><script type="text/javascript" async="" src="https://static.ads-twitter.com/uwt.js"></script><script type="text/javascript" async="" src="https://static.ads-twitter.com/uwt.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-75BBYNYN9J&amp;cx=c&amp;gtm=45He56q0v6129840za200&amp;tag_exp=101509157~102015665~103116026~103200004~103233427~103308216~103308218~103351869~103351871~104684208~104684211~104718208~104784387~104784389"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-55FG"></script><script>'use strict';
+
+var currentTheme = localStorage.getItem('theme');
+if (currentTheme === 'default') {
+  currentTheme = 'light';
+  localStorage.setItem('theme', currentTheme);
+}
+</script><script>'use strict';(function b(e){var t=e.localStorageKey,r=e.rootAttribute,n=e.isLoggedIn||e.allowNologinDarkTheme?localStorage.getItem(t):"light";n&&(document.documentElement.dataset[r]=n)})({"isLoggedIn":false,"localStorageKey":"theme","allowNologinDarkTheme":false,"rootAttribute":"theme"});</script><script defer="">'use strict'; (function(t,r){let a=()=>{let r=window.location.pathname,a="/request"===r||"/novel"===r||"/novel/cate_r18.php"===r||"/user_event.php"===r||r.startsWith("/request/creators")||r.startsWith("/request/in_progress")||r.startsWith("/request/complete")||"/new_illust.php"===r||"/new_illust_r18.php"===r||"/novel/new.php"===r||"/novel/new_r18.php"===r||"/"===r||"/cate_r18.php"===r||"/illustration"===r||"/manga"===r||"/en/"===r;return"FALSE"!==localStorage.getItem("reside_side_menu_open")&&a&&t},e=()=>{if(!r){if(window.matchMedia("(max-width: 743px)").matches)return null;if(window.matchMedia("(max-width: 951px)").matches)return 6;if(window.matchMedia("(max-width: 1159px)").matches)return 8}return window.matchMedia("(max-width: 1367px)").matches?10:window.matchMedia("(max-width: 1391px)").matches?12:a()&&window.matchMedia("(max-width: 1599px)").matches?10:12},g=t=>t&&({6:6,8:4,10:5,12:4})[t],d=t=>null!==t&&t<=10?{"--street-main-column-width":"704px","--street-content-padding-x":"52px","--street-main-ranking-height":"480px","--carousel-penetration":"52px"}:{"--street-main-column-width":"912px","--street-content-padding-x":"72px","--street-main-ranking-height":"600px","--carousel-penetration":"72px"},n=e();window.__getColumns=e,window.__getNovelThumbnailColumns=g,window.__getCssVariablesForDesktopStreet=d;let i=document.createElement("style"),x=localStorage.getItem("desktop_top_premium_banner_log"),s=!1;x&&x.includes("close")&&(s=!0);let v=Object.entries(d(n)).map(([t,r])=>`${t}: ${r};`).join();i.innerHTML=` ${s?"#__premium_banner{display:none;}":""}
+${null===n?"":`
+.__top_side_menu_body {
+  --columns: ${n};
+  --novel-thumbnail-columns: ${g(n)};
+  ${v}
+}
+`}
+.__top_side_menu_body {
+  margin-left: 0px;
+}
+.__top_side_menu_root {
+  transform: translateX(-100%);
+}
+${!a()?`
+@media screen and (min-width: 1392px) {
+  .__top_side_menu_body {
+    margin-left: 0px;
+  }
+  .__top_side_menu_root {
+    transform: translateX(-100%);
+  }
+}
+`:`
+@media screen and (min-width: 1392px) {
+  .__top_side_menu_body {
+    margin-left: 232px;
+  }
+  .__top_side_menu_root {
+    transform: translateX(0%);
+  }
+}
+`}
+`,document.head.append(i)})(false, true);</script><style> 
+
+.__top_side_menu_body {
+  --columns: 10;
+  --novel-thumbnail-columns: 5;
+  --street-main-column-width: 704px;,--street-content-padding-x: 52px;,--street-main-ranking-height: 480px;,--carousel-penetration: 52px;
+}
+
+.__top_side_menu_body {
+  margin-left: 0px;
+}
+.__top_side_menu_root {
+  transform: translateX(-100%);
+}
+
+@media screen and (min-width: 1392px) {
+  .__top_side_menu_body {
+    margin-left: 0px;
+  }
+  .__top_side_menu_root {
+    transform: translateX(-100%);
+  }
+}
+
+</style><script defer="">'use strict'; var dataLayer = [{login:'no',gender:'0',user_id:'',lang:'en',illustup_flg:'not_uploaded',premium:'no',default_service_is_touch:'no'}];</script><script id="gtm-base" defer="">'use strict'; 
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-55FG');
+        </script><script id="gpt-tag-fallback" data-nscript="beforeInteractive">window.googletag = window.googletag || { cmd: [] };</script><script id="pbjs-tag-fallback" data-nscript="beforeInteractive">window.pbjs = window.pbjs || { que: [] };</script><script id="aps-tag-fallback" data-nscript="beforeInteractive">!function(a9,a,p,s,t,A,g){if(a[a9])return;function q(c,r){a[a9]._Q.push([c,r])}a[a9]={init:function(){q("i",arguments)},fetchBids:function(){q("f",arguments)},setDisplayBids:function(){},targetingKeys:function(){return[]},dpa:function(){q("di",arguments)},rpa:function(){q("ri",arguments)},upa:function(){q("ui",arguments)},_Q:[]};}("apstag",window);</script><link rel="preload" href="https://s.pximg.net/soy/pixiv-web-next/_next/static/css/f946fc874e7a379e.css" as="style"><link rel="stylesheet" href="https://s.pximg.net/soy/pixiv-web-next/_next/static/css/f946fc874e7a379e.css" data-n-g=""><link rel="preload" href="https://s.pximg.net/soy/pixiv-web-next/_next/static/css/f341fcee91cd859d.css" as="style"><link rel="stylesheet" href="https://s.pximg.net/soy/pixiv-web-next/_next/static/css/f341fcee91cd859d.css" data-n-p=""><noscript data-n-css=""></noscript><script defer="" nomodule="" src="https://s.pximg.net/soy/pixiv-web-next/_next/static/chunks/polyfills-42372ed130431b0a.js"></script><script src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" defer="" data-nscript="beforeInteractive"></
+{display:none;}/*!sc*/
+@media (max-width:-1px){.iUmwvX{display:block;}}/*!sc*/
+data-styled.g276[id="sc-2d736cb3-1"]{content:"iUmwvX,"}/*!sc*/
+.fafOSz{background-color:var(--charcoal-background1);display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-webkit-justify-content:center;-ms-flex-pack:center;justify-content:center;padding:4px 0 16px;height:60px;}/*!sc*/
+data-styled.g277[id="sc-2d736cb3-2"]{content:"fafOSz,"}/*!sc*/
+.cHpDVl{position:relative;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-flow:column;-ms-flex-flow:column;flex-flow:column;}/*!sc*/
+data-styled.g302[id="sc-8d5ac044-0"]{content:"cHpDVl,"}/*!sc*/
+.pEkOH{padding:0 72px 0 72px;margin:0 auto;max-width:1224px;}/*!sc*/
+@media (max-width:1367px){.pEkOH{max-width:1016px;}}/*!sc*/
+data-styled.g303[id="sc-8d5ac044-1"]{content:"pEkOH,"}/*!sc*/
+.hvOssX{margin-top:24px;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;padding-bottom:56px;}/*!sc*/
+data-styled.g305[id="sc-8d5ac044-3"]{content:"hvOssX,"}/*!sc*/
+.gXTJMB{-webkit-flex:none;-ms-flex:none;flex:none;width:912px;}/*!sc*/
+@media (max-width:1367px){.gXTJMB{width:704px;}}/*!sc*/
+data-styled.g309[id="sc-8d5ac044-7"]{content:"gXTJMB,"}/*!sc*/
+.fsjqeg{margin-left:24px;width:288px;-webkit-flex:none;-ms-flex:none;flex:none;}/*!sc*/
+data-styled.g310[id="sc-8d5ac044-8"]{content:"fsjqeg,"}/*!sc*/
+:root,body{background-color:var(--charcoal-background2);}/*!sc*/
+data-styled.g311[id="sc-global-ikZCjc1"]{content:"sc-global-ikZCjc1,"}/*!sc*/
+.enOpYM{margin:0;padding:16px;border-radius:8px;}/*!sc*/
+.enOpYM > :first-child{margin-top:0;}/*!sc*/
+.enOpYM > :last-child{margin-bottom:0;}/*!sc*/
+.enOpYM > .sc-7d1a8035-0{margin-left:-16px;margin-right:-16px;}/*!sc*/
+.enOpYM > .sc-7d1a8035-0:first-child{margin-top:-16px;border-radius:8px 8px 0 0;}/*!sc*/
+.enOpYM > .sc-7d1a8035-0:last-child{margin-bottom:-16px;border-radius:0 0 8px 8px;}/*!sc*/
+@media (max-width:-1px){.enOpYM{padding:8px 16px;}}/*!sc*/
+data-styled.g334[id="sc-7d1a8035-1"]{content:"enOpYM,"}/*!sc*/
+.ebyVbP{font-size:12px;line-height:calc(1em + 4px);}/*!sc*/
+data-styled.g336[id="sc-7d1a8035-3"]{content:"ebyVbP,"}/*!sc*/
+.cmCMBu{padding-left:0;padding-right:0;}/*!sc*/
+data-styled.g337[id="sc-a307effc-0"]{content:"cmCMBu,"}/*!sc*/
+.kedVyH{height:1200px;background:rgba(0,0,0,0.02);border-radius:8px 8px 0 0;}/*!sc*/
+data-styled.g338[id="sc-1376f155-0"]{content:"kedVyH,"}/*!sc*/
+.kQLKe{background:#ffffff;border-radius:8px 8px 0 0;}/*!sc*/
+data-styled.g339[id="sc-1376f155-1"]{content:"kQLKe,"}/*!sc*/
+.dQwTxa{padding-bottom:16px;min-height:100vh;background-color:var(--charcoal-background1);}/*!sc*/
+data-styled.g4683[id="sc-4bc73760-1"]{content:"dQwTxa,"}/*!sc*/
+.vGDlx{background-color:var(--charcoal-surface3);padding:10px 0;text-align:center;box-sizing:border-box;}/*!sc*/
+data-styled.g4689[id="sc-4bc73760-7"]{content:"vGDlx,"}/*!sc*/
+.efmKyO{color:#fff;margin:10px 60px;border-radius:5px;height:40px;line-height:40px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#80c942;}/*!sc*/
+data-styled.g4690[id="sc-4bc73760-8"]{content:"efmKyO,"}/*!sc*/
+.boYyxU{color:#fff;margin:10px 60px;border-radius:5px;height:40px;line-height:40px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#327de0;}/*!sc*/
+data-styled.g4691[id="sc-4bc73760-9"]{content:"boYyxU,"}/*!sc*/
+.hHaCVY{position:relative;}/*!sc*/
+data-styled.g4692[id="sc-4bc73760-10"]{content:"hHaCVY,"}/*!sc*/
+.eqZtr{color:var(--charcoal-text2);padding:0 20px;position:relative;display:block;height:36px;line-height:36px;}/*!sc*/
+data-styled.g4693[id="sc-4bc73760-11"]{content:"eqZtr,"}/*!sc*/
+.fwpjoL{color:var(--charcoal-text2);display:inline-block;box-sizing:border-box;width:100%;font-size:14px;}/*!sc*/
+data-styled.g4694[id="sc-4bc73760-12"]{content:"fwpjoL,"}/*!sc*/
+.cstQPe{margin:0;padding:10px 0;font-size:14px;border-top:solid 1px rgba(0,0,0,0.08);}/*!sc*/
+.cstQPe:first-child{border:none;}/*!sc*/
+data-styled.g4698[id="sc-4bc73760-16"]{content:"cstQPe,"}/*!sc*/
+</style><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9wSqI5i0iwGdf6L1CERNdmsTPgVu44ewj8QxTBYgsv1LCPUVF7YmWOvTappqB1139jAymxUW/RO8zmMqo4zlAAAAACNeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiRmxlZGdlQmlkZGluZ0FuZEF1Y3Rpb25TZXJ2ZXIiLCJleHBpcnkiOjE3MzY4MTI4MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A+d7vJfYtay4OUbdtRPZA3y7bKQLsxaMEPmxgfhBGqKXNrdkCQeJlUwqa6EBbSfjwFtJWTrWIioXeMW+y8bWAgQAAACTeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiRmxlZGdlQmlkZGluZ0FuZEF1Y3Rpb25TZXJ2ZXIiLCJleHBpcnkiOjE3MzY4MTI4MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202506240101/pubads_impl.js?cb=31093159" async=""></script></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-55FG" height="0" width="0" class="sc-fd0817b8-0 bPOyCz"></iframe></noscript><div id="__next"><div data-overlay-container="true"><div id="gtm-var-theme-kind" class="sc-cd859f64-0 kfKqvb">light</div><div><span class="sc-a1780360-0 NuaFS"><div class="sc-814499c8-0 dKTmEA"><div class="sc-814499c8-1 cqzKIj"><p><span class="sc-814499c8-3 dZGGjO">pixiv has updated the <a href="https://policies.pixiv.net/en/privacy_policy.html" target="_blank" rel="noopener" class="sc-814499c8-2 dAQdpg">Privacy Policy</a> as of May 28, 2024.</span><a href="https://policies.pixiv.net/en/privacy_policy.html#revision_history" target="_blank" rel="noopener" class="sc-814499c8-2 dAQdpg">Revision history</a></p><button class="charcoal-button sc-814499c8-4 cMSWlr" data-variant="Primary">OK</button></div></div></span><div class="sc-c7ade68b-1 fQjuIj"><div class="sc-c7ade68b-0 iRRcJe"><div class="__top_side_menu_root min-w-[232px] w-[232px] bg-surface1 overflow-y-auto overscroll-contain -translate-x-full"><div class="flex flex-col h-fit min-h-full w-full"><div class="grow"><div class="px-16 sticky w-full box-border top-0 h-64 bg-background1"></div><div class="mt-24"></div><ul class="flex flex-col m-0 p-0 list-none"><li><a data-gtm-value="ranking" data-gtm-context="false" class="w-full h-40 flex cursor-pointer px-16 items-center select-none aria-disabled:opacity-[0.32] aria-disabled:pointer-events-none hover:bg-surface3 focus-within:bg-surface3 duration-[0.2s] transition-[background-color] text-ellipsis line-clamp-1 outline-none box-border px-24 gap-8 text-text2 box-border [&amp;>svg]:text-text3 [&amp;>pixiv-icon]:text-text3 gtm-side-menu-click" href="/ranking.php"><pixiv-icon name="24/Ranking"></pixiv-icon>Rankings</a></li><li><a data-gtm-value="contest" data-gtm-context="false" class="w-full h-40 flex cursor-pointer px-16 items-center select-none aria-disabled:opacity-[0.32] aria-disabled:pointer-events-none hover:bg-surface3 focus-within:bg-surface3 duration-[0.2s] transition-[background-color] text-ellipsis line-clamp-1 outline-none box-border px-24 gap-8 text-text2 box-border [&amp;>svg]:text-text3 [&amp;>pixiv-icon]:text-text3 gtm-side-menu-click" href="/contest/"><pixiv-icon name="24/Contest"></pixiv-icon>Contests</a></li><li><a data-gtm-value="request" data-gtm-context="false" class="w-full h-40 flex cursor-pointer px-16 items-center select-none aria-disabled:opacity-[0.32] aria-disabled:pointer-
+f04d090091ecc53d722339ebd4d2852","assetPrefix":"https://s.pximg.net/soy/pixiv-web-next","isFallback":false,"isExperimentalCompile":false,"dynamicIds":[96044,10284,91039,4225],"gip":true,"scriptLoader":[]}</script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'957f640a2b5e5552',t:'MTc1MTMwNDYxOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;"></iframe><iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="151bbee7e89fc48" width="0" height="0" src="about:blank" style="display: none; height: 0px; width: 0px; border: 0px;" name="__pb_locator__"></iframe></body></html>

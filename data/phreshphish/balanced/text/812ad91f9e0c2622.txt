@@ -1,0 +1,294 @@
+<html lang="en-US" prefix="og: https://ogp.me/ns#" data-overlayscrollbars-initialize=""><head><meta charset="UTF-8"><script type="text/javascript">if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script type="text/javascript">(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.3",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseenter","mouseout","mouseleave","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input","visibilitychange"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),this.F("domReady"),await this.T(),await this.j(),await this.I(),this.F("windowLoad"),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise((t=>setTimeout(t,500-Date.now()+this.lastTouchEnd))),this.H(),this.F("all"),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",(t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))}),{isRocket:!0})}o(){window.addEventListener("pageshow",(t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0}),{isRocket:!0}),window.addEventListener("pagehide",(()=>{this.onFirstUserAction=null}),{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",(function i(o){Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1})),event.preventDefault(),window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}))}),{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),this.savedUserEvents.length>0&&(t.stopPropagation(),t.stopImmediatePropagation()),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach((t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})))}U(){this.userEvents.forEach((t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0}))),this.savedUserEvents.forEach((t=>{t.target.dispatchEvent(new window[t.constructor.name](t.type,t))}))}m(){this.eventsMutationObserver=new MutationObserver((t=>{const e="return false";for(const i of t){if("attributes"===i.type){const t=i.target.getAttribute(i.attributeName);t&&t!==e&&(i.target.setAttribute("data-rocket-"+i.attributeName,t),i.target["rocket"+i.attributeName]=new Function("event",t),i.target.setAttribute(i.attributeName,e))}"childList"===i.type&&i.addedNodes.forEach((t=>{if(t.nodeType===Node.ELEMENT_NODE)for(const i of t.attributes)this.attributeEvents.includes(i.name)&&i.value&&""!==i.value&&(t.setAttribute("data-rocket-"+i.name,i.value),t["rocket"+i.name]=new Function("event",i.value),t.setAttribute(i.name,e))}))}})),this.eventsMutationObserver.observe(document,{subtree:!0,childList:!0,attributeFilter:this.attributeEvents})}H(){this.eventsMutationObserver.disconnect(),this.attributeEvents.forEach((t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach((e=>{e.setAttribute(t,e.getAttribute("data-rocket-"+t)),e.removeAttribute("data-rocket-"+t)}))}))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o})},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}F(t){"all"===t&&(EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener),this.savedEventListeners=this.savedEventListeners.filter((e=>{let i=e.type,o=e.target||window;return"domReady"===t&&"DOMContentLoaded"!==i&&"readystatechange"!==i||("windowLoad"===t&&"load"!==i&&"readystatechange"!==i&&"pageshow"!==i||(this.B(i,o)&&(i="rocket-"+i),e.remove?o.removeEventListener(i,e.func,e.options):o.addEventListener(i,e.func,e.options),!1))}))}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map((t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t)).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e}))),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,(()=>{e[t].forEach((t=>t()))}),{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout((()=>i.bind(document)(o))):i.bind(document)(o)}return t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s),o([])},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=docum
+ascript" id="post-views-counter-frontend-js-before">
+/* <![CDATA[ */
+var pvcArgsFrontend = {"mode":"rest_api","postID":417,"requestURL":"https:\/\/www.altapestcontrol.com\/wp-json\/post-views-counter\/view-post\/417","nonce":"4bc4ab71fa","dataStorage":"cookies","multisite":false,"path":"\/","domain":""};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.altapestcontrol.com/wp-content/plugins/post-views-counter/js/frontend.min.js?ver=1.5.5" id="post-views-counter-frontend-js" data-rocket-defer="" defer=""></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.altapestcontrol.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js" data-rocket-defer="" defer=""></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" data-rocket-src="https://www.altapestcontrol.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js" data-rocket-defer="" defer=""></script>
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.altapestcontrol.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.altapestcontrol.com%2Fblog%2Fwhat-attracts-crickets">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.altapestcontrol.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.altapestcontrol.com%2Fblog%2Fwhat-attracts-crickets&amp;format=xml">
+<script type="rocketlazyloadscript">
+    // Block presence of other buttons
+    window.__Marker = {};
+    </script>	
+	
+
+	
+	
+	
+
+	
+	
+	
+
+	<style>
+		/* Critical CSS to prevent layout shift */
+		.font-extrabold {
+			font-weight: 900 !important;
+		}
+
+		/* Fallback fonts with similar metrics to prevent CLS */
+		.font-main, h1, h2, h3, h4, h5, h6 {
+			font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+		}
+
+		/* Ensure proper font loading */
+		@supports (font-display: optional) {
+			@font-face {
+				font-family: 'Montserrat';
+				font-display: optional;
+			}
+		}
+	</style>
+	
+
+
+<style type="text/css">.broken_link, a.broken_link {
+	text-decoration: line-through;
+}</style><script type="rocketlazyloadscript">document.addEventListener('DOMContentLoaded', function () {
+    if (document.body.classList.contains('page-id-12522')) {
+      const hideHubSpot = () => {
+        document.querySelectorAll('[class*="AIWelcomeMessageContent"]').forEach(el => {
+          el.style.display = 'none';
+        });
+      };
+
+      // Run immediately in case it's already loaded
+      hideHubSpot();
+
+      // Use MutationObserver to hide it if it's injected later
+      const observer = new MutationObserver(hideHubSpot);
+      observer.observe(document.body, { childList: true, subtree: true });
+    }
+  });</script><style class="wpcode-css-snippet">.locations.bg-center .bg-center {
+	background-position: 50% 0 !important;
+}</style><script type="rocketlazyloadscript">document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function() {
+
+      document.querySelectorAll(".rpi-text").forEach(function (element, index) {
+        let fullText = element.textContent.trim();
+
+        if (fullText.length > 90) {
+          let truncatedText = fullText.slice(0, 90) + "...";
+          element.innerHTML = `
+            <span class="short-text">${truncatedText}</span>
+            <span class="full-text" style="display: none;">${fullText}</span> 
+            <span class="read-more">Read More</span>`;
+
+          let readMoreBtn = element.querySelector(".read-more");
+
+          if (readMoreBtn) {
+
+            readMoreBtn.addEventListener("click", function () {
+
+              let shortText = element.querySelector(".short-text");
+              let fullTextEl = element.querySelector(".full-text");
+
+              if (fullTextEl.style.display === "none") {
+                shortText.style.display = "none";
+                fullTextEl.style.display = "inline";
+                this.textContent = "Read Less";
+              } else {
+                shortText.style.display = "inline";
+                fullTextEl.style.display = "none";
+                this.textContent = "Read More";
+              }
+            });
+          } else {
+            console.log(`Error: Read More button not found for .rpi-text #${index + 1}`); // Debug log
+          }
+        }
+      });
+    }, 500); // Delay added to ensure all elements are ready
+  });</script>
+<script type="rocketlazyloadscript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WQDGSLBN');</script>
+<link rel="icon" href="https://www.altapestcontrol.com/wp-content/uploads/2025/01/cropped-alta-favicon-32x32.png" sizes="32x32">
+<link rel="icon" href="https://www.altapestcontrol.com/wp-content/uploads/2025/01/cropped-alta-favicon-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://www.altapestcontrol.com/wp-content/uploads/2025/01/cropped-alta-favicon-180x180.png">
+<meta name="msapplication-TileImage" content="https://www.altapestcontrol.com/wp-content/uploads/2025/01/cropped-alta-favicon-270x270.png">
+		<style type="text/css" id="wp-custom-css">
+			.main-container .mx-auto:has(form.relative) {
+	max-width:640px;
+}
+
+body.page-id-12522 #hubspot-messages-iframe-container div[aria-label="Welcome message"] {
+  display: none !important;
+}
+
+#hubspot-messages-iframe-container,
+.hs-chat-open.hs-chat-visible {
+    display: none !important;
+}
+div[id^="hubspot-messages-iframe-container"] {
+    display: none !important;
+}
+
+@media screen and (min-width: 1024px) {
+	.breadcrumbs {
+	 margin-left: 0 !important
+	}
+}
+/* 
+.rpi-cards .rpi-card-inner {
+	margin:0!important;
+	padding:0!importnat;
+}
+
+.rpi-slider-prev {
+	    position: absolute;
+    left: 25px;
+    z-index: 2;
+}
+
+.rpi-slider-next {
+	  position: absolute;
+    right: 25px;
+    z-index: 2;
+}
+
+
+.rpi-text .read-more {
+		display: block;
+    color: #12121280;
+    cursor: pointer;
+	width:max-content;
+	 border-bottom: 1px solid transparent;font-size: 16px;
+  }
+
+
+.rpi-text .read-more:hover {
+    border-bottom: 1px solid #000;
+  }
+
+.rpi-slider-prev {
+	transform: rotate(180deg);
+} */
+
+
+body.home .rpi-slider .rpi-body,
+body.services .rpi-slider .rpi-body {
+	background:#fff;
+}
+
+body.home .rpi-slider .rpi-body:after,
+body.services .rpi-slider .rpi-body:after {
+	content:'';
+}		</style>
+		<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript><style id="wpr-lazyload-bg-container"></style><style id="wpr-lazyload-bg-exclusion"></style>
+<noscript>
+<style id="wpr-lazyload-bg-nostyle">.rpi-slider .rpi-slider-next:after,.rpi-slider .rpi-slider-prev:before{--wpr-bg-91d6592c-26c8-4f42-ab30-05d20d43d390: url('https://www.altapestcontrol.com/wp-content/themes/altapestcontrol/assets/svg/google-slide-arrow.svg');}.njt-google-places-reviews-wap .njt-fr-starslist-wrapper .njt-fr-star{--wpr-bg-f3dd7640-62bd-4071-9815-8e7bedbfbf85: url('https://www.altapestcontrol.com/wp-content/themes/altapestcontrol/assets/svg/star.svg');}.njt-google-places-reviews-wap .njt-gr-slick-prev{--wpr-bg-7e6952f9-221f-4ec8-8942-ff46fe3ed8fa: url('https://www.altapestcontrol.com/wp-content/themes/altapestcontrol/assets/svg/slide-arrow-left.svg');}.rll-youtube-player .play{--wpr-bg-ed483177-fcac-43b4-b600-04b34969cbe5: url('https://www.altapestcontrol.com/wp-content/plugins/wp-rocket/assets/img/youtube.png');}</style>
+</noscript>
+<script type="application/javascript">const rocket_pairs = [{"selector":".rpi-slider .rpi-slider-next,.rpi-slider .rpi-slider-prev","style":".rpi-slider .rpi-slider-next:after,.rpi-slider .rpi-slider-prev:before{--wpr-bg-91d6592c-26c8-4f42-ab30-05d20d43d390
+at Look Like Termites &amp; Identification" class="w-[3.125rem] h-[3.125rem] mr-5 object-cover rounded-[.3rem]" data-lazy-src="https://www.altapestcontrol.com/wp-content/uploads/2024/12/657cb73f174c85160a656214_carpenter-flying-ant.jpeg"><noscript><img src="https://www.altapestcontrol.com/wp-content/uploads/2024/12/657cb73f174c85160a656214_carpenter-flying-ant.jpeg" alt="7 Bugs That Look Like Termites &#038; Identification" class="w-[3.125rem] h-[3.125rem] mr-5 object-cover rounded-[.3rem]"></noscript>
+		<span class="block py-4 w-full text-white article-title">7 Bugs That Look Like Termites &amp; Identification</span>
+	</a>
+</li>
+									<li class="">
+	<a href="https://www.altapestcontrol.com/blog/identify-different-types-of-little-red-bugs" class="mx-[1.875rem] flex flex-row items-center border-b border-[#fff3]">
+				<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" alt="Identify Different Types of Little Red Bugs" class="w-[3.125rem] h-[3.125rem] mr-5 object-cover rounded-[.3rem]" data-lazy-src="https://www.altapestcontrol.com/wp-content/uploads/2024/12/668c35b215d7dfcc33d0e768_Clover-mite.avif"><noscript><img src="https://www.altapestcontrol.com/wp-content/uploads/2024/12/668c35b215d7dfcc33d0e768_Clover-mite.avif" alt="Identify Different Types of Little Red Bugs" class="w-[3.125rem] h-[3.125rem] mr-5 object-cover rounded-[.3rem]"></noscript>
+		<span class="block py-4 w-full text-white article-title">Identify Different Types of Little Red Bugs</span>
+	</a>
+</li>
+							</ul>
+					</div>
+<div class="bg-primary text-white py-[3.125rem] rounded-xl w-full">
+	<div class="flex flex-col px-[1.875rem]">
+		<h3 class="text-3xl font-bold">Alta Pest Control Service Areas</h3>
+		<p class="mt-2.5">
+			</p><p>We provide pest control services across multiple states, but each branch is powered by its own dedicated local team. That means no matter where you are, you’ll get the personal, responsive service you’d expect from a small local company. Click on a state below to find a city near you and explore the pest control services we offer in your area.</p>
+		<p></p>
+		<div class="mt-4 w-12 h-1 bg-white"></div>
+	</div>
+                <ul class="text-secondary">
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-dallas-tx" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Dallas, TX</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/oklahoma-city-ok-pest-control" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Oklahoma City, OK</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-nashville-tn" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Nashville, TN</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-las-vegas" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Las Vegas, NV</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-virginia-beach-va" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Virginia Beach, VA</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/kansas-city-pest-control" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Kansas City, KS</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-seattle-wa" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Seattle, WA</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/san-antonio-tx-pest-control" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">San Antonio, TX</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/pest-control-austin-texas" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">Austin, TX</span>
+                        </a>
+                    </li>
+                                    <li>
+                        <a href="https://www.altapestcontrol.com/locations/" class="sidebar-item px-[1.875rem] w-full block   ">
+                            <span class="article-title border-b border-[#fff3] w-full block py-4">All Locations</span>
+                        </a>
+                    </li>
+                            </ul>
+            </div>
+        </div>
+    </aside>
+</div>
+	</div>
+</section>
+
+</main>
+
+</div>
+
+<footer class="footer" style="background-color: #004C45;">
+	<div id="back-to-top" class="flex z-50 justify-center items-center border border-white bg-primary">
+		<i class="rotate-90 text-h3 icon-chevron-left"></i>
+	</div>
+	<div class="main-container">
+		<div class="flex flex-col text-white">
+			<div>
+				<div class="flex flex-col flex-nowrap gap-4 pt-10 pb-8 lg:pb-16 lg:pt-40 xxs:flex-row xxs:max-w-none xxs:justify-self-auto">
+					<a href="https://www.altapestcontrol.com/" class="w-full xxs:w-1/3">
+						<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E" data-lazy-srcset="https://www.altapestcontrol.com/wp-content/uploads/2025/01/alta-pest-control-white-logo.svg" class="object-contain w-auto h-14 cursor-pointer" alt="Alta Pest Control Logo" data-lazy-src="https://www.altapestcontrol.com/wp-content/uploads/2025/01/alta-pest-control-white-logo.svg"><noscript><img src="https://www.altapestcontrol.com/wp-content/uploads/2025/01/alta-pest-control-white-logo.svg"
+							srcset="https://www.altapestcontrol.com/wp-content/uploads/2025/01/alta-pest-control-white-logo.svg"
+							class="object-contain w-auto h-14 cursor-pointer" alt="Alta Pest Control Logo"></noscript>
+					</a>
+											<div class="flex flex-col w-full text-xl sm:text-2xl xxs:w-2/3 xxs:gap-0">
+															<div>Have Questions? Contact Us At</div>
+																						<div class="mt-4 font-bold">
+									<a href="tel:+18662017787" target="">(866) 201-7787</a>
+								</div>
+													</div>
+									</div>
+				<div class="flex flex-row flex-wrap gap-y-6 lg:justify-between lg:flex-nowrap lg:pb-36 sm:pt-1 lg:pt-24 lg:gap-4 xxs:gap-y-4 lg:gap-y-0">
+					<div class="col-span-1 flex flex-col lg:max-w-[177px] lg:w-full w-1/3 order-1 lg:order-none">
+													<ul class="flex flex-col gap-y-2 mb-2">
+																	<li><a href="#" class="text-white hover:text-secondary duration-300 transition-all  t

@@ -1,0 +1,526 @@
+<html lang="fr"><head>
+    <meta name="theme-color" content="#95c391">
+
+        <!-- InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+    <script type="text/javascript" src="https://ads.travelaudience.com/js/ta.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-E8VLLCX3RK&amp;cx=c&amp;gtm=45He5710v76550099za200&amp;tag_exp=101509157~102015666~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104908318~104908320"></script><script async="" type="text/javascript" src="https://cmp.inmobi.com/tcfv2/51/cmp2.js?referer=generationvoyage.fr"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-T8CFMX6"></script><script async="" type="text/javascript" src="https://cmp.inmobi.com/choice/CY9fQZg9c-rvQ/generationvoyage.fr/choice.js?tag_version=V3"></script><script type="text/javascript" async="">
+        (function () {
+            var host = 'generationvoyage.fr';
+            var element = document.createElement('script');
+            var firstScript = document.getElementsByTagName('script')[0];
+            var url = 'https://cmp.inmobi.com'
+                .concat('/choice/', 'CY9fQZg9c-rvQ', '/', host, '/choice.js?tag_version=V3');
+            var uspTries = 0;
+            var uspTriesLimit = 3;
+            element.async = true;
+            element.type = 'text/javascript';
+            element.src = url;
+
+            firstScript.parentNode.insertBefore(element, firstScript);
+
+            function makeStub() {
+                var TCF_LOCATOR_NAME = '__tcfapiLocator';
+                var queue = [];
+                var win = window;
+                var cmpFrame;
+
+                function addFrame() {
+                    var doc = win.document;
+                    var otherCMP = !!(win.frames[TCF_LOCATOR_NAME]);
+
+                    if (!otherCMP) {
+                        if (doc.body) {
+                            var iframe = doc.createElement('iframe');
+
+                            iframe.style.cssText = 'display:none';
+                            iframe.name = TCF_LOCATOR_NAME;
+                            doc.body.appendChild(iframe);
+                        } else {
+                            setTimeout(addFrame, 5);
+                        }
+                    }
+                    return !otherCMP;
+                }
+
+                function tcfAPIHandler() {
+                    var gdprApplies;
+                    var args = arguments;
+
+                    if (!args.length) {
+                        return queue;
+                    } else if (args[0] === 'setGdprApplies') {
+                        if (
+                            args.length > 3 &&
+                            args[2] === 2 &&
+                            typeof args[3] === 'boolean'
+                        ) {
+                            gdprApplies = args[3];
+                            if (typeof args[2] === 'function') {
+                                args[2]('set', true);
+                            }
+                        }
+                    } else if (args[0] === 'ping') {
+                        var retr = {
+                            gdprApplies: gdprApplies,
+                            cmpLoaded: false,
+                            cmpStatus: 'stub'
+                        };
+
+                        if (typeof args[2] === 'function') {
+                            args[2](retr);
+                        }
+                    } else {
+                        if (args[0] === 'init' && typeof args[3] === 'object') {
+                            args[3] = Object.assign(args[3], {tag_version: 'V3'});
+                        }
+                        queue.push(args);
+                    }
+                }
+
+                function postMessageEventHandler(event) {
+                    var msgIsString = typeof event.data === 'string';
+                    var json = {};
+
+                    try {
+                        if (msgIsString) {
+                            json = JSON.parse(event.data);
+                        } else {
+                            json = event.data;
+                        }
+                    } catch (ignore) {
+                    }
+
+                    var payload = json.__tcfapiCall;
+
+                    if (payload) {
+                        window.__tcfapi(
+                            payload.command,
+                            payload.version,
+                            function (retValue, success) {
+                                var returnMsg = {
+                                    __tcfapiReturn: {
+                                        returnValue: retValue,
+                                        success: success,
+                                        callId: payload.callId
+                                    }
+                                };
+                                if (msgIsString) {
+                                    returnMsg = JSON.stringify(returnMsg);
+                                }
+                                if (event && event.source && event.source.postMessage) {
+                                    event.source.postMessage(returnMsg, '*');
+                                }
+                            },
+                            payload.parameter
+                        );
+                    }
+                }
+
+                while (win) {
+                    try {
+                        if (win.frames[TCF_LOCATOR_NAME]) {
+                            cmpFrame = win;
+                            break;
+                        }
+                    } catch (ignore) {
+                    }
+
+                    if (win === window.top) {
+                        break;
+                    }
+                    win = win.parent;
+                }
+                if (!cmpFrame) {
+                    addFrame();
+                    win.__tcfapi = tcfAPIHandler;
+                    win.addEventListener('message', postMessageEventHandler, false);
+                }
+            };
+
+            makeStub();
+
+            var uspStubFunction = function () {
+                var arg = arguments;
+                if (typeof window.__uspapi !== uspStubFunction) {
+                    setTimeout(function () {
+                        if (typeof window.__uspapi !== 'undefined') {
+                            window.__uspapi.apply(window.__uspapi, arg);
+                        }
+                    }, 500);
+                }
+            };
+
+            var checkIfUspIsReady = function () {
+                uspTries++;
+                if (window.__uspapi === uspStubFunction && uspTries < uspTriesLimit) {
+                    console.warn('USP is not accessible');
+                } else {
+                    clearInterval(uspInterval);
+                }
+            };
+
+            if (typeof window.__uspapi === 'undefined') {
+                window.__uspapi = uspStubFunction;
+                var uspInterval = setInterval(checkIfUspIsReady, 6000);
+            }
+        })();
+    </script>
+    <!-- End InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+    <script>
+        window.dataLayer = window.dataLayer || []
+        window.dataLayer.push({
+            'category_post': '',
+            'advertisement': {
+                'env': 'production',
+                'brand': {
+                    'name': 'Generation Voyage',
+                    'abbr': 'genv',
+                    'domain': 'generationvoyage.fr',
+                    'subdomain': 'www',
+                    'isPrisma': false
+                },
+                'page': {
+                    'path': window.location.pathname,
+                    'pageType': 'Article',
+                    'pageCategory': 'incontournables',
+                    'title': 'Visiter Andorre : les 13 choses incontournables à faire',
+                    'keywords': ["andorre", "", ""],
+                }
+            },
+        });
+        window.dataL
+         <a href="/tourisme/" title="Toutes les destinations">Toutes les destinations</a>
+                    </li>
+                    <li>
+                        <a href="/experiences/" title="Activités">Activités</a>
+                    </li><li>
+                        <a href="/outils-voyageur/" title="Outils du voyageur">Outils du voyageur </a>
+                    </li>
+                    <li>
+                        <a href="/qui-sommes-nous/" title="Qui sommes-nous ?">Qui sommes-nous ?</a>
+                    </li>
+                    <li>
+                        <a href="/newsletter/" title="Newsletter">Newsletter</a>
+                    </li>
+                    <li>
+                        <a href="/contact/" title="Contact">Contact</a>
+                    </li>
+                </ul>
+                                                <div class="signin">
+                                            <a x-on:click.prevent="isLoginShow = true; open = false" href="/profil/" title="Se connecter">
+                            <svg width="21" height="21" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5.9968 6.87641C7.89792 6.87641 9.435 5.33933 9.435 3.4382C9.435 1.53708 7.89792 0 5.9968 0C4.09567 0 2.55859 1.53708 2.55859 3.4382C2.55859 5.33933 4.09567 6.87641 5.9968 6.87641ZM5.9968 1.34831C7.14286 1.34831 8.08668 2.29214 8.08668 3.4382C8.08668 4.58427 7.14286 5.52809 5.9968 5.52809C4.85073 5.52809 3.90691 4.58427 3.90691 3.4382C3.90691 2.29214 4.85073 1.34831 5.9968 1.34831Z" fill="black"></path>
+                                <path d="M6 7.48291C2.92408 7.48291 0.374222 9.82098 0.0376706 12.8099C-0.00399035 13.1799 0.30183 13.4829 0.674157 13.4829C1.04648 13.4829 1.34317 13.1793 1.39689 12.8109C1.72427 10.5655 3.66633 8.83122 6 8.83122C8.33367 8.83122 10.2757 10.5655 10.6031 12.8109C10.6568 13.1793 10.9535 13.4829 11.3258 13.4829C11.6982 13.4829 12.004 13.1799 11.9623 12.8099C11.6258 9.82098 9.07592 7.48291 6 7.48291Z" fill="black"></path>
+                            </svg>
+                            Se connecter</a>
+                    
+                </div>
+                <div class="social">
+                    <p>
+                        Suivez-nous sur les réseaux
+                    </p>
+                    <a href="https://www.instagram.com/generation_voyage/" target="_blank"><img width="15" height="15" loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/instagram.svg" alt="Logo Instagram"></a>
+                    <a href="https://www.linkedin.com/company/generationvoyage/" target="_blank"><img width="15" height="15" loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/linkedin.svg" alt="Logo Linkedin"></a>
+                    <a href="https://www.facebook.com/generationvoyage/" target="_blank"><img width="9" height="17" loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/facebook.svg" alt="Logo Facebook"></a>
+                    <a href="https://www.pinterest.fr/generation_voyage/" target="_blank"><img width="13" height="17" loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/pinterest.svg" alt="Logo Pinterest"></a>
+                    <a href="https://www.youtube.com/@generationvoyage" target="_blank"><img width="19" height="17" loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/youtube-footer.svg" alt="Logo Youtube"></a>
+
+                </div>
+            </div>
+        </div>
+        <div x-show="search" :class="{'full':show}" class="search-mobile-open " style="display: none;">
+            <div class="top-mobile">
+                <div class="title">
+                    Votre prochaine destination
+                </div>
+                <div class="nav-icon-menu" x-on:click.prevent="closeSearch">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" style="stroke: black" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </div>
+            </div>
+            <form id="form-header" class="" action="/" method="get">
+                <div class="input-group">
+                    <input x-model="dataSearch" @keyup="searchPost" name="s" type="text" placeholder="Corse, Occitanie, Suède...">
+                    <button type="submit" title="Rechercher des articles">
+                        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M26.3668 26.3668C26.7165 26.0171 26.7165 25.4502 26.3668 25.1005L21.3244 20.058C20.9696 19.7033 20.9407 19.1443 21.1886 18.7082C21.7228 17.7683 22.0251 16.6796 22.0251 15.5126C22.0251 11.9126 19.1126 9 15.5126 9C11.9126 9 9 11.9126 9 15.5126C9 19.1126 11.9126 22.0251 15.5126 22.0251C16.6706 22.0251 17.7608 21.7201 18.7118 21.1814C19.1456 20.9357 19.7005 20.9668 20.0531 21.3194L25.1005 26.3668C25.4502 26.7165 26.0171 26.7165 26.3668 26.3668ZM10.809 15.5126C10.809 12.9256 12.9256 10.809 15.5126 10.809C18.0995 10.809 20.2161 12.9256 20.2161 15.5126C20.2161 18.0995 18.0995 20.2161 15.5126 20.2161C12.9256 20.2161 10.809 18.0995 10.809 15.5126Z" fill="white"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="results" x-show="show" style="display: none;">
+                    <template x-for="item in data">
+                        <a :href="item.link" class="type" :class="{'post': !item.guide &amp;&amp; !item.isTourisme, 'page': item.guide || item.isTourisme}">
+                            <div class="img-content">
+                                <img :src="item.image" alt="">
+                            </div>
+                            <div class="content">
+                                <template x-if="item.taxonomies[0]">
+                                    <div class="tags" x-text="item.taxonomies[0].name"></div>
+                                </template>
+                                <template x-if="item.attraction">
+                                    <div class="tags">Attraction</div>
+                                </template>
+                                <template x-if="item.guide || item.isTourisme">
+                                    <div class="tilo">Guide</div>
+                                </template>
+                                <span class="title" x-text="item.post_title"></span>
+
+                            </div>
+                        </a>
+                    </template>
+                    <template x-if="empty">
+                        <div class="error">
+                            Aucun résultats pour la recherche : "<strong x-text="dataSearch"></strong>"
+                        </div>
+                    </template>
+                </div>
+            </form>
+        </div>
+        <div class="icon-content">
+                        <div id="search-header-button" class="nav-icon-menu " x-on:click.prevent="search = true">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="18" cy="18" r="18" fill="#C6502E"></circle>
+                    <path d="M26.3668 26.3668C26.7165 26.0171 26.7165 25.4502 26.3668 25.1005L21.3244 20.058C20.9696 19.7033 20.9407 19.1443 21.1886 18.7082C21.7228 17.7683 22.0251 16.6796 22.0251 15.5126C22.0251 11.9126 19.1126 9 15.5126 9C11.9126 9 9 11.9126 9 15.5126C9 19.1126 11.9126 22.0251 15.5126 22.0251C16.6706 22.0251 17.7608 21.7201 18.7118 21.1814C19.1456 20.9357 19.7005 20.9668 20.0531 21.3194L25.1005 26.3668C25.4502 26.7165 26.0171 26.7165 26.3668 26.3668ZM10.809 15.5126C10.809 12.9256 12.9256 10.809 15.5126 10.809C18.0995 10.809 20.2161 12.9256 20.2161 15.5126C20.2161 18.0995 18.0995 20.2161 15.5126 20.2161C12.9256 20.2161 10.809
+p>Profitez de l’eau si pure des Pyrénées et du cadre idyllique pour vous relaxer. Pour cela, rien ne vaut un bon SPA. Cela tombe bien, le Centre SPA Caldea est l’endroit parfait pour accomplir votre envie.</p>
+<p>Vous aurez le choix entre deux ambiances :</p>
+<ul class="list-1">
+<li><b>Thermoludique :</b> pour passer un bon moment en famille ;</li>
+<li><b>Inùu :</b> pour se retrouver en amoureux.</li>
+</ul>
+<h2 id="3-le-village-dordino">3. Le village d’Ordino</h2>
+<div id="attachment_115630" class="wp-caption aligncenter " style="width: 765px"><img decoding="async" loading="lazy" src="https://cdn.generationvoyage.fr/2015/03/andorre-ordino-755x504.jpg" alt="Le village d'Ordino" width="755" height="504" class="size-large-article wp-image-115630" srcset="https://cdn.generationvoyage.fr/2015/03/andorre-ordino-755x504.jpg 755w, https://cdn.generationvoyage.fr/2015/03/andorre-ordino-285x190.jpg 285w, https://cdn.generationvoyage.fr/2015/03/andorre-ordino-630x420.jpg 630w, https://cdn.generationvoyage.fr/2015/03/andorre-ordino-768x512.jpg 768w, https://cdn.generationvoyage.fr/2015/03/andorre-ordino.jpg 1000w" sizes="auto, (max-width: 755px) 100vw, 755px"><p class="wp-caption-text">Crédit photo : Shutterstock – Jordi C</p></div>
+<div class="container_widget">
+        <div class="widget_search_container">
+            <div class="widget_search"><span class="capitalizer">ordino</span> : nous avons sélectionné pour vous les meilleures offres <span class="result_search_widget"></span></div>
+        </div>
+        <div class="widget-monu-tag-no-side">
+            <div class="widget-monu-intext" data-dyg-affi-id="GenVoy" data-dyg-id="widget-doyoogo-monu-3" data-dyg-category="geoAddress" data-dyg-type="list" data-dyg-format="3" data-dyg-custom-options="{
+                    &quot;withSidePanel&quot;: false,
+                    &quot;hideTags&quot;: true,
+                    &quot;withPrice&quot;: true
+                }" data-dyg-locale="fr" data-dyg-provider-ids="[]" data-dyg-currency-iso="EUR" data-dyg-address="Andorre" data-dyg-tag-ids="[]" data-dyg-onload-callback="doyoogocheck" data-dyg-search="ordino"></div>
+        </div>
+        <div class="bouton-voir-sidepanel">
+            <div class="widget-inside-intext" data-dyg-affi-id="GenVoy" data-dyg-id="widget-doyoogo-monu-3-cta" data-dyg-category="cta" data-dyg-type="link" data-dyg-provider-ids="[]" data-dyg-format="3" data-dyg-custom-options="{
+                    &quot;withSidePanel&quot;: true,
+                    &quot;class&quot;: &quot;bouton_dyg_inside&quot;,
+                    &quot;title&quot;: &quot;En voir plus&quot;
+                }" data-dyg-locale="fr" data-dyg-currency-iso="EUR" data-dyg-address="Andorre" data-dyg-tag-ids="[]" data-dyg-search="ordino"></div>
+        </div>
+    </div>
+<p>Parmi les lieux à visiter à Andorre, on retrouve le splendide village d’Ordino. Faisant partie de la paroisse d’Andorre, il se situe au nord-ouest de la vallée, à quelques 1300 mètres d’altitude. Promenez-vous dans les rues de la ville, déjeunez près de la mairie et profitez d’un cadre somptueux, où la pierre est le meilleur ami de l’Homme.</p><div class="textcontainer2 textcontainer-yarpp">
+    <span class="textcontainer2_title">À lire aussi sur le guide Andorre :</span>
+    <ul>
+		            <li><a class="liensarticle article yarpp sc" href="https://generationvoyage.fr/loger-andorre/">Dans quelle ville loger en Andorre ?</a></li>
+		                <li><a class="liensarticle article yarpp sc" href="https://generationvoyage.fr/randonnees-andorre/">Les 10 plus belles randonnées à faire en Andorre</a></li>
+		                <li><a class="liensarticle article yarpp sc" href="https://generationvoyage.fr/meilleurs-hotels-andorre/">Les 10 meilleurs hôtels en Andorre</a></li>
+		                <li><a class="liensarticle article yarpp sc" href="https://generationvoyage.fr/hotel-luxe-andorre/">Les 7 meilleurs hôtels de luxe en Andorre</a></li>
+		        </ul>
+</div>
+
+<h2 id="4-la-station-de-ski-grandvalira">4. La station de ski Grandvalira</h2>
+<div id="attachment_115631" class="wp-caption aligncenter " style="width: 765px"><img decoding="async" loading="lazy" src="https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira-755x504.jpg" alt="La station de ski Grandvalira" width="755" height="504" class="size-large-article wp-image-115631" srcset="https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira-755x504.jpg 755w, https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira-285x190.jpg 285w, https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira-630x420.jpg 630w, https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira-768x512.jpg 768w, https://cdn.generationvoyage.fr/2015/03/andorre-grandvalira.jpg 1000w" sizes="auto, (max-width: 755px) 100vw, 755px"><p class="wp-caption-text">Crédit photo : Shutterstock – alexvych</p></div>
+<div class="container_widget">
+        <div class="widget_search_container">
+            <div class="widget_search"><span class="capitalizer">Grandvalira</span> : nous avons sélectionné pour vous les meilleures offres <span class="result_search_widget"></span></div>
+        </div>
+        <div class="widget-monu-tag-no-side">
+            <div class="widget-monu-intext" data-dyg-affi-id="GenVoy" data-dyg-id="widget-doyoogo-monu-4" data-dyg-category="geoAddress" data-dyg-type="list" data-dyg-format="3" data-dyg-custom-options="{
+                    &quot;withSidePanel&quot;: false,
+                    &quot;hideTags&quot;: true,
+                    &quot;withPrice&quot;: true
+                }" data-dyg-locale="fr" data-dyg-provider-ids="[]" data-dyg-currency-iso="EUR" data-dyg-address="Andorre" data-dyg-tag-ids="[]" data-dyg-onload-callback="doyoogocheck" data-dyg-search="Grandvalira"></div>
+        </div>
+        <div class="bouton-voir-sidepanel">
+            <div class="widget-inside-intext" data-dyg-affi-id="GenVoy" data-dyg-id="widget-doyoogo-monu-4-cta" data-dyg-category="cta" data-dyg-type="link" data-dyg-provider-ids="[]" data-dyg-format="3" data-dyg-custom-options="{
+                    &quot;withSidePanel&quot;: true,
+                    &quot;class&quot;: &quot;bouton_dyg_inside&quot;,
+                    &quot;title&quot;: &quot;En voir plus&quot;
+                }" data-dyg-locale="fr" data-dyg-currency-iso="EUR" data-dyg-address="Andorre" data-dyg-tag-ids="[]" data-dyg-search="Grandvalira"></div>
+        </div>
+    </div>
+<p>Même s’il s’agit d’une station de ski, Grandvalira est aussi à découvrir toute l’année, grâce aux nombreuses activités sportives gratuites telles que le tir à l’arc, le canoë, le trampoline, etc. En prenant le téléphérique, vous allez pouvoir bénéficier d’une vue sur la vallée. Grandiose.</p>
+<p>Pour les amoureux de poudreuse, vous pourrez profiter de 193 kilomètres de pistes, où tous les niveaux trouvent leur compte. Parfait pour les groupes d’amis et les familles !</p><div id="div-ad-pave-haut2-desktop-1" class="ads-core-placer" data-ads-core="{&quot;device&quot;: &quot;tablet, desktop&quot;, &quot;type&quot;:&quot;Pave-Haut2-Desktop&quot;}"></div>
+<h2 id="5-lensemble-historique-des-bons">5. L’ensemble historique des Bons</h2>
+<div id="attachment_115632" class="wp-caption aligncenter " style="width: 765px"><img decoding="async" loading="lazy" src="https://cdn.generationvoyage.fr/2015/03/andorre-les-bons-755x504.jpg" alt="L'ensemble historique des Bons" width="755" height="504" class="size-large-article wp-image-115632" srcset="https://cdn.generationvoyage.fr/2015/03/andorre-les-bons-755x504.jpg 755w, https://cdn.generationvoyage.fr/2015/03/andorre-les-bons-285x190.jpg 285w, https://cdn.generationvoyage.fr/2015/03/andorre-les-bons-630x420.jpg 630w, https://cdn.generationvoyage.fr/2015/03/andorre-les-bons-768x512.jpg 768w, https://cdn.generationvoyage.fr/2015/03/andorre-les-bons.jpg 1000w" sizes="auto, (max-width: 755px) 100vw, 755px"><p class="wp-caption-text">Crédit photo : Shutterstock – annajimenez</p></div>
+<div class="container_widget">
+       
+Il faut savoir que les gares SNCF les plus proches sont «&nbsp;L’Hospitalet-près-l’Andorre&nbsp;» et «&nbsp;La Tour de Carol&nbsp;». Ensuite, pour rejoindre Andorre-la-Vieille, il faut prendre la navette prévue à cet effet. </p>
+<h2 id="o-loger-en-andorre"><a href="https://generationvoyage.fr/loger-andorre/">Où loger en Andorre ?</a></h2>
+<p>Pour visiter l’Andorre, l’idéal est de loger à Andorre-la-Vieille et de rayonner depuis cette ville. L’offre d’hébergements (hôtels, gîtes ou <a href="https://generationvoyage.fr/selection/logement/AIR/11435/" target="_blank" rel="nofollow noopener ">Airbnb</a>) et les commodités rendent les choses beaucoup plus faciles. Mais il existe d’autres villes où loger en Andorre, comme Canillo et Encamp. Pour trouver votre bonheur, n’hésitez pas à vous aider d’un <a href="https://generationvoyage.fr/selection/logement/BKD/265/" target="_blank" rel="nofollow noopener ">comparateur d’hôtels</a>. Il triera toutes les offres, selon vos critères et vos prix.</p>
+<p>En général, trouver un logement en Andorre ne sera pas compliqué. La principauté est habituée au tourisme et propose donc de nombreuses options.</p>
+<p>Vous voilà prêts à visiter l’Andorre. Il ne manque plus qu’à faire la valise !</p><div class="hebergement_bloc textcontainer">
+<p style="font-size:20px"><strong>Les logements séléctionnés par GenerationVoyage sur des critères de prix et de qualité de service.</strong></p>
+<ul class="list-1">
+<li><a href="https://www.booking.com/hotel/ad/plaza.fr.html?aid=1220208&amp;label=visiter-andorre-faire-voir" target="_blank" class="hebergement_link" rel="nofollow noopener">Grand Plaza Hotel</a></li>
+<li><a href="https://www.booking.com/hotel/ad/imperial-atiram-hotel.fr.html?aid=1220208&amp;label=visiter-andorre-faire-voir" target="_blank" class="hebergement_link" rel="nofollow noopener">Yomo Imperial</a></li>
+<li><a href="https://www.booking.com/hotel/ad/ushuaia-the-mountain.fr.html?aid=1220208&amp;label=visiter-andorre-faire-voir" target="_blank" class="hebergement_link" rel="nofollow noopener">Ushuaia, The Mountain Hotel</a></li>
+<li><a href="https://www.booking.com/hotel/ad/envalira-vacances-woody.fr.html?aid=1220208&amp;label=visiter-andorre-faire-voir" target="_blank" class="hebergement_link" rel="nofollow noopener">Envalira Vacances</a></li>
+<li><a href="https://www.booking.com/hotel/ad/tarter-chalets-apartaments.fr.html?aid=1220208&amp;label=visiter-andorre-faire-voir" target="_blank" class="hebergement_link" rel="nofollow noopener">Tarter Chalets Apartaments</a></li>
+</ul>
+</div>                                        <span class="title_stay">Carte des hôtels et logements - Andorre</span>
+                                        <div class="stay22-container">
+                                            <iframe title="Carte des hôtels des environs" src="https://www.stay22.com/embed/gm?markerimage=https://generationvoyage.fr/favi.png&amp;hidemodeswitcher=true&amp;hidenavimage=true&amp;zoom=13&amp;aid=generationvoyage&amp;address=Andorre, Andorre&amp;campaign=quefaire_Andorre_bas&amp;maincolor=95c391&amp;hidesettings=true&amp;hidebrandlogo=true" id="stay22-widget-incon" width="100%" height="460" frameborder="0" loading="lazy"></iframe>
+                                        </div>
+                                                                        </div>
+                                <div class="clear"></div>
+                                                            </div>
+                            <footer>
+                                <link itemscope="" itemprop="mainEntityOfPage" itemtype="https://schema.org/WebPage" href="https://generationvoyage.fr/visiter-andorre-faire-voir/" id="https://generationvoyage.fr/visiter-andorre-faire-voir/">
+                                <span style="display: none;" itemprop="publisher" itemscope="" itemtype="https://schema.org/Organization">
+                                    <meta itemprop="name" content="GenerationVoyage">
+                                    <span style="display: none;" itemprop="logo" itemscope="" itemtype="https://schema.org/ImageObject">
+                                        <meta itemprop="url" content="https://generationvoyage.fr/wp-content/themes/toolito/img/logo/logo-generation-voyage.png">
+                                        <meta itemprop="width" content="1584">
+                                        <meta itemprop="height" content="410">
+                                    </span>
+                                </span>
+                                <meta itemprop="headline" content="Visiter Andorre : les 13 choses incontournables à faire">
+                                <meta itemprop="description" content="Visiter l'Andorre : quelles sont les meilleures choses à faire et voir dans la principauté nichée dans les Pyrénées ? Découvrez les visites incontournables.">
+                                <span style="display: none;" itemprop="image" itemscope="" itemtype="https://schema.org/ImageObject">
+                                    <meta itemprop="url" content="https://cdn.generationvoyage.fr/2015/03/visiter-andorre.jpg">
+                                                                        <meta itemprop="width" content="755">
+                                    <meta itemprop="height" content="432">
+                                </span>
+                                <meta itemprop="datePublished" content="2015-03-02T11:49:46+01:00">
+                                <meta itemprop="dateModified" content="2025-05-02T10:49:15+01:00">
+                                <script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/generationvoyage.fr\/tourisme\/","name":"Monde"}},{"@type":"ListItem","position":2,"item":{"@id":"https:\/\/generationvoyage.fr\/tourisme\/andorre\/","name":"Andorre"}}]}</script>                            </footer>
+                        </div>
+                        <span class="main_block_bottom_title">Plus d'inspiration</span>
+                                                <div class="clear"></div>
+                        <div class="main_block_bottom">
+                            <div class="yarpp yarpp-related yarpp-related-shortcode yarpp-template-yarpp-template-custom">
+</div>
+                            <div class="clear"></div>
+                        </div>
+                                                <div class="author_bloc">
+                            <img loading="lazy" src="https://generationvoyage.fr/wp-content/themes/toolito/img/bg-author.jpg.webp" width="700px" height="400px" alt="cover background">
+                            <div class="content_bloc">
+                                <img class="photo" loading="lazy" src="/wp-content/themes/toolito/avat/1712148328364.jpg" alt="avatar" width="70" height="70">                                <div class="content">
+                                    <div class="name">
+                                        <a href="https://generationvoyage.fr/author/cogitatus/" class="vcard author" rel="author" itemprop="url">
+                                            <span class="fn" itemprop="name">Par Neil Thomas</span>
+                                        </a>
+                                        <div class="listing-social">
+                                                                                            <a target="_blank" href="https://www.linkedin.com/in/zeneilthomas/" title="Linkedin" rel="nofollow">
+                                                    <svg height="16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                        <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5
+wp-content\/themes\/toolito\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" src="https://generationvoyage.fr/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-footer-js"></script>
+<script defer="" type="text/javascript" src="https://generationvoyage.fr/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1747155688" id="akismet-frontend-js"></script>
+            <script async="" src="https://generationvoyage.fr/wp-content/themes/toolito/dist/script-desktop.5e61519c5a017d7c5f06de7858ad2431.js"></script>
+        </div>
+        <div data-rocket-location-hash="0095a087fa6f12ae5a9d48a8a8f2ef65" id="popupNewsletter" class="popupNewsletter d-none">
+<span id="closePopupNewsletter" class="closePopup close">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </span>
+            <div class="content">
+
+                <div>
+                    <img src="https://generationvoyage.fr/wp-content/themes/toolito/images/illustration-newsletter.jpg" loading="lazy" width="270px" height="488px" alt="Image newsletter popup - Génération Voyage">
+                </div>
+                <div class="text">
+                    <div class="title">
+                        Envie d'encore plus d'inspiration ?
+                    </div>
+                    <p class="description">
+                        Chaque semaine, découvrez de nouvelles expériences autour de vous et partout dans le monde ! Gratuitement, dans votre boîte mail.
+                    </p>
+                    <form id="formPopupNewsletter">
+                        <div class="input-form">
+                            <input id="emailPopupNewsletter" type="email" required="" placeholder="Mon adresse mail">
+                        </div>
+                        <div>
+                            <input type="submit" title="Accéder à la newsletter" class="btn-primary" value="Accéder à la newsletter">
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    
+<script>
+    let ApiNonce = "bd70bbb10d";
+</script>
+
+
+<div x-data="Notifications" class="toastContainer" @setnotification.window="add($event.detail)">
+    <template x-for="notice of notices" :key="notice.id">
+        <div class="ToatsNotifications" :class="notice.type" x-show="notice.show" x-on:click="remove(notice.id)" x-transition="">
+            <div class="d-flex align-items-center gap-10">
+                <span class="picto">
+                    <svg x-cloak="" x-show="notice.type === 'info'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="">
+                        <path fill-rule="evenodd" d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd"></path>
+                    </svg>
+                    <svg x-cloak="" x-show="notice.type === 'error'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                        <path fill-rule="evenodd" d="M9.401 3.003c1.155-2 4.043-2 5.197 0l7.355 12.748c1.154 2-.29 4.5-2.599 4.5H4.645c-2.309 0-3.752-2.5-2.598-4.5L9.4 3.003zM12 8.25a.75.75 0 01.75.75v3.75a.75.75 0 01-1.5 0V9a.75.75 0 01.75-.75zm0 8.25a.75.75 0 100-1.5.75.75 0 000 1.5z" clip-rule="evenodd"></path>
+                    </svg>
+                </span>
+                <span x-text="notice.text"></span>
+            </div>
+            <span class="closeNotificaton close" x-on:click="remove(notice.id)">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </span>
+        </div>
+    </template>
+</div>
+<div data-rocket-location-hash="144de5abfde70d679b3e6d12523bfc65" x-show="isLoginShow" class="popupAccount loginPopup" x-data="loginPopup" style="display: none;">
+    <div class="content" @click.outside="isLoginShow = false">
+        <span class="closePopup close" x-on:click="isLoginShow = false">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </span>
+        <img src="https://generationvoyage.fr/wp-content/themes/toolito/img/logo/logotype.png.webp" loading="lazy" class="mx-auto" width="38" height="38" alt="Generation Voyage Logo">
+        <form action="" @submit.prevent="submitLogin()">
+            <span class="title">
+                Se connecter
+            </span>
+            
+            <div class="form-group">
+                <label for="">
+                    Email ou nom d’utilisateur                </label>
+                <input :class="{'error-border':error}" type="text" required="" x-model="email" placeholder="Email ou nom d’utilisateur">
+            </div>
+            <div class="form-group">
+                <label for="">
+                    Mot de passe                </label>
+                <input :class="{'error-border':error}" type="password" x-model="password" required="" placeholder="Mot de passe">
+                <a class="forgotPassword" href="#" x-on:click.prevent="isResetPasswordShow = true; isLoginShow = false">Mot de passe oublié ?</a>
+            </div>
+            <div class="form-group" x-show="error" style="display: none;">
+                <p class="error-field" x-text="error"></p>
+            </div>
+            <div class="form-group">
+                <button type="submit" title="Connexion" class="signin btn-primary">
+                    <svg x-show="loading" class="animate-spin text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" style="display: none;">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>Connexion
+                </button>
+            </div>
+            <p>
+                Pas encore de compte ? <a class="signup-redirect" href="#" x-on:click.prevent="isLoginShow = false; isRegisterShow = true;registerFrom = 'menu'">Créer un compte ici</a>
+            </p>
+        </form>
+    </div>
+</div>
+<div x-show="isSetNewPasswordShow" class="popupAccount setNewPasswordPopup" x-data="setNewPassword" style="display: none;">
+    <div class="content" @click.outside="isSetNewPasswordShow = false">
+        <span class="closePopup" x-on:click="isSetNewPasswordShow = false">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </span>
+        <img src="https://generationvoyage.fr/wp-content/themes/toolito/img/logo/logotype.png.webp" loading="lazy" class="mx-auto" width="38" height="38" alt="Generation Voyage Logo">
+        <form action="" @submit.prevent="submitNewPassword()">
+            <span class="title">
+                Réinitialiser votre mot de passe
+            </span>
+            <div class="form-group">
+                <label for="">

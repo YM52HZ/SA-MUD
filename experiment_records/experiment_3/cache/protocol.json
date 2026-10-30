@@ -1,0 +1,28 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "hash_count": 6,
+  "counter_type": "uint32",
+  "total_counter_budget": 60000,
+  "feedback_interval_rounds": 2,
+  "feedback_delay_full_rounds": 1,
+  "feedback_selection": "random newly registered entries; no error-conditioned selection",
+  "bootstrap": "1000 resamples of whole URL clusters",
+  "live_seed": 42,
+  "live_per_stream": "sequential",
+  "model": "gpt-5",
+  "max_completion_tokens": 1024,
+  "reasoning_effort": "minimal",
+  "max_retries": 3,
+  "connect_timeout_seconds": 15,
+  "read_timeout_seconds": 300,
+  "repeat_definition": "(queries-distinct_urls)/queries",
+  "registry": "maintenance and diagnostics only; never used to gate cache decisions",
+  "live_total_configurations": 34,
+  "replay_total_configurations": 290
+}

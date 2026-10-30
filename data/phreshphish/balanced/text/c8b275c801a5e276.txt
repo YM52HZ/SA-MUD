@@ -1,0 +1,28 @@
+<title>Sign In</title>
+<img src="https://connect-cdn.bentley.com/cdn/en/logo.svg" alt="Bentley Systems logo">
+<form method="POST" action="/as/dTsHs/resume/as/authorization.ping" autocomplete="off">
+    <label id="identifierInputLabel" class="ping-input-label" for="identifierInput">
+        Email Address
+    </label>
+    <input class="iui-input" id="identifierInput" type="email" size="36" name="subject" value="" autocorrect="off" oninput="clearError();" autocapitalize="none" onkeypress="return postOnReturn(event)">
+    <div class="place-bottom type-alert tooltip-text" id="username-text" onclick="hideToolTip('username-text');">
+        <div class="icon">!</div>
+        Please fill out this field.
+    </div>
+    <div class="place-bottom type-alert tooltip-text" id="invalid-email-format" onclick="hideToolTip('invalid-email-format');">
+        <div class="icon">!</div>
+        Please enter a valid email address.
+    </div>
+    <div id="postButton" class="ping-buttons">
+        <a tabindex="0" id="sign-in-button" onclick="postOk();" onkeydown="if(event.keyCode ==32 || event.keyCode==13) postOk();" class="ping button normal allow" title="Next">Next</a>
+    </div>
+    <input type="hidden" name="hiddenIdentifierInput" id="hiddenIdentifierInput" value="">
+    <input type="hidden" name="clear.previous.selected.subject" id="clear.previous.selected.subject" value="">
+    <input type="hidden" name="cancel.identifier.selection" value="false">
+    <input type="hidden" name="b" value="$branding">
+    <input type="hidden" name="completeAccountCreation" value="">
+</form>
+<a href="https://www.bentley.com/legal/privacy-policy/" target="_blank"> <span style="color: rgb(153, 153, 153)">Privacy</span></a>
+<a href="https://www.bentley.com/legal/terms-of-use-and-select-online-agreement/" target="_blank">  <span style="color: rgb(153, 153, 153)">Terms of Use</span></a>
+<a href="https://www.bentley.com/legal/cookie-policy/" target="_blank"> <span style="color: rgb(153, 153, 153)">Cookies</span></a>
+<a href="https://www.bentley.com/legal/overview/" target="_blank"> <span style="color: rgb(153, 153, 153)">Legal Notices</span></a>

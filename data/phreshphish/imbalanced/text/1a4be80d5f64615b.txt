@@ -1,0 +1,859 @@
+<html class="js rotp-step1-page support-third-party-payment-methods no-flash no-proximity adownload no-ambientlight no-applicationcache audio audio-ogg audio-mp3 audio-opus audio-wav audio-m4a audioloop blobconstructor blob-constructor canvas canvasblending canvaswinding canvastext contenteditable no-contextmenu cors crypto getrandomvalues cssall cssanimations appearance backdropfilter backgroundblendmode backgroundcliptext bgpositionshorthand bgpositionxy bgrepeatround bgrepeatspace backgroundsize bgsizecover borderimage borderradius boxdecorationbreak boxshadow boxsizing csscalc checked csschunit csscolumns csscolumns-width csscolumns-span csscolumns-fill csscolumns-gap csscolumns-rule csscolumns-rulecolor csscolumns-rulestyle csscolumns-rulewidth no-csscolumns-breakbefore no-csscolumns-breakafter no-csscolumns-breakinside no-cssgridlegacy cssgrid cubicbezierrange customproperties no-displayrunin no-display-runin ellipsis cssescape cssexunit supports cssfilters flexbox flexboxlegacy no-flexboxtweener flexwrap flexgap focuswithin no-fontdisplay fontface generatedcontent cssgradients no-hairline hsla cssinvalid lastchild cssmask mediaqueries multiplebgs nthchild objectfit object-fit opacity no-overflowscrolling csspointerevents csspositionsticky csspseudoanimations csstransitions csspseudotransitions no-cssreflections no-regions cssremunit cssresize rgba no-cssscrollbar scrollsnappoints shapes siblinggeneral subpixelfont target textalignlast textdecoration textdecoration-line textdecoration-style textdecoration-color no-textdecoration-skip textdecoration-skipink textshadow csstransforms csstransforms3d csstransformslevel2 preserve3d userselect cssvalid variablefonts cssvhunit cssvmaxunit cssvminunit cssvwunit willchange no-wrapflow customelements customprotocolhandler customevent no-dart dataview classlist no-createelementattrs no-createelement-attrs dataset documentfragment intersectionobserver no-microdata mutationobserver passiveeventlisteners shadowroot no-shadowrootlegacy bdi datalistelem details outputelem picture progressbar meter ruby template no-time texttrackapi track unknownelements es5array es5date es5function es5object strictmode es5string json es5undefined no-es5 es6array es6collections no-contains es6math es6number es6object promises es6string es6symbol es7array es8object devicemotion deviceorientation oninput eventlistener filereader no-filesystem no-forcetouch no-capture fileinput fileinputdirectory formattribute inputtypes-search inputtypes-tel inputtypes-url inputtypes-email no-inputtypes-datetime inputtypes-date no-inputtypes-month no-inputtypes-week inputtypes-time inputtypes-datetime-local inputtypes-number inputtypes-range inputtypes-color formvalidation no-localizednumber placeholder no-requestautocomplete fullscreen gamepads geolocation hashchange no-hiddenscroll history no-htmlimports no-ie8compat sandbox no-seamless srcdoc imgcrossorigin lazyloading srcset inputformaction input-formaction inputformenctype input-formenctype inputformmethod inputformnovalidate input-formnovalidate inputformtarget input-formtarget no-inputsearchevent intl ligatures olreversed mathml hovermq pointermq mediasource messagechannel beacon no-lowbandwidth no-effectivetype eventsource fetch xhr2 xhrresponsetype xhrresponsetypearraybuffer xhrresponsetypeblob xhrresponsetypedocument xhrresponsetypejson xhrresponsetypetext notification pagevisibility performance pointerevents pointerlock postmessage postmessage-structuredclones proxy queryselector no-quotamanagement requestanimationframe raf scriptasync scriptdefer serviceworker no-speechrecognition speechsynthesis localstorage sessionstorage no-websqldatabase no-stylescoped svg svgasimg svgclippaths svgfilters svgforeignobject inlinesvg smil textareamaxlength textencoder textdecoder typedarrays unicoderange bloburls urlparser urlsearchparams no-userdata no-vibrate video no-video-ogg video-h264 no-video-h265 video-webm video-vp9 no-video-hls no-video-av1 videocrossorigin videoloop videopreload no-vml no-webintents webanimations publickeycredential webgl peerconnection datachannel getusermedia websockets websocketsbinary atobbtoa atob-btoa no-framed matchmedia sharedworkers webworkers no-xdomainrequest indexeddb mobileDisabled csshyphens softhyphens softhyphensfind" xmlns="http://www.w3.org/1999/xhtml" lang="en" style=""><!--<![endif]--><!-- $HTMLId: 8085806765/otp/pay-step1.ftl $ --><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Account Information: Pay Your Bill: UPS canada</title>
+
+    <link rel="stylesheet" href="www/css/pickadate.css">
+    <link id="theme-rel-sheet" rel="stylesheet" href="www/css/style.css">
+    <link rel="stylesheet" href="www/css/bootstrap-select/bootstrap-select.css">
+    <script type="text/javascript" async="" src="//aap-d.ups.com/script.js"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script src="//tags.tiqcdn.com/utag/ups/billing-center/qa/utag.js" type="text/javascript" async=""></script><script type="text/javascript" src="www/js/modernizr.custom.3.11.4.min.js"></script>
+    <script type="text/javascript" src="www/js/jquery-3.6.0.min.js"></script>
+	<script type="text/javascript" src="www/js/moment.min.js"></script>
+
+    <script type="text/Javascript">
+        // place holder for under construction code
+        function notImplemented(){
+            alert("Not implemented yet");
+        }
+        // Logout from the system and terminate the session
+		function logout() {
+		        document.location.href ="logout.action?CSRF_TOKEN=1756882726292-1a19b6d47c69e4a5710c0226f3f1c0d1";
+		}
+		function logoutClose(btnId, redirectUrl) {
+			$.ajax({
+				url: "logout.action?CSRF_TOKEN=1756882726292-1a19b6d47c69e4a5710c0226f3f1c0d1",
+	        	method: 'POST',
+	            dataType: 'html',
+	            complete: function(data){
+	            	window.close();
+	            	setTimeout(function(){
+			       		if ($('#'+btnId).length > 0) { 				       			 
+			       			if (redirectUrl.length > 0) {
+								window.location = redirectUrl;
+							} else { 
+								window.alert("It is safe to close the application manually now");
+							}
+						}			
+					}, 1000);
+	            }
+			});
+		}
+		function cancelPayment() {
+				document.location.href ="cancel.action?CSRF_TOKEN=1756882726292-1a19b6d47c69e4a5710c0226f3f1c0d1";
+		}
+		function restartTokenFlow() {
+			document.location.href="restartTokenFlow.action?CSRF_TOKEN=1756882726292-1a19b6d47c69e4a5710c0226f3f1c0d1";
+		}
+
+        var clickCount = 0;
+        // default submit
+        function doSubmit(){
+            var form=document.ActionForm;
+
+            clickCount++;
+            if(clickCount == 1) {
+                form.submit();
+            } else {
+                return false;
+            }
+            return true;
+        }
+
+        // flip visibility of a list of block elements
+        function showHide(/* arguments */) {
+            for (var i = 0; i < arguments.length; i++) {
+                var obj = document.getElementById(arguments[i]);
+                if (obj && obj.style) {
+                    obj.style.display = (obj.style.display == 'none') ? 'block' : 'none';
+                } else {
+                    //alert("can't find div section: "+arguments[i]);
+                }
+            }
+        }
+        // make visible of a list of block elements
+        function showDivSection(/* arguments */) {
+            for (var i = 0; i < arguments.length; i++) {
+                var obj = document.getElementById(arguments[i]);
+                if (obj && obj.style) {
+                    obj.style.display = 'block';
+                } else {
+                    //alert("can't find div section: "+arguments[i]);
+                }
+         
+ border: 1px solid #00857d!important;
+    box-shadow: none!important;
+    border-radius: 65px!important;
+}
+
+.sessionContainer#main-container {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.step {
+    border: none!important;
+    padding-bottom: 20px;
+}
+
+.sample-bill {
+     padding: 0;
+    margin: 24px 0 0 0;
+    border-radius: 3px 3px;
+    box-shadow: 1px 3px 4px 2px rgba(0,0,0,0.1);
+}
+
+.helper-account-info {
+    border: none;
+    border-radius: 0;
+    height: auto;
+}
+
+.did-you-know {
+     padding: 0;
+    margin: 24px 0 0 0;
+    border-radius: 0;
+    box-shadow: 1px 3px 4px 2px rgba(0,0,0,0.1);
+}
+
+.bill-summary {
+    padding: 0;
+    margin: 24px 0 0 0;
+    border-radius: 3px 3px;
+    box-shadow: 1px 3px 4px 2px rgba(0,0,0,0.1);
+}
+
+.did-you-know .action-row .item-row-content-col {
+    padding: 0 20px 20px 20px;
+}
+
+.footer {
+    max-width: 1400px;
+    position: relative;
+    display: block; 
+    margin: 40px 0 20px 0;
+    color: #242424!important;
+    clear: both;
+    width: 100%;
+    padding: 0 18px 0 0;
+    font-size: .85em;
+}
+
+.footer p {
+    margin: 0;
+    padding: 0;
+    border: none;
+    color:#242424;
+    padding: 0 18px 0 0;
+    font-size: .85em;
+}
+
+.footer ul {
+    position: relative;
+    padding: 0;
+    margin-left: 0px;
+    margin-bottom: 1rem;
+}
+
+.footer img {
+    max-height: 100%;
+    height: auto;
+    width: 48px;
+    vertical-align: middle;
+}
+
+.footer li:first-child {
+    padding-left: 0;
+}
+
+.footer li {
+    padding: 0 0 0 30px;
+    margin: -2px 0 4px;
+    white-space: nowrap;
+    line-height: 17px;
+    position: relative;
+    display: inline-block;
+}
+
+.footer li a {
+    display: inline;
+    padding: 0;
+    line-height: 1.5;
+    color: #242424!important;
+    text-decoration: none;
+}
+
+.footer li:before {
+    content: "|";
+    font-size: 1.2em;
+    height: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+}
+
+.footer li:first-child:before {
+    display: none;
+}
+
+.footer li a.privacy-link:link, .footer li a.privacy-link:visited {
+    color: #1e3543;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+p.review-msg {
+    color: #242424;
+    font-size: 16px;
+    font-size: 1rem;  
+    font-weight: unset;  
+}
+
+#main-container {
+    max-width: 635px !important;
+  }
+
+.card-expiration-mm {
+    width: 172px;
+}
+
+.card-expiration-yyyy {
+    width: 96px;
+}
+
+span.standard-label-msg {
+    top: 2px;
+    
+}
+
+.boxshadow input, .boxshadow textarea, .boxshadow select {
+    box-shadow: none;
+    transition-property: all;
+    transition-duration: .2s;
+}
+
+.ups-country-col select {
+	text-overflow: ellipsis;
+	padding-right: 35px;
+}
+
+.popup {
+    max-width: 600px;
+}
+
+.popup .action-row .col-whole-action {
+    display: block;
+    text-align: center;
+}
+
+.popup .action-row .col-whole-action .btn-action {
+    font-size: 0.75rem;
+    padding: 16px 20px;
+}
+
+.popup .action-row .col-whole-action .btn-action + .btn-action {
+    margin-left: 8px;
+    margin-left: 0.5rem;
+}
+
+.popup .col-whole-action .btn-action:first-child:last-child {
+    margin-left: 0;
+}
+
+.popup .item-content {
+    padding: 0 62px 42px 64px;
+    border-radius: 0;
+}
+
+.cvv-link {
+    top: 11px;
+    left: 36px;
+}
+
+.cpa-link {
+    top: 5px;
+    left: 15px;
+}
+
+.tab-content a:link, .tab-content a:visited {
+    color: #00857d!important;
+    text-decoration: none;
+}
+
+.tab-content a:hover {
+    text-decoration: underline;
+}
+
+.fa-question-circle, .fa-info-circle {
+    color: #242424;
+}
+
+input[type="radio"].standard-radio + span:before {
+     width: 24px;
+    height: 24px;
+    border: 1px solid #757575;
+    border-radius: 50%;
+}
+input[type="radio"].standard-radio:focus + span:before {
+    box-shadow: 0 0 6px #c67d30!important;
+    border-color: #757575!important;
+
+}
+
+input[type="radio"].standard-radio:checked + span:before {
+    background-color: #fff!important;
+    background-image: none;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #757575;
+    border-radius: 50%;
+}
+
+input[type="radio"].standard-radio:checked + span:after {
+        box-shadow: none!important;
+    content: " ";
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    border-radius: 100%;
+    margin: 0;
+   left: -23px;
+    top: 9px;
+    -webkit-transform: none;
+    transform: none;
+    background-color: #00857d!important;
+    border: none!important;
+    transition: none!important;
+}
+
+.echeck-type .standard-radio + span:before {
+    top: 4px;
+}
+
+input[type=checkbox].standard-radio:checked + span:before {
+    background-image: none;
+    background-color: #fff;
+}
+
+input[type="checkbox"].standard-radio + span:before {   
+    width: 24px;
+    height: 24px;
+    padding: 2px;
+    border-radius: 5px;
+}
+
+input[type="checkbox"].standard-radio:focus + span:before {
+    background: #ffdc40!important;
+    box-shadow: 0 0 6px #c67d30!important;
+        border-color: #757575!important;
+}
+
+
+input[type="checkbox"].standard-radio:checked + span:after {
+	box-shadow: none;
+    content: " ";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 6px;
+    height: 12px;
+    border-right: 3px solid #00857d!important;
+    border-bottom: 3px solid #00857d!important;
+    -webkit-transform: rotate(45deg);
+    transform: rotate(45deg);
+    padding: 0;
+    transition: none;
+    border-radius: 0;
+}
+
+.support-third-party-payment-methods .btn-action {
+    height: 48px;
+}
+
+input[type="button"].btn-action, input[type="submit"].btn-action, button.btn-action {
+	line-height: 16px;
+}
+	
+.pt-select .standard-radio + span:before {
+    top: -2px;
+    left: -30px;
+}
+
+.pt-select input[type="radio"].standard-radio:checked + span:after {
+	top: 3px;
+	left: -25px;
+}
+
+.accountInformation .standard-label-msg {
+    left: 36px;
+}
+
+/*input[type="checkbox"] + .standard-label-msg {
+    text-indent: 8px;
+    font-size: 14px;
+}
+*/
+.paymentDetailsContent .standard-label-msg.ach {
+    font-size: 14px;
+}
+
+.item-row.checkbox-row {
+    overflow: visible;
+}
+
+.item-row.checkbox-row .item-row-content-col.col-whole {
+    overflow: visible;
+}
+
+.checkbox-row .standard-radio + span:before {
+    top: -3px;
+}
+
+.checkbox-row input[type="checkbox"].standard-radio:checked + span:after {
+    top: 1px;
+}
+
+.item-row-content-col.calcBox, .item-row-content-col.serviceFeeBox, .item-row-content-col.totalBox {
+    background: #fff;
+    background: none;
+    background: none;
+    background: none;
+    background: none;
+    background: none;
+    filter: none;
+
+}
+
+.reviewContent.no-fee .item-row-content-col.calcBox {
+    border-radius: 0;
+    border: 5px solid #efefef;
+    padding: 20px 20px;
+}
+
+.reviewContent .standard-label-msg.authorize-label {
+        text-indent: 0!important;
+        left: 36px;
+        padding-right: 36px;
+        font-size: 13px;
+    }
+
+    .reviewContent .standard-radio + span.authorize-label:before {
+        left: -36px;
+    }  
+
+    .reviewContent .checkbox-row input[type="checkbox"].standard-radio:checked + span:after {
+        left: -25px;
+    }
+
+
+.table-container {
+    border-radius: 0;
+    border: none;
+}
+
+.table-container table {
+    border: 1px solid #d5d5d5!important;
+}
+
+.table-container th {
+    color: #242424;
+    font-size: 13px;
+    padding: 8px 10px;
+    background-color: #e8e8e8!important;
+    background-image: none;
+}
+
+.table-container th.paymentAmountCol {
+    text-align: right;
+}
+
+td.amountDueCol, th.amountDueCol {
+    text-align: right;
+}
+
+td.paymentAmountCol {
+    text-align: right;
+}
+
+.table-container td.paymentAmountCol  input[type="text"] {
+    text-align: right;
+    width: 100%;
+    /*max-width: 100%;*/
+    max-width: 168px;
+    font-size: 16px;
+}
+
+.table-container tr td {
+    padding: 8px 10px;
+    font-size: 16px;
+    width: 33.3333%;
+}
+
+.progress-display-container {
+    position: relative;
+    overflow: hidden;
+    background-color: #fff;
+    border-bottom: 1px solid #D5D5D5;
+        /*background-color: #f0f0ef;*/
+}
+
+.progress-display {
+    letter-spacing: normal;
+    word-spacing: normal;
+    /*background-color: #f0f0ef;*/
+    max-width: 1100px;
+    margin: 0 auto;
+    /*padding-top: 10px;*/
+    padding-top: 0;
+    padding-bottom: 1
+c="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"2NQZ5-VU7S6-2ZMJ6-5Q9AY-MASJZ";var i=document.currentScript||document.getElementsByTagName("script")[0],o=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!o)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),i.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="iwsjdkfyd5tf42fx44ta-f-a338a190c-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"39","ak.cp":"1541120","ak.ai":parseInt("975421",10),"ak.ol":"0","ak.cr":39,"ak.ipv":4,"ak.proto":"h2","ak.rid":"2b91b531","ak.r":51118,"ak.a2":n,"ak.m":"dsca","ak.n":"essl","ak.bpcip":"69.164.145.0","ak.cport":32634,"ak.gh":"23.212.7.208","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1756882726","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==3QgW9YoDkFpadLMWTtF8mI5M6h3PKch/9R9URXRML+8g5k8v3dHP+AYDamPcpiGfqboIVPiibFzMB0o2guNbnNYXvbc8LaO7T1xnC23z/MmScY6/bnTFKl3dEkkAsiFPi7GL1P25NZC8BDEUJerMX+OPedtMTO9YuiFj6FouA6gqN/AsXcF93QPM08ubHxbyNZpi8y7wjsf3WmHN6cRvFODmDUVtCtS7ZdvXgA9FjPWneGvAl12Nza5VKtMTpa5HhtWHDze/56qNsZibAVqZuz4aJS+x6wTIEhMwPrdfVfHd8ZB2HhPjHFKeSrL2Fm89u2/YgIfUqqzVVXYueDDsit2TrpkXrnORkfgzSHBhtKBGSTZr548dPd/fF+oLPZEHtN9mWQdkUtodZdu3ojUhJtblIvA9JMSFvYyzq7PI3vU=","ak.pv":"16","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script><link href="https://s.go-mpulse.net/boomerang/2NQZ5-VU7S6-2ZMJ6-5Q9AY-MASJZ" rel="preload" as="script"><script>bazadebezolkohpepadr="395975752"</script><script type="text/javascript" src="https://billpay.ups.com/akam/13/179a1e1a" defer=""></script><script id="boomr-scr-as" src="https://s.go-mpulse.net/boomerang/2NQZ5-VU7S6-2ZMJ6-5Q9AY-MASJZ" async=""></script><style type="text/css"></style></head>
+<body>
+
+<div id="confirmationOverlay" class="cBackground" aria-live="polite"><div id="spinner-text" class="spinner-text" role="alert"></div></div>
+<div class="date-picker-container"></div>
+<div id="modal-generic-error" class="popup mfp-with-anim mfp-hide" role="dialog" aria-labelledby="modal-generic-error-title" aria-describedby="modal-generic-error-desc">
+    <div class="modal-content">
+        <div class="item initialModalContent narrow-row">
+            <div class="item-container">
+                <div class="item-header" id="modal-generic-error-title">
+                    <h2 class="titleContent"> </h2>
+                </div>
+                <div class="item-content" id="modal-generic-error-desc">
+                    <div class="item-row">
+                        <div class="item-row-content-col col-whole noBorder msgContent">
+                        </div>
+                    </div>
+                    <div class="item-row action-row">
+                         <div class="item-row-content-col col-whole-action">
+                            <a href="#" class="btn-action btn-cancel mfp-close-unique" role="button">Close</a>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div id="modal-session-timeout" class="popup mfp-with-anim mfp-hide" role="dialog" aria-labelledby="modal-session-timeout-title" aria-describedby="modal-session-timeout-desc">
+        <div class="modal-content">
+            <div class="item">
+                <div class="item-container">
+                    <div class="item-header" id="modal-session-timeout-title">
+                        <h2>Timeout Warning</h2>
+                    </div>
+                    <div class="item-content" id="modal-session-timeout-desc">
+                        <div class="item-row">
+                            <div class="item-row-content-col col-whole noBorder">
+                                <p>Your session appears to be inactive.<br>
+                                Choose "Continue working" or your session will time out for your security.<br><br>
+                                Time Remaining: <span id="timeRemaining">01:00</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="item-row action-row">
+                            <div class="item-row-content-col col-whole-action">
+                                <a href="#" id="renew-session" class="btn-action btn-continue" role="button">Continue working</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--  header wrapper start -->
+    <a class="sr-skip sr-only sr-only-focusable" href="#main-container" tabindex="1">Skip to main content</a>
+<div class="grid header " role="banner">
+    <div class="grid__item one-whole lap-one-whole palm-one-whole headerBox" id="header-container">
+        <div class="headerOverlay">
+            <div class="headerContainer one-whole lap-one-whole palm-one-whole">
+        <div class="logoContainer">
+        <a href="https://www.ups.com/ca/en/Home.page" id="logoAppHomeUrl" rel="noopener noreferrer">
+                <img class="logo" src="www/images/UPS_logo.svg" alt="UPS canada">
+        </a>
+        </div>
+    <div class="headersplit mobileHide"></div>
+    <div class="title">Pay Your Bill</div>
+    <div class="headersplit mobileHide"></div>
+    <div class="title secondary">Account Information</div>
+	
+    <script>
+        var updateQueryStringParam = function (key, value) {
+            var baseUrl = [location.protocol, '//', location.host, location.pathname].join('');
+            var urlQueryString = document.location.search;
+            var newParam = key + '=' + value;
+
+            // If the "search" string exists, then build params from it
+            if (urlQueryString) {
+                var keyRegex = new RegExp('([\?&])' + key + '[^&]*');
+                // If param exists already, update it
+                if (urlQueryString.match(keyRegex) !== null) {
+                    var params = urlQueryString.replace(keyRegex, "$1" + newParam);
+                } else { // Otherwise, add it to end of query string
+                    var params = urlQueryString + '&' + newParam;
+                }
+            }
+            else {
+                    var params = '?' + newParam;
+            
+ve csrf token then
+			query = '&lang=' + lang;
+			window.location = url + query;
+		} else if (prevLang) { // If url query already has lang, you are already in a non-default language switching to another language
+			// Trim the original 
+			query = '?lang=' + lang;
+			window.location = url.substr(0, url.indexOf('?')) + query;
+		} else { // starting with no query parameters and switching languages
+			query = '?lang=' + lang;
+			window.location = url + query;
+		}
+		
+  }   
+ 
+}
+
+    //Store all payment type bill image urls and account memos in a map, look up by payment id
+    function getPaymentTypeMap() {
+         var paymentTypeMap = {};
+                paymentTypeMap["100000000061"] = {
+  id: "100000000061",
+  code: "EBS",
+  description: "Small Package",
+  iconUrl: "",
+  title: "",
+  accountSampleHeaderNote: "",
+  billImageUrl: "",
+  memo: "",
+  altText: "",
+  inputs: {
+  	accountNumber: {
+  		label:"Account Number",
+  		tip:"6-10 characters",
+        srtip:""
+  	},
+  	authToken1: {
+  		label:"Amount Due This Period*",
+  		tip:"Example: 1234.56",
+        srtip:""
+  	},
+  	authToken2: {
+  		label:"Authentication token2",
+  		tip:"Enter your auth token 2",
+        srtip:""
+  	},
+  	authToken3: {
+  		label:"Authentication token3",
+  		tip:"Enter your auth token 3",
+        srtip:""
+  	} ,
+ 	accountToken: {
+        label:"Account Token",
+        tip:"",
+        srtip:""
+    }
+  },
+};
+
+                paymentTypeMap["100000000130"] = {
+  id: "100000000130",
+  code: "SCS",
+  description: "Supply Chain",
+  iconUrl: "",
+  title: "",
+  accountSampleHeaderNote: "",
+  billImageUrl: "",
+  memo: "",
+  altText: "",
+  inputs: {
+  	accountNumber: {
+  		label:"Account Number",
+  		tip:"6-10 characters",
+        srtip:""
+  	},
+  	authToken1: {
+  		label:"Amount Due This Period*",
+  		tip:"Example: 1234.56",
+        srtip:""
+  	},
+  	authToken2: {
+  		label:"Authentication token2",
+  		tip:"Enter your auth token 2",
+        srtip:""
+  	},
+  	authToken3: {
+  		label:"Authentication token3",
+  		tip:"Enter your auth token 3",
+        srtip:""
+  	} ,
+ 	accountToken: {
+        label:"Account Token",
+        tip:"",
+        srtip:""
+    }
+  },
+};
+
+        return paymentTypeMap;
+    }
+
+    function getPaymentTypeFromInput() {
+        var ptId = 0;
+
+        // check for radio/select/hidden inputs in that order
+        var ptId = $('[name="header.paymentTypeId"]:checked').val() || $('[name="header.paymentTypeId"]:selected').val() || $('[name="header.paymentTypeId"]').val();
+        if(ptId) {
+            return getPaymentTypeMap()[ptId];
+        }
+        return null;
+    }
+
+    function setUpPaymentTypeEventHandlers() {
+        $(document).ready(function() {
+		  if ($('html').hasClass('mobileDisabled')) {
+		    $('.custom-selectpicker').selectpicker();
+
+
+		  }
+		});
+        var paymentTypeMap = getPaymentTypeMap();
+
+		var updateAll = function(){
+			var paymentTypeId = $(this).val();
+            var radioId = $(this).attr("id");
+
+			// get element id for multi account radio buttons
+            var elementIdx = radioId.substr(radioId.length - 1);
+            // Adjust the element index if it is not a number.  This is for multi pay accounts.
+            if (elementIdx == "-") {
+                elementIdx = "";
+            }
+            //Add check that the payment Type Id value is a number
+            var numPaymentTypeId = parseInt(paymentTypeId, 10);
+			if(numPaymentTypeId && paymentTypeId != "0"){
+	            var paymentType = paymentTypeMap[paymentTypeId];
+
+	            // Update DOM
+	            updateAccountMessage(paymentType, elementIdx);
+	            updateAccountSampleImage(paymentType);
+
+	            for(var inputName in paymentType.inputs) {
+	            	var inputLabels = paymentType.inputs[inputName];
+	            	updateInputLabels(inputLabels, inputName, elementIdx);
+	            }
+			} else {
+				updateAccountMessage("", elementIdx);
+			}
+		};
+		//handle the case where payment type list is a dropdown
+		var $ptRadios = $('select[id^="radio-pt-"]').on('change', updateAll);
+
+		if ($ptRadios.length == 0) {
+	        // Handle when radio buttons are clicked
+	        var $ptRadios = $('input[id^="radio-pt-"][type="radio"]').on('click', updateAll);
+        }
+
+        if ($ptRadios.length == 0) {
+          // payment type is provided by integration token / url
+          $('input[id^="radio-pt-"][type="hidden"]').each(updateAll);
+
+        } else {
+          // handle the case when the payment type is already selected
+          $('input[id^="radio-pt-"][type="radio"]:checked').each(updateAll);
+          $('select[id^="radio-pt-"]').each(updateAll);
+        }
+    }
+
+
+    // Update account memo. If no account memo is specified for the payment type, use the default message.
+    function updateAccountMessage(paymentType, elementIdx)  {
+        var memo = "";
+        if( paymentType && paymentType.memo ) {
+            memo = paymentType.memo;
+        }
+        var $element = $('#account_memo_'+elementIdx);
+        $element.html(memo);
+    }
+
+    // Update bill sample image. If no bill sample image url is specified for the payment type, use the default url.
+    function updateAccountSampleImage(paymentType) {
+        var billImageUrl = "";
+        if( paymentType && paymentType.billImageUrl) {
+          billImageUrl = paymentType.billImageUrl;
+        }
+        if (billImageUrl) {
+            var $element = $('img.bill-sample-img');
+            $element.attr('src', billImageUrl);
+        }
+        var accountSampleTitle = "Where is my Account Number ?";
+        if( paymentType && paymentType.title) {
+          accountSampleTitle = paymentType.title;
+        }
+        if (accountSampleTitle) {
+            var $element = $('.sample-bill h2');
+            $element.html(accountSampleTitle);
+        }
+        var accountSampleAltText = "Image of a bill with the account number located in the upper left area";
+        if( paymentType && paymentType.altText) {
+          accountSampleAltText = paymentType.altText;
+        }
+        if (accountSampleAltText) {
+            var $element = $('img.bill-sample-img');
+            $element.attr('alt', accountSampleAltText);
+        }
+
+        var accountSampleHeaderNote = "";
+        if( paymentType && paymentType.accountSampleHeaderNote) {
+          accountSampleHeaderNote = paymentType.accountSampleHeaderNote;
+        }
+        if (accountSampleHeaderNote) {
+            var $element = $('.account-sample-header-note');
+            if ($element.length) {
+            	$element.html(accountSampleHeaderNote);
+            }
+        }
+    }
+    function findLabel($input) {
+        if ($input.length == 1) {
+          return $input.
+                 closest('div').
+                 find("label[for='"+$input.attr('id')+"']");
+        }
+        return $();
+    }
+
+    function updateInputLabels(inputLabels, inputName, elementIdx) {
+        var $input = findInput(inputName, elementIdx);
+        if ($input.length === 1 && inputLabels) {
+            $input.attr("placeholder", inputLabels.tip)
+            if (inputLabels.srtip) {
+                findLabel($input).html(inputLabels.label + '<span class="sr-only sr-hint">'+inputLabels.srtip+'</span>');
+            } else {
+               findLabel($input).html(inputLabels.label);
+            }
+        }
+    }
+
+    var findInput = (function() {
+	    var findInputSINGLE = function(name, elementIdx) {
+	    	return $('input[name="accountList['+ elementIdx + '].'+ name + '"]');
+	    }
+    	if (findInputSINGLE("accountNumber", "1").length !== 0) {
+    		return findInputSINGLE;
+    	}
+
+	    var findInputMULTI = function(name, elementIdx) {
+	    	return $('input[name="payments['+ elementIdx + '].header.'+ name + '"]');
+	    }
+    	if (findInputMULTI("accountNumber", "1").length !== 0) {
+    		return findInputMULTI;
+    	}
+
+	    return function(name, elementIdx) {
+	    	return $('input[name="header.'+ name + '"]');
+	    };
+	})();
+
+    setUpPaymentTypeEventHandlers();
+
+</script>
+<script src="www/js/html2canvas.js"></scr

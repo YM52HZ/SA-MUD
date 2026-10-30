@@ -1,0 +1,16 @@
+<title>    Register to the magic of the internet | Imgur Sign up</title>
+<form method="post" action="" id="register-form" class="">
+    <input type="text" tabindex="7" name="url" maxlength="255" id="username" class="br5 lvl1-dark" placeholder="Username">
+    <input type="text" tabindex="8" name="email" maxlength="255" id="email" class="br5 lvl1-dark" placeholder="Email">
+    <input type="password" tabindex="9" name="password" maxlength="255" id="password" class="br5 lvl1-dark" placeholder="Password">
+    <input type="password" tabindex="10" name="confirm_password" maxlength="255" id="confirm_password" class="br5 lvl1-dark" placeholder="Retype Password">
+    <input type="hidden" name="submitFlag">
+    <input type="hidden" name="redirect" id="redirect" value="">
+    <p class="tos">By creating a user account, you agree to be bound by our <a href="//imgur.com/tos" target="_blank">terms of service</a>, <a href="//imgur.com/privacy" target="_blank">privacy policy</a>, and <a href="//imgur.com/ccpa" target="_blank">ccpa</a>, and you also agree that our <a href="//imgur.com/rules" target="_blank">community rules</a> apply.</p>
+    <div class="register-next-buttons cf">
+        <button class="btn btn-action right" name="submitForm" tabindex="14" type="submit">Register</button>
+        <div class="back-signin text-shadow right"><a href="https://imgur.com/signin">sign in</a></div>
+    </div>
+</form>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6LdOnVcqAAAAAH4L1O06fSqGFc40FRv59PTv_lVq"></script>
+<input type="hidden" id="recaptcha-token" name="recaptcha-token">

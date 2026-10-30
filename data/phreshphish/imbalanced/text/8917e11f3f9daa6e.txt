@@ -1,0 +1,13 @@
+<title>Desjardins Insurance - Log in</title>
+<img title="Desjardins Insurance" alt="Desjardins Insurance" src="en\images\logo.gif">
+<form method="post" onsubmit="authentifier(event)" novalidate="novalidate">
+    <input autocomplete="off" autofocus="autofocus" data-val="true" data-val-length="The &amp;#39;User ID&amp;#39; field is required. (IES0526C)" data-val-length-max="36" data-val-regex="The &amp;#39;User ID&amp;#39; field is required. (IES0526C)" data-val-regex-pattern="^[^\n\r]+$" data-val-required="The &amp;#39;User ID&amp;#39; field is required. (IES0526C)" id="UserName" maxlength="15" name="UserName" tabindex="1005" type="text" value="">
+    <input autocomplete="off" data-val="true" data-val-regex="The &amp;#39;Password&amp;#39; field is required. (IES0527C)" data-val-regex-pattern="^[^\n\r]+$" data-val-required="The &amp;#39;Password&amp;#39; field is required. (IES0527C)" id="Password" maxlength="257" name="Password" tabindex="1010" type="password">
+    <input id="submitButton" tabindex="1505" type="submit" class="signInSubmit" value="" title="">
+    <a class="passwordLink rubanHaut" href="javascript:naviguerVersRappelMotPasse('en-CA','UserName');">Password reminder</a>
+    <a class="passwordLink rubanHaut" href="javascript:naviguerVersModificationMotDePasse('en-CA','UserName');">Change password</a>
+<noscript>
+    <img alt="DCSIMG" id="DCSIMG" width="1" height="1" src="https://sdc-dev.dsf-dfs.com/dcscal4w100000woczhp24e1n_5v8s/njs.gif?dcsuri=/nojavascript&amp;WT.js=No&amp;WT.tv=8.6.2" />
+</noscript>
+<a class="linkFooterText rubanBas" href="javascript:afficherPolitiqueConfidentialite('en-CA');">Privacy policy</a>
+<a class="linkFooterText rubanBas" href="javascript:afficherConvention('Global.CodeLangue');">Terms of use</a>

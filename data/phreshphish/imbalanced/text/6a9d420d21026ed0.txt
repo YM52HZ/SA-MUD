@@ -1,0 +1,27 @@
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"34c09653d9","applicationID":"1574667482","transactionName":"YQFUZEcCDEJTUBddV1hLd2NlTAxQRFoEVUxfC1gfWQYERVBSERpZRRRO","queueTime":0,"applicationTime":3,"agent":"","atts":""}</script>
+<script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:true},ajax:{deny_list:["bam.nr-data.net"]},distributed_tracing:{enabled:true}};(window.NREUM||(NREUM={})).loader_config={agentID:"1588870598",accountID:"2133303",trustKey:"615165",xpid:"VgcEUlVTCxABUVZWAQcAUlwD",licenseKey:"34c09653d9",applicationID:"1574667482"};;
+<title></title>
+<script type="text/javascript" language="javascript" src="/scripts/jsDisableTextSelect.js"></script>
+<script type="text/javascript" language="javascript" src="/scripts/utilities.js"></script>
+<title>LeftBar</title>
+<form action="https://example.com/login" method="post">
+    <input type="hidden" name="token" value="1234567890">
+    <input type="text" name="username" placeholder="Username">
+    <input type="password" name="password" placeholder="Password">
+    <button type="submit">Login</button>
+</form>
+<script type="text/javascript" language="JavaScript">
+    // Reload Work Area Page
+    function loadPage(o)
+    {
+        try{
+            //clearSelectedMenuItem(o);
+            //selectMenuItem(o);
+            if (parent.loadPage)
+            {
+                parent.loadPage(o.id);
+            }
+        } catch(e){alert('LeftBar.aspx A: ' + e.message);}
+    }
+</script>
+<body class="leftBody" style="margin: 0px; padding: 0px; cursor: default;">

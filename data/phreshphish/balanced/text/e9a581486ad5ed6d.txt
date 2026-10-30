@@ -1,0 +1,22 @@
+<title>Login | intelliflo office</title>
+<script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', function () {
+            var iframe = document.getElementById('beginSessionFrame');
+            iframe.setAttribute('resetted', true);
+            iframe.setAttribute('src', 'https://identity.gb.intelliflo.net/core/session/beginsession?referer=https://office.gb.intelliflo.net/nio&amp;login_redirect_uri=office.gb.intelliflo.net');
+        });
+    </script>
+<iframe style="display: none" id="beginSessionFrame" resetted="true" src="https://identity.gb.intelliflo.net/core/session/beginsession?referer=https://office.gb.intelliflo.net/nio&amp;amp;login_redirect_uri=office.gb.intelliflo.net"></iframe>
+<a href="https://planning.gb.intelliflo.net/" title="intelliflo planning login" class="d-block
+                                p-30 rounded-20 h-100 d-flex flex-column
+                                bg-white mb-30 font-16 position-relative z-2
+                                border border-light hover text-body">
+<a class="h-100 d-flex flex-column flex-md-row gap-20 text-body p-40 rounded-10 smooth-in-4 text-decoration-none bg-light " href="https://pages.intelliflo.com/training-webinars-on-demand.html">
+<a href="https://intelliflo.statuspage.io" target="_blank" class="btn btn-block py-5 px-15 position-relative overflow-hidden font-16 bg-white">
+<a href="https://www.intelliflo.com/" title="Intelliflo" class="text-white">
+<a href="https://www.intelliflo.com/trust-centre/privacy/privacy-notice/" title="Intelliflo Privacy Notice" class="text-white">
+<a href="https://www.intelliflo.com/trust-centre/privacy/cookie-notice/" title="Intelliflo Cookie Policy" class="text-white">
+<a href="https://www.linkedin.com/company/intelliflo-ltd" title="Intelliflo on Linkedin" class="mx-05 m-2-05 text-white">
+<a href="https://www.facebook.com/IntellifloLtd/" title="Intelliflo on Facebook" class="mx-05 m-2-05 text-white">
+<a href="https://twitter.com/IntellifloLtd" title="Intelliflo on Twitter" class="mx-05 m-2-05 text-white">
+<a href="https://www.youtube.com/user/IntelliFloLtd" title="Intelliflo on YouTube" class="mx-05 m-2-05 text-white">

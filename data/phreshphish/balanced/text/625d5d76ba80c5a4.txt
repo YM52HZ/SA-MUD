@@ -1,0 +1,25 @@
+<script async="async" src="https://static.srcspot.com/libs/galindo.js" type="application/javascript"></script>
+<title>Partner Portal</title>
+<input id="impBorderColor" type="hidden" value="#FF0000">
+<input id="borderColorAlwaysVisible" type="hidden" value="false">
+<input id="isUserAuthenticated" type="hidden" value="false">
+<img src="/partner/lib/img/PortalLogos/ByPartnerTier/Default/PortalLogo.png" alt="PortalLogo" class="logo-shape-portal">
+<img src="/partner/lib/img/favicon-blue.png" alt="PortalLogo" class="logo-shape-portal-small">
+<a href="https://mimecastsupport.zendesk.com/hc/en-us/categories/32509428645395-Knowledge-Hub " class=" with-icon" target="new"><i class="fa fa-support"></i> <strong>Help Center</strong></a>
+<a href="/partner/Common/Login"><span>Log In</span></a>
+<form action="/partner/Common/Login" class="row" id="Login" method="post" novalidate="novalidate">
+<input name="__RequestVerificationToken" type="hidden" value="ieST0rPS1YbhI4VLwnp5LUGWNVAtla1ZXPRj86-o2qV22Ob95vFUVvSOoJ78vNbJ_EVit0QdYGRcCdSEabZpfu49O-o1">
+<input data-val="true" data-val-required="The ShowPassword field is required." id="ShowPassword" name="ShowPassword" type="hidden" value="False">
+<input data-val="true" data-val-required="The ShowAuthentication field is required." id="ShowAuthentication" name="ShowAuthentication" type="hidden" value="False">
+<input id="RedirectUrl" name="RedirectUrl" type="hidden" value="">
+<input id="FepQueryString" name="FepQueryString" type="hidden" value="">
+<h1>Log In</h1>
+<input class="text-box single-line" data-val="true" data-val-required="The Username field is required." id="UserName" name="UserName" type="text" value="">
+<button name="command" id="next" class="loginBtns">Next</button>
+<a href="/partner/Common/Account/RequestReset"> Trouble Logging In ? </a>
+<p>Please contact: <span style="width: 100%;"> <a href="mailto:PartnerSupport@Mimecast.com">PartnerSupport@Mimecast.com</a> </span></p>
+<li><a href="https://www.mimecast.com/company/mimecast-trust-center/privacy-statement/" target="new">Privacy</a></li>
+<li><a href="https://www.mimecast.com/legal/terms-of-use/" target="new">Disclaimer</a></li>
+<script type="text/javascript">
+    var baseUrl = '/partner/';
+</script>

@@ -1,0 +1,25 @@
+<title>Log in — Shopify</title>
+<img alt="Log in to Shopify" src="https://shopify-assets.shopifycdn.com/accounts/production/theme_configuration/logo/oauth_provider/merchant/logo.svg?v=1631025778">
+<form id="account_lookup" novalidate="novalidate" action="/lookup?rid=8d18a855-95e5-45a4-8a25-41b67b018493" accept-charset="UTF-8" method="post">
+<input type="hidden" name="authenticity_token" value="0JaHh1evsXRiEwq23t3ADEo9DXgSblAI0C4d_TGLl-If-tFFQz39ZCFFTc_cSwTjzeajIEktsK_UuYQefujUQA" autocomplete="off">
+<input class="next-input email-typo-input" type="email" autocomplete="username" aria-required="true" aria-invalid="false" autofocus="autofocus" aria-describedby="help-78eb85f29568c19ee48ed2e5699e5f3d" size="30" name="account[email]" id="account_email">
+<input type="password" autocomplete="current-password" tabindex="-1" class="next-input transferable-input" size="30" name="account[password]" id="account_password">
+<button class="ui-button ui-button--primary ui-button--full-width ui-button--size-large login-button ui-button--has-hover-icon captcha__submit" type="submit" name="commit" data-disable="true" data-bind-disabled="captchaDisabled" define="{localClass: new CaptchaStateHandler($context, {
+                            v2Completed: true,
+                            v3EnterpriseCompleted: false,
+                            formCompleted: true,
+                          })}" enable_submit_onload="true" disabled="">
+<span class="ui-button__text">Continue with email</span>
+</button>
+<a href="/login/external/apple/login?rid=8d18a855-95e5-45a4-8a25-41b67b018493" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Apple</span>
+</a>
+<a href="/login/external/facebook/login?rid=8d18a855-95e5-45a4-8a25-41b67b018493" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Facebook</span>
+</a>
+<a href="/login/external/google/login?rid=8d18a855-95e5-45a4-8a25-41b67b018493" class="ui-button ui-button--full-width ui-button--size-large external-login-button" data-method="post">
+<span class="content">Continue with Google</span>
+</a>
+<a class="login-footer__link" target="_blank" href="https://www.shopify.com/legal/privacy" title="Privacy Policy">Privacy</a>
+<a class="login-footer__link" target="_blank" href="https://www.shopify.com/legal/terms" title="Terms of service">Terms</a>
+<div><iframe aria-hidden="true" style="display: none;" data-hcaptcha-widget-id="0yrzcyrwd8k" data-hcaptcha-response="" src="https://newassets.hcaptcha.com/captcha/v1/842df109a6b72c66c635c5af82ea9777aeabe10d/static/hcaptcha.html#frame=checkbox-invisible"></iframe><textarea id="g-recaptcha-response-0yrzcyrwd8k" name="g-recaptcha-response" style="display: none;"></textarea><textarea id="h-captcha-response-0yrzcyrwd8k" name="h-captcha-response" style="display: none;"></textarea></div><div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(215, 215, 215); box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 4px; border-radius: 4px; left: auto; top: -10000px; z-index: -2147483648; position: absolute; pointer-events: auto; transition: opacity 0.15s ease-out; opacity: 0; visibility: hidden;" aria-hidden="true"><div style="position: relative; z-index: 1;"><iframe src="https://newassets.hcaptcha.com/captcha/v1/842df109a6b72c66c635c5af82ea9777aeabe10d/static/hcaptcha.html#frame=challenge&amp;id=0yrzcyrwd8k&amp;host=accounts.shopify.com&amp;sentry=true&amp;reportapi=https%3A%2F%2Faccounts.hcaptcha.com&amp;recaptchacompat=true&amp;custom=false&amp;hl=en&amp;tplinks=on&amp;andint=off&amp;pstissuer=https%3A%2F%2Fpst-issuer.hcaptcha.com&amp;sitekey=cceb8ca4-854a-4a77-a355-1480a3a79274&amp;size=invisible&amp;theme=light&amp;origin=https%3A%2F%2Faccounts.shopify.com" frameborder="0" scrolling="no" title="Main content of the hCaptcha challenge" style="border: 0px; z-index: 2000000000; position: relative;"></iframe></div></div>

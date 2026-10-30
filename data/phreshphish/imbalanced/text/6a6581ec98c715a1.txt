@@ -1,0 +1,26 @@
+<title>
+	StudentVUE
+</title>
+<span id="DistrictName">Hillsborough County Public Schools</span>
+<form name="aspnetForm" method="post" action="./PXP2_Login_Student.aspx?regenerateSessionId=True" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="LlPCFQtvDYs1F+irhq6rulNJB9fPuVxmYiFaUUOJW6V6HWiWgNLO3QrGpv02nY/khe3r11SMBWsOOPhpg5i6xkkpjrzz/H9uwXSKWQSi9i4=">
+</div>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E13CECB1">
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="evRoEGXK8a7puzbBuA43TuxZVKTsyx8HaA4LbK3CFHqa71v6MMZNvbrXOnq/Kky7eHCsqhEYpXUEKl5CWj5JS3RcaeKFSG1a1jJUI800LSycVq7f7hm65TCGZVTjQ01czdIroQ4wb0RfQ159PIK2iFz/aj8bpgz3Q4jEQQClXWw=">
+<div class="form-group">
+    <label id="LoginUserName" for="ctl00_MainContent_username">User Name:</label>
+    <input name="ctl00$MainContent$username" type="text" id="ctl00_MainContent_username" class="form-control">
+</div>
+<div class="form-group">
+    <label id="LoginPassword" for="ctl00_MainContent_password">Password:</label>
+    <input name="ctl00$MainContent$password" type="password" id="ctl00_MainContent_password" class="form-control">
+    <div class="pxp-forgot-password-link">
+        <a href="PXP2_Password_Help.aspx?S=Y" id="ctl00_MainContent_ResetPassWordLink2">
+            <span>Forgot Password</span>
+        </a>
+    </div>
+</div>
+<div class="form-group center">
+    <input name="ctl00$MainContent$Submit1" type="submit" id="ctl00_MainContent_Submit1" value="Login" class="btn btn-primary">
+</div>

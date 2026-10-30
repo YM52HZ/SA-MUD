@@ -1,0 +1,55 @@
+<title>MyWVUChart - Login Page</title>
+<script nonce="" type="text/javascript">
+					if (self === top) 
+					{
+						var InitialBodyClass = document.getElementById("initialBodyClass");
+						if (InitialBodyClass) 
+						{ 
+							InitialBodyClass.parentNode.removeChild(InitialBodyClass); 
+						}
+					} 
+					else 
+					{ 
+						top.location = "/MyChart/Home/LogOut"; 
+					}
+				</script>
+<div id="wrap" data-hide-during-popup="true">
+			<div class="hidden" id="__CSRFContainer"><input name="__RequestVerificationToken" type="hidden" value="VC_QqXIW2H0QHt5XhOVEjNo5y_KdoC7CNdeX1IMqYHpDQGndqJZtArndYaaXmpSbPtLlLZGFrj85u6MLyhmIzUEnKMXJb1L6i1KMv3ENDDM1" autocomplete="off"></div>  
+<form autocomplete="off" method="post" action="#" id="loginForm" target="_top"><div class="formcontents"><input class="hidden" type="hidden" id="jsenabled" name="jsenabled" value="0" autocomplete="off"><div class="legacyLabelledField"><label for="Login" class="required">MyWVUChart Username</label><input data-permissive="true" class="jsreq withAutoComplete" type="text" id="Login" name="Login" maxlength="128" autocomplete="username webauthn" aria-describedby="errorMessage"></div><div class="legacyLabelledField"><label for="Password" class="required">Password</label><input data-permissive="true" class="jsreq withAutoComplete withVisibilityToggle" type="password" id="Password" name="Password" autocomplete="current-password" aria-describedby="errorMessage"><button type="button" class="visibilityToggle" tabindex="0" role="button" aria-label="Toggle to show or hide the password you're typing." aria-pressed="false"><svg role="img" focusable="true" class="untoggled" alt=""><use xlink:href="/MyChart/en-US/images/library.svg#_flat_eye"></use></svg><svg role="img" focusable="true" class="toggled hidden" alt=""><use xlink:href="/MyChart/en-US/images/library.svg#_flat_eyecrossedout"></use></svg></button></div><input class="button tall jsreq completeworkflow" type="submit" name="submit" id="submit" value="Log in" title="" autocomplete="off"><div class="recovery"><a href="/MyChart/recoverlogin.asp">Forgot username?</a><a href="/MyChart/passwordreset.asp?postloginurl=inside.asp%3f">Forgot password?</a></div><div id="invisibleCaptchaContainer" class="loginCaptcha"></div></div></form>
+<form class="hidden" action="/MyChart/Authentication/Login/DoLogin" autocomplete="off" id="actualLogin" method="post" target="_top"><input name="__RequestVerificationToken" type="hidden" value="VC_QqXIW2H0QHt5XhOVEjNo5y_KdoC7CNdeX1IMqYHpDQGndqJZtArndYaaXmpSbPtLlLZGFrj85u6MLyhmIzUEnKMXJb1L6i1KMv3ENDDM1" autocomplete="off"><div class="formcontents">
+		</div><input type="hidden" name="DeviceId"><input type="hidden" name="postLoginUrl" value="inside%2Easp%3F"><input type="hidden" name="forMobile" value=""></form>
+以下是从提供的HTML中提取的：
+
+1. **授权共享**:
+   - `authorize-sharing-async`: "FGW8SabgrQ/DY/b3REloLWHw2dZILaW/zDA1RHb+4LACoIuQ8NZQWGXSmlqkyVrB"
+   - `authorize-sharing`: "PSpjzQp2smgGkVWwYU4wSVoBt0/WaYGCMWsggD81FuItX28XSGCx5pMXqSEwFjio"
+
+2. **自动同步**:
+   - `auto-sync-async`: "+ZSU6SutElFRuQkkbuQDwIGx2dB6lt8nKmmh9yw1wbw7zmGRvMi2D49UuqD+K6iG"
+   - `auto-sync`: "1qI5HSYNK6zFnus8Fnpgw6KOCHoG8/BhUu5zwpqOzCXJyt3a75ex56tls7fUyDkP"
+
+3. **床边条目**:
+   - `bedside-barcodes-async`: "uU8fEtXaZ7tGRAe8A0u0b+kwNFpRLvxar6k0UTvjHbZ9+BAa4R/quUGw0/P/atdr"
+   - `bedside-barcodes`: "pbGj+loouxSXY9LngmtcX7Wf40mwtMSrY4YiOiwUXypaWOGWlD9ptRKyL2CHmWkV"
+
+4. **账单核心**:
+   - `billing-core-async`: "sC78r0Us4ynVZe7s7tQEwWSKbz7wGE/xwVKZRSSGuTeGe+s7BN6luIkePPD3DXQY"
+   - `billing-core`: "/RPiEu6bqsYIrCP2LGmGLM4sFyl2SSlrlhqHAIo/crERbElRO3wg5BNnY8mso71I"
+
+5. **教育任务问题**:
+   - `education-task-question-async`: "cht/Z3uj6xqC/63xXG9PBRhq9oivIpUgl1ZTnDW45IMdUhAJwTpyhhtO6TOEqpd+"
+   - `education-task-question`: "1GbJrgErkhAHpgC5p5wUvoPJcHvOn03RYMYDb4mieaPNmEcXJdNyvMD6e9M07lob"
+
+6. **医疗组选择**:
+   - `medical-group-selection-async`: "GTLEU4Axd7uXcj+4VLIUQH2BBzYfY9Ju4Nh4zx54K6o75/4u1Ewfgq/PG8enaupG"
+   - `medical-group-selection`: "zqBvJBlewQptMDgAuT2fmOVLLPXapn/rSPhTRFwsQ0gwvPhSK9ftVSxU/Ji64NQe"
+
+7. **药物**:
+   - `medications-async`: "yjuy7WQZ9kkTE+9cYCZduA27/NBodDV7ZsPavNN3I2rb0mdAeZg/tJYixiRxcTyY"
+   - `medications`: "dLkya4/tj+J7rIli2/M0WRx+QxjJMSjRm2X8gyyoS+BgtZfUzpBVZnVdVAd6jBDD"
+
+8. **调度**:
+   - `scheduling-async`: "HfTvIrTQgH86YAjULg1RQ7HG4kIj25T++Qd0g9g+RNpqBZRD5bwSoV376Evt7I1w"
+   - `scheduling`: "N284JnDhwnqXh1brvcrKwf9eLk0QqTmiRyIjMV/yiP5kjDIxtWSuHwpkdFBIgZjR"
+
+以上信息是从HTML中提取的关键数据，涵盖了授权、同步、账单、教育、医疗组选择、药物和调度等多个方面。

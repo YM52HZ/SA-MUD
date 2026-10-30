@@ -1,0 +1,402 @@
+<html lang="en_US" class=" ext-strict"><head><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0R7LHJ25JY&amp;cx=c&amp;gtm=45He58j1v842794029za200"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-P5S57SL"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-P5S57SL"></script><script src="/static/111213/js/perf/stub.js" type="text/javascript"></script><script src="/faces/a4j/g/3_3_3.Finalorg.ajax4jsf.javascript.AjaxScript?rel=1755541472000" type="text/javascript"></script><script src="/jslibrary/1637251311256/sfdc/VFRemote.js" type="text/javascript"></script><script src="/jslibrary/1743100529256/ui-sfdc-javascript-impl/SfdcCore.js" type="text/javascript"></script><script src="/jslibrary/1746627307256/sfdc/IframeThirdPartyContextLogging.js" type="text/javascript"></script><script src="/static/111213/js/picklist4.js" type="text/javascript"></script><script src="/jslibrary/1686615502256/sfdc/VFState.js" type="text/javascript"></script><script src="/resource/1737715043000/ArloSupportArticle/Support/js/arlop/jquery-3.6.0.js" type="text/javascript"></script><script src="/resource/1737715043000/ArloSupportArticle/Support/js/arlop/slick.min.js" type="text/javascript"></script><script src="/resource/1737715043000/ArloSupportArticle/Support/js/arlop/select2.js" type="text/javascript"></script><script src="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/js/select2-dropdownPosition.js" type="text/javascript"></script><script src="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/js/main.js" type="text/javascript"></script><script src="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/js/popper.min.js" type="text/javascript"></script><script src="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/js/bootstrap.min.js" type="text/javascript"></script><script src="/resource/1737715043000/ArloSupportArticle/Support/js/arlop/jquery.main.js" type="text/javascript"></script><style type="text/css">.js-acc-hidden{position:absolute !important;left:-9999px !important;top:-9999px !important;display:block !important; width: 100% !important;}</style><link class="user" href="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/css/select2.min.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/css/font-awesome.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1712930925000/kb_chatnew/kb_chatnew/kbchat1.1/css/global.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1737715043000/ArloSupportArticle/Support/css/arlop/main.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1737715043000/ArloSupportArticle/Support/css/arlop/header-footer.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1737715043000/ArloSupportArticle/Support/css/arlop/support-article.css" rel="stylesheet" type="text/css"><link class="user" href="/resource/1737715043000/ArloSupportArticle/Support/css/arlop/support-product.css" rel="stylesheet" type="text/css"><script src="/jslibrary/1647410351256/sfdc/NetworkTracking.js" type="text/javascript"></script><script>try{ NetworkTracking.init('/_ui/networks/tracking/NetworkTrackingServlet', 'network', '0660z0000004jn9'); }catch(x){}</script><script>(function(UITheme) {
+    UITheme.getUITheme = function() { 
+        return UserContext.uiTheme;
+    };
+}(window.UITheme = window.UITheme || {}));</script><script type="text/javascript">
+Visualforce.remoting.Manager.add(new $VFRM.RemotingProviderImpl({"vf":{"vid":"0660z0000004jn9","xhr":false,"dev":false,"tst":false,"dbg":false,"tm":1755792408791,"ovrprm":false},"actions":{"NG_ArticleDetailController":{"ms":[{"name":"aricleFeedbackCustomerIPCheck","len":5,"ns":"","ver":58.0,"csrf":"VmpFPSxNakF5TlMwd09DMHlORlF4Tmpvd05qbzBPQzQzT1RGYSxPVlF1NWpfQ1BST1Mxa0lWOUt1RDZpc29heEo4c29fdGttaEhhTmRTMU1vPSxNalF4Wm1RMQ==","authorization":"eyJub25jZSI6Im9hd19SV1hmN1JaNDZuWW5NSV8tY0s2elEwYjROVk42T3NOSTZJaWFoeVVcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRDB6MDAwMDAwRXBiZ1wiLFwidlwiOlwiMDJHODAwMDAwMDBIOUZNXCIsXCJhXCI6XCJ2ZnJlbW90aW5nc2lnbmluZ2tleVwiLFwidVwiOlwiMDA1ODAwMDAwMEJFb2YxXCJ9IiwiY3JpdCI6WyJpYXQiXSwiaWF0IjoxNzU1NzkyNDA4NzkyLCJleHAiOjB9.Q2poT1IxOUJjblJwWTJ4bFJHVjBZV2xzUTI5dWRISnZiR3hsY2k1aGNtbGpiR1ZHWldWa1ltRmphME4xYzNSdmJXVnlTVkJEYUdWamF3PT0=.PHBTvst_SypBMNriYhrkY4DZuy4apDAPYzHGdrqIcPs="},{"name":"checkCommentstatus","len":1,"ns":"","ver":58.0,"csrf":"VmpFPSxNakF5TlMwd09DMHlORlF4Tmpvd05qbzBPQzQzT1RKYSxvVDdjY2N6MllBOHBnMjVuZUtVRG9RLTlKODZaeS0yMzZGRjczbzluNGQ4PSxPR1E1WVRrdw==","authorization":"eyJub25jZSI6IjViTFBZTEtsaTk2QUFON2pkQmZrUWQ0TmJsQnk0UjhqTEtSRkU0bERibW9cdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRDB6MDAwMDAwRXBiZ1wiLFwidlwiOlwiMDJHODAwMDAwMDBIOUZNXCIsXCJhXCI6XCJ2ZnJlbW90aW5nc2lnbmluZ2tleVwiLFwidVwiOlwiMDA1ODAwMDAwMEJFb2YxXCJ9IiwiY3JpdCI6WyJpYXQiXSwiaWF0IjoxNzU1NzkyNDA4NzkzLCJleHAiOjB9.Q2kxT1IxOUJjblJwWTJ4bFJHVjBZV2xzUTI5dWRISnZiR3hsY2k1amFHVmphME52YlcxbGJuUnpkR0YwZFhNPQ==.2jq5xAL0tOMuct3vBqA1G4MRFkTblNfOo19OG3b2XPE="},{"name":"getSupportModels","len":0,"ns":"","ver":58.0,"csrf":"VmpFPSxNakF5TlMwd09DMHlORlF4Tmpvd05qbzBPQzQzT1ROYSwyMzhWbW96Q1V3aW5IM0ppRDdmTlhDV0NrSXJLQlkwQVc0MEF3VFoxZHh3PSxZak5rWVdVeA==","authorization":"eyJub25jZSI6Ikx4bnBMUWxCNWJkX0VUSEVFeXlUeHNBX2hYWXdGZjg5SWx1VjN5OEF4SHNcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRDB6MDAwMDAwRXBiZ1wiLFwidlwiOlwiMDJHODAwMDAwMDBIOUZNXCIsXCJhXCI6XCJ2ZnJlbW90aW5nc2lnbmluZ2tleVwiLFwidVwiOlwiMDA1ODAwMDAwMEJFb2YxXCJ9IiwiY3JpdCI6WyJpYXQiXSwiaWF0IjoxNzU1NzkyNDA4NzkzLCJleHAiOjB9.Q2l0T1IxOUJjblJwWTJ4bFJHVjBZV2xzUTI5dWRISnZiR3hsY2k1blpYUlRkWEJ3YjNKMFRXOWtaV3h6.p2EE-ijXED4zVzT1qpVG6ti9B9NxEOFrIr_jupn55c8="}],"prm":0}},"service":"apexremote"}));
+</script><script src="https://dev.visualwebsiteoptimizer.com/j.php?a=350170&amp;u=https%3A%2F%2Fkb.arlo.com%2F1000863%2FWhy-can-t-I-log-in-to-my-Arlo-account-from-my-web-browser&amp;vn=2" type="text/javascript"></script><script src="//dev.visualwebsiteoptimizer.com/j.php?a=127383&amp;u=https%3A%2F%2Fkb.arlo.com%2F1000863%2FWhy-can-t-I-log-in-to-my-Arlo-account-from-my-web-browser&amp;r=0.43075286317102923" type="text/javascript"></script></head><body class="  ext-gecko ext-gecko3">    
+    
+        
+<meta http-equiv="PRAGMA" content="NO-CACHE">
+<meta http-equiv="Expires" content="Mon, 01 Jan 1990 12:00:00 GMT">
+
+            
+            <meta content="en" name="lang">
+            <meta content="PJDaGrmFDzauTcLqbGQF__ie7jrLKSTIKPxQri6kfxs" name="google-site-verification">
+            <meta charset="utf-8">
+            <meta content="IE=edge" http-equiv="X-UA-Compatible">
+            <meta content="chrome=1" http-equiv="X-UA-Compatible">
+            <meta content="width=device-width, initial-scale=1.0,maximum-scale=1.0, user-scalable=no" name="viewport">
+            <meta content="Support Articles" name="doctype">
+            <meta content="Arlo" name="category">
+            <meta content="VMB4000,VMB4500,VMB4540,VMC4040P,AVD1001,FB1001,VMC2030,VMB3010,VMC2020,AVD2001,VMC2032,VMC4050P,AAD1001,AC1001,VMC5040,VMB5000,VML2030,VMC4041P,AC2001,VMC2050,VMC3050,VMC2052,VMC3052,VMC2060,VMC3060,AVD3001,AVD4001,VMC2040,VMB3000,VMC3030,VMC3040,VMC3040S,ABC1000,VMC4030,VML4030,VMC4030P,AL1101,ABB1000,VMB3500" name="model">
+            <meta content="" name="robots">
+            <meta content="Diagnose your login difficulties with our expert tips! Learn how to fix username errors, password issues, and browser compatibility for seamless access." name="description">
+            
+            
+            <script>
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l
+nsparentProductPNG/Ultra%202/WHITE/00%20-%20Ultra%202%20-%20Wireless%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Ultra 2 Spotlight Camera">
+	 <div class="navigation-dropdown__product-title">
+	 Arlo Ultra 2
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Spotlight Camera
+	 </div>
+	 </a>
+	 </div>
+
+	 <div class="arlo-essential navigation-dropdown__product-card 2 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-essential&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-essential&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Essential Camera&amp;#34;,&amp;#34;price&amp;#34;:0,&amp;#34;category&amp;#34;:&amp;#34;essential&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/products/cameras/essential/arlo-essential.html" itemprop="url">
+	 
+	 <div class="navigation-dropdown__product-tag">
+	 HD
+	 </div>
+	 
+         <img alt="Arlo Essential Camera" class="navigation-dropdown__product-image" src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BDFZ_003/on/demandware.static/-/Sites-master-catalog-arlo/default/dw09cfa590/Products/HiRes%20Images/TransparentProductPNG/Essental%20Camera/WHITE/02%20-%20Essential%20-%20Wireless%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Essential Camera">
+	 <div class="navigation-dropdown__product-title">
+	 Arlo Essential
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Camera
+	 </div>
+	 </a>
+	 </div>
+	 
+	 </div>
+	 
+	 
+	 
+	 
+	 
+	 <div class="navigation-dropdown__product-column ">
+	 
+	 <div class="arlo-essential-indoor navigation-dropdown__product-card 3 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-essential-indoor&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-essential-indoor&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Essential Indoor Security Camera&amp;#34;,&amp;#34;price&amp;#34;:0,&amp;#34;category&amp;#34;:&amp;#34;essential&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/products/cameras/essential/arlo-essential-indoor.html" itemprop="url">
+	 
+	 <div class="navigation-dropdown__product-tag">
+	 HD
+	 </div>
+	 
+         <img alt="Arlo Essential Indoor Security Camera - 1 cam, white" class="navigation-dropdown__product-image" src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BDFZ_003/on/demandware.static/-/Sites-master-catalog-arlo/default/dw81882f89/Products/HiRes%20Images/TransparentProductPNG/Essential%20Camera%20-%20Indoors/WHITE/03%20-%20Essential%20Indoors%20-%20Wired%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Essential Indoor Security Camera - 1 cam, white">
+	 <div class="navigation-dropdown__product-title">
+	 Arlo Essential
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Indoor Security Camera
+	 </div>
+	 </a>
+	 </div>
+	 
+	 
+	 
+	 
+	 
+	 <div class="arlo-pro-4 navigation-dropdown__product-card 4 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-pro-4&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-pro-4&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Pro 4 Spotlight Camera&amp;#34;,&amp;#34;price&amp;#34;:0,&amp;#34;category&amp;#34;:&amp;#34;pro&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/products/cameras/pro/arlo-pro-4.html" itemprop="url">
+	 
+	 <div class="navigation-dropdown__product-tag">
+	 2K
+	 </div>
+	 
+         <img alt="Arlo Pro 4 Spotlight Camera" class="navigation-dropdown__product-image" src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BDFZ_003/on/demandware.static/-/Sites-master-catalog-arlo/default/dw464c1ee9/Products/HiRes%20Images/TransparentProductPNG/Pro%204/WHITE/01%20-%20Pro%204%20-%20Wireless%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Pro 4 Spotlight Camera">
+	 <div class="navigation-dropdown__product-title">
+	 Pro 4
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Wireless Security Camera
+	 </div>
+	 </a>
+	 </div>
+	 
+	 </div>
+	 
+	 
+	 
+	 
+	 
+	 <div class="navigation-dropdown__product-column ">
+	 
+	 <div class="arlo-go-2-cameras navigation-dropdown__product-card 5 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-go-2-cameras&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-go-2-cameras&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Go 2 Security Camera&amp;#34;,&amp;#34;price&amp;#34;:249.99,&amp;#34;category&amp;#34;:&amp;#34;&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/products/cameras/go/arlo-go-2-cameras.html" itemprop="url">
+	 
+         <img alt="Arlo Go 2 Security Camera" class="navigation-dropdown__product-image" src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BDFZ_003/on/demandware.static/-/Sites-master-catalog-arlo/default/dwf0d0d80d/Products/HiRes%20Images/TransparentProductPNG/GO%202%20LTE_WIFI/WHITE/04%20-%20GO%202%20LTE%20-%20Wireless%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Go 2 Security Camera">
+	 <div class="navigation-dropdown__product-title">
+	 Arlo Go 2
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Security Camera
+	 </div>
+	 </a>
+	 </div>
+	 
+	 
+	 
+	 
+	 
+	 <div class="arlo-pro-5 navigation-dropdown__product-card 6 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-pro-5&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-pro-5&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Pro 5S 2K&amp;#34;,&amp;#34;price&amp;#34;:0,&amp;#34;category&amp;#34;:&amp;#34;pro&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/products/cameras/pro/arlo-pro-5.html" itemprop="url">
+	 
+         <img alt="Arlo Pro 5S 2K" class="navigation-dropdown__product-image" src="https://edge.disstg.commercecloud.salesforce.com/dw/image/v2/BDFZ_003/on/demandware.static/-/Sites-master-catalog-arlo/default/dw464c1ee9/Products/HiRes%20Images/TransparentProductPNG/Pro%204/WHITE/01%20-%20Pro%204%20-%20Wireless%20Camera.png?sw=100&amp;#38;sh=90&amp;#38;sm=fit" title="Arlo Pro 5S 2K">
+	 <div class="navigation-dropdown__product-title">
+	 Pro 5S 2K
+	 </div>
+	 <div class="navigation-dropdown__product-type">
+	 Wireless Security Camera
+	 </div>
+	 </a>
+	 </div>
+	 
+	 </div>
+	 
+	 
+	 
+	 </div>
+	 
+	 
+	 <div class="navigation-dropdown__category-link--row">
+	 <a class="navigation-dropdown__category-link" href="https://bdfz-003.sandbox.us01.dx.commercecloud.salesforce.com/s/arlo/cameras">
+	 Shop Cameras<svg fill="none" height="12" viewBox="0 0 16 12" width="16" xmlns="http://www.w3.org/2000/svg">
+	 <line stroke="#2288DD" stroke-linecap="round" stroke-width="1.5" transform="matrix(1 0 0 -1 0 5.03906)" x1="0.75" x2="14.5557" y1="-0.75" y2="-0.75"></line>
+	 <path d="M14.8808 5.67673L15.4112 6.20706C15.7041 5.91417 15.7041 5.43929 15.4112 5.1464L14.8808 5.67673ZM9.67377 9.82313C9.38088 10.116 9.38088 10.5909 9.67377 10.8838C9.96666 11.1767 10.4415 11.1767 10.7344 10.8838L9.67377 9.82313ZM10.7344 0.46967C10.4415 0.176777 9.96666 0.176777 9.67377 0.46967C9.38088 0.762563 9.38088 1.23744 9.67377 1.53033L10.7344 0.46967ZM14.3505 5.1464L9.67377 9.82313L10.7344 10.8838L15.4112 6.20706L14.3505 5.1464ZM15.4112 5.1464L10.7344 0.46967L9.67377 1.53033L14.3505 6.20706L15.4112 5.1464Z" fill="#2288DD"></path>
+	 </svg></a>
+	 </div>
+	 
+	 </div>
+	 
+	 <div class="navigation-dropdown__category-block">
+	 <div class="navigation-dropdown__title--section">
+	 <h3 class="navigation-dropdown__title">
+	 Doorbells
+	 </h3>
+	 </div>
+	 <div class="navigation-dropdown__product-section">
+	 
+	 
+	 
+	 <div class="navigation-dropdown__product-column ">
+	 
+	 <div class="arlo-essential-wireless-video-doorbell navigation-dropdown__product-card 1 ">
+	 <a data-gtmdata="{&amp;#34;id&amp;#34;:&amp;#34;arlo-essential-wireless-video-doorbell&amp;#34;,&amp;#34;childID&amp;#34;:&amp;#34;arlo-essential-wireless-video-doorbell&amp;#34;,&amp;#34;name&amp;#34;:&amp;#34;Arlo Essential Video Doorbell Wire-Free&amp;#34;,&amp;#34;price&amp;#34;:0,&amp;#34;category&amp;#34;:&amp;#34;video&amp;#34;}" href="https://bdfz-003.sandbox.us01.dx.commercecloud.
+rs">
+                                        <span class="title">Related Articles</span>
+                                    </div> 
+                                    
+                                </div> 
+                            </div> 
+                            
+                        </section>
+                        <section class="two-bg-section">
+                            <div class="col blue-gradient">
+                                <div>
+                                    <h1>Arlo Community</h1>
+                                    <p>Learn from other Arlo users like you and experts that are offering up best practices and answering some common questions. Get involved and suggest your own topics to discuss as well.</p>
+                                    <a class="link" href="https://community.arlo.com/" target="_blank">Ask the Community<span class="ico-wrap"><span class="icon-arrow"></span></span></a>
+                                </div>
+                            </div>
+                            <div class="col green-gradient">
+                                <div>
+                                    <h1>Contact Us</h1>
+                                    <p style="height: 72px;">Have additional questions? Try our live chat or give us a call. Our team of Arlo experts is ready to answer your questions and help in any way that we can.</p>
+                                    <a class="link" href="https://www.arlo.com/en-us/support/contact.aspx" target="_blank">Contact Support <span class="ico-wrap"><span class="icon-arrow"></span></span></a>
+                                </div>
+                            </div>
+                        </section>
+                    </main>
+                    
+                   
+                   
+                <script type="text/javascript">
+                const ifrm = document.getElementById('promo-signup-footer');
+                const frmMessage = document.getElementById('formMessage');
+                function updateMessage(e) {
+                    const iBody = $('#promo-signup-footer').contents().find('body');
+                    var win = ifrm.contentWindow;
+                    var doc = ifrm.contentDocument ? ifrm.contentDocument : ifrm.contentWindow.document;
+                    if (doc.getElementById('result'))
+                    {
+                        var result = doc.getElementById('result').innerHTML;
+                        if (result) {
+                            result = result.replace(/(\r\n|\n|\r)/gm, "");
+                            if (result != '') {
+                                frmMessage.innerHTML = result;
+                            } else {
+                                frmMessage.innerHTML = 'Thank you for signing up.';
+                            }
+                        } else {
+                        }
+                    }
+                }
+                ifrm.addEventListener('load', updateMessage);
+                </script>
+                
+                
+           
+                
+                <script type="text/javascript">
+                var scrollTop = '';
+                var newHeight = '100';
+                $(window).bind('scroll', function () {
+                    scrollTop = $(window).scrollTop();
+                    newHeight = scrollTop + 100;
+                });
+                $('.popup-trigger').click(function (e) {
+                    e.stopPropagation();
+                    //$('.popup').after('<div class="page-cover"></div>');
+                    $('<div class="page-cover"></div>').insertAfter($('.popup'));
+                    
+                    if (jQuery(window).width() < 767) {
+                        $(this).after($(".popup"));
+                        $('.popup').show().addClass('popup-mobile').css('top', 0);
+                        $('html, body').animate({
+                            scrollTop: $('.popup').offset().top
+                        }, 500);
+                    } else {
+                        $('.popup').removeClass('popup-mobile').css('top', newHeight).toggle();
+                    }
+                    ;
+                });
+             //hamburger
+             $('.header__mobile-hamburger').click(function() {
+                 $('.ext-webkit').toggleClass('no-scroll');
+                 $('.header__container').toggleClass('menu-open');
+                 $('.header__mobile-hamburger').toggleClass('active');
+             });
+                
+                $('.sbutton1').click(function (e) {
+                    $('.popup').hide();
+                });
+                
+                
+                $('.popup').click(function (e) {
+                    e.stopPropagation();
+                });
+                
+                counterthumbsup = function() {
+                    $('.popup2').show();
+                    var value = $('#word_count2').val();
+                    
+                    if (value.length == 0) {
+                        $('#word_left2').html(500);
+                        return;
+                    }
+                    
+                    var regex = /\s+/gi;
+                    var words = value.length;
+                    if (words <= 500) {
+                        $('#display_count2').text(words);
+                        $('#word_left2').html(500 - words)
+                    } else {
+                        if (e.which !== 8)
+                            e.preventDefault();
+                    }
+                };
+                counter = function() {
+                    $('.popup').show();
+                    var value = $('#word_count').val();
+                    
+                    if (value.length == 0) {
+                        $('#word_left').html(500);
+                        return;
+                    }
+                    
+                    var regex = /\s+/gi;
+                    var words = value.length;
+                    if (words <= 500) {
+                        $('#display_count').text(words);
+                        $('#word_left').html(500 - words)
+                    } else {
+                        if (e.which !== 8)
+                            e.preventDefault();
+                    }
+                };
+                $(document).ready(function() {
+                    $('#count').click(counter);
+                    $('#word_count').change(counter);
+                    $('#word_count').keydown(counter);
+                    $('#word_count').keypress(counter);
+                    $('#word_count').keyup(counter);
+                    $('#word_count').blur(counter);
+                    $('#word_count').focus(counter);     
+                    $('#word_count2').change(counterthumbsup);
+                    $('#word_count2').keydown(counterthumbsup);
+                    $('#word_count2').keypress(counterthumbsup);
+                    $('#word_count2').keyup(counterthumbsup);
+                    $('#word_count2').blur(counterthumbsup);
+                    $('#word_count2').focus(counterthumbsup);     
+                    
+                    
+                    
+                });
+                
+                function loadpopup()
+                {
+                    try
+                    {
+                        
+                        var v = viewpopup;
+                        var modal = document.getElementById('myModalforcomment');
+                        var winH = $(window).height()/2;
+                        
+                        
+                        if (v == true)
+                        {
+                            
+                            if(modal != null)
+                            {
+                                $('<div class="page-cover"></div>').insertAfter($('.popup'));
+                                window.scrollTo(0, 100);
+                                modal.style.display = "block";                           
+                                modal.style.postion = "absolute";
+                                mod
+71456966000/ArloSupportArticleV2/Support/images/arlop/united-states.svg?orgId=00D0z000000Epbg" height="50" width="50">
+                                            
+                                        </span>
+                                        <span>United States (English)</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="footer__utilities-col legal-text col-lg-6 col-md-7 col-sm-12">
+                                <div class="footer__utilities-copyright">
+                                    Copyright © 2025 Arlo. All rights reserved.&nbsp;   
+                                </div>
+                                <ul class="footer__utilities-links">
+                                    <li class="footer__utilities-link">
+                                        <a class="legal-text" href="https://www.arlo.com/en-us/about/privacy-policy/" title="Privacy Policy">Privacy Policy</a> 
+                                    </li>
+                                    <li class="footer__utilities-link">
+                                        <a class="legal-text" href="https://www.arlo.com/en-us/about/terms-and-conditions/default.aspx" title="Terms of Use">Terms of Use</a>
+                                    </li>
+                                    <li class="footer__utilities-link"> 
+                                        <a class="legal-text" href="https://www.arlo.com/en-us/gdpr.html" title="Legal">Legal</a> 
+                                    </li>
+                                    <li class="footer__utilities-link"> 
+                                        <a class="legal-text" href="https://www.arlo.com/en-us/commitment-accessibility.html" title="Accessibility">Accessibility</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="footer__utilities-col col-lg-3 col-md-5 col-sm-12">
+                                <ul class="footer__utilities-social">
+                                    <li class="footer__utilities-facebook">
+                                        <a href="https://facebook.com/ArloSmartHome" target="_blank" title="Facebook">
+                                            <svg height="24px" viewBox="0 0 24 24" width="24px">
+                                                <g fill="none" fill-rule="evenodd">
+                                                    <path d="M-1140-616H300V84h-1440z" fill="#384952"></path>
+                                                    <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.971H15.83c-1.491 0-1.956.93-1.956 1.886v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073" fill="currentColor"></path>
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li class="footer__utilities-instagram">
+                                        <a href="https://www.instagram.com/arlosmarthome" target="_blank" title="Instagram"><svg fill="currentColor" height="21" viewBox="0 0 20 21" width="20" xmlns="https://www.w3.org/2000/svg">
+                                                <path d="M10 1.88c2.67 0 2.986.01 4.04.058.976.044 1.505.207 1.858.344a3.1 3.1 0 011.15.746c.35.35.566.682.748 1.148.137.352.3.88.344 1.854.048 1.052.058 1.368.058 4.033 0 2.666-.01 2.981-.058 4.034-.045.973-.207 1.502-.345 1.854a3.091 3.091 0 01-.748 1.148c-.35.349-.683.565-1.15.746-.352.137-.881.3-1.856.344-1.055.048-1.37.058-4.041.058-2.67 0-2.987-.01-4.04-.058-.976-.044-1.505-.207-1.858-.344a3.098 3.098 0 01-1.15-.746 3.092 3.092 0 01-.748-1.148c-.137-.352-.3-.88-.344-1.854-.048-1.053-.058-1.368-.058-4.034 0-2.665.01-2.98.058-4.033.045-.974.207-1.502.344-1.854.182-.466.399-.798.748-1.148.35-.349.684-.565 1.15-.746.353-.137.882-.3 1.857-.344C7.014 1.89 7.33 1.88 10 1.88zM10 .08c-2.716 0-3.056.012-4.123.06C4.813.19 4.086.358 3.45.605a4.903 4.903 0 00-1.772 1.152A4.892 4.892 0 00.525 3.525C.278 4.16.109 4.885.06 5.948.011 7.012 0 7.352 0 10.063c0 2.711.011 3.051.06 4.116.049 1.063.218 1.788.465 2.423a4.892 4.892 0 001.153 1.768 4.902 4.902 0 001.772 1.152c.636.247 1.363.415 2.427.464 1.067.048 1.407.06 4.123.06s3.056-.012 4.123-.06c1.064-.049 1.791-.218 2.427-.464a4.902 4.902 0 001.772-1.152 4.893 4.893 0 001.153-1.768c.247-.635.416-1.36.465-2.423.048-1.065.06-1.405.06-4.116 0-2.71-.012-3.05-.06-4.115-.049-1.063-.218-1.788-.465-2.423a4.893 4.893 0 00-1.153-1.768A4.903 4.903 0 0016.55.605C15.914.358 15.187.19 14.123.141 13.056.093 12.716.081 10 .081zm0 4.856a5.13 5.13 0 00-5.135 5.126A5.13 5.13 0 0010 15.19a5.13 5.13 0 005.135-5.127A5.13 5.13 0 0010 4.937zm0 8.454a3.33 3.33 0 01-3.333-3.328A3.33 3.33 0 0110 6.736a3.33 3.33 0 013.333 3.327A3.33 3.33 0 0110 13.391zm6.538-8.656a1.199 1.199 0 11-2.398-.002 1.199 1.199 0 012.398.002z" fill="currentColor"></path>
+                                            </svg></a>
+                                    </li>
+                                    <li class="footer__utilities-twitter">
+                                        <a href="https://twitter.com/ArloSmartHome" target="_blank" title="Twitter">
+                                            <svg height="18px" viewBox="0 0 24 18" width="24px">
+                                                <g fill="none" fill-rule="evenodd">
+                                                    <path d="M-1265-619H175V81h-1440z" fill="#384952"></path>
+                                                    <path d="M24 2.14a9.852 9.852 0 01-2.468 2.347c.012.132.017.328.017.591 0 1.22-.193 2.435-.578 3.65a12.752 12.752 0 01-1.761 3.494 14.092 14.092 0 01-2.807 2.959c-1.087.86-2.395 1.543-3.93 2.054-1.533.51-3.173.765-4.92.765-2.75 0-5.268-.677-7.553-2.038.356.038.753.056 1.189.056 2.283 0 4.318-.646 6.106-1.94-1.067-.02-2.02-.322-2.863-.906-.843-.588-1.42-1.335-1.735-2.244.334.047.646.07.929.07.436 0 .867-.052 1.293-.155-1.137-.216-2.078-.738-2.824-1.569-.748-.827-1.12-1.79-1.12-2.888v-.057a5.195 5.195 0 002.224.576 4.673 4.673 0 01-1.598-1.618 4.14 4.14 0 01-.595-2.164c0-.826.222-1.588.67-2.293 1.228 1.397 2.722 2.516 4.486 3.355a14.59 14.59 0 005.655 1.4 4.728 4.728 0 01-.122-1.042c0-1.256.483-2.327 1.44-3.213.96-.885 2.118-1.33 3.48-1.33 1.423 0 2.62.48 3.594 1.436A10.157 10.157 0 0023.332.34c-.377 1.078-1.098 1.91-2.163 2.502A10.521 10.521 0 0024 2.14z" fill="currentColor"></path>
+                                                </g>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li class="footer__utilities-youtube">
+                                        <a href="https://youtube.com/ArloSmartHome" target="_blank" title="Youtube">
+                                            <svg height="18px" viewBox="0 0 24 18" width="24px">
+                                                <g fill="none" fill-rule="evenodd">
+                                                    <path d="M-1327-618H113V82h-1440z" fill="#384952"></path>
+                                                    <path d="M24 9v9H0V0h24z"></path>
+                                                    <path d="M9.522 12.32V5.129l6.484 3.608-6.484 3.583zM23.76 3.883s-.234-1.763-.954-2.54C21.894.323 20.871.319 20.402.259 17.043 0 12.005 0 12.005 0h-.01S6.957 0 3.598.259c-.469.06-1.491.065-2.404 1.084-.72.777-.954 2.54-.954 2.54S0 5.954 0 8.025v1.942c0 2.07.24 4.142.24 4.142s.234 1.763.954 2.54c.913 1.02 2.112.987 2.646 1.094C5.76 17.939 12 18 12 18s5.043-.008 8.402-.267c.469-.06 1.492-.065 2.404-1.084.72-.777.954-2.54.954-2.54s.24-2.071.24-4.142V8.025c0-2.07-.24

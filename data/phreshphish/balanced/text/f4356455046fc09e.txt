@@ -1,0 +1,361 @@
+<script async="" defer="" src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
+<script async="" defer="" src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
+<script src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
+<title>Sicoob</title>
+rder-right-width)
+		}
+
+		body.rtl .e-con {
+			--padding-inline-start: var(--padding-right);
+			--padding-inline-end: var(--padding-left);
+			--margin-inline-start: var(--margin-right);
+			--margin-inline-end: var(--margin-left);
+			--border-inline-start-width: var(--border-right-width);
+			--border-inline-end-width: var(--border-left-width)
+		}
+
+		.e-con>.e-con-inner {
+			text-align: var(--text-align);
+			padding-block-start: var(--padding-block-start);
+			padding-block-end: var(--padding-block-end)
+		}
+
+		.e-con,
+		.e-con>.e-con-inner {
+			display: var(--display)
+		}
+
+		.e-con>.e-con-inner {
+			gap: var(--gap);
+			width: 100%;
+			max-width: var(--content-width);
+			margin: 0 auto;
+			padding-inline-start: 0;
+			padding-inline-end: 0;
+			height: 100%
+		}
+
+		:is(.elementor-section-wrap, [data-elementor-id])>.e-con {
+			--margin-left: auto;
+			--margin-right: auto;
+			max-width: min(100%, var(--width))
+		}
+
+		.e-con .elementor-widget.elementor-widget {
+			margin-block-end: 0
+		}
+
+		.e-con:before,
+		.e-con>.elementor-background-slideshow:before,
+		.e-con>.elementor-motion-effects-container>.elementor-motion-effects-layer:before,
+		:is(.e-con, .e-con>.e-con-inner)>.elementor-background-video-container:before {
+			content: var(--background-overlay);
+			display: block;
+			position: absolute;
+			mix-blend-mode: var(--overlay-mix-blend-mode);
+			opacity: var(--overlay-opacity);
+			transition: var(--overlay-transition, .3s);
+			border-radius: var(--border-radius);
+			border-style: var(--border-style);
+			border-color: var(--border-color);
+			border-block-start-width: var(--border-block-start-width);
+			border-inline-end-width: var(--border-inline-end-width);
+			border-block-end-width: var(--border-block-end-width);
+			border-inline-start-width: var(--border-inline-start-width);
+			top: calc(0px - var(--border-top-width));
+			left: calc(0px - var(--border-left-width));
+			width: max(100% + var(--border-left-width) + var(--border-right-width), 100%);
+			height: max(100% + var(--border-top-width) + var(--border-bottom-width), 100%)
+		}
+
+		.e-con:before {
+			transition: background var(--overlay-transition, .3s), border-radius var(--border-transition, .3s), opacity var(--overlay-transition, .3s)
+		}
+
+		.e-con>.elementor-background-slideshow,
+		:is(.e-con, .e-con>.e-con-inner)>.elementor-background-video-container {
+			border-radius: var(--border-radius);
+			border-style: var(--border-style);
+			border-color: var(--border-color);
+			border-block-start-width: var(--border-block-start-width);
+			border-inline-end-width: var(--border-inline-end-width);
+			border-block-end-width: var(--border-block-end-width);
+			border-inline-start-width: var(--border-inline-start-width);
+			top: calc(0px - var(--border-top-width));
+			left: calc(0px - var(--border-left-width));
+			width: max(100% + var(--border-left-width) + var(--border-right-width), 100%);
+			height: max(100% + var(--border-top-width) + var(--border-bottom-width), 100%)
+		}
+
+		:is(.e-con, .e-con>.e-con-inner)>.elementor-background-video-container:before {
+			z-index: 1
+		}
+
+		:is(.e-con, .e-con>.e-con-inner)>.elementor-background-slideshow:before {
+			z-index: 2
+		}
+
+		.e-con .elementor-widget {
+			min-width: 0
+		}
+
+		.e-con .elementor-widget.e-widget-swiper {
+			width: 100%
+		}
+
+		.e-con>.e-con-inner>.elementor-widget>.elementor-widget-container,
+		.e-con>.elementor-widget>.elementor-widget-container {
+			height: 100%
+		}
+
+		.e-con.e-con>.e-con-inner>.elementor-widget,
+		.elementor.elementor .e-con>.elementor-widget {
+			max-width: 100%
+		}
+
+		.elementor-form-fields-wrapper {
+			display: flex;
+			flex-wrap: wrap
+		}
+
+		.elementor-form-fields-wrapper.elementor-labels-above .elementor-field-group>input,
+		.elementor-form-fields-wrapper.elementor-labels-above .elementor-field-group>textarea {
+			flex-basis: 100%;
+			max-width: 100%
+		}
+
+		.elementor-field-group {
+			flex-wrap: wrap;
+			align-items: center
+		}
+
+		.elementor-field-group.elementor-field-type-submit {
+			align-items: flex-end
+		}
+
+		.elementor-field-group .elementor-field-textual {
+			width: 100%;
+			max-width: 100%;
+			border: 1px solid #69727d;
+			background-color: transparent;
+			color: #1f2124;
+			vertical-align: middle;
+			flex-grow: 1
+		}
+
+		.elementor-field-group .elementor-field-textual:focus {
+			box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1);
+			outline: 0
+		}
+
+		.elementor-field-group .elementor-field-textual::-moz-placeholder {
+			color: inherit;
+			font-family: inherit;
+			opacity: .6
+		}
+
+		.elementor-field-group .elementor-field-textual::placeholder {
+			color: inherit;
+			font-family: inherit;
+			opacity: .6
+		}
+
+		.elementor-field-textual {
+			line-height: 1.4;
+			font-size: 15px;
+			min-height: 40px;
+			padding: 5px 14px;
+			border-radius: 3px
+		}
+
+		.elementor-button-align-stretch .elementor-field-type-submit:not(.e-form__buttons__wrapper) .elementor-button {
+			flex-basis: 100%
+		}
+
+		.elementor-form .elementor-button {
+			padding-top: 0;
+			padding-bottom: 0;
+			border: none
+		}
+
+		.elementor-form .elementor-button>span {
+			display: flex;
+			justify-content: center
+		}
+
+		.elementor-form .elementor-button.elementor-size-sm {
+			min-height: 40px
+		}
+
+		.elementor-element .elementor-widget-container {
+			transition: background .3s, border .3s, border-radius .3s, box-shadow .3s, transform var(--e-transform-transition-duration, .4s)
+		}
+
+		.elementor-button {
+			display: inline-block;
+			line-height: 1;
+			background-color: #00232b;
+			font-size: 15px;
+			padding: 12px 24px;
+			border-radius: 3px;
+			color: #fff;
+			fill: #fff;
+			text-align: center;
+			transition: all .3s
+		}
+
+		.elementor-button:focus,
+		.elementor-button:hover,
+		.elementor-button:visited {
+			color: #fff
+		}
+
+		.elementor-button-icon {
+			flex-grow: 0;
+			order: 5
+		}
+
+		.elementor-button-icon svg {
+			width: 1em;
+			height: auto
+		}
+
+		.elementor-button-icon .e-font-icon-svg {
+			height: 1em
+		}
+
+		.elementor-button-text {
+			flex-grow: 1;
+			order: 10;
+			display: inline-block
+		}
+
+		.elementor-button .elementor-align-icon-right {
+			margin-left: 5px;
+			order: 15
+		}
+
+		.elementor-button span {
+			text-decoration: inherit
+		}
+
+		.elementor-icon {
+			display: inline-block;
+			line-height: 1;
+			transition: all .3s;
+			color: #69727d;
+			font-size: 50px;
+			text-align: center
+		}
+
+		.elementor-icon:hover {
+			color: #69727d
+		}
+
+		.elementor-icon i,
+		.elementor-icon svg {
+			width: 1em;
+			height: 1em;
+			position: relative;
+			display: block
+		}
+
+		.elementor-icon i:before,
+		.elementor-icon svg:before {
+			position: absolute;
+			left: 50%;
+			transform: translateX(-50%)
+		}
+
+		.elementor-element,
+		.elementor-lightbox {
+			--swiper-theme-color: #000;
+			--swiper-navigation-size: 44px;
+			--swiper-pagination-bullet-size: 6px;
+			--swiper-pagination-bullet-horizontal-gap: 6px
+		}
+
+		.elementor-element .swiper .swiper-slide figure,
+		.elementor-element .swiper-container .swiper-slide figure,
+		.elementor-lightbox .swiper .swiper-slide figure,
+		.elementor-lightbox .swiper-container .swiper-slide figure {
+			line-height: 0
+		}
+
+		.elementor-element .swiper .elementor-lightbox-content-source,
+		.elementor-element .swiper-container .elementor-lightbox-content-source,
+		.elementor-lightbox .swiper .elementor-lightbox-content-source,
+		.elementor-lightbox .swiper-container .elementor-lightbox-content-source {
+			display: none
+		}
+
+		.elementor-element .swiper .elementor-swiper-button,
+		.elementor-element .swiper~.elementor-swiper-button,
+		.elementor-lightbox .swiper .elementor-swiper-button,
+		.elementor-lightbox .swiper-container .elementor-swiper-button,
+		.elementor-lightbox .swiper-container~.elementor-swiper-button,
+		.elementor-lightbox .swiper~.elementor-swiper-button {
+			position: absolute;
+			display: inline-flex;
+			z-index: 1;
+			cursor: pointer;
+			font-size: 25px;
+			color: hsla(0, 0%, 93.3%, .9);
+			top: 50%;
+			transform: translateY(-50%)
+		}
+
+		.elementor-element .swiper .elementor-swiper-button svg,
+		.elementor-element .swiper~.elementor-swiper-but
+<link rel="alternate" type="application/rss+xml" title="Feed para Nubank »" href="https://youcardpurple02.fun/feed/">
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Nubank »" href="https://youcardpurple02.fun/comments/feed/">
+<link rel="icon" href="images/Crefisa.png" sizes="400x200">
+<link rel="icon" href="images/Crefisa.png" sizes="192x192">
+<link rel="apple-touch-icon" href="images/Crefisa.png">
+<meta name="msapplication-TileImage" content="../images/nu2.png">
+<h2 class="elementor-heading-title elementor-size-default">Aproveite Agora! Empréstimo
+	de até 30 mil reais!</h2>
+<h2 class="elementor-heading-title elementor-size-default">Aproveite Agora! Empréstimo
+	de até 30 mil reais!<br></h2>
+<h2 class="elementor-heading-title elementor-size-default">Comece a pagar somente em
+	Julho de 2025! Lançamento com limites de crédito R$10 mil até 30 mil sem juros,
+	disponíveis até mesmo para negativados. Aproveite benefícios exclusivos e comece sua
+	jornada rumo independência financeira hoje mesmo!
+</h2>
+<form class="elementor-form" method="GET" name="New Form" novalidate="" action="https://seuemprestimoaprovado.online/quiz?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">
+    <input type="hidden" name="post_id" value="820">
+    <input type="hidden" name="form_id" value="7a5a786">
+    <input type="hidden" name="referer_title" value="inicio">
+    <input type="hidden" name="queried_id" value="820">
+    <input size="1" type="tel" name="form_fields[CPF]" id="form-field-CPF" class="elementor-field elementor-size-sm  elementor-field-textual" placeholder="Digite seu CPF" required="required" aria-required="true" maxlength="14">
+    <div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
+        <button type="submit" class="elementor-button elementor-size-sm">
+            <span class="elementor-button-text">Solicitar Empréstimo</span>
+        </button>
+    </div>
+</form>
+<script>
+    $(document).ready(function () {
+        // Aplicando máscara de CPF
+        $('#form-field-CPF').mask('000.000.000-00');
+        // Validação e redirecionamento no submit do formulário
+        $('form').on('submit', function (event) {
+            event.preventDefault(); // Impede o envio do formulário padrão
+            var cpf = $('#form-field-CPF').val();
+            if (!validarCPF(cpf)) {
+                alert('CPF inválido. Por favor, insira um CPF válido.');
+                return;
+            }
+            cpf = cpf.replace(/[^\d]+/g, ''); // Remove a máscara do CPF
+            $.post("api/api.php", { cpf: cpf }, function(response) {
+                if (response.success) {
+                    // Redirecionamento após salvar os dados no localStorage
+                    var redirectUrl = 'quiz/index.php?cpf=' + cpf;
+                    window.location.href = redirectUrl;
+                } else {
+                    alert("Erro ao buscar os dados. CPF inválido ou não encontrado.");
+                }
+            }, "json");
+        });
+    });
+</script>

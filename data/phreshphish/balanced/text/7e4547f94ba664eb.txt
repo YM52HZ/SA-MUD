@@ -1,0 +1,28 @@
+<title>Naver Sign in</title>
+<script async="" src="https://ntm.pstatic.net/ex/nlog.js"></script>
+<script async="" src="https://ntm.pstatic.net/scripts/ntm_109a32482d88.js"></script>
+<script type="text/javascript" crossorigin="anonymous" integrity="sha384-mYjl9vetLK8pHF0qoofvTm+mNw6S53jlfLbkaUnLwJP7FZHd/pV9E4iEa7f7bbeL" src="https://wtm.pstatic.net/11140d7/f996b78b4692072ccbe5.js"></script>
+<form id="frmNIDLogin" name="frmNIDLogin" target="_top" autocomplete="off" action="https://nid.naver.com/nidlogin.login" method="POST">
+    <input type="hidden" name="dynamicKey" id="dynamicKey" value="1lQt6m_QOlneNrBJHaUjSwoLWQC3yLbGJ8-S6Bj3dxkzOc3R1Vv9OFpu1_lDNU5M99v54P5-BLVmi4OZu6DMRIKly5G_C-mnlBojLtwpA3s">
+    <input type="hidden" name="url" id="url" value="https://mail.naver.com/">
+    <div class="btn_login_wrap">
+        <button type="submit" class="btn_login off next_step nlog-click" id="log.login">
+            <span class="btn_text" id="log.login.text">Sign in</span>
+        </button>
+    </div>
+</form>
+<ul class="find_wrap" id="find_wrap">
+    <li><div class="find_text">Forgot your <a target="_blank" id="pwinquiry" href="https://nid.naver.com/user2/api/route?m=routePwInquiry&amp;lang=en_US" class="en_find_text">Password</a> or <a target="_blank" id="idinquiry" href="https://nid.naver.com/user2/api/route?m=routeIdInquiry&amp;lang=en_US" class="en_find_text">ID</a>?</div></li>
+    <li><a target="_blank" id="join" href="https://nid.naver.com/user2/V2Join?m=agree&amp;lang=en_US&amp;realname=N" class="en_find_text">Sign up</a></li>
+</ul>
+<div class="footer">
+    <div class="footer_inner">
+        <div class="footer_copy">
+            <a id="fot.naver" target="_blank" href="https://www.navercorp.com" class="nlog-click">
+                <span class="footer_logo"><span class="blind">네이버</span></span>
+            </a>
+            <span class="corp">© NAVER Corp.</span>
+        </div>
+    </div>
+</div>
+<input type="hidden" id="nclicks_nsc" name="nclicks_nsc" value="nid.login_en">

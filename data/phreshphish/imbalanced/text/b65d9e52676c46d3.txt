@@ -1,0 +1,767 @@
+<html lang="en" class=" usa-js-loading"><head>
+    <title>Population Clock: World</title>
+            <meta charset="UTF-8">
+	<link rel="stylesheet" href="./css/main.min.css" media="screen">
+	<link rel="stylesheet" href="./css/population_counter.min.css" media="screen">
+	<link rel="stylesheet" href="./css/population_on_date.min.css" media="screen">
+	<link rel="stylesheet" href="./css/population_growth.min.css" media="screen">
+	<link rel="stylesheet" href="./css/population_pyramid.min.css" media="screen">
+	<link rel="stylesheet" href="./css/populous_density.min.css" media="screen">
+	<link rel="stylesheet" href="./css/world.min.css" media="all">
+	<link rel="stylesheet" href="./css/world.print.min.css" media="print">
+
+
+	<!-- external libraries -->
+	<link rel="stylesheet" href="./js/jquery-ui.custom/css/custom-theme/jquery-ui.custom.min.css" media="screen">
+
+<iframe src="javascript:void(0)" title="" role="presentation" style="width: 0px; height: 0px; border: 0px; display: none;"></iframe><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-CSLL4ZEK4L&amp;cx=c&amp;gtm=45je58d1v9126890571za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105033766~105033768~105103161~105103163~105231383~105231385"></script><script src="./js/jquery-1.8.3.min.js" type="text/javascript"></script>
+<script src="./js/jquery-ui-1.9.2.custom/js/jquery-ui-1.9.2.custom.min.js" type="text/javascript"></script>
+<script src="./js/jquery-ui-themes-1.10.0/themes/base/jquery-ui.css" type="text/javascript"></script>
+
+
+	<script src="./js/raphael/raphael-min.js" type="text/javascript"></script>
+
+	<!-- raphael.export required for svg-to-png -->
+	<script src="./js/raphael/raphael.export.min.js" type="text/javascript"></script>
+
+	<!-- g.raphael required for charting libraries -->
+	<script src="./js/raphael/g.raphael.min.js" type="text/javascript"></script>
+	<script src="./js/raphael/g.line.min.js" type="text/javascript" charset="utf-8"></script>
+
+	<!-- custom objects -->
+	<script src="./js/main.min.js" type="text/javascript"></script>
+	<script src="./js/api.min.js" type="text/javascript"></script>
+	<script src="./js/animator.min.js" type="text/javascript"></script>
+	<script src="./js/counter.min.js" type="text/javascript"></script>
+	<script src="./js/odometer.min.js" type="text/javascript"></script>
+	<script src="./js/html_progress_bar.min.js" type="text/javascript"></script>
+	<script src="./js/linechart_with_overlay.min.js" type="text/javascript"></script>
+	<script src="./js/tabbed_table.min.js" type="text/javascript"></script>
+	<script src="./js/population.js" type="text/javascript" charset="utf-8"></script>
+	<script src="./js/slider.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="./js/pyramid_graph.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="./js/share.min.js" type="text/javascript"></script>
+
+	<script src="https://www.census.gov/popclock/population_counters/population_counters_controller.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://www.census.gov/popclock/population_on_date/population_on_date_controller.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://www.census.gov/popclock/population_growth/population_growth_controller.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://www.census.gov/popclock/population_pyramid/population_pyramid_controller.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://www.census.gov/popclock/most_populous/most_populous_controller.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://www.census.gov/popclock/highest_density/highest_density_controller.min.js" type="text/javascript" charset="utf-8"></script>
+
+	<script type="text/javascript">
+	var config = {"component_dividing_header":"Annual Population Estimates","learn_more_link_label":"Learn More","share_link_label":"Download and Share","view_data_table_link_label":"View Data Table","embed_world_footnotes":{"world_counter":{"label":"World Population","content":"<p>World Population Clock Source: U.S. Census Bureau, International Database (demographic data) and USA Trade Online (trade data).<\/p>\r\n\t\t\t\t<p>Populations shown for the Most Populous Countries and on the world map are projected to July 1, 2025.<\/p>\r\n                                <p>To learn more about world population projections, go to <a href=\"https:\/\/www.census.gov\/data\/data-tools\/population-clock\/world-notes.html\">Notes on the World Population Clock<\/a>.<\/p>\r\n                                <p>To learn more about international trade data, go to <a href=\"https:\/\/www.census.gov\/foreign-trade\/guide\/index.html\">Guide to Foreign Trade Statistics<\/a>.<\/p>\r\n\t\t\t\t<p>Coordinated Universal Time (UTC) is the equivalent of Eastern Standard Time (EST) plus 5 hours or Eastern Daylight Saving Time (EDT) plus 4 hours.<\/p>\r\n                               <p>Boundaries and place names depicted in this map reflect U.S. government policy wherever possible. For more information, please visit the <a href=\"https:\/\/www.nga.mil\/resources\/US_Board_on_Geographic_Names_.html\" target=\"_blank\">U.S. Board on Geographic Names (Foreign Names Committee)<\/a> and the <a href=\"https:\/\/geodata.state.gov\/geonetwork\/srv\/eng\/catalog.search#\/home\" target=\"_blank\">U.S. Department of State (Office of the Geographer and Global Issues)<\/a>.\r\n<\/p>\r\n"}},"world_footnotes":{"label":"About the Population Clock and Population Estimates","map":{"label":"Source and Notes","content":"<p>Source: U.S. Census Bureau, <a href=\"https:\/\/www.census.gov\/programs-surveys\/international-programs\/about\/idb.html\">International Database<\/a> (demographic data) and <a href=\"http:\/\/usatrade.census.gov\/\">USA Trade Online<\/a> (trade data).<\/p>\r\n\t\t\t\t<p>Populations shown for the Most Populous Countries and on the world map are projected to July 1, 2025.<\/p>\r\n\r\n                                <p>To learn more about world population projections, go to <a href=\"https:\/\/www.census.gov\/data\/data-tools\/population-clock\/world-notes.html\">Notes on the World Population Clock<\/a>.<\/p>\r\n                                <p>To learn more about international trade data, go to <a href=\"https:\/\/www.census.gov\/foreign-trade\/guide\/index.html\">Guide to Foreign Trade Statistics<\/a>.<\/p>\r\n\r\n\r\n\r\n\r\n\t\t\t\t<p>All trade figures are in U.S. dollars on a nominal basis.<\/p>\r\n\t\t\t\t<p>Coordinated Universal Time (UTC) is the equivalent of Eastern Standard Time (EST) plus 5 hours or Eastern Daylight Saving Time (EDT) plus 4 hours.<\/p>\r\n                               <p>Boundaries and place names depicted in this map reflect U.S. government policy wherever possible. For more information, please visit the <a href=\"https:\/\/www.nga.mil\/resources\/US_Board_on_Geographic_Names_.html\" target=\"_blank\">U.S. Board on Geographic Names (Foreign Names Committee)<\/a> and the <a href=\"https:\/\/geodata.state.gov\/geonetwork\/srv\/eng\/catalog.search#\/home\" target=\"_blank\">U.S. Department of State (Office of the Geographer and Global Issues)<\/a>.\r\n <\/p>"},"country":{"label":"Source and Notes","content":"<p>Source: U.S. Census Bureau, <a href=\"https:\/\/www.census.gov\/programs-surveys\/international-programs\/about\/idb.html\">International Database<\/a> (demographic data) and <a href=\"http:\/\/usatrade.census.gov\">USA Trade Online<\/a> (trade data); Central Intelligence Agency, The World Fact Book (country reference maps).<\/p>\r\n\t\t\t\t<p>This application presents data for 228 countries and areas of the world with a 2025 population of 5,000 or more. For eleven of those countries and areas, only demographic data are presented. <\/p>\r\n\t\t\t\t<p>\"Data not available\" indicates that data are not available from this application.  In such instances, data may be availab
+       padding: 0 0 0 16px !important;
+        margin: 0 !important;
+        min-width: 150px !important;
+    }
+
+    header.hdr-primary>nav>div>a,
+    header.hdr-primary>nav>div>a>img {
+        padding: 0 !important;
+        margin: 0 !important;
+        border-style: none !important;
+        background: transparent !important;
+        text-decoration: none !important;
+    }
+
+    header.hdr-primary>nav>div>a {
+        box-sizing: border-box !important;
+        cursor: pointer !important;
+        text-decoration: none !important;
+    }
+
+    header.hdr-primary>nav>div>a>img {
+        width: 86px !important;
+        height: 33.62px !important;
+        margin-left: 15px !important;
+    }
+    hr.blue-line {
+   /* border-top-width: 2px;*/
+   /* border-color: #d0dce1;*/
+    margin: 0px;
+    border-bottom: #d0dce1 1px solid;
+    
+    }
+    
+</style>
+<button class="cb-header-skip-nav sr-only sr-only-focusable">Skip to main content</button>
+<header class="hdr-primary">
+    <nav>
+        <!--  <div><a href="https://www.census.gov" id="census-home-link"><img src="https://data.census.gov/cedsci/img/census-logo-white.25c8cb29.svg" alt="United States Census Bureau" title="U.S. Census Bureau"></a></div> 
+          <div><a href="https://www.census.gov" id="census-home-link"><img src="https://www.census.gov/main/.in/USCENSUS_IDENTITY_SOLO_White_2in_TM.svg" alt="United States Census Bureau" title="U.S. Census Bureau"></a></div>
+    -->
+        <div><a href="https://www.census.gov" id="census-home-link"><img src="/main/img/USCENSUS_IDENTITY_SOLO_BLACK_1.5in_R_no_padding.svg" alt="United States Census Bureau" title="U.S. Census Bureau"></a></div>
+    </nav>
+</header>
+<hr class="blue-line">
+<a class="sr-only" tabindex="-1" id="cb-after-header-anchor">end of header</a>
+<noscript><img src="https://www.census.gov/akam/13/pixel_23a21e37?a=dD1kZmNlZjY4MDM0YjUxYjFlM2UyOGFjNjY0ZGNmNTdjMGJhMTEyZWNmJmpzPW9mZg==" style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript>
+
+
+
+<script type="text/JavaScript" src="./js/akey.min.js"></script>
+<script>
+function roundPlaces(value, decimals)
+{
+
+    var result;
+    result=Number(Math.round(value+'e'+decimals)+'e-'+decimals);
+    if (result.toString().indexOf(".")==-1)
+      result+=".0";
+
+    return result;
+} // roundPlaces()
+
+
+function roundPlaces2(value, decimals)
+{
+    var result;
+    var _value=value.replace("$", "");
+    var suffix="";
+
+    if (_value.indexOf("B")>0)
+    {
+      suffix="B";
+      _value=_value.replace("B", "");
+    }
+    else if (_value.indexOf("M")>0)
+    {
+      suffix="M";
+      _value=_value.replace("M", "");
+    }
+    else if (_value.indexOf("K")>0)
+    {
+      suffix="K";
+      _value=_value.replace("K", "");
+    }
+
+    if (_value.indexOf(".")==-1)
+      _value+=".0";
+    else
+        {
+      _value=d3.round(_value, 1);
+          if (_value.toString().indexOf(".")==-1)
+            _value+=".0";
+        }
+
+    result="$"+_value;
+    if (suffix!="")
+      result+=suffix;
+
+    return result;
+} // roundPlaces2()
+
+
+function roundGoodsCurrency(value)
+{
+  var result="";
+  var _value;
+  var suffix="";
+
+  if (value>1000000000000)
+  {
+    suffix="T";
+    _value=d3.round((value/1000000000000), 1);
+  }
+  else if (value>1000000000)
+  {
+    suffix="B";
+    _value=d3.round((value/1000000000), 1);
+  }
+  else if (value>1000000)
+  {
+    suffix="M";
+    _value=d3.round((value/1000000), 1);
+  }
+  else if (value>1000)
+  {
+    suffix="K";
+    _value=d3.round((value/1000), 1);
+  }
+  else
+  {
+    _value=d3.round(value, 1);
+  }
+
+  if (_value.toString().indexOf(".")==-1)
+    _value+=".0";
+  result="$"+_value+suffix;
+
+  return result;
+} // roundGoodsCurrency()
+
+
+
+$(document).ready(function(){
+
+    var API_naics_error = 0;
+     var API_pop_error = 0;
+     var API_trade_error = 0;
+
+    $('#world-select').change(function(e) {
+        window.location.href =  'https://www.census.gov/popclock/world/' + this.options[this.selectedIndex].value.toLowerCase();
+    });        
+
+    $('#map-search').change(function(e) {
+
+        that = this;
+        if (typeof window._census_.countries !== 'undefined') {
+            country = window._census_.countries.filter(function(d){
+                return d.value == that.value;
+            });        
+        }
+
+        if ( !!country[0].data_available ) {
+            window.location.href =  'https://www.census.gov/popclock/world/' + this.value.toLowerCase();
+        } else {
+            this.value = null;
+        }
+
+    });    
+
+    $('.share').click(function(){
+        $('#social').toggle();
+    })
+        $("#close").click(function ( ) {
+        $('#social').toggle();    
+    });
+    $('#world-select').selectize({create: true,
+    sortField: 'text'});
+
+    var percent = d3.format('.1%');
+    var currency = d3.format('$.3s');
+
+    var pop_format = function(number){
+                var prefix = d3.formatPrefix(number);
+                var roundedNumber = d3.round(prefix.scale(number),1);
+                return roundedNumber.toFixed(1) + prefix.symbol;
+    };
+
+    var pop_format_y_axis = function(number){
+        var prefix = d3.formatPrefix(number);
+        var roundedNumber = d3.round(prefix.scale(number),1);
+
+        if ( (roundedNumber=="1")||(roundedNumber=="2") ) 
+           roundedNumber+=".0";
+
+        if (prefix.symbol=="M")
+          return roundedNumber + prefix.symbol;
+        else
+          return roundedNumber + "0" + prefix.symbol;
+      };
+
+var pop_format_y_axis2 = function(value){
+  var result="";
+  var _value;
+  var suffix="";
+
+  if (value>=1000000000000)
+  {
+    suffix="T";
+    _value=d3.round((value/1000000000000), 1);
+    if (_value.toString().indexOf(".")==-1)
+      _value+=".0";
+  }
+  else if (value>=1000000000)
+  {
+    suffix="B";
+    _value=d3.round((value/1000000000), 1);
+    if (_value.toString().indexOf(".")==-1)
+      _value+=".0";
+  }
+  else if (value>=1000000)
+  {
+    suffix="M";
+    _value=d3.round((value/1000000), 1);
+    if (_value.toString().indexOf(".")==-1)
+      _value+=".0";
+  }
+  else if (value>=1000)
+  {
+    suffix="K";
+    _value=d3.round((value/1000), 1);
+    if (_value.toString().indexOf(".")==-1)
+      _value+=".0";
+  }
+  else
+  {
+    _value=d3.round(value, 1);
+  }
+
+  result=_value+suffix;
+
+  return result;
+};
+
+
+   var us_pop_format = d3.format('.4s',1);
+   function round(number){
+      var rounded = d3.round(number,1);
+      return rounded;
+   };
+       
+
+    var url = {
+                "pop"  : "https://www.census.gov/popclock/apiData_pop.php",
+                "trade": "https://www.census.gov/popclock/apiData_trade.php",
+                "naics": "https://www.census.gov/popclock/apiData_naics.php"
+    };
+  
+    var export_data = {
+                         get : "EXPALL2024,IMPALL2024,EXPALL2015"
+                        ,SCHEDULE : "4621"
+                        ,key : key
+                    };
+
+    var pop_data = {
+                         get : "POP,AREA_KM2,MPOP,FPOP,TFR"
+                        ,key : key
+                        ,YR : "2025" // updated in SVN-96
+                        ,FIPS : "rs"
+                    };
+
+    var us_pop = {
+                         get : "POP,AREA_KM2,MPOP,FPOP,TFR"
+                        ,key : key
+                        ,YR : "2025"
+                        ,FIPS : "US"
+                    };
+
+
+    var projected_pop_data = {
+                         get : "POP"
+                        ,key : key
+                        ,YR : "2020:2060"
+                        ,FIPS : "rs"
+                    };
+
+    var pop_returnedData = {
+                         get : "POP,MPOP0_4,MPOP5_9,MPOP10_14,MPOP15_19,MPOP20_24,MPOP25_29,MPOP30_34,MPOP35_39,MPOP40_44,MPOP45_49,MPOP50_54,MPOP55_59,MPOP60_64,MPOP65_69,MPOP70_74,MPOP75_79,MPOP80_84,MPOP85_89,MPOP90_94,MPOP95_99,MPOP100_,FPOP0_4,FPOP5_9,FPOP10_14,FPOP15_19,FPOP20_24,FPOP25_29,FPOP30_34,FPOP35_39,FPOP40_44,FPOP45_49,FPOP50_54,FPOP55_59,FPOP60_64,FPOP65_69,FPOP70_74,FPOP75_79,FPOP80_84,FPOP85_89,FPOP90_94,FPOP95_99,FPOP100_"
+                        ,key : key
+
+$5.0B</text></g><g class="tick" style="opacity: 1;" transform="translate(0,167.8861141995603)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">$10.0B</text></g><g class="tick" style="opacity: 1;" transform="translate(0,126.82917129934043)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">$15.0B</text></g><g class="tick" style="opacity: 1;" transform="translate(0,85.77222839912058)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">$20.0B</text></g><g class="tick" style="opacity: 1;" transform="translate(0,44.71528549890072)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">$25.0B</text></g><g class="tick" style="opacity: 1;" transform="translate(0,3.6583425986808638)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: end;" x="-9" y="0">$30.0B</text></g><path class="domain" d="M0,0H0V250H0"></path></g><g class="legend"><rect x="10" width="10" y="280" height="10" class="exports"></rect><rect x="70" width="10" y="280" height="10" class="imports"></rect><text class="legend" x="25" y="288">Exports</text><text class="legend" x="85" y="288">Imports</text></g></g><g class="line" transform="translate(50,10)"><path class="exports" d="M410,245.80777239736406L364.4721630666261,245.29699583798833L318.9443261332522,237.21695225300067L273.4164891998783,200.25047069584795L227.76391846668693,212.19151967711554L182.23608153331304,203.9469081883892L136.70824459993915,197.2746435618227L91.18040766656526,193.44728401821675L45.5278369333739,203.57312953283017L0,194.8880094407124" marker-end="url(#callout-exports)"></path></g><g class="line" transform="translate(50,10)"><path class="imports" d="M410,225.5724488826522L364.4721630666261,213.1065698706983L318.9443261332522,145.58763632570458L273.4164891998783,57.69230769230768L227.76391846668693,132.01546186834844L182.23608153331304,104.30526603520315L136.70824459993915,104.64070572569334L91.18040766656526,125.03040653172879L45.5278369333739,141.281282550027L0,128.48776693307715" marker-end="url(#callout-imports)"></path></g></svg></div>
+    </div>
+    <div class="chart-wrapper">
+      <div class="component-header horizontal-gradient outset">
+        <h4>Top Exported Goods by U.S. State or Territory</h4>
+      </div>
+      <div id="bar" class="chart trade">
+        <div id="bar-1"><h5>north carolina</h5><svg width="460" height="80"><g transform="translate(40,0)"><g class="bars"><rect class="bar" x="0" y="57.46478873239436" width="0.19286449057086968" height="10.140845070422534"></rect><rect class="bar" x="0" y="34.92957746478873" width="0.766361937850838" height="10.140845070422534"></rect><rect class="bar" x="0" y="12.394366197183098" width="380" height="10.140845070422534"></rect><text x="0.19286449057086968" y="66.53521126760563">$34.2K</text><text x="0.766361937850838" y="43.99999999999999">$135.8K</text><text x="380" y="21.464788732394364">$67.3M</text></g><g class="x axis" transform="translate(0, 80)"></g><g class="y axis"><g class="tick" style="opacity: 1;" transform="translate(0,62.535211267605625)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">medical equipment &amp; supplies</text></g><g class="tick" style="opacity: 1;" transform="translate(0,39.99999999999999)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">basic chemicals</text></g><g class="tick" style="opacity: 1;" transform="translate(0,17.464788732394364)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">pharmaceuticals &amp; medicines</text></g><path class="domain" d="M-6,0H0V80H-6"></path></g></g></svg></div>
+        <div id="bar-2"><h5>california</h5><svg width="460" height="80"><g transform="translate(40,0)"><g class="bars"><rect class="bar" x="0" y="57.46478873239436" width="28.38494638481516" height="10.140845070422534"></rect><rect class="bar" x="0" y="34.92957746478873" width="66.97367998576428" height="10.140845070422534"></rect><rect class="bar" x="0" y="12.394366197183098" width="122.87676890962334" height="10.140845070422534"></rect><text x="28.38494638481516" y="66.53521126760563">$5.0M</text><text x="66.97367998576428" y="43.99999999999999">$11.9M</text><text x="122.87676890962334" y="21.464788732394364">$21.8M</text></g><g class="x axis" transform="translate(0, 80)"></g><g class="y axis"><g class="tick" style="opacity: 1;" transform="translate(0,62.535211267605625)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">pharmaceuticals &amp; medicines</text></g><g class="tick" style="opacity: 1;" transform="translate(0,39.99999999999999)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">medical equipment &amp; supplies</text></g><g class="tick" style="opacity: 1;" transform="translate(0,17.464788732394364)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">navigational/measuring/medical/control instrument</text></g><path class="domain" d="M-6,0H0V80H-6"></path></g></g></svg></div>
+        <div id="bar-3"><h5>new york</h5><svg width="460" height="80"><g transform="translate(40,0)"><g class="bars"><rect class="bar" x="0" y="57.46478873239436" width="9.900164613143371" height="10.140845070422534"></rect><rect class="bar" x="0" y="34.92957746478873" width="12.736477498528918" height="10.140845070422534"></rect><rect class="bar" x="0" y="12.394366197183098" width="209.72158633712988" height="10.140845070422534"></rect><text x="9.900164613143371" y="66.53521126760563">$1.8M</text><text x="12.736477498528918" y="43.99999999999999">$2.3M</text><text x="209.72158633712988" y="21.464788732394364">$37.2M</text></g><g class="x axis" transform="translate(0, 80)"></g><g class="y axis"><g class="tick" style="opacity: 1;" transform="translate(0,62.535211267605625)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">pharmaceuticals &amp; medicines</text></g><g class="tick" style="opacity: 1;" transform="translate(0,39.99999999999999)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">navigational/measuring/medical/control instrument</text></g><g class="tick" style="opacity: 1;" transform="translate(0,17.464788732394364)"><line x2="-6" y2="0"></line><text dy=".32em" style="text-anchor: start;" x="-9" y="0" transform="translate(9, -11.070422535211268)">foods, nesoi</text></g><path class="domain" d="M-6,0H0V80H-6"></path></g></g></svg></div>
+      </div>
+    </div>
+  </div>
+</div>
+        
+<div class="chart-container">
+  <h3>Population</h3>
+  <div class="chart-world container vertical-gradient shadow beveled default-border">
+    <div class="chart-wrapper ">
+      <div class="component-header horizontal-gradient outset">
+        <h4>Current and Projected Population</h4>
+      </div>
+      <div id="line" class="chart"><svg width="500" height="300"><g transform="translate(50,20)"><g class="lines"></g><g class="x axis" transform="translate(0, 240)"><g class="tick" style="opacity: 1;" transform="translate(0,0)"><line y2="6" x2="0"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">2020</text></g><g class="tick" style="opacity: 1;" transform="translate(51.27104722792608,0)"><line y2="6" x2="0"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">2025</text></g><g class="tick" style="opacity: 1;" transform="translate(102.51403148528405,0)"><line y2="6" x2="0"></line><text dy=".71em" style="text-anchor: middle;" y="9" x="0">2030</text></g><g class
+l">
+                    <ul class="legal-menu">
+                    <li><a href="https://www.census.gov/quality/">Information Quality</a></li>
+                    <li><a href="https://www.census.gov/datalinkage/">Data Linkage Infrastructure</a></li>
+                    <li><a href="https://www.census.gov/privacy/">Data Protection and Privacy Policy</a></li>
+                    <li><a href="https://www.census.gov/about/policies/privacy/privacy-policy.html#accessibility">Accessibility</a></li>      
+                    <li><a href="https://www.census.gov/foia/">FOIA</a></li>
+                    <li><a href="https://www.oig.doc.gov/Pages/default.aspx">Inspector General</a></li>
+                    <li><a href="https://www.commerce.gov/cr/reports-and-resources/no-fear-act">No FEAR Act</a></li>
+                    <li><a href="https://www.commerce.gov/">U.S. Department of Commerce</a></li>
+                    <li><a href="https://www.usa.gov/">USA.gov</a></li>
+                        
+                    </ul>
+                   
+                   </div>
+                   <hr class="foot-line">
+                   <p class="foot_bottom_tagline">Measuring America's People and Economy</p>
+                   </div> 
+                </div> <!-- end class=footerbotom -->
+            </div> <!-- end class=foot_bottom_links -->
+        </div> <!-- end class=grid_footer_links -->
+    </div>
+</footer> <!-- end class=footer -->
+
+<div id="ratingTool"><!-- START Rating Tool -->
+
+
+<div id="ratingtooljquery"><script type="text/javascript" src="https://www.census.gov/ratingtool/js/jquery-1.4.2.min.js"></script></div>
+
+
+<script id="ratingtooljs" type="text/javascript" src="/ratingtool/js/ratingtool.js"></script> 
+
+
+ <style>
+ 
+ *::before,
+*::after {
+  box-sizing: content-box !important; 
+}
+ 
+ 
+ 
+ /*prevent scrollbar in IE10 from covering tool*/
+html {
+   -ms-overflow-style: scrollbar;
+}
+/*thumbs div*/
+#thumbs_div {
+	display: none;
+}
+#ratingtooljquery center{
+	
+	position: relative;
+	top: 15px;
+	right: 34px;
+	
+}
+
+.rate-ratingtool_div { 
+    position:fixed;
+    right:0.2%;
+    bottom:0.5%;
+    margin: 0;
+    width:174px;
+    height:56px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    background-size:100%;
+    cursor: default;
+    z-index:100;
+   /*border: 1px solid lightgrey;*/
+   padding: 12px;
+   box-shadow: -2px -4px 12px 0px #D1D1D1;
+   box-sizing: content-box;
+   background-color: white;
+}
+
+.rate-WasThisPageHelpful_div{
+/*     position:absolute; */
+    top:0px;
+    bottom:-0.5%;
+    left:0px;
+    right:-1px;
+    height:85%;
+    width:85%;
+    margin:auto;
+    text-align:left;
+    background: #fff;
+    padding: 5px;
+    box-sizing: content-box;
+}
+.rate-WasThisPageHelpfulText{
+    font-family: "Roboto", "Roboto Bold";
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 22px;
+    color: #333333;
+    font-style: normal;
+    position: relative;
+   /* top: 11;
+    left: 6;*/
+}
+
+
+.yes-no-box{
+    padding-top: 3px;
+}
+
+.YesNoText{
+    font-family: "Roboto";
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    color: #333333;
+    cursor: pointer;
+}
+
+
+.YesNoText:hover{
+	
+	border-bottom: 2px solid #333333;
+	
+	
+}
+
+.thumbs-valign {
+  	vertical-align: middle;
+/*   	padding-left:1.4em; */
+  	cursor: pointer;
+  	box-sizing: content-box;
+}
+.thumbs-valign:focus{
+  	vertical-align: middle;
+  	padding-left:1.4em;
+  	cursor: pointer;
+        /*outline: 1px dotted #036391;*/
+}
+
+.thumbs-valign:hover{
+	filter: drop-shadow(0px 3px 3px rgba(0, 0, 0, 0.4)); 
+	
+}
+
+#thumbsdown{
+    padding-left:1.4em;
+}
+
+.NoThanks:focus{
+        outline: 1px dotted #036391;
+}
+
+#RatingToolSubmit:focus{
+        outline: 1px dotted #036391;
+}
+
+/*****Popup******/
+#popupRating {
+	position:fixed;
+	right:0.2%;
+	bottom:0.5%;
+	margin:0;
+	width: 293px;
+	height: 263px;
+	font-family:'Roboto';
+	box-sizing: border-box;
+	box-shadow: -2px -4px 12px 0px #D1D1D1;
+	background-color:white;
+	cursor: default;
+	z-index:100;
+	display: none;
+	font-weight: 700;
+	font-size: 15px;
+}
+
+#popupRatingHeadingContainer{
+	padding-left: 12px;
+	padding-top: 12px;
+}
+#popupRatingHeading {
+	font-family: "Arial-BoldMT", "Arial Bold", "Arial";
+    font-weight: 700;
+    font-style: normal;
+    font-size: 18px;
+    text-decoration: none;
+    color: #3d6eb1;
+    margin-bottom: 10px;
+}
+
+#RatingTool_textarea {
+	position: absolute;
+	left: 8.5px;
+	top: 109px;
+	width:260px;
+	height:127px;
+	font-family: "Roboto";
+	line-height: 20px;
+	font-weight: 400;
+	font-size: 16px;
+	color:  #333333;
+	text-align: left;
+	box-sizing: border-box;
+	border:solid 1px #7E99A6;
+	outline: none;
+	padding:5px;
+}
+
+textarea#RatingTool_textarea:focus { 
+        border: 2px solid #2492FF; 
+} 
+
+#RatingTool_textarea::-webkit-input-placeholder {
+	color: rgba(204,204,204,1);
+}
+#RatingTool_textarea:-moz-placeholder { /* Firefox 18- */
+	color: rgba(204,204,204,1); 
+}
+#RatingTool_textarea::-moz-placeholder {  /* Firefox 19+ */
+	color: rgba(204,204,204,1);
+}
+#RatingTool_textarea:-ms-input-placeholder {
+	color: rgba(204,204,204,1); 
+}
+
+#popupRatingContainer{
+	
+	border-width: 0px;
+	left: 9px;
+	top: -72px;
+	width: 274px;
+	height:350px;
+	overflow-x: hidden;
+	text-align: center;
+	position: absolute;
+	overflow:hidden;
+}
+#RatingToolSubmit{
+    position: absolute;
+    right: 6px;
+    bottom: 23px;
+    width: 100px;
+    height: 38px;
+    background: inherit;
+    background-color: #2B74B7;
+    box-sizing: border-box;
+    box-shadow: none;
+    font-family: "Roboto";
+    font-weight: 700;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 20px;
+    color: #ffffff ;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+   /* outline: none;*/  /*removes blue glow around submit*/
+}
+#RatingToolSubmit:active {
+}
+
+#RatingToolSubmit:hover {
+	background-color: #2340AA;
+	color: #ffffff;
+	border: 2px solid #2340AA;
+	
+}
+
+.NoThanks {
+    border: 2px solid #2B74B7;
+    position: absolute;
+    left: 11px;
+    top: 289px;
+    width: 107px;
+    height: 34px;
+    font-family: "Roboto";
+    font-weight: 700;
+    font-style: normal;
+    font-size: 14px;
+    color: #2B74B7;
+    cursor:pointer;
+    line-height: 35px;
+}
+
+.NoThanks:hover{
+	
+	background-color: #2340AA;
+	color: #ffffff;
+	border: 2px solid #2340AA;
+	
+}
+
+#rate-CharCounter {
+	color: #000000;
+	cursor: pointer;
+	font-family: "Roboto";
+	font-size: 12px;
+	font-weight: 400;
+	left: 8px;
+	position: absolute;
+	top: 240px;
+	
+}
+
+
+/*thank you div*/
+.rate-thankyou_div { 
+    position:fixed;
+    right:0.2%;
+    bottom:0.5%;
+    margin:0;
+    width:250px;
+    height:85px;
+    background-color: white;
+    box-shadow: -2px -4px 12px 0 #D1D1D1;
+    background-size:100%;
+    cursor: default;
+    display: none; 
+    z-index:100;
+}
+
+.rate-comments-suggestions, #linkcomments{
+	
+	color: #2B74B7;
+	border: none;
+	position: relative;
+	top: 15px;
+	left: 2px;
+	font-size: 15px;
+	font-weight: bold;
+	font-family: Roboto;
+	
+}
+
+#linkcomments:hover{
+	
+	text-decoration: underline;
+	color: #2340AA;
+}
+
+.rate-thankyouforfeedback_div{
+    position:absolute;
+    top:0px;
+    bottom:0px;
+    left:0px;
+    right:0px;
+    height:100%;
+    width:100%;
+    
+    text-align:left;
+    padding: 12px;
+}
+.rate-thankyouText{
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 15px;
+    color: #333333;
+    font-style: normal;
+    display:inline-block;
+    line-height: 22px;
+}
+
+/* x to close feedback form*/
+#closeX{
+	position: relative;
+	top: -18px;
+	right:-14px;
+	float:right;
+	vertical-align:top;
+	color:#333333;
+	text-align:center;
+	font-size:17px;
+	font-weight:400;
+	cursor:pointer;
+	z-index: 1;
+	padding: 30px;
+}
+#closeXX{	
+	
+	position: relative;
+	top: 11px;
+	right: 11px;
+	float:right;
+	vertical-align:top;
+	color:#333333;
+	text-align:center;
+	font-size:17px;
+	/*font-weight:700;*/
+	cursor:pointer;
+	z-index: 1;
+}
+
+/* x to close thumbs*/
+#CloseThumbs{
+	
+	position: relative;
+	bottom: 9px;
+/* 	right: -6px; */
+	float:right;
+	vertical-align:top;

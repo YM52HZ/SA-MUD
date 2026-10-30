@@ -1,0 +1,441 @@
+<script src="https://www.googletagmanager.com/gtag/js?id=AW-697054184&amp;cx=c&amp;gtm=4e58k1"></script>
+<script src="https://connect.facebook.net/en_US/sdk.js?hash=3971978eb07c613f75cd89f9da14b0e6" async="" crossorigin="anonymous"></script>
+<script src="https://connect.facebook.net/signals/config/114017142333016?v=2.9.225&amp;r=stable&amp;domain=www.threedayrule.com&amp;hme=3d54ce6fd3d1c49c2c5a1c077deeae25962d09eced833b49457e6337402d21c8&amp;ex_m=84%2C145%2C126%2C18%2C119%2C59%2C40%2C120%2C65%2C58%2C133%2C73%2C13%2C83%2C26%2C114%2C105%2C63%2C66%2C113%2C130%2C92%2C135%2C7%2C3%2C4%2C6%2C5%2C2%2C74%2C82%2C136%2C210%2C157%2C53%2C215%2C212%2C213%2C46%2C172%2C25%2C62%2C219%2C218%2C160%2C28%2C52%2C8%2C55%2C78%2C79%2C80%2C85%2C109%2C27%2C24%2C112%2C108%2C107%2C127%2C64%2C129%2C128%2C42%2C110%2C51%2C102%2C12%2C132%2C37%2C201%2C203%2C167%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C69%2C75%2C77%2C90%2C118%2C121%2C38%2C91%2C19%2C17%2C96%2C60%2C31%2C123%2C122%2C124%2C115%2C20%2C30%2C50%2C89%2C131%2C29%2C182%2C153%2C259%2C199%2C143%2C185%2C178%2C87%2C111%2C68%2C100%2C45%2C39%2C98%2C99%2C104%2C49%2C14%2C106%2C97%2C56%2C41%2C93%2C44%2C47%2C0%2C81%2C134%2C1%2C103%2C11%2C101%2C9%2C48%2C76%2C54%2C125%2C57%2C95%2C72%2C71%2C43%2C116%2C70%2C67%2C61%2C94%2C86%2C35%2C117%2C32%2C88%2C10%2C137" async=""></script>
+<title>Three Day Rule | Modern Matchmaking</title>
+<script>
+  var moeDataCenter = "dc_4";
+  var moeAppID = "CT5IDJMIC8E70NHLBLLY2A0Y";
+  var sdkVersion = "2";
+  !function(e,n,i,t,a,r,o,d){if(!moeDataCenter||!moeDataCenter.match(/^dc_[0-9]+$/gm))return console.error("Data center has not been passed correctly. Please follow the SDK installation instruction carefully.");var s=e[a]=e[a]||[];if(s.invoked=0,s.initialised>0||s.invoked>0)return console.error("MoEngage Web SDK initialised multiple times. Please integrate the Web SDK only once!"),!1;e.moengage_object=a;var l={},g=function n(i){return function(){for(var n=arguments.length,t=Array(n),a=0;a<n;a++)t[a]=arguments[a];(e.moengage_q=e.moengage_q||[]).push({f:i,a:t})}},u=["track_event","add_user_attribute","add_first_name","add_last_name","add_email","add_mobile","add_user_name","add_gender","add_birthday","destroy_session","add_unique_user_id","update_unique_user_id","moe_events","call_web_push","track","location_type_attribute","identifyUser","getUserIdentities"],m={onsite:["getData","registerCallback"]};for(var c in u)l[u[c]]=g(u[c]);for(var v in m)for(var f in m[v])null==l[v]&&(l[v]={}),l[v][m[v][f]]=g(v+"."+m[v][f]);r=n.createElement(i),o=n.getElementsByTagName("head")[0],r.async=1,r.src=t,o.appendChild(r),e.moe=e.moe||function(){return(s.invoked=s.invoked+1,s.invoked>1)?(console.error("MoEngage Web SDK initialised multiple times. Please integrate the Web SDK only once!"),!1):(d=arguments.length<=0?void 0:arguments[0],l)},r.addEventListener("load",function(){if(d)return e[a]=e.moe(d),e[a].initialised=e[a].initialised+1||1,!0}),r.addEventListener("error",function(){return console.error("Moengage Web SDK loading failed."),!1})}(window,document,"script","https://cdn.moengage.com/release/"+moeDataCenter+"/versions/"+sdkVersion+"/moe_webSdk.min.latest.js","Moengage");
+  
+  Moengage = moe({
+    app_id: moeAppID,
+    debug_logs: 0
+  });
+</script>
+<script async="" src="https://cdn.moengage.com/release/dc_4/versions/2/moe_webSdk.min.latest.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const efField = document.getElementById("ef_transaction_id");
+    function getCookie(name) {
+      const match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+      return match ? decodeURIComponent(match[2]) : null;
+    }
+    function setCookie(name, value, days = 30) {
+      const expires = new Date(Date.now() + days * 864e5).toUTCString();
+      document.cookie = `${name}=${encodeURIComponent(value)}; path=/; expires=${expires}`;
+    }
+    function setTransactionId(tid) {
+      if (efField) efField.value = tid;
+      setCookie('ef_tid', tid);
+    }
+    const savedTid = getCookie('ef_tid');
+    if (savedTid) {
+      // Use stored cookie value
+      EF.getAdvertiserTransactionId(1)
+        .then(function (tid) {
+          // In case EF provides a newer or cleaner value
+          setTransactionId(tid);
+        })
+        .catch(function (err) {
+          console.warn("EF.getAdvertiserTransactionId failed:", err);
+          setTransactionId(savedTid); // fallback to cookie value
+        });
+    } else {
+      // First-time visitor, trigger EF.click to register transaction
+      EF.click({
+        offer_id: EF.urlParameter('oid'),
+        affiliate_id: EF.urlParameter('affid'),
+        source_id: EF.urlParameter('source_id'),
+        sub1: EF.urlParameter('sub1'),
+        sub2: EF.urlParameter('sub2'),
+        sub3: EF.urlParameter('sub3'),
+        sub4: EF.urlParameter('sub4'),
+        sub5: EF.urlParameter('sub5'),
+        uid: EF.urlParameter('uid'),
+        transaction_id: EF.urlParameter('_ef_transaction_id'),
+      }).then(function (tid) {
+        setTransactionId(tid);
+      }).catch(function (error) {
+        console.error("EF.click failed:", error);
+      });
+    }
+  });
+</script>
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="Three Day Rule | Modern Matchmaking" name="title">
+<meta content="Three Day Rule | Modern Matchmaking" property="og:title">
+<meta content="https://prod.threedayrule.com/assets/homepage_bg/default_new_meta_image-9f67e4bd4ec65cac6d160953d11a7f57789adb1ff3e47fb0c6d02777c661be0f.png" property="og:image">
+<meta content="https://www.threedayrule.com/" property="og:url">
+<meta content="571183976235335" property="fb:app_id">
+<meta content="Matchmaking with Three Day Rule is the best way to skip the apps and meet quality dates.  Sign up to meet your Matchmaker today!" property="og:description">
+<meta property="og:url" content="https://www.threedayrule.com">
+<link href="https://www.threedayrule.com" rel="canonical">
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="JwVpGkjIcldjk//Ne6SeP9qUW5kEFJ6W6FyBa8HCqIkY8HvvE6BV1gKDpAvTUDljyqg2UFZ5HOeBMak0ctmTCA==">
+<div class="header">
+<div class="wrapper">
+<a class="logo" href="/">
+<div class="logo_image"></div>
+<div class="logo_text">
+<div class="logo_title">
+<span class="word">
+Three
+</span>
+<span class="word">
+Day
+</span>
+<span class="word">
+Rule
+</span>
+</div>
+<div class="logo_subtitle">Modern Matchmaking</div>
+</div>
+</a>
+<a class="signup_modal_link mobile_nav_cta content_mobile" href="/signup">Sign Up</a>
+<div class="main_nav">
+<div class="links_nav"><div class="new_header">
+<a id="what_we_offer_link" href="/what_we_offer">What We Offer</a>
+<a class="success_stories_link" href="/testimonials">Success Stories</a>
+<div class="city_dropdown">
+<a id="cities_link" class="team_dropdown_link" onclick="return false;" href="#">Cities</a>
+<div class="dropdown-content">
+<a id="region-link" data-region="Boston" href="/boston-ma">Boston</a>
+<br class="content_web">
+<a id="region-link" data-region="Chicago" href="/chicago-il">Chicago</a>
+<br class="content_web">
+<a id="region-link" data-region="Dallas" href="/dallas-tx">Dallas</a>
+<br class="content_web">
+<a id="region-link" data-region="Los Angeles" href="/los-angeles-ca">Los Angeles</a>
+<br class="content_web">
+<a id="region-link" data-region="Miami" href="/miami">Miami</a>
+<br class="content_web">
+<a id="region-link" data-region="Orange County" href="/orange-county-ca">Orange County</a>
+<br class="content_web">
+<a id="region-link" data-region="New York" href="/new-york-ny">New York</a>
+<br class="content_web">
+<a id="region-link" data-region="Philadelphia" href="/philadelphia-pa">Philadelphia</a>
+<br class="content_web">
+<a id="region-link" data-region="San Diego" href="/san-diego-ca">San Diego</a>
+<br class="content_web">
+<a id="region-link" data-region="San Francisco" href="/san-francisco-ca">San Francisco</a>
+<br class="content_web">
+<a id="region-link" data-region="Silicon Valley" href="/silicon-valley-ca">Silicon Valley</a>
+<br class="content_web">
+<a id="region-link" data-region="Washington DC" href="/washington-dc">Washington DC</a>
+<br class="content_web">
+<a id="region-link" data-region="Seattle" href="/seattle">Seattle</a>
+<br class="content_web">
+</div>
+</div>
+<a class="blog_link" href="/blog">Blog</a>
+<a href="/million_dollar_matchmaking">Million Dollar</a>
+</div>
+</div>
+<div class="account_nav">
+<div class="new_account_nav">
+<a class="account_button empty" data-turbolinks="false" href="/forgot_password">Log In</a>
+<a class="account_button hollow" href="/contact">Contact Us</a>
+<a class="account_button filled signup_button" href="/signup">Sign Up</a>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="full_width_content"><div class="new_home_page">
+<div class="home_wrapper">
+<div class="home_top_section">
+<div class="home_text_content">
+<h1>Modern Matchmaking, Made For You</h1>
+<p>Ready to meet The One?</p>
+<a class="signup_modal_link apply_now_button" href="/signup">Apply Now</a>
+</div>
+<img class="home_top_image_bg_new content_web" src="">
+</div>
+<div class="home_second_section">
+<div class="press_icons boxes">
+<div class="box">
+<a href="https://www.npr.org/2019/04/24/702520833/a-love-story-that-began-with-a-matchmaker-and-a-first-date-on-npr" target="_blank">
+<div class="press-logo npr-logo"></div>
+</a>
+</div>
+<div class="box">
+<a href="https://www.menshealth.com/sex-women/a26145638/millennials-done-with-swiping-dating-apps/" target="_blank">
+<div class="press-logo mens-health-logo"></div>
+</a>
+</div>
+<div class="box">
+<a href="https://www.wsj.com/articles/matchmakers-emerge-as-an-antidote-to-the-agony-of-online-dating-11552059390" target="_blank">
+<div class="press-logo wsj-logo"></div>
+</a>
+</div>
+<div class="box">
+<a href="https://www.fastcompany.com/3051726/love-vs-tinder-why-modern-matchmakers-thrive-in-the-age-of-the-right-sw" target="_blank">
+<div class="press-logo fast-company-logo"></div>
+</a>
+</div>
+<div class="box">
+<a href="https://www.threedayrule.com/blog/5-lessons-from-three-day-rule-s-dating-episode-on-cnn" target="_blank">
+<div class="press-logo cnn-logo"></div>
+</a>
+</div>
+</div>
+</div>
+<div class="home_third_section">
+<img class="home_third_image_container" src="">
+<div class="home_third_text_content">
+<h2>When Dating Feels Like Work, We Step In</h2>
+<h3>Bringing back the human touch.</h3>
+</div>
+<div class="home_third_text_hangover_box boxes">
+<div class="box">
+<div class="statistic_box right_statistic_box">
+<h1>84%</h1>
+<h3>client satisfaction score</h3>
+</div>
+</div>
+<div class="box">
+<div class="statistic_box right_statistic_box">
+<h1>~90%</h1>
+<h3>matches approved by clients</h3>
+</div>
+</div>
+<div class="box">
+<div class="statistic_box right_statistic_box double_height">
+<h1>100%</h1>
+<h3>vetted matches</h3>
+</div>
+</div>
+<div class="box">
+<div class="statistic_box">
+<h1>250k+</h1>
+<h3>relationship-ready singles</h3>
+</div>
+</div>
+</div>
+</div>
+<div class="home_fourth_section">
+<div class="home_fourth_header">
+<p>How It Works</p>
+<h2>Start Your Journey</h2>
+</div>
+<div class="start_your_journey">
+<div class="boxes">
+<div class="box">
+<h1>1</h1>
+<h2>Meet Your Team</h2>
+<p>Get paired with your Personal Matchmaker and Coach.</p>
+<div class="content_mobile vertical_line"></div>
+</div>
+<div class="box">
+<h1>2</h1>
+<h2>Screen For Success</h2>
+<p>We screen matches based on your preferences— goals, values, lifestyle and more.</p>
+<div class="content_mobile vertical_line"></div>
+</div>
+<div class="box">
+<h1>3</h1>
+<h2>Get Date Ready</h2>
+<p>Our Dating Coaches work with you to refine your skills, so you can show up confidently and make a great impression.</p>
+<div class="content_mobile vertical_line"></div>
+</div>
+<div class="box">
+<h1 class="last_step">4</h1>
+<h2>Find The One</h2>
+<p>We help you identify your needs and build a healthy, meaningful relationship.</p>
+</div>
+</div>
+<div class="centered_cta"><a class="signup_modal_link get_started_button" href="/signup">Get Started</a></div>
+</div>
+</div>
+<div class="home_fifth_section">
+<img class="home_fifth_image_container content_mobile" src="">
+<div class="home_fifth_text_content">
+<h2>We Approach Anyone, Anywhere</h2>
+<h3>From yoga classes and Instagram to cocktail parties, we track down the best singles for you.</h3>
+<a class="signup_modal_link get_started_button" href="/signup">Get Started</a>
+</div>
+<img class="home_fifth_image_container content_web" src="">
+</div>
+<div class="home_sixth_section">
+<div class="home_sixth_header">
+<p>Customer Testimonials</p>
+<h2>Be Our Next Success Story</h2>
+</div>
+<div class="testimonials_carousel_container">
+<div class="testimonials_carousel content_web slick-initialized slick-slider" role="toolbar">
+<div aria-live="polite" class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 4050px; left: 0px;" role="listbox"><div class="testimonials_boxes boxes slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 1350px;" tabindex="-1" role="option" aria-describedby="slick-slide00">
+<div class="box">
+<div class="testimonial {'testimonial_0'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_1-3d17f5189a287f3a0d3bbf211f34115489f9cee15ce374a1656e23395537d4bf.png">
+</div>
+<p class="couple_name">Harrison &amp; Sam</p>
+<p class="status">Married</p>
+<p class="title">Three Day Rule Changed My Life!</p>
+<p class="text">My Matchmaker truly understood what I was looking for and introduced me to the most incredible man who is now my husband and life partner. The experience was seamless, personalized, and filled with genuine care. I'm forever grateful to Three Day Rule!</p>
+<p class="author">
+—
+Sam, 36
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_1'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_2-e0a51090846e0b74cbf42a470bb7700714d7fbef284fcbfd7196bd238da7f2b0.png">
+</div>
+<p class="couple_name">Veena &amp; Bryan</p>
+<p class="status">Married</p>
+<p class="title">I knew this was something special!</p>
+<p class="text">I am married to the man Three Day Rule found me and I couldn't be happier. I tell everyone about my experience because it really was everything I was hoping for. You just have to trust the process!</p>
+<p class="author">
+—
+Veena, 32
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_2'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_3-f89728ae6aaf32598bda78313e0a17380367910c3db93f639a5cb8ee9bba2629.png">
+</div>
+<p class="couple_name">Ami &amp; Art</p>
+<p class="status">Married</p>
+<p class="title">I needed someone truly spectacular. Enter Three Day Rule...</p>
+<p class="text">All it took was one match for me to get everything I could ever ask for and more. Really grateful to the Three Day Rule team! I was hesitant about taking the plunge, but grateful I jumped in!</p>
+<p class="author">
+—
+Art, 36
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_3'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_4-ec1f02569ca33721d0111928b865333a3622fdf665da8cf2e0d3488c816faa45.png">
+</div>
+<p class="couple_name">Callie &amp; Josh</p>
+<p class="status">Married</p>
+<p class="title">Thanks to Three Day Rule, I've gone on my last first date ever.</p>
+<p class="text">I learned so much about myself in my time working with them and was really impressed with how thoughtful the process was. I'm happy to say that I think, thanks to Talia and Three Day Rule, I've gone on my last first date ever.</p>
+<p class="author">
+—
+Callie, 29
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_4'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_5-d1a80beeffdab4e4e15d7fc52230c16ace80f2f896b0114f7254910145120b14.png">
+</div>
+<p class="couple_name">Ndeh &amp; Sekai</p>
+<p class="status">Married</p>
+<p class="title">I couldn't have found a more wonderful match.</p>
+<p class="text">My Matchmaker understood what I was looking for and was very intentional along the way. I am engaged to my partner and honestly couldn't have found a more wonderful match.</p>
+<p class="author">
+—
+Sekai, 37
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_5'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_6-ed25c161671a605a99a4f93a5a3b36334bf985aebf75ade6f989ca9f3e168227.png">
+</div>
+<p class="couple_name">Alyssa &amp; Geoff</p>
+<p class="status">Married</p>
+<p class="title">Thank you for all the happiness you've brought into my life!</p>
+<p class="text">My Matchmaker's high level of integrity, combined with her intuition and ability to read people makes her a complete natural at bringing two perfect matches together. Thank you for all the happiness you've brought into my life!</p>
+<p class="author">
+—
+Alyssa, 30
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_6'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_7-a624573cbb79f43656796a7c85c8191b112d2db5e39d3e7851d5561401be426d.png">
+</div>
+<p class="couple_name">Julia &amp; Dylan</p>
+<p class="status">Married</p>
+<p class="title">I met someone truly special!</p>
+<p class="text">What I’ve found with my match is so much beyond any relationship I’ve ever had. I cannot wait to start our life together, and I could not be more thankful for my Matchmaker and her partnership in this process.</p>
+<p class="author">
+—
+Dylan, 46
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_7'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_8-62177fec566844330a30d8e2c155fecd2737acb94c047ef7937f1ea79d83c7a1.png">
+</div>
+<p class="couple_name">Christine &amp; Chris</p>
+<p class="status">Married</p>
+<p class="title">My dream match!</p>
+<p class="text">The women I met were lovely, successful, and refined! My last match Christine is beyond a dream come true, because I never would have dared to dream of a woman like her...And I never would have met her if it wasn’t for Three Day Rule!</p>
+<p class="author">
+—
+Chris, 54
+</p>
+</div>
+</div>
+<div class="box">
+<div class="testimonial {'testimonial_8'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_9-5026f75c0c7e38305483be89870214f0fe06c8cded9b78ede726cf469388d903.png">
+</div>
+<p class="couple_name">Maria &amp; Don</p>
+<p class="status">Married</p>
+<p class="title">I am eternally grateful...</p>
+<p class="text">Seven months later, I am engaged to my first match and my first date and I could not be happier! I am over the moon in love with my fiancé and I owe it all to Three Day Rule. I am eternally grateful!</p>
+<p class="author">
+—
+Maria, 42
+</p>
+</div>
+</div>
+</div><div class="testimonials_boxes boxes slick-slide" data-slick-index="1" aria-hidden="true" style="width: 1350px;" tabindex="-1" role="option" aria-describedby="slick-slide01">
+<div class="box">
+<div class="testimonial {'testimonial_0'}">
+<div class="photo_testimonial">
+<img class="bubble_image" src="https://prod.threedayrule.com/assets/homepage_new/home_testimonial_4-ec1f02569ca33721d0111928b865333a3622fdf665da8cf2e0d3488c816faa45.png">
+</div>
+<p class="couple_name">Callie &amp; Josh</p>
+<p class="status">Married</p>
+<p class="title">Thanks to Three Day Rule, I've gone on my last first date ever.</p>
+<p class="text">I learned so much about myself in my time working with them and was really impressed with how thoughtful the process was. I'm happy to say that I think, thanks to Talia and Three Day Rule, I've gone on my last first date ever.</p>
+<p class="author">
+—
+Call
+<div class="footer_links content_web"><div class="link_set">
+<a data-turbolinks="false" href="/login">Log In</a>
+<a href="/terms">Terms</a>
+<a href="/privacy">Privacy</a>
+</div>
+</div>
+<title>Three Day Rule</title>
+<script>
+    function getParam(p) {
+    var match = RegExp('[?&]' + p + '=([^&]*)').exec(window.location.search);
+    return match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+    }
+</script>
+<script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '114017142333016');
+    fbq('track', 'PageView');</script>
+<iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe>

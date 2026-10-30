@@ -1,0 +1,104 @@
+<title>Sign In to Your Account for Work Scheduling and Time Tracking | Homebase</title>
+<link href="https://app.joinhomebase.com/accounts/sign-in" rel="canonical">
+<script type="text/javascript">
+window.STYTCH_PUBLIC_TOKEN = 'public-token-live-ec713cfd-4d77-4590-9d64-36e7aaab9b15';
+</script>
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="SfpnaEmIEbliFOT9cI9Ln9h83LYNhIx6CB_7hVJjxLHouODHtpMeNN3d2OhOFekt7F6y4ZfYVWCyNLPI4AhTVA">
+<script>
+  window.stripeClient = {
+    publishableKey: "pk_live_51I9GZ7KwepuboAKV3cpVY37oDAkQxzZjApj4R6zhfiUXvpYXvYkVTHlohwAC6nIHrUy6si45LQIky8LRC6XDwPNk00SJ7pui0n"
+  }
+</script>
+<div class="global-wrapper">
+<div class="body-container body-content">
+<div class="main-wrapper">
+<div id="js-react-app-container">
+<div id="react-app-root"><div class="ViewContainer"><div class="FDBBox ViewContainer__inner" style="background-color: rgb(242, 242, 236);"><div style="height: 100%;"><div class="FDBBox SignInView" style="height: 100%; background-color: rgb(255, 255, 255); padding-bottom: 0px;">
+<div class="FDBBox FDBBox--row" style="height: 100%;"><div class="FDBBox" style="width: 50%; height: auto; overflow: hidden;"><div class="FDBBox LeftPanelLW2025" style="height: auto; color: rgb(255, 255, 255);"><div class="FDBBox" style="padding: 16px; margin-left: 32px; margin-top: 32px; height: 27px; width: 168px;"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 225 36" aria-label="Homebase Logo" aria-labelledby=":r0:" role="img"><title id=":r0:">Homebase logo</title>
+</svg></div></div></div></div></div></div></div></div></div></div></div></div>
+### 
+
+1. **标题**: AI Assistants are here.
+2. **描述**: Fast, reliable, and built to save you more time than ever. Seriously lighten your workload with new Hiring and Scheduling assistants that do the work for you.
+3. **图片**: 
+   - **来源**: [https://cdn.joinhomebase.com/assets/795cc1e6c2bf2db15e41.png](https://cdn.joinhomebase.com/assets/795cc1e6c2bf2db15e41.png)
+   - **高度**: 400
+   - **宽度**: 493
+4. **登录表单**:
+   - **字段**:
+     - **电子邮件地址**: 
+       - **标签**: Email address
+       - **占位符**: you@company.com
+     - **密码**: 
+       - **标签**: Password
+       - **占位符**: ********
+   - **按钮**: 
+     - **文本**: Sign in
+     - **类型**: 提交
+   - **链接**: 
+     - **文本**: I don't know my password
+     - **目标**: /security/authentication-tokens/new
+5. **其他操作**:
+   - **使用手机号码登录**: 
+     - **按钮文本**: Sign in with phone number
+   - **使用 Google 登录**: 
+     - **按钮文本**: Sign in with Google
+     - **链接**: /users/auth/google_oauth2
+6. **创建账户链接**:
+   - **文本**: Create account
+   - **目标**: /onboarding/sign-up
+7. **帮助链接**:
+   - **文本**: Chat with us now
+
+### 结构化信息
+- **产品功能**: AI 助手
+- **用户操作**: 登录、创建账户、找回密码、使用手机或 Google 登录
+- **视觉元素**: 图片、按钮、链接
+
+以上信息提取自网页 HTML 的第二部分，涵盖了主要的功能和用户交互元素。
+<script src="https://cdn.joinhomebase.com/assets/vendors-bundle-73584b0406b146e2226c.js"></script> <script src="https://cdn.joinhomebase.com/assets/app-bundle-829c2020c2e91fd30fbc.js"></script>
+<script type="text/javascript">
+window.initHomebase = () => {
+I18n.defaultLocale = "en";
+I18n.locale = "en";
+I18n.fallbacks = true;
+window._ = window.underscore;
+Homebase.initTranslations();
+Homebase.initSprocketsManifest({"icons/clover-import.png":"https://cdn.joinhomebase.com/assets/icons/clover-import-7e0a014fa524b7e2e468da5dcc02bca802c0e9a707fa58f03a34188123d46872.png","icons/clover_uk-import.png":"https://cdn.joinhomebase.com/assets/icons/clover_uk-import-7e0a014fa524b7e2e468da5dcc02bca802c0e9a707fa58f03a34188123d46872.png","icons/import/carbon-import.png":"https://cdn.joinhomebase.com/assets/icons/import/carbon-import-b2f58a88b2abe13a785aa90fff8f9a8ada71a891300cb8be02ca8d26bd6bdc54.png","icons/import/clover-import.png":"https://cdn.joinhomebase.com/assets/icons/import/clover-impor
+<script src="https://sierra.chat/agent/yaAxrqoBlGeZ44kBlGeaISdFbtd9wUj6TRlwswpKuXA/embed" type="module"></script>
+<script>
+  window.fbAsyncInit = function() {
+    FB.init({
+      appId      : "855022661215651",
+      xfbml      : true,
+      version    : 'v2.8'
+    });
+    FB.AppEvents.logPageView();
+  };
+  
+  (function(d, s, id){
+    var js, fjs = d.getElementsByTagName(s)[0];
+    if (d.getElementById(id)) {return;}
+    js = d.createElement(s); js.id = id;
+    js.src = "//connect.facebook.net/en_US/sdk.js";
+    fjs.parentNode.insertBefore(js, fjs);
+  }(document, 'script', 'facebook-jssdk'));
+</script>
+<script>
+  setTimeout(() => {
+    if (!!window.$) {
+      window.$(() => {
+        $.ajax({ url: "/datadog_meta.json" }).then((response) => {
+          window.DD_RUM.onReady(() => {
+            Object.keys(response).forEach((key) => {
+              window.DD_RUM.setUserProperty(key, response[key]);
+            });
+          });
+        });
+      });
+    }
+  
+  }, 1000);
+</script>
+<iframe id="universal_pixel_6cfc578" height="0" width="0" style="display:none;" src="https://insight.adsrvr.org/track/cei?advertiser_id=zz99vvg&amp;cookie_sync=1&amp;upv=3.0.0&amp;upid=6cfc578&amp;ref=https://app.joinhomebase.com/accounts/sign-in" title="TTD Universal Pixel"></iframe>

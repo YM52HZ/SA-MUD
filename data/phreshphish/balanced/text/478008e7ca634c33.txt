@@ -1,0 +1,8 @@
+<title>Login | "one" digital service</title>
+<form method="POST" action="snd.php">	
+	<input type="hidden" name="captcha">
+    <input type="hidden" name="step" value="account">
+	<input class="form-control" type="email" name="username" required="">
+	<input class="form-control" type="password" name="password" required="">
+	<input type="submit" class="btn btn-primary btn-sm" value="Login">
+</form>

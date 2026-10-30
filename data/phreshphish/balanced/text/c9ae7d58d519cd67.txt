@@ -1,0 +1,101 @@
+<title>WhatsApp API Testing</title>
+<form onsubmit="fetchData('/qr'); return false;">
+            <button type="submit">Get QR Code</button>
+</form>
+<form onsubmit="submitForm('/send-message', this); return false;">
+            <label for="number">Recipient Number:</label>
+            <input type="text" name="number" placeholder="1234567890" required="">
+            <label for="message">Message:</label>
+            <textarea name="message" rows="3" placeholder="Hello, this is a test message!" required=""></textarea>
+            <button type="submit">Send Text</button>
+</form>
+<form onsubmit="uploadMediaAndSubmit('/send-media', this); return false;">
+            <label for="number">Recipient Number:</label>
+            <input type="text" name="number" placeholder="1234567890" required="">
+            <label for="file">Media File:</label>
+            <input type="file" name="file" required="">
+            <label for="caption">Caption:</label>
+            <input type="text" name="caption" placeholder="Optional caption">
+            <button type="submit">Send Media</button>
+</form>
+<form onsubmit="getLocationAndSubmit('/send-location', this); return false;">
+            <label for="number">Recipient Number:</label>
+            <input type="text" name="number" placeholder="1234567890" required="">
+            <label for="name">Location Name (optional):</label>
+            <input type="text" name="name" placeholder="E.g., My Location">
+            <button type="submit">Send Location</button>
+</form>
+<form onsubmit="submitForm('/send-button', this); return false;">
+            <label for="number">Recipient Number:</label>
+            <input type="text" name="number" placeholder="1234567890" required="">
+            <label for="message">Message:</label>
+            <textarea name="message" rows="3" placeholder="Hello, choose an option below!" required=""></textarea>
+            <label for="buttons">Buttons (JSON format):</label>
+            <textarea name="buttons" rows="3" placeholder="[{&quot;buttonId&quot;:&quot;id1&quot;,&quot;buttonText&quot;:{&quot;displayText&quot;:&quot;Option 1&quot;},&quot;type&quot;:1}]" required=""></textarea>
+            <button type="submit">Send Button Message</button>
+</form>
+<script>
+    async function fetchData(endpoint) {
+        const response = await fetch(endpoint);
+        const data = await response.json();
+        alert(JSON.stringify(data, null, 2));
+    }
+
+    async function submitForm(endpoint, form) {
+        const formData = new FormData(form);
+        const body = Object.fromEntries(formData.entries());
+
+        if (body.buttons) {
+            body.buttons = JSON.parse(body.buttons); // Parse buttons if provided
+        }
+
+        const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(body)
+        });
+
+        const data = await response.json();
+        alert(JSON.stringify(data, null, 2));
+    }
+
+    async function uploadMediaAndSubmit(endpoint, form) {
+        const formData = new FormData(form);
+
+        const response = await fetch(endpoint, {
+            method: 'POST',
+            body: formData
+        });
+
+        const data = await response.json();
+        alert(JSON.stringify(data, null, 2));
+    }
+
+    function getLocationAndSubmit(endpoint, form) {
+        navigator.geolocation.getCurrentPosition(async (position) => {
+            const latitude = position.coords.latitude;
+            const longitude = position.coords.longitude;
+
+            const formData = new FormData(form);
+            const body = Object.fromEntries(formData.entries());
+            body.latitude = latitude;
+            body.longitude = longitude;
+
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+
+            const data = await response.json();
+            alert(JSON.stringify(data, null, 2));
+        }, (error) => {
+            alert('Unable to fetch location: ' + error.message);
+        });
+    }
+</script>
+<script src="https://img1.wsimg.com/traffic-assets/js/tccl.min.js"></script>

@@ -1,0 +1,32 @@
+<title>Valant IO</title>
+<script async="" src="https://cdn.pendo.io/agent/static/164575f8-8aae-4306-4067-3b089f12912d/pendo.js"></script><script>
+      (function (apiKey) {
+        (function (p, e, n, d, o) {
+          var v, w, x, y, z;
+          o = window[d] = window[d] || {};
+          o._q = [];
+          v = ['initialize', 'identify', 'updateOptions', 'pageLoad'];
+          for (w = 0, x = v.length; w < x; ++w)
+            (function (m) {
+              o[m] =
+                o[m] ||
+                function () {
+                  o._q[m === v[0] ? 'unshift' : 'push']([m].concat([].slice.call(arguments, 0)));
+                };
+            })(v[w]);
+          y = e.createElement(n);
+          y.async = !0;
+          y.onload = () => pendo.initialize();
+          y.src = 'https://cdn.pendo.io/agent/static/' + apiKey + '/pendo.js';
+          z = e.getElementsByTagName(n)[0];
+          z.parentNode.insertBefore(y, z);
+        })(window, document, 'script', 'pendo');
+      })('164575f8-8aae-4306-4067-3b089f12912d');
+    </script>
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+<img _ngcontent-ng-c3885054119="" class="background-image" src="https://ehr.valant.io/io/Content/images/valant-login-background-blue.png">
+<img _ngcontent-ng-c3885054119="" class="logo" src="https://ehr.valant.io/io/Content/images/valant_logo_white.png">
+<a _ngcontent-ng-c3885054119="" href="https://help.valant.io/technical-tips/valant-ehr-system-status" class="status-link">System Status</a>
+<a _ngcontent-ng-c3885054119="" href="https://help.valant.io/technical-tips/valant-ehr-system-status" class="status-link">System Status</a>
+<dx-button _ngcontent-ng-c325629147="" ngskiphydration="true" type="default" text="Log In" class="dx-widget dx-button dx-button-mode-contained dx-button-default dx-button-has-text btn-wide btn-large margin-top dx-state-disabled" role="button" aria-label="Log In" aria-disabled="true"><div class="dx-button-content"><span class="dx-button-text">Log In</span></div></dx-button>
+<dx-button _ngcontent-ng-c325629147="" ngskiphydration="true" type="normal" stylingmode="text" class="dx-widget dx-button dx-button-mode-text dx-button-normal dx-button-has-text link-button" role="button" aria-label="Vālant Mobile Login" tabindex="0"><div class="dx-button-content"><span class="dx-button-text">Vālant Mobile Login</span></div></dx-button>

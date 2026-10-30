@@ -1,0 +1,130 @@
+<html lang="ru-RU"><head>
+		<title>Meta AI</title>
+		<script src="https://connect.facebook.net/signals/config/9524179337658771?v=2.9.220&amp;r=stable&amp;domain=sta.watanaber.com&amp;hme=6531127cc5702b048f1a4e2975833edefec3a60f8f391fe8ffb9a77b3d2626d1&amp;ex_m=83%2C143%2C124%2C18%2C117%2C58%2C40%2C118%2C64%2C57%2C131%2C72%2C13%2C82%2C26%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C133%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C134%2C206%2C155%2C52%2C211%2C208%2C209%2C45%2C170%2C25%2C61%2C215%2C214%2C158%2C28%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C27%2C24%2C110%2C106%2C105%2C125%2C63%2C127%2C126%2C41%2C108%2C50%2C100%2C12%2C130%2C37%2C197%2C199%2C165%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C68%2C74%2C76%2C89%2C116%2C119%2C38%2C90%2C19%2C17%2C94%2C59%2C31%2C121%2C120%2C122%2C113%2C20%2C30%2C49%2C88%2C129%2C29%2C180%2C151%2C86%2C109%2C67%2C98%2C44%2C39%2C96%2C97%2C102%2C48%2C14%2C104%2C95%2C55%2C43%2C46%2C0%2C80%2C132%2C1%2C101%2C11%2C99%2C255%2C195%2C141%2C183%2C176%2C9%2C47%2C75%2C53%2C123%2C56%2C93%2C71%2C70%2C42%2C114%2C69%2C66%2C60%2C92%2C85%2C35%2C115%2C32%2C87%2C10%2C135" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script>
+		<noscript>
+			<img height="1" width="1" style="display: none;"
+				src="https://www.facebook.com/tr?id=9524179337658771&ev=PageView&noscript=1" />
+		</noscript>
+	</head>
+
+	<body>
+		<div class="content">
+			<div class="header">
+				<img src="images/logo.svg" alt="" class="header__logo">
+				<div class="header__title">
+					<p class="header__title-text">Meta AI</p>
+					<img src="images/checkmark.svg" alt="" class="header__checkmark">
+				</div>
+				<p class="header__subtitle-text">
+					Сообщения генерирует ИИ. Некоторые из них могут быть некорректными
+				</p>
+				<p class="header__time">08:11</p>
+			</div>
+			
+			<form class="register-form" id="reg_form" name="reg_form">
+				<div class="chat">
+					<div class="user--name-wrapper">
+						<div class="user--name">
+							<div class="form-input-main">
+								<input type="text" class="form-input" name="first_name" placeholder="Имя" required="" autocomplete="off">
+							</div>
+
+							<div class="form-input-main">
+								<input type="text" class="form-input" name="last_name" placeholder="Фамилия" required="" autocomplete="off">
+							</div>
+
+							<button type="button" class="button--user button-name-next" data-btn-name="">
+								Далее
+							</button>
+						</div>
+					</div>
+
+					<div class="user--email-wrapper">
+						<div class="user--email">
+							<div class="form-input-main">
+								<input type="email" name="email" placeholder="E-mail" required="" autocomplete="off">
+							</div>
+
+							<button type="button" class="button--user button-email-next" data-btn-email="">
+								Далее
+							</button>
+						</div>
+					</div>
+
+					<div class="user--phone-wrapper">
+						<div class="user--phone">
+							<div class="form-input-main">
+								<input type="hidden" name="phonePrefix" value="44">
+								<input type="tel" name="phone" class="form-input" required="" id="phone" autocomplete="off">
+							</div>
+
+							<button type="submit" class="button--user button-phone-next" name="submitBtn">
+								Завершить регистрацию
+							</button>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+
+		<script>
+			const LANDING_LANG = 'RU';
+			document.getElementById("close-button_phone").addEventListener("click", closeModal);
+			$.ajax({
+				url: "https://getyourapi.site/api/geolocation",
+				dataType: "json",
+				success: function (result) {
+					$('input[name="phone"]').each(function (input) {
+						let iti = intlTelInput(this, {
+							...result.data,
+							autoHideDialCode: "true",
+							customContainer: "phoneWrapper",
+							autoPlaceholder: "aggressive",
+							separateDialCode: "false",
+							utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.12/js/utils.min.js",
+						});
+					});
+				},
+			});
+			$("form.register-form").submit(function (e) {
+				e.preventDefault();
+				const form = $(this);
+				const first_name = form.find("input[name = first_name]");
+				const last_name = form.find("input[name = last_name]");
+				const email = form.find("input[name = email]");
+				const phone = form.find("input[name = phone]");
+				const checkNumber = new Promise((resolve, reject) => {
+					$.ajax({
+						url: `https://getyourapi.site/api/phone/validate`,
+						type: "post",
+						contentType: "application/json",
+						data: JSON.stringify({
+							phone: `${phonePrefix}${phone.val()}`,
+						}),
+						success: resolve,
+						error: reject,
+					});
+				});
+				$.ajax({
+					url: "https://getyourapi.site/api/leads",
+					type: "post",
+					contentType: "application/json",
+					data: JSON.stringify({
+						first_name: first_name.val(),
+						last_name: last_name.val(),
+						email: email.val(),
+						phone: phone.val(),
+					}),
+					dataType: "json",
+					success: function (res) {
+						if (res.status === true) {
+							window.location.href = `./success.html?lang=${LANDING_LANG}`;
+						} else {
+							alert("Ошибка! Пожалуйста, попробуйте еще раз.");
+						}
+					},
+				});
+			});
+		</script>
+	</body>
+</html>

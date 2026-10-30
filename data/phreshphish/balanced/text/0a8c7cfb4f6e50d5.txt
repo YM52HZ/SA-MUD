@@ -1,0 +1,47 @@
+<meta rel="canonical" href="http://www.all-build.com/index.asp">
+<title>Home</title>
+<script src="https://connect.facebook.net/en_US/sdk.js?hash=4c6fcef771aa510642cf0ca3099caac0" async="" crossorigin="anonymous"></script>
+<script id="facebook-jssdk" src="//connect.facebook.net/en_US/sdk.js#xfbml=1&amp;version=v2.4"></script>
+<script language="javascript">
+		if (document.formsearch.keyword.value.length==0){
+			alert("At least one of the field should be enter a value!");
+			
+			return false;
+			}
+		</script>
+<form method="post" name="formsearch" action="ja_search.asp?kw=" style="margin-top: 0; margin-bottom: 0">
+	<input type="hidden" name="btnsubmit" value="submit">
+		<input type="text" name="keyword" size="36" class="arial11" placeholder="Please enter your Keywords!" style="border: 1px solid #ff0099; float:left; width:371px; height:41px; font:18px/39px 'Courier New', Courier, monospace; padding-left:8px; color:#000; -moz-box-shadow:2px 0.5px 3px #969696;
+		-webkit-box-shadow:2px 0.5px 3px #969696;
+		box-shadow:2px 0.5px 3px #969696; 
+		" onclick="javascript:document.formsearch.keyword.select();">					
+		<div class="buttonwrapper1" style=" width:100x; height:auto;  float:left; -moz-box-shadow:1px 1px 5px #969696;
+		-webkit-box-shadow:1px 1px 5px #969696;
+		box-shadow:1px 1px 5px #969696; 
+		 ">
+		<a class="a56" href="javascript:document.formsearch.submit();" style=" background:#ff0099; text-decoration:none; width:100px; height:41px; text-align:center;  float:left;"><span style=" font:18px/39px Arial, Helvetica, sans-serif; color:#FFF; ">
+		Search</span></a>
+		</div>
+</form>
+<img src="img/87_r2_c2.jpg" width="454" height="116">
+<img class="pic4" src="img/banner6-1.jpg" width="589" height="295">
+<img class="pic4" src="img/banner51.jpg" width="589" height="295">
+<img class="pic4" src="img/banner7-1.jpg" width="589" height="295">
+<img src="img/1_r5_c3.jpg" width="100" height="89">
+<img src="img/1_r4_c5.jpg" width="302" height="150">
+<img src="img/bg_r2_c2.jpg" width="200" height="120">
+<img src="img/bg_r2_c4.jpg" width="200" height="120">
+<img src="img/bg_r2_c6.jpg" width="200" height="120">
+<img src="images/FINAL.jpg" width="387" height="463">
+<img src="images/AC06.jpg" width="387" height="463">
+<img src="images/FINAL01.jpg" width="387" height="463">
+<img src="img/localhost 8088 all-build-2 index.asp (2)_r2_c2.jpg" width="147" height="101">
+<p>No. 8-3, Jalan Kuchai Maju 10, Kuchai Entrepreneurs'Park, Off Jalan Kuchai Lama, 58200 Kuala Lumpur. Malaysia<br>
+TEL: (6)03-7983 4030  FAX: (6)03-7982 3914  Email:<i> ab@all-build.com</i>  Website:<a href="index.asp"> http://www.all-build.com  </a><a href="http://www.akyweb.com/">Web design &amp; SEO </a>by Akyweb.com</p>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.4";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>

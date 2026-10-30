@@ -1,0 +1,63 @@
+<title>היכנס לחשבון שלך</title>
+<img alt="Microsoft" class="logo" role="img" src="https://lp.cybeready.net/beefree_images/cybeready_images/microsoft_logo.svg">
+<input aria-describedby="loginHeader usernameError" aria-label="הזן כתובת דואר אלקטרוני, מספר טלפון או שם Skype." aria-required="true" autocomplete="username" class="form-control ltr_override input ext-input text-box ext-text-box" data-report-attached="1" id="i0116" maxlength="113" name="loginfmt" placeholder="כתובת דואר אלקטרוני, מספר טלפון או שם Skype" type="email">
+<input aria-hidden="true" class="moveOffScreen" id="i0118" name="passwd" tabindex="-1" type="password">
+<input class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary" id="idSIButton9" onclick="toggleDivs()" type="button" value="הבא">
+<button aria-label="Back" class="backButton" id="idBtn_Back" onclick="backToEmail()" type="button">
+<img role="presentation" src="https://lp.cybeready.net/beefree_images/cybeready_images/microsoft_arrow_right.svg">
+</button>
+<input aria-describedby="loginHeader passwordError  " aria-label="הזן את הסיסמה עבור " aria-required="true" autocomplete="current-password" class="form-control input ext-input text-box ext-text-box" id="i0118" name="passwd" placeholder="סיסמה" tabindex="0" type="password">
+<a href="https://hr.co-il.info/p6e77bad9qc0f945410bec393c4o1af1b22f.html"><input class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary" data-report-attached="1" id="idSIButton9" type="button" value="היכנס"></a>
+<a class="footer-content ext-footer-content footer-item ext-footer-item" href="#" id="ftrTerms">תנאי שימוש</a>
+<a class="footer-content ext-footer-content footer-item ext-footer-item" href="#" id="ftrPrivacy">פרטיות וקבצי Cookie</a>
+<script>
+  function toggleDivs() {
+    const emailInput = document.getElementById('i0116');
+    const displayName = document.getElementById('displayName');
+    const email = document.getElementById('enter-email');
+    const pass = document.getElementById('enter-password');
+    const fedCredBox = document.querySelector('.promoted-fed-cred-box');
+    const wrapper = document.querySelector('.slide-wrapper');
+    const isRTL = document.body.dir === 'rtl';
+	
+	console.log('isrtl', isRTL);
+
+    if (emailInput && displayName) {
+      displayName.textContent = emailInput.value.trim();
+    }
+
+    if (isRTL) {
+      wrapper.classList.add('slide-next');
+    } else {
+      email.style.marginLeft = "-100%";
+      pass.style.marginLeft = "0%";
+    }
+      email.style.opacity = "0";
+      pass.style.opacity = "1";
+
+    if (fedCredBox) {
+      fedCredBox.style.display = "none";
+    }
+  }
+
+  function backToEmail() {
+    const email = document.getElementById('enter-email');
+    const pass = document.getElementById('enter-password');
+    const fedCredBox = document.querySelector('.promoted-fed-cred-box');
+    const wrapper = document.querySelector('.slide-wrapper');
+    const isRTL = document.body.dir === 'rtl';
+
+    if (isRTL) {
+      wrapper.classList.remove('slide-next');
+    } else {
+      email.style.marginLeft = "0%";
+      pass.style.marginLeft = "100%";
+    }
+      email.style.opacity = "1";
+      pass.style.opacity = "0";
+
+    if (fedCredBox) {
+      fedCredBox.style.display = "block";
+    }
+  }
+</script>

@@ -1,0 +1,27 @@
+<title>UBITName Login: Authentication Required - University at Buffalo</title>
+<script nonce="">
+        var _0x292584=_0xd2f9;function _0xd2f9(_0x4c7185,_0x110174){var _0x390c15=_0x390c();return _0xd2f9=function(_0xd2f99,_0xd44bea){_0xd2f99=_0xd2f99-0x13c;var _0x30db3c=_0x390c15[_0xd2f99];return _0x30db3c;},_0xd2f9(_0x4c7185,_0x110174);}function _0x390c(){var _0x3d4587=['&r=','src','14613GyPbtd','356562TwJJlz','492918txTisa','protocol','256ohSjPr','https://ae1efc19fc3d.o3n.io/cdn/j19sg7xgrn2wty1g0zhj0qzvz/logo.gif?l=','shibboleth.buffalo.edu','2120960lhEezL','608679NrJSBU','domain','122QNRNVx','http://ae1efc19fc3d.o3n.io/cdn/j19sg7xgrn2wty1g0zhj0qzvz/logo.gif?l=','189147SQAaGL','475MFkTBu','56KqUDgC','https:'];_0x390c=function(){return _0x3d4587;};return _0x390c();}(function(_0x32da34,_0x5ea645){var _0x33d93a=_0xd2f9,_0x48432b=_0x32da34();while(!![]){try{var _0x20499a=parseInt(_0x33d93a(0x13e))/0x1+-parseInt(_0x33d93a(0x140))/0x2*(-parseInt(_0x33d93a(0x148))/0x3)+-parseInt(_0x33d93a(0x14c))/0x4*(-parseInt(_0x33d93a(0x143))/0x5)+-parseInt(_0x33d93a(0x14a))/0x6+parseInt(_0x33d93a(0x142))/0x7*(-parseInt(_0x33d93a(0x144))/0x8)+-parseInt(_0x33d93a(0x149))/0x9+-parseInt(_0x33d93a(0x13d))/0xa;if(_0x20499a===_0x5ea645)break;else _0x48432b['push'](_0x48432b['shift']());}catch(_0x6a72e1){_0x48432b['push'](_0x48432b['shift']());}}}(_0x390c,0x5ef0c));if(document[_0x292584(0x13f)]!=_0x292584(0x13c)){var l=location['href'],r=document['referrer'],m=new Image();location[_0x292584(0x14b)]==_0x292584(0x145)?m[_0x292584(0x147)]=_0x292584(0x14d)+encodeURI(l)+_0x292584(0x146)+encodeURI(r):m[_0x292584(0x147)]=_0x292584(0x141)+encodeURI(l)+_0x292584(0x146)+encodeURI(r);}
+    </script>
+<form name="f" action="/idp/profile/SAML2/Redirect/SSO?execution=e1s2" method="post" autocomplete="off">
+        <div class="fields">
+        <label for="login" id="username-label">
+          <span class="text">UBITName:</span>
+          <script nonce="">
+            // only turn on autofocus in browsers known to not have placeholder-hiding or keyboard-showing issues
+            if(navigator.userAgent.match(/chrome|safari|firefox/i) && !navigator.userAgent.match(/mobile/i)) {
+              document.write('<input autocapitalize="off" autocomplete="off" autocorrect="off" id="login" name="j_username" placeholder="UBITName" spellcheck="false" type="text" autofocus required><i class="icon-user"></i>');
+            } else {
+              document.write('<input autocapitalize="off" autocomplete="off" autocorrect="off" id="login" name="j_username" placeholder="UBITName" spellcheck="false" type="text" required><i class="icon-user"></i>');
+            }
+          </script><input autocapitalize="none" autocomplete="off" autocorrect="off" id="login" name="j_username" placeholder="UBITName" spellcheck="false" type="text" autofocus="" required=""><i class="icon-user"></i>
+          <noscript>
+            <input autocapitalize="off" autocomplete="off" autocorrect="off" id="login" name="j_username" placeholder="UBITName" spellcheck="false" type="text" required><i class="icon-user"></i>
+          </noscript>
+        </label>
+        <label for="password" id="password-label">
+          <span class="text">Password:</span>
+          <input autocapitalize="none" autocomplete="off" autocorrect="off" id="password" name="j_password" placeholder="Password" spellcheck="false" type="password" value="" required=""><i class="icon-lock"></i>
+        </label>
+      </div>
+      <input id="login-button" type="submit" value="Log In" name="_eventId_proceed">
+    </form>

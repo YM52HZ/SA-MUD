@@ -1,0 +1,41 @@
+<title>ForgeRock Access Management</title>
+<img class="login-banner" src="https://s7d4.scene7.com/is/image/MohawkResidential/registration-bg?scl=3" alt="">
+<img class="project-logo" src="https://s7d4.scene7.com/is/image/MohawkResidential/xchange-logo-dark?fmt=png-alpha&amp;scl=1.5" id="xchange-logo">
+<form action="" method="post" class="form login col-sm-6 col-sm-offset-3" autocomplete="off" data-stage="">
+    <fieldset class="row">
+        <div class="form-group">
+            <label class="sr-only separator" for="idToken1">
+                <span>User Name</span>
+            </label>
+            <input type="text" id="idToken1" name="callback_0" value="" data-validator="required" required="" data-validator-event="keyup" class="form-control input-lg" placeholder="Username" style="font-family: 'Proxima Nova';" onkeypress="return event.key != ' '" autofocus="">
+        </div>
+        <div class="form-group">
+            <label for="idToken2" class="aria-label sr-only separator">
+              <span>Password</span>
+            </label>
+            <input type="password" id="idToken2" name="callback_1" class="form-control input-lg" placeholder="Password" value="" data-validator="required" required="" style="font-family: 'Proxima Nova';" data-validator-event="keyup">
+            <span style="display: flex;justify-content: space-between;margin: 15px 0px 0px 0px">
+                <span><label style="font-family: 'Proxima Nova';">Show Password:</label>
+                <input id="showPassword" type="checkbox"></span>
+                <a id="forgot-link" style="margin: 0;" class="special-text center-text" href="https://www.mohawkxchange.com/forgot-password">Forgot Password?</a>
+            </span>
+        </div>
+        <div class="form-group">
+            <input disabled="" id="loginButton_0" name="callback_2" type="submit" role="button" index="0" style="font-family: 'Proxima Nova';" value="Sign In" class="btn btn-lg btn-block btn-uppercase btn-primary">
+        </div>
+    </fieldset>
+</form>
+<a id="registration-link" class="center-text" href="https://www.mohawkxchange.com/register-options">New to Mohawk Xchange?
+    <br>
+    <span class="special-text">Create Your Account</span></a>
+<p>Email: Xchange_Support@mohawkind.com</p>
+<p>Call: 1-800-233-4490 ext 25125</p>
+<p class="copyright">
+  Copyright © 2023 Mohawk Industries. All rights reserved.
+</p>
+<div class="links">
+  <a href="https://mohawkind.com/legal.php">LEGAL</a>
+  <a href="https://mohawkind.com/terms-and-conditions.php">TERMS AND CONDITIONS</a>
+  <a href="https://mohawkind.com/privacy-policy.php">PRIVACY POLICY</a>
+  <a href="https://mohawkind.com/contact.php">CONTACT US</a>
+</div>

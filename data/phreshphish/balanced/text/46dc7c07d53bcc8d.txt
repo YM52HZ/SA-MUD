@@ -1,0 +1,34 @@
+<title>Instituto Português do Mar e da Atmosfera</title>
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-LXZK2BME2W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LXZK2BME2W');
+</script>
+
+<div class="pesq">
+  <form method="post" name="searchform" action="/pt/pesquisa/searchresult.jsp" onsubmit="return validateSearch()">
+    <input type="hidden" name="index" value="ipma PT">
+    <input type="hidden" name="field" value="title">
+    <input type="hidden" name="field" value="keywords">
+    <input type="hidden" name="field" value="description">
+    <input type="hidden" name="field" value="content">
+    <label for="query"></label>
+    <input type="text" class="pesq_int_box" id="query" name="query" value="Pesquisa" onfocus="if(this.value=='Pesquisa') this.value=''" onblur="if(this.value=='') this.value='Pesquisa'">
+    <input type="submit" class="pesq_button" value="ok">
+  </form>
+</div>
+
+<iframe marginheight="0" src="https://maps.google.com/maps/ms?msa=0&amp;msid=200011197586400646773.0004c1a3fe99c5d4d1a61&amp;hl=pt&amp;ie=UTF8&amp;t=m&amp;ll=41.18045,-8.69436&amp;spn=0.01292,0.025706&amp;z=15&amp;output=embed" marginwidth="0" scrolling="no" width="600" height="400" frameborder="0"></iframe>
+<small>View <a target="_blank" style="text-align: left; color: #0000ff" href="https://maps.google.com/maps/ms?msa=0&amp;msid=200011197586400646773.0004c1a3fe99c5d4d1a61&amp;hl=pt&amp;ie=UTF8&amp;t=m&amp;ll=41.18045,-8.69436&amp;spn=0.01292,0.025706&amp;z=15&amp;source=embed">IPMA</a> in a larger map</small>
+
+<div class="nav_footer">
+  <ul class="nav_map">
+    <li><h2>Media</h2><ul class="nav"><li class="news"><a href="/opencms/pt/media/noticias/index.jsp" target="_self">Notícias</a></li><li class="comunication"><a href="/opencms/pt/geofisica/comunicados/" target="_self">Comunicados</a></li><li class="seminar"><a href="/opencms/pt/media/divulgacao/" target="_self">Palestras / formações</a></li><li class="press"><a href="/opencms/pt/media/comunicados.imprensa/" target="_self">Comunicados Imprensa</a></li><li class="youtube"><a href="https://www.youtube.com/ipmaPT" target="_blank">YouTube</a></li><li class="educast"><a href="https://educast.fccn.pt/vod/channels/slx2jbmkz?locale=pt" target="_blank">Canal IPMA Educast</a></li></ul></li>
+    <li><h2>Redes Sociais</h2><ul class="nav"><li class="facebook"><a href="https://www.facebook.com/ipma.pt" target="_blank">Facebook</a></li><li class="facebook"><a href="https://www.facebook.com/dra.ipma.pt/" target="_blank">Facebook - Açores</a></li><li class="twitter"><a href="https://twitter.com/ipma_pt" target="_blank">Twitter</a></li><li class="instagram"><a href="https://www.instagram.com/ipma.pt/" target="_blank">Instagram</a></li></ul></li>
+    <li><h2>Informações</h2><ul class="nav"><li class="contacts"><a href="/opencms/pt/siteinfo/contactar.jsp" target="_self">Contacto</a></li><li class="links"><a href="/opencms/pt/siteinfo/index.html?page=links.xml" target="_self">Links úteis</a></li><li class="scholarship"><a href="/opencms/pt/recrutamento/bolsas/index.jsp" target="_self">Bolsas de investigação</a></li><li class="eeagrants"><a href="/opencms/pt/investigacao/eeagrants/index.jsp" target="_self">Projetos EEA Grants</a></li><li class="links"><a href="https://www.ecmwf.int/" target="_blank">ECMWF</a></li></ul></li>
+  </ul>
+</div>

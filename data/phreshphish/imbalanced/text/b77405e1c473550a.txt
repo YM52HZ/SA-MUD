@@ -1,0 +1,151 @@
+<title>Texas Regional Bank | Log In</title>
+
+<script async="" src="https://web11.secureinternetbank.com/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js"></script>
+
+<script type="text/javascript">
+    PBI.antiForgeryToken = "CfDJ8EQxV1P4-z1Gu66lymRczIHDDWsuSOqYXPQNV_HoxbtIOdXiVHreG1I0BBJIMK7hlEn6xUsWkFDrMoC83vUopQPws5i2a5WctyQnA7a09sqi_08HSdnLMoJiKzS07vkmFDrImA13CPAiMICKZ44Ihw4";
+    PBI.baseHref = "https://web11.secureinternetbank.com/pbi_pbi1151/";
+    PBI.pageNonce = "";
+    document.title = "Texas Regional Bank | Log In";  // IE is sporadically truncating the page title in some environments so this is a hack to get IE to work properly :(
+</script>
+
+<script type="text/javascript">
+    if (self === top) {
+    var antiClickjack = document.getElementById("antiClickjack");
+    antiClickjack.parentNode.removeChild(antiClickjack);
+    } else {
+    top.location = self.location;
+    }
+</script>
+
+<script>var __uzdbm_1 = "51c7cf8d-e319-4472-8144-465755c79873";var __uzdbm_2 = "NmQxMzJmOTYtYzk0ai00ZGIzLTgyZWYtYjYxMGUyMWJhYWRhJDY5LjE2NC4xNDUuMTY4";var __uzdbm_3 = "7f900051c7cf8d-e319-4472-8144-465755c798731-17562563203480-00019ef3e28bbed711410";var __uzdbm_4 = "false";var __uzdbm_5 = "uzmx";var __uzdbm_6 = "7f9000f432eeff-c13b-4833-af4a-a1412ec984061-17562563203480-59c8526597a2e4e010";var __uzdbm_7 = "secureinternetbank.com";</script> 
+<script>   (function (w, d, e, u, c, g, a, b) {     w["SSJSConnectorObj"] = w["SSJSConnectorObj"] || {       ss_cid: c,       domain_info: "auto",     };     w[g] = function (i, j) {       w["SSJSConnectorObj"][i] = j;     };     a = d.createElement(e);     a.async = true;     if (       navigator.userAgent.indexOf('MSIE') !== -1 ||       navigator.appVersion.indexOf('Trident/') > -1     ) {       u = u.replace("/advanced/", "/advanced/ie/");     }     a.src = u;     b = d.getElementsByTagName(e)[0];     b.parentNode.insertBefore(a, b);   })(     window, document, "script", "https://web11.secureinternetbank.com/18f5227b-e27b-445a-a53f-f845fbe69b40/stormcaster.js", "c94l", "ssConf"   );   ssConf("c1", "https://web11.secureinternetbank.com");   ssConf("c3", "c99a4269-161c-4242-a3f0-28d44fa6ce24");   ssConf("au", "web11.secureinternetbank.com");   ssConf("cu", "validate.perfdrive.com, ssc"); </script>
+<script src="https://mpsnare.iesnare.com/general5/wdp.js?loaderVer=5.1.0&amp;compat=false&amp;tp=true&amp;tp_split=false&amp;fp_static=false&amp;fp_dyn=false&amp;flash=false"></script>
+<script language="javascript" type="text/javascript" src="https://mpsnare.iesnare.com/5.10.0/logo.js"></script>
+
+<nav class="cf nav--utility float--left" aria-label="Utility">
+    <ul class="nav nav--menu">
+            <li><a class="navitem" href="https://trb.bank/contact-us/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Contact Us</a></li>
+
+            <li><a class="navitem" href="https://trb.bank/locations/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Location</a></li>
+
+            <li><a class="navitem" href="/pbi_pbi1151/Login/114917335/1">Log in</a></li>
+
+    </ul>
+</nav>
+
+<div class="bank-branding">
+    <img class="sr-only" id="logo" src="/pbi_pbi1151/logo.png" alt="Texas Regional Bank">
+
+    <div class="img-responsive slides carousel-fade" data-ride="carousel" data-interval="60000">
+        <div class="carousel-inner">
+                <div class="carousel-item active">
+                        <a href="http://www.onlinebanktours.com/mobile/?b=928&amp;c=78696" target="_blank" title="Opens a new window" rel="noopener noreferrer"><img src="/pbi_pbi1151/theme-content/114917335/1/TRB-Standard-Card-Fraud-Alerts.png" alt="TRB Standard Card Fraud Alerts" title="TRB Standard Card Fraud Alerts"></a>
+                </div>
+        </div>
+    </div>
+</div>
+
+<main id="main">
+    <div class="grid">
+        <div class="grid__unit one-whole">
+
+            <h1>Log in</h1>
+            <div id="loginIndex" class="padding--add content--block">
+                <p role="alert" aria-live="assertive" aria-atomic="true" class="alert alert--error" data-bind="css: {'is--hidden': false}, visible: error() &amp;&amp; !isLockedBySecureNow()" style="display: none;">
+
+                    <svg focusable="false" viewBox="0 0 16 16" class="icon shape--exclamation-circle">
+                        <title>Error</title>
+                        <use xlink:href="#shape--exclamation-circle"></use>
+                    </svg>
+                    <span data-bind="text: error()"></span>
+                </p>
+
+                <div role="alert" aria-live="assertive" aria-atomic="true" class="alert alert--error" data-bind="css: {'is--hidden': false}, visible: isLockedBySecureNow()" style="display: none;">
+                    <p>
+                        <svg focusable="false" viewBox="0 0 16 16" class="icon shape--exclamation-circle">
+                            <title>Error</title>
+                            <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shape--exclamation-circle"></use>
+                        </svg>
+                        <span data-bind="text: error()"></span>
+                        <span class="sr-only" data-bind="text: csrAccesibilityPhoneEmail()"></span>
+                    </p>
+                    <ul aria-hidden="true" data-bind="css: {'is--hidden': false}, visible: csrEmailAddress() || csrPhoneNumbers()" style="display: none;">
+                        <li data-bind="css: {'is--hidden': false}, visible: csrEmailAddress()" style="display: none;">
+                            Email:
+                            <a data-bind="text:csrEmailAddress(), attr: {href: 'mailto:'+csrEmailAddress()}" href="mailto:"></a>
+                        </li>
+
+                        <li data-bind="css: {'is--hidden': false}, visible: csrPhoneNumbers()" style="display: none;">Phone: <span data-bind="text: csrPhoneNumbers()"></span></li>
+                    </ul>
+                </div>
+
+                <form class="form--horizontal padding--add" data-bind="submit: submit" autocomplete="off" method="post">
+                        <div class="slat push--down">
+                            <pre class="helptext push--large--one-quarter large--three-quarters" id="helpTextLogin">Enter your credentials to access online banking. For security purposes, multiple unsuccessful login attempts will cause your profile to be locked. If you do not remember your password please select the Forgot Password option. For additional assistance please contact us at 1-855-534-4433.</pre>
+                        </div>
+                    <div class="form__group">
+                        <label class="form__label large--one-quarter" for="username">Username</label>
+                        <div class="form__control large--one-quarter medium--one-half">
+                            <div class="hideShowPassword-wrapper" style="position: relative; width: 100%; display: inline-block; vertical-align: baseline; margin: 0px;"><input data-bind="textInput: username, event: {'keydown': toggleHideShowOnKeyboardShortcut}" name="username" id="username" type="text" autofocus="" autocomplete="off" autocorrect="off" autocapitalize="none" required="" aria-required="true" aria-describedby="usernametext usernameToggleText" class="hideShowPassword-field" style="margin: 0px; padding-right: 35.5833px;"><button type="button" aria-label="Username visible." tabindex="-1" class="hideShowPassword-toggle hideShowPassword-toggle-hide" style="position: absolute; right: 0px; top: 50%; margin-top: -14.6334px;" aria-pressed="false" title="Hide username">Hide</button></div>
+                        </div>
+                        <p id="usernameToggleText" class="is--hidden" tabindex="-1">Use ctrl + m to toggle protection</p>
+                        <p id="usernametext" style="display: none;" role="alert" aria-live="assertive" aria-atomic="true" class="text--error text--error-form push--large--one-quarter" data-bind="visible: usernameError(), text: usernameError()"></p>
+                    </div>
+                    <div class="form__group">
+                        <label class="form__label large--one-quarter" for="password">Password</label>
+                        <div class="form__control large--one-quarter medium--one-half">
+                            <input id="password" data-bind="textInput: password" name="password" type="password" required="" aria-required="true" data-mask="none" autocomplete="off" aria-describedby="passwordtext">
+                        </div>
+                        <p id="passwordtext" style="display: none;" role="alert" aria-live="assertive" aria-atomic="true" class="text--error text--error-form push--large--one-quarter" data-bind="visible: passwordError(), text: passwordError()"></p>
+                    </div>
+                    <div class="form__group">
+                        <div class="push--large--one-quarter large--one-quarter medium--one-half">
+                            <button type="submit" class="btn btn--primary" data-bind="enable: !showProcessingIndicator()">
+                                <svg focusable="false" xmlns="http://www.w3.org/2000/svg" class="icon shape--loader" viewBox="0 0 16 16" style="display: none;" data-bind="visible: showProcessingIndicator">
+                                    <circle cx="50" cy="50" r="40"></circle>
+                                    <title>Processing</title>
+                                    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#shape--loader"></use>
+                                </svg>
+                                Log in
+                            </button>
+
+                                <a class="btn btn--link" href="/pbi_pbi1151/ForgotPassword/114917335/1">Forgot password?</a>
+                        </div>
+                    </div>
+                        <div class="form__group">
+                            <div class="push--large--one-quarter large--one-quarter medium--one-half">
+                                <p class="push--up">
+                                    Not yet enrolled? <a href="/pbi_pbi1151/Enroll/114917335/1">Enroll now</a>.
+                                </p>
+                            </div>
+                        </div>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8EQxV1P4-z1Gu66lymRczIHDDWsuSOqYXPQNV_HoxbtIOdXiVHreG1I0BBJIMK7hlEn6xUsWkFDrMoC83vUopQPws5i2a5WctyQnA7a09sqi_08HSdnLMoJiKzS07vkmFDrImA13CPAiMICKZ44Ihw4"></form>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="page--footer" role="contentinfo">
+    <nav class="no-print nav--footer">
+        <ul class="nav nav--menu">
+            <li><a class="navitem" target="_blank" title="Opens a new window" rel="noopener noreferrer" href="/pbi_pbi1151/Help/PBI1151.htm">Help</a></li>
+
+                <li><a class="navitem" href="https://www.trb.bank" target="_blank" title="Opens a new window" rel="noopener noreferrer">Texas Regional Bank Home</a></li>
+                <li><a class="navitem" href="https://trb.bank/privacy-policy/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Privacy Policy</a></li>
+                <li><a class="navitem" href="https://trb.bank/terms-and-conditions/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Terms &amp; Conditions</a></li>
+                <li><a class="navitem" href="https://trb.bank/contact-us/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Contact Us</a></li>
+                <li><a class="navitem" href="https://trb.bank/locations/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Location</a></li>
+                <li><a class="navitem" href="https://trb.bank/atm-locations/" target="_blank" title="Opens a new window" rel="noopener noreferrer">Find an ATM</a></li>
+        </ul>
+    </nav>
+
+    <div id="footerText" class="cf">
+            <p class="float--left padding-left--add">
+                    Member FDIC.
+
+                    Equal Housing Lender <svg focusable="false" viewBox="0 0 16 16" class="icon shape--ehl"><title>Equal Housing Lender</title><use xlink:href="#shape--ehl"></use></svg>.
+            </p>
+        <p class="float--right padding-right--add">©&nbsp;2015-2025 Fiserv, Inc. or its affiliates.</p>
+    </div>
+</footer>

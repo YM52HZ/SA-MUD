@@ -1,0 +1,207 @@
+<title>Frame</title>
+
+<div class="incident-item view-link">
+    <a class="page-link" href="https://status.online.anz.com?utm_source=embed" target="_blank">View latest updates</a>
+</div>
+
+<button class="svg-button" onclick="dismissFrame()">
+    <svg width="1em" height="1em" viewBox="0 0 13 13" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="status-embed-svg-close-icon">
+    <defs>
+        <path d="M10,8.8214887 L14.4107443,4.41074435 C14.7361813,4.08530744 15.2638187,4.08530744 15.5892557,4.41074435 C15.9146926,4.73618126 15.9146926,5.26381874 15.5892557,5.58925565 L11.1785113,10 L15.5892557,14.4107443 C15.9146926,14.7361813 15.9146926,15.2638187 15.5892557,15.5892557 C15.2638187,15.9146926 14.7361813,15.9146926 14.4107443,15.5892557 L10,11.1785113 L5.58925565,15.5892557 C5.26381874,15.9146926 4.73618126,15.9146926 4.41074435,15.5892557 C4.08530744,15.2638187 4.08530744,14.7361813 4.41074435,14.4107443 L8.8214887,10 L4.41074435,5.58925565 C4.08530744,5.26381874 4.08530744,4.73618126 4.41074435,4.41074435 C4.73618126,4.08530744 5.26381874,4.08530744 5.58925565,4.41074435 L10,8.8214887 Z" id="path-x"></path>
+    </defs>
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-1027.000000, -941.000000)">
+            <g id="global/cross" transform="translate(1023.500000, 937.500000)">
+                <mask id="mask-x" fill="white">
+                    <use xlink:href="#path-x"></use>
+                </mask>
+                <use id="Combined-Shape" fill="#42526E" fill-rule="nonzero" xlink:href="#path-x"></use>
+                <g id="Dark-neutral-/-DN070" mask="url(#mask-x)" fill="#FFFFFF" fill-rule="evenodd">
+                    <polygon id="DN70" points="0 20 20 20 20 0 0 0"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
+</button>
+
+<script type="text/javascript">
+        var displayItemCode = '';
+        var lsKeyDismissed = location.hostname + '_dismissed';
+        var unresolvedItems = [];
+
+        // check if we can use localStorage (some users may disable 3rd party cookies)
+        var localStorageAvailable = true
+        try {
+          localStorage.setItem('test', 'test');
+          localStorage.removeItem('test');
+        } catch(e) {
+          localStorageAvailable = false;
+        }
+
+        init = function() {
+          if (localStorageAvailable && localStorage.getItem(lsKeyDismissed) == null) {
+            localStorage.setItem(lsKeyDismissed, '[]')
+          }
+          clampTitle();
+          showNewItems(unresolvedItems)
+          var xhr = new XMLHttpRequest();
+          setInterval(pollForChanges, 60 * 1000, '/api/v2/status.json', xhr);
+        }
+
+        showNewItems = function(unresolvedItems) {
+          var dismissed = [];
+        
+          if (localStorageAvailable) {
+            var lsDismissedItem = localStorage.getItem(lsKeyDismissed);
+            if (lsDismissedItem) {
+                dismissed = JSON.parse(lsDismissedItem);
+            }
+          }
+
+          var dismissedSet = new Set();
+          var nothingToShow = true;
+          dismissed.forEach(function(d) {
+            dismissedSet.add(d);
+          });
+          unresolvedItems.forEach(function(ui) {
+            if (!dismissedSet.has(ui)) {
+              showFrame();
+              nothingToShow = false;
+              return;
+            }
+          })
+          if (nothingToShow) {
+            dismissFrame();
+          }
+        }
+
+        updateIncidentTime = function(incident_updated_at) {
+          var incidentTextDiv = document.getElementById('incident-text-div')
+          incidentTextDiv.textContent = 'Last updated ' + timeDifference(new Date(incident_updated_at))
+        }
+
+        showFrame = function() {
+          parent.postMessage({action: 'showFrame'}, '*');
+        }
+
+        operateOnFrameJson = function(callback) {
+          var xhr = new XMLHttpRequest();
+          xhr.open('GET','/embed/frame.json');
+          xhr.setRequestHeader("Content-Type", "application/json;charset=UTF-8");
+          xhr.send();
+          xhr.onreadystatechange = function() {
+            if (xhr.readyState === 4 && xhr.status === 200) {
+              data = JSON.parse(xhr.response);
+              callback(data);
+            }
+          }
+        }
+
+        pollForChanges = function (url, xhr) {
+          xhr.open('GET', url);
+          xhr.send();
+          xhr.onreadystatechange = function () {
+            if (xhr.readyState === 4) {
+              if (xhr.status != 304) {
+                operateOnFrameJson(function(data) {
+                  var frameDiv = document.getElementById('frame-div')
+
+                  // update frame styles in case we switched mode or the settings were updated
+                  frameDiv.style.backgroundColor = data.background_color
+                  frameDiv.style.color = data.text_color
+
+                  // update frame content
+                  frameDiv.innerHTML = data.frame_html
+                  if ("incident_last_updated_at" in data) {
+                    updateIncidentTime(data.incident_last_updated_at)
+                  }
+                  unresolvedItems = data.unresolved_items
+                  clampTitle()
+                  showNewItems(unresolvedItems)
+                })
+              }
+            }
+          }
+        }
+
+        dismissFrame = function() {
+          if (localStorageAvailable) {
+            localStorage.setItem(lsKeyDismissed, JSON.stringify(unresolvedItems));
+          } else {
+            console.log("You dismissed the flag, but third party cookies are disabled on your browser so the flag will come back the next time you visit the page.")
+          }
+
+          parent.postMessage({action: 'dismissFrame'}, '*');
+        }
+
+        clampTitle = function() {
+          var div = document.querySelector('.incident-title')
+          var p = document.querySelector('.incident-title p');
+          var divHeight = div.clientHeight;
+
+          while (p.clientHeight > divHeight) {
+            var text = p.innerHTML;
+
+            if (!/\s/.test(text)) {
+              // this case handles an infinite loop that occurred when the first word was too long to display in the banner
+              // this also occurred when the first word was the only word and was too long to display, now we simply
+              // truncate characters within the word itself.
+
+              if (text.length <= 10) {
+                // There's a certain point at which the zoom can make it so the text's height will never be within the div's height.
+                // This at least happens on Safari becasue the formatting is weird.
+                // This makes sure we don't get stuck in an infinite loop in this case.
+                return;
+              }
+
+              // replace the last character with ...
+              p.innerHTML = text.replace(/\w(\W*)$/, '...');
+            } else {
+              p.innerHTML = text.replace(/\W*\s(\S)*$/, '...'); // replace last word with ...
+            }
+          }
+        }
+
+        timeDifference = function(previous) {
+          var msPerMinute = 60 * 1000;
+          var msPerHour = msPerMinute * 60;
+          var msPerDay = msPerHour * 24;
+          var msPerMonth = msPerDay * 30;
+          var msPerYear = msPerDay * 365;
+          var now = new Date();
+          var elapsedMs = now - previous;
+
+          var elapsed = Math.round(elapsedMs/msPerMinute);
+          if (elapsed == 0 ) {
+            return '1 minute ago';
+          }
+          else if (elapsed < 60) {
+            return elapsed + ' minute' + plural(elapsed) + ' ago';
+          }
+
+          elapsed = Math.round(elapsedMs/msPerHour);
+          if (elapsed < 24) {
+            return elapsed + ' hour' + plural(elapsed) + ' ago';
+          }
+
+          elapsed = Math.round(elapsedMs/msPerDay);
+          if (elapsed < 31) {
+            return elapsed + ' day' + plural(elapsed) + ' ago';
+          }
+
+          elapsed = Math.round(elapsedMs/msPerMonth);
+          if (elapsed < 12) {
+            return elapsed + ' month' + plural(elapsed) + ' ago';
+          }
+
+          elapsed = Math.round(elapsedMs/msPerYear);
+          return elapsed + ' year' + plural(elapsed) + ' ago';
+        }
+
+        plural = function(x) {
+          return (x <= 1) ? '' : 's';
+        }
+
+        init();
+      </script>

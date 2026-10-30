@@ -1,0 +1,44 @@
+从提供的HTML代码中提取的如下：
+
+1. **语言**: 英语 (lang="en")
+2. **页面标题**: Login
+3. **描述**: Login to AmTrav, your one platform for business travel.
+4. **Google API 密钥**: [REDACTED_GOOGLE_API_KEY_13]
+5. **Google Sign-In 客户端 ID**: 674574664024-frgnu43lbs9j5oim7q38sosr2o2k1mdn.apps.googleusercontent.com
+6. **样式表链接**:
+   - `/runtime/css/theme-cava/core.css?v=1750282186815`
+   - `/runtime/css/theme-cava/master-page.css?v=1750282186815`
+7. **图标链接**: `/images/theme-cava/favicon.ico`
+8. **JavaScript 变量**:
+   - `Ws.H.Url`: '/ws/hotels'
+   - `Ws.AA.Url`: '/ws/aapi'
+   - `Ws.A.Url`: '/ws/airshop'
+   - `Ws.C.Url`: '/ws/cars'
+   - `Ws.Cus.Url`: '/ws/customers'
+   - `Ws.Loo.Url`: '/ws/lookup'
+   - `Ws.Mar.Url`: '/ws/market'
+   - `Ws.B.Url`: '/ws/bookings'
+   - `Ws.S.Url`: '/ws/search'
+   - `Ws.R.Url`: '/ws/reports'
+   - `Ws.Adm.Url`: '/ws/admin'
+   - `Ws.Atm.Url`: '/ws/atom'
+   - `Ws.HA.Url`: '/ws/hoteladmin'
+   - `Ws.Api.Url`: '/ws/api'
+9. **区域设置**: `locale='en'`
+
+以上信息是从HTML代码中提取的。
+<title>Sign in to AmTrav, your one platform for business travel.</title>
+<form id="loginForm" novalidate="novalidate">
+          <div class="form-group">
+            <label class="lbl block" for="signInEmail">Email</label>
+            <input class="form-control" type="email" id="signInEmail" name="signInEmail" data-hk="model" data-model="email" value="">
+          </div>
+
+          <div class="form-group">
+            <label class="lbl block" for="password">Password</label>
+            <input class="form-control" type="password" id="signInPassword" name="signInPassword" data-hk="model" data-model="password" value="">
+          </div>
+
+          <button type="submit" class="btn block ladda-button full btn-login" id="loginButton" data-style="zoom-in"><span class="ladda-label">Sign In</span><span class="ladda-spinner"></span></button>
+        </form>
+<iframe id="ssIFrame_google" sandbox="allow-scripts allow-same-origin allow-storage-access-by-user-activation" allow="identity-credentials-get" style="position: absolute; width: 1px; height: 1px; inset: -9999px; display: none;" aria-hidden="true" frame-border="0" src="https://accounts.google.com/o/oauth2/iframe#origin=https%3A%2F%2Fa2b.amtrav.com&amp;rpcToken=240372401.99850565&amp;clearCache=1&amp;supportBlocked3PCookies=1"></iframe>

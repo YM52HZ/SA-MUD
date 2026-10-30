@@ -1,0 +1,124 @@
+<title>Die SEPA-Zahlungsmethode ist derzeit nicht verfügbar. Es ist besser, eine andere Zahlungsmethode zu wählen. - Secure payment via Mollie</title>
+
+<div class="header__merchant-name two-column-layout-header__merchant-name">swisscom ©</div>
+
+<form id="body" method="post" action="https://www.mollie.com/checkout/create-payment/zPnkaUh42W">
+    <input type="hidden" name="_formtoken" value="857ee2ab216ae9469932ba0f8b857bac2d6989300f3d2dae69aecbba5a75d6243d1718eb484de396">
+    
+    <ul id="payment-method-list" class="payment-method-list ternicate-payment-list">
+        <li>
+            <button class="grid-button-creditcard" name="method" value="creditcard">
+                <img class="payment-method-list__icon" src="https://www.mollie.com/checkout/v3/images/icons/payment-methods/creditcard.svg">
+                <span class="payment-method-list--bordered">
+                    <p>Card</p>
+                    <span class="payment-method-list__issuers-container">
+                        <span class="payment-method-list__issuers">
+                            <img src="https://www.mollie.com/checkout/v3/images/icons/creditcard-issuers/cartebancaire.svg">
+                            <img src="https://www.mollie.com/checkout/v3/images/icons/creditcard-issuers/visa.svg">
+                            <img src="https://www.mollie.com/checkout/v3/images/icons/creditcard-issuers/mastercard.svg">
+                            <img src="https://www.mollie.com/checkout/v3/images/icons/creditcard-issuers/amex.svg">
+                        </span>
+                        <svg class="payment-method-list__chevron" xmlns="http://www.w3.org/2000/svg" width="7" height="12">
+                            <path d="M 0 7.5 L 7.5 7.5 L 7.5 0" transform="translate(-3 2) rotate(-45 3.75 3.75)" fill="transparent" stroke="#333"></path>
+                        </svg>
+                    </span>
+                </span>
+            </button>
+        </li>
+    </ul>
+    <div class="tcl-show-more-button-container" id="tcl-show-more-button">
+        <button class="tcl-show-more-button">
+            <img src="/checkout/v3/images/icons/ui/plus-icon.svg">
+            Show More
+        </button>
+    </div>
+    <div class="body__footer"></div>
+</form>
+
+<div class="disclaimer">
+    <a class="disclaimer__link" href="https://www.mollie.com/" rel="noopener" target="_blank">
+        Payment secured and provided by
+    </a>
+</div>
+
+<form id="cancel-button" action="https://www.mollie.com/checkout/cancel/zPnkaUh42W" method="post">
+    <input type="hidden" name="_formtoken" value="35242ee81c301baf3e65db8484c322504324262dbf67e1ed54f43953fd22b7af3251411726004c8b">
+    <button class="button--link">
+        ‹ Previous page
+    </button>
+</form>
+
+<form method="post" class="language-switcher" action="https://www.mollie.com/checkout/set-locale/zPnkaUh42W">
+    <select style="width: 87px" id="select-locale" name="locale">
+        <option value="ca_ES">
+            Català
+        </option>
+        <option value="da_DK">
+            Dansk
+        </option>
+        <option value="de_DE">
+            Deutsch
+        </option>
+        <option value="en_US" selected="selected">
+            English
+        </option>
+        <option value="es_ES">
+            Español
+        </option>
+        <option value="fr_FR">
+            Français
+        </option>
+        <option value="fr_BE">
+            Français (Belgique)
+        </option>
+        <option value="it_IT">
+            Italiano
+        </option>
+        <option value="lv_LV">
+            Latviešu
+        </option>
+        <option value="lt_LT">
+            Lietuvių
+        </option>
+        <option value="hu_HU">
+            Magyar
+        </option>
+        <option value="nl_NL">
+            Nederlands
+        </option>
+        <option value="nl_BE">
+            Nederlands (België)
+        </option>
+        <option value="nb_NO">
+            Norsk bokmål
+        </option>
+        <option value="pl_PL">
+            Polski
+        </option>
+        <option value="pt_PT">
+            Português
+        </option>
+        <option value="fi_FI">
+            Suomi
+        </option>
+        <option value="sv_SE">
+            Svenska
+        </option>
+        <option value="tr_TR">
+            Türkçe
+        </option>
+        <option value="is_IS">
+            íslenska
+        </option>
+        <option value="cs_CZ">
+            čeština
+        </option>
+        <option value="el_GR">
+            Ελληνικά
+        </option>
+    </select>
+    <span class="language-switcher__arrow">›</span>
+    <input type="hidden" name="redirect_url" value="/checkout/select-method/zPnkaUh42W">
+</form>
+
+<script src="https://js.mollie.com/v2/mollie.js?compatible=true" nonce=""></script>

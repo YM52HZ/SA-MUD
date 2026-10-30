@@ -1,0 +1,87 @@
+{
+  "model": "deepbf",
+  "subset": "balanced",
+  "device": "cpu",
+  "torch_threads": 12,
+  "n_test": 400,
+  "rounds": 3,
+  "warmup": 50,
+  "timing_seed_per_round": 20261010,
+  "weights_path": "output\\deepbf_weight_recovery_20261007\\balanced\\model.pt",
+  "weights_sha256": "9133168a9d753580a4c5d726749f75824b55627b51f4f6f787632e9b8b245de1",
+  "weights_bytes": 531133,
+  "params": 132098,
+  "vocab_sizes": null,
+  "cold_start": {
+    "build_seconds": 0.007016399991698563,
+    "load_state_dict_seconds": 0.0004558999789878726,
+    "first_inference_ms": 6.7107
+  },
+  "encode_ms": {
+    "n": 1200,
+    "mean_ms": 0.11061025000000001,
+    "p50_ms": 0.0973,
+    "p95_ms": 0.2145,
+    "min_ms": 0.0293,
+    "max_ms": 0.6858
+  },
+  "forward_ms": {
+    "n": 1200,
+    "mean_ms": 0.5610249166666667,
+    "p50_ms": 0.357,
+    "p95_ms": 0.8296149999999991,
+    "min_ms": 0.0887,
+    "max_ms": 39.618
+  },
+  "total_ms": {
+    "n": 1200,
+    "mean_ms": 0.6716351666666667,
+    "p50_ms": 0.45885,
+    "p95_ms": 1.046015,
+    "min_ms": 0.1181,
+    "max_ms": 40.0732
+  },
+  "throughput": {
+    "batch32": {
+      "seconds_per_pass": [
+        0.047404,
+        0.046209,
+        0.057144
+      ],
+      "samples_per_sec_mean": 7959.856,
+      "samples_per_sec_best": 8656.266
+    },
+    "batch128": {
+      "seconds_per_pass": [
+        0.04379,
+        0.042726,
+        0.033695
+      ],
+      "samples_per_sec_mean": 9982.456,
+      "samples_per_sec_best": 11871.268
+    }
+  },
+  "rss_before_model_bytes": 316944384,
+  "rss_peak_bytes": 337817600,
+  "check_vs_saved_predictions": {
+    "url_order_matches_baseline_test": true,
+    "n": 400,
+    "n_prob_within_tol": 400,
+    "max_abs_prob_diff": 1.1920928955078125e-07,
+    "mean_abs_prob_diff": 1.650769264506871e-08,
+    "n_pred_diff": 0,
+    "pred_diff_urls": [],
+    "tolerance": 1e-06,
+    "old_source": "output\\deepbf_weight_recovery_20261007\\balanced\\predictions.csv",
+    "saved_model_weights_used": "deepbf_weight_recovery_20261007/model.pt（独立恢复批次权重，非原训练权重）",
+    "n_diff_vs_original_predictions": 36,
+    "note_vs_original": "恢复权重自身预测 vs 原基线预测差异计数（应与 recovery_summary.csv 一致）",
+    "model_weights_bytes": 531133,
+    "params": 132098
+  },
+  "timing_rounds_pred_check": {
+    "n_rows": 1200,
+    "n_pred_mismatch_vs_saved": 0
+  },
+  "done_at": "2026-10-10T00:41:57+0800"
+}

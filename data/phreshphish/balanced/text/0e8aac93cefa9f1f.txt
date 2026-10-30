@@ -1,0 +1,412 @@
+<html class="js rotp-step1-page support-third-party-payment-methods history opacity cssgradients csspointerevents supports no-touchevents fontface generatedcontent cssanimations bgsizecover borderradius boxshadow backgroundsize flexbox flexboxlegacy csstransforms csstransitions csstransforms3d no-retina textshadow mobileDisabled" xmlns="http://www.w3.org/1999/xhtml" lang="en" style=""><!--<![endif]--><!-- $HTMLId: otp/pay-step1.ftl $ --><head>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-T57M3WNLM1&amp;cx=c&amp;gtm=4e58p1h2"></script><script>
+    window.ddjskey = "D328221EA84166512082F7A4F6266C";
+    window.ddoptions = {};
+    </script>
+    <script src="https://js.datadome.co/tags.js" async="">
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Hawaiian Electric: One Time Payment: Hawaiian Electric Companies</title>
+
+    <link rel="stylesheet" href="www/css/pickadate.css">
+    <link id="theme-rel-sheet" rel="stylesheet" href="www/css/style.css">
+    <link rel="stylesheet" href="www/css/bootstrap-select/bootstrap-select.css">
+    <script type="text/javascript" src="www/js/modernzir.custom.3.3.1.js"></script>
+    <script type="text/javascript" src="www/js/jquery-3.7.0.min.js"></script>
+	<script type="text/javascript" src="www/js/moment.min.js"></script>
+	
+	
+	
+
+    <script type="text/Javascript">
+        // place holder for under construction code
+        function notImplemented(){
+            alert("Not implemented yet");
+        }
+        // Logout from the system and terminate the session
+		function logout() {
+		        document.location.href ="logout.action?CSRF_TOKEN=1756227474297-b1cb06caf51ec98afc210452d19450f9648d7aadd88fabbb3e86bd2ff4155250";
+		}
+		function logoutClose(btnId, redirectUrl) {
+			$.ajax({
+				url: "logout.action?CSRF_TOKEN=1756227474297-b1cb06caf51ec98afc210452d19450f9648d7aadd88fabbb3e86bd2ff4155250",
+	        	method: 'POST',
+	            dataType: 'html',
+	            complete: function(data){
+	            	window.close();
+	            	setTimeout(function(){
+			       		if ($('#'+btnId).length > 0) { 				       			 
+			       			if (redirectUrl.length > 0) {
+								window.location = redirectUrl;
+							} else { 
+								window.alert("It is safe to close the application manually now");
+							}
+						}			
+					}, 1000);
+	            }
+			});
+		}
+		function cancelPayment() {
+				document.location.href ="cancel.action?CSRF_TOKEN=1756227474297-b1cb06caf51ec98afc210452d19450f9648d7aadd88fabbb3e86bd2ff4155250";
+		}
+		function restartTokenFlow() {
+			document.location.href="restartTokenFlow.action?CSRF_TOKEN=1756227474297-b1cb06caf51ec98afc210452d19450f9648d7aadd88fabbb3e86bd2ff4155250";
+		}
+
+        var clickCount = 0;
+        // default submit
+        function doSubmit(){
+            var form=document.ActionForm;
+
+            clickCount++;
+            if(clickCount == 1) {
+                form.submit();
+            } else {
+                return false;
+            }
+            return true;
+        }
+
+        // flip visibility of a list of block elements
+        function showHide(/* arguments */) {
+            for (var i = 0; i < arguments.length; i++) {
+                var obj = document.getElementById(arguments[i]);
+                if (obj && obj.style) {
+                    obj.style.display = (obj.style.display == 'none') ? 'block' : 'none';
+                } else {
+                    //alert("can't find div section: "+arguments[i]);
+                }
+            }
+        }
+        // make visible of a list of block elements
+        function showDivSection(/* arguments */) {
+            for (var i = 0; i < arguments.length; i++) {
+                var obj = document.getElementById(arguments[i]);
+                if (obj && obj.style) {
+                    obj.style.display = 'block';
+                } else {
+                    //alert("can't find div section: "+arguments[i]);
+                }
+            }
+        }
+        // hide a list of block elements
+        function hideDivSection(/* arguments */) {
+            for (var i = 0; i < arguments.length; i++) {
+                var obj = document.getElementById(arguments[i]);
+                if (obj && obj.style) {
+                    obj.style.display = 'none';
+                } else {
+                    // alert("can't find div section: "+arguments[i]);
+                }
+            }
+        }
+
+        function autoTab(thisItem, tabWhenLength) {
+             var eform = document.ActionForm;
+             var idx = -1;
+             var inputLength = thisItem.value.length;
+             var nextIndex = 0;
+             var i;
+             // tab to the next field if have the right length
+             if (inputLength == tabWhenLength) {
+               for (i = 0; i < eform.length; i ++) {            
+                    if (eform.elements[i].name === thisItem.name && eform.elements[i].getAttribute('autotab-prefix') === thisItem.getAttribute('autotab-prefix')){
+                        idx = i;
+                        break;
+                    }
+               }
+               if (idx != -1) { // Find the next field
+                   nextIndex = idx + 1;
+                   if (nextIndex >= eform.length || eform.elements[nextIndex].type=='hidden'){
+                      nextIndex = idx;
+                   }
+                   eform.elements[nextIndex].focus();
+               }
+             }
+
+        }
+
+        function checkNumber(field, event) {
+             return checkData(field, event, "1234567890");
+        }
+
+        function checkFloat(field, event, extraCharacters) {
+            if(typeof extraCharacters === 'undefined') {
+                extraCharacters = '';
+            }
+            return checkData(field, event, "1234567890." + extraCharacters);
+        }
+
+        function checkNumberAndSeparation(field, event) {
+             return checkData(field, event, "1234567890, ");
+        }
+
+        // limit keys to certain combinations only
+        function checkData(field, event, strCheck) {
+            var key = '';
+            var whichCode;
+            var keyCode;
+            var shift = false;
+            if (window.Event) {
+                // Netscape code
+                //alert('[keyCode='+event.keyCode+', which='+event.which+
+                //  ', shiftKey='+event.shiftKey+', type='+event.type+']');
+                whichCode = event.which;
+                shift = event.shiftKey;
+                keyCode = event.keyCode;
+
+                if (keyCode == 8 ||
+                    (whichCode == 0 && (keyCode== 9 || keyCode == 46 ||
+                                        keyCode == 37 || keyCode == 39)) ){
+                    // accept tab, delete and backspace keys
+                    return true;
+                }
+            } else {
+                // Microsoft code
+                var whichCode = event.keyCode;
+            }
+
+            if (whichCode ==0 || whichCode == 13) {
+                return true;  // Enter
+            }
+
+            if (event.clipboardData) {
+                return event.clipboardData.getData('Text').split('').every(function(c) {
+                    return strCheck.indexOf(c) !== -1;
+                });
+            } else {
+                key = String.fromCharCode(whichCode);  // Get key value from key code
+                if (strCheck.indexOf(key) == -1) return false;  // Not a valid key
+            }
+            return true;
+        }
+
+        //update the legal acknowledgment field value
+        function updateLglAckValue(checked, lglAckFieldName){
+            var form=document.ActionForm;
+            var lglInput = form[lglAckFieldName];
+            if (checked){
+                lglInput.value = "true";
+         
+      <div class="item-header">
+      <h1 class="active cf">
+          <span class="icon-header">
+              <img src="www/img/icon-account-information.png" alt="">
+          </span>
+          <span class="step-text">Enter Account Information</span>
+      </h1>
+    
+    
+        </div>
+        <form name="ActionForm" method="post" action="pay-payment-info.action" autocomplete="off">
+        <div class="step accountInformation">
+            <input type="hidden" name="CSRF_TOKEN" value="1756227474297-b1cb06caf51ec98afc210452d19450f9648d7aadd88fabbb3e86bd2ff4155250">
+	        <input type="hidden" name="CXTL_ID" value="">
+            <div class="content setLeftContent one-whole lap-one-whole palm-one-whole ">
+	
+	<span class="label" tabindex="1">
+		All fields are required unless labeled as optional.
+    </span>
+<!-- elementIdx=
+-->
+
+
+
+
+
+	
+
+
+<div class="item-row pad-top ">
+          <div class="item-row-content-col">
+                <span class="label "><span id="account_memo_"></span></span>
+          </div>
+</div>
+
+
+
+<div class="item-row ">
+	  <div class="item-row-content-col">
+	    <label for="header.accountNumber">HAWAIIAN ELECTRIC ACCOUNT NUMBER</label>
+
+
+
+        	<input type="text" value="" id="header.accountNumber" name="header.accountNumber" placeholder="Please enter your 12 digit Hawaiian Electric account number." maxlength="32" aria-required="true" aria-invalid="false" aria-label="" tabindex="1">
+
+	  </div>
+</div>
+
+
+
+
+<div class="item-row ">
+          <div class="item-row-content-col ">
+            <label for="header.authToken1">BILLING ZIP CODE</label>
+            <input type="text" id="header.authToken1" name="header.authToken1" maxlength="10" value="" tabindex="1" placeholder="Please enter zip code associated with billing address, may be alphanumeric and up to 10 characters." aria-required="true" aria-invalid="false">
+          </div>
+</div>
+    
+
+
+
+<div class="item-row checkbox-row ">
+			<div class="item-row-content-col col-whole">
+				<div class="checkboxContainer">
+					<label class="standard-label remember-me-label" for="rememberMe_ui">
+    <input type="hidden" id="rememberMe_id" name="rememberMe" value="false">
+    <input name="rememberMe_ui" type="checkbox" value="false" onclick="document.getElementById('rememberMe_id').value=this.checked;javascript:void(0);" title="" class="standard-radio" id="rememberMe_ui" tabindex="1">
+						<span class="standard-label-msg">Remember me on this device</span>
+					</label>
+				</div>
+			</div>
+</div>
+            </div>
+            <div class="item-row action-row">
+<div class="item-row-content-col col-whole-action">
+	<input type="button" name="continueButton" class="btn-action" tabindex="1" onclick="doSubmit();" value="Continue" aria-label="Continue to provide payment details">
+</div>
+            </div>
+        </div>
+        </form>
+    </div>
+    <div class="grid__item one-third lap-one-whole palm-one-whole bulletin" role="complementary">
+
+
+
+    </div>
+
+
+			    
+	
+	
+    <footer class="grid__item one-whole lap-one-whole palm-one-whole footer ">
+        <p> 
+                <img src="www/img/logo.png" width="120" alt="Paymentus Corp"><br>
+                © <span>Paymentus Corp, All Rights Reserved</span>
+
+            	<br>
+	        
+	        	<span>
+                <a href="https://www.paymentus.com/customer-terms-privacy" class="privacy-link" target="_blank" tabindex="4">
+                    Privacy Notice
+                    <span class="sr-only">
+                        (opens in new window)
+                    </span>
+                </a>
+                </span>
+	        	<span>
+	            <a href="https://www.paymentus.com/customer-terms-privacy" class="privacy-link" target="_blank" tabindex="4">
+                    Privacy Notice to California Residents
+                    <span class="sr-only">
+                        (opens in new window)
+                    </span>
+                </a>
+                </span>
+	        	<span>
+	            <a href="https://www.paymentus.com/customer-terms-privacy" class="privacy-link" target="_blank" tabindex="4">
+	            	Bill Payment Terms and Conditions
+                	<span class="sr-only">
+                		(opens in new window)
+                	</span>
+                </a>
+                </span>
+	        	<span>
+	            <a href="https://www.paymentus.com/customer-terms-privacy" class="privacy-link" target="_blank" tabindex="4">
+	            	Payment Authorization Terms
+                	<span class="sr-only">
+                		(opens in new window)
+                	</span>
+                </a>
+                </span>
+	        	<span>
+	            <a href="https://www.paymentus.com/customer-terms-privacy" class="privacy-link" target="_blank" tabindex="4">
+	            	SMS Text Communication Terms and Privacy
+                	<span class="sr-only">
+                		(opens in new window)
+                	</span>
+                </a>
+                </span>
+	        
+
+	    	
+            
+	    	
+            
+	    	
+            
+	    	
+	        
+        </p>
+    </footer>
+</div>
+<div id="modal-email" class="popup mfp-with-anim mfp-hide" role="dialog" aria-labelledby="modal-email-title" aria-describedby="modal-email-desc">
+    <div class="modal-content">
+        <div class="item">
+            <div class="item-container">
+                <div class="item-header" id="modal-email-title">
+                    <h2>Email</h2>
+                </div>
+                <div class="item-content">
+                    <!-- Main item content -->
+                    <div id="modal-email-desc">
+                        <div class="item-row">
+                            <div class="item-row-content-col col-whole noBorder">
+                                <p>
+                                Please provide an e-mail address so that we may send you a confirmation of payment or to notify you of any payment problems.
+                                <br><br>
+                                Your e-mail address will not be used for any other purpose.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Footer buttons -->
+                    <div class="item-row action-row">
+                         <div class="item-row-content-col col-whole-action">
+                            <a href="#" class="btn-action btn-cancel mfp-close-unique" role="button">Close</a>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="www/js/polyfills.js"></script>
+<script src="www/js/init.js"></script>
+<script src="www/js/spin.js"></script>
+<script src="www/js/pickadate.js"></script>
+<script src="www/js/magnific.popup.0.9.9.js"></script>
+<script src="www/js/jquery.scrollTo.js"></script>
+<script src="www/js/jquery.flot.js"></script>
+<script src="www/js/bootstrap.min.js"></script>
+<script src="www/js/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="www/js/formValidation/formValidation.min.js"></script>
+<script src="www/js/formValidation/framework/bootstrap.min.js"></script>
+<script src="www/js/framework.js"></script>
+<script src="www/js/jquery.inputmask.js"></script>
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-09QZQ5M7VS"></script>
+<script type="text/javascript">
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	
+	/* track relative page */
+	function trackPageView(trackingIds, page){
+	   	if (typeof trackingIds !== 'string' || trackingIds.length === 0) {
+	        return;
+	    }
+	    var arrTrackingIds = trackingIds.split(',');
+	    for (var i = 0; i < arrTrackingIds.length; i++) {
+		    var trackName = '/rotp/hawe/' + page;
+				gtag('config', arrTrackingIds[i], {"page_title": trackName});
+	    }
+	}
+
+	/* track iframes */ 
+	function trackIframes(trackingIds, page){
+		 if (typeof trackingIds !== 'string

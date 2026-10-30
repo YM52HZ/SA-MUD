@@ -1,0 +1,21 @@
+<html><head><title>Login | OneCrew</title><script async="" src="https://content.pendo.getonecrew.com/agent/static/c9d38b36-7622-4e00-5dc4-714fff59cca5/pendo.js"></script><script>;(function (apiKey) {
+            ;(function (p, e, n, d, o) {
+              var v, w, x, y, z
+              o = p[d] = p[d] || {}
+              o._q = o._q || []
+              v = ['initialize', 'identify', 'updateOptions', 'pageLoad', 'track']
+              for (w = 0, x = v.length; w < x; ++w)
+                (function (m) {
+                  o[m] =
+                    o[m] ||
+                    function () {
+                      o._q[m === v[0] ? 'unshift' : 'push']([m].concat([].slice.call(arguments, 0)))
+                    }
+                })(v[w])
+              y = e.createElement(n)
+              y.async = !0
+              y.src = 'https://content.pendo.getonecrew.com/agent/static/' + apiKey + '/pendo.js'
+              z = e.getElementsByTagName(n)[0]
+              z.parentNode.insertBefore(y, z)
+            })(window, document, 'script', 'pendo')
+          })('c9d38b36-7622-4e00-5dc4-714fff59cca5')</script></head><body><form class="md:w-96 flex flex-col gap-4"><img alt="OneCrew" width="1283" height="256" decoding="async" data-nimg="1" class="w-72 self-center" style="color: transparent;" srcset="/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fonecrew_full_b.bf564f0a.png&amp;w=512&amp;q=75 1x" src="/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fonecrew_full_b.bf564f0a.png&amp;w=512&amp;q=75"><h1 class="text-3xl mb-4 text-center">Sign in</h1><div class="flex flex-col  "><div class="form-control relative"><label for="«r0»" class="text-sm absolute px-2 bg-white leading-none whitespace-nowrap -top-2 left-2  items-center flex">Email<span class="text-error text-sm">&nbsp;*</span></label><input id="«r0»" class="input input-bordered h-10 rounded    " tabindex="0" type="email" name="email"></div></div><div class="flex flex-col  "><div class="form-control relative"><label for="«r1»" class="text-sm absolute px-2 bg-white leading-none whitespace-nowrap -top-2 left-2  items-center flex">Password</label><input id="«r1»" class="input input-bordered h-10 rounded    " tabindex="0" type="password" name="password"></div></div><a class="link no-underline hover:underline link-primary text-right text-primary text-sm" href="/auth/forgot-password">Forgot Password?</a><button type="submit" class="btn rounded no-animation h-8 min-h-8 capitalize btn-primary  ">Sign In</button></form></body></html>

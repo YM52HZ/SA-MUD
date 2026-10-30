@@ -1,0 +1,101 @@
+<title>immobilier Gouvieux | CANDAS IMMOBILIER</title>
+<h1>
+                                CANDAS IMMOBILIER                            </h1>
+<form name="quick_find" action="advanced_search_result.php" method="get" id="quick_find"><input type="hidden" name="action" id="action" value="update_search"><input type="hidden" name="search_id" id="search_id" value=""><input type="hidden" name="map_polygone" id="map_polygone">                    <div class="item-search">
+                        <div class="label-search">Type de transaction</div>
+                        <div class="input-search"><input type="hidden" name="C_28_search" value="EGAL" id="C_28_search"><input type="hidden" name="C_28_type" value="UNIQUE" id="C_28_type"><input type="hidden" name="C_28" value="Vente" id="C_28"><select name="C_28_tmp" id="C_28_tmp" class="form-control js-chosen" title="Type de transaction" data-value="#C_28" data-modal="#C_28_modal" style="display: none;"><option value="Vente" selected="selected">A vendre</option></select><div class="btn-group bootstrap-select form-control js-chosen"><button type="button" class="btn dropdown-toggle selectpicker btn-default" data-toggle="dropdown" data-id="C_28_tmp" title="A vendre"><span class="filter-option pull-left">A vendre</span>&nbsp;<span class="caret"></span></button><div class="dropdown-menu open"><ul class="dropdown-menu inner selectpicker" role="menu"><li data-original-index="0" class="selected"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>A vendre</span>"><span class="text">A vendre</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li></ul></div></div></div>
+                    </div>
+                    <div class="item-search">
+                        <div class="label-search">Type de bien</div>
+                        <div class="input-search"><input type="hidden" name="C_27_search" value="EGAL" id="C_27_search"><input type="hidden" name="C_27_type" value="TEXT" id="C_27_type"><input type="hidden" name="C_27" id="C_27"><select name="C_27_tmp" id="C_27_tmp" class="form-control selectpicker js-chosen" title="Type de bien" data-value="#C_27" data-modal="#C_27_modal" multiple="" data-count-selected-text="{0} choix" data-selected-text-format="count>1" style="display: none;"><option value="2">Maison</option><option value="1">Appartement</option><option value="10">Terrain</option></select><div class="btn-group bootstrap-select show-tick form-control js-chosen"><button type="button" class="btn dropdown-toggle selectpicker btn-default" data-toggle="dropdown" data-id="C_27_tmp" title="Type de bien"><span class="filter-option pull-left">Type de bien</span>&nbsp;<span class="caret"></span></button><div class="dropdown-menu open"><ul class="dropdown-menu inner selectpicker" role="menu"><li data-original-index="0"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>Maison</span>"><span class="text">Maison</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="1"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>Appartement</span>"><span class="text">Appartement</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="2"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>Terrain</span>"><span class="text">Terrain</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li></ul></div></div></div>
+                    </div>
+                    <div class="item-search">
+                        <div class="label-search">Surface min</div>
+                        <div class="input-search"><input type="text" name="C_34_MIN" id="C_34_MIN" class="form-control" placeholder="Surface min"><input type="hidden" name="C_34_search" value="COMPRIS" id="C_34_search"><input type="hidden" name="C_34_type" value="NUMBER" id="C_34_type"></div>
+                    </div>
+                    <div class="item-search">
+                        <div class="label-search">Prix max</div>
+                        <div class="input-search"><input type="hidden" name="C_30_search" value="COMPRIS" id="C_30_search"><input type="hidden" name="C_30_type" value="NUMBER" id="C_30_type"><input type="text" name="C_30_MAX" id="C_30_MAX" placeholder="Prix max" class="form-control"></div>
+                    </div>
+                    <div class="item-search">
+                                                    <div class="label-search">Ville/Code Postal</div>
+                            <div class="input-search"><input type="hidden" name="C_65_search" value="CONTIENT" id="C_65_search"><input type="hidden" name="C_65_type" value="TEXT" id="C_65_type"><input type="hidden" name="C_65" class="C_65" id="C_65"><select name="C_65_tmp" id="C_65_tmp" class="form-control selectpicker js-chosen" data-none-results-text="pas de résultat pour" data-count-selected-text="{0} choix" data-live-search="true" title="Ville/Code Postal" data-size="10" multiple="" data-modal="C_65_modal" data-value="#C_65" data-city="ville" data-selected-text-format="count>2" style="display: none;"><option value="60460 BLAINCOURT-LES-PRECY">60460 blaincourt les precy</option><option value="60820 BORAN-SUR-OISE">60820 boran sur oise</option><option value="60500 CHANTILLY">60500 chantilly</option><option value="60270 GOUVIEUX">60270 gouvieux</option><option value="60260 LAMORLAYE">60260 lamorlaye</option><option value="60460 PRECY-SUR-OISE">60460 precy sur oise</option><option value="60340 SAINT-LEU-D-ESSERENT">60340 saint leu d esserent</option><option value="60340 VILLERS-SOUS-SAINT-LEU">60340 villers sous saint leu</option></select><div class="btn-group bootstrap-select show-tick form-control js-chosen"><button type="button" class="btn dropdown-toggle selectpicker btn-default" data-toggle="dropdown" data-id="C_65_tmp" title="Ville/Code Postal"><span class="filter-option pull-left">Ville/Code Postal</span>&nbsp;<span class="caret"></span></button><div class="dropdown-menu open"><div class="bs-searchbox"><input type="text" class="input-block-level form-control" autocomplete="off"></div><ul class="dropdown-menu inner selectpicker" role="menu"><li data-original-index="0"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60460 blaincourt les precy</span>"><span class="text">60460 blaincourt les precy</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="1"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60820 boran sur oise</span>"><span class="text">60820 boran sur oise</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="2"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60500 chantilly</span>"><span class="text">60500 chantilly</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="3"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60270 gouvieux</span>"><span class="text">60270 gouvieux</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="4"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60260 lamorlaye</span>"><span class="text">60260 lamorlaye</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="5"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60460 precy sur oise</span>"><span class="text">60460 precy sur oise</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="6"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60340 saint leu d esserent</span>"><span class="text">60340 saint leu d esserent</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li><li data-original-index="7"><a tabindex="0" class="" data-normalized-text="<span class=&quot;text&quot;>60340 villers sous saint leu</span>"><span class="text">60340 villers sous saint leu</span><span class="glyphicon glyphicon-ok check-mark"></span></a></li></ul></div></div></div>
+                                            </div>
+                    <div class="item-search search-submit">
+                        <input type="submit" style="display:none!important;">
+                        <a class="submit-btn" href="#" title="" data-toggle="tooltip" data-original-title="Rechercher">
+                            <img src="../templates/template_voltaire/catalog/images/search.svg" alt="Rechercher">
+                        </a>
+                    </div>
+                    </form>
+<div class="opinion-system">
+                                <iframe frameborder="0" allowtransparency="true" style="border: none; overflow: hidden; width: 100%;float: left; height: 22px;margin-top:5px;margin-bottom:15px;" scrolling="no" src="//www.opinionsystem.fr/company_rating.php?company_id=13363&amp;language=fre&amp;text_color=FFF"></iframe>
+                            </div>
+                                                    <div class="opinion-system">
+                                <iframe frameborder="0" allowtransparency="true" style="border: none; overflow: hidden; width: 100%;float: left; height: 22px;margin-top:5px;margin-bottom:15px;" scrolling="no" src="//www.opinionsystem.fr/company_rating.php?group_id=13363&amp;language=fre&amp;text_color=FFF"></iframe>
+                            </div>
+<a class="btn btn-primary" href="annonce.php" title="Découvrir tous nos biens">Découvrir tous nos biens</a>
+### 
+
+1. **法律信息链接**:
+   - [Mentions légales](mentions.php) - 法律声明
+   - [Politique de confidentialité](gdpr.php) - 隐私政策
+
+2. **房地产链接**:
+   - [Maison à vendre, Gouvieux](../ville_bien/Gouvieux__2__Vente/immobilier-gouvieux.html) - Gouvieux 的房屋出售
+   - [Maison à vendre, Lamorlaye](../ville_bien/Lamorlaye__2__Vente/immobilier-lamorlaye.html) - Lamorlaye 的房屋出售
+   - [Appartement à vendre, Chantilly](../ville_bien/Chantilly__1__Vente/immobilier-chantilly.html) - Chantilly 的公寓出售
+   - [Appartement à vendre, Gouvieux](../ville_bien/Gouvieux__1__Vente/immobilier-gouvieux.html) - Gouvieux 的公寓出售
+   - [Appartement à vendre, Lamorlaye](../ville_bien/Lamorlaye__1__Vente/immobilier-lamorlaye.html) - Lamorlaye 的公寓出售
+   - [Terrain à vendre, Gouvieux](../ville_bien/Gouvieux__10__Vente/immobilier-gouvieux.html) - Gouvieux 的土地出售
+
+3. **版权信息**:
+   - © CANDAS IMMOBILIER - 网站由 [Orisha - Real Estate](https://realestate.orisha.com/) 制作
+
+4. **模态框**:
+   - 模态框标题: Plus de critères (更多标准)
+   - 输入字段:
+     - Référence (参考)
+     - Prix min (最低价格)
+     - Nombre de pièces min (最少房间数)
+     - Nombre de pièces max (最多房间数)
+     - Surface max (最大面积)
+     - Surface terrain min (最小土地面积)
+     - Surface terrain max (最大土地面积)
+     - Nb chambre(s) max (最多卧室数)
+     - Nb chambre(s) min (最少卧室数)
+   - 复选框:
+     - Terrasse(s) (露台)
+     - Meublé (带家具)
+
+5. **脚本和样式**:
+   - 包含多个 JavaScript 和 CSS 文件，用于网站功能和样式。
+
+### 备注
+以上信息提取自提供的 HTML 代码，涵盖了法律信息、房地产链接、版权信息、模态框内容及相关脚本和样式。
+从提供的HTML代码中提取的如下：
+
+1. **SVG符号**:
+   - **ID**: `logoOrishaWhite`
+   - **标题**: `Orisha Real Estate`
+   - **视口**: `0 0 626.66 256.49`
+
+2. **样式定义**:
+   - **类名**: 
+     - `.logoOrishaWhite-cls-1`: 填充为无
+     - `.logoOrishaWhite-cls-2`: 填充为白色 (`#fff`)
+     - `.logoOrishaWhite-cls-3`: 填充为线性渐变 (`url(#DegradeOrishaWhite)`)
+
+3. **线性渐变定义**:
+   - **ID**: `DegradeOrishaWhite`
+   - **渐变单位**: `userSpaceOnUse`
+   - **渐变颜色**:
+     - 从 `#ffbc00` 到 `#e8005f` 的多个颜色停靠点
+
+4. **路径数据**:
+   - 包含多个 `<path>` 元素，描述了图形的形状和轮廓。
+
+5. **矩形和多边形**:
+   - 包含 `<rect>` 和 `<polygon>` 元素，定义了图形的其他部分。
+
+以上信息概述了SVG图形的结构和样式，适用于图形的渲染和展示。

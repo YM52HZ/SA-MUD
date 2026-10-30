@@ -1,0 +1,143 @@
+<title>Login Required - Royal Birkdale Golf Club</title>
+
+<p class="clubname"><span class="clubnametext">Royal Birkdale Golf Club</span><img src="/images/birkdale-small.jpg" align="right" alt=""></p>
+
+<a class="visitor-book" href="/visitorbooking">Book A Tee Time</a>
+<a class="member-book" href="/memberbooking">Book A Tee Time</a>
+
+<div class="main-logo">
+  <a href="/"><img src="/images/resources/birkdale/new-website-logo-23.png"></a>
+</div>
+<div class="mobile-main-logo">
+  <a href="/"><img src="/images/resources/birkdale/new-website-logo-23.png"></a>
+</div>
+
+<ul id="nav" class="nav"><li class="first nav-level-1 nav-menu-home"><a href="/"><span>Home</span></a></li><li class=" nav-level-1 nav-menu-login.php"><a href="/login.php"><span>Login</span></a></li> <li class=" nav-level-1 nav-menu-competition2.php"><a href="/competition2.php"><span>Opens</span></a></li><li class=" nav-level-1 nav-menu-main_site"><a href="/main_site" target="_blank"><span>Main Site</span></a></li></ul>
+
+<div class="nav-social">
+  <a href="https://www.instagram.com/royalbirkdale/" target="_blank"><i class="fa fa-instagram"></i></a>
+  <a href="https://twitter.com/royalbirkdale_" target="_blank"><i class="fa fa-twitter"></i></a>
+</div>
+
+<div class="nav-logos">
+  <img src="/images/resources/birkdale/open-championship-2.png">
+  <a href="https://www.nationalclubgolfer.com/ncgtop100s-course/royal-birkdale-golf-course-review/" target="_blank"><img src="/images/resources/birkdale/top-100-2022.png"></a>
+  <a href="https://www.nationalclubgolfer.com/ncgtop100s-course/royal-birkdale-golf-course-review/" target="_blank"><img src="/images/resources/birkdale/top-100-2020.png"></a><br>
+  <a href="http://www.englandsgolfcoast.com/" target="_blank"><img src="/images/resources/birkdale/englands-golf-coast.png"></a>
+  <a href="https://www.southportgolftours.com/" target="_blank"><img src="/images/resources/birkdale/soutport-golf-tours.png"></a>
+</div>
+
+<h3>Welcome to Royal Birkdale Golf Club</h3>
+<form name="form1" method="post" class="form form-horizontal" action="">
+<fieldset>
+<div class="control-group">
+<input type="hidden" name="task" value="login">
+<input type="hidden" name="topmenu" value="1">
+<label for="memberid" class="control-label">Login: </label>
+<div class="controls">
+        <input name="memberid" type="text" id="memberid" size="25" maxlength="50" value="">
+</div>
+</div>
+
+<div class="control-group">
+
+<label for="pin" class="control-label">PIN Number: </label>
+  <div class="controls">
+        <input name="pin" type="password" id="pin" size="4" maxlength="10">
+  </div>
+</div>
+<div class="control-group">
+  <div class="controls">
+<label for="cachemid" class="checkbox">
+  <input type="checkbox" class="inline" name="cachemid" value="1" checked="checked">
+  Keep me logged in until I logout</label>
+    <input type="submit" class="btn" name="Submit" value="Login">
+</div>
+
+ </div></fieldset></form>
+<p style="text-align:center;"><a href="?action=nopin">Create or change your pin number</a></p>
+
+<h3 style="text-align: center;">Welcome to the Royal Birkdale Members' Website.
+    <br>
+  </h3>
+  <h5 style="text-align: center;">
+    <a data-cke-saved-href="http://www.royalbirkdale.com" href="http://www.royalbirkdale.com" target="_blank">Return to the public Royal Birkdale Website</a>
+    <br>
+  </h5>
+
+<p>
+  Royal Birkdale Golf Club, Waterloo Rd, Southport PR8 2LX
+</p>
+<p>
+  Call Us: <a href="tel:+441704552020">+44 (0) 1704 552020</a>
+</p>
+<p>
+  <a href="mailto:secretary@royalbirkdale.com">secretary@royalbirkdale.com</a>
+</p>
+
+<div class="footer-copy">
+  © Copyright <a href="https://royalbirkdale.com/" target="_blank">Royal Birkdale</a> | Design by <a href="https://18players.com/" target="_blank">18players</a> | <a href="https://www.intelligentgolf.co.uk" target="_blank"><img src="/images/lightbg_ig_logo.png"></a>
+</div>
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-BM8Y4EE4X8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+
+  gtag("config", "G-BM8Y4EE4X8", {
+    "auth": "Not Logged In",
+    "userLevel": "Not Logged In",
+    "memberType": "Not Logged In"
+  });</script>
+
+<script>
+
+  $('#hamburger-icon').click(function(){
+    $('body').toggleClass('slide');
+  });
+  
+  $('.page-overlay').click(function(){
+    $('body').removeClass('slide');
+  });
+  
+  $('.nav-close').click(function(){
+    $('body').removeClass('slide');
+  });
+  
+  $('#show-weather').click(function(){
+    $('body').toggleClass('weather-disp');
+    $('body').removeClass('status-disp');
+  });
+  
+  $('#show-status').click(function(){
+    $('body').toggleClass('status-disp');
+    $('body').removeClass('weather-disp');
+  });
+  
+  $('.pop-up-close').click(function(){
+    $('body').removeClass('weather-disp');
+    $('body').removeClass('status-disp');
+  });
+  
+  // navbar fixererer
+  
+$(window).on("scroll touchmove", function () {
+  var winwidth = window.innerWidth;
+  if (winwidth > 0){
+   $('body').toggleClass('fix', $(document).scrollTop() > 50);
+  }
+  else {
+    $('body').removeClass('fix');
+  }
+});
+  
+  // new tabs
+  
+  $(document).ready(function(){
+    $('.navbar .nav-menu-main_site > a').attr('target','_blank');
+  });
+  
+</script>
+
+<div class="cc-cookies " style="top: auto; bottom: 0px;">We use cookies on this site, you can <a href="/cookie-usage.php" title="read about our cookies">read about them here</a>. To use the website as intended please... <a href="#accept" class="cc-cookie-accept">ACCEPT COOKIES</a> </div>

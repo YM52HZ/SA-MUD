@@ -1,0 +1,94 @@
+<title>Polaris</title>
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_cn5mBoBXIA0_T7xBjxkUqUA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-/ILBq7Rf7jA0CLWzfC5SIIkhImlHzZiEPgrCxq+PnZmvQGn/khw81itGKoHNsX5D"></script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+<script src="https://www.googletagmanager.com/gtag/js?id=G-HTHSZKKHT6"></script>
+<script type="text/javascript">
+            const contextPath = "";
+            const googleRecaptchaSiteKey = "6LfG-7YpAAAAAOhq4KF0Pn1YzHVwBukBaRLS5TKP";
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-HTHSZKKHT6', {
+                allow_google_signals: false,
+                allow_ad_personalization_signals: false
+            });
+            const APPLICATION_PROPERTIES = Object.freeze({
+                DISABLE_CUSTOM_CHARACTER: false,
+                DISABLE_ALPHA_MASK: false,
+                SKIP_INPUT_VALIDATION: false
+            });
+        </script>
+<script type="text/javascript" src="js/login_v8.1.24_4e8d748211.js"></script>  
+<script type="text/javascript">
+            if (window.location.pathname.includes("/authenticated/index.xhtml")) {
+                location.href = "/authenticated";
+            }
+        </script>
+<div id="login-box">
+            <div id="login_bg">
+                <div class="message-panel"></div>
+                <div id="utility-logo" src="css/images/logo_availweb_new.png" alt="Polaris"></div>
+                <div id="checkErrorMsg"></div>
+                        <ul id="login">
+                            <li>
+                                <div class="loginInputWrapper">
+                                    <label for="username">Email</label>
+                                    <div class="login-icon icon-username"></div>
+                                    <input title="Email" id="username" type="email" placeholder="Username" size="25" required="true" autocomplete="username" tabindex="0">
+                                </div>
+                            </li>
+                            <li>
+                                <div class="loginInputWrapper">
+                                    <label for="password">Password</label>
+                                    <div class="login-icon icon-password"></div>
+                                    <input title="Password" id="password" type="password" size="25" placeholder="Password" required="true" autocomplete="current-password" tabindex="0">
+                                </div>
+                            </li>
+                            <li class="forgot-login-wrapper">
+                                <a class="forgotPassword" onclick="showForgotPassword()" role="button" tabindex="0">Forgot your password?</a>
+                            </li>
+                            <li class="loginButtonArea">
+                                <div id="loginButton" class="ua-button primary" role="button" title="Log in" tabindex="0">Log in</div>
+                            </li>
+                        </ul>
+                        <form method="post" action="login" id="resetForm" name="resetForm">
+                            <ul id="passwordForgotten">
+                                <li>
+                                    <h3>Enter your email to reset your password</h3>
+                                </li>
+                                <li>
+                                    <div class="loginInputWrapper">
+                                        <div class="login-icon icon-email"></div>
+                                        <input title="Email" id="email" type="text" name="email" placeholder="Email" size="25" required="true" autocomplete="username" tabindex="0">
+                                    </div>
+                                </li>
+                                <li>
+                                    <div id="reset-recaptcha" class="recaptcha"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-rj34pkkq6i68" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6LfG-7YpAAAAAOhq4KF0Pn1YzHVwBukBaRLS5TKP&amp;co=aHR0cHM6Ly9wMi51dGlsaXR5LmNvbTo0NDM.&amp;hl=en&amp;v=_cn5mBoBXIA0_T7xBjxkUqUA&amp;size=normal&amp;cb=5vaozpgo7n0n"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div>
+                                    <input id="reset-recaptcha-input" type="password" name="reset-recaptcha-response" hidden="true">
+                                </li>
+                                <li>
+                                    <a class="forgotEmail" role="button" tabindex="0">Forgot your email?</a>
+                                </li>
+                                <li class="loginButtonArea">
+                                    <div id="cancelButton" class="ua-button" role="button" title="Cancel" tabindex="0">Cancel</div>
+                                    <div id="resetButton" class="ua-button" role="button" title="Reset" tabindex="0">Reset</div>
+                                </li>
+                            </ul>
+                        </form>
+            </div>
+</div>
+<div id="footerLinksContainer">
+        <div class="footer-links-wrapper">
+            <ul class="footer-links">
+                <li id="contact" class="footer-link"><a role="button" tabindex="0">Contact</a></li>
+                <li id="privacy-policy" class="footer-link"><a role="button" tabindex="0">Privacy</a></li>
+                <li id="cookie-policy" class="footer-link"><a role="button" tabindex="0">Cookies</a></li>
+                <li id="terms" class="footer-link"><a role="button" tabindex="0">Terms</a></li>    
+            </ul>
+        </div>
+    </div>
+<form method="post" action="login" id="loginForm" name="loginForm" style="display:none">
+    <input name="u" id="u"><input name="p" id="p"><input name="c" id="c">
+</form>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?onload=onGoogleReCaptchaReady&amp;hl=en"></script>
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility 0s linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;" class="g-recaptcha-bubble-arrow"></div><div style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;" class="g-recaptcha-bubble-arrow"></div><div style="z-index: 2000000000; position: relative;"><iframe title="recaptcha challenge expires in two minutes" style="width: 100%; height: 100%;" name="c-rj34pkkq6i68" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/bframe?hl=en&amp;v=_cn5mBoBXIA0_T7xBjxkUqUA&amp;k=6LfG-7YpAAAAAOhq4KF0Pn1YzHVwBukBaRLS5TKP"></iframe></div></div>

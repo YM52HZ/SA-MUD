@@ -1,0 +1,255 @@
+<html lang="en-US"><head id="Head1"><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-TKY0B0P82R&amp;cx=c&amp;_slc=1"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/plugins/ua/linkid.js"></script><script src="/y-Not-yet-more-your-flect-Giuences-he-To-hane-Wi" async=""></script><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><title>
+	SynXis Platform
+</title>
+    <script type="text/javascript" src="scripts/jquery-3.4.1.min.js"></script>
+    <script type="text/javascript" src="scripts/ui/jquery-ui-1.12.1.js"></script>
+    <script type="text/javascript" src="scripts/jquery.browser.js"></script>
+    <script type="text/javascript" src="scripts/plugins/jquery.watermark.js"></script>
+    <script type="text/javascript" src="scripts/plugins/jquery.extensions.js"></script>
+    <script type="text/javascript" src="scripts/plugins/jquery.url.js"></script>
+    <script type="text/javascript" src="scripts/Common.js?v=103521-14044"></script>
+    <script type="text/javascript" src="scripts/polyfill.js"></script>
+    <link href="Content/jquery.ui/jquery.ui.resizable.css" rel="stylesheet"><link href="Content/jquery.ui/jquery.ui.core.css" rel="stylesheet"><link href="Content/jquery.ui/jquery.ui.dialog.css" rel="stylesheet"><link href="Content/spark/spark.light.css" rel="stylesheet">
+<script>
+    function daysPassedSince(time) {
+        return parseInt((new Date().getTime()-time)/(24*3600*1000));
+    }
+
+    window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+    
+    ga('create', 'UA-54955600-1', 'controlcenter-p1.synxis.com');
+    ga('send', 'pageview');
+    ga('set', 'forceSSL', true); // Send all data using SSL, even from insecure (HTTP) pages.
+    ga('require', 'displayfeatures');
+    ga('require', 'linkid');
+    ga('require', 'hotelLoader',
+        {
+            debug: false,
+            hotelId: "",
+            uniqueId: "",
+            userUniqueId: ""
+
+        });
+    ga('hotelLoader:loadHotelFields');
+    ga('set',
+        {
+            appName: 'CRS',
+            appId: 'CCRSProd',
+            appVersion: '0.0.0.0'
+        });
+    ga('set', 'anonymizeIp', true);
+    ga('send', 'pageview');
+
+    var gaTimedOutKey = "gaTimedOut";
+    var shouldTryToLoadGa = jQuery.jStorage.get(gaTimedOutKey) == null || daysPassedSince(jQuery.jStorage.get(gaTimedOutKey)) >= 1;
+    if(shouldTryToLoadGa)
+    {
+        var script = document.createElement('script');
+        script.src = 'https://www.google-analytics.com/analytics.js';
+        document.head.appendChild(script);
+        setTimeout(
+            function() {
+                if (ga.q != undefined)
+                    jQuery.jStorage.set(gaTimedOutKey, new Date().getTime());
+            },
+        30000);
+    }
+</script><script src="https://www.google-analytics.com/analytics.js"></script>
+    <script type="text/javascript" src="scripts/hotel-loader.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab|Roboto:400,700" rel="stylesheet"><link href="App_Themes/NG/login.css" type="text/css" rel="stylesheet"><link href="Images/favicon.ico" rel="icon"><script type="text/javascript" src="/CC/scripts/plugins/jquery.message.js"></script><script type="text/javascript">
+    $(document).ready(function () {
+        var topWindow = getDomainsTopWindow();
+        $.jStorage.deleteKey(COOKIENAME);
+        if (topWindow.location != location && topWindow.location.host === location.host)
+            topWindow.location.href = document.location.href;
+        if ($("#LoginCntrl_CookiePolicyHiddenDesc").val() == undefined || $("#LoginCntrl_CookiePolicyHiddenDesc").val().length < 1)
+            $("#LoginCntrl_ViewCookiePolicyHpl").hide();
+        else {
+            $("#HiddenPolicyDesc").val($("#LoginCntrl_CookiePolicyHiddenDesc").val());
+            $("#LoginCntrl_CookiePolicyHiddenDesc").val("")
+            $("#LoginCntrl_ViewCookiePolicyHpl").click(function () {
+                var buttons = {
+                    'OK': function () {
+                        $(this).dialog('close');
+                    }
+                };
+                displayMessage("", $("#HiddenPolicyDesc").val(), null, 2, 600, 600, false, null);
+            })
+        }
+        if (GetQuerystringValues('sTokenErr') == "1")
+            DisplayTimedErrorMessage("Invalid Security Token.");
+        if (GetQuerystringValues('authError') == "1")
+            DisplayTimedErrorMessage($("#txtErrorMsg").val());
+        ConvertErrorMsgIntoSparkErrMsg("LoginCntrl_LoginErrorLabelNG");
+    });
+
+    function IsSabreOrSSOUser(username) {
+        $.ajax({
+            type: "POST",
+            url: 'LoginHelper.asmx/IsSabreOrSSoUser',
+            data: JSON.stringify({ 'loginEmail': username }),
+            contentType: "application/json; charset=utf-8",
+            success: function (results) {
+                if (results.d != null) {
+                    var userDetail = JSON.parse(results.d);
+                    HideShowLoginControls(userDetail.IsSabreUser, userDetail.IsSSOUser, userDetail.IsOktaUser, userDetail.IsOktaEnabled);
+                }
+            }
+        });
+    }
+
+    function HideShowLoginControls(isSabreUser, isSSOUser, isOktaUser, isOktaEnabled) {
+		if (isSabreUser || isSSOUser || isOktaUser) {
+            $('#LoginCntrl_PasswordLabelNG').hide();
+            document.getElementById("LoginCntrl_PasswordTextBox").style.display = 'none';
+            $('#LoginCntrl_ForgotPasswordLinkNG').hide();
+            $('#LoginCntrl_UnlockAccountLinkNG').hide();
+            $('#LoginCntrl_LoginErrorLabelNG').hide();
+            $('#RedirectMessageContainer').show();
+			if (isSabreUser) {
+				$('#LoginCntrl_RedirectMessage').show();
+				$('#LoginCntrl_SSORedirectMessage').hide();
+				$('#LoginCntrl_OktaDisableMessage').hide();
+			}
+			else if (isSSOUser) {
+				$('#LoginCntrl_RedirectMessage').hide();
+				$('#LoginCntrl_SSORedirectMessage').show();
+				$('#LoginCntrl_OktaDisableMessage').hide();
+			}
+            else if (isOktaUser) {
+				$('#LoginCntrl_RedirectMessage').hide();
+				$('#LoginCntrl_SSORedirectMessage').show();
+				if (!isOktaEnabled)
+					$('#LoginCntrl_OktaDisableMessage').show();
+            }
+        } else {
+            $('#LoginCntrl_PasswordLabelNG').show();
+            $('#LoginCntrl_ForgotPasswordLinkNG').show();
+            document.getElementById("LoginCntrl_PasswordTextBox").style.display = 'block';
+            $('#RedirectMessageContainer').hide();
+        }
+    }    
+
+    function DisplayTimedMessage(message) {
+        $('#LoginCntrl_LoginMsgLabelNG').text(message);
+        $('#LoginCntrl_LoginMsgLabelNG').fadeIn('slow', function () {
+            $('#LoginCntrl_LoginMsgLabelNG').delay(5000).fadeOut();
+        });
+    }
+    function DisplayTimedErrorMessage(message) {
+        $('#dvErrorMessage .spark-message__content').children("b").text(message);
+        $('#dvErrorMessage').show();
+        $('#dvErrorMessage').fadeIn('slow', function () {
+            $('#dvErrorMessage').delay(5000).fadeOut();
+        });
+    }
+    function ConvertErrorMsgIntoSparkErrMsg(controlName) {
+        if ($("#" + controlName).length > 0) {
+            var errorMsg = $("#" + controlName)[0].innerText;
+            if (errorMsg != "" && errorMsg != undefined && errorMsg != null) {
+                $('#dvErrorMessage .spark-message__content').children("strong").text(errorMsg);
+                $('#dvErrorMessage').show();
+            }
+        }
+    }
+    function OnChangePassword(userGuid) {
+        var updateUrl = '/CC/Home/UpdatePassword.aspx';
+        var paramList = $.format('?UserGuid={0}', userGuid);
+        OpenUpdatePopup($.format('{0}{1}', updateUrl, paramList), 'UpdatePassword');
+    }
+    function UpdateLanguage(languageCode) {
+        var paramStartIndex = window.location.href.indexOf('?');
+        var page = window.location.href.substring(0, paramStartIndex);
+        var oparams = (paramStartIndex > 0 ? window.location.href.substring(paramStartIndex + 1).split('&') : '');
+        var params = new Array();
+
+        // Remove any existing langauge param
+        while (oparams.length > 0) {
+            var param = oparams.shift();
+            var paramName = param.substring(0, param.indexOf('='));
+            if (paramName.toLowerCase() != 'lang')
+                params.push(param);
+        }
+
+        window.location.href = $.format('{0}?lang={1}{2}', page, languageCode, (params.length > 0 ? '&' + params.join('&') : ''));
+    }
+
+    function onsuccess(data) {
+        $.ajax({
+            type: "POST",
+            url: 'LoginHelper.asmx/OnSuccess',
+            contentType: "application/json; charset=utf-8"
+        });
+
+        var useFormData = $("#LoginCntrl_IsSamlTokenInCCPostFormDataHF").val().toLowerCase() == 'true';
+        
+        if (useFormData) {
+            var loginUrl = $.format('/CC/Login.aspx{0}', window.location.search.length > 0 ? window.location.search : '');
+
+            var form = $('<form>', {
+                method: 'POST',
+                action: loginUrl
+            });
+
+            form.append($('<input>', {
+                type: 'hidden',
+                name: 'SecurityToken',
+                value: data
+            }));
+
+            $('body').append(form);
+            form.submit();
+        }
+        else {
+            // Original query string method
+            var loginUrl = $.format('/CC/Login.aspx{0}SecurityToken={1}', window.location.search.length > 0 ? window.location.search + '&' : '?', data);
+            window.location.href = loginUrl;
+        }
+    }
+    function onFailWebComponent2FA(error) {
+        var tokenErrors = ['expiredtoken', 'invalidtoken'];
+        var unexpectedErrors = ['undefined', 'internalerror', 'connectionerror'];
+        $(".spark-panel").hide();
+        var dto = { 'errorCode': String(error) };
+        var data = JSON.stringify(dto);
+        $.ajax({
+            type: "POST",
+            url: 'LoginHelper.asmx/GetApiErrorResult',
+            data: data,
+            contentType: "application/json; charset=utf-8",
+            success: function (result) {
+                var errorResult = result.d.toLowerCase();
+                if (tokenErrors.indexOf(errorResult) != -1) {
+                    window.location.href = 'Login.aspx';
+                } else if (unexpectedErrors.indexOf(errorResult) != -1) {
+                    window.location.href = 'Login.aspx?authError=1';
+                } else {
+                    $(".spark-panel").show();
+                }
+            }
+        });
+    }
+    function GetQuerystringValues(param) {
+        var url = window.location.href.slice(window.location.href.indexOf('?') + 1).split('&');
+        for (var i = 0; i < url.length; i++) {
+            var urlparam = url[i].split('=');
+            if (urlparam[0] == param) {
+                return urlparam[1];
+            }
+        }
+    }
+
+</script></head>
+
+
+
+
+<body class="login">
+    <!-- CONTENT START -->
+
+    <form name="loginFrm" method="post" action="./login.aspx" id="loginFrm">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="ZJGq8/oLNVEcEx/llS6cDuV3SxJSLde2bE30WtQtfc9Y6VTfo3ZitxLuKdRj67Kp8eSEocg67yIkbyLNc/i4+J6PX1EUlKjXgtqAIe+NdlRpPcXBWWVTNFUVEyMRIrFW+Qfzc1B5V5ekRh+pnQXKzwHHNApF/eF6px1xh8pwnc0+shVJ6cdZpkNNfGCk4wfVyXxAf0UdAG8GV4gYNJvDs7v4xkYK4kMAxrI0jQqPpnh1lR9DXaPcZNWRnc7lQYc6pNZvZNjI5J/1R2HG3H7BlUXcpTlURloXHjLER7cKVIFnA8zLmoeYWpFYy0sa0kHJ7aPF9fgw7ZbEMoVZ42s/cFJAlN/u5Bia8XJJa3pQZQZa8ExyCee0SdbCMP0uMJ2FU6/OoiGNhElSZCZTLS5M7QRzGxz7YAOQFEWh7xLAtidlWNLxcFGuTb107I5kLuzf5KKDtSu0ScsaJ8roJcs/KtWCll6Fm/f74aJj2LHKCt803bJiaemitfs5CDUVeSKCXvyEoVmguttBVoiaQjdb9F2HrNDJQCEzOL1IR8LKCuEzoc8VlEOn42lWGh+NqnehDlBziw1q6xRtwHOKqK9iHQhwEbPDBZtngmOv51jLq9NFHSJRvQU8lVRHtCoOpD8W9ZBD8s46xUmJyGBsOxj8gWGmaHQX+2JWJPLldrFw0SG6VHxfRdmCkUhwP68QriD/gh1U+uHPVfyjqaWOQdf7NMw7IlDw+cSQxveMvqI+WWrFCFDz2PyRIlPEzb76MfrTWaNFKcwUt2jf3L3E/X+GtRDw+VwxzqI1rywWjvi66HbS1mVaQXLn2QQv6SdVAEi7bEPwpeeqreWCnohCuxF9uIil0rUfk1HVQodO+8yYq4tn++eVoP8ZLYw/vAEm9hjz4VJ/fQ2dTN2nsDyiqXP/QOgaxfEaRgehiobwf8I7pDrYYM4RGTX8ZlQ2V1H8afGuM4nZJRzSiTlHlxxrrVIYEhiG7/KqAvuGNXQpqHYQMKGlpoAlGcdDcFjUNARwOiL8W/rdC6pTcP8WlQTNYD/8V2puAAZyDVdcwl2LZmDkJ+S5VtJIGhpmBrLlUq77TOekPO/E77NaXDp6h4QzK7NxjtbdGrUb2qMDzDUQqD66MKAlMDZv30vPpDTi60ZMsyLOd+/dAdHEVXY4Rs5p5YVf0xvm5K4eG88bxhEtjsDV+i3XXDVkmXFY/9aNopVYfdaVlvOL9a0/HFQ+3rdfakhSgpftuPSMNvJKKesUVBKm/LxCyDlKxGIZP1C9jJ9zFiF95e2UDXrfuFzHx0qsFGy05Ud9OCB4A0CaMVL53gI/xGCwrAO6pW+n5pJmXinStvfy3uHVpfkAxthiVimPLv/gvnErf+N0sfYHi5FmvEcgXcrPrrHfOzc9pyE55MTfPXou9uaprD+omh6LbgZ2fkD0Sr8v7tbtDPh/pasYb5vRXp/WQwnucvN0IDuDUpXUdA7wL+Ejp44U8ZaW4WDH7svOY/2Xg9BiYqwR2aGZNJ7zGT1PdR4UEHVU1YM8KCTED1LxSp9SwLy/Lv9u1k5MGkzptO+s/bI4y/rB/ajOTcZZpbCwqvcQPwhnQiL/A+979tLCkhNabevAiZ58tg4cgozrjeTOMXXnPr6Ek62MJKnDZ8A/VeSYM38pdRAb6kfV/4Aazrt+8hgcxrehGWH4KXtgRVOgC3HnKJg4XpCFudpARCZaSFtn+i6d0Lbzy9LHyw1g9wUWXkp+v8GlbvicVUquU4ZUJjSin3Lf+2bzoxpAky84dxQve6hqh72ciA0UTP/T/BDZw3N

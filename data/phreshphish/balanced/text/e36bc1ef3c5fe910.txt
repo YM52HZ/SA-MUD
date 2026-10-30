@@ -1,0 +1,15 @@
+<title>HemaConnect</title>
+<a href="/crm/home/index"><img src="/crm/../mix/responsive_crm/images/tagline.png?id=fa68fc7f690649d2d700ff08e377e216" alt="HemaTerra Technologies"></a>
+<form action="/crm/auth/signin" method="post" id="login_form" accept-charset="utf-8" class="form-horizontal" style="max-width: 400px;" role="form" novalidate="novalidate">
+              <input id="username" type="text" class="form-control" name="username" autocorrect="off" autocapitalize="none" value="" placeholder="username" minlength="8">
+              <input id="password" type="password" class="form-control" autocorrect="off" autocapitalize="none" name="password" placeholder="password" minlength="8">
+          <input type="hidden" name="csrf" value="e6206157668b23daa45b298017e7703d4a900e16">          </form>
+<button type="submit" class="btn btn-proceed" style="width: 150px;">Login</button>
+<script>
+        $.validator.addMethod("phone", function(phone_number, element) {
+        phone_number = phone_number.replace(/\s+/g, "");
+        return this.optional(element) || phone_number.length > 9 && 
+        phone_number.match(/^(?:(?:\+?1\s*(?:[.-]\s*)?)?(?:\(\s*([2-9]1[02-9]|[2-9][02-8]1|[2-9][02-8][02-9])\s*\)|([2-9]1[02-9]|[2-9][02-8]1|[2-9][02-8][02-9]))\s*(?:[.-]\s*)?)?([2-9]1[02-9]|[2-9][02-9]1|[2-9][02-9]{2})\s*(?:[.-]\s*)?([0-9]{4})(?:\s*(?:#|x\.?|ext\.?|extension)\s*(\d+))?$/);
+        
+      }, "Please specify a valid phone number. (10 digits, separated by periods dashes or spaces)");
+</script>

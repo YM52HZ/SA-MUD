@@ -1,0 +1,48 @@
+<title> Zenoti </title>
+<img width="185" height="65" id="org_logo" src="https://purespauk.zenoti.com/temp_data/tempassetstore/otherfiles/logo.png" alt="">
+<form action="" method="post">
+    <input type="hidden" id="accountname" value="purespauk" name="AccountName">
+    <input type="hidden" id="passwordpolicydata" value="" name="PasswordPolicyData">
+    <input type="hidden" id="auth_secretkey" value="" name="SecretKey">
+    <input type="hidden" value="" id="SamlRedirectUrl" name="SamlRedirectUrl">
+    <input type="hidden" id="ReturnUrl" name="ReturnUrl" value="/connect/authorize/callback?client_id=2360e9af-16d1-11ec-bbe9-0adc2855f3fb&amp;redirect_uri=https%3A%2F%2Fpurespauk.zenoti.com%2Fsso%2Fredirect_callback.aspx%3Fids_error%3D%26ids_relate_state%3D%26ids_reply_url%3D%26ids_machine_auth_only%3Dfalse%26ids_machine_auth_id%3D675b0b2b-1bb4-4f33-8645-c24b8b6c149c&amp;response_type=code&amp;scope=api%20openid&amp;state=9491a84f11c040aebe46b6b860af8cea&amp;code_challenge=OR752TYJHjv_wDt47Ks5Li9n01xuH2aJn-dyRwAlDq0&amp;code_challenge_method=S256&amp;acr_values=tenant%3Apurespauk&amp;response_mode=query&amp;display_banner=True&amp;enable_machine_authentication=true&amp;machine_auth_only=False&amp;use_ids_machine_auth=True&amp;machine_auth_id=675b0b2b-1bb4-4f33-8645-c24b8b6c149c&amp;machine_auth_key&amp;banner_message=EMEA02a%20%2F%202025.7.8.696&amp;ids_error_message&amp;is_chat_enabled=True&amp;intercom_app_id=mv4uo5xy&amp;zenoti_req_id=$S2D%23R5Ftn0e%2BT3Sn9RwhzmYrVAZtFCZvPlkDpTwzqI%2BJAc1FRcXvF93POFhB%2BIU152OMb1E15qSo9Q%3D%3D&amp;req_dt=1752209490&amp;prompted=true">
+    <input type="hidden" value="" id="UserSubjectId" name="UserSubjectId">
+    <input type="hidden" value="True" data-val="true" data-val-required="The DisplayBanner field is required." id="DisplayBanner" name="DisplayBanner">
+    <input type="hidden" value="EMEA02a / 2025.7.8.696" id="BannerMessage" name="BannerMessage">
+    <input type="hidden" value="False" data-val="true" data-val-required="The ShowAuthenticateMachineLink field is required." id="ShowAuthenticateMachineLink" name="ShowAuthenticateMachineLink">
+    <input type="hidden" value="https://purespauk.zenoti.com/Authenticate_Machine.aspx" id="AuthenticateMachineLink" name="AuthenticateMachineLink">
+    <input type="hidden" value="System.Collections.Generic.Dictionary`2[System.String,System.String]" id="Links" name="Links">
+    <input type="hidden" value="0" data-val="true" data-val-required="The UsedFor field is required." id="UsedFor" name="UsedFor">
+    <input type="hidden" value="0" data-val="true" data-val-required="The ResendMedium field is required." id="ResendMedium" name="ResendMedium">
+    <input type="hidden" value="" id="Information" name="Information">
+    <input type="hidden" value="False" data-val="true" data-val-required="The PasswordExpired field is required." id="PasswordExpired" name="PasswordExpired">
+    <input type="hidden" value="0" data-val="true" data-val-required="The AvailableMediums field is required." id="AvailableMediums" name="AvailableMediums">
+    <input type="hidden" value="0" data-val="true" data-val-required="The Mandatory2FA field is required." id="Mandatory2FA" name="Mandatory2FA">
+    <input type="hidden" value="False" data-val="true" data-val-required="The ShowAuthenticateMachineView field is required." id="ShowAuthenticateMachineView" name="ShowAuthenticateMachineView">
+    <input type="hidden" value="False" data-val="true" data-val-required="The ShowAuthenticateMachineNext field is required." id="ShowAuthenticateMachineNext" name="ShowAuthenticateMachineNext">
+    <input type="hidden" value="False" data-val="true" data-val-required="The EnableMachineAuthForCenter field is required." id="EnableMachineAuthForCenter" name="EnableMachineAuthForCenter">
+    <input type="hidden" value="False" data-val="true" data-val-required="The EnableMachineAuthForAllCenters field is required." id="EnableMachineAuthForAllCenters" name="EnableMachineAuthForAllCenters">
+    <input type="hidden" value="False" data-val="true" data-val-required="The MachineAuthOnly field is required." id="MachineAuthOnly" name="MachineAuthOnly">
+    <input type="hidden" value="" id="MachineAuthKey" name="MachineAuthKey">
+    <input type="hidden" value="675b0b2b-1bb4-4f33-8645-c24b8b6c149c" id="MachineAuthId" name="MachineAuthId">
+    <input type="hidden" value="" id="UserToLogIn" name="UserToLogIn">
+    <input type="hidden" value="True" data-val="true" data-val-required="The EnableIDSMachineAuth field is required." id="EnableIDSMachineAuth" name="EnableIDSMachineAuth">
+    <input type="hidden" value="en-US" id="LanguageCode" name="LanguageCode">
+    <input type="hidden" value="" id="PodName" name="PodName">
+    <input type="hidden" value="False" data-val="true" data-val-required="The EnableLoginCaptcha field is required." id="EnableLoginCaptcha" name="EnableLoginCaptcha">
+    <button class="btn btn-info" name="button" value="login" id="btnLogin">
+        <span id="login-btn-text" class="">
+            Login
+        </span>
+    </button>
+    <button class="btn btn-link" name="button" value="ForgotPassword">Forgot password?</button>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8IbNLthRLHpOm8G5y-eiOtZbkVLi-4fhOlxy_OQmWsXMTbxA2n2CuMS40akq9lrzNtKpdG2ACUsN_1fTu1FTml4aYbdZQaJ4gmgL3NflJ4uofBaRg1SWFoaNe3cgFzjvdgtM7dqnSE4UyNLB39bXAks">
+</form>
+<script type="text/javascript" async="" src="https://widget.intercom.io/widget/mv4uo5xy"></script>
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_cn5mBoBXIA0_T7xBjxkUqUA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-/ILBq7Rf7jA0CLWzfC5SIIkhImlHzZiEPgrCxq+PnZmvQGn/khw81itGKoHNsX5D"></script>
+<script src="/lib/jquery/dist/jquery.slim.min.js?v=MlusDLJIP1GRgLrOflUQtshyP0TwT_RHXsI1wWGnQhs"></script>
+<script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js?v=OUFW7hFO0_r5aEGTQOz9F_aXQOt-TwqI1Z4fbVvww04"></script>
+<script data-intercom_app_id="mv4uo5xy" src="/js/intercom.js?v=hCbKEt_wWoOsaeKpvMjSpJlWfx1L_yMXKRZD7osNqOM"></script>
+<script src="/js/password.js?v=qOgBx7YqqrEmdwdIg4ol5HRWeUJoi_cLZwY5U9Kwhrs"></script>
+<script src="https://www.google.com/recaptcha/api.js" async="" defer=""></script>
+<iframe id="intercom-frame" style="position: absolute !important; opacity: 0 !important; width: 1px !important; height: 1px !important; top: 0 !important; left: 0 !important; border: none !important; display: block !important; z-index: -1 !important; pointer-events: none;" aria-hidden="true" tabindex="-1" title="Intercom"></iframe>

@@ -1,0 +1,59 @@
+<title>Venues Announced for 2028 and 2029 ICMA Annual Conferences</title>
+<script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202506260101/show_ads_impl_fy2021.js"></script>
+<script async="" src="https://cdn.informz.net/web_trk/sp.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-5ZZJ7B3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-MV6WK9QC4G"></script>
+<script async="async" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7077239304639027" crossorigin="anonymous" data-checked-head="true"></script>
+<script async="async" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-3D1J6DYD8C"></script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5ZZJ7B3');</script>
+<script>
+//-------------------------------------------------------
+var z_account = "61407F0B-8781-40F3-B924-8CDB0153E1B9";
+var z_collector = "ICCMA.informz.net";
+var z_cookieDomain = ".icma.org";
+//-------------------------------------------------------
+(function (e, o, n, r, t, a, s) { e[t] || (e.GlobalSnowplowNamespace = e.GlobalSnowplowNamespace || [], e.GlobalSnowplowNamespace.push(t), e[t] = function () { (e[t].q = e[t].q || []).push(arguments) }, e[t].q = e[t].q || [], a = o.createElement(n), s = o.getElementsByTagName(n)[0], a.async = 1, a.src = r, s.parentNode.insertBefore(a, s)) }(window, document, "script", "https://cdn.informz.net/web_trk/sp.js", "informz_trk")), informz_trk("newTracker", "infz", z_collector + "/web_trk/collector/", { appId: z_account, cookieDomain: z_cookieDomain }), informz_trk("setUserIdFromLocation", "_zs"), informz_trk("enableActivityTracking", 30, 15); informz_trk("trackPageView", null);
+</script>
+<script>
+    jQuery(document).ready(function () {
+        function updateBanner() {
+
+            jQuery("#page-wrapper a.conference-live-banner, header a.conference-live-banner").remove();
+
+            if (window.innerWidth < 480) {
+                jQuery(document.getElementById("navbar-main")).prepend(`
+                <a href="https://conference.icma.org/registration/" class="conference-live-banner" target="_blank" style="display: flex; width: 100%; height: auto; padding: 5px 20px; background-color: #cc00cc; justify-content: center; align-items: center; text-align: center; text-decoration: none; color: white; font-size: 18px;">
+                    Registration & Housing are OPEN for the ICMA Annual Conference | Register now!
+                </a>
+                `);
+            }
+            else if (window.innerWidth < 1270) {
+                jQuery(document.getElementById("navbar-main")).prepend(`
+                <a href="https://conference.icma.org/registration/" class="conference-live-banner" target="_blank" style="display: flex; width: 100%; height: auto; padding: 5px 20px; background-color: #cc00cc; justify-content: center; align-items: center; text-align: center; text-decoration: none; color: white; font-size: 24px;">
+                    Registration & Housing are OPEN for the ICMA Annual Conference | Register now!
+                </a>
+                `);
+            }
+            else {
+                jQuery(document.getElementById("page-wrapper")).prepend(`
+                <a href="https://conference.icma.org/registration/" class="conference-live-banner" target="_blank" style="display: flex; width: 100%; height: auto; padding: 5px 20px; background-color: #cc00cc; justify-content: center; align-items: center; text-align: center; text-decoration: none; color: white; font-size: 22px;">
+                    Registration & Housing are OPEN for the ICMA Annual Conference | Register now!
+                </a>
+                `);
+            }
+        }
+
+        updateBanner();
+
+        jQuery(window).resize(function () {
+            updateBanner();
+        });
+    });
+</script>
+<script src="//www5.smartadserver.com/config.js?nwid=1541" type="text/javascript"></script>
+<script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202506260101/pubads_impl.js" async=""></script>

@@ -1,0 +1,26 @@
+<title>Merchant Login | ShareASale</title>
+<script type="text/javascript" async="" src="https://www.gstatic.com/recaptcha/releases/2sJvksnKlEApLvJt2btz_q7n/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-LemK5f1mYuwn+DuidBucDgDYKJdVkYJ6e33AxSMj6dqtdFjUZx6FY4ZyOY9nFK23"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-DBM59W8TZ0&amp;cx=c&amp;gtm=4e5921"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-X3KTLRJBM5&amp;cx=c&amp;gtm=4e5921"></script><script type="text/javascript" integrity="sha384-18zPhxLBEI71e4+e1MPLbXFlMrz+0vYP5j9jpSRJyYwR+0/dFSAt9yTmuMvbWqn0" crossorigin="anonymous" async="" src="https://cdn.amplitude.com/libs/analytics-browser-2.11.9-min.js.gz"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-FVT8X4X"></script>
+<script type="text/javascript" id="share_sale-site-js-js-extra">
+/* <![CDATA[ */
+var share_sale_scripts = {"ajax_url":"https:\/\/www.shareasale.com\/info\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://www.shareasale.com/info/wp-content/themes/share-sale/dist/site.min.js?ver=787f93b0ee18fdb2b76c6ce82a6a138f" id="share_sale-site-js-js"></script>
+<link rel="https://api.w.org/" href="https://www.shareasale.com/info/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://www.shareasale.com/info/wp-json/wp/v2/pages/2528"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.shareasale.com/info/xmlrpc.php?rsd">
+<link rel="shortlink" href="https://www.shareasale.com/info/?p=2528">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.shareasale.com/info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.shareasale.com%2Finfo%2Fmerchant-login%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.shareasale.com/info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.shareasale.com%2Finfo%2Fmerchant-login%2F&amp;format=xml">
+<button id="agency-button">Agency Button</button>
+<button id="merchant-button">Merchant Button</button>
+<form class="wpcf7-form">
+    <input type="text" name="your-name" />
+    <input type="email" name="your-email" />
+    <input type="submit" value="Submit" />
+</form>
+<title>Merchant login</title>
+<form class="login-form" method="POST" action="https://account.shareasale.com/m-login.cfm">
+    <input class="field-round" type="text" id="username" name="username" placeholder="Username">
+    <input class="field-round" type="password" id="password" name="password" placeholder="Password">
+    <input type="hidden" name="g-recaptcha-response" sas-recaptcha-name="accountAccess" value="0cAFcWeA55kWl1xUUUyBZlUGsDtxDGoWpwFPLz6oggx7Se8ECHyAnKuLz8g0xPaX58zcD08x5wgCCPqPeHdfD8G2HuejI403a0dii07luK3c555v7_VkqqR_-IbW78t5-68F4BY3a8uG7_WWeWrXRquDBMmN2BSScQQxq8r00q95HrxgItqDsOXmoJmS251DwGxxbEPqbL2QvPSZbGWzloUAnc10OLnqBbPHPHt2vmVmj2KH4VBly4-rbJmd1vxXG_rlv6Rm-FT5ssJ3UWsgd2UNd4zQgYl9EfyVSiOy-yV9nBoesL4c2-7DTDDdE1aGugXx7Ve7ZZxK7uKaOM4c_9esDqs0koEB7zMlU8NWbT7Rrmmgkn3zAQ6l9bi5IsSRwaMZka-SmaaiuQi0tmslZ5FThFpuPCrI04VrQomXof3zBDAm4Pd6zNCSAv7QtIbgyzwTrHehbZuMoZQkg5tLgavGYn5pKEv9ZyaKgNJPRRUECqYKE6q4xw6x8etjGSf2hRaqNft223WSQ5fvkXoo-ATvvqT2FdbD_AXDllceZnYgu__G26MTivgcYEOnhiwH6lx-6-aRflqJ9OPhFZg5rTMW9xGtfrAK6nKmDCsUGQ2WfWkUy8TKkgnsR4rwhFo8yiaWY-XJQbM7kLxTwYX6T4MLP1Xu_luecE9-JDrzR5fq33FuV0Khfcd7L05ulmwEyONPY0hzvR6_3C1KEmbvoiRN1XB-t_EiQloe_sfXRglWDgJOYUnvSVUUealXBOcrNKifpp8ZxKje4X">
+    <a class="btn btn-cta btn-fill btn-round btn-blue btn-login my-3" style="color: #8685E0 ;" href="javascript:void(0);">Login</a>
+</form>

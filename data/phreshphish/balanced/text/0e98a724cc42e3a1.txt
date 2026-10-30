@@ -1,0 +1,167 @@
+<html lang="en" class="desktop-view not-mobile-device text-size-normal anon"><head>
+    <meta charset="utf-8">
+    <title>Sling TV channels not showing up in Guide? - Channels DVR Server - Channels Community</title>
+    <meta name="description" content="Hi, I&amp;#39;m a couple of weeks into Channels so sort of a noob.  Mostly like it so far.  Seem to have run into an issue and would love some help debugging. 
+We have Sling TV and I have added that as a source.  But when I use &amp;hellip;">
+    <meta name="discourse_theme_id" content="6">
+    <meta name="discourse_current_homepage" content="categories">
+    <meta name="generator" content="Discourse 2.8.13 - https://github.com/discourse/discourse version 2.8.13">
+<link rel="icon" type="image/png" href="https://community-assets.getchannels.com/optimized/2X/c/cf7032afe78a0b33978f77f69ea23c4ec41b14a8_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://community-assets.getchannels.com/optimized/2X/2/21c2e8e6706e4cce293507599ce82310e7f5af0c_2_180x180.png">
+<meta name="theme-color" content="#8a5cd5">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+<link rel="canonical" href="https://community.getchannels.com/t/sling-tv-channels-not-showing-up-in-guide/38866">
+<script async="" src="//www.google-analytics.com/analytics.js"></script><script type="application/ld+json">{"@context":"http://schema.org","@type":"WebSite","url":"https://community.getchannels.com","potentialAction":{"@type":"SearchAction","target":"https://community.getchannels.com/search?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<link rel="search" type="application/opensearchdescription+xml" href="https://community.getchannels.com/opensearch.xml" title="Channels Community Search">
+
+    
+
+    <link href="/stylesheets/color_definitions_channels_1_6_1642d8401c51643966a78f909ed4cfc640926ddb.css?__ws=community.getchannels.com" media="all" rel="stylesheet" class="light-scheme">
+
+  <link href="/stylesheets/desktop_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="desktop">
+
+
+  <link href="/stylesheets/discourse-canned-replies_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-canned-replies">
+  <link href="/stylesheets/discourse-details_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-details">
+  <link href="/stylesheets/discourse-docs_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-docs">
+  <link href="/stylesheets/discourse-feature-voting_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-feature-voting">
+  <link href="/stylesheets/discourse-local-dates_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-local-dates">
+  <link href="/stylesheets/discourse-presence_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-presence">
+  <link href="/stylesheets/discourse-reactions_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-reactions">
+  <link href="/stylesheets/discourse-solved_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-solved">
+  <link href="/stylesheets/lazy-yt_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="lazy-yt">
+  <link href="/stylesheets/poll_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="poll">
+  <link href="/stylesheets/discourse-feature-voting_desktop_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-feature-voting_desktop">
+  <link href="/stylesheets/discourse-reactions_desktop_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="discourse-reactions_desktop">
+  <link href="/stylesheets/poll_desktop_e601f1ac7fe03d7854e34a1e4024e113558b1729.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="poll_desktop">
+
+  <link href="/stylesheets/desktop_theme_10_f9d6cf54faced69d1473c35d8da31a8d7ed6fbfc.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="10" data-theme-name="discotoc">
+<link href="/stylesheets/desktop_theme_9_9768b631427d0ae6d2b8e4a6f66690f2a7202ab6.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="9" data-theme-name="tiles - gallery component">
+<link href="/stylesheets/desktop_theme_6_dc446bb61e951be19986f801c860d973c8143cc3.css?__ws=community.getchannels.com" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="6" data-theme-name="channels">
+
+
+      <meta name="fragment" content="!">
+
+
+    
+
+    <link rel="preload" href="/assets/start-discourse-330ecabb99d562b3be656b4bfb638312addb2e0ee5f5780aa47d519efd0b53f4.js" as="script">
+    <link rel="preload" href="/assets/browser-update-eec13eb6f8386f18f10b5dd6ebb7a3598d28421bb796e539b91a7e4a4c5d4c08.js" as="script">
+    <link rel="preload" href="/assets/browser-detect-16ca87077aead9f656700e192992122d3a7eee8c1bb76da992127945464d4777.js" as="script">
+<script src="/assets/browser-detect-16ca87077aead9f656700e192992122d3a7eee8c1bb76da992127945464d4777.js"></script>
+
+
+    <link rel="preload" href="/assets/locales/en-72b1c7e6b573454c541bcf3596c8a8bbbab752567a7cf3e99e3d553cbbb2e3f4.js" as="script">
+<script src="/assets/locales/en-72b1c7e6b573454c541bcf3596c8a8bbbab752567a7cf3e99e3d553cbbb2e3f4.js"></script>
+
+    <link rel="preload" href="/assets/vendor-e356674b67559130cbeca4530a0a5a00e71144f5e7556902f8a5efc8ac3f2282.js" as="script">
+<script src="/assets/vendor-e356674b67559130cbeca4530a0a5a00e71144f5e7556902f8a5efc8ac3f2282.js"></script>
+
+    <link rel="preload" href="/assets/application-a8692a074f6b4638d57399afdc7842e8b5624b7dd53283101856af102177a446.js" as="script">
+<script src="/assets/application-a8692a074f6b4638d57399afdc7842e8b5624b7dd53283101856af102177a446.js"></script>
+
+      <link rel="preload" href="/assets/plugins/channels-plus-ba5fb575ac2e1dec189e18bf1ab7ff2a4ea22b2244e5ed540e2cf2fb8d583d9b.js" as="script">
+<script src="/assets/plugins/channels-plus-ba5fb575ac2e1dec189e18bf1ab7ff2a4ea22b2244e5ed540e2cf2fb8d583d9b.js"></script>
+
+      <link rel="preload" href="/assets/plugins/discourse-canned-replies-ad4c99ba7af231a4c98e1856d4df025874083b07f28cba00302740c0b2d6e8d9.js" as="script">
+<script src="/assets/plugins/discourse-canned-replies-ad4c99ba7af231a4c98e1856d4df025874083b07f28cba00302740c0b2d6e8d9.js"></script>
+
+      <link rel="preload" href="/assets/plugins/discourse-details-a5c71c75398c735e851440262e3c9ba43f9d8a2a7d81d8ecec16c8b2dbf452c3.js" as="script">
+<script src="/assets/plugins/discourse-details-a5c71c75398c735e851440262e3c9ba43f9d8a2a7d81d8ecec16c8b2dbf452c3.js"></script>
+
+      <link rel="preload" href="/assets/plugins/discourse-docs-1ff49b5de38acf4bb4113b9071573d4c1edbc742417efb87bc72bced6d03aad2.js" as="script">
+<script src="/assets/plugins/discourse-docs-1ff49b5de38acf4bb4113b9071573d4c1edbc742417efb87bc72bced6d03aad2.js"></script>
+
+      <link rel="preload" href="/assets/plugins/discourse-feature-voting-7a6cec5289e5c3a7aa91be826da7fcd220dd3a5336958a593f4f090f61e0e830.js" as="script">
+<script src="/assets/plugins/discourse-feature-voting-7a6cec5289e5c3a7aa91be826da7fcd220dd3a5336958a593f4f090f61e0e830.js"><
+0" height="20" src="https://community.getchannels.com/user_avatar/www.example.com/babsonnexus/40/46361_2.png" class="avatar">
+    <a href="https://community.getchannels.com/t/latest-on-streaming-services-tve-availability/37398/8">Latest on Streaming Services TVE availability</a> <a class="badge-wrapper  bullet" href="/c/channels-dvr/tv-everywhere/30"><span class="badge-category-parent-bg" style="background-color: #0E76BD;"></span><span class="badge-category-bg" style="background-color: #0088CC;"></span><span style="" data-drop-close="true" class="badge-category clear-badge" title="Hi everyone! With the TV Everywhere functionality being added, we thought it would be good to have a new category to let people post under.">TV Everywhere</span></a>
+  </div>
+  <blockquote>
+    For TVE, the main networks depend upon their individual station contracts in your area with the streaming provider. Frankly, there is no way to know which ones you'll get until you test. All those services offer free previews, so you can give it a whirl in your market and see how things go. 
+For instance, I get: 
+
+CBS from my local market
+FOX from my local market, but only during prime-time programming
+ABC from the market next to mine (but not my local)
+NBC is no longer possible <a href="https://community.getchannels.com/t/nbc-nbc-sports-nbcu-networks-no-longer-available-via-tv-everywhere-providers/35902">because of DRM</a>
+
+…
+  </blockquote>
+</aside>
+
+<p>Things to know about stations going behind DRM and not being accessible in Channels using out-of-the-box methodology:</p>
+<aside class="quote quote-modified" data-post="1" data-topic="35902">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://community.getchannels.com/user_avatar/www.example.com/maddox/40/58786_2.png" class="avatar">
+    <a href="https://community.getchannels.com/t/nbc-nbc-sports-nbcu-networks-no-longer-available-via-tv-everywhere-providers/35902">NBC, NBC Sports, NBCU Networks No Longer Available via TV Everywhere Providers</a> <a class="badge-wrapper  bullet" href="/c/announcements/10"><span class="badge-category-bg" style="background-color: #ED207B;"></span><span style="" data-drop-close="true" class="badge-category clear-badge" title="The latest news about the Channels and its development.">Announcements</span></a>
+  </div>
+  <blockquote>
+    NBC, and its regional sports networks, are no longer available in Channels via TV Everywhere providers. NBC is still, and will continue to be, available via over the air antennas. 
+NBC has adjusted their streaming technology to a format that is incompatible with Channels. This is not something that we can adapt to, and ends compatibility with Channels. 
+
+<a name="my-nbc-channel-is-still-working-1" class="anchor" href="#my-nbc-channel-is-still-working-1"></a>My NBC channel is still working
+Your NBC affiliate has not migrated yet but it will within time. So while it works right now, it assuredly will…
+  </blockquote>
+</aside>
+
+<aside class="quote" data-post="1" data-topic="36252">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://avatars.discourse.org/v2/letter/d/7993a0/40.png" class="avatar">
+    <a href="https://community.getchannels.com/t/tv-everywhere-disappearing/36252">Tv Everywhere Disappearing?</a> 
+  </div>
+  <blockquote>
+    With what looks like at some point TVE going away, what do we have in store for channels DVR?  I mean if we are paying for sling tv and youtube tv why aren't we able to put them here?
+  </blockquote>
+</aside>
+
+<aside class="quote quote-modified" data-post="1" data-topic="501">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://community.getchannels.com/user_avatar/www.example.com/tmm1/40/3411_2.png" class="avatar">
+    <a href="https://community.getchannels.com/t/an-update-on-drm-support/501">An update on DRM support</a> <a class="badge-wrapper  bullet" href="/c/announcements/10"><span class="badge-category-bg" style="background-color: #ED207B;"></span><span style="" data-drop-close="true" class="badge-category clear-badge" title="The latest news about the Channels and its development.">Announcements</span></a>
+  </div>
+  <blockquote>
+    First the good news- after months of research and experimentation, we’ve found a round-about way to enable and detect HDCP on tvOS using existing public APIs. It’s not as ideal as a real API to directly control HDCP would be, but it is workable for our purposes. This gets us past the existing roadblock which was preventing progress on the <a href="https://community.getchannels.com/t/drm-support/21">DRM support feature request</a>. 
+Unfortunately there’s still lots of bad news. Our attempts at getting a DTCP-IP license from the DTLA have stalled out. The DTLA …
+  </blockquote>
+</aside>
+
+<p>Ways to work around these issues and get all the stations you want:</p>
+<aside class="quote quote-modified" data-post="36" data-topic="26857">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://community.getchannels.com/user_avatar/www.example.com/babsonnexus/40/46361_2.png" class="avatar">
+    <a href="https://community.getchannels.com/t/pbs-feeds/26857/36">PBS Feeds</a> <a class="badge-wrapper  bullet" href="/c/playground/custom-channels/36"><span class="badge-category-parent-bg" style="background-color: #E45735;"></span><span class="badge-category-bg" style="background-color: #0088CC;"></span><span style="" data-drop-close="true" class="badge-category clear-badge" title="Welcome to the Custom Channels category.">Custom Channels</span></a>
+  </div>
+  <blockquote>
+    <a class="mention" href="/u/miibeez">@miibeez</a>, after consulting with <a class="mention" href="/u/tmm1">@tmm1</a> to verify its safety, I went ahead and installed your solution. Have to say, it appears to be working fine after a bit of tweaking, so thanks for that! For transparency and safety reasons, I'd still ask that you make the code public on the Git. 
+
+
+For everyone else looking to get their PBS back, here's the command I recommend: 
+docker run -d --restart unless-stopped --name VLC_Bridge_PBS -p [PORT YOU LIKE]:7777 registry.gitlab.com/miibeez/vlc-bridge-pbs:late…
+  </blockquote>
+</aside>
+
+<aside class="quote quote-modified" data-post="1" data-topic="37533">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://avatars.discourse.org/v2/letter/e/858c86/40.png" class="avatar">
+    <a href="https://community.getchannels.com/t/fubo-tv-project/37533">Fubo TV project</a> <a class="badge-wrapper  bullet" href="/c/playground/32"><span class="badge-category-bg" style="background-color: #E45735;"></span><span style="" data-drop-close="true" class="badge-category clear-badge" title="This category is a catch all for all the ancillary things for Channels.">Playground</span></a>
+  </div>
+  <blockquote>
+    I have come across this project that looks interesting for Fubo. 
+
+All channels except disney and premiums expose an m3u8 during playback. 
+Perhaps someone could figure out how to deploy it? 
+Would be awesome to get something like this piped directly into channels
+  </blockquote>
+</aside>
+
+<aside class="quote quote-modified" data-post="130" data-topic="36667">
+  <div class="title">
+    <div class="quote-controls"></div>
+    <img loading="lazy" alt="" width="20" height="20" src="https://community.getchannels.com/user_avatar/www.example.com/babsonnexus/40/46361_2.png" class="avatar">
+    <a href="https://community.getchannels.com/t/beta-chrome-capture-for-channels/36667/130">BETA: Chrome Capture for Channels</a> <a class="badge-wrapper  bullet" href="/c/playground/hacks/19"><span class="badge-category-parent-bg" style="background-color: #E45735;"></span><span class="badge-category-bg" sty

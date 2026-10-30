@@ -1,0 +1,370 @@
+<html dir="ltr" lang="ja" prefix="og: https://ogp.me/ns#"><head>
+
+  <!-- Google Tag Manager -->
+
+  <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-XKGBQSX5WZ&amp;cx=c&amp;_slc=1"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-XKGBQSX5WZ&amp;cx=c&amp;gtm=45He5710h1v9117776991za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891"></script><script type="text/javascript" async="" src="https://consent.cookiefirst.com/sites/miyajima-ropeway.info-40eb1de6-51ef-4f5f-b7f5-d9ef1f83aa8f/consent.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TVHD62S"></script><script>
+    (function(w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start':
+
+          new Date().getTime(),
+        event: 'gtm.js'
+      });
+      var f = d.getElementsByTagName(s)[0],
+
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src =
+
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+
+    })(window, document, 'script', 'dataLayer', 'GTM-TVHD62S');
+  </script>
+
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="profile" href="https://gmpg.org/xfn/11">
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css" integrity="sha256-UzFD2WYH2U1dQpKDjjZK72VtPeWP50NoJjd26rnAdUI=" crossorigin="anonymous">
+  <!--iPad対応-->
+  <script type="text/javascript">
+    if ((navigator.userAgent.indexOf('iPhone') > 0) || navigator.userAgent.indexOf('iPod') > 0 || navigator.userAgent.indexOf('Android') > 0) {
+      document.write('<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />');
+    } else {
+      document.write('<meta name="viewport" content="width=1250">');
+    }
+  </script><meta name="viewport" content="width=1250">
+
+  <script src="/wp_info/wp-content/uploads/script/bxslider.js"></script>
+  <link href="/wp_info/wp-content/uploads/css/jquery.bxslider.css" rel="stylesheet">
+  <script>
+    $(document).ready(function() {
+      $('.sec05_slider').bxSlider({
+        speed: 500,
+        pager: false,
+        auto: true,
+        pause: 3500,
+        maxSlides: 3,
+        minSlides: 3,
+        moveSlides: 1,
+        slideWidth: 255,
+        slideMargin: 25,
+      });
+    });
+  </script>
+  <script>
+    function slider() {
+      if ($(window).width() > 700) { // 画面のサイズが700pxより大きかったらPC用の設定に
+        $('.sec01_list ul').bxSlider({
+          speed: 500,
+          pager: false,
+          auto: true,
+          pause: 3500,
+          maxSlides: 3,
+          minSlides: 3,
+          moveSlides: 1,
+          slideWidth: 330,
+          slideMargin: 20,
+        });
+      } else { // そうでない場合（700pxより小さい場合）はスマホ用の設定に
+        $('.sec01_list ul').bxSlider({
+          speed: 500,
+          pager: false,
+          auto: true,
+          pause: 3500,
+          maxSlides: 1,
+          minSlides: 1,
+          moveSlides: 1,
+          slideWidth: 330,
+          slideMargin: 15,
+        });
+      }
+    }
+    $(document).ready(function() { // ページ読み込み時
+      slider();
+    });
+    $(window).resize(function() { // ウィンドウがリサイズされたら再読込み
+      slider();
+    });
+  </script>
+  <script type="text/javascript" src="/wp_info/wp-content/uploads/script/switch.js"></script>
+  <script type="text/javascript">
+    $(function() {
+      $.uHat.switchHat({
+        switchBtn: 'dl.faq dt',
+        switchContents: 'dl.faq dd'
+      });
+      $.uHat.close({
+        closeBtnSet: '.switchDetail'
+      });
+      $.uHat.openAll();
+    });
+  </script>
+  <script>
+    $(function() {
+      var headerHight = 100;
+      // #で始まるアンカーをクリックした場合に処理
+      $('[href^=#]').click(function() {
+        // スクロールの速度
+        var speed = 400; // ミリ秒
+        // アンカーの値取得
+        var href = $(this).attr("href");
+        // 移動先を取得
+        var target = $(href == "#" || href == "" ? 'html' : href);
+        // 移動先を数値で取得
+        var position = target.offset().top - headerHight;
+        // スムーススクロール
+        $('body,html').animate({
+          scrollTop: position
+        }, speed, 'swing');
+        return false;
+      });
+    });
+  </script>
+
+  <script type="text/javascript" src="/wp_info/wp-content/uploads/script/slicknav.js"></script>
+  <link rel="stylesheet" type="text/css" href="/wp_info/wp-content/uploads/css/slicknav.css">
+  <script>
+    $(function() {
+      $('#menu').slicknav({
+        appendTo: '#sp_menu',
+      });
+    });
+  </script>
+
+
+  <script type="text/javascript">
+    $('#header').load('header.html');
+    $('#footer').load('footer.html');
+  </script>
+
+  <script type="text/javascript" src="/wp_info/wp-content/uploads/script/gotop.js"></script>
+  <link rel="stylesheet" href="/wp_info/wp-content/uploads/css/animate.css">
+  <script src="/wp_info/wp-content/uploads/script/wow.js"></script>
+  <script>
+    wow = new WOW({
+      boxClass: 'wow', // default
+      animateClass: 'animated', // default
+      offset: 0, // default
+      mobile: true, // default
+      live: true // default
+    })
+    wow.init();
+  </script>
+  <script>
+    function dropsort() {
+      var browser = document.sort_form.sort.value;
+      location.href = browser
+    };
+
+    function dropsort2() {
+      var browser2 = document.sort_form2.sort2.value;
+      location.href = browser2
+    };
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Gudea:700" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="/wp_info/wp-content/uploads/css/style.css">
+
+  <title>交通アクセス・無料送迎バス時刻表 | 宮島ロープウェー</title>
+
+		<!-- All in One SEO 4.5.4 - aioseo.com -->
+		<meta name="robots" content="max-image-preview:large">
+		<link rel="canonical" href="https://miyajima-ropeway.info/access/">
+		<meta name="generator" content="All in One SEO (AIOSEO) 4.5.4">
+		<meta property="og:locale" content="ja_JP">
+		<meta property="og:site_name" content="宮島ロープウェー | 宮島・弥山・日本三景・世界文化遺産／広島観光開発株式会社">
+		<meta property="og:type" content="article">
+		<meta property="og:title" content="交通アクセス・無料送迎バス時刻表 | 宮島ロープウェー">
+		<meta property="og:url" content="https://miyajima-ropeway.info/access/">
+		<meta property="article:published_time" content="2019-03-26T09:45:04+00:00">
+		<meta property="article:modified_time" content="2025-04-01T09:35:29+00:00">
+		<meta name="twitter:card" content="summary">
+		<meta name="twitter:title" content="交通アクセス・無料送迎バス時刻表 | 宮島ロープウェー">
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https:\/\/miyajima-ropeway.info\/access\/#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/miyajima-ropeway.info\/#listItem","position":1,"name":"\u5bb6","item":"https:\/\/miyajima-ropeway.info\/","nextItem":"https:\/\/miyajima-ropeway.info\/access\/#listItem"},{"@type":"ListItem","@id":"https:\/\/miyajima-ropeway.info\/access\/#listItem","position":2,"name":"\u4ea4\u901a\u30a2\u30af\u30bb\u30b9\u30fb\u7121\u6599\u9001\u8fce\u30d0\u30b9\u6642\u523b\u8868","previousItem":"https:\/\/miyajima-ropeway.info\/#listItem"}]},{"@type":"Organization","@id":"https:\/\/miyajima-ropeway.info\/#organization","name":"\u5bae\u5cf6\u30ed\u30fc\u30d7\u30a6\u30a7\u30fc","url":"https:\/\/miyajima-ropeway.info\/"},{"@type":"WebPage","@id":"https:\/\/miyajima-ropeway.info\/access\/#webpage","url":"https:\/\/miyajima-ropeway.info\/access\/","name":"\u4ea4\u901a\u30a2\u30af\u30bb\u30b9\u30fb\u7121\u6599\u9001\u8fce\u30d0\u30b9\u6642\u523b\u8868 | \u5bae\u5cf6\u30ed\u30fc\u30d7\u30a6\u30a7\u30fc","inLanguage":"ja","isPartOf":{"@id":"ht
+a href="/">HOME</a></li>
+            <li class="hd_nav02 menu__single">
+              <a href="/ropeway/" class="init-bottom">ロープウェーのご案内</a>
+              <ul class="menu__second-level">
+                <div class="menu__second-level_title">
+                  <p>ロープウェーのご案内</p>
+                </div>
+                <div class="flex-sb">
+                  <li>
+                    <a href="/ropeway/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/setubi_h1.png" alt=""></div>
+                      <p>設備のご案内</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/access/#price_wrap">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/thum_5.png" alt=""></div>
+                      <p>運賃＆営業時間</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/access/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/thum_6.png" alt=""></div>
+                      <p>交通アクセス<br>無料送迎バス時刻表</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/access#information_center">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2025/03/banner_ropeway1.png" alt=""></div>
+                      <p>広電グループ<br>宮島ロープウエー案内所</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/important_point/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2024/05/important_point.jpg" alt=""></div>
+                      <p>ロープウエー<br>ご利用上の注意</p>
+                    </a>
+                  </li>
+                  <!--<li>
+                                <a href="/history/">
+                                  <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/history_h1.png" alt=""></div>
+                                  <p>宮島ロープウェー<br>の歴史</p>
+                                </a>
+                              </li>-->
+                </div>
+              </ul>
+            </li>
+            <li class="hd_nav03 menu__single">
+              <a href="/course/" class="init-bottom">弥山の見どころ案内</a>
+              <ul class="menu__second-level">
+                <div class="menu__second-level_title">
+                  <p>弥山の見どころ案内</p>
+                </div>
+                <div class="flex-sb">
+                  <li>
+                    <a href="/course/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2019/03/sansakuBG.png" alt=""></div>
+                      <p>散策マップ</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/history/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/history_h1.png" alt=""></div>
+                      <p>宮島・弥山の歴史探訪</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/comics/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/img_cover.png" alt=""></div>
+                      <p>宮島初の本格的な<br>恋愛マンガ<br>「きよら♡かなる宮島」</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/story/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/img_vol1.gif" alt=""></div>
+                      <p>宮島弥山ストーリー<br>「弥山へ…時の旅人」</p>
+                    </a>
+                  </li>
+                </div>
+              </ul>
+            </li>
+            <!--<li class="hd_nav04 menu__single">
+                        <a href="/view/" class="init-bottom">奇跡の景観</a>
+                        <ul class="menu__second-level">
+                            <div class="menu__second-level_title"><p>奇跡の景観</p></div>
+                            <li>
+                              <a href="/view/">
+                                <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/" alt=""></div>
+                                <p>360°パノラマビュー</p>
+                              </a>
+                            </li>
+                        </ul>
+                    </li>-->
+            <li class="hd_nav05 menu__single">
+              <a href="/legend/" class="init-bottom">奇跡の験</a>
+              <ul class="menu__second-level">
+                <div class="menu__second-level_title">
+                  <p>奇跡の験</p>
+                </div>
+                <div class="flex-sb">
+                  <li>
+                    <a href="/legend/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2019/03/nanafushigi.png" alt=""></div>
+                      <p>七不思議</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/legend/temple/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/nanafushigi_h1.png" alt=""></div>
+                      <p>古刹</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/legend/great-person/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/thum_4.png" alt=""></div>
+                      <p>ゆかりの人々</p>
+                    </a>
+                  </li>
+                </div>
+              </ul>
+            </li>
+            <li class="hd_nav06 menu__single">
+              <a href="/nature/" class="init-bottom">奇跡の自然</a>
+              <ul class="menu__second-level">
+                <div class="menu__second-level_title">
+                  <p>奇跡の自然</p>
+                </div>
+                <div class="flex-sb">
+                  <li>
+                    <a href="/nature/rock/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/sec03_new.png" alt=""></div>
+                      <p>奇岩</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/nature/creatures/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2019/03/yachoBG.png" alt=""></div>
+                      <p>野鳥・花だより</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/nature/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/2019/03/genshirinBG.png" alt=""></div>
+                      <p>原始林</p>
+                    </a>
+                  </li>
+                </div>
+              </ul>
+            </li>
+            <li class="hd_nav07 menu__single">
+              <a href="/seichi/" class="init-bottom">恋人の聖地</a>
+              <ul class="menu__second-level">
+                <div class="menu__second-level_title">
+                  <p>恋人の聖地</p>
+                </div>
+                <div class="flex-sb">
+                  <li>
+                    <a href="/seichi/">
+                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/thum_3.png" alt=""></div>
+                      <p>恋人の聖地／サテライト<br>「誓いの火」</p>
+                    </a>
+                  </li>
+                  <!--<li>
+                                    <a href="/momiji/">
+                                      <div class="menu__second-level_img"><img src="/wp_info/wp-content/uploads/image/thum_1.png" alt=""></div>
+                                      <p>もみじ饅頭手焼き体験工房<br>「ハートインもみじ」</p>
+                                    </a>
+                                </li>-->
+                </div>
+              </ul>
+            </li>
+            <!--<li class="hd_nav08 menu__single">
+                        <a href="/" class="init-bott
+currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"></path>
+</svg>
+</span></div><div data-cookiefirst-bg-color="true" role="listbox" class="cfRd80 cf9dot"><div class="cf3tzW"><div data-cookiefirst-bg-color="true" dir="ltr" class="cfnxv9 cf2KC1"><span data-cookiefirst-outline-accent-color="true" tabindex="0" role="option" aria-selected="true"><span class="cfAfdC"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+  <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path>
+</svg>
+</span><span>日本語</span></span></div><div data-cookiefirst-bg-color="true" dir="ltr" class="cfnxv9"><span data-cookiefirst-outline-accent-color="true" tabindex="0" role="option" aria-selected="false"><span>English</span></span></div><div data-cookiefirst-bg-color="true" dir="ltr" class="cfnxv9"><span data-cookiefirst-outline-accent-color="true" tabindex="0" role="option" aria-selected="false"><span>français</span></span></div><div data-cookiefirst-bg-color="true" dir="ltr" class="cfnxv9"><span data-cookiefirst-outline-accent-color="true" tabindex="0" role="option" aria-selected="false"><span>한국어</span></span></div><div data-cookiefirst-bg-color="true" dir="ltr" class="cfnxv9"><span data-cookiefirst-outline-accent-color="true" tabindex="0" role="option" aria-selected="false"><span>中文</span></span></div></div></div></div></div><div data-cookiefirst-accent-color="true" class="cf1Z6W"><a tabindex="0" href="http://miyajima-ropeway.info/company/privacy/" target="_blank" rel="noopener noreferrer" data-cookiefirst-outline-accent-color="true" aria-label="プライバシーポリシー外部リンク新しいタブまたはウィンドウで開きます。" class="secondary-intro">個人情報保護方針</a><span class="cf2oC-"> | </span></div></div></div></div><div dir="ltr" class="cfAdwL cf7ddU"><div class="cf1XPf cf2L3T cf3ItN"><span class="cf1f8N cf1uIq"><img src="https://consent.cookiefirst.com/branding/34d23328-8178-4031-88ae-4e17d38f835f/b4d71264-5660-48d8-acc0-d8b32d7959d3.png" alt="株式会社クローバーテック ロゴ" class="cf1yQ9"></span><div class="cfZo2x cfaR15 cf8Oal"><h2>クッキーを使用します</h2></div><div class="cfT5lw"><div class="cfEa3L"><p>これらは、訪問者データの分析、ウェブサイトの改善、パーソナライズされたコンテンツの表示、および素晴らしいウェブサイト体験のためにこれらを配置する場合があります。使用するCookieの詳細については、設定を開いてください。</p></div></div></div><div class="cf2L3T cfysV4 cf2mE1"><div class="cf1QhF cfAdwL cf1IKf"></div><div dir="ltr" class="cf3Tgk cf2pAE cfAdwL cf1IKf"><div class="cf1lHZ cf2L3T"><button title="すべてのcookieを受け入れる" data-cookiefirst-action="accept" tabindex="0" aria-label="すべてのcookieを受け入れる" data-cookiefirst-outline-accent-color="true" data-cookiefirst-button="primary" type="button" style="--banner-btn-border-color: var(--banner-btn-primary-border-color); --banner-btn-bg: var(--banner-btn-primary-bg); --banner-btn-text: var(--banner-btn-primary-text); --banner-btn-border-radius: var(--banner-btn-primary-border-radius); --banner-btn-hover-border-color: var(--banner-btn-primary-hover-border-color); --banner-btn-hover-bg: var(--banner-btn-primary-hover-bg); --banner-btn-hover-text: var(--banner-btn-primary-hover-text); --banner-btn-hover-border-radius: var(--banner-btn-primary-hover-border-radius);" class=" cf2Lf6 cf8Oal"><span class=" cf1y60">すべて受け入れる</span></button></div><div class="cf1lHZ cf2MAH"><button title="cookie プリファレンスの調整" data-cookiefirst-action="adjust" tabindex="0" aria-label="cookie プリファレンスの調整" data-cookiefirst-outline-accent-color="true" data-cookiefirst-button="secondary" type="button" style="--banner-btn-border-color: var(--banner-btn-secondary-border-color); --banner-btn-bg: var(--banner-btn-secondary-bg); --banner-btn-text: var(--banner-btn-secondary-text); --banner-btn-border-radius: var(--banner-btn-secondary-border-radius); --banner-btn-hover-border-color: var(--banner-btn-secondary-hover-border-color); --banner-btn-hover-bg: var(--banner-btn-secondary-hover-bg); --banner-btn-hover-text: var(--banner-btn-secondary-hover-text); --banner-btn-hover-border-radius: var(--banner-btn-secondary-hover-border-radius);" class=" cf2Lf6 cf8Oal"><span class=" cf1y60">いいえ、調整します</span></button></div><div class="cf1lHZ cf2MAH"><button title="すべてのcookieを拒否する。" data-cookiefirst-action="reject" tabindex="0" aria-label="すべてのcookieを拒否する。" data-cookiefirst-outline-accent-color="true" data-cookiefirst-button="secondary" type="button" style="--banner-btn-border-color: var(--banner-btn-secondary-border-color); --banner-btn-bg: var(--banner-btn-secondary-bg); --banner-btn-text: var(--banner-btn-secondary-text); --banner-btn-border-radius: var(--banner-btn-secondary-border-radius); --banner-btn-hover-border-color: var(--banner-btn-secondary-hover-border-color); --banner-btn-hover-bg: var(--banner-btn-secondary-hover-bg); --banner-btn-hover-text: var(--banner-btn-secondary-hover-text); --banner-btn-hover-border-radius: var(--banner-btn-secondary-hover-border-radius);" class=" cf2Lf6 cf8Oal"><span class=" cf1y60">拒否する</span></button></div></div></div></div></div></div></dialog></body></html>

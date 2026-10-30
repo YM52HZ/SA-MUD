@@ -1,0 +1,201 @@
+<html class="html ng-scope" ng-app="vita" lang="en"><head><style type="text/css">[uib-typeahead-popup].dropdown-menu{display:block;}</style><style type="text/css">.uib-time input{width:50px;}</style><style type="text/css">[uib-tooltip-popup].tooltip.top-left > .tooltip-arrow,[uib-tooltip-popup].tooltip.top-right > .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-left > .tooltip-arrow,[uib-tooltip-popup].tooltip.bottom-right > .tooltip-arrow,[uib-tooltip-popup].tooltip.left-top > .tooltip-arrow,[uib-tooltip-popup].tooltip.left-bottom > .tooltip-arrow,[uib-tooltip-popup].tooltip.right-top > .tooltip-arrow,[uib-tooltip-popup].tooltip.right-bottom > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-left > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.top-right > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-left > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.bottom-right > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-top > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.left-bottom > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-top > .tooltip-arrow,[uib-tooltip-html-popup].tooltip.right-bottom > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-left > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.top-right > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-left > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.bottom-right > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-top > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.left-bottom > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-top > .tooltip-arrow,[uib-tooltip-template-popup].tooltip.right-bottom > .tooltip-arrow,[uib-popover-popup].popover.top-left > .arrow,[uib-popover-popup].popover.top-right > .arrow,[uib-popover-popup].popover.bottom-left > .arrow,[uib-popover-popup].popover.bottom-right > .arrow,[uib-popover-popup].popover.left-top > .arrow,[uib-popover-popup].popover.left-bottom > .arrow,[uib-popover-popup].popover.right-top > .arrow,[uib-popover-popup].popover.right-bottom > .arrow,[uib-popover-html-popup].popover.top-left > .arrow,[uib-popover-html-popup].popover.top-right > .arrow,[uib-popover-html-popup].popover.bottom-left > .arrow,[uib-popover-html-popup].popover.bottom-right > .arrow,[uib-popover-html-popup].popover.left-top > .arrow,[uib-popover-html-popup].popover.left-bottom > .arrow,[uib-popover-html-popup].popover.right-top > .arrow,[uib-popover-html-popup].popover.right-bottom > .arrow,[uib-popover-template-popup].popover.top-left > .arrow,[uib-popover-template-popup].popover.top-right > .arrow,[uib-popover-template-popup].popover.bottom-left > .arrow,[uib-popover-template-popup].popover.bottom-right > .arrow,[uib-popover-template-popup].popover.left-top > .arrow,[uib-popover-template-popup].popover.left-bottom > .arrow,[uib-popover-template-popup].popover.right-top > .arrow,[uib-popover-template-popup].popover.right-bottom > .arrow{top:auto;bottom:auto;left:auto;right:auto;margin:0;}[uib-popover-popup].popover,[uib-popover-html-popup].popover,[uib-popover-template-popup].popover{display:block !important;}</style><style type="text/css">.uib-datepicker-popup.dropdown-menu{display:block;float:none;margin:0;}.uib-button-bar{padding:10px 9px 2px;}</style><style type="text/css">.uib-position-measure{display:block !important;visibility:hidden !important;position:absolute !important;top:-9999px !important;left:-9999px !important;}.uib-position-scrollbar-measure{position:absolute !important;top:-9999px !important;width:50px !important;height:50px !important;overflow:scroll !important;}.uib-position-body-scrollbar-measure{overflow:scroll !important;}</style><style type="text/css">.uib-datepicker .uib-title{width:100%;}.uib-day button,.uib-month button,.uib-year button{min-width:100%;}.uib-left,.uib-right{width:100%}</style><style type="text/css">.ng-animate.item:not(.left):not(.right){-webkit-transition:0s ease-in-out left;transition:0s ease-in-out left}</style><style>@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login - Talogy</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <script type="text/javascript" src="/FAA/ruxitagentjs_ICA2NVfqru_10233220201140653.js" data-dtconfig="rid=RID_-1436756464|rpid=-1112695333|domain=psiexams.com|reportUrl=/FAA/rb_23cc6cdf-9791-4e30-bd06-6519fde8085a|app=ea7c4b59f27d43eb|ssc=1|cssm=n|owasp=1|featureHash=ICA2NVfqru|rdnt=1|uxrgce=1|bp=3|cuc=cmo8dcax|mel=100000|dpvc=1|ssv=4|lastModification=1753992405792|tp=500,50,0|agentUri=/FAA/ruxitagentjs_ICA2NVfqru_10233220201140653.js"></script><link href="/FAA/content/corecss?v=sz8eoY0JocWhXEioH8kbw-KIaIWNdZANILq9kpgHzzY1" rel="stylesheet">
+
+    <link href="/FAA/content/vitacss?v=YOck2enCtP7HATTijIltnd6QCvoa7TrVPu2ob3nnkZw1" rel="stylesheet">
+
+    <link href="/FAA/css/faa.css" rel="stylesheet">
+    
+
+    <script src="/FAA/scripts/jquery?v=PqCjtgvRjSor-v5KTe8kffWZ2xHgWnpNkLywz5Lz9kA1"></script>
+
+    <script src="/FAA/scripts/bootstrap?v=wnhErQ2E2u88B-B-kR-Jks3xYHRiVmDvLg7BfFuIryI1"></script>
+
+    <script src="/FAA/scripts/vita?v=nSVyeTh6GpjVvF5BbYhTqUF4T-yp0n6eCU_NijFVWb01"></script>
+
+    <script src="/FAA/scripts/core?v=igjYZc4x-fmUK3T8aXQbJIMhMlhT122RRY1ZdGgE9no1"></script><style type="text/css"></style><style type="text/css"></style>
+
+
+    
+    <script src="/FAA/scripts/ng-vita?v=Il-9QrC7MTdZQPiI4b2FnVm9_0lt3SZCpoAKeeu5BBs1"></script>
+
+
+    <script type="text/javascript">
+    (function () {
+        'use strict';
+
+        angular.module('vita.core')
+            .config(['$translateProvider', function ($translateProvider) {
+                $translateProvider
+                    .useSanitizeValueStrategy('sanitizeParameters')
+                    .preferredLanguage('en')
+                    .fallbackLanguage('en');
+            }])
+            .run(['$rootScope', 'identityService', function($rootScope, identityService) {
+                $rootScope.hasLinkPermission = function (link) {
+                    return identityService.hasLinkPermission(link);
+                }
+            }]);
+        })();
+</script>
+    
+<script type="text/javascript" nonce="">
+(function() {
+    'use strict';
+    angular
+        .module('vita.core')
+        .config(['$translateProvider', function($translateProvider) {
+            $translateProvider.translations('en', {
+            'Global': {'No':'No','Save':'Save','ConfirmMessage':'Are you sure you want to continue?','View.Report':'View Report','Skip.Content':'skip to main content','Action.Edit':'Edit','Audit.DateBy.Angular':'{{ date | date:\'medium\' }} by {{ by }}','Modal.Ok':'Ok','Action.Publish':'Publish','ConfirmComment':'Comment','Opening.Token':'Opening','System.Token':'System','ConfirmNo':'No','Error.Api':'An error occurred during processing.  Please refresh the page and try again.','Action.Close':'Close','Search':'Search','Error.Summary':'An error has occurred','Action':'Action','Action.SsoSessionReset':'Reset SSO Session','Action.Cancel':'Cancel','ConfirmYes':'Yes','Validation.Currency':'You must enter a valid currency value.','Placeholder':'Enter a value','Action.Save':'Save','Cancel':'Cancel','ExternalClientId':'External Client Id','Hide.Criteria':'Hide Criteria','Action.View':'View','Action.Details':'Details','Audit.Date.Angular':'{{ date | date:\'medium\' }}','Action.Schedule':'Schedule','Print':'Print','Page.Help':'Help','Action.Add':'Add','Audit':'Last Modified','RecentCandidates':'Recent Applicants','Action.Copy':'Copy','Action.Delete':'Delete','':'','Validation.Decimal':'You must enter a number.','ConfirmComment.Validation.Value':'You must enter a comment','Grid.Filter.Placeholder':'search','Action.Migrate':'Migrate','CapsLock':'Caps Lock is currently enabled.
+ng-if="$ctrl.allowRegistration=='True'" class="btn btn-lg btn-default" ng-href="{{$ctrl.registrationUrl}}">{{ 'Login.LandingPage.Register' | translate }}</a>
+					<a ng-if="$ctrl.allowVerification=='True'" class="btn btn-lg btn-default" ng-href="verify">{{ 'Login.LandingPage.VerifyAccount' | translate }}</a>
+					<br />
+
+					<div ng-bind-html=" 'Login.LandingPage.OrSignIn' | translate">
+					</div>
+					<div class="margin-top20">
+						<span class="space-right"><a class="btn btn-lg btn-primary" ng-href="{{$ctrl.signInUrl}}">{{ 'Login.LandingPage.SignIn' | translate }}</a></span>
+					</div>
+
+					<div ng-bind-html=" 'Login.LandingPage.OrCallTollFree' | translate">
+					</div>
+
+				</div>
+			</div>
+</script>
+<script type="text/ng-template" id="faa-candidate-landing-page-find-a-center.component.cshtml">
+<div>
+	<div faa-find-center="" class="ng-isolate-scope">
+
+		<style>
+			.badge-danger {
+				background-color: #ce4844 !important;
+			}
+
+			.badge-primary {
+				background-color: #337ab7 !important;
+			}
+		</style>
+
+		<div class="margin-left30 margin-right30">
+
+			<div>
+				<h1 class="page-header">{{ 'Login.LandingPage.FindATestCenter.Title' | translate }}</h1>
+			</div>
+
+			<div>
+				<!--begin form-->
+				<form name="criteriaForm" role="form" novalidate ng-submit="criteriaForm.$valid && $ctrl.getCenters()">
+				<div class="row">
+
+					<div class="col-md-3">
+					<div class="form-group has-feedback" validation-group validation-element="criteriaForm.postalCode">
+						<label class="control-label required" for="postalCode">{{ 'Login.LandingPage.FindATestCenter.PostalCode.Label' | translate }}</label>
+						<input id="postalCode" type="text" class="form-control" name="postalCode" ng-model="$ctrl.criteria.postalCode" maxlength="80" autocomplete="postal-code" required ng-pattern="$ctrl.postalCodePattern" />
+						<span validation-feedback validation-element="criteriaForm.postalCode"></span>
+						<span validation-help-block validation-element="criteriaForm.postalCode" validation-type="required" validation-message="{{ 'Login.LandingPage.FindATestCenter.PostalCode.Required' | translate }}"></span>
+						<span validation-help-block validation-element="criteriaForm.postalCode" validation-type="pattern" validation-message="{{ 'Login.LandingPage.FindATestCenter.PostalCode.Pattern' | translate }}"></span>
+					</div>
+
+					</div>
+					<div class="col-md-3">
+						<div class="form-group has-feedback" validation-group validation-element="criteriaForm.country">
+							<label class="control-label required" for="country">{{ 'Login.LandingPage.FindATestCenter.Country.Label' | translate }}</label>
+							<select id="country" name="country" class="form-control" ng-model="$ctrl.criteria.country" ng-change="$ctrl.countryChanged()" ng-options="o as o.displayName for o in $ctrl.countries track by o.id" autocomplete="country" required></select>
+							<span validation-feedback validation-element="criteriaForm.country"></span>
+							<span validation-help-block validation-element="criteriaForm.country" validation-type="required" validation-message="{{ 'Login.LandingPage.FindATestCenter.Country.Required' | translate }}"></span>
+						</div>
+					</div>
+					<div class="col-md-3">
+						<label>{{ 'Login.LandingPage.FindATestCenter.Distance.Label' | translate }}</label> 
+						<div class="row">
+							<div class="col-md-6">
+							<select class="form-control" id="distance" name="distance" ng-model="$ctrl.criteria.distance" number-to-string>
+								<option value="5">5</option>
+								<option value="10">10</option>
+								<option value="25">25</option>
+								<option value="50">50</option>
+								<option value="75">75</option>
+								<option value="100">100</option>
+								<option value="125">125</option>
+								<option value="150">150</option>
+								<option value="200">200</option>
+								<option value="250">250</option>
+								<option value="300">300</option>
+							</select>
+						</div>
+						<div class="col-md-6">
+							<div ng-form name="unit">
+								<span class="btn-group">
+									<label class="btn btn-default" ng-model="$ctrl.criteria.unit" uib-btn-radio="'mi'">{{ 'Login.LandingPage.FindATestCenter.Distance.Miles.Label' | translate }}</label>
+									<label class="btn btn-default" ng-model="$ctrl.criteria.unit" uib-btn-radio="'km'">{{ 'Login.LandingPage.FindATestCenter.Distance.Kilometers.Label' | translate }}</label>
+								</span>
+							</div>
+						</div>
+					</div>
+
+
+					</div>
+					<div class="col-md-3">
+						<div class="form-group has-feedback" validation-group validation-element="criteriaForm.exam">
+							<label class="control-label required" for="exam">{{ 'Login.LandingPage.FindATestCenter.Exam.Label' | translate }}</label>
+							<select id="exam" name="exam" class="form-control" ng-model="$ctrl.criteria.exam" ng-options="o as o.jobTitle for o in $ctrl.exams track by o.openingId" required></select>
+							<span validation-feedback validation-element="criteriaForm.exam"></span>
+							<span validation-help-block validation-element="criteriaForm.exam" validation-type="required" validation-message="{{ 'Login.LandingPage.FindATestCenter.Exam.Required' | translate }}"></span>
+						</div>
+
+
+					</div>
+				</div>
+				<div class="margin-top20">
+					<button class="btn btn-primary btn-lg">{{ 'Login.LandingPage.FindATestCenter.SearchButton.Label' | translate }}</button>
+				</div>
+				</form>
+				<!--end form-->
+
+				<div class="margin-top40">
+					<div class="section-container font125">
+
+						<div class="margin-bottom20" ng-if="$ctrl.centers && $ctrl.centers.length > 0">
+							<b><span class="space-right">{{ 'Login.LandingPage.FindATestCenter.Legend.Label' | translate }}</span></b>
+							<span class="badge badge-primary">{{ 'Login.LandingPage.FindATestCenter.Legend.Military.Label' | translate }}</span>
+						</div>
+
+						<div class="col-md-12 ">
+						<div ng-if="!$ctrl.centers">
+							{{ 'Login.LandingPage.FindATestCenter.EnterSearchCriteria.Label' | translate }}
+						</div>
+						<div ng-if="$ctrl.centers && $ctrl.centers.length == 0">
+							{{ 'Login.LandingPage.FindATestCenter.NoSearchresults.Label' | translate }}
+						</div>
+
+						<div ng-if="$ctrl.centers && $ctrl.centers.length > 0">
+							<div class="visible-md visible-lg">
+							<table id="workflowTable" class="table" show-filter="true" style="margin-left:-20px;">
+								<thead>
+									<tr>
+										<th><label>{{ 'Login.LandingPage.FindATestCenter.Column.TestSite.Label' | translate }}</label></th>
+										<th><label>{{ 'Login.LandingPage.FindATestCenter.Column.Distance.Label' | translate }}</label></th>
+										<th><label>{{ 'Login.LandingPage.FindATestCenter.Column.Address.Label' | translate }}</label></th>
+										<th></th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr ng-repeat="center in $ctrl.centers">
+										<td>
+											{{center.locationName}}<span ng-show="center.authorizedAccess" class="badge badge-primary ng-hide">M</span>
+										</td>
+										<td><span class="badge ng-binding">{{$ctrl.criteria.unit === 'km' ? center.distanceInKilometers : center.distanceInMiles | number:0 }} {{'Login.LandingPage.FindATestCenter.Distance.FullLabel.' + $ctrl.criteria.unit | translate}}</span></td>
+										<td><a target="_blank" ng-href="{{'https://maps.google.com?q=' + center.address1 + ' ' + center.city + ', ' + center.stateOrProvince + ' ' + center.postalCode}}"><i class="fa fa-map-pin"></i>{{center.address1}} {{center.city}}, {{center.stateOrProvince}} {{center.postalCode}}</a></td>
+										<td><button class="btn btn-default" ng-click="$ctrl.showDrivingDirections(center.drivingDirections)"> <span class="fa fa-map"></span>&nbsp;{{ 'Login.LandingPage.FindATestCenter.DrivingDirections.Label' | translate }}</button></td>
+								</tbody>
+							</table>
+							</div>
+							<div class="visible-xs visible-sm">
+								<div class="panel panel-default" ng-repeat="center in $ctrl.centers">
+									<div class="panel-heading">
+										<span ng-show="ce

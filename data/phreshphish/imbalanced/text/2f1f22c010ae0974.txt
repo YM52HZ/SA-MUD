@@ -1,0 +1,121 @@
+<title>Avoiding Probate for Motor Vehicles | Farah Roberts Ltd.</title>
+<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-103665559-1&amp;cx=c&amp;gtm=4e5931"></script>
+<meta property="og:image" content="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/Modules/core_featuredImage/probate-banner__1545085464.png">
+<meta property="og:url" content="https://riverlaw.com/avoiding-probate-for-motor-vehicles">
+<script async="async" src="https://www.googletagmanager.com/gtag/js?id=UA-103665559-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-103665559-1');
+</script>
+<script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BHPC9JLYZ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BHPC9JLYZ7');
+</script>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<a id="header_logo" href="/" title="Farah, Roberts &amp; Ganor, Ltd."><img class="logo" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/Modules/glmod_Appearance_Static-Images/FRGtransparent__1642620631.png" alt="Farah, Roberts &amp; Ganor, Ltd."></a>
+<a href="tel:%20+1%20440-331-0801"><i class="fa fa-phone"></i>440-331-0801</a>
+<a class="consultButton" href="/contact-us">Free Consultation</a>
+<a href="#" onclick="openAJAX('pagename=ajax_members_login&amp;fname=login|&amp;target=avoiding-probate-for-motor-vehicles&amp;path=ajax_members');return false;">
+                        Login
+                    </a>
+<a onclick="openAJAX('pagename=ajax_members_registration&amp;fname=forms|&amp;path=ajax_members&amp;time=1373553415&amp;loginscreen=scripts.php');return false;" class="pw_reminder" href="#">Register</a>
+<a href="/myprofile" id="cartTopLink">My Profile</a>
+<a onclick="openAJAX('pagename=ajax_ecommercemodal&amp;fname=showcart|&amp;path=ajax_store');return false;" href="#" id="cartTopLink"><img src="/virteom/styles/web/images/shoppingCart.png">View Cart [<span id="cartAmount"></span>]</a>
+<a href="help">Help</a>
+<input type="text" class="search_query" name="search" value="Search..." id="headerSearch" onfocus="if(this.value=='Search...') this.value='';" onblur="if(this.value=='') this.value='Search...';">
+<button type="submit" name="headersearchbutton" class="headersearchbutton" value=""><i class="fa fa-search"></i></button>
+<script type="text/javascript">
+var localdefaultModuleSearch = "Search";
+var defaultModule = (typeof localdefaultModuleSearch !== 'undefined' ) ? localdefaultModuleSearch : "Search" ; 
+console.log("DefaultSearchModule is: " + defaultModule);
+$(function() {
+	//GRAB ADDRESS CHANGE FROM BROWSER
+				$.address.change(function(event) {
+					var baseURL = $.address.baseURL();
+					var scriptURLArr = baseURL.split('/');
+					var scriptURL = (scriptURLArr[3]);//GETTING URL TO AUTO UPDATE
+					//console.log ( 'Address Change Triggered.' );
+					//if (scriptURL == 'shop' || scriptURL == 'Shop' || scriptURL == "shop"){
+					if (scriptURL == "shop"){
+						var values = "";
+						$('.filterSelect').each(function(){
+							var value = $(this).val();
+							var name = $(this).attr("name");
+							if (value !== null) {
+								value = value.join('_');
+								values += name+'-';
+								values += value + "|";
+							}
+						});
+
+						var filterStr = new Array();
+						var filters = new Array();
+						var searchFilters;
+						var urls=baseURL.split('?');
+						if (urls.length >1){filterStr = urls[1].split('#');}
+						var deeplink = $.address.value();
+						var data = urls[0]+$.address.value();
+						if (filterStr.length > 0){filters = filterStr[0].split('=');}
+						if (filters[1] != '' ){
+							$('#searchFilters').val(filters[1]);
+							searchFilters = filters[1];
+						}
+						if(values){
+							searchFilters = "Filters:"+values;
+						}
+						var token = $("#token_ajax_product_search_results").val();//GRABS SET TOKEN
+						if(deeplink != '/'){
+							openAJAX('pagename=ajax_product_search_results&fname=save|.search_results&path=ajax_Store&url='+data+'&searchFilters='+searchFilters+'&searchOptions='+searchFilters+'&loading=true&token_ajax_product_search_results='+token);
+						}
+					}
+				});
+
+
+  $(".headersearchbutton").on('click',function(e){
+    e.preventDefault();
+    var data = $("#headerSearch").val();
+    if (data == 'Search...'){data=''}
+    var dataArr = data.split(' ');
+    var searchValue = dataArr.join('-');
+    if ( searchValue.length >= 2 ){	
+      console.log('DATA:"'+searchValue+'"');
+      searchValue = searchValue.replace(/^(-*)/, '').replace(/(-*)$/, '').replace(/(-){2,}/, "-");
+      searchOptionsReturn = 'Clear';
+      location.href = '/'+searchPage+'/'+searchValue+'/' + defaultModule + '/?q='+searchValue; //this will display store products as search result first as of 5-28-19
+    }
+  });
+});
+</script>
+<a href="/contact-us">contact us</a>
+<div class="ajax_forms" id="ajax_forms1"><div style="text-align:center;">
+        <div class="loading_circles">
+          <div class="loading_circle_1"></div>
+          <div class="loading_circle_2"></div>
+        </div>
+        <span class="loading_text">Loading Form...</span></div>
+     </div><script type="text/javascript">$(document).ready(function() { openAJAX('pagename=ajax_forms&fname=start|#ajax_forms1&menuitem_id=118&=&tab=&documentid=&form_region=1'); });</script>
+<p><img alt="" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/FRGtransparentwhite__1642783157.png" style="width:75%"></p>
+<p>We provide legal services to individuals and their businesses, primarily in the areas of <a href="/estate-planning">Estate Planning</a> (will, trusts, &amp; powers of attorney), <a href="/probate">Probate</a>, working with Small (closely held) <a href="/business-services">Businesses</a>, and&nbsp;<a href="/medicaid-planning">Medicaid Planning</a>.</p>
+<p><img alt="" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/clock-for-riverlaw__1535473421.png" style="height:12px; margin-right:5px; width:12px"> <strong>Monday-Friday:</strong> 8:30am to 5pm</p>
+<p><img alt="" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/clock-for-riverlaw__1535473421.png" style="height:12px; margin-right:5px; width:12px"> <strong>Saturday:</strong> By Appointment</p>
+<p><img alt="" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/clock-for-riverlaw__1535473421.png" style="height:12px; margin-right:5px; width:12px"> <strong>Sunday:</strong> Closed</p>
+<p><br>
+<a href="/privacy-policy">Privacy Policy</a> | <a href="/disclaimer">Disclaimer</a></p>
+<p>You can always <a href="/contact-us">contact us</a> via email or phone.</p>
+<p><img alt="Location Icon | River LAw" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/icons/location_riverlaw__2A1E7277-FD90-497A-B3C1-1C423EBF715C.png" style="float:left; height:12px; margin-bottom:30px; margin-right:5px; width:12px">1154 Linda St.<br>
+Rocky River, OH 44116<br>
+<img alt="Phone Icon | River Law" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/icons/phone_riverlaw__7583F03A-FF6B-46A5-997C-3154AEF601AC.png" style="height:12px; margin-right:5px; width:12px"> <a href="tel:+14403310801">(440) 331-0801</a><br>
+<img alt="Email Icon" src="https://virteomdevcdn.blob.core.windows.net/site-riverlaw-com/uploaded_media/riverlaw_com/icons/email-icon__1545940122.png" style="height:12px; margin-right:5px; width:12px">&nbsp;<a href="mailto:info@riverlaw.com">info@riverlaw.com</a></p>
+<div id="footerTagline" style="text-align: center;">
+                    © <span id="currentDate"><script>document.write(new Date().getFullYear())</script>2025</span>, Farah, Roberts &amp; Ganor, Ltd.  Powered by <a href="https://www.virteom.com" target="_blank"><img src="/virteom/styles/riverlawnew_com/images/site_powered_by_virteom.png" alt="Virteom Logo"> Virteom
+                    </a></div>

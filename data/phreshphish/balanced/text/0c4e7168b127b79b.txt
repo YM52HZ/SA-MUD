@@ -1,0 +1,46 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head><meta charset="utf-8"><title>
+	Log in - myTenders
+</title>
+    <form method="post" action="./Login.aspx?ReturnUrl=%2fsupplier%2fquickquote%2fquickquote_supplierview.aspx" id="aspnetForm">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="BzZsC/JfRlO8yDq3A65pTxWupFGl/ucPjzYOxaik6lg5QUKWk3oaYY4sbRQ/qgYpBwmlszhMF6wuvPcDjNXJKrHkJGYkYq/Z0sok+vjJoRCCCsilBcfgSc4DpRAXwbGPWsen1PcPCLi7mE3FBzdBorAfGMlEvB5uBFhfwtofiLzhPCO9oW7joShJXZpDz/cjCN70CeqXiiXNyJqcjDSiZYCMsUC6dPz+FwpriOGYo1a+IJEFCCfayZ6Nf8dIiNeF1ROQXHe4iL+Hbji7MrvLjjRW6SJgRv4+Axpj/kXkxdk2qQAUV3BT4JM6mPc/e/UhrlviLieqktuMuB3HmGaKazTD/i7naVNfOBb1HjeCi8LbqbXyKioZFydeW/2IAH9r0AJ0ivtY4MbqFGMctjPskUsV0fH7OeQOrE9VRVivVoNPECJ8NH8dJt382W4BfKyCcML+tLF8KUPAACy5FmjBgt0LUmYRw1zMoI8SvxXXYa/8XmEG+HYsMeuIS0+uVNc9">
+</div>
+        <div class="aspNetHidden">
+            <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E636C942">
+            <input type="hidden" name="__PREVIOUSPAGE" id="__PREVIOUSPAGE" value="rZPHB79ep-HfuZu-AMmutvyPlevgmUvQpnL5qC9yfZlXoAWUesuCtUY3z9bPH5tqkpS9jNeKriA683OWP_uM6bVpv8CRc7DzXW-3htf_Uyk1">
+            <input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="96uSX7Imnxq71UQfdDGS8yT/i4RRrwSEJItfvdTl66hEae8zE1aLLwL2cJtnj4YI25CV4OorQKxd79/+Z3b1zks0AqDBODyIEjVXOEIcUPOoJRnw9z96dBGyYaKv2jAnADCklQvaCo845x8JO9exhyydv8kuJ0lDzxdXoUU6Oa1Zj5uu//5qVJIGAOTPvjR1nDSQb1lVJtBvuGZqoqErNA==">
+        </div>
+            <div id="Content" tabindex="-1">
+                <h1>Log in</h1>
+                <p>Please enter your email and password to access the site below.</p>
+                <section style="width: 50%; float: left" class="borderedBox">
+                    <label for="ctl00_ContentPlaceHolder1_txtEmail">Email</label><br>
+                    <input name="ctl00$ContentPlaceHolder1$txtEmail" type="text" size="30" id="ctl00_ContentPlaceHolder1_txtEmail" class="Textbox"><br>
+                    <label for="ctl00_ContentPlaceHolder1_txtPassword">Password</label><br>
+                    <input name="ctl00$ContentPlaceHolder1$txtPassword" type="password" size="30" id="ctl00_ContentPlaceHolder1_txtPassword" class="Textbox"><br>
+                    <br>
+                    <input type="submit" name="ctl00$ContentPlaceHolder1$cmdSignIn" value="Log in" id="ctl00_ContentPlaceHolder1_cmdSignIn" class="Button">&nbsp;
+                    <a href="Password_Forgot.aspx" title="Get a password reminder for your account">Forgot password?</a>
+                </section>
+                <section style="width: 45%; float: right">
+                    <h2>Not Registered Yet? - Register here</h2>
+                    <br>
+                    <input type="image" name="ctl00$ContentPlaceHolder1$imgRegister" id="ctl00_ContentPlaceHolder1_imgRegister" src="/Images/RegisterButton.png" alt="Free Registration" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$imgRegister&quot;, &quot;&quot;, false, &quot;&quot;, &quot;/Register/Register_Start.aspx&quot;, false, false))" style="border-width: 1px">
+                </section>
+            </div>
+            <div id="Signature">
+                <div id="Links">
+                    <ul class="Horizontal">
+                        <li><a href="/help_terms" accesskey="8">Terms and Conditions</a></li>
+                        <li><a href="/help_privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div id="Copyright">
+                    ©<span id="ctl00_lblYear">2025</span>
+                    Proactis Tenders Limited.
+                </div>
+            </div>
+        </div>
+</form>

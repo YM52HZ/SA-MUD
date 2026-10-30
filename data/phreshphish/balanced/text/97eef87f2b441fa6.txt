@@ -1,0 +1,478 @@
+<html lang="en-US"><head><style id="__funBackdropStyles">.fun-widget-backdrop-holder {
+  left: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  transition: opacity 0.2s ease-in-out !important;
+  transform: translateZ(99px) !important;
+  animation: fun-widget-backdrop 0.2s ease-in-out !important;
+}
+
+.fun-widget-backdrop {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  animation:
+    fun-widget-backdrop-rotate 1.5s infinite linear,
+    fun-widget-backdrop-fadein 0.6s ease-in-out !important;
+  padding: 0 !important;
+  margin: -30px 0 0 -30px !important;
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+  height: 60px !important;
+  min-height: 60px !important;
+  max-height: 60px !important;
+  border-radius: 50% !important;
+  border: 4px solid !important;
+  border-color: #e3e3e3 #e3e3e3 #666666 #666666 !important;
+}
+
+@keyframes fun-widget-backdrop {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-fadein {
+  0% {
+    opacity: 0;
+  }
+  33% {
+    opacity: 0;
+  }
+  66% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-rotate {
+  0% {
+    rotate: 0deg;
+  }
+  100% {
+    rotate: 359deg;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9wcmVsb2FkZXIvYmFja2Ryb3AuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0Usa0JBQWtCO0VBQ2xCLGlCQUFpQjtFQUNqQixvQkFBb0I7RUFDcEIsbUJBQW1CO0VBQ25CLHNCQUFzQjtFQUN0Qix1QkFBdUI7RUFDdkIseUJBQXlCO0VBQ3pCLDBCQUEwQjtFQUMxQiw4QkFBOEI7RUFDOUIsK0NBQStDO0VBQy9DLHNDQUFzQztFQUN0QywwREFBMEQ7QUFDNUQ7O0FBRUE7RUFDRSw2QkFBNkI7RUFDN0Isb0JBQW9CO0VBQ3BCLG1CQUFtQjtFQUNuQjs7MERBRXdEO0VBQ3hELHFCQUFxQjtFQUNyQixrQ0FBa0M7RUFDbEMsc0JBQXNCO0VBQ3RCLDBCQUEwQjtFQUMxQiwwQkFBMEI7RUFDMUIsdUJBQXVCO0VBQ3ZCLDJCQUEyQjtFQUMzQiwyQkFBMkI7RUFDM0IsNkJBQTZCO0VBQzdCLDRCQUE0QjtFQUM1Qix3REFBd0Q7QUFDMUQ7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0FBQ0Y7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0VBQ0E7SUFDRSxVQUFVO0VBQ1o7RUFDQTtJQUNFLFVBQVU7RUFDWjtBQUNGOztBQUVBO0VBQ0U7SUFDRSxZQUFZO0VBQ2Q7RUFDQTtJQUNFLGNBQWM7RUFDaEI7QUFDRiIsInNvdXJjZXNDb250ZW50IjpbIi5mdW4td2lkZ2V0LWJhY2tkcm9wLWhvbGRlciB7XG4gIGxlZnQ6IDAgIWltcG9ydGFudDtcbiAgdG9wOiAwICFpbXBvcnRhbnQ7XG4gIGJvdHRvbTogMCAhaW1wb3J0YW50O1xuICByaWdodDogMCAhaW1wb3J0YW50O1xuICB3aWR0aDogMTAwJSAhaW1wb3J0YW50O1xuICBoZWlnaHQ6IDEwMCUgIWltcG9ydGFudDtcbiAgZGlzcGxheTogYmxvY2sgIWltcG9ydGFudDtcbiAgcG9zaXRpb246IGZpeGVkICFpbXBvcnRhbnQ7XG4gIHotaW5kZXg6IDIxNDc0ODM2NDYgIWltcG9ydGFudDtcbiAgdHJhbnNpdGlvbjogb3BhY2l0eSAwLjJzIGVhc2UtaW4tb3V0ICFpbXBvcnRhbnQ7XG4gIHRyYW5zZm9ybTogdHJhbnNsYXRlWig5OXB4KSAhaW1wb3J0YW50O1xuICBhbmltYXRpb246IGZ1bi13aWRnZXQtYmFja2Ryb3AgMC4ycyBlYXNlLWluLW91dCAhaW1wb3J0YW50O1xufVxuXG4uZnVuLXdpZGdldC1iYWNrZHJvcCB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZSAhaW1wb3J0YW50O1xuICBsZWZ0OiA1MCUgIWltcG9ydGFudDtcbiAgdG9wOiA1MCUgIWltcG9ydGFudDtcbiAgYW5pbWF0aW9uOlxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3Atcm90YXRlIDEuNXMgaW5maW5pdGUgbGluZWFyLFxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3AtZmFkZWluIDAuNnMgZWFzZS1pbi1vdXQgIWltcG9ydGFudDtcbiAgcGFkZGluZzogMCAhaW1wb3J0YW50O1xuICBtYXJnaW46IC0zMHB4IDAgMCAtMzBweCAhaW1wb3J0YW50O1xuICB3aWR0aDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4td2lkdGg6IDYwcHggIWltcG9ydGFudDtcbiAgbWF4LXdpZHRoOiA2MHB4ICFpbXBvcnRhbnQ7XG4gIGhlaWdodDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4taGVpZ2h0OiA2MHB4ICFpbXBvcnRhbnQ7XG4gIG1heC1oZWlnaHQ6IDYwcHggIWltcG9ydGFudDtcbiAgYm9yZGVyLXJhZGl1czogNTAlICFpbXBvcnRhbnQ7XG4gIGJvcmRlcjogNHB4IHNvbGlkICFpbXBvcnRhbnQ7XG4gIGJvcmRlci1jb2xvcjogI2UzZTNlMyAjZTNlM2UzICM2NjY2NjYgIzY2NjY2NiAhaW1wb3J0YW50O1xufVxuXG5Aa2V5ZnJhbWVzIGZ1bi13aWRnZXQtYmFja2Ryb3Age1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAxMDAlIHtcbiAgICBvcGFjaXR5OiAxO1xuICB9XG59XG5cbkBrZXlmcmFtZXMgZnVuLXdpZGdldC1iYWNrZHJvcC1mYWRlaW4ge1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAzMyUge1xuICAgIG9wYWNpdHk6IDA7XG4gIH1cbiAgNjYlIHtcbiAgICBvcGFjaXR5OiAwO1xuICB9XG4gIDEwMCUge1xuICAgIG9wYWNpdHk6IDE7XG4gIH1cbn1cblxuQGtleWZyYW1lcyBmdW4td2lkZ2V0LWJhY2tkcm9wLXJvdGF0ZSB7XG4gIDAlIHtcbiAgICByb3RhdGU6IDBkZWc7XG4gIH1cbiAgMTAwJSB7XG4gICAgcm90YXRlOiAzNTlkZWc7XG4gIH1cbn1cbiJdLCJzb3VyY2VSb290IjoiIn0= */</style>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+
+	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="alternate" hreflang="en" href="https://www.episcopalchurch.org/liturgical-colors/">
+<link rel="alternate" hreflang="x-default" href="https://www.episcopalchurch.org/liturgical-colors/">
+
+	<!-- This site is optimized with the Yoast SEO Premium plugin v24.6 (Yoast SEO v25.4) - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Liturgical Colors – The Episcopal Church</title>
+	<link rel="canonical" href="https://www.episcopalchurch.org/liturgical-colors/">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="article">
+	<meta property="og:title" content="Liturgical Colors">
+	<meta property="og:description" content="Liturgical Colors “Liturgical Colors” in Episcopal worship signify our place in the Church Year: WHITE, the color of Jesus’ burial garments, for Christmas, Easter, and other ‘feasts’ or festival days, as well as marriages and funerals. PURPLE/VIOLET&nbsp;for Advent (or ROYAL BLUE) &amp; Lent (or UNBLEACHED LINEN). RED&nbsp;is used in Holy Week, the Day of Pentecost, […]">
+	<meta property="og:url" content="https://www.episcopalchurch.org/liturgical-colors/">
+	<meta property="og:site_name" content="The Episcopal Church">
+	<meta property="article:publisher" content="https://www.facebook.com/episcopalian">
+	<meta property="article:modified_time" content="2020-12-10T04:42:05+00:00">
+	<meta property="og:image" content="https://www.episcopalchurch.org/wp-content/uploads/2020/06/liturgical-calendar_0.jpg">
+	<meta property="og:image:width" content="693">
+	<meta property="og:image:height" content="443">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:site" content="@iamepiscopalian">
+	<meta name="twitter:label1" content="Est. reading time">
+	<meta name="twitter:data1" content="1 minute">
+	<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://www.clarity.ms/s/0.8.15/clarity.js"></script><script src="https://connect.facebook.net/signals/config/333478363796666?v=2.9.213&amp;r=stable&amp;domain=www.episcopalchurch.org&amp;hme=3a8008a6f0cd88c861b1cd2bda7f70b9072223018277cd4c0254ee4884c65e05&amp;ex_m=83%2C141%2C124%2C17%2C117%2C58%2C39%2C118%2C64%2C57%2C129%2C72%2C12%2C82%2C25%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C131%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C132%2C203%2C153%2C52%2C208%2C205%2C206%2C44%2C166%2C24%2C61%2C212%2C211%2C155%2C27%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C26%2C23%2C110%2C106%2C105%2C125%2C63%2C127%2C49%2C126%2C40%2C108%2C50%2C100%2C11%2C36%2C194%2C196%2C163%2C20%2C21%2C22%2C14%2C15%2C35%2C32%2C33%2C68%2C74%2C76%2C89%2C116%2C119%2C37%2C90%2C18%2C16%2C94%2C59%2C30%2C121%2C120%2C122%2C113%2C19%2C29%2C48%2C88%2C28%2C176%2C149%2C86%2C109%2C67%2C98%2C43%2C38%2C96%2C97%2C102%2C47%2C13%2C104%2C95%2C55%2C42%2C45%2C0%2C80%2C130%2C1%2C101%2C10%2C99%2C252%2C192%2C139%2C179%2C172%2C9%2C46%2C75%2C53%2C123%2C56%2C93%2C71%2C70%2C41%2C114%2C69%2C66%2C60%2C92%2C85%2C34%2C115%2C31%2C87%2C133" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-2861408-18&amp;cx=c&amp;gtm=45je5710h1v8706
+isplay: block;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/*Alpha Nav Bar*/
+
+
+
+
+/* Blue text for posts in Style Guide  */
+.sg-blue-text{
+	color: #00b0f0;
+}
+
+ul#a-z li:hover, ul#a-z li.current {
+	background-color:#e3e3e4;
+}
+
+ /*End Style Guide*/
+
+/*Fix for expired links showing strikethrough text*/
+.broken_link {
+	text-decoration: none !important;
+}
+
+
+/*Increase strong text*/
+a, b, strong {
+	font-size:1em;
+}
+
+/*Fix inline download link*/
+.wp-block-file__button {
+	display:inline-block;
+}
+
+/*NEW HOME PAGE*/
+/* .np-post-highlight-scroll.uagb-post-grid .uagb-post__image img {
+	display: block;
+	width: 50%;
+	height: auto;
+	max-width: 100%;
+	float: left;
+	margin-right: 10px;
+}  */
+
+
+/* .np-post-highlight {
+	max-width:120px;
+	padding:0px 10px !important;
+	margin:0px 100px !important;
+	text-align:center;
+	position:absolute;
+	top:-9px;
+	background-color:#fff !important;
+} */
+
+.kadence-column292772_eb89af-b2{
+	max-width: 100% !important;
+}
+
+.np-featured-pages img {
+	width:650px !important;
+	height:650px !important;
+
+}
+
+
+/* .np-featured-pages.uagb-block-520d9ac8:not(.is-grid) .uagb-post__inner-wrap > .uagb-post__text {
+	margin-left: 20px;
+	margin-right: 20px;
+	
+	position: relative;
+} */
+
+/* .np-featured-pages .uagb-post__image {
+	position:absolute;
+} */
+
+/* .np-featured-pages.uagb-block-520d9ac8 .uagb-post__title { */
+/* 	padding-bottom: 15px; */
+/* 	margin-top: 6vh; */
+/* 	z-index: 9; */
+/* } */
+
+/* .np-featured-pages.uagb-block-520d9ac8 .uagb-post__title {
+		background-color:rgba(0,0,0,0.8) !important;
+	  padding: 0px 20px;
+
+}
+ */
+.np-featured-pages.uagb-block-520d9ac8 .uagb-post__text {
+	background-color:rgba(0,0,0,0.8) !important;
+	padding: 0px 20px 20px;
+	width:40%;
+	color:#fff;
+	font-weight:600;
+}
+
+/*RSS Styling*/
+.wpra-item-list--bullets.wpra-item-list--default {
+	list-style-type: disc;
+	display: flex;
+	justify-content: space-evenly;
+	width: 65vw;
+	margin-bottom:5vw;
+}
+
+div.wpra-list-template .wpra-item-list > li.wpra-item {
+	margin-top: 0px;
+	margin-bottom: 32px;
+	display: block;
+	width: 9vw;
+	height:20vh;
+	border: solid 1px #ccc;
+	border-radius:5px;
+	padding:10px;
+	border-top:4px solid #5A5A5A;
+	font-weight:600;
+}
+
+div.wpra-list-template .wpra-item-list > li.wpra-item a {
+	font-weight:600;
+}
+
+.wprss-feed-meta {
+	margin-top:20px;
+}
+
+/*New Homepage*/
+.wp-block-uagb-image__figure {
+	padding-top: 0px;
+	padding-bottom: 0px;
+}
+
+.img-btn-overlay h2 {
+	background:rgba(255,255, 255, 1) !important;
+	padding: 10px !important;
+	border-radius:5px;
+	
+}
+
+.pa-more-link a:link,.pa-more-link a:visited  {
+	color: #000;
+	background:rgba(219,215, 215, 1);
+	padding: 10px;
+	border-radius:5px;
+}
+.pa-more-link a:hover, a:active  {
+	color: #BF0D3E;
+}
+
+@media screen and (min-width: 754px){
+	
+		h2.kt-adv-heading292772_59336c-54.wp-block-kadence-advancedheading,h2.kt-adv-heading292772_e73f19-71.wp-block-kadence-advancedheading {
+		margin-top: 3vw !important;
+		padding-bottom: 20px;
+	}
+	
+	h2.kt-adv-heading292772_59336c-54.wp-block-kadence-advancedheading, 
+	p.kt-adv-heading292772_b2258e-db.wp-block-kadence-advancedheading, 
+	a.kb-button.kt-button.button.kb-btn292772_b6b766-65.kt-btn-size-standard.kt-btn-width-type-auto.kb-btn-global-inherit.kt-btn-has-text-true.kt-btn-has-svg-false.wp-block-button__link.wp-block-kadence-singlebtn, 
+	h2.kt-adv-heading292772_bcec0e-d3.wp-block-kadence-advancedheading, 
+	p.kt-adv-heading292772_634517-21.wp-block-kadence-advancedheading {
+		margin-left: 1vh !important;
+		margin-right: 0 !important;
+	}
+	
+		h2.kt-adv-heading292772_e73f19-71.wp-block-kadence-advancedheading, p.kt-adv-heading292772_8e73bc-35.wp-block-kadence-advancedheading, a.kb-button.kt-button.button.kb-btn292772_da2941-95.kt-btn-size-standard.kt-btn-width-type-auto.kb-btn-global-inherit.kt-btn-has-text-true.kt-btn-has-svg-false.wp-block-button__link.wp-block-kadence-singlebtn {
+		margin-left: 0 !important;
+		margin-right: 1vh !important;
+	}
+	
+h2.kt-adv-heading292772_bcec0e-d3.wp-block-kadence-advancedheading, p.kt-adv-heading292772_634517-21.wp-block-kadence-advancedheading {
+	padding-left: 2vw;
+	padding-right: 3vw;
+	}
+	
+	h2.kt-adv-heading292772_5b495c-7a.wp-block-kadence-advancedheading, 
+	h3.kt-adv-heading292772_cfc2be-3b.wp-block-kadence-advancedheading.kt-adv-heading-has-icon {
+		margin-left: 2.5vw !important;
+		margin-right: 0 !important;
+	}
+	
+}
+
+.pa-archive-list ul {
+	list-style-type: none;
+	margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+.pa-archive-list li{
+	list-style-type: none;
+	float: left;
+	margin-left: 20px;
+	width: 10vw;
+}
+
+.pa-archive-list li a {
+  display: inline-block;
+/*   text-align: center; */
+/*   text-decoration: none; */
+	margin: 15px 0px;
+}
+
+#post-296633 > div > ul{
+	max-width: 1920px;
+/* 	margin: 50px 0px !important; */
+}
+
+.pa-archive-list-month {
+	display: inline-block;
+/* 	min-height:90vw; */
+	
+}
+
+.pa-archive-list-month li {
+/* 	float:left; */
+	display:inline-block;
+}
+
+.pa-archive-list-month li a {
+  display: inline-block;
+/*   text-decoration: none; */
+	margin: 15px 15px;
+	min-width:15vw;
+}
+
+/*Ministry Sidebars*/
+/*Ecumenical and Interreligious*/
+.ministry-sidebar {
+    background-color: #bdbdbe;
+}
+
+.ministry-sidebar ul {
+    font-size: 1em;
+    padding: 30px 20px;
+}
+
+.ministry-sidebar a {
+	padding:3px;
+}
+
+.ministry-sidebar .uagb-block-18dc43d6 .uagb-team__social-icon svg {
+    fill: #080520 !important;
+}
+
+/*submenu*/
+.ministry-sidebar ul.wp-block-navigation__submenu-container.menu-item.menu-item-type-post_type.menu-item-object-page.wp-block-navigation-submenu {
+    background-color: #a2a2a3;
+    font-size: 1em;
+}
+
+/*hover effect on parent link*/
+.ministry-sidebar a.wp-block-navigation-item__content:hover {
+    background-color: #a19fb5;
+}
+
+/*menu item styles*/
+.ministry-sidebar .wp-block-navigation:not(.has-background) .wp-block-navigation__submenu-container {
+    background-color: #a2a2a3;
+    border: none !important;
+}
+
+/*Ecumenical and Interreligious*/
+.eir-sidebar {
+    color: #181055;
+}
+
+.eir-sidebar ul {
+    color: #181055;
+}
+
+/*submenu*/
+.eir-sidebar ul.wp-block-navigation__submenu-container.menu-item.menu-item-type-post_type.menu-item-object-page.wp-block-navigation-submenu {
+    color: #181055;
+}
+
+/*Armed Forces and Federal Ministries*/
+.affm-sidebar {
+     color: #0d5075;
+}
+
+.affm-sidebar ul {
+     color: #0d5075;
+}
+
+/*hover effect on parent link*/
+.affm-sidebar a.wp-block-navigation-item__content:hover {
+    background-color: #90a4c4;
+}
+
+/*submenu*/
+.affm-sidebar ul.wp-block-navigation__submenu-container.menu-item.menu-item-type-post_type.menu-item-object-page.wp-block-navigation-submenu {
+     color: #0d5075;
+}
+
+/*Featured Video Block*/
+.homepage-featured-video {
+/* 	border: 2px solid #faa745;
+	background-color: #faa745; */
+	max-width: 70% !important;
+	margin: 0 auto !important;
+}
+
+/*Featured video media query*/
+@media screen and (min-width: 300px) and (max-width: 700px){
+
+.homepage-featured-video {
+/* 	border: 2px solid #faa745;
+	background-color: #faa745; */
+	max-width: 100% !important;
+}
+
+}
+	
+	
+/*OOD Home Page*/
+form.wp-block-getwid-mailchimp__form {
+    display: flex !important;
+    justify-content: space-around !important;
+	align-items:flex-start !important;
+	
+}
+
+/*Donate Button*/
+#XVJUPCFA {
+    margin-left: -300px !important;
+}
+
+@media screen and (min-width: 300px) and (max-width: 700px){
+	form.wp-block-getwid-mailchimp__form{
+		flex-wrap: wrap;
+	}
+	.wp-block-getwid-mailchimp__submit {
+    margin-left: 6em;
+}
+	.ways-to-give h1, h2, h3 {
+    color: #380174;
+    padding: 0 30px;
+    margin: 30px 0px 50px 0px;
+}
+
+}
+
+@media screen and (min-width: 300px){
+	#XVJUPCFA {
+		margin-left: -100px !important;
+	}
+}
+
+
+
+form.wp-block-getwid-mailchimp__form input {
+	border: 2px solid #380174;
+	height: 33px;
+}
+
+form.wp-block-getwid-mailchimp__form label {
+	color:#380174;
+	font-weight: 500;
+}
+
+#post-301288 form.wp-block-getwid-mailchimp__form button {
+	border-radius: 0px;
+	border: 2px solid #380174;
+	text-align:center;
+	line-height: 7px;
+	margin-top:-5px;
+}
+
+.ood-mc-form {
+	max-width: 1200px;
+}
+
+#wwd-tab-one a {
+    background-color:

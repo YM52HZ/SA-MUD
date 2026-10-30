@@ -1,0 +1,30 @@
+<title>Sign In - Zoom</title>
+<script nonce="" src="https://www.zoomgov.com/static/6.3.39099/js/app/market_onetrust_cookie.min.js" type="text/plain" class="optanon-category-C0004"></script>
+<script nonce="">
+window.zmGlobalMrktId = "623aa7d249fd4521ac46709effc96ab8" || null;
+window.zmGlobalMrktKey = "" || null;
+</script>
+<img class="logo" src="https://www.zoomgov.com/static/6.3.39099/image/gov/zoomgov_logo.png" alt="FedRamp Government Logo">
+<a id="btnScheduleMeeting" href="https://www.zoomgov.com/meeting/schedule" class="scheduleameeting light">SCHEDULE A MEETING</a>
+<a id="btnJoinMeeting" href="https://www.zoomgov.com/join" class="joinameeting light">JOIN A MEETING</a>
+<a id="btnHostMeeting" data-toggle="dropdown" href="" class="hostmeeting">HOST A MEETING <span class="caret"></span></a>
+<a href="/start/webmeeting" class="visible-xs">HOST A MEETING WITHOUT VIDEO</a>
+<a href="/start/videomeeting" class="visible-xs">HOST A MEETING WITH VIDEO</a>
+<a class="link" href="https://www.zoomgov.com/signin" data-on-event="send,event,product,click-nav-signin,Header Nav Sign In">SIGN IN</a>
+<input type="hidden" id="param_from" value="">
+<div>You are accessing Zoom for Government, a FedRAMP Authorized cloud service. Zoom for Government does not access, or monitor customer meetings, content, chats, recordings or calls in any fashion. No ownership or other interest in any data processed by Zoom for Government is transferred as a result of such processing.  In order to comply with the requirements of its FedRAMP Authorization, Zoom monitors and audits the platform’s security and compliance controls. Unauthorized use of this cloud service is prohibited. Zoom also advises all customers to review the Zoom for Government Customer Responsibility Matrix, which includes, among other things, considerations for the use of unsupported features, devices or equipment that are not FIPS validated. Please acknowledge this banner by clicking below.</div>
+<p class="text-center mgt-lg" style="text-align: center">
+<button class="btn btn-primary" id="btn-agree">Yes</button>
+<button class="btn btn-default mgl-sm" id="btn-cancel">No</button>
+</p>
+<div class="hideme authorized-box" id="unauthorized-box" style="text-align: center">
+You are unauthorized to use this computer.<p class="text-center mgt-lg" style="text-align: center">
+<button class="btn btn-default" id="btn-back">Back</button>
+</p>
+</div>
+<a href="https://www.zoomgov.com/en/trust/legal-compliance/">Privacy, Security, Legal Policies, and Modern Slavery Act Transparency Statement</a>
+<a href="https://www.zoomgov.com/en/terms/">Terms</a>
+<a href="https://www.zoomgov.com/en/privacy/">Privacy</a>
+<a href="https://www.zoomgov.com/en/trust/">Trust Center</a>
+<a href="https://explore.zoom.us/en/acceptable-use-guidelines/">Acceptable Use Guidelines</a>
+<a href="https://www.zoomgov.com/en/trust/legal-compliance/">Legal &amp; Compliance</a>

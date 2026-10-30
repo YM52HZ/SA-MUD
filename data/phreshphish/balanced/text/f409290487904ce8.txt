@@ -1,0 +1,629 @@
+<html class="" data-readthedocs-tool="sphinx" data-readthedocs-tool-theme="furo"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/">
+<style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Pro";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Pro";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-regular: normal 400 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-light: normal 300 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-duotone-thin: normal 100 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-duotone-solid: normal 900 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-regular: normal 400 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-light: normal 300 1em/1 "Font Awesome 6 Sharp Duotone";
+  --fa-font-sharp-duotone-thin: normal 100 1em/1 "Font Awesome 6 Sharp Duotone";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-counter-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  transform: scale(var(--fa-layers-scale, 0.25));
+  transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(-1 * var(--fa-li-width, 2em));
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  animation-name: fa-beat;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  animation-name: fa-bounce;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  animation-name: fa-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-beat-fade {
+  animation-name: fa-beat-fade;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));
+}
+
+.fa-flip {
+  animation-name: fa-flip;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-shake {
+  animation-name: fa-shake;
+  animation-delay: var(--fa-animation-delay, 0s);
+  animation-direction: var(--fa-animation-direction, normal);
+  animation-duration: var(--fa-animation-duration, 1s);
+  animation-iteration-count: var(--fa-animation-iteration-count, i
+X_DEPTH</span></span><a class="headerlink" href="#DD_TRACE_CLOUD_PAYLOAD_TAGGING_MAX_DEPTH" title="Permalink to this definition">#</a></dt>
+<dd><p>Sets the depth of expanding the JSON AWS payload after which we stop creating tags.</p>
+<p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 10</p>
+<p><em>New in version v2.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-cloud-payload-tagging-max-tags"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_CLOUD_PAYLOAD_TAGGING_MAX_TAGS">
+<span class="sig-name descname"><span class="pre">DD_TRACE_CLOUD_PAYLOAD_TAGGING_MAX_TAGS</span></span><a class="headerlink" href="#DD_TRACE_CLOUD_PAYLOAD_TAGGING_MAX_TAGS" title="Permalink to this definition">#</a></dt>
+<dd><p>Sets the the maximum number of tags that will be added when expanding an AWS payload.</p>
+<p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 758</p>
+<p><em>New in version v2.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-cloud-payload-tagging-services"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_CLOUD_PAYLOAD_TAGGING_SERVICES">
+<span class="sig-name descname"><span class="pre">DD_TRACE_CLOUD_PAYLOAD_TAGGING_SERVICES</span></span><a class="headerlink" href="#DD_TRACE_CLOUD_PAYLOAD_TAGGING_SERVICES" title="Permalink to this definition">#</a></dt>
+<dd><p>Sets the enabled AWS services to be expanded when AWS payload tagging is enabled.</p>
+<p><strong>Type</strong>: Set</p>
+<p><strong>Default</strong>: {‘s3’: None, ‘sns’: None, ‘sqs’: None, ‘kinesis’: None, ‘eventbridge’: None}</p>
+<p><em>New in version v2.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-cloud-request-payload-tagging"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_CLOUD_REQUEST_PAYLOAD_TAGGING">
+<span class="sig-name descname"><span class="pre">DD_TRACE_CLOUD_REQUEST_PAYLOAD_TAGGING</span></span><a class="headerlink" href="#DD_TRACE_CLOUD_REQUEST_PAYLOAD_TAGGING" title="Permalink to this definition">#</a></dt>
+<dd><p>Enables AWS request payload tagging when set to <code class="docutils literal notranslate"><span class="pre">"all"</span></code> or a valid comma-separated list of <code class="docutils literal notranslate"><span class="pre">JSONPath</span></code>s.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: None</p>
+<p><em>New in version v2.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-cloud-response-payload-tagging"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_CLOUD_RESPONSE_PAYLOAD_TAGGING">
+<span class="sig-name descname"><span class="pre">DD_TRACE_CLOUD_RESPONSE_PAYLOAD_TAGGING</span></span><a class="headerlink" href="#DD_TRACE_CLOUD_RESPONSE_PAYLOAD_TAGGING" title="Permalink to this definition">#</a></dt>
+<dd><p>Enables AWS response payload tagging when set to <code class="docutils literal notranslate"><span class="pre">"all"</span></code> or a valid comma-separated list of <code class="docutils literal notranslate"><span class="pre">JSONPath</span></code>s.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: None</p>
+<p><em>New in version v2.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-header-tags"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_HEADER_TAGS">
+<span class="sig-name descname"><span class="pre">DD_TRACE_HEADER_TAGS</span></span><a class="headerlink" href="#DD_TRACE_HEADER_TAGS" title="Permalink to this definition">#</a></dt>
+<dd><p>A map of case-insensitive http headers to tag names. Automatically applies matching header values as tags on request and response spans. For example if
+<code class="docutils literal notranslate"><span class="pre">DD_TRACE_HEADER_TAGS=User-Agent:http.useragent,content-type:http.content_type</span></code>. The value of the header will be stored in tags with the name <code class="docutils literal notranslate"><span class="pre">http.useragent</span></code> and <code class="docutils literal notranslate"><span class="pre">http.content_type</span></code>.</p>
+<p>If a tag name is not supplied the header name will be used. For example if
+<code class="docutils literal notranslate"><span class="pre">DD_TRACE_HEADER_TAGS=User-Agent,content-type</span></code>. The value of http header will be stored in tags with the names <code class="docutils literal notranslate"><span class="pre">http.&lt;response/request&gt;.headers.user-agent</span></code> and <code class="docutils literal notranslate"><span class="pre">http.&lt;response/request&gt;.headers.content-type</span></code>.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: (no value)</p>
+</dd></dl>
+
+<span class="target" id="dd-trace-http-client-tag-query-string"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_HTTP_CLIENT_TAG_QUERY_STRING">
+<span class="sig-name descname"><span class="pre">DD_TRACE_HTTP_CLIENT_TAG_QUERY_STRING</span></span><a class="headerlink" href="#DD_TRACE_HTTP_CLIENT_TAG_QUERY_STRING" title="Permalink to this definition">#</a></dt>
+<dd><p>Send query strings in http.url tag in http client integrations.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+</dd></dl>
+
+<span class="target" id="dd-trace-http-server-error-statuses"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_HTTP_SERVER_ERROR_STATUSES">
+<span class="sig-name descname"><span class="pre">DD_TRACE_HTTP_SERVER_ERROR_STATUSES</span></span><a class="headerlink" href="#DD_TRACE_HTTP_SERVER_ERROR_STATUSES" title="Permalink to this definition">#</a></dt>
+<dd><p>Comma-separated list of HTTP status codes that should be considered errors when returned by an HTTP request.
+Multiple comma separated error ranges can be set (ex:  <code class="docutils literal notranslate"><span class="pre">200,400-404,500-599</span></code>).
+The status codes are used to set the <code class="docutils literal notranslate"><span class="pre">error</span></code> field on the span.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: 500-599</p>
+</dd></dl>
+
+<span class="target" id="dd-trace-methods"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_METHODS">
+<span class="sig-name descname"><span class="pre">DD_TRACE_METHODS</span></span><a class="headerlink" href="#DD_TRACE_METHODS" title="Permalink to this definition">#</a></dt>
+<dd><p>Specify methods to trace. For example: <code class="docutils literal notranslate"><span class="pre">mod.submod:method1,method2;mod.submod:Class.method1</span></code>.
+Note that this setting is only compatible with <code class="docutils literal notranslate"><span class="pre">ddtrace-run</span></code>, and that it doesn’t work for methods implemented
+by libraries for which there’s an integration in <code class="docutils literal notranslate"><span class="pre">ddtrace/contrib</span></code>.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: (no value)</p>
+<p><em>New in version v2.1.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-trace-obfuscation-query-string-regexp"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_TRACE_OBFUSCATION_QUERY_STRING_REGEXP">
+<span class="sig-name descname"><span class="pre">DD_TRACE_OBFUSCATION_QUERY_STRING_REGEXP</span></span><a class="headerlink" href="#DD_TRACE_OBFUSCATION_QUERY_STRING_REGEXP" title="Permalink to this definition">#</a></dt>
+<dd><p>A regexp to redact sensitive query strings. Obfuscation disabled if set to empty string</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: <code class="docutils literal notranslate"><span class="pre">'(?ix)(?:(?:"|%22)?)(?:(?:old[-_]?|new[-_]?)?p(?:ass)?w(?:or)?d(?:1|2)?|pass(?:[-_]?phrase)?|secret|(?:api[-_]?|private[-_]?|public[-_]?|access[-_]?|secret[-_]?)key(?:[-_]?id)?|token|consumer[-_]?(?:id|key|secret)|sign(?:ed|ature)?|auth(?:entication|orization)?)(?:(?:\\s|%20)*(?:=|%3D)[^&amp;]+|(?:"|%22)(?:\\s|%20)*(?
+ong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+<p><em>New in version v1.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-iast-redaction-name-pattern"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_REDACTION_NAME_PATTERN">
+<span class="sig-name descname"><span class="pre">DD_IAST_REDACTION_NAME_PATTERN</span></span><a class="headerlink" href="#DD_IAST_REDACTION_NAME_PATTERN" title="Permalink to this definition">#</a></dt>
+<dd><p>Regular expression containing key or name style strings matched against vulnerability origin and evidence texts.
+If it matches, the scrubbing of the report will be enabled.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: <code class="docutils literal notranslate"><span class="pre">(?i)^.*(?:p(?:ass)?w(?:or)?d|pass(?:_?phrase)?|secret|(?:api_?|private_?|public_?|access_?|secret_?)key(?:_?id)?|token|consumer_?(?:id|key|secret)|sign(?:ed|ature)?|auth(?:entication|orization)?)</span></code></p>
+<p><em>New in version v1.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-iast-redaction-value-pattern"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_REDACTION_VALUE_PATTERN">
+<span class="sig-name descname"><span class="pre">DD_IAST_REDACTION_VALUE_PATTERN</span></span><a class="headerlink" href="#DD_IAST_REDACTION_VALUE_PATTERN" title="Permalink to this definition">#</a></dt>
+<dd><p>Regular expression containing value style strings matched against vulnerability origin and evidence texts.
+If it matches, the scrubbing of the report will be enabled.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: <code class="docutils literal notranslate"><span class="pre">(?i)bearer\s+[a-z0-9\._\-]+|token:[a-z0-9]{13}|gh[opsu]_[0-9a-zA-Z]{36}|ey[I-L][\w=-]+\.ey[I-L][\w=-]+(\.[\w.+\/=-]+)?|[\-]{5}BEGIN[a-z\s]+PRIVATE\sKEY[\-]{5}[^\-]+[\-]{5}END[a-z\s]+PRIVATE\sKEY|ssh-rsa\s*[a-z0-9\/\.+]{100,}</span></code></p>
+<p><em>New in version v1.17.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-iast-stack-trace-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_STACK_TRACE_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_IAST_STACK_TRACE_ENABLED</span></span><a class="headerlink" href="#DD_IAST_STACK_TRACE_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Whether to enable stack traces in reports for Code Security/IAST.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+</dd></dl>
+
+<span class="target" id="dd-iast-vulnerabilities-per-request"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_VULNERABILITIES_PER_REQUEST">
+<span class="sig-name descname"><span class="pre">DD_IAST_VULNERABILITIES_PER_REQUEST</span></span><a class="headerlink" href="#DD_IAST_VULNERABILITIES_PER_REQUEST" title="Permalink to this definition">#</a></dt>
+<dd><p>Number of vulnerabilities reported in each request.</p>
+<p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 2</p>
+</dd></dl>
+
+<span class="target" id="dd-iast-weak-hash-algorithms"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_WEAK_HASH_ALGORITHMS">
+<span class="sig-name descname"><span class="pre">DD_IAST_WEAK_HASH_ALGORITHMS</span></span><a class="headerlink" href="#DD_IAST_WEAK_HASH_ALGORITHMS" title="Permalink to this definition">#</a></dt>
+<dd><p>Weak hashing algorithms that should be reported, comma separated.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: MD5,SHA1</p>
+</dd></dl>
+
+<span class="target" id="dd-iast-weak-cipher-algorithms"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_WEAK_CIPHER_ALGORITHMS">
+<span class="sig-name descname"><span class="pre">DD_IAST_WEAK_CIPHER_ALGORITHMS</span></span><a class="headerlink" href="#DD_IAST_WEAK_CIPHER_ALGORITHMS" title="Permalink to this definition">#</a></dt>
+<dd><p>Weak cipher algorithms that should be reported, comma separated.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: DES,Blowfish,RC2,RC4,IDEA</p>
+</dd></dl>
+
+<span class="target" id="dd-iast-security-controls-configuration"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_IAST_SECURITY_CONTROLS_CONFIGURATION">
+<span class="sig-name descname"><span class="pre">DD_IAST_SECURITY_CONTROLS_CONFIGURATION</span></span><a class="headerlink" href="#DD_IAST_SECURITY_CONTROLS_CONFIGURATION" title="Permalink to this definition">#</a></dt>
+<dd><p>Allows you to specify custom sanitizers and validators that IAST should recognize when
+analyzing your application for security vulnerabilities.
+See the <a class="reference external" href="https://docs.datadoghq.com/security/code_security/iast/security_controls">Security Controls</a>
+documentation for more information about this feature.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: (no value)</p>
+</dd></dl>
+
+</section>
+<section id="test-visibility">
+<h2>Test Visibility<a class="headerlink" href="#test-visibility" title="Permalink to this headline">#</a></h2>
+<span class="target" id="dd-civisibility-agentless-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_CIVISIBILITY_AGENTLESS_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_CIVISIBILITY_AGENTLESS_ENABLED</span></span><a class="headerlink" href="#DD_CIVISIBILITY_AGENTLESS_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Configures the <code class="docutils literal notranslate"><span class="pre">CIVisibility</span></code> service to use a test-reporting <code class="docutils literal notranslate"><span class="pre">CIVisibilityWriter</span></code>.
+This writer sends payloads for traces on which it’s used to the intake endpoint for
+Datadog CI Visibility. If there is a reachable Datadog agent that supports proxying
+these requests, the writer will send its payloads to that agent instead.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: (no value)</p>
+<p><em>New in version v1.12.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-civisibility-agentless-url"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_CIVISIBILITY_AGENTLESS_URL">
+<span class="sig-name descname"><span class="pre">DD_CIVISIBILITY_AGENTLESS_URL</span></span><a class="headerlink" href="#DD_CIVISIBILITY_AGENTLESS_URL" title="Permalink to this definition">#</a></dt>
+<dd><p>Configures the <code class="docutils literal notranslate"><span class="pre">CIVisibility</span></code> service to send event payloads to the specified host. If unspecified, the host “<a class="reference external" href="https://citestcycle-intake">https://citestcycle-intake</a>.&lt;DD_SITE&gt;”
+is used, where <code class="docutils literal notranslate"><span class="pre">&lt;DD_SITE&gt;</span></code> is replaced by that environment variable’s value, or “datadoghq.com” if unspecified.</p>
+<p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: (no value)</p>
+<p><em>New in version v1.13.0.</em></p>
+</dd></dl>
+
+<span class="target" id="dd-civisibility-itr-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_CIVISIBILITY_ITR_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_CIVISIBILITY_ITR_ENABLED</span></span><a class="headerlink" href="#DD_CIVISIBILITY_ITR_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Configures the <code class="docutils literal notranslate"><span class="pre">CIVisibility</span></code> service to query the Datadog API to decide whether to enable the Datadog <a class="reference external" href="https://docs.datadoghq.com/tests/test_impact_analysis">Test
+Impact Analysis</a> (formerly Intelligent Test
+Runner). Setting the variable to <code class="docutils literal notranslate"><span class="pre">false</span></code> will skip querying the API and disable code coverage collection and
+test skipping.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+<p><em>New in versi
+D_PROFILING_AGENTLESS" title="Permalink to this definition">#</a></dt>
+<dd><p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: False</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-api-timeout"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_API_TIMEOUT">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_API_TIMEOUT</span></span><a class="headerlink" href="#DD_PROFILING_API_TIMEOUT" title="Permalink to this definition">#</a></dt>
+<dd><p>The timeout in seconds before dropping events if the HTTP API does not reply.</p>
+<p><strong>Type</strong>: Float</p>
+<p><strong>Default</strong>: 10.0</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-capture-pct"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_CAPTURE_PCT">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_CAPTURE_PCT</span></span><a class="headerlink" href="#DD_PROFILING_CAPTURE_PCT" title="Permalink to this definition">#</a></dt>
+<dd><p>The percentage of events that should be captured (e.g. memory allocation). Greater values reduce the program execution speed. Must be greater than 0 lesser or equal to 100.</p>
+<p><strong>Type</strong>: Float</p>
+<p><strong>Default</strong>: 1.0</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-enable-asserts"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_ENABLE_ASSERTS">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_ENABLE_ASSERTS</span></span><a class="headerlink" href="#DD_PROFILING_ENABLE_ASSERTS" title="Permalink to this definition">#</a></dt>
+<dd><p>Whether to enable debug assertions in the profiler code.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: False</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-enable-code-provenance"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_ENABLE_CODE_PROVENANCE">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_ENABLE_CODE_PROVENANCE</span></span><a class="headerlink" href="#DD_PROFILING_ENABLE_CODE_PROVENANCE" title="Permalink to this definition">#</a></dt>
+<dd><p>Whether to enable code provenance.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_ENABLED</span></span><a class="headerlink" href="#DD_PROFILING_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Enable Datadog profiling when using <code class="docutils literal notranslate"><span class="pre">ddtrace-run</span></code>.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: False</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-endpoint-collection-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_ENDPOINT_COLLECTION_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_ENDPOINT_COLLECTION_ENABLED</span></span><a class="headerlink" href="#DD_PROFILING_ENDPOINT_COLLECTION_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Whether to enable the endpoint data collection in profiles.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: True</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-ignore-profiler"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_IGNORE_PROFILER">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_IGNORE_PROFILER</span></span><a class="headerlink" href="#DD_PROFILING_IGNORE_PROFILER" title="Permalink to this definition">#</a></dt>
+<dd><p><strong>Deprecated</strong>: whether to ignore the profiler in the generated data.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: False</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-max-events"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_MAX_EVENTS">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_MAX_EVENTS</span></span><a class="headerlink" href="#DD_PROFILING_MAX_EVENTS" title="Permalink to this definition">#</a></dt>
+<dd><p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 16384</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-max-frames"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_MAX_FRAMES">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_MAX_FRAMES</span></span><a class="headerlink" href="#DD_PROFILING_MAX_FRAMES" title="Permalink to this definition">#</a></dt>
+<dd><p>The maximum number of frames to capture in stack execution tracing.</p>
+<p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 64</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-max-time-usage-pct"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_MAX_TIME_USAGE_PCT">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_MAX_TIME_USAGE_PCT</span></span><a class="headerlink" href="#DD_PROFILING_MAX_TIME_USAGE_PCT" title="Permalink to this definition">#</a></dt>
+<dd><p>The percentage of maximum time the stack profiler can use when computing statistics. Must be greater than 0 and lesser or equal to 100.</p>
+<p><strong>Type</strong>: Float</p>
+<p><strong>Default</strong>: 1.0</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-output-pprof"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_OUTPUT_PPROF">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_OUTPUT_PPROF</span></span><a class="headerlink" href="#DD_PROFILING_OUTPUT_PPROF" title="Permalink to this definition">#</a></dt>
+<dd><p><strong>Type</strong>: String</p>
+<p><strong>Default</strong>: None</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-sample-pool-capacity"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_SAMPLE_POOL_CAPACITY">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_SAMPLE_POOL_CAPACITY</span></span><a class="headerlink" href="#DD_PROFILING_SAMPLE_POOL_CAPACITY" title="Permalink to this definition">#</a></dt>
+<dd><p>The number of Sample objects to keep in the pool for reuse. Increasing this can reduce the overhead from frequently allocating and deallocating Sample objects.</p>
+<p><strong>Type</strong>: Integer</p>
+<p><strong>Default</strong>: 4</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-tags"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_TAGS">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_TAGS</span></span><a class="headerlink" href="#DD_PROFILING_TAGS" title="Permalink to this definition">#</a></dt>
+<dd><p>The tags to apply to uploaded profile. Must be a list in the <code class="docutils literal notranslate"><span class="pre">key1:value,key2:value2</span></code> format.</p>
+<p><strong>Type</strong>: Mapping</p>
+<p><strong>Default</strong>: {}</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-timeline-enabled"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_TIMELINE_ENABLED">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_TIMELINE_ENABLED</span></span><a class="headerlink" href="#DD_PROFILING_TIMELINE_ENABLED" title="Permalink to this definition">#</a></dt>
+<dd><p>Whether to add timestamp information to captured samples.  Adds a small amount of overhead to the profiler, but enables the use of the Timeline view in the UI.</p>
+<p><strong>Type</strong>: Boolean</p>
+<p><strong>Default</strong>: False</p>
+</dd></dl>
+
+<span class="target" id="dd-profiling-upload-interval"></span><dl class="py data">
+<dt class="sig sig-object py" id="DD_PROFILING_UPLOAD_INTERVAL">
+<span class="sig-name descname"><span class="pre">DD_PROFILING_UPLOAD_INTERVAL</span></span><a class="headerlink" href="#DD_PROFILING_UPLOAD_INTERVAL" title="Permalink to this definition">#</a></dt>
+<dd><p>The interval i

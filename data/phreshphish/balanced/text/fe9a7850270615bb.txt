@@ -1,0 +1,105 @@
+<script async="" src="https://snap.licdn.com/li.lms-analytics/insight.min.js"></script>
+<script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script>
+<script async="" src="https://tags.srv.stackadapt.com/events.js"></script>
+<script async="" src="https://cdn.pendo.io/agent/static/f3514c9d-b8f4-4521-75e7-b886d8155ef4/pendo.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W8L59JM"></script>
+<title>Login · DocCafe</title>
+<link rel="canonical" href="https://www.doccafe.com/login">
+<form action="/login_check" class="login-form large" method="post">
+    <div class="form-group">
+        <input class="form-control username" type="email" placeholder="Email" name="_username" autofocus="" required="" value="">
+        <div class="help-block hidden">
+            <span class="glyphicon glyphicon-exclamation-sign"></span>
+            This field should not be blank.
+        </div>
+    </div>
+    <div class="form-group">
+        <input class="form-control password" type="password" placeholder="Password" name="_password" required=""><i class="fa fa-fw fa-eye toggle-password hidden"></i>
+        <div class="help-block hidden">
+            <span class="glyphicon glyphicon-exclamation-sign"></span>
+            This field should not be blank.
+        </div>
+    </div>
+    <div class="form-group">
+        <div class="checkbox checkbox-info">
+            <input checked="checked" id="remember_me" name="_remember_me" type="checkbox">
+            <label for="remember_me">
+                Remember me on this device
+            </label>
+        </div>
+    </div>
+</form>
+<div class="form-group">
+                        <button class="btn btn-primary btn-block btn-lg disable-on-submit disable-on-loading" type="submit">
+                            Log in
+                        </button>
+                    </div>
+<div class="form-group text-center"><a class="btn btn-link forgot-pw btn-sm disable-on-click" href="/recover-password">Forgot password</a></div>
+<div class="footer-job-seeker-column">
+                            <ul class="list-unstyled">
+                                                            <li>      <a href="/candidate/registration" class="h5 btn-link">Sign Up
+  </a>
+</li>  
+                        <li>      <a href="/login" class="h5 btn-link">Login
+  </a>
+</li>  
+                
+      </ul>
+      
+      </div>  
+                        <div class="footer-employers-column">
+                            <ul class="list-unstyled">
+                                                            <li>      <a href="/employer/registration" class="h5 btn-link">Sign Up
+  </a>
+</li>  
+                        <li>      <a href="/login" class="h5 btn-link">Login
+  </a>
+</li>  
+                
+      </ul>
+      
+      </div>  
+                        <div class="footer-career-column">
+                            <ul class="list-unstyled">
+                                                            <li>      <a href="/blog" class="h5 btn-link">Blog
+  </a>
+</li>  
+                        <li>      <a href="/physicians" class="h5 btn-link">Physician FAQs
+  </a>
+</li>  
+                        <li>      <a href="/physician-assistants" class="h5 btn-link">PA FAQs
+  </a>
+</li>  
+                        <li>      <a href="/crnas" class="h5 btn-link">CRNA FAQs
+  </a>
+</li>  
+                        <li>      <a href="/nurse-practitioners" class="h5 btn-link">NP FAQs
+  </a>
+</li>  
+                        <li>      <a href="/certified-nurse-midwives" class="h5 btn-link">CNM FAQs
+  </a>
+</li>  
+                        <li class="external-link">      <a href="https://events.doccafe.com/resident-physician-guide" class="h5 btn-link">Resident Physician Guide
+  </a>
+</li>  
+                
+      </ul>
+      
+      </div>  
+                        <div class="community-list-container">
+                        <ul class="community-list">
+                                                      <li><a class="btn-social-link" target="_blank" href="https://www.linkedin.com/company/doccafe-com/"><i class="fa fa-linkedin"></i></a></li>
+                                                                                <li><a class="btn-social-link" target="_blank" href="https://www.facebook.com/doccafe/"><i class="fa fa-facebook"></i></a></li>
+                                                                                <li><a class="btn-social-link" target="_blank" href="https://twitter.com/doccafe?lang=en"><i class="fa fa-twitter"></i></a></li>
+                                                                                                          <li><a class="btn-social-link" target="_blank" href="https://www.instagram.com/doccafejobs/"><i class="fa fa-instagram"></i></a></li>
+                                                  </ul>
+                    </div>
+                <div class="copyright margin-bottom-sm">
+                    <small class="copyright">© 2025 All Rights Reserved - DocCafe is a registered trademark of DocCafe.com.</small>
+                                    </div>
+          <div class="modal fade" id="siteModal" role="dialog" aria-labelledby="siteModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>

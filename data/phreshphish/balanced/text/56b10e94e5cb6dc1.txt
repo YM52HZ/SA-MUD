@@ -1,0 +1,448 @@
+<html lang="pt-BR"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp - Número</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-X18EFV8LQE"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-X18EFV8LQE');
+    </script>
+    <style>
+        :root {
+            --primary-green: #25D366;
+            --light-green: #dcf8c6;
+            --dark-green: #128C7E;
+            --background-color: #f5f5f1;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header */
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 24px;
+            background-color: var(--background-color);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .menu-button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+
+        .menu-button svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--text-dark);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo svg {
+            height: 31px;
+        }
+
+        .download-button {
+            background-color: var(--primary-green);
+            border: 1px solid #000000;
+            border-radius: 50%;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .download-button:hover {
+            background-color: var(--dark-green);
+        }
+
+        .download-button svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--white);
+        }
+
+        /* Main Content */
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 10px 20px;
+        }
+
+        .main-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: #000000;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+            max-width: 500px;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .input-group {
+            position: relative;
+            width: 100%;
+        }
+
+        .phone-input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            outline: none;
+        }
+
+        .phone-input:focus {
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.2);
+        }
+
+        .clone-button {
+            background-color: var(--primary-green);
+            color: white;
+            border: 1px solid #000000;
+            border-radius: 10px;
+            padding: 15px 20px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        .clone-button.active {
+            opacity: 1;
+            pointer-events: all;
+            animation: pulse 1.5s infinite;
+        }
+
+        .clone-button.active:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        .clone-button svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+        }
+
+        .social-proof {
+            margin-top: 30px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .proof-item {
+            background-color: var(--light-green);
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        .proof-item.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .proof-icon {
+            background-color: var(--primary-green);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .proof-icon svg {
+            width: 18px;
+            height: 18px;
+            fill: white;
+        }
+
+        .proof-text {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: var(--white);
+            padding: 30px 0;
+            margin-top: auto;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-green);
+        }
+
+        .copyright {
+            font-size: 12px;
+            color: var(--text-light);
+            margin-top: 10px;
+        }
+
+        /* Cookie Notice */
+
+        .cookie-notice {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            display: flex;
+            justify
+'],
+                'Maranhão': ['São Luís', 'Imperatriz', 'São José de Ribamar', 'Timon', 'Caxias', 'Codó', 'Paço do Lumiar'],
+                'Paraíba': ['João Pessoa', 'Campina Grande', 'Santa Rita', 'Patos', 'Bayeux', 'Sousa', 'Cabedelo'],
+                'Amazonas': ['Manaus', 'Parintins', 'Itacoatiara', 'Manacapuru', 'Coari', 'Tefé', 'Tabatinga'],
+                'Espírito Santo': ['Vitória', 'Vila Velha', 'Serra', 'Cariacica', 'Cachoeiro de Itapemirim', 'Linhares', 'São Mateus'],
+                'Mato Grosso': ['Cuiabá', 'Várzea Grande', 'Rondonópolis', 'Sinop', 'Tangará da Serra', 'Cáceres', 'Sorriso'],
+                'Rio Grande do Norte': ['Natal', 'Mossoró', 'Parnamirim', 'São Gonçalo do Amarante', 'Macaíba', 'Ceará-Mirim', 'Caicó'],
+                'Piauí': ['Teresina', 'Parnaíba', 'Picos', 'Piripiri', 'Floriano', 'Campo Maior', 'Barras'],
+                'Alagoas': ['Maceió', 'Arapiraca', 'Rio Largo', 'Palmeira dos Índios', 'União dos Palmares', 'São Miguel dos Campos', 'Penedo'],
+                'Distrito Federal': ['Brasília', 'Ceilândia', 'Taguatinga', 'Samambaia', 'Plano Piloto', 'Planaltina', 'Águas Claras'],
+                'Mato Grosso do Sul': ['Campo Grande', 'Dourados', 'Três Lagoas', 'Corumbá', 'Ponta Porã', 'Naviraí', 'Aquidauana'],
+                'Sergipe': ['Aracaju', 'Nossa Senhora do Socorro', 'Lagarto', 'Itabaiana', 'São Cristóvão', 'Estância', 'Tobias Barreto'],
+                'Rondônia': ['Porto Velho', 'Ji-Paraná', 'Ariquemes', 'Vilhena', 'Cacoal', 'Rolim de Moura', 'Jaru'],
+                'Tocantins': ['Palmas', 'Araguaína', 'Gurupi', 'Porto Nacional', 'Paraíso do Tocantins', 'Colinas do Tocantins', 'Guaraí'],
+                'Acre': ['Rio Branco', 'Cruzeiro do Sul', 'Sena Madureira', 'Tarauacá', 'Feijó', 'Brasileia', 'Epitaciolândia'],
+                'Amapá': ['Macapá', 'Santana', 'Laranjal do Jari', 'Oiapoque', 'Mazagão', 'Porto Grande', 'Tartarugalzinho'],
+                'Roraima': ['Boa Vista', 'Rorainópolis', 'Caracaraí', 'Alto Alegre', 'Mucajaí', 'Cantá', 'Pacaraima']
+            };
+            // All DDDs in Brazil
+            const allDDDs = Object.keys(dddToState);
+            // Actions
+            const actions = [
+                'está sendo clonado agora...',
+                'está sendo monitorado silenciosamente...',
+                'teve as mensagens interceptadas!',
+                'está sob vigilância agora...',
+                'foi rastreado com sucesso!',
+                'teve o WhatsApp clonado com sucesso!',
+                'está sendo espionado neste momento...',
+                'teve as conversas expostas!',
+                'está sendo rastreado em tempo real...',
+                'teve o acesso liberado para monitoramento!',
+                'teve o histórico de chamadas acessado!',
+                'está com todas as mensagens sendo monitoradas!',
+                'teve o WhatsApp hackeado com sucesso!',
+                'está com localização sendo rastreada!',
+                'teve as fotos e vídeos acessados!'
+            ];
+            // Function to generate random phone number with valid DDD
+            function generateRandomPhone() {
+                const ddd = allDDDs[Math.floor(Math.random() * allDDDs.length)];
+                const firstPart = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+                const lastPart = 'XX' + Math.floor(Math.random() * 100).toString().padStart(2, '0');
+                return {
+                    ddd: ddd,
+                    formattedNumber: `(${ddd}) 9${firstPart.substring(0, 4)}-${lastPart}`,
+                    state: dddToState[ddd]
+                };
+            }
+            // Function to generate random social proof message
+            function generateRandomProof() {
+                const randomType = Math.floor(Math.random() * 3);
+                const phoneInfo = generateRandomPhone();
+                let message = '';
+
+                switch (randomType) {
+                    case 0: // Just phone and action
+                        message = `${phoneInfo.formattedNumber} ${actions[Math.floor(Math.random() * actions.length)]}`;
+                        break;
+                    case 1: // Phone with city and action
+                        const state = phoneInfo.state;
+                        const cities = citiesByState[state];
+                        const city = cities[Math.floor(Math.random() * cities.length)];
+                        message = `${phoneInfo.formattedNumber} de ${city} ${actions[Math.floor(Math.random() * actions.length)]}`;
+                        break;
+                    case 2: // Phone with state and action
+                        message = `${phoneInfo.formattedNumber} de ${phoneInfo.state} ${actions[Math.floor(Math.random() * actions.length)]}`;
+                        break;
+                }
+                return message;
+            }
+            // Function to update a specific proof item with animation
+            function updateProofItem(index) {
+                const proofItem = document.getElementById(`proof${index}`);
+                const proofText = document.getElementById(`proofText${index}`);
+
+                if (proofItem && proofText) {
+                    // Fade out
+                    proofItem.classList.remove('show');
+
+                    setTimeout(() => {
+                        // Update text
+                        proofText.textContent = generateRandomProof();
+
+                        // Fade in
+                        proofItem.classList.add('show');
+                    }, 500);
+                }
+            }
+            // Function to show social proof items with animation
+            function showSocialProof() {
+                const proof1 = document.getElementById('proof1');
+                const proof2 = document.getElementById('proof2');
+                const proof3 = document.getElementById('proof3');
+
+                // Initialize with random messages
+                document.getElementById('proofText1').textContent = generateRandomProof();
+                document.getElementById('proofText2').textContent = generateRandomProof();
+                document.getElementById('proofText3').textContent = generateRandomProof();
+
+                // Show with animation
+                setTimeout(() => {
+                    if (proof1) proof1.classList.add('show');
+
+                    setTimeout(() => {
+                        if (proof2) proof2.classList.add('show');
+                        setTimeout(() => {
+                            if (proof3) proof3.classList.add('show');
+                            // Start updating proofs randomly
+                            startProofUpdates();
+                        }, 1000);
+                    }, 1000);
+                }, 500);
+            }
+            // Function to start updating proofs periodically
+            function startProofUpdates() {
+                // Update a random proof every 3 seconds
+                setInterval(() => {
+                    const randomProofIndex = Math.floor(Math.random() * 3) + 1;
+                    updateProofItem(randomProofIndex);
+                }, 3000);
+            }
+            // Show social proof when page loads
+            showSocialProof();
+        });
+
+        // Este script é executado apenas se o DOM já foi carregado, garantindo que os elementos existam
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a');
+
+            links.forEach(link => {
+                const href = link.getAttribute('href');
+
+                // Se o link já tem um # (hash), ele não deve receber os parâmetros de URL aqui
+                // Este filtro é para evitar que links internos ou âncoras sejam alterados
+                if (href && !href.includes('#') && !href.startsWith('javascript:')) {
+                    const url = new URL(link.href); // Cria um objeto URL a partir do href do link
+                    const currentUrl

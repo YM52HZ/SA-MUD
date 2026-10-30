@@ -1,0 +1,102 @@
+<html><head>
+    <title>Spocks Club - Tools for Star Trek Fleet Command (STFC)</title>
+    <meta name="description" content="This site has a host of tools to help players of the popular mobile game Star Trek Fleet Command (STFC)">
+    <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.0/css/bootstrap.min.css" integrity="sha512-F7WyTLiiiPqvu2pGumDR15med0MDkUIo5VTVyyfECR5DZmCnDhti9q5VID02ItWjq6fvDfMaBaDl2J3WdL1uxA==" crossorigin="anonymous" referrerpolicy="no-referrer" />-->
+<link rel="stylesheet" href="/css/superhero.css">
+<!--<link rel="stylesheet" href="/css/custom.css">-->
+<link rel="stylesheet" type="text/css" href="/css/autocomplete.css?i=1614908112">
+<!--<link rel="stylesheet" href="/css/main.css">-->
+<link rel="stylesheet" type="text/css" href="/css/datatables.css">
+<link rel="stylesheet" type="text/css" href="/css/datatables.responsive.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@dashboardcode/bsmultiselect@1.1.18/dist/css/BsMultiSelect.min.css">
+<link rel="stylesheet" href="/css/style.css?i=40228222">
+<link rel="stylesheet" href="/css/lite-yt-embed.css">
+<!--<script src="https://kit.fontawesome.com/8009394299.js" crossorigin="anonymous"></script>-->
+<link href="/fontawesome/css/all.css" rel="stylesheet">
+<script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.iFs_Bhrqdio.O/m=signin2/rt=j/sv=1/d=1/ed=1/rs=AHpOoo-IvlQWaLHZdUKQFbafXd_3OEvU9Q/cb=gapi.loaded_0?le=scs" async=""></script><script type="text/javascript" src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js"></script>
+<meta name="appleid-signin-client-id" content="club.spocks.login">
+<meta name="appleid-signin-scope" content="name email">
+<meta name="appleid-signin-redirect-uri" content="https://spocks.club/apple/">
+
+<meta name="appleid-signin-state" content="origin:web">
+<meta name="appleid-signin-use-popup" content="true">
+<script src="https://apis.google.com/js/platform.js" async="" defer="" gapi_processed="true"></script>
+<meta name="google-signin-client_id" content="538859773564-a2fe03fs8tfh36gr9j8gqgtoae258d0e.apps.googleusercontent.com">
+<title>SpocksClub</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+
+<meta property="og:site_name" content="STFC Tools">
+
+<meta property="description" content="A simple set of tools to support those addicted to the mobile game Star Trek Fleet Command(STFC).">
+
+<meta property="og:title" content="Spocks Club">
+<meta property="og:description" content="A simple set of tools to support those addicted to the mobile game Star Trek Fleet Command(STFC).">
+<meta property="og:image" content="https://spocks.club/android-chrome-192x192.png?i=1">
+<meta property="og:url" content="https://spocks.club/">
+
+<meta name="twitter:title" content="SpocksClub">
+<meta name="twitter:description" content="A simple set of tools to support those addicted to the mobile game Star Trek Fleet Command(STFC).">
+<meta name="twitter:image" content="https://spocks.club/android-chrome-192x192.png?i=1">
+<meta name="twitter:card" content="summary">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-KJHFVR8CX9"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-KJHFVR8CX9');
+</script>
+    <style>
+        .frontbutton {
+            border:solid 1px #005500 !important;
+            height:125px;
+            width:100%;
+            margin:0px !important;
+            padding:0px !important;
+        }
+        .buttoninside {
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .buttonicon {
+            font-size:40px;
+            margin-bottom:10px;
+        }
+        .buttontext {
+            margin-top:10px;
+        }
+        .menubuttonshome {
+            padding-right:3px;
+            padding-left:3px;
+            padding-bottom:6px;
+        }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>.abcRioButton{border-radius:1px;box-shadow:0 2px 4px 0 rgba(0,0,0,.25);-moz-box-sizing:border-box;box-sizing:border-box;-webkit-transition:background-color .218s,border-color .218s,box-shadow .218s;transition:background-color .218s,border-color .218s,box-shadow .218s;-webkit-user-select:none;-webkit-appearance:none;background-color:#fff;background-image:none;color:#262626;cursor:pointer;outline:none;overflow:hidden;position:relative;text-align:center;vertical-align:middle;white-space:nowrap;width:auto}.abcRioButton:hover{box-shadow:0 0 3px 3px rgba(66,133,244,.3)}.abcRioButtonBlue{background-color:#4285f4;border:none;color:#fff}.abcRioButtonBlue:hover{background-color:#4285f4}.abcRioButtonBlue:active{background-color:#3367d6}.abcRioButtonLightBlue{background-color:#fff;color:#757575}.abcRioButtonLightBlue:active{background-color:#eee;color:#6d6d6d}.abcRioButtonIcon{float:left}.abcRioButtonBlue .abcRioButtonIcon{background-color:#fff;border-radius:1px}.abcRioButtonSvg{display:block}.abcRioButtonContents{font-family:Roboto,arial,sans-serif;font-size:14px;font-weight:500;letter-spacing:.21px;margin-left:6px;margin-right:6px;vertical-align:top}.abcRioButtonContentWrapper{height:100%;width:100%}.abcRioButtonBlue .abcRioButtonContentWrapper{border:1px solid transparent}.abcRioButtonErrorWrapper,.abcRioButtonWorkingWrapper{display:none;height:100%;width:100%}.abcRioButtonErrorIcon,.abcRioButtonWorkingIcon{margin-left:auto;margin-right:auto}.abcRioButtonErrorState,.abcRioButtonWorkingState{border:1px solid #d5d5d5;border:1px solid rgba(0,0,0,.17);box-shadow:0 1px 0 rgba(0,0,0,.05);color:#262626}.abcRioButtonErrorState:hover,.abcRioButtonWorkingState:hover{border:1px solid #aaa;border:1px solid rgba(0,0,0,.25);box-shadow:0 1px 0 rgba(0,0,0,.1)}.abcRioButtonErrorState:active,.abcRioButtonWorkingState:active{border:1px solid #aaa;border:1px solid rgba(0,0,0,.25);box-shadow:inset 0 1px 0 #ddd;color:#262626}.abcRioButtonWorkingState,.abcRioButtonWorkingState:hover{background-color:#f5f5f5}.abcRioButtonWorkingState:active{background-color:#e5e5e5}.abcRioButtonErrorState,.abcRioButtonErrorState:hover{background-color:#fff}.abcRioButtonErrorState:active{background-color:#e5e5e5}.abcRioButtonErrorState .abcRioButtonErrorWrapper,.abcRioButtonWorkingState .abcRioButtonWorkingWrapper{display:block}.abcRioButtonErrorState .abcRioButtonContentWrapper,.abcRioButtonErrorState .abcRioButtonWorkingWrapper,.abcRioButtonWorkingState .abcRioButtonContentWrapper{display:none} .-webkit-keyframes abcRioButtonWorkingIconPathSpinKeyframes {0% {-webkit-transform: rotate(0deg)}}</style></head>
+<body class="d-flex flex-column min-vh-100">
+<div class="modal" tabindex="-1" id="privacy">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Privacy</h5>
+                <button type="button" class="btn-close myclosemodal" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="privacybody">
+                In order to be able to login Spocks.club will have to store cookies on your device.  By clicking “Accept Cookies”, you agree that Spocks.club can store cookies on your device.
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary myclosemodal" data-bs-dismiss="modal">Close</button>
+                <button type="button" id="myacceptcookies" style="display:block !important" class="btn btn-primary">Accept Cookies</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal" tabindex="-1" id="
+=https%3A%2F%2Fspocks.club&amp;rpcToken=583019958.0111532&amp;clearCache=1&amp;supportBlocked3PCookies=1"></iframe></body></html>

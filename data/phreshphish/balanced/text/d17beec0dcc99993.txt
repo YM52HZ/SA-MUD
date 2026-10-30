@@ -1,0 +1,473 @@
+<html lang="en" dir="ltr"><head>
+<title>Jigsaw Puzzle | 600 pieces | Window (this is resizable to all sizes) | Jigidi</title>
+
+<meta charset="utf-8">
+ 
+<meta name="description" content="Window (this is resizable to all sizes)">		<meta property="og:type" content="website"><meta property="og:site_name" content="Jigidi - Free online jigsaw puzzles"><meta property="og:image" content="https://d2cbe6qj96hbor.cloudfront.net/puzzles/PUPB01LZ2CY8S58Y.jpg"><meta property="twitter:card" content="summary_large_image"><meta property="twitter:title" content="Window (this is resizable to all sizes)"><meta property="twitter:image" content="https://d2cbe6qj96hbor.cloudfront.net/puzzles/PUPB01LZ2CY8S58Y.jpg"><meta property="fb:app_id" content="404227970900387"><meta property="og:title" content="Window (this is resizable to all sizes)"><meta property="og:url" content="https://www.jigidi.com/solve/4encsvwd/window-this-is-resizable-to-all-sizes/"><meta property="og:description" content="A 600 pieces jigsaw puzzle from Jigidi"><link rel="canonical" href="/jigsaw-puzzle/4encsvwd/window-this-is-resizable-to-all-sizes/">
+	<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DBIsSQ0s2djD_akThoRUDeHa/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-1WKYge3dK2/UTDzhSp5yz67wCBmi0z81tX6M3swiQAxIbgepbnchtTZFPr6x5sGi"></script><script> __cdInit = []; function __cdComplete() { for (var i = 0; i < __cdInit.length; i++) { __cdInit[i](); } __cdInit = { push: function(a) { a(); } }; } </script>    <script>
+      window.__cd = function(cmd, arg1, arg2) {
+        if (!this._data) this._data = { loaded: false, jdx:{}, purposes: [], dns: 0 }
+        var d = this._data;
+
+        switch (cmd) {
+          case 'loaded': return d.loaded;
+          case 'gdpr': return d.jdx.gdpr;
+          case 'ccpa': return d.jdx.ccpa;
+          case 'dns': return (d.dns == 2);
+          case 'purpose': return _purpose(arg1);
+          case '_tcfLoaded': return _tcfLoaded(arg1);
+          case '_uspLoaded': return _uspLoaded(arg1);
+          case '_jdx': return _jdx(arg1, arg2);
+        }
+
+        function _tcfLoaded(data) {
+          trace(data, 'gdpr')
+          if (data && data.purpose && data.purpose.consents) d.purposes = data.purpose.consents;
+          if (d.loaded) return;
+          d.loaded = true;
+          if (d.jdx.gdpr) stat();
+          __cdComplete();        }
+
+        function _uspLoaded(data) {
+          trace(data, 'ccpa')
+          if (data.uspString) d.dns = (data.uspString.charAt(2) == 'Y') ? 2 : 1;
+          if (d.jdx.ccpa) stat();
+        }
+
+        function _purpose(f) {
+          if (typeof f == 'number') f = [f];
+          for (var i = 0; i < f.length; i++) { if (!d.purposes[f[i]]) return false; }
+          return true;          
+        }
+
+        function _jdx(r, a) {
+          d.jdx[r] = a;
+          _updateBodyClasses();
+          if (d.jdx.gdpr === false && d.jdx.ccpa === false) stat();
+        }
+
+        function stat() {
+          if (d._sf) return;
+          d._sf = true;
+          var s = "0";
+          if (d.jdx.gdpr) s = 'G'+(_purpose([1]) ? (_purpose([3, 4]) ? 2 : 1) : 0);
+          if (d.jdx.ccpa) s = 'C'+['E',1,0][d.dns];
+          (new Image()).src = "/ajax/cmp.php?s="+s;
+        }
+
+        var willUpdateOnLoad = false;
+        function _updateBodyClasses() {
+
+          if (!document.body) {
+            if (!willUpdateOnLoad) {
+              willUpdateOnLoad = true;
+              window.addEventListener('DOMContentLoaded', _updateBodyClasses);    
+            }
+            return;
+          }
+
+          for (var r in d.jdx) {
+            var a = d.jdx[r];
+            if (a) document.body.classList.add(r);
+            else document.body.classList.remove(r);
+          }
+        }
+
+      }
+      
+    </script>
+        <script>
+
+          function trace() {}
+    
+    </script>
+    
+
+<script>
+  
+
+  window.googlefc = window.googlefc || {};
+  window.googlefc.ccpa = window.googlefc.ccpa || {}
+  window.googlefc.ccpa.overrideDnsLink = true;
+  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+  
+  googlefc.callbackQueue.push({
+    'CONSENT_DATA_READY': function() {
+      __tcfapi("addEventListener", 2, gdprData);
+      //__tcfapi('getTCData', 2, gdprData);
+      __uspapi('getUSPData', 1, ccpaData);
+    }
+  });
+
+  function gdprData(data, success) {
+    if (!success) return;
+    window.__cd('_jdx', 'gdpr', data.gdprApplies);
+    window.__cd('_tcfLoaded', data);   
+  }
+
+  function ccpaData(data, success) {
+    if (!success) return;
+    window.__cd('_jdx', 'ccpa', data.uspString != '1---');
+    window.__cd('_uspLoaded', data);   
+  }
+
+  function cmpPrompt(framework) {
+    var d = window.__cd;
+    if (!framework) {
+      if (d('gdpr')) framework = 'gdpr';
+      if (d('ccpa')) framework = 'ccpa';
+    }
+    if (!framework || d(framework) === false) {
+      alert("this does not apply to your current jurisdiction");
+      return;
+    }
+    
+    switch (framework) {
+      case 'gdpr': googlefc.showRevocationMessage(); break;
+      case 'ccpa': googlefc.ccpa.openConfirmationDialog(); break;
+    }
+    
+  }
+
+</script>
+        <script>
+window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+ga('create', 'UA-1263948-1', {"storage":"none","clientId":"8e6db530253f8380322c0278d53b77f9","anonymizeIp":true});
+ga('send', 'pageview', {"page":"\/router.php"});
+</script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-B9QR9DEQ4Y"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B9QR9DEQ4Y');
+    gtag('set', 'content_group', 'solve');
+  </script>
+
+
+<script type="text/javascript">
+			var p = document.location.href.indexOf("?");
+	if (p) window.history.replaceState(null, "", document.location.href.substr(0, p));
+	
+setTimeout(function(){ if (typeof ga != 'function') return; ga('send', 'event', {eventAction:'no-bounce', eventCategory: 'Game'});},1000*30);
+setInterval(function(){ 
+	if (typeof ga != 'function') return;
+	if (!document.querySelector("#body").classList.contains("game-active")) return; 
+	ga('send', 'event', {eventAction:'ping', eventCategory: 'Game'});},1000*60*5);
+</script>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+	<meta name="apple-mobile-web-app-status-bar-style" content="default">
+	<meta name="theme-color" content="#000">
+	<link href="/game/141e1b22ee557372fe8dacb0645c3a78/css/h" rel="stylesheet">
+	<script>
+
+		var _tsStart = new Date().getTime();
+
+		function sendEvnt(cmd, errorMsg, lineNumber, stack) {
+
+			var duration = new Date().getTime() - _tsStart;
+			var ts = duration/1000;
+
+			var q = {c:cmd, t:ts, a: {'m':errorMsg} }
+			if (lineNumber) q.a.l = lineNumber;
+			if (stack) q.a.s = stack;
+
+			var sArgs = JSON.stringify([q]);
+			var img = new Image();
+			img.src = "/ajax/api/5/html5dev.php?id=4o005h&q="+encodeURIComponent(sArgs);
+		}
+
+		lid = '4o005h';
+				function _jsnotice(t,a){var l = ["t="+t]; for (var k in a) { l.push(k+"="+encodeURIComponent(a[k])); } (new Image()).src = "/ajax/js_notice.php?"+l.join("&");}
+		function _reserr(src) { _jsnotice('res-error', {r:src});};
+
+		(function() {
+			var _lastError = null;
+			window.onerror = function(errorMsg, url, lineNumber, columnNo, error) {
+				if (_lastError == errorMsg) return;
+				_lastError = errorMsg;
+				if (error) errorMsg += "\n"+error;
+				if (url) errorMsg += "\n"+url;
+				sendEvnt("error-js-init", errorMsg, lineNumber, (error && error.stack) ? error.stack : null);
+			};		
+		})();
+
+		var pingTimer = null;
+		function startPing() {
+			if (pingTimer) return;
+			pingTimer = setInterval( sendPing, 60*1000 );
+		}
+
+		function stopPing() {
+			if (!pingTimer) return;
+			clearInterval(pingTimer);
+			pingTimer = null;
+		}
+
+		function sendPing() {
+			va
+}, jigidi.zoom.release);
+				jigidi.service.ui.upDownHandler(ge('game-zoom-out'), function() { jigidi.zoom.press(-1); }, jigidi.zoom.release);
+
+
+				// Fullscreen
+				if (jigidi.service.fullscreen.isAvailable()) {
+					//jigidi.service.ui.clickHandler(ge('window-expand'), jigidi.service.fullscreen.request);
+					jigidi.service.ui.clickHandler(ge('window-expand'), function(){jigidi.service.fullscreen.request()});
+					jigidi.service.ui.clickHandler(ge('window-collapse'), function(){jigidi.service.fullscreen.exit()});
+				} else {
+					ge('window-expand').style.display = "none";
+				}				
+
+				jigidi.service.ui.clickHandler(document.querySelectorAll('.a_restart'), restart);
+				/*
+				jigidi.service.ui.clickHandler(ge('solve-help'), function() {
+					var href = this.getAttribute('data-href');
+					var target = this.getAttribute('data-target');
+  					var win = window.open(href, target);
+  					win.focus();
+				});
+				*/
+
+
+				ge('sound').onchange = function(e) {
+					var state = ge('sound').checked;
+					setBodyClass('muted', !state);
+					jigidi.mute(!state);
+				}
+
+				ge('sound').checked = !jigidi.mute();
+
+				jigidi.service.ui.clickHandler(ge('pause-on'), function() {
+					jigidi.game.resume();
+				});
+				jigidi.service.ui.clickHandler(ge('pause-off'), function() {
+					jigidi.game.pause();
+				});
+
+				// bg colorchooser
+
+				var colorlist = document.querySelectorAll('#bgcolors label');
+				for (var j = 0; j < colorlist.length; j++) {
+				  	var label = colorlist[j];
+				  	var radio = label.querySelector('input');
+				  	radio.setAttribute('data-color', label.className);
+				  	radio.addEventListener('change', function() {
+				  		var colorClass = this.getAttribute('data-color');
+						setBackgroundColor(colorClass, true);
+					});
+				}
+
+				var bgColorClass = jigidi.storage.get('bg-color', 'bg-color-6');
+				setBackgroundColor(bgColorClass);
+
+				jigidi.service.dialogs.init(onDlgInit);
+
+						var utils = {}
+        utils.getCookie = function(name, defaultValue) {
+            var ca = document.cookie.split(';');
+            for(var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) === ' ') c = c.substring(1);
+                if (c.indexOf(name+"=") === 0) return c.substring(name.length+1, c.length);
+            }
+            return defaultValue;
+        }
+        utils.setCookie = function(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days*24*3600*1000));
+                expires = ";expires="+date.toUTCString();
+            }
+            document.cookie = name+"="+(value || "")+expires+";path=/";
+        }
+
+        utils.ajax = function(url, data) {
+			return $.ajax({
+		            type : "POST",
+		            url : url,
+		            data : JSON.stringify(data),
+		            contentType: 'application/json',
+		            dataType : "json",
+				})
+				.catch( function(jqXHR, errorText, error) {
+					var response = null;
+					try {
+						if (jqXHR.responseText) response = JSON.parse(jqXHR.responseText);
+					} catch (e) {
+                        error = e;
+                        response = null;
+                    }
+					return response || { success: false, error: ""+error}
+				})		
+		}        
+    	jigidi.service.ui.clickHandler(ge('custom-cut-btn'), function() {
+		jigidi.service.dialogs.open('custom-cut-dlg');
+	});
+	jigidi.load.complete = function() { 
+		var e, cfg = jigidi.config();
+		e = document.querySelector('.puzzle-dimensions');
+		if (e) e.innerHTML = cfg.size_x+"&times;"+cfg.size_y;
+		e = document.querySelector('.puzzle-size');
+		if (e) e.innerHTML = cfg.size_x*cfg.size_y;
+	};
+	
+		var re = new RegExp("^https?://", "i");
+		var list = document.querySelectorAll("a");
+		for (var i = 0; i < list.length; i++) {
+			var anchor = list[i];
+
+			if (!re.test(anchor.href)) continue; 
+
+			var href = anchor.getAttribute("href");
+			if (href == "") continue; 
+			if (href.substring(0, 1) == "#") continue; 
+
+			if (['_self','_top','_parent'].indexOf(anchor.getAttribute("target") || '_self') < 0) continue;
+
+			if (anchor.getAttribute("data-presentation")) continue;
+
+			jigidi.service.ui.clickHandler(anchor, confirmNavigate);
+		}
+
+		var lossNavigateAccepted = false;
+		function confirmNavigate() {
+			if (!confirmLoss(txt_navigate, 'navigate')) return false;
+			lossNavigateAccepted = true;
+			return true;
+		}
+
+		// catch navigation caused by non-page links (like browser back)
+		window.addEventListener('beforeunload', function(event) {
+			if (lossNavigateAccepted) return;
+			if (!jigidi.dataLossOnExit('navigate')) return;
+			event.preventDefault();
+			event.returnValue = 'You will not be able to continue this puzzle.'; // Chrome requires returnValue to be set.
+			return event.returnValue;
+		});
+
+				jigidi.service.ui.clickHandler(ge('time'), function() {
+				toggleBodyClass('show-progress');
+			});
+			var eClockCheckbox = document.querySelector('#show-clock input') || {};
+			eClockCheckbox.onchange = function(e) {
+				var state = eClockCheckbox.checked;
+				setBodyClass('show-clock', state);
+				jigidi.saveProfile({'timer': state ? 1 : 0});
+			}
+			eClockCheckbox.checked = false;
+					jigidi.load.complete = function() { 
+				var oc = jigidi.config().originalCut;
+				setBodyClass("no-clock", !oc);
+				setBodyClass("enable-clock", oc);
+			};
+			
+		function openShare()
+		{
+			var id = this.getAttribute('data-target');
+			if (!id) return;
+			PuzzleInfo.openShare(id, 'open-solve');
+		}
+
+		jigidi.service.ui.clickHandler(document.querySelectorAll('.share'), openShare);
+			jigidi.service.ui.clickHandler(document.querySelectorAll('#account-status'), openAccountStatus);
+
+		function openAccountStatus() {
+			var self = jigidi.players.self();
+			if (!self) return;
+			if (!self.name) {
+				openLogin();
+			} else {
+				var dlg = jigidi.service.dialogs.open("account-info");
+				dlg.querySelector('.username').innerHTML = self.name;
+			}
+			
+		}
+
+		var form = null;
+
+		function formOptions(element, cmd, fields) {
+			return {
+				element: element,
+				url: '/ajax/login.php',
+				args: {
+					cmd: cmd,
+					csrftoken: '44e8c540f0a461ae8de42f8dfe42cbeeb919ec1b5f23f72b7bf5323f818910d2',
+					source: '4ENCSVWD',
+					token: 'qDz+taI83qYhkQNU9eX1uYs9zf4=',
+				},
+				fields: fields,
+				on_challenge: openRecaptcha,
+				on_success: loginComplete,
+				on_notice: Jigidi.AjaxForm.genericNoticeHandler('.result'),
+			}
+		}
+
+		var dlgLogin = null;
+		function openLogin() {
+			var icon = ge("account-status");
+			if (icon.classList.contains('reconnecting')) return;
+
+			if (dlgLogin) dlgLogin.close();
+			dlgLogin = jigidi.service.dialogs.open("login");
+
+			form = new Jigidi.AjaxForm(formOptions(dlgLogin, 'login', {
+				username: '#username',
+				password: '#current-password',
+			}));
+		}
+
+		function openSignup() {
+			if (dlgLogin) dlgLogin.close();
+			dlgLogin = jigidi.service.dialogs.open("signup");
+
+			form = new Jigidi.AjaxForm(formOptions(dlgLogin, 'signup', {
+				username: '#username',
+				password1: '#password1',
+				password2: '#password2',
+			}));
+		}		
+
+		function openRecaptcha(callback) {
+			var dlg = jigidi.service.dialogs.open("recaptcha");
+			grecaptcha.render('recaptcha-placeholder', {
+				'sitekey' : '6LegCG0qAAAAAJssxjRfV7Tj3LUYSLoBPQjHnbM9',
+				'callback': function(token) {
+					dlg.close();
+					callback(token);
+				},
+			});			
+		}
+
+		function loginComplete() {
+			dlgLogin.close();
+			setAccountStatus('reconnecting');
+			try {
+				jigidi.reconnect();
+			} catch (e) {
+				setAccountStatus('error');
+			}			
+		}
+
+		function submitActiveForm(dlg) {
+			form.submit();
+		}
+
+		jigidi.players.update = function() {
+
+			var self = jigidi.players.self();
+			if (!self) {
+				setAccountStatus('none');
+				return;
+			}
+			setAccountStatus(self.name ? 'member' : 'guest', self.name)
+		}
+
+		function classListUpdate(e, clear, set) {
+			for (var i = 0; i < clear.length; i++) {
+				e.classList.remove(clear[i]);
+			}
+			for (var i =

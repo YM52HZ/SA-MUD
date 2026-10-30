@@ -1,0 +1,339 @@
+<meta http-equiv="refresh" content="10;url=https://cjsoancm-c.online/api/v1/pxcheck?impId=A1Phdz2wx78j2EKC4xefn3VbAU7vOOw0Hqi0xWXG">
+<script async="" src="https://cdn.perfdrive.com/advanced/stormcaster.js"></script>
+<script>
+      ssConf("c1" , "https://cas.avalon.perfdrive.com");
+</script>
+<script>
+      minfo.wndLocHref = window.location.href;
+</script>
+<title>Lenovo</title>
+<script>
+                  window.onload = function() {
+                  K()
+                }
+                </script><style>:root {
+  --accent-color: rgb(240, 68, 5);
+  --accent-dark-color: rgb(140, 39, 3);
+  --error-color: #b3261e;
+  --font-family: 'Fira Mono', monospace;
+  --font-family-consolas: Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  cursor: default;
+  margin: 0px;
+  padding: 0px;
+  background-color: #f2f2f7;
+  color: #000;
+  font-size: 14px;
+  position: relative;
+  overflow-x: hidden;
+  font-weight: 400;
+  font-family: var(--font-family);
+  padding-bottom: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: calc(100% - 128px);
+  max-width: 1536px;
+  margin: 0 auto;
+}
+
+.medium-container {
+  width: calc(100% - 32px);
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+#navbar {
+  width: 100%;
+  height: 96px;
+  background-color: #fff;
+}
+
+#navbar a {
+  text-decoration: none;
+  color: inherit;
+}
+
+#navbar .container {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+#navbar-chevron {
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image: url(https://cdn.perfdrive.com/advanced/cb3e629604702ef8bc66.svg);
+  opacity: 0.2;
+  margin-left: 8px;
+}
+
+#navbar .logo-ref {
+  width: max-content;
+}
+
+#navbar .logo {
+  width: 196px;
+  margin-top: 2px;
+}
+
+@media only screen and (max-width: 700px) {
+  #navbar {
+    height: auto;
+  }
+
+  #navbar .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #navbar .logo-ref {
+    margin-top: 32px;
+  }
+
+  #navbar .logo {
+    margin-top: 0;
+    width: 256px;
+  }
+
+  #navbar #navbar-chevron {
+    transform: rotate(90deg);
+  }
+
+  #navbar #playground-actions {
+    margin-left: 0;
+    margin: 32px 0px;
+  }
+}
+
+h1,
+h2 {
+  font-weight: 700;
+  color: #0d102b;
+}
+h1 {
+  font-size: 24px;
+}
+h2 {
+  font-size: 20px;
+}
+
+.content {
+  height: 100vh;
+  width: calc(100% - 64px);
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+.github-card {
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  user-select: none;
+  padding: 8px;
+}
+
+.github-card:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+  transition: 0.15s;
+}
+
+.github-card:active,
+.github-card:focus {
+  background-color: rgba(0, 0, 0, 0.12);
+  transition: 0.15s;
+}
+
+.github-card::before {
+  display: block;
+  content: '';
+  width: 32px;
+  height: 32px;
+  background-image: url(https://cdn.perfdrive.com/advanced/550985caaa8859d4b95f.svg);
+  background-size: 24px;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-right: 4px;
+}
+
+#playground-actions {
+  display: flex;
+  align-items: center;
+  column-gap: 16px;
+  margin-left: auto;
+}
+
+.button {
+  width: fit-content;
+  height: fit-content;
+  padding: 12px 20px;
+  border-radius: 6px;
+  outline: none;
+  margin: none;
+  border: none;
+  font-size: 14px;
+  font-family: var(--font-family);
+  transition: 0.15s background-color;
+  font-weight: 600;
+}
+
+.orange-button {
+  background-color: var(--accent-color);
+  color: #fff;
+  border: 2px solid transparent;
+}
+
+.orange-button-outlined {
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+  background-color: transparent;
+}
+
+.orange-button:hover,
+.orange-button:active,
+.orange-button:focus {
+  background-color: var(--accent-dark-color);
+}
+
+.orange-button-outlined:hover,
+.orange-button-outlined:active,
+.orange-button-outlined:focus {
+  background-color: rgba(240, 68, 5, 0.12);
+}
+
+.content-card {
+  overflow: hidden;
+}
+
+.content-card-header {
+  font-size: 20px;
+  font-weight: 600;
+  padding: var(--content-card-padding);
+}
+
+#result {
+  overflow: hidden;
+  margin: 96px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  --bot-icon-color: #4caf50;
+  --bot-icon-url: url(https://cdn.perfdrive.com/advanced/80392182d321c655d4d0.svg);
+}
+
+.result-detected {
+  --bot-icon-color: #f44336 !important;
+  --bot-icon-url: url(https://cdn.perfdrive.com/advanced/52d88d31d700c20dcc04.svg) !important;
+}
+
+.result-error {
+  --bot-icon-color: var(--error-color) !important;
+  --bot-icon-url: url(https://cdn.perfdrive.com/advanced/bf468b98f99fe3cb600c.svg) !important;
+}
+
+.result-bot-icon-container {
+  width: 128px;
+  height: 128px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-bot-icon-container::before {
+  content: '';
+  display: block;
+  background-color: var(--bot-icon-color);
+  opacity: 0.08;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  border-radius: 100%;
+  transition: 0.2s background-color;
+}
+
+.result-bot-icon {
+  width: 52px;
+  height: 52px;
+  mask-image: var(--bot-icon-url);
+  -webkit-mask-image: var(--bot-icon-url);
+  mask-size: 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  background-color: var(--bot-icon-color);
+  position: relative;
+  transition: 0.2s mask-image, 0.2s -webkit-mask-image, 0.2s background-color;
+}
+
+#result-text {
+  margin-top: 24px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--bot-icon-color);
+  transition: 0.2s color;
+}
+
+.logs-content {
+  background-color: #282c34;
+  color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 12px;
+  font-family: var(--font-family-consolas);
+}
+
+.logs-buttons-list {
+  display: flex;
+  margin-left: auto;
+}
+
+.logs-top-bar {
+  display: flex;
+  align-items: center;
+}
+
+.logs-section:not(:first-child) {
+  margin-top: 24px;
+}
+
+.logs-section-header {
+  color: var(--accent-color);
+  font-size: 14px;
+}
+
+.logs-section-content {
+  font-size: 12px;
+  margin-top: 1em;
+  white-space: pre-wrap;
+}
+
+#error-container {
+  margin-bottom: 96px;
+  padding: 24px;
+  border: 2px solid var(--error-color);
+  border-radius: 12px;
+  font-family: var(--font-family-consolas);
+  font-size: 14px;
+  line-height: 2;
+  display: none;
+}
+
+.error-container-visible {
+  display: block !important;
+}
+</style>

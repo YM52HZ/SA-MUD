@@ -1,0 +1,39 @@
+<script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.PLtFj_-5DjQ.O/m=auth2/exm=client/rt=j/sv=1/d=1/ed=1/rs=AHpOoo-J85zQk73PCqZPyWTydWEIq3_4KA/cb=gapi.loaded_1?le=scs" async=""></script><script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.PLtFj_-5DjQ.O/m=client/rt=j/sv=1/d=1/ed=1/rs=AHpOoo-J85zQk73PCqZPyWTydWEIq3_4KA/cb=gapi.loaded_0?le=scs" async=""></script>
+<script>
+var show_account_field_on_login_page = "always"
+var signon_remember_me = false
+var account_field_may_not_be_empty = true
+var third_party_migration_url = ''
+var third_party_migration_method = 'redirect'
+var third_party_migration_form_extra = ''
+</script>
+<title>sign in</title>
+<div class="company_name title-bar-background-color subitem1">Background IQ</div>
+<form name="form1" class="login-form widget-border-color" method="post" action="/cgi-bin/login" target="_parent">
+<input type="hidden" name="redirectpage" value="/c/d/report_listing?announcements=1" tabindex="0">
+<input type="hidden" name="googleToken" value="">
+<div class="input-group" id="login_account_group">
+<label for="account" id="account-label"><span>account</span></label>
+<div class="form-group-sm"><input class="form-control" type="text" name="account" id="account" tabindex="1"></div>
+</div>
+<div class="input-group" id="login_user_group">
+<label for="userid" id="userid-label"><span>user id</span></label>
+<div class="form-group-sm"><input class="form-control" type="text" name="userid" id="userid" tabindex="2"></div>
+</div>
+<div class="input-group">
+<label for="password" id="password-label"><span>password</span></label>
+<div class="form-group-sm"><input class="form-control" type="password" autocomplete="off" name="password" id="password" tabindex="3"></div>
+</div>
+<div class="input-group thin" id="login_remember_me_group">
+<label for="remember_me" id="remember-me-label" class="for-check-box"><span>Remember Me?</span></label>
+<input type="checkbox" name="remember_me" id="remember_me" class="check-box-class" tabindex="5">
+</div>
+<div class="form-button-bar">
+<button class="btn btn-default" id="login_button" name="submit" tabindex="6">sign in</button>
+<div id="gSignInWrapper" style="display: inline">
+    <div id="googleCustomBtn" class="customGPlusSignIn">
+      <span class="googleButtonText">Sign in with Google</span>
+    </div>
+  </div>
+</div>
+</form>

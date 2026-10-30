@@ -1,0 +1,22 @@
+<title>Ethos Labs</title>
+<a class="navbar-brand logo" href="https://ethos.labsender.com">
+<img src="/img/ethos_logo_1.png?id=20250813104650" id="custom-logo" height="80">
+</a>
+<a class="btn btn-secondary ml-auto" href="https://ethos.labsender.com/login">Sign In</a>
+<form method="POST" action="https://ethos.labsender.com/login">
+<input type="hidden" name="_token" value="hdBCpDpkbkmJMPZK6t2E6rx4GkpszlciMvXwJmdO">
+<h4 class="text-center">Welcome to your new Ethos Online Portal!</h4>
+<p class="mt-0 pt-0 text-center">Please contact us for your new password at <a href="mailto:questions@ethos-labs.com">questions@ethos-labs.com</a> or <a href="tel:859-721-4073">859-721-4073</a></p>
+<label for="email" class="col-md-4 col-form-label text-md-right">E-Mail Address or Username</label>
+<input id="email" type="text" class="form-control " name="email" value="" required="" autocomplete="email" autofocus="">
+<label for="password" class="col-md-4 col-form-label text-md-right">Password</label>
+<input id="password" type="password" class="form-control " name="password" required="" autocomplete="off">
+<button type="submit" class="btn btn-secondary">
+Login
+</button>
+<a href="/terms" target="_blank">Terms of Use</a>
+<a href="/privacy" target="_blank">Privacy Policy</a>
+<p class=" small mb-4 mb-lg-0">© Ethos Laboratories 2025. All Rights Reserved.</p>
+<img src="/img/hipaa-shield-tp.png" style="width:4rem" alt="HIPAA Compliant Logo">
+<img src="/img/bit.png" style="width:4rem;padding-right: 0.2rem;" alt="2048-bit Encryption logo">
+<a href="https://beyondsecurity.com/" target="_blank"><img src="/img/beyond-security.png" style="width:5rem;" class="beyond-security" alt="Beyond Security Logo"></a>

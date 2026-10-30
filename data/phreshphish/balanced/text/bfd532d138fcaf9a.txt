@@ -1,0 +1,91 @@
+<html lang="pt-BR"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link de Pagamento | Checkout</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo-rede">rede</span>
+            <span class="logo-itau">Itaú</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="left-section">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-5KA9mUyhyK3Mp6NqNCLlgpcfOgD3bR.png" alt="Mulher com cabelos cacheados usando smartphone" class="woman-image">
+        </div>
+        
+        <div class="right-section">
+            <div class="payment-card">
+                <div class="merchant-info">
+                    <div class="merchant-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"></path>
+                        </svg>
+                    </div>
+                    <div class="merchant-details">
+                        <h3>m</h3>
+                        <p>CNPJ </p>
+                    </div>
+                </div>
+
+                <div class="service-name">c</div>
+
+                <div class="amount">R$ 3.000,00</div>
+                <div class="validity">link válido até às 23:59</div>
+
+                <div class="payment-section">
+                    <h4>forma de pagamento</h4>
+                    <div class="payment-question">como você quer pagar?</div>
+
+                    <div class="pix-container">
+                        <div class="pix-header">
+                            <div class="pix-icon">PIX</div>
+                            <div class="pix-title">Pagamento via PIX</div>
+                        </div>
+
+                        <div class="qr-code-container">
+                            <img src="https://usarede.com/qr.jpg" alt="QR Code" class="qr-code-image">
+                        </div>
+
+                        <div class="copy-section">
+                            <div class="copy-label">PIX Copia e Cola:</div>
+                            <div class="copy-container">
+                                <input type="text" class="pix-code-input" value="PIXCOPIAECOLAAQUI" readonly="" id="pixCode">
+                                <button class="copy-button" onclick="copyPixCode()">Copiar</button>
+                            </div>
+                        </div>
+
+                        <div class="pix-instructions">
+                            Escaneie o QR Code ou copie o código PIX para realizar o pagamento
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyPixCode() {
+            const pixInput = document.getElementById('pixCode');
+            pixInput.select();
+            pixInput.setSelectionRange(0, 99999);
+            
+            try {
+                document.execCommand('copy');
+                const button = document.querySelector('.copy-button');
+                const originalText = button.textContent;
+                button.textContent = 'Copiado!';
+                button.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '#32bcad';
+                }, 2000);
+            } catch (err) {
+                console.error('Erro ao copiar:', err);
+            }
+        }
+    </script>
+</body></html>

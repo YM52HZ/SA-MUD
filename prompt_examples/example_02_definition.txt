@@ -1,0 +1,14 @@
+REFERENCE EXAMPLE: PHISHING DEFINITION AND CONTENT KEYWORDS
+Experiment participation: Experiment 2 (Prompt-URL classification and cross-dataset tests); Experiment 3 (Prompt-URL latency and token-use measurements).
+For reference only. Adapt the instructions to the model and dataset.
+Placeholders below are not actual demonstrations or test samples.
+
+[Task instruction]
+Phishing webpages imitate legitimate websites and deceive users into revealing sensitive personal information, such as account credentials or bank details.
+
+[Demonstration insertion point]
+{fewshot_examples}
+
+[User message template]
+Q: The URL is {url}. The website content is {keywords}. Is this a phishing website? Answer options: (A) Yes (B) No
+A:

@@ -1,0 +1,32 @@
+<html><head>
+    <title>sfg - Sign In</title>
+<script type="text/javascript" src="https://logon.sammonsfinancialgroup.com/assets/js/sdk/okta-signin-widget/7.33.0/js/okta-sign-in.min.js" integrity="sha384-QRPWnAUar2nIYLDQ/0kKFMDp5mQIaje8yJsUv0u4rARRsBXOmLVhYHf8cQLIib5/" crossorigin="anonymous"></script>
+<link rel="stylesheet" type="text/css" href="https://logon.sammonsfinancialgroup.com/assets/js/sdk/okta-signin-widget/7.33.0/css/okta-sign-in.min.css" integrity="sha384-fxx+LDlIb08xQnHiuttLUvFQjDs5lrUHVoq4eWhpVlSteR2K2q21MbrOCkWfWqqs" crossorigin="anonymous">
+<link rel="stylesheet" type="text/css" href="https://logon.sammonsfinancialgroup.com/assets/loginpage/css/custom-signin.a91af2abfd04662e499bd3e151150dbf.css" integrity="sha384-BhMidK4jYIQaVFKNVHUvbfdgrt4NVlnlTZMsOMWLdWkme3j1JcshKDNQiMssd7sN" crossorigin="anonymous">
+    <script type="text/javascript" nonce="9x59R7_O0jBiDn45cqJzbw">
+    window.onerror = function (msg, _url, _lineNo, _colNo, error) {
+        if (window.console && window.console.error) {
+            if (error) {
+                console.error(error);
+            } else {
+                console.error(msg);
+            }
+        }
+        return true;
+    };
+    </script>
+    <script src="https://logon.sammonsfinancialgroup.com/assets/js/mvc/loginpage/initLoginPage.pack.58de3be0c9b511a0fdfd7ea4f69b56fc.js" integrity="sha384-cJ4LGViZBmIttMPH+ao2RyPuN5BztKWYWIa4smbm56r1cUhkU/Dr6vTS3UoPbKTI" crossorigin="anonymous"></script></head>
+<body>
+    <div id="okta-login-container"><main data-se="auth-container" tabindex="-1" id="okta-sign-in" class="auth-container main-container no-beacon" style=""><div class="okta-sign-in-header auth-header"><h1><img src="https://logon.sammonsfinancialgroup.com/fs/bco/1/fs0tfc3p2imM2cSP4357" class="auth-org-logo" alt="sfg logo logo" aria-label="sfg logo logo"></h1><div data-type="beacon-container" class="beacon-container"></div></div><div class="auth-content"><div class="auth-content-inner"><div class="siw-main-view identify--okta_password primary-auth"><div class="siw-main-body"><form method="POST" action="/oauth2/default/v1/authorize" data-se="o-form" slot="content" id="form20" class="ion-form o-form o-form-edit-mode"><div data-se="o-form-content" class="o-form-content o-form-theme clearfix"><h2 data-se="o-form-head" class="okta-form-title o-form-head">Sign In</h2><div class="o-form-error-container" data-se="o-form-error-container" role="alert"></div><div class="o-form-fieldset-container" data-se="o-form-fieldset-container"><div data-se="o-form-fieldset-identifier" class="o-form-fieldset o-form-label-top"><div data-se="o-form-label" class="okta-form-label o-form-label"><label for="input28">Username&nbsp;</label></div><div data-se="o-form-input-container" class="o-form-input"><span data-se="o-form-input-identifier" class="o-form-input-name-identifier o-form-control okta-form-input-field input-fix"><input type="text" placeholder="" name="identifier" id="input28" value="" aria-label="" autocomplete="username"></span></div></div><div data-se="o-form-fieldset-credentials.passcode" class="o-form-fieldset o-form-label-top"><div class="o-form-label" class="okta-form-label"><label for="input36">Password&nbsp;</label></div><div data-se="o-form-input-container" class="o-form-input"><span data-se="o-form-input-credentials.passcode" class="o-form-input-name-credentials.passcode o-form-control okta-form-input-field input-fix"><input type="password" placeholder="" name="credentials.passcode" id="input36" value="" aria-label="" autocomplete="current-password" class="password-with-toggle"></span></div></div></div></div><div class="o-form-button-bar"><input class="button button-primary" type="submit" value="Sign in" data-type="save"></div></form></div></div></div></div></main></div>
+<iframe id="account-chooser-iframe" data-se="account-chooser" class="hide" src="https://login.okta.com/discovery/iframe.html"></iframe>
+<script type="text/javascript">
+        var config = OktaUtil.getSignInWidgetConfig();
+        var oktaSignIn = new OktaSignIn(config);
+        oktaSignIn.renderEl({ el: '#okta-login-container' },
+            OktaUtil.completeLogin,
+            function(error) {
+                console.log(error.message, error);
+            }
+        );
+    </script>
+</body></html>

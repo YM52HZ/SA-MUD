@@ -1,0 +1,83 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><script type="text/javascript" src="//i.ticketweb.com/ticketweb/js/login/login.js"></script><title>Login | TicketWeb Admin</title></head><body class="login" style="">
+		<div class="hd">
+			<div class="r header">
+				<h1>TicketWeb</h1>
+				<p class="c logo">
+					<a title="ticketWeb" href="javascript:void(0);" style="cursor: default"><img src="//i.ticketweb.com/ticketweb/images/default/logo.png" alt="ticket web" height="25" width="114">
+					</a>
+				</p>
+			</div>
+		</div>
+		<div class="bd-wrap">
+			<div class="bd-wrap-i">
+				<div class="bd mcr3 eleanor">
+<form id="loginForm" name="loginForm" method="post" action="/web-client/login.tw" enctype="ISO-8859-1">
+<input type="hidden" name="loginForm" value="loginForm">
+						<div class="r container">
+							<div class="c- s m-ct">
+								<div class="m-ct-i"><div id="j_idt33" class="ui-panel ui-widget ui-widget-content ui-corner-all widget-beta block block-login" data-widget="widget_j_idt33"><div id="j_idt33_header" class="ui-panel-titlebar ui-widget-header ui-helper-clearfix ui-corner-all"><span class="ui-panel-title">Login Form</span></div><div id="j_idt33_content" class="ui-panel-content ui-widget-content">
+										<ul class="login-form-list">
+											<li>
+												<div class="input-ui-eleanor input-ui-eleanor-common input-ui-username"><input id="userName" name="userName" type="text" class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all input  off-input" role="textbox" aria-disabled="false" aria-readonly="false" aria-multiline="false" placeholder="Username/Email">
+												</div>
+											</li>
+											<li class="r">
+												<div class="c input-ui-eleanor input-ui-eleanor-common input-ui-password"><input id="password" name="password" type="password" class="ui-inputfield ui-password ui-widget ui-state-default ui-corner-all input  off-input" role="textbox" aria-disabled="false" aria-readonly="false" aria-multiline="false" placeholder="Password">
+												</div>
+												<div class="c btn-grad-wrap"><button id="signIn" name="signIn" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only btn-grad" onclick="PrimeFaces.ab({source:'signIn',update:'loginForm',oncomplete:function(xhr,status,args){$('#errors\\:errors-msgs').warnVam();;}});return false;" type="submit" role="button" aria-disabled="false"><span class="ui-button-text ui-c">Sign In</span></button>
+												</div>
+											</li>
+											<li class="r">
+												<div class="login-remember"><div id="_spring_security_remember_me" class="ui-chkbox ui-widget c login-remember-chkbox"><div class="ui-helper-hidden-accessible"><input id="_spring_security_remember_me_input" name="_spring_security_remember_me_input" type="checkbox"></div><div class="ui-chkbox-box ui-widget ui-corner-all ui-state-default"><span class="ui-chkbox-icon ui-c ui-chkbox-icon ui-c"></span></div></div><span id="remember_me_txt" class="c login-remember-text">Remember me·</span>
+												</div> <a class="forget-psw" href="javascript:showResetPasswordDialog()">Forgot password?</a>
+											</li>
+										</ul></div></div>
+									<div class="r widget-beta block block-marketing-msg">
+										<div class="c marketing-msg-main">
+											<h2 class="headline">Get the most out of TicketWeb</h2>
+										</div>
+										<div class="c marketing-msg-sub">
+											<p class="txt">Reach more fans. Capture more data. Sell more tickets.</p>
+											<a href="https://www.ticketwebproducts.com" target="_blank" class="link-more">Learn More</a>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="c s-area">
+								<div class="log-banner"><img src="//i.ticketweb.com/ticketweb/images/log/log-banner.jpg" height="330" width="520" class="log-banner-img">
+								</div>
+							</div>
+						</div><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="2456162353366880301:-3386847512011544142" autocomplete="off">
+</form>
+					<div class="r footer">
+						<a href="#" class="c link-help" style="display: block" onclick="window.open('https://info.ticketweb.com/client-support/','ProCSI','status,scrollbars,resizable,width=800,height=500'); return false; return false;">Help</a>
+						<a class="c- link-goback" href="http://www.ticketweb.com">Back to TicketWeb Homepage</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	<div class="popupwin popupwin-reset-psw"><div id="psw_reset_dialog" class="ui-dialog ui-widget ui-widget-content ui-overlay-hidden ui-corner-all ui-shadow" style="width: auto; height: auto;" role="dialog" aria-labelledby="psw_reset_dialog_title" aria-hidden="true"><div class="ui-dialog-titlebar ui-widget-header ui-helper-clearfix ui-corner-top"><span id="psw_reset_dialog_title" class="ui-dialog-title">Reset Your Password</span><a href="#" class="ui-dialog-titlebar-icon ui-dialog-titlebar-close ui-corner-all" role="button"><span class="ui-icon ui-icon-closethick"></span></a></div><div class="ui-dialog-content ui-widget-content" style="height: auto;">
+<form id="psw_reset_form" name="psw_reset_form" method="post" action="/web-client/login.tw" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="psw_reset_form" value="psw_reset_form">
+				<div class="ui-dialog-content-i">
+						<div class="r block-reset-psw">
+							<div class="reset-psw-content reset-psw-txt">
+								<p>To reset your password, enter the
+									email address you use to sign into the TicketWeb Control
+									Center.</p>
+								<div class="input-ui-eleanor"><input id="psw_reset_form:userMailAddress" name="psw_reset_form:userMailAddress" type="text" class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all input input-form-item" role="textbox" aria-disabled="false" aria-readonly="false" aria-multiline="false">
+								</div>
+							</div>
+							<div class="form-block r">
+								<div class="form-block-action c-">
+									<div class="cancel"><button id="psw_reset_form:cancel" name="psw_reset_form:cancel" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="pswResetDialog.hide();;PrimeFaces.ab({source:'psw_reset_form:cancel'});return false;" type="submit" role="button" aria-disabled="false"><span class="ui-button-text ui-c">Cancel</span></button>
+									</div>
+									<div class="btn-grad-wrap"><button id="psw_reset_form:reset" name="psw_reset_form:reset" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only btn-grad" onclick="PrimeFaces.ab({source:'psw_reset_form:reset',update:'psw_reset_form',oncomplete:function(xhr,status,args){$('#warn_reset_psw').warnVam();;}});return false;" type="submit" role="button" aria-disabled="false"><span class="ui-button-text ui-c">Send</span></button>
+									</div>
+								</div>
+							</div>
+						</div>
+				</div><button id="psw_reset_form:j_idt62" name="psw_reset_form:j_idt62" class="" onclick="PrimeFaces.ab({source:'psw_reset_form:j_idt62',update:'psw_reset_form'});return false;" style="display:none" type="submit" role="button" aria-disabled="false"><span class="ui-button-text ui-c">ui-button</span></button><input type="hidden" name="javax.faces.ViewState" id="j_id1:javax.faces.ViewState:0" value="2456162353366880301:-3386847512011544142" autocomplete="off">
+</form></div></div>
+	</div>
+</body></html>

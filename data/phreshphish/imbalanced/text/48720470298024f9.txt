@@ -1,0 +1,278 @@
+<html class="bd-can-hover cl-not-small-viewport cl-landscape js canvas draggable fileAPI geolocation matchMedia picture pushState placeholder no-touchCapable transitions cl-home-page"><head>
+    
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta property="og:site_name" content="craigslist">
+	<meta name="twitter:card" content="preview">
+	<meta property="og:title" content="craigslist: show low jobs, apartments, for sale, services, community, and events">
+	<meta name="description" content="craigslist provides local classifieds and forums for jobs, housing, for sale, services, local community, and events">
+	<meta property="og:description" content="craigslist provides local classifieds and forums for jobs, housing, for sale, services, local community, and events">
+	<meta property="og:url" content="https://showlow.craigslist.org">
+	<meta name="geo.position" content="34.254200;-110.029999">
+	<meta name="ICBM" content="34.254200, -110.029999">
+	<title>craigslist: show low jobs, apartments, for sale, services, community, and events</title>
+	<link rel="canonical" href="https://showlow.craigslist.org">
+	<script type="application/ld+json" id="">
+    {"@context":"https://schema.org/","name":"show low, AZ Craigslist","@type":"WebSite","url":"https://showlow.craigslist.org","potentialAction":{"target":"https://showlow.craigslist.org/search/?query={search_term_string}","@type":"SearchAction","query-input":"required name=search_term_string"}}
+</script>
+
+
+
+    <meta name="google-site-verification" content="Ie0Do80edB2EurJYj-bxqMdX7zkMjx_FnjtQp_XMFio">
+    <meta name="msvalidate.01" content="3402AB8563AB1E080501C21306FE7811">
+
+    <link rel="icon" href="/favicon.ico" id="favicon">
+
+
+
+
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+
+        #no-js {
+            position: fixed;
+            z-index: 100000;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            overflow:auto;
+            margin: 0;
+            background: transparent;
+        }
+
+        #no-js h1 {
+            margin: 0;
+            padding: .5em;
+            color: #00E;
+            background-color: #cccccc;
+        }
+
+        #no-js  p {
+            margin: 1em;
+        }
+
+        .no-js header,
+        .no-js form,
+        .no-js .tsb,
+        .unsupported-browser header,
+        .unsupported-browser form,
+        .unsupported-browser .tsb {
+            display: none;
+        }
+
+        #curtain {
+            display: none;
+            position: fixed;
+            z-index: 9000;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: transparent;
+        }
+
+        .show-curtain #curtain {
+            display: block;
+        }
+
+        #curtain .cover,
+        #curtain .content {
+            position: absolute;
+            display: block;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: 0;
+            padding: 0;
+            border: 0;
+        }
+
+        #curtain .cover {
+            z-index: 1;
+            background-color: white;
+        }
+
+        .show-curtain #curtain .cover {
+            opacity: 0.7;
+        }
+
+        .show-curtain.clear #curtain .cover {
+            opacity: 0;
+        }
+
+        .show-curtain.opaque #curtain .cover {
+            opacity: 1;
+        }
+
+        #curtain .content {
+            z-index: 2;
+            background: transparent;
+            color: #00E;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .unrecoverable #curtain .content,
+        .unsupported-browser #curtain .content {
+            display: block;
+            align-items: start;
+        }
+
+        #curtain h1 {
+            margin: 0;
+            padding: .5em;
+            background-color: #cccccc;
+        }
+
+        #curtain  p {
+            margin: 1em;
+            color: black;
+        }
+
+        .pacify #curtain .icom-:after {
+            content: "\eb23";
+        }
+
+        #curtain .text {
+            display: none;
+        }
+
+        .loading #curtain .text.loading,
+        .reading #curtain .text.reading,
+        .writing #curtain .text.writing,
+        .saving #curtain .text.saving,
+        .searching #curtain .text.searching,
+        .unrecoverable #curtain .text.unrecoverable,
+        .message #curtain .text.message {
+            display: block;
+        }
+
+        .unrecoverable #curtain .text.unrecoverable {
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(359deg);
+            }
+        }
+
+        .pacify #curtain .icom- {
+            font-size: 3em;
+            animation: rotate 2s infinite linear;
+        }
+    </style>
+
+
+    
+     
+     <script src="https://www.craigslist.org/static/www/fe1141f8afb66937ffbab164eb475119c480fc7b.js" crossorigin="anonymous"></script>
+     <script>
+         window.cl.init(
+             'https://www.craigslist.org/static/www/',
+             '',
+             'www',
+             'homePage',
+             {
+'actionLinks': {"favorites":"favorites","account":"account","post ad":"post"},
+'allText': "all",
+'areaID': "651",
+'categoryNames': {"ccc":"community","bbb":"services","rrr":"resumes","sss":"for sale","hhh":"housing","eee":"events","jjj":"jobs","ggg":"gigs"},
+'defaultLocale': "en_US",
+'loc': {"lat":"34.254200","lon":"-110.029999"},
+'locString': "show low, AZ",
+'maptileBaseUrl': "//map{s}.craigslist.org/t09/{z}/{x}/{y}.png",
+'noResults': "no results found for",
+'searchcountBaseUrl': "https://sapi.craigslist.org/web/v8/categories/count?lang=en",
+'whereAmI': {"subareaId":0,"nearbyAreas":[{"country":"US","id":50,"hostname":"albuquerque","abbr":"abq","name":"albuquerque","lat":"35.084400","lon":"-106.651001","description":"albuquerque","subareas":[],"region":"NM"},{"region":"NM","subareas":[],"description":"farmington, NM","lon":"-108.218002","id":568,"abbr":"fnm","hostname":"farmington","name":"farmington, NM","country":"US","lat":"36.728100"},{"lon":"-111.651001","subareas":[],"description":"flagstaff / sedona","region":"AZ","lat":"35.198101","country":"US","hostname":"flagstaff","abbr":"flg","name":"flagstaff","id":244},{"country":"US","id":334,"hostname":"lascruces","name":"las cruces","abbr":"lcr","lat":"32.319698","lon":"-106.764999","subareas":[],"region":"NM","description":"las cruces, NM"},{"lon":"-112.072998","region":"AZ","subareas":[{"abbr":"cph","name":"central/south phx","id":1,"lon":"-112.043821","lat":"33.482379","description":"central/south phx"},{"id":2,"name":"east valley","abbr":"evl","description":"east valley","lat":"33.408607","lon":"-111.864512"},{"name":"phx north","abbr":"nph","id":3,"lat":"33.615521","description":"phx north","lon":"-112.057061"},{"lat":"33.540696","description":"west valley","lon":"-112.214726","name":"west valley","abbr":"wvl","id":4}],"description":"phoenix, AZ","lat":"33.448299","country":"US","id":18,"hostname":"phoenix","name":"phoenix","abbr":"phx"},{"lon":"-112.468002","subareas":[],"region":"AZ","description":"prescott, AZ","lat":"34.540001","country":"US","id":419,"hostname":"prescott","abbr":"prc","name":"prescott"},{"country":"US","hostname":"sierravista","name":"sierra vista","abbr":"fhu","id":468,"lat":"31.554399","lon":"-110.303001","subareas":[],"region":"AZ","description":"sierra vista, AZ"},{"name":"tucson","hostname":"tucson","abbr":"tus","id":57,"country":"US","lat":"32.221699","subareas":[],"region":"AZ","description":"tucson, AZ","lon":"-110.926003"}],"searchLocation":0,"area":{"country":"US","hostname":"showlow","abbr":"sow","name":"show low","id":651,"lat":"34.254200","lon":"-110.029999","subareas":[],"region":"AZ","description":"sh
+s="bka" data-cat="bka"><span class="txt">books<sup class="c"></sup></span></a></li>
+<li><a href="/search/bfa" class="bfa" data-cat="bfa"><span class="txt">business<sup class="c"></sup></span></a></li>
+<li><a href="/search/cta" class="cta" data-cat="cta"><span class="txt">cars+trucks<sup class="c"></sup></span></a></li>
+<li><a href="/search/ema" class="ema" data-cat="ema"><span class="txt">cds/dvd/vhs<sup class="c"></sup></span></a></li>
+<li><a href="/search/moa" class="moa" data-cat="moa"><span class="txt">cell phones<sup class="c"></sup></span></a></li>
+<li><a href="/search/cla" class="cla" data-cat="cla"><span class="txt">clothes+acc<sup class="c"></sup></span></a></li>
+<li><a href="/search/cba" class="cba" data-cat="cba"><span class="txt">collectibles<sup class="c"></sup></span></a></li>
+<li><a href="/search/syp" class="syp" data-cat="syp"><span class="txt">computer parts<sup class="c"></sup></span></a></li>
+<li><a href="/search/sya" class="sya" data-cat="sya"><span class="txt">computers<sup class="c"></sup></span></a></li>
+<li><a href="/search/ela" class="ela" data-cat="ela"><span class="txt">electronics<sup class="c"></sup></span></a></li>
+</ul>
+<ul id="sss1" class="mc">
+<li><a href="/search/gra" class="gra" data-cat="gra"><span class="txt">farm+garden<sup class="c"></sup></span></a></li>
+<li><a href="/search/zip" class="zip" data-cat="zip"><span class="txt">free<sup class="c"></sup></span></a></li>
+<li><a href="/search/fua" class="fua" data-cat="fua"><span class="txt">furniture<sup class="c"></sup></span></a></li>
+<li><a href="/search/gms" class="gms" data-cat="gms"><span class="txt">garage sale<sup class="c"></sup></span></a></li>
+<li><a href="/search/foa" class="foa" data-cat="foa"><span class="txt">general<sup class="c"></sup></span></a></li>
+<li><a href="/search/hva" class="hva" data-cat="hva"><span class="txt">heavy equip<sup class="c"></sup></span></a></li>
+<li><a href="/search/hsa" class="hsa" data-cat="hsa"><span class="txt">household<sup class="c"></sup></span></a></li>
+<li><a href="/search/jwa" class="jwa" data-cat="jwa"><span class="txt">jewelry<sup class="c"></sup></span></a></li>
+<li><a href="/search/maa" class="maa" data-cat="maa"><span class="txt">materials<sup class="c"></sup></span></a></li>
+<li><a href="/search/mpa" class="mpa" data-cat="mpa"><span class="txt">motorcycle parts<sup class="c"></sup></span></a></li>
+<li><a href="/search/mca" class="mca" data-cat="mca"><span class="txt">motorcycles<sup class="c"></sup></span></a></li>
+<li><a href="/search/msa" class="msa" data-cat="msa"><span class="txt">music instr<sup class="c"></sup></span></a></li>
+<li><a href="/search/pha" class="pha" data-cat="pha"><span class="txt">photo+video<sup class="c"></sup></span></a></li>
+<li><a href="/search/rva" class="rva" data-cat="rva"><span class="txt">rvs+camp<sup class="c"></sup></span></a></li>
+<li><a href="/search/sga" class="sga" data-cat="sga"><span class="txt">sporting<sup class="c"></sup></span></a></li>
+<li><a href="/search/tia" class="tia" data-cat="tia"><span class="txt">tickets<sup class="c"></sup></span></a></li>
+<li><a href="/search/tla" class="tla" data-cat="tla"><span class="txt">tools<sup class="c"></sup></span></a></li>
+<li><a href="/search/taa" class="taa" data-cat="taa"><span class="txt">toys+games<sup class="c"></sup></span></a></li>
+<li><a href="/search/tra" class="tra" data-cat="tra"><span class="txt">trailers<sup class="c"></sup></span></a></li>
+<li><a href="/search/vga" class="vga" data-cat="vga"><span class="txt">video gaming<sup class="c"></sup></span></a></li>
+<li><a href="/search/waa" class="waa" data-cat="waa"><span class="txt">wanted<sup class="c"></sup></span></a></li>
+<li><a href="/search/wta" class="wta" data-cat="wta"><span class="txt">wheels+tires<sup class="c"></sup></span></a></li>
+</ul>
+</div>
+</div>
+
+            </div>
+            <div class="jobs">
+                
+        <div id="jjj" class="col">
+        <h3 class="ban"><a href="/search/jjj" class="jjj" data-alltitle="all jobs" data-cat="jjj"><span class="txt">jobs<sup class="c"></sup></span></a></h3>
+        <div class="cats">
+        <ul id="jjj0">
+<li><a href="/search/acc" class="acc" data-cat="acc"><span class="txt">accounting+finance<sup class="c"></sup></span></a></li>
+<li><a href="/search/ofc" class="ofc" data-cat="ofc"><span class="txt">admin / office<sup class="c"></sup></span></a></li>
+<li><a href="/search/egr" class="egr" data-cat="egr"><span class="txt">arch / engineering<sup class="c"></sup></span></a></li>
+<li><a href="/search/med" class="med" data-cat="med"><span class="txt">art / media / design<sup class="c"></sup></span></a></li>
+<li><a href="/search/sci" class="sci" data-cat="sci"><span class="txt">biotech / science<sup class="c"></sup></span></a></li>
+<li><a href="/search/bus" class="bus" data-cat="bus"><span class="txt">business / mgmt<sup class="c"></sup></span></a></li>
+<li><a href="/search/csr" class="csr" data-cat="csr"><span class="txt">customer service<sup class="c"></sup></span></a></li>
+<li><a href="/search/edu" class="edu" data-cat="edu"><span class="txt">education<sup class="c"></sup></span></a></li>
+<li><a href="/search/etc" class="etc" data-cat="etc"><span class="txt">etc / misc<sup class="c"></sup></span></a></li>
+<li><a href="/search/fbh" class="fbh" data-cat="fbh"><span class="txt">food / bev / hosp<sup class="c"></sup></span></a></li>
+<li><a href="/search/lab" class="lab" data-cat="lab"><span class="txt">general labor<sup class="c"></sup></span></a></li>
+<li><a href="/search/gov" class="gov" data-cat="gov"><span class="txt">government<sup class="c"></sup></span></a></li>
+<li><a href="/search/hum" class="hum" data-cat="hum"><span class="txt">human resources<sup class="c"></sup></span></a></li>
+<li><a href="/search/lgl" class="lgl" data-cat="lgl"><span class="txt">legal  /  paralegal<sup class="c"></sup></span></a></li>
+<li><a href="/search/mnu" class="mnu" data-cat="mnu"><span class="txt">manufacturing<sup class="c"></sup></span></a></li>
+<li><a href="/search/mar" class="mar" data-cat="mar"><span class="txt">marketing / pr / ad<sup class="c"></sup></span></a></li>
+<li><a href="/search/hea" class="hea" data-cat="hea"><span class="txt">medical / health<sup class="c"></sup></span></a></li>
+<li><a href="/search/npo" class="npo" data-cat="npo"><span class="txt">nonprofit sector<sup class="c"></sup></span></a></li>
+<li><a href="/search/rej" class="rej" data-cat="rej"><span class="txt">real estate<sup class="c"></sup></span></a></li>
+<li><a href="/search/ret" class="ret" data-cat="ret"><span class="txt">retail / wholesale<sup class="c"></sup></span></a></li>
+<li><a href="/search/sls" class="sls" data-cat="sls"><span class="txt">sales / biz dev<sup class="c"></sup></span></a></li>
+<li><a href="/search/spa" class="spa" data-cat="spa"><span class="txt">salon / spa / fitness<sup class="c"></sup></span></a></li>
+<li><a href="/search/sec" class="sec" data-cat="sec"><span class="txt">security<sup class="c"></sup></span></a></li>
+<li><a href="/search/trd" class="trd" data-cat="trd"><span class="txt">skilled trade / craft<sup class="c"></sup></span></a></li>
+<li><a href="/search/sof" class="sof" data-cat="sof"><span class="txt">software / qa / dba<sup class="c"></sup></span></a></li>
+<li><a href="/search/sad" class="sad" data-cat="sad"><span class="txt">systems / network<sup class="c"></sup></span></a></li>
+<li><a href="/search/tch" class="tch" data-cat="tch"><span class="txt">technical support<sup class="c"></sup></span></a></li>
+<li><a href="/search/trp" class="trp" data-cat="trp"><span class="txt">transport<sup class="c"></sup></span></a></li>
+<li><a href="/search/tfr" class="tfr" data-cat="tfr"><span class="txt">tv / film / video<sup class="c"></sup></span></a></li>
+<li><a href="/search/web" class="web" data-cat="web"><span class="txt">web / info design<sup class="c"></sup></span></a></li>
+<li><a href="/search/wri" class="wri" data-cat="wri"><span class="txt">writing / editing<sup class="c"></sup></span></a></li>
+</ul>
+</div>

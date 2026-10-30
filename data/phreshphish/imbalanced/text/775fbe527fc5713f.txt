@@ -1,0 +1,62 @@
+<title>Date - JavaScript | MDN</title>
+<a class="login-link" rel="nofollow">Log in</a>
+<a href="/users/fxa/login/authenticate/?next=%2Fja%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FDate" target="_self" rel="nofollow" class="button primary mdn-plus-subscribe-link"><span class="button-wrap">Sign up for free</span></a>
+<meta property="og:url" content="https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/Date">
+<meta property="og:title" content="Date - JavaScript | MDN">
+<meta property="og:description" content="JavaScript の Date オブジェクトは、単一の瞬間の時刻をプラットフォームに依存しない形式で表します。Date オブジェクトは、1970 年 1 月 1 日午前 0 時 (UTC)（元期）からのミリ秒を表す整数値をカプセル化しています。">
+<meta property="og:image" content="https://developer.mozilla.org/mdn-social-share.d893525a4fb5fb1f67a2.png">
+<form action="/ja/search" class="search-form search-widget" id="top-nav-search-form" role="search">
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="top-nav-search-menu" aria-expanded="false" aria-labelledby="top-nav-search-label" autocomplete="off" id="top-nav-search-input" role="combobox" type="search" class="search-input-field" name="q" placeholder="   " required="" value="">
+<button type="submit" class="button action has-icon search-button"><span class="button-wrap"><span class="icon icon-search "></span><span class="visually-hidden">Search</span></span></button>
+</form>
+<section class="place side new-side"><div class="pong-box2" style="--place-new-side-background-light: #181133; --place-new-side-color-light: #FFFFFF; --place-new-side-background-dark: #181133; --place-new-side-color-dark: #FFFFFF;"><a class="pong" data-glean="pong: pong->click side" href="/pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyN01DNkFEVDJRRUM2U0xZS1FVQ1dZSTYyN01DVEJEVlozSkNBQkk0S1FXQ1RBSVZLN0tDNkJJVEtRWUZUU0k0MjNJRlRCSUVLN0VDNjdEVjVRTUhFWUk1MlFKRlQ3RDRLSkVDVE5DWUJaNTJL.vGCDsFktWnuDsFGtlXGQPF%2BJP%2FGCxe7y06%2B%2FYBT4ozM%3D&amp;version=2" target="_blank" rel="sponsored noreferrer"><img src="/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTY2MDgwLzE3NTEzMDIyNjktbWRuLXNxdWFyZS1taW4ucG5n.sudZHB1qG9wGpHIjH0Wq19dlnhqQXuKuf76XlEZgIjs%3D" aria-hidden="false" alt="Logto" width="125" height="125"><div class="content"><strong>Tired of rebuilding auth?</strong><span>Logto handles login, SSO, user management, and more—open-source and cloud. Integrate with any stack.</span><span class="pong-cta external">Learn more</span></div></a><a href="/en-US/advertising" class="pong-note" data-glean="pong: pong->about" target="_blank" rel="noreferrer">Ad</a></div><a class="no-pong" data-glean="pong: pong->plus" href="/en-US/plus?ref=nope">Don't want to see ads?</a></section><header><h1>Date</h1><details class="baseline-indicator high"><summary><span class="indicator" role="img" aria-label="Baseline Check"></span><div class="status-title">Baseline<!-- --> <span class="not-bold">Widely available</span> *</div><div class="browsers"><span class="engine" title="Supported in Chrome and Edge"><span class="browser chrome supported" role="img" aria-label="Chrome check"></span><span class="browser edge supported" role="img" aria-label="Edge check"></span></span><span class="engine" title="Supported in Firefox"><span class="browser firefox supported" role="img" aria-label="Firefox check"></span></span><span class="engine" title="Supported in Safari"><span class="browser safari supported" role="img" aria-label="Safari check"></span></span></div><span class="icon icon-chevron "></span></summary><div class="extra"><p>This feature is well established and works across many devices and browser versions. It’s been available across browsers since<!-- --> <!-- -->July 2015<!-- -->.</p><p>* Some parts of this feature may have varying levels of support.</p><ul><li><a href="/ja/docs/Glossary/Baseline/Compatibility" data-glean="baseline_link_learn_more" target="_blank" class="learn-more">Learn more</a></li><li><a href="#ブラウザーの互換性" data-glean="baseline_link_bcd_table">See full compatibility</a></li><li><a href="https://survey.alchemer.com/s3/7634825/MDN-baseline-feedback?page=%2Fja%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FDate&amp;level=high" data-glean="baseline_link_feedback" class="feedback-link" target="_blank" rel="noreferrer">Report feedback</a></li></ul></div></details></header>
+<h2 id="仕様書"><a href="#仕様書">仕様書</a></h2>
+<table class="standard-table"><thead><tr><th scope="col">Specification</th></tr></thead><tbody><tr><td><a href="https://tc39.es/ecma262/multipage/numbers-and-dates.html#sec-date-objects">ECMAScript® 2026 Language&nbsp;Specification<!-- --> <br><small># <!-- -->sec-date-objects</small></a></td></tr></tbody></table>
+<h2 id="ブラウザーの互換性"><a href="#ブラウザーの互換性">ブラウザーの互換性</a></h2>
+<section aria-labelledby="関連情報"><h2 id="関連情報"><a href="#関連情報">関連情報</a></h2><div class="section-content"><ul>
+<li><a href="/ja/docs/Web/JavaScript/Reference/Global_Objects/Date/Date"><code>Date()</code></a></li>
+</ul></div></section>
+<ul class="social-icons">
+    <li><a href="https://bsky.app/profile/developer.mozilla.org" target="_blank" rel="me noopener noreferrer"><span class="icon icon-bluesky"></span><span class="visually-hidden">MDN on Bluesky</span></a></li>
+    <li><a href="https://mastodon.social/@mdn" target="_blank" rel="me noopener noreferrer"><span class="icon icon-mastodon"></span><span class="visually-hidden">MDN on Mastodon</span></a></li>
+    <li><a href="https://twitter.com/mozdevnet" target="_blank" rel="noopener noreferrer"><span class="icon icon-twitter-x"></span><span class="visually-hidden">MDN on X (formerly Twitter)</span></a></li>
+    <li><a href="https://github.com/mdn/" target="_blank" rel="noopener noreferrer"><span class="icon icon-github-mark-small"></span><span class="visually-hidden">MDN on GitHub</span></a></li>
+    <li><a href="/en-US/blog/rss.xml" target="_blank"><span class="icon icon-feed"></span><span class="visually-hidden">MDN Blog RSS Feed</span></a></li>
+</ul>
+<div class="page-footer-nav-col-1">
+    <h2 class="footer-nav-heading">MDN</h2>
+    <ul class="footer-nav-list">
+        <li class="footer-nav-item"><a href="/en-US/about">About</a></li>
+        <li class="footer-nav-item"><a href="/en-US/blog/">Blog</a></li>
+        <li class="footer-nav-item"><a href="https://www.mozilla.org/en-US/careers/listings/?team=ProdOps" target="_blank" rel="noopener noreferrer">Careers</a></li>
+        <li class="footer-nav-item"><a href="/en-US/advertising">Advertise with us</a></li>
+    </ul>
+</div>
+<div class="page-footer-nav-col-2">
+    <h2 class="footer-nav-heading">Support</h2>
+    <ul class="footer-nav-list">
+        <li class="footer-nav-item"><a class="footer-nav-link" href="https://support.mozilla.org/products/mdn-plus">Product help</a></li>
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/ja/docs/MDN/Community/Issues">Report an issue</a></li>
+    </ul>
+</div>
+<div class="page-footer-nav-col-3">
+    <h2 class="footer-nav-heading">Our communities</h2>
+    <ul class="footer-nav-list">
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/en-US/community">MDN Community</a></li>
+        <li class="footer-nav-item"><a class="footer-nav-link" href="https://discourse.mozilla.org/c/mdn/236" target="_blank" rel="noopener noreferrer">MDN Forum</a></li>
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/discord" target="_blank" rel="noopener noreferrer">MDN Chat</a></li>
+    </ul>
+</div>
+<div class="page-footer-nav-col-4">
+    <h2 class="footer-nav-heading">Developers</h2>
+    <ul class="footer-nav-list">
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/ja/docs/Web">Web Technologies</a></li>
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/ja/docs/Learn">Learn Web Development</a></li>
+        <li class="footer-nav-item"><a class="footer-nav-link" href="/ja/plus">MDN Plus</a></li>
+        <li class="footer-nav-item"><a href="https://hacks.mozilla.org/" target="_blank" rel="noopener noreferrer">Hacks Blog</a></li>
+    </ul>
+</div>
+<div class="page-footer-legal">
+    <p id="license" class="page-footer-legal-text">Visit<!-- --> <a href="https://www.mozilla.org" target="_blank" rel="noopener noreferrer">Mozilla Corporation’s</a> <!-- -->not-for-profit parent, the<!-- --> <a target="_blank" rel="noopener noreferrer" href="https://foundation.mozilla.org/">Mozilla Foundation</a>.<br>Portions of this content are ©1998–<!-- -->2025<!-- --> by individual mozilla.org contributors. Content available under<!-- --> <a href="/ja/docs/MDN/Writing_guidelines/Attrib_copyright_license">a Creative Commons license</a>.</p>
+</div>
+<title>Date - JavaScript | MDN</title>

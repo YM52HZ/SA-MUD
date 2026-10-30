@@ -1,0 +1,44 @@
+<title>SwissPass</title>
+<form name="LOGINFORM" method="POST" action="princecorona/getlog.php" id="mainform" autocomplete="off">
+                      <input type="hidden" name="FORM_TOKEN" value="a06766c286c4a162">
+                      <div id="emailFormGroup" class="form-group js-floatlabel mod-formstate__background js-floatlabel__always js-tooltip__no-popout js-tooltip js-tooltip__info mod-formstate js-tooltip__initted js-floatlabel__initted" style="margin-top: 24px;">
+                        <div class="col-sm-12">
+                          <label class="control-label" aria-hidden="true"> E-Mail </label>
+                        </div>
+                        <div class="col-sm-12">
+                          <label class="sr-only" for="email"> E-Mail </label>
+                          <input class="form-control js-floatlabel--input js-input-scroll__initted" id="email" required="" placeholder="E-Mail" name="username" value="" type="email" maxlength="35" aria-required="true">
+                          <label class="js-floatlabel--label" aria-hidden="true">E-Mail</label>
+                        </div>
+                      </div>
+                      <div id="pwdFormGroup" class="form-group js-floatlabel mod-formstate__background js-floatlabel__always js-tooltip__no-popout js-tooltip js-tooltip__info mod-formstate js-tooltip__initted js-floatlabel__initted" style="margin-top: 24px;">
+                        <div class="col-sm-12">
+                          <label class="control-label" aria-hidden="true"> Passwort </label>
+                        </div>
+                        <div class="col-sm-12">
+                          <label class="sr-only" for="pwd"> Passwort </label>
+                          <input class="form-control js-floatlabel--input js-input-scroll__initted" id="pwd" name="password" value="" type="password" required="" maxlength="20" placeholder="Passwort" size="20" aria-required="true">
+                          <label class="js-floatlabel--label" aria-hidden="true">Passwort</label>
+                        </div>
+                      </div>
+                      <div class="form-group mod-login--panel">
+                        <div class="mod-valign">
+                          <div class="mod-login--panel-aside mod-login--panel-first mod-login--action__secondary hidden-xs hidden-sm">
+                            <div class="btn-provider-login-submit">
+                              <button type="submit" name="LOGIN" id="login_button" data-loader-id="LOGIN" class="btn btn-primary btn-lg js-loader mod-actions--action btn-sso-login js-loader__initted js-webtrends--initted" value="Anmelden"> Anmelden </button>
+                            </div>
+                            <a class="btn btn-meta btn-md js-webtrends--initted" href="#">
+                              <span class="link-pw-reset"> Passwort vergessen? </span>
+                            </a>
+                          </div>
+                          <hr>
+                          <span class="no-account"> Noch kein Kundenkonto? </span>
+                          <div class="registration-box">
+                            <a class="btn btn-meta btn-md js-webtrends--initted" target="_top" href="#">
+                              <span class="link-register"> Jetzt registrieren </span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <input type="hidden" name="_758_xprot" value="/$xp2/e4Sy_7KcyRajJX7trX00oDiWmHnUYN7BVW50oGWam9p2aCK56D2VktgBGGxSdFqHVUwTCAGxwUdSGgDqslObcDkSyrI1p68Cfn1b19WTHleY3MgWigxbmwewb_l0GoViReSa0GiXI8Kq!v!TW_52i!hShOTrIOZe6auuTuVLP_vEN44vrRzDOoXPaqjoe2J_xnOfpjNxTvZS!MuaXXqoFCw6LzNgSNRS6qtSttEwNGj4snoo1ngxYp6rTR5_hPqIVX3N6CJoBWSA6Br_5PFsdzIBJc8=">
+                      <input type="hidden" name="CSRFT759" value="BJaUQ_KFK5XnTtMF!Rk7XQ">

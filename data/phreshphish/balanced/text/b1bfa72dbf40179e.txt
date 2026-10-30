@@ -1,0 +1,105 @@
+以下是从提供的HTML中提取的：
+
+1. **标题**: Sign in to your account
+2. **字符集**: UTF-8
+3. **视口设置**: width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes
+4. **页面ID**: ConvergedSignIn
+5. **语言**: en-US
+6. **主要链接**:
+   - **登录URL**: https://login.microsoftonline.com/common/login
+   - **注册URL**: https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa
+   - **重置密码URL**: https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess
+   - **注销URL**: https://login.live.com/logout.srf?iframed_by=https%3a%2f%2flogin.microsoftonline.com
+7. **错误代码**: 50058
+8. **公司显示名称**: Microsoft Services
+9. **国家/地区**: US
+10. **用户界面风格**: 1001
+
+这些信息涵盖了页面的基本设置、主要功能链接和一些状态信息。
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msftauth.net/shared/1.0/content/js/ConvergedLogin_PCore_Rs7tMB_3QFRW_ArXlMd2Ag2.js" integrity="sha384-dYYFWi8jAzwoIAB05lC6sf0oYkq8CLgzLyV/XH5r2fZjcgxwGGm66d2cwQocY6j8" nonce="QAxkc2c6XQnb8uXwgTmAeQ"></script>
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msftauth.net/ests/2.1/content/cdnbundles/ux.converged.login.strings-en.min_qgq4-j9fyzcexrzp9a5a6g2.js" nonce="QAxkc2c6XQnb8uXwgTmAeQ"></script>
+<form name="f1" id="i0281" novalidate="novalidate" spellcheck="false" method="post" target="_top" autocomplete="off" data-bind="visible: !isLoginPageHidden(), autoSubmit: forceSubmit, attr: { action: postUrl }, ariaHidden: !!activeDialog(), css: { 'provide-min-height': svr.fUseMinHeight }" action="https://login.microsoftonline.com/common/login" class="provide-min-height">
+    <input type="hidden" name="ps" data-bind="value: postedLoginStateViewId" value="">
+    <input type="hidden" name="psRNGCDefaultType" data-bind="value: postedLoginStateViewRNGCDefaultType" value="">
+    <input type="hidden" name="psRNGCEntropy" data-bind="value: postedLoginStateViewRNGCEntropy" value="">
+    <input type="hidden" name="psRNGCSLK" data-bind="value: postedLoginStateViewRNGCSLK" value="">
+    <input type="hidden" data-bind="attr: { name: svr.sCanaryTokenName }, value: svr.canary" name="canary" value="rPZSSIYrk7vQ9F0fc8tUtF2Ij7LVmGEYYp6yaRBEzuE=2:1:CANARY:9dq9iXHXYecVexXvqkVHRID/NSdUsRcHZWlFhpIQTxY=">
+    <input type="hidden" name="ctx" data-bind="value: ctx" value="rQQIARAAjZFPaNNgGMaTpqtd3Vy3wRRPpQ4RXdIkTf-kMmHtujW1W7e265qKjG_Jl_Zr829Juq2dw6sgyI6yiyJe3GkMkSEKO3jaaRdBdtGj7CCyg-xoi1cF4eXhfeB3eJ_38Xk4imEp-jbRlcQ4z_D8qsLSJGDCCskxdIyMR2SJpFmG4WLxGFS4uDXi8795Vwr_UvtuX339IYlGnz7bxccsoMuGRmlAopC-gSipa0x1D79RdxzTToRCRstRDaNJGYqCJBiORnpISANIDR3i-AmOf8fxPdc4zfDxsBRRyCgNWDIWDsdIIPMyycicxNE8gKsSfeoayk-1nDrbE8NCHXju8ioWqGlQd3YJE7azZjUlRIXG1Ga-VOuInbKWK4kbYklw5jv1plikufxyuZFbnotUS1PM3HSamWvUIvNtwRY0RpVn0yiv2wgsR-hqJVsXwwVzlY0swUpSFRoGkrRyE1SyqhheREqFntwjrv89ZS_iATFoWDWgow5wkKHbx8TUv-EQJUMFtFQnYJhQR3LAtAwFqTDQRVSkwxUgSdC2vxD4iRs_c4953f6Ba1gAu3WTJhJer8-P9dyFG3_V163p7lfh_seJe_n9w6PCo8dF7LgvZC1Ui0VBtJqx9UV-hlakuLPkzLBCI5Yra7NpUTSjbVBIpjut9CSbYHY8-I5n9MDT7yX8WJBILTDHniHNBirVsKlVy9iwofXTgz-5hL3v_5-mn_vwPd8dla6bZnteKJTE-CKXKlVTHRFNV5ucqOWSTLqYb-jrWTpjkHPivg8_uYyfDsR9HkkFSLNHqK3gnyesOEYT6sHEVnBTs1ckqbetA7UF7WDiQbB7avDh9vb20SB2ceXF2enbT5_Pf2TOhiZ4eY1HlUxFhFIZblbW15rlTEGYDs0X5SW7IGWqy-pM3RQWS5vi5L4f-9adYexi-KXrNw2">
+    <input type="hidden" name="hpgrequestid" data-bind="value: svr.sessionId" value="4b49df3b-2cbd-4f3e-b0b8-c0527c7f5300">
+    <input type="hidden" id="i0327" data-bind="attr: { name: svr.sFTName }, value: flowToken" name="flowToken" value="">
+</form>
+<img class="logo" role="img" pngsrc="https://aadcdn.msftauth.net/shared/1.0/content/images/microsoft_logo_ea19b2112f4dfd8e90b4505ef7dcb4f9.png" svgsrc="https://aadcdn.msftauth.net/shared/1.0/content/images/microsoft_logo_564db913a7fa0ca42727161c6d031bef.svg" data-bind="imgSrc, attr: { alt: str['MOBILE_STR_Footer_Microsoft'] }" src="https://aadcdn.msftauth.net/shared/1.0/content/images/microsoft_logo_564db913a7fa0ca42727161c6d031bef.svg" alt="Microsoft">
+<input type="submit" id="idSIButton9" class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary" data-report-event="Signin_Submit" data-report-trigger="click" data-report-value="Submit" data-bind="
+                attr: primaryButtonAttributes,
+                css: { 'high-contrast-overrides': svr.fUseHighContrastDetectionMode },
+                externalCss: {
+                    'button': true,
+                    'primary': true },
+                    value: primaryButtonText() || str['CT_PWD_STR_SignIn_Button_Next'],
+                    hasFocus: focusOnPrimaryButton,
+                    click: svr.fEnableLivePreview ?  function() { } : primaryButton_onClick,
+                    clickBubble: !svr.fEnableLivePreview,
+                    enable: isPrimaryButtonEnabled,
+                    visible: isPrimaryButtonVisible,
+                    preventTabbing: primaryButtonPreventTabbing" value="Next" data-report-attached="1">
+<input type="hidden" name="PPSX" data-bind="value: svr.sRandomBlob" value="">
+        <input type="hidden" name="NewUser" value="1">
+        <input type="hidden" name="FoundMSAs" data-bind="value: svr.sFoundMSAs" value="">
+        <input type="hidden" name="fspost" data-bind="value: svr.fPOST_ForceSignin ? 1 : 0" value="0">
+        <input type="hidden" name="i21" data-bind="value: wasLearnMoreShown() ? 1 : 0" value="0">
+        <input type="hidden" name="CookieDisclosure" data-bind="value: svr.fShowCookieBanner ? 1 : 0" value="0">
+        <input type="hidden" name="IsFidoSupported" data-bind="value: isFidoSupported() ? 1 : 0" value="1">
+        <input type="hidden" name="isSignupPost" data-bind="value: isSignupPost() ? 1 : 0" value="0">
+        <input type="hidden" name="DfpArtifact" data-bind="value: dfpResult()" value="">
+        <input type="hidden" name="i19" data-bind="value: timeOnPage" value="">
+    <div id="footer" role="contentinfo" data-bind="
+        externalCss: {
+            'footer': true,
+            'has-background': !$page.useDefaultBackground() &amp;&amp; $page.showFooter(),
+            'background-always-visible': $page.backgroundLogoUrl }" class="footer ext-footer">
+        <div data-bind="component: { name: 'footer-control',
+            publicMethods: $page.footerMethods,
+            params: {
+                serverData: svr,
+                useDefaultBackground: $page.useDefaultBackground(),
+                hasDarkBackground: $page.backgroundLogoUrl(),
+                showLinks: true,
+                showFooter: $page.showFooter(),
+                hideTOU: $page.hideTOU(),
+                termsText: $page.termsText(),
+                termsLink: $page.termsLink(),
+                hidePrivacy: $page.hidePrivacy(),
+                privacyText: $page.privacyText(),
+                privacyLink: $page.privacyLink() },
+            event: {
+                agreementClick: $page.footer_agreementClick,
+                showDebugDetails: $page.toggleDebugDetails_onClick } }">
+        <a id="ftrTerms" data-bind="
+            text: termsText,
+            href: termsLink,
+            click: termsLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://www.microsoft.com/en-US/servicesagreement/" class="footer-content ext-footer-content footer-item ext-footer-item">Terms of use</a>
+        <a id="ftrPrivacy" data-bind="
+            text: privacyText,
+            href: privacyLink,
+            click: privacyLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://privacy.microsoft.com/en-US/privacystatement" class="footer-content ext-footer-content footer-item ext-footer-item">Privacy &amp; cookies</a>
+        <a id="moreOptions" href="#" role="button" data-bind="
+        click: moreInfo_onClick,
+        ariaLabel: str['CT_STR_More_Options_Ellipsis_AriaLabel'],
+        attr: { 'aria-expanded': showDebugDetails().toString() },
+        hasFocusEx: focusMoreInfo(),
+        externalCss: {
+            'footer-content': true,
+            'footer-item': true,
+            'debug-item': true,
+            'has-background': !useDefaultBackground,
+            'background-always-visible': hasDarkBackground }" aria-label="Click here for troubleshooting information" aria-expanded="false" class="footer-content ext-footer-content footer-item ext-footer-item debug-item ext-debug-item">...</a>

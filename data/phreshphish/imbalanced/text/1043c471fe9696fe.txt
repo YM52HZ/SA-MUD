@@ -1,0 +1,701 @@
+<html><head class="at-element-marker">
+    
+
+    
+
+    
+    
+        
+            
+        
+    
+
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="cache-control" content="no-cache">
+    <meta http-equiv="expires" content="0">
+    <meta http-equiv="pragma" content="no-cache">
+    <title>VEC Support - Home</title>
+    <!--/* Include the site client libraries (loading only the CSS in the header, JS will be loaded in the footer)
+<sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="" /> */ -->
+<link rel="stylesheet" href="/business/support/vec/onlinehelp/clientlibs/clientlib-site.css" type="text/css">
+<link rel="stylesheet" href="https://www.verizon.com/etc/designs/vzwcom/gnav20/core.css" type="text/css">
+
+    
+<script type="text/javascript" async="" src="//munchkin.marketo.net/164/munchkin.js"></script><script type="text/javascript" async="" src="https://cdn.quantummetric.com/qscripts/quantum-vbg.js"></script><script type="text/javascript" src="/business/support/vec/onlinehelp/clientlibs/clientlib-site.js"></script>
+    
+
+    
+    
+        
+            
+        
+    
+
+
+
+
+
+
+
+
+<script src="//assets.adobedtm.com/96f174b1df1f/de183f121cf7/launch-0cd9be489aab.min.js" async=""></script>
+
+
+
+<script>
+    //Dynamic page Name
+
+     var pageurl = window.location.pathname.toLowerCase().slice(1).replace(/content\/vecsupportbase\/|content\/vecsupportbase\/en_US\/|business\/support\/vec\/onlinehelp\/|.html/gi,'').split('/').toString();
+
+     var fpageurl = pageurl.replace(/,/gi,' | ');
+
+
+</script>
+<script src="https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js" async=""></script><script src="https://cdn.transcend.io/cm/af523afb-87bf-43d8-8ebc-6050228586be/airgap.js?=v486586" data-ui="off" data-mutation-observer="off" data-replay="off" data-tamper-resist="off" data-sync-endpoint="https://www.verizon.com/vendor/transcend/vz/xdi.html"></script><script src="https://munchkin.marketo.net/munchkin.js" async=""></script><script>
+((document) => {
+	const enableTestingCookie = true;
+	const testingCookie = 'enable_nav_test';
+	const activeExperienceCookie = 'active_nav_experience';
+	const cookieVersion = 'v3';
+	const versionedTestingCookie = testingCookie + '-' + cookieVersion;
+	const versionedActiveExperienceCookie = activeExperienceCookie + '-' + cookieVersion;
+	const activeExperience = '';
+	const targetElementSelector = 'body';
+	const currentURL = new URL(window.location);
+	const isDebug = currentURL.searchParams.get('debug');
+
+	const getCookie = (name) => {
+		const value = '; ' + document.cookie;
+		const parts = value.split('; ' + name + '=');
+		if (parts.length === 2) return parts.pop().split(';').shift();
+	};
+
+	
+	const insertStyles = () => {
+		const styles = `
+			<style>								
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-primary-menu.gnav20-featured-card > .gnav20-sub-header-menu {
+						max-height: calc(100vh - 99px);
+						height: auto;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-primary-menu>.gnav20-sub-header-menu {
+						display: none;
+						padding: 86px 0 0;
+						height: auto;
+						transition: max-height .1s,padding-bottom .1s,border-bottom-color .1s;
+						transition-delay: .1s;
+						max-height: calc(100vh - 99px);
+					}
+				}
+				
+				@media (min-width: 1020px) and (max-height: 700px) {
+					#vz-gh20 div.vbg.gnav20-content-wrapper {
+						margin-top: 24px !important;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg.gnav20-content-wrapper {
+						max-width: 962px;
+						padding: 24px 0 32px 0 !important;
+						margin-top: 24px !important;
+						opacity: 1;
+						max-height: none;
+					}
+				}
+
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-desktop .gnav20-sub-header-menu>div {
+						position: relative;
+					}
+				}
+
+				#vz-gh20 .gnav20-desktop .gnav20-sub-header-menu>div {
+					position: relative;
+				}
+
+				@media (min-width: 1020px) and (max-height: 700px) {
+					#vz-gh20 div.gnav20-content-wrapper {
+						margin-top: 24px !important;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-submenu-column {
+						width: 278px;
+					}
+				}
+
+				#vz-gh20 .gnav20-featured-card-top-label {
+					padding-bottom: 16px;
+					white-space: initial;
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-featured-scroll-area {
+						width: 308px !important;
+					}
+				}
+				
+				@media (min-width: 1020px) and (max-height: 700px) {
+					#vz-gh20 .gnav20 .gnav20-new-design ul.gnav20-submenu-column li {
+						padding-top: 0 !important;
+					}
+				}
+				
+				@media (min-width: 1020px) and (max-height: 700px) {
+					#vz-gh20 .gnav20-primary-menu.gnav20-featured-card ul.gnav20-submenu-column li>a {
+						padding: 9px 0 12px 0;
+					}
+				}
+
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-L1>li>a {
+						z-index: auto;
+					}
+				}
+
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-submenu-column li>a {
+						width: 278px;
+					}
+				}
+
+				#vz-gh20 a {
+					transition: none;
+				}
+				
+				#vz-gh20 :after {
+					box-sizing: content-box;
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-L2-content-wrapper {
+						left: 342px;
+						width: auto;
+						z-index: auto;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-L2 {
+						animation: none;
+						display: block;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-L3 {
+						animation: none;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 div.vbg .gnav20-L3 {
+						left: 342px;
+					}
+				}
+				
+				/* overrides above */
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-nav-mask {
+						background: #000;
+						bottom: -770px;
+						height: 1000px;
+					}
+				}
+				
+				#vz-gh20 .gnav20-desktop .gnav20-sub-header-menu > div {
+					max-height: 770px;
+				}
+				
+				/* nav.css removal fix */
+				
+				div#vz-gh20::after {
+					visibility: hidden;
+					content: '';
+				}
+				
+				/* missing for nav.css pages */
+				
+				.gnav20 .gnav20-desktop .gnav20-primary-menu.gnav20-featured-card .gnav20-sub-header-menu .gnav20-nav-mask {
+				    position: absolute !important;
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-desktop .gnav20-sub-header-menu {
+						background: none;
+					}
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-desktop .gnav20-sub-header-menu::before {
+						content: "";
+						display: block;
+						position: absolute;
+						top: 15px;
+						right: 0;
+						bottom: 0;
+						left: 0;
+						background: #fff;
+					}
+				}
+				
+				#vz-gh20 .gnav20-desktop .gnav20-featured-card .gnav20-sub-header-menu::before {
+					top: 65px;
+				}
+				
+				@media (min-width: 1020px) {
+					#vz-gh20 .gnav20-nav-close {
+						display: none;
+					}
+				}
+			</style>
+		`;
+
+		document.head.insertAdjacentHTML('beforeend', styles);
+	};
+	
+	const addShopLevelOneMarkup = (item) => {
+		const shopMarkup = `
+			<div class="gnav20-navigation-item">
+				<div class="gnav20-primary-menu gnav20-grouping gnav20-featured-card">
+					<button id="gnav20-Shop-L1" aria-label="Shop Menu" class="gnav20-menu-label gnav20-menu-label-button gnav20-haschild" data-loc="Global Nav:Link:Shop" aria-expanded="false">Shop</button>
+					<button id="gnav20-Shop-L1-goback" aria-label="Shop Menu List" aria-expanded="false" class="gnav20-menu-label gnav20-menu-label-button gnav20-goback">Shop</button>
+					<a aria-hidden="true" class="gnav20-menu-label-link" tabindex="-1">Shop</a>
+					<div class="gnav20-sub-header-menu gnav20-sub-menu" style="display: none;">
+						<div class="gnav20-content-wrapper vbg">
+							<div class="gnav20-featured-card-top-label gnav20-column-highligh
+ted/" data-loc="Global Nav:Link:Internet:Internet Dedicated">Internet Dedicated</a>
+								</li>
+							
+								<li class="gnav20-bold-link">
+									<a href="https://www.verizon.com/business/products/internet/business-broadband/" data-loc="Global Nav:Link:Internet:Business Broadband">Business Broadband</a>
+								</li>
+							
+								<li class="gnav20-bold-link">
+									<a href="https://www.verizon.com/business/products/business-tv/" data-loc="Global Nav:Link:Internet:Fios TV">Fios TV</a>
+								</li>
+							
+								<li class="gnav20-bold-link" data-cs-override-id="">
+									<a class="gnav20-haschild" data-loc="Global Nav:Link:Internet:Deals" aria-expanded="false" role="button" href="javascript:void(0)" aria-label="Deals menu list" data-cs-override-id="">Deals</a>
+									<a class="gnav20-goback gnav20-hide-on-desktop" data-cs-override-id="">Deals</a>
+									<div class="gnav20-L2-content-wrapper" data-cs-override-id="">
+										<div class="gnav20-featured-card-top-label gnav20-column-highlight gnav20-submenu-column gnav20-L2" data-cs-override-id="" style="display: none;">Deals</div>
+										<ul class="gnav20-submenu-column gnav20-column-highlight gnav20-L2 gnav20-featured-scroll-area" data-cs-override-id="" style="display: none;">
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/deals/" data-loc="Global Nav:Link:Internet:Deals:Shop all Internet deals">Shop all Internet deals</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/deals/fios/" data-loc="Global Nav:Link:Internet:Deals:Fios Business Internet deals">Fios Business Internet deals</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/deals/wireless-internet-phone-bundle/" data-loc="Global Nav:Link:Internet:Deals:Internet and mobile bundle">Internet and mobile bundle</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/deals/discounts/military/" data-loc="Global Nav:Link:Internet:Deals:Veteran and military offers">Veteran and military offers</a>
+											</li>
+										</ul>
+									</div>
+								</li>
+								<li class="gnav20-bold-link" data-cs-override-id="">
+									<a class="gnav20-haschild" data-loc="Global Nav:Link:Internet:Hotspots & Wi-Fi Extenders" aria-expanded="false" role="button" href="javascript:void(0)" aria-label="Hotspots & Wi-Fi Extenders menu list" data-cs-override-id="">Hotspots & Wi-Fi Extenders</a>
+									<a class="gnav20-goback gnav20-hide-on-desktop" data-cs-override-id="">Hotspots & Wi-Fi Extenders</a>
+									<div class="gnav20-L2-content-wrapper" data-cs-override-id="">
+										<div class="gnav20-featured-card-top-label gnav20-column-highlight gnav20-submenu-column gnav20-L2" data-cs-override-id="" style="display: none;">Hotspots & Wi-Fi Extenders</div>
+										<ul class="gnav20-submenu-column gnav20-column-highlight gnav20-L2 gnav20-featured-scroll-area" data-cs-override-id="" style="display: none;">
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/shop/products/devices/mobile-hotspots" data-loc="Global Nav:Link:Internet:Hotspots & Wi-Fi Extenders:Mobile Hotspots">Mobile Hotspots</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/routers-network-extenders/" data-loc="Global Nav:Link:Internet:Hotspots & Wi-Fi Extenders:Routers and Network extenders">Routers and Network extenders</a>
+											</li>
+										</ul>
+									</div>
+								</li>
+
+								<li class="gnav20-bold-link" data-cs-override-id="">
+									<a class="gnav20-haschild" data-loc="Global Nav:Link:Internet:Tools" aria-expanded="false" role="button" href="javascript:void(0)" aria-label="Tools menu list" data-cs-override-id="">Tools</a>
+									<a class="gnav20-goback gnav20-hide-on-desktop" data-cs-override-id="">Tools</a>
+									<div class="gnav20-L2-content-wrapper" data-cs-override-id="">
+										<div class="gnav20-featured-card-top-label gnav20-column-highlight gnav20-submenu-column gnav20-L2" data-cs-override-id="" style="display: none;">Tools</div>
+										<ul class="gnav20-submenu-column gnav20-column-highlight gnav20-L2 gnav20-featured-scroll-area" data-cs-override-id="" style="display: none;">
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/business-speed-test/" data-loc="Global Nav:Link:Internet:Tools:Check Internet speed">Check Internet speed</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/internet/techteam/" data-loc="Global Nav:Link:Internet:Tools:TechTeam support">TechTeam support</a>
+											</li>
+										
+											<li class="gnav20-bold-link">
+												<a href="https://www.verizon.com/business/products/networks/connectivity/lte-business-internet/lte-internet-usage-calculator/" data-loc="Global Nav:Link:Internet:Tools:Internet usage calculator">Internet usage calculator</a>
+											</li>
+										</ul>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="gnav20-placeholder-1" style="display:none"></div>
+					</div>
+				</div>
+			</div>`;
+	
+		item.parentElement.outerHTML = internetMarkup;
+	};
+	
+	const updateSolutionsAndInsightsJsonB = () => {
+		if (vzNav && vzNav.json) {
+			vzNav.json.nav[2].menu.nav[0].menu.nav[0].menu.nav = [
+				{link: { href: 'https://www.verizon.com/business/products/mobile/', title: 'Mobile overview' }},
+				{link: { href: 'https://www.verizon.com/business/products/mobile/plans/', title: 'Mobile plans' }},
+				{link: { href: 'https://www.verizon.com/business/shop/products/devices/all', title: 'Business devices' }},
+				{link: { href: 'https://www.verizon.com/business/products/mobile/rugged-phones/', title: 'Rugged phones' }},
+				{link: { href: 'https://www.verizon.com/business/products/devices/esim/', title: 'eSIM devices' }},
+				{link: { href: 'https://www.verizon.com/business/shop/products/devices/apple', title: 'Apple' }},
+				{link: { href: 'https://www.verizon.com/business/shop/products/devices/samsung', title: 'Samsung' }},
+				{link: { href: 'https://www.verizon.com/business/shop/products/devices/smartphones/google', title: 'Google' }},
+				{link: { href: 'https://www.verizon.com/business/products/mobile/deals/', title: 'Mobile deals' }}
+			];
+			
+			vzNav.json.nav[2].menu.nav[0].menu.nav[1].menu.nav = [
+				{link: { href: 'https://www.verizon.com/business/products/internet/', title: 'Business Internet' }},
+				{link: { href: 'https://www.verizon.com/foryoursmallbiz/Internet', title: 'Check internet availability' }},
+				{link: { href: 'https://www.verizon.com/business/products/internet/internet-dedicated/', title: 'Internet Dedicated' }},
+				{link: { href: 'https://www.verizon.com/business/products/internet/business-broadband/', title: 'Business Broadband' }},
+				{link: { href: 'https://www.verizon.com/business/products/internet/routers-network-extenders/', title: 'Routers & Extenders' }},
+				{link: { href: 'https://www.verizon.com/business/products/business-tv/', title: 'Fios TV' }},
+				{link: { href: 'https://www.verizon.com/business/products/internet/techteam/', title: 'TechTeam support' }},
+				{link: { href: 'https://www.verizon.com/business/products/internet/deals/', title: 'Internet deals' }}
+
+			];
+		}
+	}
+	
+	const updateSolutionsAndInsightsJsonC = () => {
+		if (vzNav && vzNav.json) {
+			vzNav.json.nav[2].menu.nav[0].menu.nav[0].menu.nav = [
+				{link: { href: 'https://www.verizon.com/business/products/mobile/', title: 'Mobile overview' }},
+				{link: { href: 'https://www.verizon.com/business/shop/products/devices/all', title: 'Business devices' }},
+				{li
+80.1280.jpeg" width="100%"-->
+                          <video controls="" id="video" width="785px" height="450px"><source src="/business/support/vec/onlinehelp/dam/vz-assets/vz-videos/register-for-verizon-enterprise-center-using-an-invitation-code.mp4" type="video/mp4"></video>
+                          <div class="vz-content">
+                              <h6 style="color:"></h6>
+
+                            <h3 style="color:"></h3>
+                          </div>
+                          <!--div class="vz-action">
+                            <a href="javascript:void(0);">
+                              <img class="active" src="/apps/vzVecSupport/clientlibs/clientlib-site/resources/play-icon.png" width="70px" height="70px">
+                            </a>
+                            <a href="javascript:void(0);"><strong>Cancel</strong></a>
+                          </div>
+                        </div-->
+                    </div>
+                    <div id="myDiv1" style="display:none;">
+						<p>Test summary</p>
+<p>&nbsp;</p>
+</div>
+                    </div></div></div>
+
+
+    
+    
+    
+
+
+
+
+    
+    
+    
+
+
+
+
+    
+    
+    
+
+
+
+
+    
+    
+    
+
+
+
+
+    
+    
+    
+
+
+
+
+    
+    
+    
+  
+                    
+
+
+
+
+
+
+
+               <button class="slick-next slick-arrow" aria-label="Next" type="button" style="" aria-disabled="false">Next</button></div>
+
+               
+        </div>
+</div>
+
+
+
+    
+    
+    
+<div class="seperatorSec" style="margin-top: px;"></div>
+
+    
+    
+    
+
+<!--div class="seperatorSec marginTop70"></div-->
+<div class="cardsPage imagesSlider clearfix">
+		<div class="col-md-3 col-sm-12 minHeightWithBorderRight noBottomTopBorder noborder">
+          <p class="cardTopHeading marginBottom20 keepLearTxt">Setting up your services</p>
+          <div class="contentInside notAbsolute">
+            <p class="cardHeader">Learn how to prepare for implementation and set up your new products and services.</p>
+            <div class="marginTop30"></div>
+
+            
+            	
+            	
+
+               	
+                	<a href="/business/support/vec/onlinehelp/welcomekits.html"><button type="button" class="btn secondary_white marginTop10"><span>Get set up</span></button></a>
+                
+                
+
+            
+          </div>
+        </div>
+
+        <div class="col-md-9 col-sm-12 nopadding">
+               
+
+               <div class="wide_banner textCardBanner slick-initialized slick-slider">
+                   
+
+
+
+
+
+               <div class="slick-list draggable" style="padding: 0px 50px;"><div class="slick-track" style="opacity: 1; width: 0px;"></div></div></div>
+        </div>
+</div>
+
+
+
+    
+    
+    
+<div class="imagevideo-mask ">
+    
+    
+</div>
+
+    
+    
+    
+<div class="seperatorSec" style="margin-top: 30px;"></div>
+
+    
+    
+    
+
+<div class="cardsPage gutterSpaceRow">
+	
+
+
+
+
+    
+    
+    
+	<div class="col-md-6 col-sm-3 nopadding" style="display: none;">
+		<div class="innerCardForBorder gutterSpace" style="display: none;">
+			<div class="innerCardForPadding contact-container" style="display: none;">
+				<p class="cardTopHeading marginBottom0">Chat available now</p>
+					<div class="contentInside notAbsolute" style="display: none;">
+						<div class="mainInfoCard">
+							<p class="cardHeader">Chat with us for quick answers to your questions.</p>
+						</div>
+						<!--button type="button" class="btn chatbtn secondary_white marginTop30"><span></span></button-->
+						<div class="primaryCtaWrap" style="display: none;">
+							<a href="javascript:void(0)" class="primaryCta chatbtn "><span class="primaryArrow"><img src="/business/support/vec/onlinehelp/dam/vz-assets/vz-images/right-caret.svg" width="24" height="24"></span></a>
+						</div>
+					</div>
+			</div>
+	</div>
+</div>
+
+
+    
+    
+    
+<div class="col-md-6 col-sm-3 nopadding">
+	<div class="innerCardForBorder gutterSpace">
+    	<div class="innerCardForPadding contact-container">
+        	<p class="cardTopHeading marginBottom0">Contact us</p>
+            	<div class="contentInside notAbsolute">
+                	<div class="mainInfoCard">
+                    	<p class="cardHeader">Still have questions? We're here to help. </p>
+                    </div>
+
+                    <div class="primaryCtaWrap">
+                        
+                        
+                        
+                        
+							<a href="https://enterpriseportal.verizon.com/home/#/global-apps/contact-us" class="primaryCta"><span class="primaryArrow"><img src="/business/support/vec/onlinehelp/dam/vz-assets/vz-images/right-caret.svg" width="24" height="24"></span></a>
+                        
+                    </div>
+                </div>
+        </div>
+   </div>
+</div>
+
+
+    
+    
+    
+<div class="imagevideo-mask ">
+    
+    
+</div>
+
+
+</div>
+
+
+    </div>
+	<button class="lp-btn lp-primaryBtn livepersonwindowshowMsgBot chatWithUs" style="display:none"><img id="chatbubbleIconId" height="18px" src="https://myverizonenterprise.verizon.com/global/resources/liveperson/images/chaticonwhite.png">&nbsp;&nbsp;&nbsp;<span class="av-cbsb-label" style="top:-4px;position:relative">Chat with us</span></button>
+    <div class="marginTop40">
+        <div id="vz-gf20">
+<div class="gnav20 sticky" data-exp-name="vecfooter">
+     <input type="hidden" id="cradle-context">
+    <div class="gnav20-sticky-content">    	
+     	
+
+
+
+
+    
+    
+    <div class="gnav20-footercontainer">
+<div class="gnav20-footer-container gnav20-white-focus " data-gnav20-container="footer" role="contentinfo">
+	<div class="gnav20-main-container">
+		<div class="gnav20-footer-level-one">
+			<div class="gnav20-footer-wrapper gnav20-four">			
+				<div class="gnav20-col-wrapper">
+					
+
+
+
+
+
+				</div>
+				<div class="gnav20-col-wrapper">
+					
+
+
+
+
+
+				</div>
+				<div class="gnav20-col-wrapper">
+					
+
+
+
+
+
+				</div>
+				<div class="gnav20-col-wrapper">
+					
+
+
+
+
+
+				</div>
+			</div>
+			
+		</div>
+		<div class="gnav20-footer-level-two gnav20-custom-margin-left">
+			
+
+
+
+
+    
+    
+    <div class="gnav20-logo">
+
+    
+    
+        
+    
+    <div class="gnav20-logo-wrapper gnav20-relative-index">
+        
+        <a class="gnav20-logoFooterVBG" title="Verizon Enterprise Center Home Page" href="https://enterpriseportal.verizon.com/home/index.html#/global-home" data-loc="Footer Navigation: Verizon Enterprise Center Home Page"></a>
+        
+    </div>
+</div>
+
+
+    
+    
+    <div class="gnav20-footerlink">
+
+
+	<ul aria-label="Policies and notices menu list" class="gnav20-footer-list ">
+		<li>
+			<a href="https://www.verizon.com/about/privacy/" target="_blank" data-loc="Footer Navigation: Privacy Policy">
+				Privacy Policy
+			</a>
+		</li>
+	
+		<li>
+			<a href="https://www.verizon.com/business/support/vec/onlinehelp/TermsAndConditions/GDPR-Privacy-Notice.html" target="_blank" data-loc="Footer Navigation: GDPR Privacy Notice">
+				GDPR Privacy Notice
+			</a>
+		</li>
+	
+		<li>
+			<a href="https://www.verizon.com/about/privacy/full-privacy-policy?scrollto=index-1&amp;adobe_mc=MCMID%3D32516783646382159241136435782738049493%7CMCORGID%3D7ED836675AB3A4860A495CAD%2540AdobeOrg%7CTS%3D1687469657#acc-item-55" target="_blank" data-loc="Footer Navigation: California Privacy Notice">
+				California Privacy Notice
+			</a>
+		</li>
+	
+		<li>
+			<a href="https://www.verizon.com/privacy/your-privacy-choices" target="_blank" data-loc="Footer Navigation: Your Privacy Choices ">
+				Your Privacy Choices <span style="height:10px;width:28px;display:inline-block;position:relative;"><svg style="position:absolute;width:28px;bottom:-2px;" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 30 14" xml:space="preserve"><style type="text/css">.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;}.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#0066FF;}.st2{fill:#FFFFFF;}.st3{fill:#0066FF;}</style><g><g id="final---dec.11-2020_1_"><g id="_x30_208-our-toggle_2_" transform="translate(-1275.00000

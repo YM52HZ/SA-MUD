@@ -1,0 +1,390 @@
+<title>MY ARDMS</title>
+<a class="brand-logo" href="/"><img class="img-responsive" src="/img/My ARDMS 1 large.png" alt=""></a>
+<form action="/en-us/Account/Register" method="post" role="form"><input name="__RequestVerificationToken" type="hidden" value="2n9SQQ14DiPRUlkmZtnulrS6UofZiwjehXtaYQ2xQg5W0AOkebsgmaSLIccKr0uGeqmWgKk7jEZTUIvf1zex2fRZ21HuJXYlQjIu-cVKMmY1">
+<div class="text-danger">
+    <em class="required">Required fields</em>
+</div>
+<div class="form-group">
+    <label class="required" for="FirstName">First Name / Given Name</label>
+    <input class="form-control" data-val="true" data-val-length="The field First Name / Given Name is limited to 50 characters." data-val-length-max="50" data-val-length-min="1" id="FirstName" name="FirstName" type="text" value="">
+</div>
+<div class="form-group">
+    <label for="MiddleName">Middle Name</label>
+    <input class="form-control" data-val="true" data-val-length="The field Middle Name is limited to 50 characters." data-val-length-max="50" id="MiddleName" name="MiddleName" type="text" value="">
+</div>
+<div class="form-group">
+    <label class="required" for="LastName">Last Name</label>
+    <input class="form-control" data-val="true" data-val-length="The field Last Name is limited to 50 characters." data-val-length-max="50" data-val-length-min="1" id="LastName" name="LastName" type="text" value="">
+</div>
+<div class="form-group">
+    <label class="required" for="Gender">Gender</label>
+    <div class="checkbox">
+        <input id="Gender" name="Gender" type="radio" value="Male"> Male &nbsp;<input id="Gender" name="Gender" type="radio" value="Female"> Female &nbsp;
+    </div>
+</div>
+<div class="form-group">
+    <label class="required" for="Email">Email</label>
+    <input class="form-control" data-val="true" data-val-length="The field Email is limited to 100 characters." data-val-length-max="100" data-val-length-min="1" id="Email" name="Email" type="text" value="">
+</div>
+<div class="form-group">
+    <label class="required" for="ConfirmEmail">Confirm Email</label>
+    <input class="form-control" data-val="true" data-val-length="The field Confirm Email is limited to 100 characters." data-val-length-max="100" data-val-length-min="1" id="ConfirmEmail" name="ConfirmEmail" placeholder="Re-Enter Email" title="Please re-enter the email" type="text" value="">
+</div>
+<div class="form-group">
+    <label class="required" for="BirthDate">Date of Birth</label><br>
+    <div class="row">
+        <div class="col-md-4 col-sm-4">
+            <select class="form-control" data-val="true" data-val-number="The field Year must be a number." id="BirthDate_Year" name="BirthDate.Year"><option value="0">Year</option>
+<option value="2023">2023</option>
+<option value="2022">2022</option>
+<option value="2021">2021</option>
+<option value="2020">2020</option>
+<option value="2019">2019</option>
+<option value="2018">2018</option>
+<option value="2017">2017</option>
+<option value="2016">2016</option>
+<option value="2015">2015</option>
+<option value="2014">2014</option>
+<option value="2013">2013</option>
+<option value="2012">2012</option>
+<option value="2011">2011</option>
+<option value="2010">2010</option>
+<option value="2009">2009</option>
+<option value="2008">2008</option>
+<option value="2007">2007</option>
+<option value="2006">2006</option>
+<option value="2005">2005</option>
+<option value="2004">2004</option>
+<option value="2003">2003</option>
+<option value="2002">2002</option>
+<option value="2001">2001</option>
+<option value="2000">2000</option>
+<option value="1999">1999</option>
+<option value="1998">1998</option>
+<option value="1997">1997</option>
+<option value="1996">1996</option>
+<option value="1995">1995</option>
+<option value="1994">1994</option>
+<option value="1993">1993</option>
+<option value="1992">1992</option>
+<option value="1991">1991</option>
+<option value="1990">1990</option>
+<option value="1989">1989</option>
+<option value="1988">1988</option>
+<option value="1987">1987</option>
+<option value="1986">1986</option>
+<option value="1985">1985</option>
+<option value="1984">1984</option>
+<option value="1983">1983</option>
+<option value="1982">1982</option>
+<option value="1981">1981</option>
+<option value="1980">1980</option>
+<option value="1979">1979</option>
+<option value="1978">1978</option>
+<option value="1977">1977</option>
+<option value="1976">1976</option>
+<option value="1975">1975</option>
+<option value="1974">1974</option>
+<option value="1973">1973</option>
+<option value="1972">1972</option>
+<option value="1971">1971</option>
+<option value="1970">1970</option>
+<option value="1969">1969</option>
+<option value="1968">1968</option>
+<option value="1967">1967</option>
+<option value="1966">1966</option>
+<option value="1965">1965</option>
+<option value="1964">1964</option>
+<option value="1963">1963</option>
+<option value="1962">1962</option>
+<option value="1961">1961</option>
+<option value="1960">1960</option>
+<option value="1959">1959</option>
+<option value="1958">1958</option>
+<option value="1957">1957</option>
+<option value="1956">1956</option>
+<option value="1955">1955</option>
+<option value="1954">1954</option>
+<option value="1953">1953</option>
+<option value="1952">1952</option>
+<option value="1951">1951</option>
+<option value="1950">1950</option>
+<option value="1949">1949</option>
+<option value="1948">1948</option>
+<option value="1947">1947</option>
+<option value="1946">1946</option>
+<option value="1945">1945</option>
+<option value="1944">1944</option>
+<option value="1943">1943</option>
+<option value="1942">1942</option>
+<option value="1941">1941</option>
+<option value="1940">1940</option>
+<option value="1939">1939</option>
+<option value="1938">1938</option>
+<option value="1937">1937</option>
+<option value="1936">1936</option>
+<option value="1935">1935</option>
+<option value="1934">1934</option>
+<option value="1933">1933</option>
+<option value="1932">1932</option>
+<option value="1931">1931</option>
+<option value="1930">1930</option>
+<option value="1929">1929</option>
+<option value="1928">1928</option>
+<option value="1927">1927</option>
+<option value="1926">1926</option>
+<option value="1925">1925</option>
+<option value="1924">1924</option>
+<option value="1923">1923</option>
+<option value="1922">1922</option>
+<option value="1921">1921</option>
+<option value="1920">1920</option>
+<option value="1919">1919</option>
+<option value="1918">1918</option>
+<option value="1917">1917</option>
+<option value="1916">1916</option>
+<option value="1915">1915</option>
+<option value="1914">1914</option>
+<option value="1913">1913</option>
+<option value="1912">1912</option>
+<option value="1911">1911</option>
+<option value="1910">1910</option>
+<option value="1909">1909</option>
+<option value="1908">1908</option>
+<option value="1907">1907</option>
+<option value="1906">1906</option>
+<option value="1905">1905</option>
+<option value="1904">1904</option>
+<option value="1903">1903</option>
+<option value="1902">1902</option>
+<option value="1901">1901</option>
+<option value="1900">1900</option>
+</select>
+            <br>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <select class="form-control" data-val="true" data-val-number="The field Month must be a number." id="BirthDate_Month" name="BirthDate.Month"><option value="0">Month</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+</select>
+            <br>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <select class="form-control" data-val="true" data-val-number="The field Day must be a number." id="BirthDate_Day" name="BirthDate.Day"><option value="0">Day</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8</option>
+<option value="9">9</option>
+<option value="10">10</option>
+<option value="11">11</option>
+<option value="12">12</option>
+<option value="13">13</option>
+<option value="14">14</option>
+<option value="15">15</option>
+<option value="16">16</option>
+<option value="17">17</option>
+<option value="18">18</option>
+<option value="19">19</option>
+<option value="20">20</option>
+<option value="21">21</option>
+<option value="22">22</option>
+<option value="23">23</option>
+<option value="24">24</option>
+<option value="25">25</option>
+<option value="26">26</option>
+<option value="27">27</option>
+<option value="28">28</option>
+<option value="29">29</option>
+<option value="30">30</option>
+<option value="31">31</option>
+</select>
+        </div>
+    </div>
+</div>
+<div class="form-group">
+    <label class="required" for="PhoneNumber">Phone Number</label>
+    <input class="form-control" data-val="true" data-val-length="The field Phone Number is limited to 20 characters." data-val-length-max="20" id="PhoneNumber" name="PhoneNumber" type="text" value="">
+</div>
+<div class="form-group">
+    <label class="required" for="Country">Country</label>
+    <select class="form-control" data-val="true" data-val-length="The field Country is limited to 100 characters." data-val-length-max="100" id="Country" name="Country"><option value="0">--</option>
+<option value="Afghanistan">Afghanistan</option>
+<option value="Aland Islands">Aland Islands</option>
+<option value="Albania">Albania</option>
+<option value="Algeria">Algeria</option>
+<option value="American Samoa">American Samoa</option>
+<option value="Andorra">Andorra</option>
+<option value="Angola">Angola</option>
+<option value="Anguilla">Anguilla</option>
+<option value="Antarctica">Antarctica</option>
+<option value="Antigua and Barbuda">Antigua and Barbuda</option>
+<option value="Argentina">Argentina</option>
+<option value="Armenia">Armenia</option>
+<option value="Aruba">Aruba</option>
+<option value="Australia">Australia</option>
+<option value="Austria">Austria</option>
+<option value="Azerbaijan">Azerbaijan</option>
+<option value="Bahamas">Bahamas</option>
+<option value="Bahrain">Bahrain</option>
+<option value="Bangladesh">Bangladesh</option>
+<option value="Barbados">Barbados</option>
+<option value="Belarus">Belarus</option>
+<option value="Belgium">Belgium</option>
+<option value="Belize">Belize</option>
+<option value="Benin">Benin</option>
+<option value="Bermuda">Bermuda</option>
+<option value="Bhutan">Bhutan</option>
+<option value="Bolivia">Bolivia</option>
+<option value="Bonaire, Saint Eustatius and Saba">Bonaire, Saint Eustatius and Saba</option>
+<option value="Bosnia-Herzegovina">Bosnia-Herzegovina</option>
+<option value="Botswana">Botswana</option>
+<option value="Bouvet Island">Bouvet Island</option>
+<option value="Brazil">Brazil</option>
+<option value="British Indian Ocean Territory">British Indian Ocean Territory</option>
+<option value="British Virgin Islands">British Virgin Islands</option>
+<option value="Brunei Darussalam">Brunei Darussalam</option>
+<option value="Bulgaria">Bulgaria</option>
+<option value="Burkina Faso">Burkina Faso</option>
+<option value="Burundi">Burundi</option>
+<option value="Cambodia">Cambodia</option>
+<option value="Cameroon">Cameroon</option>
+<option value="Canada">Canada</option>
+<option value="Cape Verde">Cape Verde</option>
+<option value="Cayman Islands">Cayman Islands</option>
+<option value="Central African Republic">Central African Republic</option>
+<option value="Chad">Chad</option>
+<option value="Chile">Chile</option>
+<option value="China">China</option>
+<option value="Christmas Island">Christmas Island</option>
+<option value="Cocos (Keeling) Islands">Cocos (Keeling) Islands</option>
+<option value="Colombia">Colombia</option>
+<option value="Comoros">Comoros</option>
+<option value="Congo Republic">Congo Republic</option>
+<option value="Cook Islands">Cook Islands</option>
+<option value="Costa Rica">Costa Rica</option>
+<option value="Croatia">Croatia</option>
+<option value="Curacao">Curacao</option>
+<option value="Cyprus">Cyprus</option>
+<option value="Czech Republic">Czech Republic</option>
+<option value="Democratic Republic of Congo">Democratic Republic of Congo</option>
+<option value="Denmark">Denmark</option>
+<option value="Djibouti">Djibouti</option>
+<option value="Dominica">Dominica</option>
+<option value="Dominican Republic">Dominican Republic</option>
+<option value="East Timor">East Timor</option>
+<option value="Ecuador">Ecuador</option>
+<option value="Egypt">Egypt</option>
+<option value="El Salvador">El Salvador</option>
+<option value="Equatorial Guinea">Equatorial Guinea</option>
+<option value="Eritrea">Eritrea</option>
+<option value="Estonia">Estonia</option>
+<option value="Ethiopia">Ethiopia</option>
+<option value="Falkland Islands">Falkland Islands</option>
+<option value="Faroe Islands">Faroe Islands</option>
+<option value="Fiji">Fiji</option>
+<option value="Finland">Finland</option>
+<option value="France">France</option>
+<option value="France, Metropolitan">France, Metropolitan</option>
+<option value="French Guiana">French Guiana</option>
+<option value="French Polynesia">French Polynesia</option>
+<option value="French Southern Territories">French Southern Territories</option>
+<option value="Gabon">Gabon</option>
+<option value="Gambia">Gambia</option>
+<option value="Georgia">Georgia</option>
+<option value="Germany">Germany</option>
+<option value="Ghana">Ghana</option>
+<option value="Gibraltar">Gibraltar</option>
+<option value="Greece">Greece</option>
+<option value="Greenland">Greenland</option>
+<option value="Grenada">Grenada</option>
+<option value="Guadeloupe">Guadeloupe</option>
+<option value="Guam">Guam</option>
+<option value="Guatemala">Guatemala</option>
+<option value="Guernsey">Guernsey</option>
+<option value="Guinea">Guinea</option>
+<option value="Guinea-Bissau">Guinea-Bissau</option>
+<option value="Guyana">Guyana</option>
+<option value="H
+<input class="form-control" id="PostalCode" name="PostalCode" type="text" value="">
+<input class="form-control" id="ARDMSSchoolCode" name="ARDMSSchoolCode" onchange="GetSchoolInfo()" type="text" value="">
+<select class="form-control" id="DMSSchool" name="DMSSchool" onchange="GetCampus()"><option value="0">Please select an option...</option><option value="-99">School Not Listed</option><option value="AdventHealth University">AdventHealth University</option><option value="Albany State University ">Albany State University </option><option value="Algonquin College">Algonquin College</option><option value="Allen College">Allen College</option><option value="Alvin Community College">Alvin Community College</option><option value="American College for Medical Careers">American College for Medical Careers</option><option value="American Institute College of Health Professions">American Institute College of Health Professions</option><option value="American Institute of Medical Science and Education">American Institute of Medical Science and Education</option><option value="Anderson College of Health Business and Technology">Anderson College of Health Business and Technology</option><option value="Angelina College">Angelina College</option><option value="ARDMS - Test School">ARDMS - Test School</option><option value="Argosy University">Argosy University</option><option value="Arkansas State University">Arkansas State University</option><option value="Arkansas Tech University">Arkansas Tech University</option><option value="Ascension Providence Hospital">Ascension Providence Hospital</option><option value="Ascension St Vincent's Riverside">Ascension St Vincent's Riverside</option><option value="Ascension St. Vincent College of Health Professions">Ascension St. Vincent College of Health Professions</option><option value="Asheville Buncombe Technical Community College">Asheville Buncombe Technical Community College</option><option value="Athens Technical College">Athens Technical College</option><option value="Augusta Technical College">Augusta Technical College</option><option value="Aurora St. Luke's Medical Center">Aurora St. Luke's Medical Center</option><option value="Austin Community College">Austin Community College</option><option value="Baker College - Auburn Hills">Baker College - Auburn Hills</option><option value="Baker College - Owosso">Baker College - Owosso</option><option value="Baptist Health Sciences University">Baptist Health Sciences University</option><option value="Baton Rouge Community College">Baton Rouge Community College</option><option value="Baylor Scott &amp; White The Heart Hospital">Baylor Scott &amp; White The Heart Hospital</option><option value="Bellevue College">Bellevue College</option><option value="Bellin College">Bellin College</option><option value="Bergen Community College">Bergen Community College</option><option value="Beth Israel Deaconess Medical Center">Beth Israel Deaconess Medical Center</option><option value="Bismarck State College">Bismarck State College</option><option value="BizTech College of Health Sciences">BizTech College of Health Sciences</option><option value="Blackhawk Technical College">Blackhawk Technical College</option><option value="Bluegrass Community and Technical College">Bluegrass Community and Technical College</option><option value="Boise State">Boise State</option><option value="Bowling Green State University">Bowling Green State University</option><option value="BridgeValley Community and Technical College">BridgeValley Community and Technical College</option><option value="British Columbia Institute of Technology">British Columbia Institute of Technology</option><option value="Broward Community College">Broward Community College</option><option value="Bryan College of Health Sciences">Bryan College of Health Sciences</option><option value="Bucks County Community College">Bucks County Community College</option><option value="Bunker Hill Community College">Bunker Hill Community College</option><option value="Caldwell Community College &amp; Technical Institute">Caldwell Community College &amp; Technical Institute</option><option value="Cambrian College of Applied Arts and Technology">Cambrian College of Applied Arts and Technology</option><option value="Cambridge College of Health &amp; Technology - Altamonte Springs">Cambridge College of Health &amp; Technology - Altamonte Springs</option><option value="Cambridge College of Healthcare &amp; Technology - Delray Beach">Cambridge College of Healthcare &amp; Technology - Delray Beach</option><option value="Cambridge College of Healthcare &amp; Technology- Miami Gardens">Cambridge College of Healthcare &amp; Technology- Miami Gardens</option><option value="Cambridge College of Healthcare &amp; Technology-Atlanta, GA">Cambridge College of Healthcare &amp; Technology-Atlanta, GA</option><option value="Camosun College">Camosun College</option><option value="Canadian National Institute of Health">Canadian National Institute of Health</option><option value="Cape Fear Community College">Cape Fear Community College</option><option value="Cardiac and Vascular Institute of Ultrasound">Cardiac and Vascular Institute of Ultrasound</option><option value="Cardiovascular Technology Training, Inc">Cardiovascular Technology Training, Inc</option><option value="Caris College">Caris College</option><option value="Carnegie Institute">Carnegie Institute</option><option value="CBD College">CBD College</option><option value="Center for Allied Health Education">Center for Allied Health Education</option><option value="Central Arizona College">Central Arizona College</option><option value="Central Carolina Community College-Sanford">Central Carolina Community College-Sanford</option><option value="Central Florida Institute">Central Florida Institute</option><option value="Central Florida Institute - Palm Harbor">Central Florida Institute - Palm Harbor</option><option value="Central New Mexico Community College">Central New Mexico Community College</option><option value="Central Ohio Technical College">Central Ohio Technical College</option><option value="Central Piedmont Community College">Central Piedmont Community College</option><option value="Charles R Drew University Of Medicine And Science">Charles R Drew University Of Medicine And Science</option><option value="Chattanooga State Community College">Chattanooga State Community College</option><option value="Chippewa Valley Technical College">Chippewa Valley Technical College</option><option value="Christ College of Nursing and Health Sciences">Christ College of Nursing and Health Sciences</option><option value="Cincinnati State Technical and Community College">Cincinnati State Technical and Community College</option><option value="Clark State College">Clark State College</option><option value="Cleveland Clinic-Beachwood">Cleveland Clinic-Beachwood</option><option value="College Boreal">College Boreal</option><option value="College of DuPage">College of DuPage</option><option value="College Of Southern Nevada">College Of Southern Nevada</option><option value="College of the North Atlantic">College of the North Atlantic</option><option value="Collin College">Collin College</option><option value="Collins Career Center - Chesapeake">Collins Career Center - Chesapeake</option><option value="Columbia St Mary's Hospital">Columbia St Mary's Hospital</option><option value="Columbus Technical College">Columbus Technical College</option><option value="Community College of Allegheny">Community College of Allegheny</option><option value="Community College of Rhode Island">Community College of Rhode Island</option><option value="Community Regional Medical Center">Community Regional Medical Center</option><option value="Concorde Career College">Concorde Career College</option><option value="Concorde Career Institue-Jacksonville">Concorde Career Institue-Jacksonville</option><option value="Concorde Career Institute-Tampa">Concorde Career Institute-Tampa</option><option value="Concordia University - St. Paul">Concordia University - St. Paul</option><option value="Concordia University - Wisconsin">Concordia University - Wisconsin</option><option value="Connecticut State Community College-Gateway Campus">Connecticut State Community College-Gateway Campus</option><option value="Cosumnes River College">Cosumnes River College</option><option value="Cox Health Systems- Cox College">Cox Health Systems- Cox College</option><option value="Crozer-Chester Medical Center (Keystone)">Crozer-Chester Medical Center (Keystone)</option><option value="Cuyahoga Community College">Cuyahoga Community College</option><option value="Cypress College">Cypress College</option><option value="Dade Medical College">Dade Medical College</option><option value="Dalhousie School of Health Sciences">Dalhousie School of Health Sciences</option><option value="Dallas College - El Centro">Dallas College - El Centro</option><option value="Del Mar College">Del Mar College</option><option value="Delaware Technical Community College.">Delaware Technical Community College.</option><option value="Delgado Community College">Delgado Community College</option><option value="Delta College">Delta College</option><option value="Diagnostic Medical Sonography Program of Denver">Diagnostic Medical Sonography Program of Denver</option><option value="Dona Ana Branch Community College">Dona Ana Branch Community College</option><option value="Eastern Florida State College">Eastern Florida State College</option><option value="Eastern International College">Eastern International College</option><option value="Eastwick College">Eastwick College</option><option value="El Paso Community College">El Paso Community College</option><option value="Elizabethtown Community and Technical College">Elizabethtown Community and Technical College</option><option value="Ferris State University">Ferris State University</option><option value="Florida State College">Florida State College</option><option value="Foothill College">Foothill College</option><option value="Forsyth Technical Community College">Forsyth Technical Community College</option><option value="Franciscan Health Crown Point">Franciscan Health Crown Point</option><option value="Froedtert Hospital">Froedtert Hospital</option><option value="Gadsden State Community College">Gadsden State Community College</option><option value="Galveston College">Galveston College</option><option value="GateWay Community College">GateWay Community College</option><option value="George Washington University Medical Center">George Washington University Medical Center</option><option value="Georgia Northwestern Technical College">Georgia Northwestern Technical College</option><option value="Georgia Regents University">Georgia Regents University</option><option value="Georgia Southern University-Armstrong Campus">Georgia Southern University-Armstrong Campus</option><option value="Grady Health System">Grady Health System</option><option value="Grand Valley State University">Grand Valley State University</option><option value="Great Basin College">Great Basin College</option><option value="Great Lakes Institute of Technology">Great Lakes Institute of Technology</option><option value="Greenville Technical College">Greenville Technical College</option><option value="Grossmont College">Grossmont College</option><option value="Gurnick Academy of Medical Arts - Fresno">Gurnick Academy of Medical Arts - Fresno</option><option value="Gurnick Academy of Medical Arts - San Jose">Gurnick Academy of Medical Arts - San Jose</option><option value="Gurnick Academy of Medical Arts-Sacramento">Gurnick Academy of Medical Arts-Sacramento</option><option value="Gwinnett Technical College">Gwinnett Technical College</option><option value="H. Councill Trenholm State Community College">H. Councill Trenholm State Community College</option><option value="Harper College">Harper College</option><option value="Harris Health System">Harris Health System</option><option value="Harrisburg Area Community College">Harrisburg Area Community College</option><option value="Hazard Community and Technical College">Hazard Community and Technical College</option><option value="Healthcare Training Institute">Healthcare Training Institute</option><option value="Henry Ford Hospital">Henry Ford Hospital</option><option value="Hill College">Hill College</option><option value="Hillsborough Community College">Hillsborough Community College</option><option value="Hillyard Technical Center">Hillyard Technical Center</option><option value="Hinds Community College">Hinds Community College</option><option value="Horry-Georgetown Technical College">Horry-Georgetown Technical College</option><option value="Houston Community College System">Houston Community College System</option><option value="Howard Community College">Howard Community College</option><option value="Hudson Valley Community College">Hudson Valley Community College</option><option value="Hunter Business School">Hunter Business School</option><option value="Indiana University Indianapolis-Fort Wayne">Indiana University Indianapolis-Fort Wayne</option><option value="Indiana University Northwest">Indiana University Northwest</option><option value="Indiana University-Purdue University Indianapolis">Indiana University-Purdue University Indianapolis</option><option value="Institute of Ultrasound Diagnostics">Institute of Ultrasound Diagnostics</option><option value="International College of Health Sciences">International College of Health Sciences</option><option value="Itawamba Community College">Itawamba Community College</option><option value="Ivy Tech Community College">Ivy Tech Community College</option><option value="Jackson College">Jackson College</option><option value="Jefferson Community and Technical College">Jefferson Community and Technical College</option><option value="JFK Medical Center Muhlenberg Harold B. and Dorothy A. Snyder Schools">JFK Medical Center Muhlenberg Harold B. and Dorothy A. Snyder Schools</option><option value="John A Logan College">John A Logan College</option><option value="Johnston Community College">Johnston Community College</option><option value="Joliet Junior College">Joliet Junior College</option><option value="Kaiser Permanente School of Allied Health Sciences">Kaiser Permanente School of Allied Health Sciences</option><option value="Keiser University">Keiser University</option><option value="Keiser University - Daytona">Keiser University - Daytona</option><option value="Keiser University - Fort Lauderdale">Keiser University - Fort Lauderdale</option><option value="Keiser University - Fort Myers">Keiser University - Fort Myers</option><option value="Keiser University - New Port Richey">Keiser University - New Port Richey</option><option value="Keiser University-Melbourne">Keiser University-Melbourne</option><option value="Kennebec Valley Community College">Kennebec Valley Community College</option><option value="Kettering College Of Medical Arts">Kettering College Of Medical Arts</option><option value="Kirtland Community College">Kirtland Community College</option><option value="Labette Community College">Labette Community College</option><option value="Lackawanna College">Lackawanna College</option><option value="Lake Michigan College - Benton Harbor">Lake Michigan College - Benton Harbor</option><option value="Lamar Institute of Technology">Lamar Institute of Technology</option><option value="Lansing Community College">Lansing Community College</option><option value="Laramie County Community College">Laramie County Community College</option><option value="Lincoln Land Community College">Lincoln Land Community College</option><option value="Loma Linda University">Loma Linda University</option><option value="Lone Star College">Lone Star College</option><option value="Long Island University">Long Island University</option><option value="Lorain County Community College">Lorain County Community College</option><option value="Louisiana State University Health Sciences Center">Louisiana State University Health Sciences Center</option><option value="Louisiana State University-Eunice">Louisiana State University-Eunice</option><option value="Lurleen B Wallace Community College">Lurleen B Wallace Community College</option><option value="Maine College of Health Professions">Maine College of Health Professions</option><option value="Marion Technical College">Marion Technical College</option><option value="Massachusetts College of Pharmacy and Health Sciences">Massachusetts College of Pharmacy and Health Sciences</option><option value="Mattia College">Mattia College</option><option value="Mayo Clinic College of Medicine and Science">Mayo Clinic College of Medicine and Science</option><option value="MCG Career College">MCG Career College</option><option value="Medical Career Institute">Medical Career Institute</option><option value="Medical University Hospital Authority">Medical University Hospital Authority</option><option value="MedQuest College">MedQuest College</option><option value="Merced College">Merced College</option><option value="Mercy College of Health Sciences">Mercy College of Health Sciences</option><option value="Mercy College of Ohio">Mercy College of Ohio</option><option value="Mercy Medical Center">Mercy Medical Center</option><option value="Mercyhealth">Mercyhealth</option><option value="Methodist Le Bonheur">Methodist Le Bonheur</option><option value="Miami Dade College">Miami Dade College</option><option value="Michener Institute for Applied Sciences">Michener Institute for Applied Sciences</option><option value="Middlesex Community College">Middlesex Community College</option><option value="Midland College">Midland College</option><option value="Milwaukee Area Technical College">Milwaukee Area Technical College</option><option value="Misericordia University">Misericordia University</option><option value="Mohawk College of Applied Arts and Technology/McMaster University">Mohawk College of Applied Arts and Technology/McMaster University</option><option value="Molloy University">Molloy University</option><option value="Montgomery College">Montgomery College</option><option value="Moore Norman Technology Center">Moore Norman Technology Center</option><option value="Morehead State University">Morehead State University</option><option value="Morristown Memorial Hospital">Morristown Memorial Hospital</option><option value="Mount Aloysius">Mount Aloysius</option><option value="Mt. San Jacinto College - Menifee">Mt. San Jacinto College - Menifee</option><option value="Nebraska Methodist College">Nebraska Methodist College</option><option value="NHTI-Concord's Community College">NHTI-Concord's Community College</option><option value="North Central Missouri College-Savannah">North Central Missouri College-Savannah</option><option value="Northampton Community College">Northampton Community College</option><option value="Northeast State Community College">Northeast State Community College</option><option value="Northeast Wisconsin Technical College">Northeast Wisconsin Technical College</option><option value="Northern Alberta Institute of Technology">Northern Alberta Institute
+<input type="hidden" name="SchoolName" id="SchoolName" value="" style="display: none;">
+<input autocomplete="off" class="form-control" id="Password" name="Password" placeholder="Enter Password" title="Please enter your Password" type="password">
+<input autocomplete="off" class="form-control" id="ConfirmPassword" name="ConfirmPassword" placeholder="Re-Enter Password" title="Please re-enter the password" type="password">
+<input data-val="true" data-val-required="'Attest' must not be empty." id="Attest" name="Attest" type="checkbox" value="true"><input name="Attest" type="hidden" value="false"> I acknowledge that I have read, understand and agree to the above.
+<input type="submit" value="Continue" id="submitButton" class="btn MyARDMS-button">
+<div class="modal fade" id="errorPopup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myModalLabel"><label id="errorTitle">Data Entry Error</label></h4>
+            </div>
+            <div class="modal-body">
+                <label id="errorMessage"></label>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="duplicateEmailPopup" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myModalLabel"><label id="errorTitle">Data Entry Error</label></h4>
+            </div>
+            <div class="modal-body">
+                This email address is already in our system.  <br><br>It is possible that you have already registered with ARDMS. Please try the "Having a problem signing in?" link on the login page or contact Customer Care at (800) 541-9754.
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="invalidArdmsSchoolCode" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="myModalLabel"><label id="errorTitle">Data Entry Error</label></h4>
+            </div>
+            <div class="modal-body">
+                This School Code was not found.<br><br>Please try a different School Code or select the school from the <i>School Name</i> drop-down list.<br><br>If your school is not listed, please select the option "<i>School Not Listed</i>" and enter the school's name.
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+    window.onload = function () {
+        $(function () {
+            $("#Email").change(function () {
+                var selectedItem = $(this).val();
+                $.getJSON("/en-us/Account/CheckEmailExists", { email: selectedItem })
+                    .done(function (data) {
+                        if (data[0] == "1") {
+                            $("#errorMessage").val(data[1]);
+                            $("#duplicateEmailPopup").modal();
+                            $("#Email").val("");
+                        }
+                    });
+            });
+        });
+    }
+</script>
+<footer>
+    <div class="container">
+        <div class="col-sm-3">
+            <p class="footer-text"><a href="http://www.ardms.org/Pages/PrivacyPolicy.aspx" style="color:white" target="_blank">ARDMS Privacy Policy</a></p>
+        </div>
+    </div>
+</footer>

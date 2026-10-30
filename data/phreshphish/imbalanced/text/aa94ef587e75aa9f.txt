@@ -1,0 +1,479 @@
+<html lang="en"><head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>PortalGuard - Portal Access</title>
+
+	<link href="/_layouts/images/PG/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+  	<link href="/_layouts/images/PG/css/style.css?r=20250319" type="text/css" rel="stylesheet">
+	<link href="/_layouts/images/PG/css/style_custom.css?r=20250319" type="text/css" rel="stylesheet">
+	<script src="/_layouts/images/PG/js/jquery-3.5.1.min.js"></script>
+	<script src="/_layouts/images/PG/js/pg.js?r=20250319" type="text/javascript"></script>
+	<script src="/_layouts/images/PG/js/pg_custom.js?r=20250319" type="text/javascript"></script>
+
+
+
+<script src="/_layouts/images/PG/js/bootstrap.min.js"></script>
+
+
+<link href="/_layouts/images/PG/css/patternLock.css" rel="stylesheet" type="text/css">
+<script src="/_layouts/images/PG/js/patternLock.min.js"></script>
+
+<script src="/_layouts/images/PG/js/pg_webkey.js?r=20250319"></script>
+
+<script src="/_layouts/images/PG/js/sha1.min.js"></script>
+<!-- For announcements -->
+<!--<link href="/Exts/Announcements/pub/announcements.css?r=20250319" type="text/css" rel="stylesheet">
+<script src="/Exts/Announcements/pub/announcements.js?r=20250319"></script> -->
+
+<script type="text/javascript">
+<!--
+// Default field names on the login form displayed
+var FLD_DSP_USER 	= DEF_FLD_USERNAME;
+var FLD_DSP_PASS 	= DEF_FLD_PASSWORD;
+var FLD_NEWPW 		= DEF_FLD_NEWPW;
+// Default field names on the login form submitted (not necessarily the same)
+var FLD_SUBMIT_USER = DEF_FLD_USERNAME;
+var FLD_SUBMIT_PASS = DEF_FLD_PASSWORD;
+
+var SEL_LANG = "";
+var arrLangsAvailable = [];
+
+
+bIsPHP = true;
+
+// Only listening for Enter key
+document.onkeypress = function(e) {
+	e = e || window.event;
+	var key = e.charCode ? e.charCode : (e.keyCode ? e.keyCode : 0);
+	if (key == 13) { enterKeySubmit(); return false; }
+	return true;
+};
+
+// Only listening for Escape key (keypress doesn't fire for it in Chrome)
+document.onkeyup = function(e) {
+	e = e || window.event;
+	var key = e.charCode ? e.charCode : (e.keyCode ? e.keyCode : 0);
+	if (key == 27) { closeAllPopups(); return false; }
+	return true;
+};
+
+function showLoginFormButtons() {
+	setElemVisibility(["btnSetPW"], bShowSetPWButton);
+	setElemVisibility(["btnSelfServe"], bShowForgotPWButton);
+}
+
+function showPWFieldCheckboxes(bShow) {
+	setElemVisibility(["spanShowPWs1", "spanShowPWs2", "spanShowPWs3", "spanShowPWs4", "spanShowPWs5", "spanShowPWs6", "spanShowPWs7", "spanShowPWs8", "spanShowPWs9", "spanShowPWs10"], bShow);
+}
+
+function createHiddenTOUField() {
+	var touField = document.createElement("input");
+	touField.type = "hidden";
+	touField.value = "";
+	touField.setAttribute("name", "TOUAction");
+	touField.setAttribute("id", "TOUAction");
+	frmMainLogon.appendChild(touField);
+}
+
+function setFieldLabels() {
+	setElemContent(getMainFormTitle(), ["lblMainFormTitle"]);
+	setElemContent(getSetPWTitle(), ["lblSetPWTitle"]);
+	setElemContent(getLoginCATitle(), ["lblLoginCATitle"]);
+	setElemContent(getCustomTOUTitle(), ["lblTOUTitle"]);
+	setElemContent(getCustomTOUMsg(), ["customTOUHTML"]);
+	setElemContent(getOTPEntryTitle(), ["lblOTPEntryTitle"]);
+	setElemContent(getSSTitle(), ["SSTitle"]);
+	setElemContent(getAcctLinkTitle(), ["AcctLinkTitle"]);
+	
+	setElemContent(getUsernameLabel(), ["lblUNameMain", "lblUNameSetPW", "lblUNameLoginCA", "lblUNameOTPEnroll", "lblUNameOTPEntry", "lblUNameSS", "lblUNameAcctLink", "lblUName2FAGrp"]);
+	setElemContent(getNewUsernameLabel(), ["lblNewUNameChngUsr"]);
+	setElemContent(getPasswordLabel(), ["lblPWMain", "lblPWSetPW", "lblPWLoginCA", "lblPWOTPEnroll", "lblPWOTPEntry", "lblPWSS", "lblPWAcctLink"]);
+	setElemContent(getMainUsernameLabel(), ["lblMainUNameAcctLink"]);
+	setElemContent(getShowPWLabel(), ["lblShowPWs1", "lblShowPWs2", "lblShowPWs3", "lblShowPWs4", "lblShowPWs5", "lblShowPWs6", "lblShowPWs7", "lblShowPWs8", "lblShowPWs9", "lblShowPWs10"]);
+	setElemContent(getNewPWLabel(), ["lblNewPWSetPW", "NewPasswordLabel"]);
+	setElemContent(getConfPWLabel(), ["lblConfPWSetPW", "ConfirmPasswordLabel"]);
+	setElemContent(getOTPLabel(), ["lblOTPSetPW", "lblOTPOTPEntry", "lblOTPSS", "lblOTPChngUsr", "lblOTPEmailConf", "lblOTPPhoneConf"]);
+	setElemContent(getPWStrengthLabel(), ["pwdLockString1", "pwdLockString2"]);
+	setElemContent(getPhoneCountryLabel(), ["lblPhoneCOTPEnroll", "lblPhoneCSS"]);
+	setElemContent(getPhoneNumberLabel(), ["lblPhoneNumOTPEnroll", "lblPhoneNumSS"]);
+	setElemContent(getPhoneTypeLegend(), ["phoneTypeOTPEnroll", "phoneTypeSS"]);
+	setElemContent(getPhoneCanTextYesLabel(), ["lblPhoneCanSMSYesOTPEnroll", "lblPhoneCanSMSYesSS"]);
+	setElemContent(getPhoneCanTextNoLabel(), ["lblPhoneCanSMSNoOTPEnroll", "lblPhoneCanSMSNoSS"]);
+
+	setElemContent(getPhoneProviderLabel(), ["lblPhoneProvOTPEnroll", "lblPhoneProvSS"]);
+	setElemContent(getSSRecoveryOptionsAvailableLabel(), ["lblSSRecoveryOptions"]);
+	setElemContent(getSSRequestedActionLabel(), ["lblSSReqAction"]);
+	setElemContent(getSSAuthTypes(), ["lblSSAuthTypes"]);
+	setElemContent(getEmailAddrLabel(), ["lblSSEmailAddr", "lblOTPEnrollEmailAddr"]);
+	setElemContent(getQuestionSelectLabel(), ["lblOQ1", "lblOQ2", "lblOQ3", "lblOQ4", "lblOQ5", "lblOQ6", "lblOQ7", "lblOQ8", "lblOQ9", "lblOQ10", "lblOQ11", "lblOQ12", "lblOQ13", "lblOQ14", "lblOQ15"]);
+	setElemContent(getSSPermSuppressLabel(), ["lblSSPermSuppress", "lblAcctLinkPermSuppress", "lblMobileAppPermSuppress"]);
+	setElemContent(getSSAnsRemainLabel(), ["lblSSAnsRemain"]);
+	setElemContent(getAcctLinkRepoSysLabel(), ["lblAcctLinkRepoSys"]);
+	setElemContent(getAcctLinkLinkedAcctNameLabel(), ["lblAcctLinkLinkedName"]);
+	setElemContent(getAcctLinkLinkedAcctPWLabel(), ["lblAcctLinkLinkedPW"]);
+	
+	setElemContent(getCAPTCHAInstructions(), ["lblCaptchaLogin", "lblCaptchaSetPW", "lblCaptchaOTPEnroll", "lblCaptchaOTPEntry", "lblCaptchaSS", "lblCaptchaAcctLink", "lblCaptchaChngUsr"]);
+	
+	setElemContent(getRememberDeviceLabel(), ["lblSaveUAKBA", "lblSaveUA2FA"]);
+	setElemContent(getRememberDeviceInstr(), ["lblSaveUAInstrKBA", "lblSaveUAInstr2FA"]);
+	setElemContent(getRememberDeviceDescLabel(), ["lblSaveUADescKBA", "lblSaveUADesc2FA"]);
+	
+	setElemContent(getMobileAppTitle(), ["lblMobileAppTitle"]);
+	setElemContent(getMobileAppPhoneTypeLabel(), ["lblMobileAppPhoneType"]);
+	setElemContent(getMobileAppEntryDescLabel(), ["lblMobileAppDesc"]);
+	setElemContent(getMobileAppInstr(2, false, false, false, 0), ["infoMobileApp2"]);	// Doesn't change
+	setElemContent(getOTPLabel(), ["lblMobileAppOTP"]);
+	setElemContent(getExtAuthToggleLabel(), ["lblchkSetPWExtAuth", "lblchkOTPEntryExtAuth", "lblchkSSExtAuth"]);
+	
+	setElemContent(getBKMobileEnrollTitle(), ["lblBKMobileTitle"]);
+	setElemContent(getBtnEnroll(), ["btnBKMobileEnroll"]);
+	
+	// Buttons
+	setElemContent(getBtnLogin(), ["btnLogin", "btnKBALogin", "btnOTPEntryLogin"]);
+	setElemContent(getBtnContinue(), ["btnLoginContinue", "btnSetPWContinue", "btnOTPEnrollContinue", "btnSSContinueDis", "btnSSGroupContinue", "btnSSContinue", "btnAcctLinkContinue", "btnChngUsrContinue", "btnConfPhoneContinue", "btnEmailConfContinue", "btnMobileContinue", "btnDuoBPCEnrollContinue"]);
+	setElemContent(getBtnCancel(), ["btnSetPWCancel", "btnKBACancel", "btnOTPEnrollCancel", "btnOTPEntryCancel", "btnSSGroupCancel", "btnSSCancel", "btnAcctLinkCancel", "btnChngUsrCancel", "btnConfPhoneCancel", "btnEmailConfCancelLabel", "btnDuoPromptEnrollCancel", "btnDuoBPCEnrollCancel"]);
+	//setElemContent(getBtnSetPassword(), ["btnSetPW"]);
+	setElemContent(getBtnSetPassword(), ["linkSetPW"]);
+	//setElemContent(getBtnForgotPassword(), ["btnSelfServe"]);
+	setElemContent(getBtnForgotPassword(), ["linkSelfServe"]);
+	setElemContent(getBtnPrevious(), ["btnSetChalPrevDis", "btnSetChalPrev"]);
+	setElemContent(getBtnNext(), ["btnSetChalNextDis", "btnSetChalNext"]);
+	setElemContent(getBtnAccept(), ["btnTOUAccept"]);
+	setElemContent(getBtnDecline(), ["btnTOUDecline"]);
+	setElemContent(getBtnSkip(), ["btnSSGroupSkip", "btnSSSk
+click="submitTermsOfUse(true); return false;">Accept</button>
+								</div>
+								<div class="col-md-6">
+									<button class="PGButton btn" id="btnTOUDecline" onclick="submitTermsOfUse(false); return false;">Decline</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<!-- OTP Enrollment div -->
+	<div id="popup_OTPEnroll" class="popupWin" role="dialog" aria-labelledby="lblOTPEnrollTitle" style="display: none">
+		<form id="OTPEnrollForm" name="OTPEnrollForm" method="post" autocomplete="off" class="form-horizontal">
+			<div class="mainFlex">
+				<div class="row dlghdr text-center">
+					<h2 id="lblOTPEnrollTitle">Multi-Factor Enrollment</h2>
+				</div>
+
+				<div id="infoOTPEnroll" class="popupInstructions" role="status"></div>
+				<div id="ErrMsgOTPEnroll" role="status"></div>
+				
+				<div id="fldsOTPEnroll" class="popFieldsContainer">
+					<div class="form-group">
+						<label id="lblUNameOTPEnroll" for="UsernameOTPEnroll" class="control-label col-sm-12 tal">Username</label>
+						<div class="col-sm-12">
+							<input id="UsernameOTPEnroll" type="text" name="Username" maxlength="256" disabled="true" class="form-control">
+						</div>
+					</div>
+					<div class="form-group">
+						<label id="lblPWOTPEnroll" for="PasswordOTPEnroll" class="control-label col-sm-12 tal">Password</label>
+						<div class="col-sm-12">
+							<input id="PasswordOTPEnroll" type="password" name="Password" maxlength="256" onkeypress="handleKeyPress(this, event)" class="form-control">
+						</div>
+						<span id="spanShowPWs5" style="">
+							<div class="col-sm-12">
+								<input name="showpws" id="showpws5" type="checkbox" value="1" onclick="togglePwFields(this.form, this.checked)">
+								<label id="lblShowPWs5" for="showpws5" class="lblCheck">Show password</label>
+							</div>
+						</span>
+					</div>
+			
+					<div id="spanOTPEnrollEmail" class="form-group">
+						<label id="lblOTPEnrollEmailAddr" for="EmailOTPEnroll" class="control-label col-sm-12 tal">Email Address</label>
+						<div class="col-sm-12">
+							<input id="EmailOTPEnroll" type="text" name="Email" maxlength="256" class="form-control">
+						</div>
+					</div>
+				
+					<div id="spanOTPEnrollPhone">
+						<div class="form-group">
+							<label id="lblPhoneCOTPEnroll" for="PhoneCOTPEnroll" class="control-label col-sm-12 tal">Country</label>
+							<div class="col-sm-12">
+								<select id="PhoneCOTPEnroll" name="PhoneC" class="form-control"></select>
+							</div>
+						</div>
+						<div class="form-group">
+							<label id="lblPhoneNumOTPEnroll" for="PhoneOTPEnroll" class="control-label col-sm-12 tal">Phone Number</label>
+							<div class="col-sm-12">
+								<input id="PhoneOTPEnroll" type="text" name="Phone" size="20" class="form-control">
+							</div>
+						</div>								
+						<div id="OTPEnrollPhoneTypeRadioBtns" class="form-group" style="display: none;">
+							<div class="col-sm-12">
+								<fieldset>
+									<legend id="phoneTypeOTPEnroll">Phone Type</legend>
+									<input type="radio" name="EnrolledPhoneCanSMS" id="OTPEnrollPhoneCanSMSYes" value="1" onclick="radioCanSMSSelected('OTPEnrollPhoneCanSMSYes')" checked="">
+									<label id="lblPhoneCanSMSYesOTPEnroll" for="OTPEnrollPhoneCanSMSYes" class="lblRadio">Phone can receive SMS/text messages</label>
+									<br>
+									<input type="radio" name="EnrolledPhoneCanSMS" id="OTPEnrollPhoneCanSMSNo" value="0" onclick="radioCanSMSSelected('OTPEnrollPhoneCanSMSNo')">
+									<label id="lblPhoneCanSMSNoOTPEnroll" for="OTPEnrollPhoneCanSMSNo" class="lblRadio">Phone <span class="bold">cannot</span> receive SMS/text messages</label>
+								</fieldset>
+							</div>
+						</div>
+
+						<div id="divPhoneProvOTPEnroll" class="form-group">
+							<label id="lblPhoneProvOTPEnroll" for="SMSProviderOTPEnroll" class="control-label col-sm-12 tal">Phone Provider</label>
+							<div class="col-sm-12">
+								<select name="SMSProvider" id="SMSProviderOTPEnroll" class="form-control">
+									<option value="@sms.alltelwireless.com">Alltel</option>
+									<option value="@txt.att.net">AT&amp;T</option>
+									<option value="@txt.bell.ca">Bell (Canada)</option>
+									<option value="@myboostmobile.com">Boost Mobile</option>
+									<option value="@msg.fi.google.com">Project Fi</option>
+									<option value="@pcs.rogers.com">Rogers (Canada)</option>
+									<option value="@messaging.sprintpcs.com">Sprint Nextel</option>
+									<option value="@tmomail.net">T-Mobile</option>
+									<option value="@msg.telus.com">Telus Canada</option>
+									<option value="@email.uscc.net">US Cellular</option>
+									<option value="@vtext.com" selected="">Verizon</option>
+									<option value="@vmobl.com">Virgin Mobile USA</option>											
+								</select>
+							</div>
+						</div>
+					</div>
+				
+					<div id="spnCaptchaOTPEnroll" class="form-group" style="display:none">
+						<span id="lblCaptchaOTPEnroll" class="lblSpan col-sm-12 tal">Please answer the CAPTCHA below</span>
+						<div id="divCaptchaOTPEnroll" class="col-sm-12"></div>
+					</div>
+				
+					<div class="col-md-12">
+						<div class="row">
+							<div class="row containerPGButton">
+								<div class="col-md-6">
+									<button class="PGButton btn" id="btnOTPEnrollContinue" onclick="submitOTPEnroll(); return false;">Continue</button>
+								</div>
+								<div class="col-md-6">
+									<button class="PGButton btn" id="btnOTPEnrollCancel" onclick="closePopup('popup_OTPEnroll', false, g_bSideCar); return false;">Cancel</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<input type="hidden" name="OTPEnrollType" id="OTPEnrollType" value="410">
+			<input id="PGTokenOTPEnroll" type="hidden" name="PGToken" value="1kTTxEOHUQlmuPXdf8q9OASl6nLmV6NBHmdc6O">
+		</form>
+	</div>
+
+	<!-- OTP Entry div -->
+	<div id="popup_OTPEntry" class="popupWin" role="dialog" aria-labelledby="lblOTPEntryTitle" style="display: none">
+		<form id="OTPEntryForm" name="OTPEntryForm" method="post" autocomplete="off" class="form-horizontal">
+			<div class="mainFlex">
+				<div class="row dlghdr text-center">
+					<h2 id="lblOTPEntryTitle">Multi-Factor Login Required</h2>
+				</div>
+				
+				<div id="infoOTPEntry" class="popupInstructions" role="status"></div>
+				<div id="ErrMsgOTPEntry" role="status"></div>
+				
+				<div id="fldsOTPEntry" class="popFieldsContainer">
+					<div class="form-group">
+						<label id="lblUNameOTPEntry" for="UsernameOTPEntry" class="control-label col-sm-12 tal">Username</label>
+						<div class="col-sm-12">
+							<input id="UsernameOTPEntry" type="text" name="Username" maxlength="256" disabled="true" class="form-control">
+						</div>
+					</div>
+					<div id="otpEntryStaticPW" class="form-group">
+						<label id="lblPWOTPEntry" for="PasswordOTPEntry" class="control-label col-sm-12 tal">Password</label>
+						<div class="col-sm-12">
+							<input id="PasswordOTPEntry" type="password" name="Password" maxlength="256" autocomplete="new-password" onkeypress="handleKeyPress(this, event)" class="form-control">
+						</div>
+						<span id="spanShowPWs6" style="">
+							<div class="col-sm-12">
+								<input name="showpws" id="showpws6" type="checkbox" value="1" onclick="togglePwFields(this.form, this.checked)">
+								<label id="lblShowPWs6" for="showpws6" class="lblCheck">Show password</label>
+							</div>
+						</span>
+					</div>
+
+					<div id="fldsOTPEntryOTP" class="form-group">
+						<div class="col-sm-12">
+							<div id="divOTPEntryExtAuth" style="display:none">
+								<div id="OTPEntryExtAuth"></div>
+								<input type="checkbox" id="chkOTPEntryExtAuth" onchange="toggleExtAuthDisplay()">
+								<label id="lblchkOTPEntryExtAuth" for="chkOTPEntryExtAuth" class="lblCheck">Show Pattern While Drawing</label>
+							</div>
+						</div>								
+						<div id="fldOTPEntryOTP">
+							<label id="lblOTPOTPEntry" for="OTPOTPEntry" class="control-label col-sm-12 tal">2nd Factor / One Time Passcode</label>
+	
+owPWs9" style="">
+							<div class="col-sm-12">
+								<input name="showpws" id="showpws9" type="checkbox" value="1" onclick="togglePwFields(this.form, this.checked)">
+								<label id="lblShowPWs9" for="showpws9" class="lblCheck">Show password</label>
+							</div>
+						</span>
+					</div>	
+
+					<div id="AcctLinkSystemEntry">
+						<div class="form-group">
+							<span id="lblAcctLinkRepoSys" class="lblSpan col-sm-12 tal align_right">Repository/System</span>
+							<div class="col-sm-12">
+								<span id="AcctLink_DisplayName" class="boldred"></span>
+							</div>
+						</div>
+						<div class="form-group">
+							<label id="lblAcctLinkLinkedName" for="linkUsername" class="control-label col-sm-12 tal">Secondary Username</label>
+							<div class="col-sm-12">
+								<input id="linkUsername" type="text" name="linkUsername" maxlength="256" class="form-control">
+							</div>
+						</div>
+						<div class="form-group">
+							<label id="lblAcctLinkLinkedPW" for="linkPassword" class="control-label col-sm-12 tal">Secondary Password</label>
+							<div class="col-sm-12">
+								<input id="linkPassword" type="password" name="linkPassword" maxlength="256" onkeypress="handleKeyPress(this, event)" class="form-control">
+							</div>
+							<span id="spanShowPWs10" style="">
+								<div class="col-sm-12">
+									<input name="showpws" id="showpws10" type="checkbox" value="1" onclick="togglePwFields(this.form, this.checked)">
+									<label id="lblShowPWs10" for="showpws10" class="lblCheck">Show password</label>
+								</div>
+							</span>
+						</div>
+						
+						<div id="AcctLinkSuppressReminders" style="display:none">
+							<input name="chkDisableReminders" id="chkDisableRemindersAcctLink" type="checkbox" value="1">
+							<label id="lblAcctLinkPermSuppress" for="chkDisableRemindersAcctLink" class="lblCheck"><span class="boldred">Permanently Suppress Reminders</span></label>
+						</div>
+					</div>
+
+					<div id="spnCaptchaAcctLink" class="form-group" style="display:none">
+						<span id="lblCaptchaAcctLink" class="lblSpan col-sm-12 tal">Please answer the CAPTCHA below</span>
+						<div id="divCaptchaAcctLink" class="col-sm-12"></div>
+					</div>
+
+					<div class="col-md-12">
+						<div class="row">
+							<div class="row containerPGButton" id="btnAcctLink">
+								<div class="col-md-12">
+									<button class="PGButton btn" id="btnAcctLinkContinue" onclick="submitAcctLink(); return false;">Continue</button>
+								</div>
+								<div class="col-md-12">
+									<button class="PGButton btn" id="btnAcctLinkCancel" onclick="closeAcctLink(false); return false;">Cancel</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<input id="linkGUID" type="hidden" name="linkGUID">
+			<input id="AcctLinkStep" type="hidden" name="AcctLinkStep">
+			<input id="pgclientAcctLink" type="hidden" name="pgclient">
+			<input id="PGTokenAcctLink" type="hidden" name="PGToken" value="1kTTxEOHUQlmuPXdf8q9OASl6nLmV6NBHmdc6O">
+		</form>
+	</div>
+
+	<!-- Username Change div -->
+	<div id="popup_ChngUsr" class="popupWin" role="dialog" aria-labelledby="ChngUsrTitle" style="display: none">
+		<form id="ChngUsrForm" name="ChngUsrForm" method="post" autocomplete="off" class="form-horizontal">
+			<div class="mainFlex">
+				<div class="row dlghdr text-center">
+					<h2 id="ChngUsrTitle">Change Username</h2>
+				</div>
+
+				<div id="infoChngUsr" class="popupInstructions" role="status"></div>
+				<div id="ErrMsgChngUsr" role="status"></div>
+				
+				<div id="fldsChngUsr" class="popFieldsContainer">
+					<div class="form-group">
+						<label id="lblNewUNameChngUsr" for="NewUsername" class="control-label col-sm-12 tal">New Username</label>
+						<div class="col-sm-12">
+							<input id="NewUsername" type="text" name="NewUsername" maxlength="256" onkeypress="handleKeyPress(this, event)" class="form-control">
+						</div>
+					</div>
+					<div id="ChngUsrOTPEntry" class="form-group" style="display:none">
+						<label id="lblOTPChngUsr" for="OTPChngUsr" class="control-label col-sm-12 tal">2nd Factor / One Time Passcode</label>
+						<div class="col-sm-12">
+							<input id="OTPChngUsr" type="text" name="OTP" maxlength="256" onkeypress="handleKeyPress(this, event)" class="form-control">
+						</div>
+						<div class="col-sm-12 tal">
+							<span id="spnResendChngUsr" class="resendLink"></span>
+						</div>
+					</div>
+		
+					<div id="spnCaptchaChngUsr" class="form-group" style="display:none">
+						<span id="lblCaptchaChngUsr" class="lblSpan col-sm-12 tal">Please answer the CAPTCHA below</span>
+						<div id="divCaptchaChngUsr" class="col-sm-12"></div>
+					</div>
+					
+					<div class="col-md-12">
+						<div class="row">
+							<div class="row containerPGButton">
+								<div class="col-md-12">
+									<button class="PGButton btn" id="btnChngUsrContinue" onclick="submitChngUsr(); return false;">Continue</button>
+								</div>
+								<div class="col-md-12">
+									<button class="PGButton btn" id="btnChngUsrCancel" onclick="closeChngUsr(false); return false;">Cancel</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<input id="UsernameChngUsr" type="hidden" name="Username">
+			<input id="PasswordChngUsr" type="hidden" name="Password">
+			<input id="ChngUsrStep" type="hidden" name="ChngUsrStep">
+			<input id="PGTokenChngUsr" type="hidden" name="PGToken" value="1kTTxEOHUQlmuPXdf8q9OASl6nLmV6NBHmdc6O">
+			<input type="hidden" name="OTPResendType" id="OTPResendTypeChngUsr" value="0">
+			<input type="hidden" name="OTPResendIdx" id="OTPResendIdxChngUsr" value="0">
+		</form>
+	</div>
+	
+	<!-- Mobile App div -->
+	<div id="popup_MobileApp" class="popupWin" role="dialog" aria-labelledby="lblMobileAppTitle" style="display: none">
+		<form id="MobileAppForm" name="MobileAppForm" method="post" autocomplete="off" class="form-horizontal">
+			<div class="mainFlex">
+				<div class="row dlghdr text-center">
+					<h2 id="lblMobileAppTitle">Mobile Authenticator Enrollment</h2>
+				</div>
+			
+				<div id="infoMobileApp1" class="popupInstructions" role="status"></div>
+				<div id="ErrMsgMobileApp" role="status"></div>
+				
+				<div id="fldsMobileAppInit" class="popFieldsContainer">
+					<div class="form-group">
+						<label id="lblMobileAppPhoneType" for="PhoneType" class="control-label col-sm-12 tal">Phone Type</label>
+						<div class="col-sm-12">
+							<select id="PhoneType" name="PhoneType" class="form-control">
+								<option value="1" selected="">iPhone</option>
+								<option value="2">Android</option>
+								<option value="3">BlackBerry</option>
+								<option value="4">Windows</option>
+							</select>
+						</div>
+					</div>
+					<div id="fldMobileAppDesc" class="form-group">
+						<label id="lblMobileAppDesc" for="EntryDesc" class="control-label col-sm-12 tal">Entry Description</label>
+						<div class="col-sm-12">
+							<input id="EntryDesc" type="text" name="EntryDesc" maxlength="100" class="form-control">
+						</div>
+					</div>
+					<div id="MobileAppSuppressReminders" class="row" style="display:none">
+						<div class="col-sm-12">
+							<div class="pull-right">
+								<input name="chkDisableReminders" id="chkDisableRemindersMobileApp" type="checkbox" value="1">
+								<label id="lblMobileAppPermSuppress" for="chkDisableRemindersMobileApp" class="lblCheck"><span class="boldred">Permanently Suppress Reminders</span></label>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="imgMobileAppQRCode" class="qrstyle form-group" style="display:none">
+					<div class="col-sm-12">
+						<img id="qrcode" src="/_layouts/images/PG/images/qr_placeholder.png" alt="Q R Code for Mobile Authenticator Enrollment">
+					</div>
+				</div>
+				<div id="dspMobileAppSecret" class="mobileapp_secret form-group"></div>
+				<div id="infoMobileApp2" class="popupInstructions" role="status">2) Now enter the OTP it generates in the field below to finish enrollment.</div>
+				<div id="fldsMobileAppOTP" class="popFieldsContainer

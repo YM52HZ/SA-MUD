@@ -1,0 +1,266 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>The Shopping Index - Salesforce.com</title>
+<meta http-equiv="Content-Language" content="en_us">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta name="keywords">
+<meta name="description" content="Everything you need to know about the most important shopping period">
+<meta property="template">
+<meta property="og:title" content="The Shopping Index">
+<meta property="og:description" content="Everything you need to know about the most important shopping period">
+<meta property="og:image" content="https://www.salesforce.com/content/dam/web/en_us/www/images/resource-center/guided-tour-shopping-index.jpg">
+<meta property="og:site_name" content="Salesforce.com">
+<meta property="og:url" content="https://www.salesforce.com/solutions/industries/retail/shopping-index/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_us">
+<meta property="fb:admins">
+<meta property="fb:app_id" content="149533758430156">
+<link rel="canonical" href="https://www.salesforce.com/solutions/industries/retail/shopping-index/">
+<meta property="twitter:domain" content="www.salesforce.com">
+<meta property="twitter:card" content="summary">
+<meta property="twitter:url" content="https://www.salesforce.com/solutions/industries/retail/shopping-index/">
+<meta property="twitter:site" content="@salesforce">
+<link rel="preload" as="font" href="//c1.sfdcstatic.com/etc/clientlibs/sfdc-aem-master/clientlibs_base/fonts/SalesforceSans-Regular.woff2" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" as="font" href="//c1.sfdcstatic.com/etc/clientlibs/sfdc-aem-master/clientlibs_base/fonts/SalesforceSans-Bold.woff2" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" as="font" href="//c1.sfdcstatic.com/etc/clientlibs/sfdc-aem-master/clientlibs_base/fonts/SalesforceSans-Light.woff2" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" as="font" href="//c1.sfdcstatic.com/etc/clientlibs/sfdc-aem-master/clientlibs_base/fonts/salesforce-icons.woff2" type="font/woff2" crossorigin="anonymous">
+<link rel="stylesheet" href="//c1.sfdcstatic.com/etc.clientlibs/foundation/clientlibs/main.min.b4994788cf1eaeed300a0aa7af53f3c8.css" type="text/css">
+<script src="//c1.sfdcstatic.com/etc.clientlibs/clientlibs/granite/jquery.min.772fb04d4ce536dfb06c17e789ad4dbd.js"></script>
+<script src="//c1.sfdcstatic.com/etc.clientlibs/clientlibs/granite/utils.min.a53a609d64abb59ba4017351854c46d0.js"></script>
+<script src="//c1.sfdcstatic.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.e67470fde615e2d442e08aad300a8905.js"></script>
+<script src="//c1.sfdcstatic.com/etc.clientlibs/foundation/clientlibs/jquery.min.dd9b395c741ce2784096e26619e14910.js"></script>
+<script src="//c1.sfdcstatic.com/etc.clientlibs/foundation/clientlibs/shared.min.d8eee0685f08a5253a1d753a2619a08f.js"></script>
+<script src="//c1.sfdcstatic.com/etc.clientlibs/foundation/clientlibs/main.min.389fe618ce999edba5773cfbe96a5adb.js"></script>
+<link href="//c1.sfdcstatic.com/etc/designs/sfdc-www/en_us.css" rel="stylesheet" type="text/css">
+<script type="application/javascript" src="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets/lib/js/bootstrap.min.js"></script>
+<script type="application/javascript" src="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets/lib/highcharts/highcharts.js"></script>
+<script type="application/javascript" src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/js/mobile.js"></script>
+<script type="application/javascript" src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/js/data_access.js"></script>
+<script type="application/javascript" src="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets/lib/js/jquery-3.1.0.min.js"></script>
+<link rel="stylesheet" type="text/css" href="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets-new/css/sfdc-styles.css">
+<link rel="stylesheet" type="text/css" href="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets-new/css/bootstrap.min.css">
+<link rel="stylesheet" type="text/css" href="//c1.sfdcstatic.com/content/dam/web/en_us/shopping-index/assets-new/css/shoppingindex.min.css">
+<link rel="icon" type="image/vnd.microsoft.icon" href="//c1.sfdcstatic.com/etc/designs/sfdc-www/en_us/favicon.ico">
+<link rel="shortcut icon" type="image/vnd.microsoft.icon" href="//c1.sfdcstatic.com/etc/designs/sfdc-www/en_us/favicon.ico">
+</head>
+<body>
+<header class="mainHeader">
+<nav class="navbar">
+<div class="primary-header-logo">
+<a href="https://www.salesforce.com/products/commerce-cloud/overview/"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/img-commerce-logo.svg" alt="Salesforce Commerce Cloud Logo"> </a>
+</div>
+<div class="navbar-right">
+<ul class="nav navbar-nav">
+<li><a href="https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/q1-2019-shopping-index.pdf" target="_blank" class="download-ctn">Download Report</a></li>
+<li class="share-child">
+<div class="share-container">
+<ul>
+<li><a href="javascript:void(0)" class="share-q4">Share Q1 2019</a></li>
+<li>
+<ul>
+<li class="social-media-links share">
+<a href="" data-social="linkedIn">
+<svg class="salesforce-social-icon icon-sfdc-icon-linkedin" role="img" aria-hidden="true"></svg>
+<span class="sr-only">Linkedin</span>
+</a>
+</li>
+<li class="social-media-links share">
+<a href="" data-social="facebook">
+<svg class="salesforce-social-icon icon-sfdc-icon-facebook" role="img" aria-hidden="true"></svg>
+<span class="sr-only">facebook</span>
+</a>
+</li>
+<li class="social-media-links share">
+<a href="" data-social="twitter">
+<svg class="salesforce-social-icon icon-sfdc-icon-twitter" role="img" aria-hidden="true"></svg>
+<span class="sr-only">twitter</span></a>
+</li>
+<li class="social-media-links">
+<a href="mailto:?to=&amp;subject=The latest shopping data from 500 million consumers’ activity. &amp;body=The latest Q1 shopping trends have arrived: AI is thriving, visit duration is down, but total shopper spend is up. Read more: https://www.salesforce.com/solutions/industries/retail/shopping-index/" class="text-night anchor-image has-cloud-icon">
+<svg class="salesforce-icon cloud-icon-inbox-day2" role="img" aria-hidden="true" style="height:30px;width:30px;"></svg>
+<span class="sr-only">mail</span></a>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</li>
+<li class="main-dropdown"> <a class="main-dropdown-toggle section-menu" data-toggle="dropdown" href="javascript:void(0)"><span class="menuTitle">Sections</span> </a> </li>
+</ul>
+</div>
+</nav>
+<div class="main-dropdown-menu">
+<ul>
+<li><a href="https://www.salesforce.com/content/dam/web/en_us/www/documents/reports/q1-2019-shopping-index.pdf" target="_blank" class="download-ctn">Download Report</a></li>
+<li class="share-child">
+<div class="share-container">
+<ul>
+<li><a href="javascript:void(0)" class="share-q4">Share the Shopping Index</a></li>
+<li>
+<ul>
+<li class="social-media-links share">
+<a href="" data-social="linkedIn">
+<svg class="salesforce-social-icon icon-sfdc-icon-linkedin" role="img" aria-hidden="true"></svg>
+<span class="sr-only">Linkedin</span>
+</a>
+</li>
+<li class="social-media-links share">
+<a href="" data-social="facebook">
+<svg class="salesforce-social-icon icon-sfdc-icon-facebook" role="img" aria-hidden="true"></svg>
+<span class="sr-only">facebook</span>
+</a>
+</li>
+<li class="social-media-links share">
+<a href="" data-social="twitter">
+<svg class="salesforce-social-icon icon-sfdc-icon-twitter" role="img" aria-hidden="true"></svg>
+<span class="sr-only">twitter</span></a>
+</li>
+<li class="social-media-links">
+<a href="mailto:?to=&amp;subject=The latest shopping data from 500 million consumers’ activity. &amp;body=The latest Q1 shopping trends have arrived: AI is thriving, visit duration is down, but total shopper spend is up. Read more: https://www.salesforce.
+
+<li data-filter="canada">Canada</li>
+<li data-filter="france">France</li>
+<li data-filter="germany">Germany</li>
+<li data-filter="nordics">Nordics</li>
+<li data-filter="spain">Spain</li>
+<li data-filter="uk">UK</li>
+<li data-filter="usa">USA</li>
+</ul>
+</div>
+<div class="filter-vertical filter-wrp custom-select unchosen">
+<p class="filter-ctn">All Verticals</p>
+<ul class="filter-list" style="display:none;">
+<li data-filter="allverticals">All Verticals</li>
+<li data-filter="apparelactive">Active Apparel</li>
+<li data-filter="footwear">Footwear</li>
+<li data-filter="apparelgeneral">General Apparel</li>
+<li data-filter="healthbeauty">Health &amp; Beauty</li>
+<li data-filter="home">Home</li>
+<li data-filter="apparelluxury">Luxury Apparel</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lengend-container">
+<div class="chart-legend legend-device">
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/alldevices.svg" alt=""></span>OVERALL</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/computer.svg" alt=""></span>COMPUTER</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/mobilie.svg" alt=""></span>MOBILE</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/tablet.svg" alt=""></span>TABLET</div>
+</div>
+</div>
+<div id="social-container" class="chart-layout"></div>
+</div>
+</section>
+<section class="chart" id="visit_duration" data-chart-name="visit_duration">
+<div class="container"> <span class="icon-chart visit-duration-chart"></span>
+<div class="chart-title">
+<h2>Visit Duration</h2>
+<div class="info-icon"> <span class="info"></span>
+<div class="info-content">
+<p>The per-visit average amount of time spent on site by shoppers, in minutes.</p><span class="close-info"><i class="fa fa-times" aria-hidden="true"></i></span> </div>
+</div>
+</div>
+<div class="filter-actions clearfix primary-filter">
+<div class="filter-nav">
+<div class="filter-country filter-wrp custom-select chosen">
+<p class="filter-ctn">Global</p>
+<ul class="filter-list" style="display:none;">
+<li data-filter="global" class="selected">Global</li>
+<li data-filter="anz">ANZ</li>
+<li data-filter="canada">Canada</li>
+<li data-filter="france">France</li>
+<li data-filter="germany">Germany</li>
+<li data-filter="nordics">Nordics</li>
+<li data-filter="spain">Spain</li>
+<li data-filter="uk">UK</li>
+<li data-filter="usa">USA</li>
+</ul>
+</div>
+<div class="filter-vertical filter-wrp custom-select unchosen">
+<p class="filter-ctn">All Verticals</p>
+<ul class="filter-list" style="display:none;">
+<li data-filter="allverticals">All Verticals</li>
+<li data-filter="apparelactive">Active Apparel</li>
+<li data-filter="footwear">Footwear</li>
+<li data-filter="apparelgeneral">General Apparel</li>
+<li data-filter="healthbeauty">Health &amp; Beauty</li>
+<li data-filter="home">Home</li>
+<li data-filter="apparelluxury">Luxury Apparel</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="lengend-container">
+<div class="chart-legend legend-device">
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/alldevices.svg" alt=""></span>OVERALL</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/computer.svg" alt=""></span>COMPUTER</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/mobilie.svg" alt=""></span>MOBILE</div>
+<div class="legend-item"><span class="legend-icon-svg"><img src="//c1.sfdcstatic.com/content/dam/web/en_us/www/campaign-assets/shopping-index/assets/images/legend-icons/tablet.svg" alt=""></span>TABLET</div>
+</div>
+</div>
+<div id="visit-durationl-container" class="chart-layout"></div>
+<ul class="rel-links">
+<li>Related</li>
+<li><a href="https://www.salesforce.com/form/commerce/guided-selling-how-to-steer-shopper-to-the-buy-button/?d=cta-body-promo-422" target="_blank">Guided Selling: How to Steer Shoppers to the Buy <strong>Button <i class="fa fa-chevron-right" aria-hidden="true"></i></strong></a></li>
+</ul>
+</div>
+</section>
+<section class="chart" id="operating_system" data-chart-name="os">
+<div class="container"> <span class="icon-chart operating-system"></span>
+<div class="chart-title">
+<h2>Mobile Order and Traffic Share by Operating System</h2>
+<div class="info-icon"> <span class="info"></span>
+<div class="info-content">
+<p><strong>Order Share by Operating System:</strong> The share of mobile orders placed with each operating system, expressed as a percentage.</p>
+<p><strong>Traffic Share by Operating System:</strong> The share of mobile visits with each operating system, expressed as a percentage.</p>
+<p>Share values are not exhaustive of all operating systems and do not sum to 100%. Android is a trademark of Google Inc. iOS is a trademark of Apple Inc.</p><span class="close-info"><i class="fa fa-times" aria-hidden="true"></i></span> </div>
+</div>
+</div>
+<div class="filter-actions clearfix primary-filter">
+<div class="filter-nav">
+<div class="filter-country filter-wrp custom-select chosen">
+<p class="filter-ctn">Global</p>
+<ul class="filter-list" style="display:none;">
+<li data-filter="global" class="selected">Global</li>
+<li data-filter="anz">ANZ</li>
+<li data-filter="canada">Canada</li>
+<li data-filter="france">France</li>
+<li data-filter="germany">Germany</li>
+<li data-filter="nordics">Nordics</li>
+<li data-filter="spain">Spain</li>
+<li data-filter="uk">UK</li>
+<li data-filter="usa">USA</li>
+</ul>
+</div>
+<div class="filter-vertical filter-wrp custom-select unchosen">
+<p class="filter-ctn">All Verticals</p>
+<ul class="filter-list" style="display:none;">
+<li data-filter="allverticals">All Verticals</li>
+<li data-filter="apparelactive">Active Apparel</li>
+<li data-filter="footwear">Footwear</li>
+<li data-filter="apparelgeneral">General Apparel</li>
+<li data-filter="healthbeauty">Health &amp; Beauty</li>
+<li data-filter="home">Home</li>
+<li data-filter="apparelluxury">Luxury Apparel</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="global-filters">
+<div class="pull-right btn-group filters filter-core toggle-filter">
+<div class="pull-left nav-pills filter-core"> <a class="current btn-primary filter active" data-filter="ordershare" href="javascript:void(0)">Order Share</a> <a class="qtrs  btn-primary filter" data-filter="trafficshare" href="javascript:void(0)">Traffic Share</a> </div>
+</div>
+</div>
+<div class="lengend-container">
+<div class="chart-legend">
+<div class="legend-item"><span class="legend-icon legend-color-4"></span>Android</div>
+<div class="legend-item"><span class="legend-icon legend-color-6"></span><span class="ios-legend">iOS</span></div>
+</div>
+</div>
+<div id="os-container" class="chart-layout"></div>
+<ul class="rel-links">
+<li>Related</li>
+<li><a href="https://www.salesforce.com/form/commerce/mobile-shopping-focus-2018/?d=cta-body-promo-416" target="_blank">Mobile Shopping Focus <strong>Report <i class="fa fa-chevron-right" aria-hidden="true"></i></strong></a></li>
+<li><a href="https://www.salesforce.com/products/commerce-cloud/resources/top-brands-who-have-mastered-mobile-first-commerce/" target="_blank">7 Ways to Become a Mobile First <strong>Brand <i class="fa fa-chevron-right" aria-hidden="true"></i></strong></a></li>
+<li><a target="_blank" href="https://www.salesforce.com/form/commerce/mobile-site-design/?d=cta-body-promo-417">Six Ways to Master Mobile Site <strong>Design <i cl

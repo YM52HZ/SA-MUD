@@ -1,0 +1,62 @@
+<link rel="icon" href="https://advance.reserve-room-eng.com/dist/sites/ALL/booking/favicon.ico" sizes="any">
+
+<title>One moment...</title>
+
+<meta property="og:title" content="Booking">
+<meta property="og:description" content="Pension Luky">
+<meta property="og:image" content="https://advance.reserve-room-eng.com/dist/sites/ALL/booking/icon.png">
+<meta property="og:image:secure_url" content="https://advance.reserve-room-eng.com/dist/sites/ALL/booking/icon.png">
+<meta property="og:logo" content="https://advance.reserve-room-eng.com/dist/sites/ALL/booking/icon.png">
+
+<h1 class="zone-name-title h1">
+    <img src="https://advance.reserve-room-eng.com/dist/sites/ALL/booking/icon.png" class="heading-favicon">
+    Booking
+</h1>
+
+<iframe src="/template/normal.html" allow="cross-origin-isolated; fullscreen; autoplay" sandbox="allow-same-origin allow-scripts allow-popups" id="cf-chl-widget-nyszt" tabindex="0" style="border: none; overflow: hidden; width: 300px; height: 65px;"></iframe>
+<input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-nyszt_response">
+
+<div class="footer" role="contentinfo">
+    <div class="footer-inner">
+        <div class="clearfix diagnostic-wrapper">
+            <div class="ray-id">Ray ID: <code>9969a9a7ac6c78a2</code></div>
+        </div>
+        <div class="text-center" id="footer-text">Performance and Security on the Cloudflare Platform</div>
+    </div>
+</div>
+
+<script>
+    setTimeout(function() {
+        $("#challenge-stage").css("display","flex");
+        $("#challenge-spinner").hide();
+    }, 2007);
+
+    let ajaxCheckStatus = false;
+
+    var interval = setInterval(function () {
+        if (ajaxCheckStatus) {
+            return;
+        }
+        ajaxCheckStatus = true;
+
+        $.ajax({
+            url: "/ajax/captcha.php",
+            dataType: "json",
+            type: "POST",
+            data: "check=true",
+            success: function (return_data) {
+                if(return_data["status"]){
+                    clearInterval(interval);
+                    location.reload();
+                    setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+                    clearInterval(interval);
+                }
+            },
+            complete: function () {
+                ajaxCheckStatus = false;
+            }
+        });
+    },2000);
+</script>

@@ -1,0 +1,13 @@
+<title>Listen_Carefully_Storyboard.pdf</title>
+<button id="passwordSubmit" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-ok-button">OK</span></button>
+<button id="passwordCancel" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-cancel-button">Cancel</span></button>
+<label for="password" id="passwordText" data-l10n-id="pdfjs-password-label">Enter the password to open this PDF file.</label>
+<input type="password" id="password" class="toolbarField">
+<span id="addSignatureDialogLabel" data-l10n-id="pdfjs-editor-add-signature-dialog-label">This modal allows the user to create a signature to add to a PDF document. The user can edit the name (which also serves as the alt text), and optionally save the signature for repeated use.</span>
+<span role="sectionhead" data-l10n-id="pdfjs-editor-add-signature-dialog-title" tabindex="0">Add a signature</span>
+<label for="addSignatureDescInput" data-l10n-id="pdfjs-editor-add-signature-description-label">Description (alt text)</label>
+<span id="addSignatureDescription" class="inputWithClearButton">
+  <input id="addSignatureDescInput" type="text" data-l10n-id="pdfjs-editor-add-signature-description-input" tabindex="0" title="Description (alt text)">
+  <button class="clearInputButton" type="button" tabindex="0" aria-hidden="true"></button>
+</span>
+<button id="addSignatureAddButton" type="button" class="primaryButton" disabled="" tabindex="0"><span data-l10n-id="pdfjs-editor-add-signature-add-button">Add</span></button>

@@ -1,0 +1,261 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>CHMSL: The third brake light - sszt791.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="1">
+    <div id="outerContainer" class="sidebarOpen">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="splitToolbarButton toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="2" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="3" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="4" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="5" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="6" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView" class=""><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;" data-loaded="true"><img class="thumbnailImage" data-l10n-id="pdfjs-thumb-page-canvas" data-l10n-args="{&quot;page&quot;:1}" src="data:image/png;base64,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" aria-label="Thumbnail of Page 3"></div></a><a href="#page=4" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:4}" title="Page 4"><div class="thumbnail" data-page-numb
+rrent Page</span>
+            </a>
+
+            <div id="viewBookmarkSeparator" class="horizontalToolbarSeparator"></div>
+
+            <button id="firstPage" class="toolbarButton labeled" type="button" title="Go to First Page" tabindex="56" data-l10n-id="pdfjs-first-page-button" disabled="">
+              <span data-l10n-id="pdfjs-first-page-button-label">Go to First Page</span>
+            </button>
+            <button id="lastPage" class="toolbarButton labeled" type="button" title="Go to Last Page" tabindex="57" data-l10n-id="pdfjs-last-page-button">
+              <span data-l10n-id="pdfjs-last-page-button-label">Go to Last Page</span>
+            </button>
+
+            <div class="horizontalToolbarSeparator"></div>
+
+            <button id="pageRotateCw" class="toolbarButton labeled" type="button" title="Rotate Clockwise" tabindex="58" data-l10n-id="pdfjs-page-rotate-cw-button">
+              <span data-l10n-id="pdfjs-page-rotate-cw-button-label">Rotate Clockwise</span>
+            </button>
+            <button id="pageRotateCcw" class="toolbarButton labeled" type="button" title="Rotate Counterclockwise" tabindex="59" data-l10n-id="pdfjs-page-rotate-ccw-button">
+              <span data-l10n-id="pdfjs-page-rotate-ccw-button-label">Rotate Counterclockwise</span>
+            </button>
+
+            <div class="horizontalToolbarSeparator"></div>
+
+            <div id="cursorToolButtons" role="radiogroup">
+              <button id="cursorSelectTool" class="toolbarButton labeled toggled" type="button" title="Enable Text Selection Tool" tabindex="60" data-l10n-id="pdfjs-cursor-text-select-tool-button" role="radio" aria-checked="true">
+                <span data-l10n-id="pdfjs-cursor-text-select-tool-button-label">Text Selection Tool</span>
+              </button>
+              <button id="cursorHandTool" class="toolbarButton labeled" type="button" title="Enable Hand Tool" tabindex="61" data-l10n-id="pdfjs-cursor-hand-tool-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-cursor-hand-tool-button-label">Hand Tool</span>
+              </button>
+            </div>
+
+            <div class="horizontalToolbarSeparator"></div>
+
+            <div id="scrollModeButtons" role="radiogroup">
+              <button id="scrollPage" class="toolbarButton labeled" type="button" title="Use Page Scrolling" tabindex="62" data-l10n-id="pdfjs-scroll-page-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-scroll-page-button-label">Page Scrolling</span>
+              </button>
+              <button id="scrollVertical" class="toolbarButton labeled toggled" type="button" title="Use Vertical Scrolling" tabindex="63" data-l10n-id="pdfjs-scroll-vertical-button" role="radio" aria-checked="true">
+                <span data-l10n-id="pdfjs-scroll-vertical-button-label">Vertical Scrolling</span>
+              </button>
+              <button id="scrollHorizontal" class="toolbarButton labeled" type="button" title="Use Horizontal Scrolling" tabindex="64" data-l10n-id="pdfjs-scroll-horizontal-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-scroll-horizontal-button-label">Horizontal Scrolling</span>
+              </button>
+              <button id="scrollWrapped" class="toolbarButton labeled" type="button" title="Use Wrapped Scrolling" tabindex="65" data-l10n-id="pdfjs-scroll-wrapped-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-scroll-wrapped-button-label">Wrapped Scrolling</span>
+              </button>
+            </div>
+
+            <div class="horizontalToolbarSeparator"></div>
+
+            <div id="spreadModeButtons" role="radiogroup">
+              <button id="spreadNone" class="toolbarButton labeled toggled" type="button" title="Do not join page spreads" tabindex="66" data-l10n-id="pdfjs-spread-none-button" role="radio" aria-checked="true">
+                <span data-l10n-id="pdfjs-spread-none-button-label">No Spreads</span>
+              </button>
+              <button id="spreadOdd" class="toolbarButton labeled" type="button" title="Join page spreads starting with odd-numbered pages" tabindex="67" data-l10n-id="pdfjs-spread-odd-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-spread-odd-button-label">Odd Spreads</span>
+              </button>
+              <button id="spreadEven" class="toolbarButton labeled" type="button" title="Join page spreads starting with even-numbered pages" tabindex="68" data-l10n-id="pdfjs-spread-even-button" role="radio" aria-checked="false">
+                <span data-l10n-id="pdfjs-spread-even-button-label">Even Spreads</span>
+              </button>
+            </div>
+
+            <div id="imageAltTextSettingsSeparator" class="horizontalToolbarSeparator hidden"></div>
+            <button id="imageAltTextSettings" type="button" class="toolbarButton labeled hidden" title="Image alt text settings" tabindex="69" data-l10n-id="pdfjs-image-alt-text-settings-button" aria-controls="altTextSettingsDialog">
+              <span data-l10n-id="pdfjs-image-alt-text-settings-button-label">Image alt text settings</span>
+            </button>
+
+            <div class="horizontalToolbarSeparator"></div>
+
+            <button id="documentProperties" class="toolbarButton labeled" type="button" title="Document Properties…" tabindex="70" data-l10n-id="pdfjs-document-properties-button" aria-controls="documentPropertiesDialog">
+              <span data-l10n-id="pdfjs-document-properties-button-label">Document Properties…</span>
+            </button>
+          </div>
+        </div>  <!-- secondaryToolbar -->
+
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer">
+              <div id="toolbarViewerLeft">
+                <button id="sidebarToggle" class="toolbarButton toggled" type="button" title="Toggle Sidebar" tabindex="11" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="true" aria-controls="sidebarContainer">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <button id="viewFind" class="toolbarButton hidden" type="button" title="Find in Document" tabindex="12" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar">
+                  <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                </button>
+                <div class="splitToolbarButton hiddenSmallView">
+                  <button class="toolbarButton" title="Previous Page" id="previous" type="button" tabindex="13" data-l10n-id="pdfjs-previous-button" disabled="">
+                    <span data-l10n-id="pdfjs-previous-button-label">Previous</span>
+                  </button>
+                  <div class="splitToolbarButtonSeparator"></div>
+                  <button class="toolbarButton" title="Next Page" id="next" type="button" tabindex="14" data-l10n-id="pdfjs-next-button">
+                    <span data-l10n-id="pdfjs-next-button-label">Next</span>
+                  </button>
+                </div>
+                <span class="loadingInput start">
+                  <input type="number" id="pageNumber" class="toolbarField" title="Page" value="1" min="1" tabindex="15" data-l10n-id="pdfjs-page-input" autocomplete="off" max="5">
+                </span>
+                <span id="numPages" class="toolbarLabel" data-l10n-id="pdfjs-of-pages" data-l10n-args="{&quot;pagesCount&quot;:5}">of 5</span>
+              </div>
+              <div id="toolbarViewerRight">
+                <div id="editorModeButtons" class="splitToolbarButton toggled" role="radiogroup">
+                  <button id="editorHighlight" class="toolbarButton" type="button" title="Highlight" role="radio" aria-checked="false" aria-controls="editorHighlightParamsToolbar" tabindex="31" data-l10n-id="pdfjs-editor-highlight-button">
+              
+js-document-properties-modification-date">Modification Date:</span>
+            <p id="modificationDateField" aria-labelledby="modificationDateLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="creatorLabel" data-l10n-id="pdfjs-document-properties-creator">Creator:</span>
+            <p id="creatorField" aria-labelledby="creatorLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="producerLabel" data-l10n-id="pdfjs-document-properties-producer">PDF Producer:</span>
+            <p id="producerField" aria-labelledby="producerLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="versionLabel" data-l10n-id="pdfjs-document-properties-version">PDF Version:</span>
+            <p id="versionField" aria-labelledby="versionLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageCountLabel" data-l10n-id="pdfjs-document-properties-page-count">Page Count:</span>
+            <p id="pageCountField" aria-labelledby="pageCountLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageSizeLabel" data-l10n-id="pdfjs-document-properties-page-size">Page Size:</span>
+            <p id="pageSizeField" aria-labelledby="pageSizeLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="linearizedLabel" data-l10n-id="pdfjs-document-properties-linearized">Fast Web View:</span>
+            <p id="linearizedField" aria-labelledby="linearizedLabel">-</p>
+          </div>
+          <div class="buttonRow">
+            <button id="documentPropertiesClose" class="dialogButton" type="button"><span data-l10n-id="pdfjs-document-properties-close-button">Close</span></button>
+          </div>
+        </dialog>
+        <dialog class="dialog altText" id="altTextDialog" aria-labelledby="dialogLabel" aria-describedby="dialogDescription">
+          <div id="altTextContainer" class="mainContainer">
+            <div id="overallDescription">
+              <span id="dialogLabel" data-l10n-id="pdfjs-editor-alt-text-dialog-label" class="title">Choose an option</span>
+              <span id="dialogDescription" data-l10n-id="pdfjs-editor-alt-text-dialog-description">Alt text (alternative text) helps when people can’t see the image or when it doesn’t load.</span>
+            </div>
+            <div id="addDescription">
+              <div class="radio">
+                <div class="radioButton">
+                  <input type="radio" id="descriptionButton" name="altTextOption" tabindex="0" aria-describedby="descriptionAreaLabel" checked="">
+                  <label for="descriptionButton" data-l10n-id="pdfjs-editor-alt-text-add-description-label">Add a description</label>
+                </div>
+                <div class="radioLabel">
+                  <span id="descriptionAreaLabel" data-l10n-id="pdfjs-editor-alt-text-add-description-description">Aim for 1-2 sentences that describe the subject, setting, or actions.</span>
+                </div>
+              </div>
+              <div class="descriptionArea">
+                <textarea id="descriptionTextarea" placeholder="For example, “A young man sits down at a table to eat a meal”" aria-labelledby="descriptionAreaLabel" data-l10n-id="pdfjs-editor-alt-text-textarea" tabindex="0"></textarea>
+              </div>
+            </div>
+            <div id="markAsDecorative">
+              <div class="radio">
+                <div class="radioButton">
+                  <input type="radio" id="decorativeButton" name="altTextOption" aria-describedby="decorativeLabel">
+                  <label for="decorativeButton" data-l10n-id="pdfjs-editor-alt-text-mark-decorative-label">Mark as decorative</label>
+                </div>
+                <div class="radioLabel">
+                  <span id="decorativeLabel" data-l10n-id="pdfjs-editor-alt-text-mark-decorative-description">This is used for ornamental images, like borders or watermarks.</span>
+                </div>
+              </div>
+            </div>
+            <div id="buttons">
+              <button id="altTextCancel" class="secondaryButton" type="button" tabindex="0"><span data-l10n-id="pdfjs-editor-alt-text-cancel-button">Cancel</span></button>
+              <button id="altTextSave" class="primaryButton" type="button" tabindex="0"><span data-l10n-id="pdfjs-editor-alt-text-save-button">Save</span></button>
+            </div>
+          </div>
+        </dialog>
+        <dialog class="dialog newAltText" id="newAltTextDialog" aria-labelledby="newAltTextTitle" aria-describedby="newAltTextDescription" tabindex="0">
+          <div id="newAltTextContainer" class="mainContainer">
+            <div class="title">
+              <span id="newAltTextTitle" data-l10n-id="pdfjs-editor-new-alt-text-dialog-edit-label" role="sectionhead" tabindex="0">Edit alt text (image description)</span>
+            </div>
+            <div id="mainContent">
+              <div id="descriptionAndSettings">
+                <div id="descriptionInstruction">
+                  <div id="newAltTextDescriptionContainer">
+                    <div class="altTextSpinner" role="status" aria-live="polite"></div>
+                    <textarea id="newAltTextDescriptionTextarea" placeholder="Write your description here…" aria-labelledby="descriptionAreaLabel" data-l10n-id="pdfjs-editor-new-alt-text-textarea" tabindex="0"></textarea>
+                  </div>
+                  <span id="newAltTextDescription" role="note" data-l10n-id="pdfjs-editor-new-alt-text-description">Short description for people who can’t see the image or when the image doesn’t load.</span>
+                  <div id="newAltTextDisclaimer" role="note"><div><span data-l10n-id="pdfjs-editor-new-alt-text-disclaimer1">This alt text was created automatically and may be inaccurate.</span> <a href="https://support.mozilla.org/en-US/kb/pdf-alt-text" target="_blank" rel="noopener noreferrer" id="newAltTextLearnMore" data-l10n-id="pdfjs-editor-new-alt-text-disclaimer-learn-more-url" tabindex="0">Learn more</a></div></div>
+                </div>
+                <div id="newAltTextCreateAutomatically" class="toggler">
+                  <button id="newAltTextCreateAutomaticallyButton" class="toggle-button" type="button" aria-pressed="true" tabindex="0"></button>
+                  <label for="newAltTextCreateAutomaticallyButton" class="togglerLabel" data-l10n-id="pdfjs-editor-new-alt-text-create-automatically-button-label">Create alt text automatically</label>
+                </div>
+                <div id="newAltTextDownloadModel" class="hidden">
+                  <span id="newAltTextDownloadModelDescription" data-l10n-id="pdfjs-editor-new-alt-text-ai-model-downloading-progress" aria-valuemin="0" data-l10n-args="{ &quot;totalSize&quot;: 0, &quot;downloadedSize&quot;: 0 }">Downloading alt text AI model (0 of 0 MB)</span>
+                </div>
+              </div>
+              <div id="newAltTextImagePreview"></div>
+            </div>
+            <div id="newAltTextError" class="messageBar">
+              <div>
+                <div>
+                  <span class="title" data-l10n-id="pdfjs-editor-new-alt-text-error-title">Couldn’t create alt text automatically</span>
+                  <span class="description" data-l10n-id="pdfjs-editor-new-alt-text-error-description">Please write your own alt text or try again later.</span>
+                </div>
+                <button id="newAltTextCloseButton" class="closeButton" type="button" tabindex="0" title="Close"><span data-l10n-id="pdfjs-editor-new-alt-text-error-close-button">Close</span></button>
+              </div>
+            </div>
+            <div id="newAltTextButtons" class="dialogButtonsGroup">
+              <button id="newAltTextCancel" type="button" class="secondaryButton hidden" tabindex="0"><span data-l10n-id="pdfjs-editor-alt-text-cancel-button">Cancel</span></button>
+              <button id="newAltTextNotNo

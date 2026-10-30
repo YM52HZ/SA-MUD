@@ -1,0 +1,22 @@
+<html><head><script type="text/javascript">
+  var serviceType = "" * 1;
+
+  if(/(registermidpage|readtemplate|findacct|resetpwd|announce|opshowpage)/.test(window.location.href)) {
+    document.title = 'Weixin Official Accounts Platform';
+    document.getElementById('shortcut').href = 'https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico';
+  } else {
+    if (serviceType === 2) {
+      document.title = 'Service Account';
+    } else {
+      document.title = 'Official Accounts';
+    }
+    document.getElementById('shortcut').href = 'https://res.wx.qq.com/a/fed_upload/9300e7ac-cec5-4454-b75c-f92260dd5b47/logo-mp.ico';
+  }
+</script><title>Official Accounts</title><h2>                <span id="info">Login timeout,</span>                                Please <a id="jumpUrl" href="/cgi-bin/loginpage?url=%2Fcgi-bin%2Fappmsg">Log in</a> again.                        </h2>        <script>
+        var pathname = location.pathname,
+        search = location.search;
+        var jumpUrlDom = document.getElementById('jumpUrl');
+        if (jumpUrlDom) {
+                jumpUrlDom.setAttribute('href','/cgi-bin/loginpage?url='+encodeURIComponent(pathname + search));
+        }
+</script><a class="weui-desktop-link" href="http://www.tencent.com/en-us/index.shtml" target="_blank">About Tencent</a>        <a class="weui-desktop-link" href="https://mp.weixin.qq.com/cgi-bin/announce?action=getannouncement&amp;key=1503979103&amp;version=1&amp;lang=en_US&amp;platform=2" target="_blank">Service Agreement</a>        <a class="weui-desktop-link" href="http://www.wechat.com" target="_blank">Tencent Customer Service</a>      </div>    </div>    <div class="weui-desktop-foot__extra">      <!--#00002#-->      <p class="weui-desktop-link">Copyright © 2012-2025 Tencent. All Rights Reserved.</p>      <!--%00002%-->    </div>  </div></div>

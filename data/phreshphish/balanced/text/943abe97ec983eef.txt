@@ -1,0 +1,197 @@
+<html lang="en-US" xmlns="http://www.w3.org/1999/xhtml"><head><title>PACER: Login
+</title><link type="text/css" rel="stylesheet" href="/csologin/jakarta.faces.resource/theme.css.jsf?ln=primefaces-nova-light"><link type="text/css" rel="stylesheet" href="/csologin/jakarta.faces.resource/primeicons/primeicons.css.jsf?ln=primefaces"><script src="/csologin/jakarta.faces.resource/jquery/jquery.js.jsf?ln=primefaces"></script><script src="/csologin/jakarta.faces.resource/jquery/jquery-plugins.js.jsf?ln=primefaces"></script><script src="/csologin/jakarta.faces.resource/core.js.jsf?ln=primefaces"></script><script src="/csologin/jakarta.faces.resource/components.js.jsf?ln=primefaces"></script><link rel="stylesheet" href="/csologin/jakarta.faces.resource/components.css.jsf?ln=primefaces"><script src="/csologin/jakarta.faces.resource/printer/printer.js.jsf?ln=primefaces"></script><script src="/csologin/jakarta.faces.resource/omnifaces.js.jsf?ln=omnifaces&amp;v=4.5.1"></script><script src="/csologin/jakarta.faces.resource/login/javascript/capslockstate-jquery-plugin.js.jsf"></script><script src="/csologin/jakarta.faces.resource/login/javascript/monkeypatch.js.jsf"></script><script src="/csologin/jakarta.faces.resource/login/javascript/capLockDetection.js.jsf"></script><script src="/csologin/jakarta.faces.resource/validation/validation.js.jsf?ln=primefaces"></script><script src="/csologin/jakarta.faces.resource/locales/locale-en.js.jsf?ln=primefaces"></script><script type="text/javascript">if(window.PrimeFaces){PrimeFaces.settings.locale='en_US';PrimeFaces.settings.viewId='/login.xhtml';PrimeFaces.settings.contextPath='/csologin';PrimeFaces.settings.cookiesSecure=true;PrimeFaces.settings.cookiesSameSite='Strict';PrimeFaces.settings.validateEmptyFields=false;PrimeFaces.settings.considerEmptyStringNull=false;}</script>
+
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" type="image/png" href="https://pacer.login.uscourts.gov//csologin/resources/images/favicon.png">
+    <link rel="stylesheet" type="text/css" href="/csologin/primefaces-pacer/font-awesome-4.6.3/css/font-awesome.min.css">
+    
+    <link rel="stylesheet" type="text/css" href="/csologin/primefaces-pacer/pacerCss_compiled/pacer.css">
+    <link rel="stylesheet" type="text/css" media="print" href="/csologin/primefaces-pacer/pacerCss_compiled/pacerPrint.css">
+		<link rel="stylesheet" type="text/css" href="/csologin/resources/css_compiled/pclResponsiveGrid.css">
+		<link rel="stylesheet" type="text/css" href="/csologin/resources/css_compiled/csologin.css">
+		
+		<link rel="stylesheet" type="text/css" href="/csologin/login/css_compiled/pacerLogin.css">
+
+    <script type="text/javascript" src="/csologin/primefaces-pacer/pacerScripts/pacerScripts.js"></script></head><body id="pscPageBody" class="psc-page"><div id="pnlSystemMessages" style="width: 100%;"><div style="padding-left: 6px; clear: both; background-color: #02a71e;"><div class="psc-notification-msg-group-book-end" style="background-color: #ecf4ed;"> </div><table style="width: 100%; padding: 0 0 0 0; margin: 0 0 0 0; background-color: #ecf4ed;">
+<tbody>
+<tr>
+<td class="psc-notification-col1"><div style="background-color: #ecf4ed; width: 45px;"><span class="fa fa-info psc-notification-image-cell" style="font-size: 1.5em; padding-left: 5px;;"></span></div></td>
+<td class=" psc-notification-col2"><div class="psc-notification-msg-header-div" style="background-color: #ecf4ed;"><span class="psc-notification-msg-header">Online payment service interruption, 08/16/2025</span><br><div style="float: right; position: relative; top: -40px;"><div id="pgDismissMsg" class="psc-notification-close-bg"><a id="lnkCloseMsg" href="#" class="ui-commandlink ui-widget" onclick="PrimeFaces.ab({s:&quot;lnkCloseMsg&quot;,u:&quot;pnlSystemMessages,pnlSystemMessages&quot;});return false;">
+                                        <i class="pi pi-times psc-notification-close"></i></a></div></div></div></td>
+</tr>
+<tr>
+<td class="psc-notification-col1"><div style="background-color: #ecf4ed; width: 45px;"></div></td>
+<td class=" psc-notification-col2"><div class="psc-notification-msg" style="padding-top: 0; background-color: #ecf4ed;">Online payment processing will be unavailable on <a style="font-size:1em" href="https://pacer.uscourts.gov/file-case/developer-resources/pacer-maintenance" rel="nofollow">Saturday, August 16, 2025</a>, from 6-10 p.m. ET due to scheduled maintenance of the U.S. Treasury's payment processing system.</div></td>
+</tr>
+</tbody>
+</table>
+</div><div style="padding-left: 6px; clear: both; background-color: #02a71e;"><table style="width: 100%; padding: 0 0 0 0; margin: 0 0 0 0; background-color: #ecf4ed;">
+<tbody>
+<tr>
+<td class="psc-notification-col1"><div style="background-color: #ecf4ed; width: 45px;"><span class="fa fa-info psc-notification-image-cell" style="font-size: 1.5em; padding-left: 5px;;"></span></div></td>
+<td class=" psc-notification-col2"><div class="psc-notification-msg-header-div" style="background-color: #ecf4ed;"><span class="psc-notification-msg-header">MFA Learning Aids </span><br><div style="float: right; position: relative; top: -40px;"><div class="psc-notification-close-bg"><a id="j_idt403" href="#" class="ui-commandlink ui-widget" onclick="PrimeFaces.ab({s:&quot;j_idt403&quot;,u:&quot;pnlSystemMessages,pnlSystemMessages&quot;});return false;">
+                                        <i class="pi pi-times psc-notification-close"></i></a></div></div></div></td>
+</tr>
+<tr>
+<td class="psc-notification-col1"><div style="background-color: #ecf4ed; width: 45px;"></div></td>
+<td class=" psc-notification-col2"><div class="psc-notification-msg" style="padding-top: 0; background-color: #ecf4ed;">Need help enrolling in MFA? Our easy-to-follow  <a style="font-size:1em" href="https://pacer.uscourts.gov/announcements/2025/05/02/multifactor-authentication-coming-soon" rel="nofollow">  learning aids</a> are available to get you started.</div></td>
+</tr>
+</tbody>
+</table>
+<div class="psc-notification-msg-group-book-end" style="background-color: #ecf4ed;"> </div></div></div>
+
+	<style>
+		.psc-header-button-column {
+			width: auto;
+			border: none !important;
+		}
+
+		.psc-header-column1 {
+			width: 170px !important;
+			border: none !important;
+		}
+
+		.psc-header-column2 {
+			border: none !important;
+		}
+
+		.psc-header-column3 {
+			width: 170px !important;
+			border: none !important;
+		}
+
+		.psc-header-disclaimer-links {
+			background-color: black;
+		}
+
+		.psc-header-disclaimer {
+			background-color: white;
+			height: 50px;
+		}
+
+		.psc-header-application-links {
+			background-color: white;
+			height: 30px;
+		}
+
+		.psc-login-links > .ui-panelgrid-header {
+			background-color: white;
+		}
+
+	</style>
+
+
+	<style>
+	</style><div id="pgLoginLinks" class="psc-header-container-outer">
+
+		<div class="psc-header-container"><div id="pnlLoginLinks" class="ui-panelgrid ui-widget psc-transparent-grid psc-transparent-grid-100-percent psc-login-links-box"><div id="pnlLoginLinks_content" class="ui-panelgrid-content ui-widget-content ui-grid ui-grid-responsive"><div class="ui-g"><div class="ui-panelgrid-cell links-container-right ui-g-12 ui-md-12"><div id="j_idt33" class="ui-panelgrid ui-widget psc-login-links"><div class="ui-panelgrid-header ui-widget-header"><div class="psc-login-instructions" style="margin-bottom: 10px;"><span class="fa fa-sign-in" style="font-size: 1.1em; margin-right: 3px;"></span>Log in to the Federal Judiciary’s electronic public access services.</div></div><div id="j_idt33_content" class="ui-panelgrid-content ui-widget-content ui-grid ui-grid-responsive"><div class="ui-g"><div class="ui-panelgrid-cell psc-header-button-column ui-g-12 ui-md-3"><div class="psc-login-items"><button id="lnkRegistrationWizard" name="lnkRegistrationWizard" type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="windo
+="ui-link ui-widget psc-icon-text-link psc-footer-link" target="_blank"><span class="psc-foot-text" style="vertical-align: middle;">Privacy &amp; Security</span></a></span><span style="float: right; text-align: right;"><a id="btnFooterContactUs_NEW" href="https://pacer.uscourts.gov/contact-us" class="ui-link ui-widget psc-icon-text-link psc-footer-link" target="_blank"><span class="psc-foot-text" style="vertical-align: middle;">Contact Us</span></a></span></div><div id="pscFooterNoticeContainerResponsive" class="ui-panelgrid ui-widget ui-panelgrid-blank"><div id="pscFooterNoticeContainerResponsive_content" class="ui-panelgrid-content ui-widget-content ui-grid ui-grid-responsive"><div class="ui-grid-row"><div class="ui-panelgrid-cell ui-grid-col-8"><span style="float: left;"><div id="j_idt344" class="ui-panelgrid ui-widget psc-footer-notice"><div id="j_idt344_content" class="ui-panelgrid-content ui-widget-content ui-grid ui-grid-responsive"><div class="ui-g"><div class="ui-panelgrid-cell psc-footer-notice-column1 ui-g-12 ui-md-6"><div class="psc-footer-logo-div"><a href="https://www.uscourts.gov" class="ui-link ui-widget"><div class="psc-footer-logo psc-footer-logo-dimensions"></div></a></div></div><div class="ui-panelgrid-cell psc-footer-notice-column2 ui-g-12 ui-md-6"><div style="display: block; width: 300px; margin-top: 5px;"><span class="psc-ao-notice">This site is maintained by the Administrative Office of the U.S. Courts on behalf of the Federal Judiciary.</span></div></div></div></div></div></span></div><div class="ui-panelgrid-cell grid-col-4 ui-g-12 ui-md-6"><span style="float: right;"><span style="font-size: 1.4em; font-weight: bold;">PACER Service Center</span><br><a href="tel:8006766856" style="font-size: 1.2em;" class="psc-footer-link">(800) 676-6856</a>
+			<br><a href="mailto:pacer@psc.uscourts.gov" style="font-size: 1.2em;" class="psc-footer-link">pacer@psc.uscourts.gov</a></span></div></div></div></div><script>
+		var COUNT_DOWN_TIME = 120; // in seconds
+		var TIME_REMAINING_WHEN_DIALOG_SHOWS = COUNT_DOWN_TIME + 5;
+
+		var COUNT_DOWN_INITIAL_DISPLAY = "2 minutes 0 seconds";
+		var MILLISECOND = 1000;
+		var MINUTE = 60;
+		var countDownSecondsRemaining = COUNT_DOWN_TIME;
+		var processTimer;
+
+		var inactivityTimerProcess; // the timer that monitors a user's inactivity
+		var timer_is_on = 0; // is this necessary?
+		var reloadUrl = window.location.href;
+
+		var timeoutIntervalInMS = -1; // will be set to the session duration minus 2 minutes (COUNT_DOWN_TIEM) and 15 seconds (a buffer)
+
+		var countDownElement = "txtCountDown";
+		var txtCountDown = null;
+
+		function showTimeoutDialog() {
+			clearTimeout(inactivityTimerProcess);
+			PF('pscTimeoutDialog').show();
+		}
+
+		function startInactivityWarningCountdown() {
+			if (!txtCountDown) {
+				txtCountDown = document.getElementById(countDownElement);
+			}
+			countDownSecondsRemaining = COUNT_DOWN_TIME;
+			txtCountDown.innerHTML = COUNT_DOWN_INITIAL_DISPLAY;
+			doTimer();
+		}
+
+		function doTimer() {
+			if (!timer_is_on) {
+				timer_is_on = 1;
+				timedCount();
+			}
+		}
+
+		function timedCount() {
+			// javascript lacks 'integer' division so just remove the value after
+			// a decimal
+			var minutesRemaining = Math.floor(countDownSecondsRemaining / MINUTE);
+			var secondsRemaining = countDownSecondsRemaining % MINUTE;
+			var countDownMessage = "";
+
+			if (minutesRemaining > 1) {
+				countDownMessage += minutesRemaining + " minutes ";
+			} else if (minutesRemaining == 1) {
+				countDownMessage += "1 minute ";
+			}
+
+			if (secondsRemaining == 1) {
+				countDownMessage += "1 second";
+			} else {
+				countDownMessage += secondsRemaining + " seconds";
+			}
+			txtCountDown.innerHTML = countDownMessage;
+
+			if (countDownSecondsRemaining == 0) {
+				stopCount();
+				var countDownDiv = document.getElementById("idleCountDownDiv");
+				var expiredDiv = document.getElementById("countDownExpiredDiv");
+
+				countDownDiv.style.display = "none";
+				expiredDiv.style.display = "block";
+				return;
+			}
+			countDownSecondsRemaining = countDownSecondsRemaining - 1;
+			processTimer = setTimeout("timedCount()", MILLISECOND);
+		}
+
+		function stopCount() {
+			clearTimeout(processTimer);
+			timer_is_on = 0;
+		}
+
+		function activityDetected() {
+			clearTimeout(processTimer);
+			timer_is_on = 0;
+		}
+
+		function reloadPage() {
+			window.location.href = reloadUrl;
+		}
+
+		function beginInactivityTimer(jsfSessionDurationInSeconds) {
+			var inactivityCountDownDurationInSeconds = jsfSessionDurationInSeconds - TIME_REMAINING_WHEN_DIALOG_SHOWS;
+			timeoutIntervalInMS = inactivityCountDownDurationInSeconds * MILLISECOND;
+			inactivityTimerProcess = setTimeout("showTimeoutDialog()", timeoutIntervalInMS);
+		}
+
+		function resetInactivityTimer() {
+			if (timeoutIntervalInMS > 0) {
+				clearTimeout(inactivityTimerProcess);
+				inactivityTimerProcess = setTimeout("showTimeoutDialog()", timeoutIntervalInMS);
+			}
+		}
+
+	</script>
+<form id="j_idt376" name="j_idt376" method="post" action="/csologin/login.jsf" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="j_idt376" value="j_idt376">
+<script id="j_idt377" type="text/javascript">command_j_idt377 = function() {return PrimeFaces.ab({s:"j_idt377",f:"j_idt376",g:false,onco:function(xhr,status,args,data){beginInactivityTimer(900);;},pa:arguments[0]});};$(function() {command_j_idt377();});</script><div id="ajaxActivityMonitor"></div><div id="pscTimeoutDialogId" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-shadow ui-hidden-container" style="display: none; width: 340px; height: auto;" role="dialog" aria-describedby="pscTimeoutDialogId_content" aria-hidden="true" aria-modal="true" aria-labelledby="pscTimeoutDialogId_title"><div class="ui-dialog-titlebar ui-widget-header ui-helper-clearfix ui-corner-top"><span id="pscTimeoutDialogId_title" class="ui-dialog-title">System Message</span></div><div class="ui-dialog-content ui-widget-content" id="pscTimeoutDialogId_content" style="height: auto;"><div id="idleCountDownDiv" style="width: 100%;"><div id="j_idt378" class="ui-panel ui-widget ui-widget-content ui-corner-all" style="border: 1px solid darkgrey; margin-bottom: 10px;" data-widget="widget_j_idt378" role="region"><div id="j_idt378_content" class="ui-panel-content ui-widget-content">This page will expire in<br><div style="width: 100%; text-align: center; margin-top: 10px; margin-bottom: 10px;"><span id="txtCountDown">2 minutes 0 seconds</span></div></div></div><button id="j_idt383" name="j_idt383" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="PrimeFaces.ab({s:&quot;j_idt383&quot;,f:&quot;j_idt376&quot;,onco:function(xhr,status,args,data){PF('pscTimeoutDialog').hide();;}});return false;" type="submit"><span class="ui-button-text ui-c">Reload</span></button></div><div id="countDownExpiredDiv" style="width: 100%; display: none;"><div id="j_idt385" class="ui-panel ui-widget ui-widget-content ui-corner-all" style="border: 1px solid darkgrey; margin-bottom: 10px;" data-widget="widget_j_idt385" role="region"><div id="j_idt385_content" class="ui-panel-content ui-widget-content">This page has expired.<br></div></div><button id="j_idt388" name="j_idt388" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" onclick="PrimeFaces.ab({s:&quot;j_idt388&quot;,f:&quot;j_idt376&quot;,onco:function(xhr,status,args,data){reloadPage();;}});return false;" type="submit"><span class="ui-button-text ui-c">OK</span></button></div></div></div><input type="hidden" name="jakarta.faces.ViewState" id="j_id1:jakarta.faces.ViewState:11" value="-2776763706003570440:2734737415439879733" autocomplete="off">
+</form><span style="display: none;">4439e1985d027b02a35418a929c62956</span>
+
+<div id="redactionConfirmation" class="ui-dialog ui-widget ui-widget-content ui-corner-all ui-shadow ui-hidden-container ui-draggable" style="display: none; width: auto; height: auto;" role="dialog" aria-describedby="redactionConfirmation_content" aria-hidden

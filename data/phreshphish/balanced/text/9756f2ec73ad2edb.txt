@@ -1,0 +1,427 @@
+<title>
+	AutoPay
+</title>
+<form method="post" action="./" onsubmit="javascript:return WebForm_OnSubmit();" id="form1" novalidate="">
+<div class="aspNetHidden">
+<input type="hidden" name="__PostBackRefreshTicketID" id="__PostBackRefreshTicketID" value="954acb1d-de6d-4524-b90e-64c446fb3f09">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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">
+</div>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="382E8D1C">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="N/6pxZbCM4O6ir4pc/E9piIGid8hC/ETbxa0H+EXcYxIM3/jlr2neyvwWvvBm3sYy0IMrLN8MKvI/y4OTTlORh/zwpvkglqve9ZC7m1lvOmc45pCgZjlRM8Byq+NNPlSBBwZaMngq8ZRNrU0t92CFREre3b+CfneiWAxdvdBTPpa2qvUJ+/qk/bQPbm4JBp0vsDrWZRCJKfHrR8GxHaTyF9mb5qPKF/fsyx5vPTFfe33s2Bf5KYDYXBX3A92QFq0S4Ntrtsaej7mHDGxrFsyogxr52kq7su871RZ6yP31No/u+3puzw59El7uuoTMus0YJAvuE4CwZsPlekrbzEMdhIsSnuJuxXlUVMBEgk5OsCGiu0MAMqmlMgr1y3guNnIBsteIgArtsUC7hWC+rkxlQ==">
+</div>
+<button class="btn btn-danger btn-global-login login-sm collapsed" data-btn="login" type="button" data-toggle="collapse" data-target="#globalLoginMenu" aria-expanded="false" aria-controls="">LOG IN</button>
+<a href="/account/bills/pay">Make a Payment</a>
+<a href="/account/bills/pay/auto-pay">AutoPay</a>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Contact_Pay_Bill">
+    <a href="/account/bills/pay">Pay Bill</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Contact_Get_Payment_Assistance">
+    <a href="/account/bills/pay/assistance">Get Payment Assistance</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Safety_Order_Safety_DVD">
+    <a href="/safety/dvd">Order Safety DVD</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Safety_Power_Line_Safety">
+    <a href="/safety/power-lines">Power Line Safety</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Safety_Staying_Safe_at_Home">
+    <a href="/safety/home">Staying Safe at Home</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Safety_Contractor_Safety">
+    <a href="/safety/contractor">Contractor Safety</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Safety_Emergency_Responders">
+    <a href="/safety/emergency-responders">Emergency Responders</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers">
+            <div>Choice for Business Customers</div>
+        </div><div class="nav-item-expander"></div>
+    </div>
+</div>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Glossary_for_Business_Customers">
+    <a href="/company/about/choice/business/glossary">Glossary for Business Customers</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Lists_of_Active_Providers">
+    <a href="/company/about/choice/business/provider">Lists of Active Providers</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Notification___Metering_Point">
+    <a href="/company/about/choice/business/notification-metering">Notification &amp; Metering Point</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Questions_to_Ask_a_Potential_Provider">
+    <a href="/company/about/choice/business/questions">Questions to Ask a Potential Provider</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Resources">
+    <a href="/company/about/choice/business/resources">Resources</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Manage_Usage_History_Access">
+    <a href="/company/about/choice/business/shared-list">Manage Usage History Access</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Business_Customers_Business_FAQs">
+    <a href="/company/about/choice/business/#faq">Business FAQs</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item  has-children  collapsed" data-toggle="collapse" data-target="#Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Children" aria-expanded="true" aria-controls="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Children">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers">
+            <div>CRES Providers</div>
+        </div><div class="nav-item-expander"></div>
+    </div>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item">
+        <div class="nav-item-text">
+            <a href="/company/about/choice/cres/">CRES Providers Overview</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Aggregator_Registration">
+    <a href="/company/about/choice/cres/aggregator">Aggregator Registration</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Business_Partner_Portal">
+    <a href="/company/about/choice/cres/business-portal">Business Partner Portal</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_CRES_Calculations_Processes">
+    <a href="/company/about/choice/cres/calculations">CRES Calculations Processes</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_CRES_Provider_Handbook">
+    <a href="/company/about/choice/cres/provider-handbook">CRES Provider Handbook</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_CRES_Provider_Registration">
+    <a href="/company/about/choice/cres/provider">CRES Provider Registration</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_CRES_Provider_Workshops">
+    <a href="/company/about/choice/cres/provider-workshops">CRES Provider Workshops</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_CRES_Unaccounted_For_Energy">
+    <a href="/company/about/choice/cres/unaccounted-energy">CRES Unaccounted For Energy</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_EDI_Test_Schedules">
+    <a href="/company/about/choice/cres/edi-test-schedules">EDI Test Schedules</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_EDI_Testing___Certification">
+    <a href="/company/about/choice/cres/edi-testing-certification">EDI Testing &amp; Certification</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Enroll_From_Your_Wallet">
+    <a href="/company/about/choice/cres/enroll-from-your-wallet">Enroll From Your Wallet</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Load_Profiles">
+    <a href="/company/about/choice/cres/load-profiles">Load Profiles</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Meter_Reading_Schedule___Codes">
+    <a href="/company/about/choice/cres/meter-schedules">Meter Reading Schedule &amp; Codes</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Metering___Usage_History">
+    <a href="/company/about/choice/cres/metering-usage">Metering &amp; Usage History</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Power_Broker_Registration">
+    <a href="/company/about/choice/cres/power-broker">Power Broker Registration</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Provider_Support">
+    <a href="/company/about/choice/cres/provider-support">Provider Support</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Proxy_Day_Selection">
+    <a href="/company/about/choice/cres/proxy-day">Proxy Day Selection</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_PUCO_Certification">
+    <a href="/company/about/choice/cres/puco">PUCO Certification</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Rate_Ready">
+    <a href="/company/about/choice/cres/rate-ready">Rate Ready</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Service_Territory_Maps">
+    <a href="/company/about/choice/cres/service-territory-maps">Service Territory Maps</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Tariff___Revenue_Class_Codes">
+    <a href="/company/about/choice/cres/tariff-revenue-codes">Tariff &amp; Revenue Class Codes</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Time_of_Use__TOU__Rates_Transition_Plan">
+    <a href="/company/about/choice/cres/time-of-use">Time of Use (TOU) Rates Transition Plan</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Providers_Transmission">
+    <a href="/company/about/choice/cres/transmission">Transmission</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item  has-children  collapsed" data-toggle="collapse" data-target="#Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Letter_of_Authorization_Children" aria-expanded="true" aria-controls="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Letter_of_Authorization_Children">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Letter_of_Authorization">
+            <div>CRES Letter of Authorization</div>
+        </div><div class="nav-item-expander"></div>
+    </div>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item">
+        <div class="nav-item-text">
+            <a href="/company/about/choice/loa/">CRES Letter of Authorization Overview</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Letter_of_Authorization_Add_New_Letter_of_Authorization">
+    <a href="/company/about/choice/loa/add">Add New Letter of Authorization</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_CRES_Letter_of_Authorization_Letter_of_Authorization_FAQs">
+    <a href="/company/about/choice/loa/faqs">Letter of Authorization FAQs</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item  has-children  collapsed" data-toggle="collapse" data-target="#Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Children" aria-expanded="true" aria-controls="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Children">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers">
+            <div>Choice for Residential Customers</div>
+        </div><div class="nav-item-expander"></div>
+    </div>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item">
+        <div class="nav-item-text">
+            <a href="/company/about/choice/residential/">Choice for Residential Customers Overview</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Glossary">
+    <a href="/company/about/choice/residential/glossary">Glossary</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Lists_of_Active_Providers">
+    <a href="/company/about/choice/residential/providers">Lists of Active Providers</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Manage_Usage_History_Access">
+    <a href="/company/about/choice/residential/shared-list">Manage Usage History Access</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Other_Resources">
+    <a href="/company/about/choice/residential/resources">Other Resources</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Choice_Choice_for_Residential_Customers_Residential_FAQs">
+    <a href="/company/about/choice/residential/#faq">Residential FAQs</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item ">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Leadership">
+    <a href="/company/about/leadership/">AEP Ohio Leadership</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item  has-children  collapsed" data-toggle="collapse" data-target="#Company_About_Us_AEP_Ohio_Electric_Rates_Children" aria-expanded="true" aria-controls="Company_About_Us_AEP_Ohio_Electric_Rates_Children">
+<div class="nav-item-text" id="Company_About_Us_AEP_Ohio_Electric_Rates">
+            <div>AEP Ohio Electric Rates</div>
+        </div><div class="nav-item-expander"></div>
+    </div>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item">
+        <div class="nav-item-text">
+            <a href="/company/about/rates/">AEP Ohio Electric Rates Overview</a>
+        </div>
+    </div>
+</li>
+<li class="mobile-nav-item-container">
+    <div class="mobile-nav-item  has-children  collapsed" data-toggle="collapse" data-target="#Company_About_Us_AEP_Ohio_Electric_Rates_Data_Center_Tariff_Children" aria-expanded="true" aria-controls="Company_About_Us_AEP_Ohio_Electric_Rates_Data
+<a id="ctl04_opcoPhone" class="menu-item dropdown-item" href="tel:1-800-672-2231">1-800-672-2231</a>
+<a id="ctl04_opcoContactOutageMap" class="menu-item dropdown-item" href="https://outagemap.aepohio.com/">View Outage Map</a>
+<a class="btn btn-danger btn-global-login collapsed" data-btn="login" type="button" data-toggle="collapse" data-target="#globalLoginMenu" aria-expanded="false" aria-controls="globalLoginMenu">LOG IN</a>
+<input name="ctl00$ctl04$SiteSearchInput" type="text" id="ctl04_SiteSearchInput" class="form-control search-input js-site-search-input" placeholder="Search" aria-label="enter a search term to search this site">
+<a id="ctl04_SiteSearchButton" class="search-icon" aria-label="search site" role="button" href="javascript:__doPostBack('ctl00$ctl04$SiteSearchButton','')"></a>
+<div id="cphContentMain_ctl00_ctl00_DivHeading" class="row" aria-live="polite">
+            <div class="col">
+                <h3 class="mb-40" "="">Log in to setup or manage AutoPay.</h3>
+                
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="col-sm-8">
+                <div id="cphContentMain_ctl00_ctl00_TbUserID_cphContentMain_ctl00_ctl00_TbUserID_wrapper" class=" form-group aep-custom  moveable-label"><div class=" input-group"><input name="ctl00$cphContentMain$ctl00$ctl00$TbUserID$cphContentMain_ctl00_ctl00_TbUserID" type="text" id="cphContentMain_ctl00_ctl00_TbUserID" class=" form-control" autocapitalize="none" data-required="true" autocorrect="off" data-field-type="user-id" onblur="$(this).validate();" data-required-message="Please enter your User ID" validationgroup="cphContentMain_ctl00_ctl00" autocomplete="off" data-validation-type="login" aria-required="true"><label for="cphContentMain_ctl00_ctl00_TbUserID">User ID</label></div><span id="cphContentMain_ctl00_ctl00_TbUserID_ctl02" class="  invalid-feedback validator" data-validate-field="cphContentMain_ctl00_ctl00_TbUserID" validationgroup="cphContentMain_ctl00_ctl00" style="display:none;"></span></div>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="col-sm-8">
+                <div id="cphContentMain_ctl00_ctl00_TbPassword_cphContentMain_ctl00_ctl00_TbPassword_wrapper" class=" form-group aep-custom mb-0 moveable-label"><div class=" input-group"><input name="ctl00$cphContentMain$ctl00$ctl00$TbPassword$cphContentMain_ctl00_ctl00_TbPassword" type="password" id="cphContentMain_ctl00_ctl00_TbPassword" class=" form-control" data-validation-type="login" data-field-type="password" onblur="$(this).validate();" validationgroup="cphContentMain_ctl00_ctl00" data-required="true" aria-required="true" autocomplete="off"><label for="cphContentMain_ctl00_ctl00_TbPassword">Password</label></div><span id="cphContentMain_ctl00_ctl00_TbPassword_ctl02" class="  invalid-feedback validator" data-validate-field="cphContentMain_ctl00_ctl00_TbPassword" validationgroup="cphContentMain_ctl00_ctl00" style="display:none;"></span></div>
+            </div>
+        </div>
+            <input type="submit" name="ctl00$cphContentMain$ctl00$ctl00$BtnLogin" value="Log in" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$cphContentMain$ctl00$ctl00$BtnLogin&quot;, &quot;&quot;, true, &quot;cphContentMain_ctl00_ctl00&quot;, &quot;&quot;, false, false))" id="cphContentMain_ctl00_ctl00_BtnLogin" class="btn btn-primary mb-20 mr-20 mr-sm-30">
+<div id="ctl05_ctl05_ctl00_DivHeading" class="row" aria-live="polite">
+            <div class="col">
+                <h3 class="mb-0" "="">Welcome back!</h3>
+                <p>Please login to manage your account.</p>
+            </div>
+        </div>
+        
+        <div class="form-row">
+            <div class="col">
+                <div id="ctl05_ctl05_ctl00_TbUserID_ctl05_ctl05_ctl00_TbUserID_wrapper" class=" form-group aep-custom "><label for="ctl05_ctl05_ctl00_TbUserID">User ID</label><div class=" input-group"><input name="ctl00$ctl05$ctl05$ctl00$TbUserID$ctl05_ctl05_ctl00_TbUserID" type="text" id="ctl05_ctl05_ctl00_TbUserID" class=" form-control" autocapitalize="none" data-required="true" autocorrect="off" data-field-type="user-id" onblur="$(this).validate();" data-required-message="Please enter your User ID" validationgroup="GlobalLogin" autocomplete="off" placeholder="User ID" data-validation-type="login" aria-required="true"></div><span id="ctl05_ctl05_ctl00_TbUserID_ctl02" class="  invalid-feedback validator" data-validate-field="ctl05_ctl05_ctl00_TbUserID" validationgroup="GlobalLogin" style="display:none;"></span></div>
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="col">
+                <div id="ctl05_ctl05_ctl00_TbPassword_ctl05_ctl05_ctl00_TbPassword_wrapper" class=" form-group aep-custom mb-0"><label for="ctl05_ctl05_ctl00_TbPassword">Password</label><div class=" input-group"><input name="ctl00$ctl05$ctl05$ctl00$TbPassword$ctl05_ctl05_ctl00_TbPassword" type="password" id="ctl05_ctl05_ctl00_TbPassword" class=" form-control" data-validation-type="login" data-field-type="password" onblur="$(this).validate();" validationgroup="GlobalLogin" data-required="true" aria-required="true" autocomplete="off" placeholder="Password"></div><span id="ctl05_ctl05_ctl00_TbPassword_ctl02" class="  invalid-feedback validator" data-validate-field="ctl05_ctl05_ctl00_TbPassword" validationgroup="GlobalLogin" style="display:none;"></span></div>
+            </div>
+        </div>
+            <input type="submit" name="ctl00$ctl05$ctl05$ctl00$BtnLogin" value="GO" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ctl05$ctl05$ctl00$BtnLogin&quot;, &quot;&quot;, true, &quot;GlobalLogin&quot;, &quot;&quot;, false, false))" id="ctl05_ctl05_ctl00_BtnLogin" class="btn btn-secondary-white mb-20">

@@ -1,0 +1,264 @@
+<title>Welcome | USPS</title>
+<a id="link-myusps" href="https://informeddelivery.usps.com">Informed Delivery</a>
+<a id="login-register-header" class="link-reg" href="https://reg.usps.com/entreg/LoginAction_input?app=Phoenix&amp;appURL=https://www.usps.com/">Register / Sign In</a>
+<a role="menuitem" tabindex="-1" href="https://tools.usps.com/go/TrackConfirmAction_input">    
+	<img src="https://www.usps.com/assets/images/home/tracking.svg" alt="Tracking Icon">
+	<p>Track a Package</p> 
+</a>
+<a role="menuitem" tabindex="-1" href="https://informeddelivery.usps.com/">
+	<img src="https://www.usps.com/global-elements/header/images/utility-header/mailman.svg" alt="Informed Delivery Icon">
+	<p>Informed Delivery</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://tools.usps.com/locations/">
+	<img src="https://www.usps.com/assets/images/home/location.svg" alt="Post Office Locator Icon">
+	<p>Find USPS Locations</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://store.usps.com/store/stamps">
+	<img src="https://www.usps.com/assets/images/home/stamps.svg" alt="Stamps Icon">
+	<p>Buy Stamps</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://tools.usps.com/rcas.htm">
+	<img src="https://www.usps.com/global-elements/header/images/book-passport-appt.svg" alt="">
+	<p>Book Passport Appointment</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://tools.usps.com/schedule-pickup-steps.htm">
+	<img src="https://www.usps.com/assets/images/home/schedule_pickup.svg" alt="Schedule a Pickup Icon">
+	<p>Schedule a Pickup</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://postcalc.usps.com/">
+	<img src="https://www.usps.com/assets/images/home/calculate_price.svg" alt="Calculate a Price Icon">
+	<p>Calculate a Price</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://tools.usps.com/zip-code-lookup.htm">
+	<img src="https://www.usps.com/assets/images/home/find_zip.svg" alt="Zip Code™ Lookup Icon">
+	<p>Look Up a <br>ZIP Code<sup>™</sup></p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://holdmail.usps.com/holdmail/">
+	<img src="https://www.usps.com/assets/images/home/holdmail.svg" alt="Holdmail Icon">
+	<p>Hold Mail</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/service-standards/">
+	<img src="https://www.usps.com/global-elements/header/images/transit-time.svg" alt="">
+	<p>Transit Time Map</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://moversguide.usps.com/?referral=MG82">
+	<img src="https://www.usps.com/assets/images/home/change_address.svg" alt="Change of Address Icon">
+	<p>Change My Address</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/manage/po-boxes.htm">
+	<img src="https://www.usps.com/assets/images/home/po_box.svg" alt="Post Office Boxes Icon">
+	<p>Rent/Renew a <br>PO Box</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://store.usps.com/store/results/free-shipping-supplies/shipping-supplies/_/N-alnx4jZ7d0v8v">
+	<img src="https://www.usps.com/assets/images/home/free_boxes.svg" alt="Shipping Supplies Icon">
+	<p>Free Boxes</p>
+</a>
+<a role="menuitem" tabindex="-1" href="https://cnsb.usps.com/">
+	<img src="https://www.usps.com/assets/images/home/featured_clicknship.svg" alt="Click-N-Ship Icon">
+	<p>Click-N-Ship</p>
+</a>
+<form method="get" class="search global-header--search" tabindex="-1" action="https://www.usps.com/search">
+	<span aria-hidden="false" tabindex="-1" class="input--wrap">
+		<label tabindex="-1" class="visuallyhidden" for="global-header--search-track-mail-ship">Search USPS.com</label>
+		<input tabindex="-1" autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-mail-ship" maxlength="256" name="q" type="text">
+		<div class="autocorrect"><ul></ul></div>
+		<input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+	</span>
+</form>
+<form tabindex="-1" role="search" method="get" class="search global-header--search  track-manage" action="https://www.usps.com/search">
+	<span tabindex="-1" aria-hidden="false" class="input--wrap">
+		<label tabindex="-1" class="visuallyhidden" for="global-header--search-track-track-manage">Search USPS.com</label>
+		<input tabindex="-1" autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-track-manage" maxlength="256" name="q" type="text">
+		<div class="autocorrect"><ul></ul></div>
+		<input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+	</span>
+</form>
+<form tabindex="-1" role="search" method="get" class="search global-header--search" action="https://www.usps.com/search">
+	<span tabindex="-1" aria-hidden="false" class="input--wrap">
+		<label class="visuallyhidden" tabindex="-1" for="global-header--search-track-store">Search the Postal Store: Keyword or SKU</label>
+		<input tabindex="-1" autocomplete="off" placeholder="Search the Postal Store: Keyword or SKU" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-store" maxlength="256" name="q" type="text">
+		<div class="autocorrect"><ul></ul></div>
+		<input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+	</span>
+</form>
+<form tabindex="-1" role="search" method="get" class="search global-header--search business-bottom" action="https://www.usps.com/search">
+	<span tabindex="-1" aria-hidden="false" class="input--wrap">
+		<label tabindex="-1" class="visuallyhidden" for="global-header--search-track-business">Search USPS.com</label>
+		<input tabindex="-1" autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-business" maxlength="256" name="q" type="text">
+		<div class="autocorrect"><ul></ul></div>
+		<input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+	</span>
+</form>
+<a role="menuitem" tabindex="-1" href="https://postcalc.usps.com/?country=10440">Calculate International Prices</a>
+<a role="menuitem" tabindex="-1" href="https://cnsb.usps.com/">Print International Labels</a>
+<a role="menuitem" tabindex="-1" href="https://cfo.usps.com/cfo-web/labelInformation.html">Print Customs Forms</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/go-now.htm"><img src="https://www.usps.com/international/go-now.png" alt=" "><span class="visuallyhidden">Use our online scheduler to make a passport appointment. Schedule Today.</span></a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/">International Sending</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/letters.htm">How to Send a Letter Internationally</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/preparing-international-shipments.htm">How to Send a Package Internationally</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/shipping-restrictions.htm">International Shipping Restrictions</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/international-how-to.htm">Shipping Internationally Online</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/insurance-extra-services.htm">International Insurance &amp; Extra Services</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/customs-forms.htm">Completing Customs Forms</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/ship/apo-fpo-dpo.htm?pov=international">Military &amp; Diplomatic Mail</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/money-transfers.htm">Sending Money Abroad</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/international/passports.htm">Passports</a>
+<form tabindex="-1" role="search" method="get" class="search global-header--search" action="https://www.usps.com/search">
+    <input tabindex="-1" autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-international" maxlength="256" name="q" type="text">
+    <input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+</form>
+<a aria-expanded="false" class="menuitem" tabindex="0" aria-haspopup="true" role="menuitem" href="https://faq.usps.com/s/">Help</a>
+<a role="menuitem" tabindex="-1" href="https://faq.usps.com/s/">FAQs</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/help/missing-mail.htm">Finding Missing Mail</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/help/claims.htm">Filing a Claim</a>
+<a role="menuitem" tabindex="-1" href="https://www.usps.com/help/refunds.htm">Requesting a Refund</a>
+<form tabindex="-1" role="search" method="get" class="search global-header--search" action="https://www.usps.com/search/results.htm?PNO=1&amp;keyword=">
+    <input tabindex="-1" autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q global-header--search-track" id="global-header--search-track-search" maxlength="256" name="q" type="text">
+    <input tabindex="-1" value="Search" class="input--search search--submit" type="submit">
+</form>
+<form role="search" method="get" class="search global-header--search" action="https://www.usps.com/search/results.htm?PNO=1&amp;keyword=">
+    <input autocomplete="off" placeholder="Search or Enter a Tracking Number" class="search--track-input input--field q fsrVisible global-header--search-track" id="global-header--search-track-mob-search" maxlength="256" name="q" type="text">
+    <input value="Search" class="input--search search--submit" type="submit">
+</form>
+<a data-gtm-section="premium" data-gtm-subsection="informed-delivery" data-gtm-label="sign-up" href="https://informeddelivery.usps.com"><strong>Sign Up for Free</strong></a>
+<a class="button--link" data-gtm-section="premium" data-gtm-subsection="informed-delivery" data-gtm-label="sign-in" href="https://informeddelivery.usps.com/portal/dashboard?mode=id-login"><strong>Sign In</strong></a>
+<form data-gtm-section="quicktools" data-gtm-subsection="search" data-gtm-label="input" role="search" method="get" class="search" action="https://www.usps.com/search/results.htm">
+    <input tabindex="0" aria-label="USPS.com Search Bar" maxlength="256" type="text" aria-describedby="home-label" name="keyword" autocomplete="off" placeholder="Search USPS.com or Enter Tracking Number(s)" class="search--track-input  form-control" id="home-input">
+    <button tabindex="0" value="Search" class="input--search btn" type="submit"><span class="sr-only">Search</span></button>
+</form>
+<a data-gtm-section="quicktools" data-gtm-label="click-n-ship-image" href="https://cnsb.usps.com/">
+    <img alt="Printer Icon Link for Click-N-Ship" class="mx-auto" src="https://www.usps.com/assets/images/home/featured_clicknship.svg">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="stamps-image" href="https://store.usps.com">
+    <img class="mx-auto" alt="Stamp Icon Link for Buy Stamps" src="https://www.usps.com/assets/images/home/stamps.svg">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="informeddelivery-image" href="https://informeddelivery.usps.com/">
+    <img class="mx-auto" alt="Mail Carrier Icon Link for Informed Delivery" src="https://www.usps.com/global-elements/header/images/utility-header/mailman.svg">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="pobox-image" href="/manage/po-boxes.htm">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/po_box.svg" alt="PO Box Icon Link for PO Boxes">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="calculate-price-image" href="https://postcalc.usps.com/">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/calculate_price.svg" alt="Calculator Icon Link for Calculate a Price">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="hold-mail-image" href="https://holdmail.usps.com/holdmail/">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/holdmail.svg" alt="Stop mail Icon Link for Hold Mail">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="zip-code-image" href="https://tools.usps.com/go/ZipLookupAction_input">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/find_zip.svg" alt="ZIP Code Location Finder Icon Link for Look up a ZIP Code">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="change-address-image" href="https://moversguide.usps.com/?referral=MG82">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/change_address.svg" alt="House Icon Link for Change My Address">
+</a>
+<a data-gtm-section="quicktools" data-gtm-label="schedule-pickup-image" href="https://tools.usps.com/schedule-pickup-steps.htm">
+    <img class="mx-auto d-block d-md-none d-lg-none d-xl-none" src="https://www.usps.com/assets/images/home/schedule_pickup.svg" alt="Box and clock Icon Link for Schedule a Pickup">
+</a>
+<a data-gtm-section="featured-usps" data-gtm-subsection="celebrate-250" data-gtm-label="shop-now" href="https://store.usps.com/store/results?Ntt=USPS250#content" class="button--primary">Shop Now<span class="sr-only"> and Celebrate 250 Years of USPS</span></a>
+<a data-gtm-section="featured-usps" data-gtm-subsection="passports" data-gtm-label="get-started" href="https://tools.usps.com/rcas.htm" class="button--primary">Get Started<span class="sr-only"> with Passport Services</span></a>
+<a data-gtm-section="featured-usps" data-gtm-subsection="eddm" data-gtm-label="learn-more" href="/business/every-door-direct-mail.htm" class="button--primary">Learn More<span class="sr-only"> about Every Door Direct Mail Service</span></a>
+<a data-gtm-section="featured-usps" data-gtm-subsection="hold-mail" data-gtm-label="request-hold-mail" href="https://holdmail.usps.com/holdmail/" class="button--primary">Schedule Now<span class="sr-only"> with USPS Hold Mail Service</span></a>
+<a data-gtm-section="featured-usps" data-gtm-subsection="small-biz-solutions" data-gtm-label="learn-more-small-biz" href="/smallbusiness/" class="button--primary">Learn More<span class="sr-only"> about Small Business Solutions</span></a>
+<a data-gtm-section="carousel" data-gtm-subsection="stamps" data-gtm-label="shop-now" class="button--primary" href="https://store.usps.com/store/stamps/new-releases/_/N-1vbtavt">Shop Now</a>
+<a data-gtm-section="carousel" data-gtm-subsection="pm-supplies" data-gtm-label="order-now" class="button--primary" href="https://store.usps.com/store/shipping-supplies/priority-mail/_/N-p52cpr#content">Order Now<span class="sr-only"> for Priority Mail Supplies</span></a>
+<a data-gtm-section="carousel" data-gtm-subsection="federal-duck" data-gtm-label="order-now" class="button--primary" href="https://store.usps.com/store/results/federal-duck-stamps/_/N-zrkw3i?Dy=1#content">Order <span class="sr-only">Federal Duck Stamps </span>Now</a>
+<a data-gtm-section="usps-updates" data-gtm-subsection="smishing" data-gtm-label="text-scams" href="https://www.uspis.gov/news/scam-article/smishing" target="_blank" class="button--link">Text Scams<span class="visuallyhidden"></span></a>
+<a data-gtm-section="usps-updates" data-gtm-subsection="smishing" data-gtm-label="email-scams" href="https://www.uspis.gov/news/scam-article/fake-usps-emails" target="_blank" class="button--link">Email Scams<span class="visuallyhidden"></span></a>
+<a data-gtm-section="usps-updates" data-gtm-subsection="eu-rules" data-gtm-label="learn-what-to-do" href="/international/customs-forms.htm" class="button--link">Learn What You Need To Do</a>
+<a data-gtm-section="usps-updates" data-gtm-subsection="usps-jobs" data-gtm-label="find-more" href="https://about.usps.com/careers/" target="_blank" class="button--link">Find Out More</a>
+<script type="text/javascript">
+			var MTIProjectId='f3e4655b-fd06-4b8b-8a25-01c859692612';
+			(function() {
+				var mtiTracking = document.createElement('script');
+				mtiTracking.type='text/javascript';
+				mtiTracking.async='true';
+				mtiTracking.src=('https:'==document.location.protocol?'https:':'http:')+'//fast.fonts.net/t/trackingCode.js';
+				(document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild( mtiTracking );
+			})();
+		</script>
+<a href="https://www.usps.com/" class="global-footer--logo-link"></a>
+<li>
+<a href="https://www.usps.com/help/contact-us.htm">Contact Us</a>
+</li>
+<li>
+<a href="https://www.usps.com/globals/site-index.htm">Site Index</a>
+</li>
+<li>
+<a href="https://faq.usps.com/s/">FAQs</a></li>
+<li><a href="#" onclick="KAMPYLE_ONSITE_SDK.showForm(244)">Feedback</a>
+</li>
+<li>
+<a href="https://about.usps.com/careers/">Careers</a>
+</li>
+<li>
+<a href="https://about.usps.com/">About USPS Home</a>
+</li>
+<li>
+<a href="https://about.usps.com/newsroom/">Newsroom</a>
+</li>
+<li>
+<a href="https://about.usps.com/newsroom/service-alerts/">USPS Service Updates</a>
+</li>
+<li>
+<a href="https://about.usps.com/resources/">Forms &amp; Publications</a>
+</li>
+<li>
+<a href="https://about.usps.com/what/government-services/">Government Services</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/privacy-policy/">Privacy Policy</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/terms-of-use.htm">Terms of Use</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/foia/">FOIA</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/no-fear-act/">No FEAR Act/EEO Contacts</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/fair-chance-act/">Fair Chance Act</a>
+</li>
+<li>
+<a href="https://about.usps.com/who/legal/accessibility-statement/">Accessibility Statement</a>
+</li>
+<ul class="global-footer--social">
+<li>
+    <a target="_blank" style="text-decoration: none;" href="https://www.facebook.com/USPS?rf=108501355848630">
+        <img alt="Image of Facebook social media icon." src="https://www.usps.com/global-elements/footer/images/facebook_logo.png">
+    </a>
+</li>
+<li>
+	<a target="_blank" style="text-decoration: none;" href="https://www.instagram.com/uspostalservice/?hl=en">
+        <img alt="Image of instagram social media icon." src="https://www.usps.com/global-elements/footer/images/instagram_logo.png">
+    </a>
+</li>
+<li>
+	<a target="_blank" style="text-decoration: none;" href="http://www.pinterest.com/uspsstamps/">
+        <img alt="Image of Pinterest social media icon." src="https://www.usps.com/global-elements/footer/images/pinterest_logo.png">
+    </a>
+</li>
+<li>
+    <a target="_blank" style="text-decoration: none;" href="https://www.threads.net/@uspostalservice?hl=en">
+	  <img alt="Image of Threads social media icon." src="https://www.usps.com/global-elements/footer/images/threads_logo.png">
+    </a>
+</li>
+<li>
+    <a target="_blank" style="text-decoration: none;" href="https://twitter.com/usps">
+	  <img alt="Image of X social media icon." src="https://www.usps.com/global-elements/footer/images/x_logo.png">
+    </a>
+</li>
+
+<li>
+    <a target="_blank" style="text-decoration: none;" href="https://www.youtube.com/usps">
+     <img alt="Image of Youtube social media icon." src="https://www.usps.com/global-elements/footer/images/youtube_logo.png">
+    </a> 
+</li>
+</ul>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MVCC8H"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MVCC8H');</script>

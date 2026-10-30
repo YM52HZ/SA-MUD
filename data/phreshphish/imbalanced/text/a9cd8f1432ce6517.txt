@@ -1,0 +1,31 @@
+<title>CSAA - GameDay</title>
+<script language="javascript">
+		var urlForJs="https://gameday.loucsaa.net/";
+	</script>
+<img src="https://gameday.loucsaa.net/img/footballbackground.jpg">
+<a href=""><img src="img/csaalogo.png" width="100%"></a>
+<p>Please enter your information below to gain access to the private portion of the website.</p>
+<form method="post" accept-charset="utf-8" id="loginForm" class="form-horizontal" action="/login">
+<div style="display:none;"><input type="hidden" name="_csrfToken" autocomplete="off" value="4+br54xSfBr11v5WlwQIllth/KKHNnSHk1tJuf88bkUid67OVJ5f8uVVr+l9NTTKWCxqrXnjvaWHg7sNR6MapgnNaGu55eLWYgOYkbRXROGranzYnQwLcBJPnPg1+jvLh2Cfik0MAPtoFFvPSdHclg=="></div>
+<div class="login_input" id="un_box">
+        <div class="input text"><input type="text" name="Users[email]" placeholder="Email / Username" tabindex="1" autocomplete="off" id="users-email" aria-label="Email / Username" maxlength="200"></div>     </div>
+    <div class="login_input" id="pw_box">
+        <div class="input password"><input type="password" name="Users[password]" placeholder="Password" tabindex="2" autocomplete="off" id="users-password" aria-label="Password"></div>     </div>
+    <div id="login_link">
+        <div class="submit"><input type="submit" style="z-index:3;" class="abut" id="btnSecureLogin" value="SIGN IN"></div>     </div>
+    <div id="login_cookieMessage">
+                        <span class="advLogRemoveChk">
+                <input type="hidden" name="Users[remember]" value="0"><input type="checkbox" name="Users[remember]" value="1" style="margin-left:1" id="rememberme1" checked="checked"><label for="rememberme1">.</label>
+            </span>
+                <span class="remember">Remember Me</span>
+         </div>
+    <div id="login_forgotPassword">
+        <a href="/forgotPassword" style="cursor:pointer;">Forgot Password?</a>     </div>
+     <br>
+     <br>
+     <div id="login_createAccount">
+					<a href="/register" class="">Create An Account</a>
+				</div>
+</div>
+<div style="display:none;"><input type="hidden" name="_Token[fields]" autocomplete="off" value="5e0fc693b99837842f96f8721664daf6281ea41c%3A"><input type="hidden" name="_Token[unlocked]" autocomplete="off" value=""></div></form>
+<a href="https://aptivahealth.com/"><img src="img/ah.jpg" width="20%"></a>

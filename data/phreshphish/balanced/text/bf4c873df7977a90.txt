@@ -1,0 +1,387 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>888Starz - Custom T-Shirt</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .parallax-element {
+            will-change: transform;
+        }
+        
+        .tshirt-container {
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+        
+        .tshirt-3d {
+            transition: transform 0.3s ease;
+            transform-style: preserve-3d;
+        }
+        
+        .tshirt-3d:hover {
+            transform: rotateX(5deg) rotateY(10deg) scale(1.05);
+        }
+        
+        .logo-on-shirt {
+            position: absolute;
+            top: 25%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: auto;
+            z-index: 10;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+            transition: all 0.3s ease;
+        }
+        
+        .name-on-shirt {
+            position: absolute;
+            bottom: 30%;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: bold;
+            color: #1f2937;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+            z-index: 10;
+            font-family: 'Poppins', sans-serif;
+            white-space: nowrap;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .pulse-glow {
+            animation: pulseGlow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes pulseGlow {
+            from { box-shadow: 0 0 20px rgba(102, 126, 234, 0.5); }
+            to { box-shadow: 0 0 30px rgba(102, 126, 234, 0.8), 0 0 40px rgba(102, 126, 234, 0.6); }
+        }
+        
+        .feature-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .glass-effect {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        .customizer-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #f1f5f9 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .customizer-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 107, 107, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(72, 187, 120, 0.1) 0%, transparent 50%);
+            animation: backgroundShift 10s ease-in-out infinite;
+        }
+        
+        @keyframes backgroundShift {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .tshirt-glow {
+            position: relative;
+        }
+        
+        .tshirt-glow::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: -20px;
+            bottom: -20px;
+            background: linear-gradient(45deg, #667eea, #764ba2, #667eea);
+            border-radius: 20px;
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 0.3s ease;
+            animation: rotate 3s linear infinite;
+        }
+        
+        .tshirt-glow:hover::before {
+            opacity: 0.1;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .input-fancy {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .input-fancy::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.4), transparent);
+            transition: left 0.5s;
+        }
+        
+        .input-fancy:focus::before {
+            left: 100%;
+        }
+        
+        .feature-mini {
+            transform: translateY(0);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-mini:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #ffd700;
+            border-radius: 50%;
+            animation: sparkle 2s ease-in-out infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        .sparkle:nth-child(1) { top: 20%; left: 15%; animation-delay: 0s; }
+        .sparkle:nth-child(2) { top: 60%; right: 20%; animation-delay: 0.7s; }
+        .sparkle:nth-child(3) { bottom: 30%; left: 25%; animation-delay: 1.4s; }
+        
+        .order-btn-enhanced:hover .absolute {
+            opacity: 0.2;
+        }
+        
+        .order-btn-enhanced:enabled:hover {
+            transform: translateY(-3px) scale(1.02);
+        }
+    </style>
+    
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-bac
+="bg-gradient-to-r from-indigo-500 to-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">10K+ Happy Customers</h3>
+                    <p class="text-gray-600">Join thousands of satisfied customers who love their custom 888Starz t-shirts.</p>
+                </div>
+                
+                <div class="feature-card rounded-2xl p-8 text-center aos-init" data-aos="fade-up" data-aos-delay="600">
+                    <div class="bg-gradient-to-r from-purple-500 to-pink-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-leaf text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Eco-Friendly</h3>
+                    <p class="text-gray-600">Sustainable materials and eco-friendly printing process for a better planet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 hero-bg">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 floating aos-init" data-aos="fade-up">
+                Ready to Create Your Custom T-Shirt?
+            </h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto aos-init" data-aos="fade-up" data-aos-delay="200">
+                Join thousands of satisfied customers and get your personalized 888Starz t-shirt today!
+            </p>
+            <button onclick="scrollToDesign()" class="btn-primary text-white px-8 py-4 rounded-full text-lg font-semibold pulse-glow aos-init" data-aos="fade-up" data-aos-delay="400">
+                Start Designing Now <i class="fas fa-arrow-up ml-2"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="https://v3.traincdn.com/genfiles/cms/233-789/desktop/media_asset/c2d1291cb995ce2eb60df24214bfcfdd.svg" alt="888Starz Logo" class="h-8 w-auto">
+                        <span class="font-bold text-xl">888Starz</span>
+                    </div>
+                    <p class="text-gray-400">Premium custom t-shirts with your personal touch. Quality guaranteed.</p>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://www.pricehatbd.com/all-products" class="hover:text-white transition-colors">Design</a></li>
+                        <li><a href="https://www.pricehatbd.com/all-products" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="https://www.pricehatbd.com/all-products" class="hover:text-white transition-colors">Features</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i> support@888starz.com</p>
+                        <p><i class="fas fa-phone mr-2"></i> +1 (555) 535-4567</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2025 888Starz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Parallax effect
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax-element');
+            
+            parallaxElements.forEach((element, index) => {
+                const speed = 0.5 + (index * 0.1);
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Live name preview
+        const nameInput = document.getElementById('nameInput');
+        const nameOnShirt = document.getElementById('nameOnShirt');
+        const orderBtn = document.getElementById('orderBtn');
+
+        nameInput.addEventListener('input', function() {
+            const name = this.value.trim();
+            
+            if (name) {
+                nameOnShirt.textContent = name;
+                orderBtn.disabled = false;
+                
+                // Auto-resize text based on length (smaller sizes for cooler look)
+                if (name.length > 12) {
+                    nameOnShirt.style.fontSize = '0.9rem';
+                } else if (name.length > 8) {
+                    nameOnShirt.style.fontSize = '1rem';
+                } else if (name.length > 5) {
+                    nameOnShirt.style.fontSize = '1.1rem';
+                } else {
+                    nameOnShirt.style.fontSize = '1.2rem';
+                }
+            } else {
+                nameOnShirt.textContent = 'Your Name';
+                nameOnShirt.style.fontSize = '1.2rem';
+                orderBtn.disabled = true;
+            }
+        });
+
+        // Smooth scroll functions
+        function scrollToDesign() {
+            document.getElementById('design').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function scrollToFeatures() {
+            document.getElementById('features').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Proceed to order
+        function proceedToOrder() {
+            const customerName = nameInput.value.trim();
+            if (customerName) {
+                // Store data for order page
+                localStorage.setItem('customerName', customerName);
+                localStorage.setItem('orderData', JSON.stringify({
+                    name: customerName,
+                    logoUrl: 'https://v3.traincdn.com/genfiles/cms/233-789/desktop/media_asset/c2d1291cb995ce2eb60df24214bfcfdd.svg',
+                    tshirtUrl: 'https://www.nextprint.in/cdn/shop/files/plainround_e14d1f6c-a7da-4033-9626-d782fe705a61.png?v=1713781466',
+                    price: 29.99
+                }));
+                
+                // Redirect to order page
+                window.location.href = '/order.html';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+ </body></html>

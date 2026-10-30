@@ -1,0 +1,33 @@
+<title>[SBWEB] Login | Backlog</title>
+<meta name="smartbanner:title" content="Backlog">
+<meta name="smartbanner:author" content="Nulab Inc.">
+<meta name="smartbanner:button-url-apple" content="https://apps.apple.com/app/id863872037">
+<meta name="smartbanner:button-url-google" content="https://play.google.com/store/apps/details?id=backlog.android">
+<img class="header-icon-set__image" src="https://assets.backlog.jp/playassets/1.70.3/images/common/backlog_icon.svg" alt="logo">
+<form action="/Login.action" method="POST" id="Login" name="Login">
+            <input type="hidden" name="clientTimezoneOffset" id="Login_clientTimezoneOffset" value="360">
+            <input type="hidden" name="url" value="/view/m2_dd-9188" id="Login_url">
+<input type="submit" value="Login" id="submit" class="button button--primary -w-full -h-large">
+</form>
+<form action="/NulabAccountAuthentication.action?url=%2Fview%2Fm2_dd-9188&amp;originalUrl=%2FLoginDisplay.action%3Furl%3D%252Fview%252Fm2_dd-9188" method="GET">
+              <input type="hidden" name="url" value="/view/m2_dd-9188" id="NulabAccountAuthentication_url">
+              <div class="form-element">
+                <div class="form-element__item">
+                  <p><input type="submit" value="Login" id="NulabAccountAuthentication_submit" class="button button--primary -w-full -h-large nulab-account-button"></p>
+                </div>
+              </div>
+</form>
+<script type="text/javascript">
+            if (location.hash) {
+                var url = jQuery("#Login_url").val();
+                if (location.search.indexOf(encodeURIComponent(url)) >= 0 && url.indexOf("#") == -1) {
+                    jQuery("#Login_url").val(url + location.hash);
+                }
+                if (jQuery("#NulabAccountAuthentication_url")) {
+                    var url2 = jQuery("#NulabAccountAuthentication_url").val();
+                    if (location.search.indexOf(encodeURIComponent(url2)) >= 0 && url2.indexOf("#") == -1) {
+                        jQuery("#NulabAccountAuthentication_url").val(url + location.hash);
+                    }
+                }
+            }
+</script>

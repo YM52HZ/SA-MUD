@@ -1,0 +1,117 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head>
+    <title>[LB: ABPANC] 
+	Login
+</title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i" rel="stylesheet" type="text/css">
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-2XD42S26J3"></script>
+    <script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', 'G-2XD42S26J3');
+	</script>
+    <form action="/Account/Login" id="LoginForm" method="post">		<table class="EditForm login-form">
+				<tbody><tr>
+					<td class="field-label-wrap id-field">
+						<div class="field-label-top" id="login-id-entry">User ID or Email</div>
+						<div><input maxlength="380" aria-labelledby="login-id-entry" autofocus="autofocus" id="MemberIdentifier" name="MemberIdentifier" size="35" tabindex="1" type="text" value=""></div>
+					</td>
+				</tr>
+				<tr>
+					<td class="field-label-wrap password-field">
+						<div class="field-label-top" id="password-entry">Password</div>
+						<div style="padding: 0;"><input maxlength="380" aria-labelledby="login-id-entry" id="Password" name="Password" size="35" tabindex="2" type="password"></div>
+						<div style="text-align: right;"><a href="/Public/Password/Forgot">Forgot your password?</a></div>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label>
+							<input type="checkbox" name="RememberMe" value="true" style="border: none" tabindex="3">
+							Remember me
+						</label>
+					</td>
+				</tr>
+				<tr>
+					<td class="field-label-wrap" style="text-align: right; padding: 0 0 15px 0;">
+						<input type="submit" class="button step-button" value="Login" id="LoginSubmitButton" tabindex="4">
+					</td>
+				</tr>
+			<tr class="footer-content">
+				<td class="field-label-wrap">
+					<div class="Public_LoginPage_FormFooter wysiwyg-editable content-block" data-containerclass="login-form-bottom-content" data-contentblockdata="PUBLIC_LoginPage_FormFooter" data-contentblockid="PUBLIC_LoginPage_FormFooter" data-iscollapsible="True" data-ismobile="False"><i class="inline-edit-icon inline-edit-icon-off"></i><div class="content-block-content"></div></div>
+				</td>
+			</tr>
+		</tbody></table>
+<input id="ReturnToUrl" name="ReturnToUrl" type="hidden" value=""><input id="ReturnUrl" name="ReturnUrl" type="hidden" value=""></form>	
+<script type="text/javascript">
+		$("#LoginForm").ajaxForm({
+			dataType: "json",
+			success: function(data) {
+				var targetHref = data.requiresMfa ? '/Account/MFA?rememberMe=' + data.rememberMe + '&returnUrl=' + data.redirectUrl + document.location.hash : data.redirectUrl + document.location.hash;
+
+				document.location.href = targetHref;
+			},
+			error: LB_ShowAjaxErrorsOnPage
+		});
+</script>
+<div class="logo-container">
+                    <a href="https://cpancapa.org" class="logo" target="_blank"><img src="/Public/Tenant/Logo/1?timestamp=2020-02-21T16:17:27" title="LearningBuilder" alt="LearningBuilder"></a>
+            </div>
+<div class="Public_LoginPage_TitleArea wysiwyg-editable content-block" data-containerclass="" data-contentblockdata="PUBLIC_LoginPage_TitleArea" data-contentblockid="PUBLIC_LoginPage_TitleArea" data-iscollapsible="False" data-ismobile="False"><i class="inline-edit-icon inline-edit-icon-off"></i><div class="content-block-content"><div class="ContentHeader">
+<p>&nbsp;</p>
+
+<p><span style="font-size:28px;"><span style="color:#000080;">Welcome to Learning Builder: ABPANC's CPAN/CAPA Certification System</span></span></p>
+</div></div></div>
+<div class="Public_LoginPage_Sidebar wysiwyg-editable content-block" data-containerclass="" data-contentblockdata="PUBLIC_LoginPage_Sidebar" data-contentblockid="PUBLIC_LoginPage_Sidebar" data-iscollapsible="True" data-ismobile="False"><i class="inline-edit-icon inline-edit-icon-off"></i><div class="content-block-content"><div class="ApplicantInfo">
+<p><span style="font-size:18px;"><span style="color:#000080;"><strong>Register for the CPAN or CAPA exam or recertify&nbsp;your credential here!</strong></span></span></p>
+
+<p><span style="font-size:14px;">Learning Builder is ABPANC’s candidate management system. Use Learning Builder to register for the CPAN or CAPA examination or maintain and track all of your required activities&nbsp;for the recertification of your CPAN and/or CAPA credential, required every three years.</span></p>
+
+<p><span style="font-size:14px;">You can access easy-to-follow&nbsp;Learning Builder Video Tutorials <a href="https://cpancapa.org/learning-builder-tutorial-videos/">here</a>.</span></p>
+
+<p><span style="font-size:18px;"><span style="color:#000080;"><strong>Rest Assured with Test Assured&nbsp;- NEW!&nbsp;</strong></span></span></p>
+
+<p><span style="font-size:14px;">The Test Assured program allows CPAN or CAPA candidates to take the exam&nbsp;<strong>twice in a 12-month period if the first attempt is unsuccessful. You will have the option to sign up for the <a href="https://cpancapa.org/">Test Assured</a> Program at the completion of your exam application.</strong></span></p>
+
+<p><span style="color:#000080;"><span style="font-size:18px;"><strong>Existing Users</strong></span></span></p>
+
+<p><strong>Initial Certification</strong></p>
+
+<ul>
+	<li><span style="font-size:14px;">Update personal information</span></li>
+	<li><span style="font-size:14px;">Request a rollover</span></li>
+	<li><span style="font-size:14px;">Request a partial refund</span></li>
+	<li><span style="font-size:14px;">Print certificate and wallet ID</span></li>
+</ul>
+
+<p><span style="font-size:14px;"><strong>Recertification</strong></span></p>
+
+<ul>
+	<li><span style="font-size:14px;">Record continuing education activities</span></li>
+	<li><span style="font-size:14px;">Update personal information</span></li>
+	<li><span style="font-size:14px;">Submit recertification application</span></li>
+</ul>
+
+<h2><span style="color:#000080;"><span style="font-size:18px;"><strong>New Users</strong></span></span></h2>
+
+<ul>
+	<li><span style="font-size:14px;">Submit an exam application</span></li>
+	<li><span style="font-size:14px;">Sign up for <a href="https://cpancapa.org/">Test Assured</a></span></li>
+</ul>
+<span style="font-size:14px;"><a class="button step-button" href="/RegistrationLaunch/DEFAULT" style="float: left;">Register as an Applicant</a></span></div>
+
+<div class="clear">&nbsp;</div>
+
+<div class="OrganizationInfo">
+<h2><span style="color:#000080;"><span style="font-size:18px;"><strong>Organizations</strong></span></span></h2>
+
+<ul>
+	<li><span style="font-size:14px;">Purchase vouchers</span></li>
+	<li><span style="font-size:14px;">Manage vouchers</span></li>
+</ul>
+
+<p><span style="font-size:14px;"><a class="button step-button" href="/RegistrationLaunch/Organization" style="float: left;">Register as an Organization</a></span></p>
+
+<div class="clear">&nbsp;</div>
+</div></div></div>

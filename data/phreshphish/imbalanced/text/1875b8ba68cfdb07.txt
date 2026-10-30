@@ -1,0 +1,580 @@
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# " class="h-100 js fontawesome-i2svg-active fontawesome-i2svg-complete" data-once="clinicalTrial"><head>
+		<script type="text/javascript" id="www-widgetapi-script" src="https://www.youtube.com/s/player/6b03aad7/www-widgetapi.vflset/www-widgetapi.js" async=""></script><script src="https://www.youtube.com/iframe_api"></script><script type="text/javascript" async="" src="https://solutions.invocacdn.com/js/pnapi_integration-latest.min.js"></script><script type="text/javascript" async="" id="be-schema-script" data-customerid="f00000000067521" data-testmode="true" data-restrict-404="false" data-overwrite="true" data-toolgenerated="false" data-ignorequeryparams="true" src="https://schema-test-be.s3.us-east-2.amazonaws.com/corejs/be-schema-v3-neat.js"></script><script src="https://maps.googleapis.com/maps/api/js?key=[REDACTED_GOOGLE_API_KEY_16]" defer=""></script>
+		<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+		<meta charset="utf-8">
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style type="text/css">:host,:root{--fa-font-solid:normal 900 1em/1 "Font Awesome 6 Solid";--fa-font-regular:normal 400 1em/1 "Font Awesome 6 Regular";--fa-font-light:normal 300 1em/1 "Font Awesome 6 Light";--fa-font-thin:normal 100 1em/1 "Font Awesome 6 Thin";--fa-font-duotone:normal 900 1em/1 "Font Awesome 6 Duotone";--fa-font-sharp-solid:normal 900 1em/1 "Font Awesome 6 Sharp";--fa-font-sharp-regular:normal 400 1em/1 "Font Awesome 6 Sharp";--fa-font-sharp-light:normal 300 1em/1 "Font Awesome 6 Sharp";--fa-font-brands:normal 400 1em/1 "Font Awesome 6 Brands"}svg:not(:host).svg-inline--fa,svg:not(:root).svg-inline--fa{overflow:visible;box-sizing:content-box}.svg-inline--fa{display:var(--fa-display,inline-block);height:1em;overflow:visible;vertical-align:-.125em}.svg-inline--fa.fa-2xs{vertical-align:.1em}.svg-inline--fa.fa-xs{vertical-align:0}.svg-inline--fa.fa-sm{vertical-align:-.0714285705em}.svg-inline--fa.fa-lg{vertical-align:-.2em}.svg-inline--fa.fa-xl{vertical-align:-.25em}.svg-inline--fa.fa-2xl{vertical-align:-.3125em}.svg-inline--fa.fa-pull-left{margin-right:var(--fa-pull-margin,.3em);width:auto}.svg-inline--fa.fa-pull-right{margin-left:var(--fa-pull-margin,.3em);width:auto}.svg-inline--fa.fa-li{width:var(--fa-li-width,2em);top:.25em}.svg-inline--fa.fa-fw{width:var(--fa-fw-width,1.25em)}.fa-layers svg.svg-inline--fa{bottom:0;left:0;margin:auto;position:absolute;right:0;top:0}.fa-layers-counter,.fa-layers-text{display:inline-block;position:absolute;text-align:center}.fa-layers{display:inline-block;height:1em;position:relative;text-align:center;vertical-align:-.125em;width:1em}.fa-layers svg.svg-inline--fa{-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-text{left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);-webkit-transform-origin:center center;transform-origin:center center}.fa-layers-counter{background-color:var(--fa-counter-background-color,#ff253a);border-radius:var(--fa-counter-border-radius,1em);box-sizing:border-box;color:var(--fa-inverse,#fff);line-height:var(--fa-counter-line-height,1);max-width:var(--fa-counter-max-width,5em);min-width:var(--fa-counter-min-width,1.5em);overflow:hidden;padding:var(--fa-counter-padding,.25em .5em);right:var(--fa-right,0);text-overflow:ellipsis;top:var(--fa-top,0);-webkit-transform:scale(var(--fa-counter-scale,.25));transform:scale(var(--fa-counter-scale,.25));-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-bottom-right{bottom:var(--fa-bottom,0);right:var(--fa-right,0);top:auto;-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:bottom right;transform-origin:bottom right}.fa-layers-bottom-left{bottom:var(--fa-bottom,0);left:var(--fa-left,0);right:auto;top:auto;-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:bottom left;transform-origin:bottom left}.fa-layers-top-right{top:var(--fa-top,0);right:var(--fa-right,0);-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:top right;transform-origin:top right}.fa-layers-top-left{left:var(--fa-left,0);right:auto;top:var(--fa-top,0);-webkit-transform:scale(var(--fa-layers-scale,.25));transform:scale(var(--fa-layers-scale,.25));-webkit-transform-origin:top left;transform-origin:top left}.fa-1x{font-size:1em}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-6x{font-size:6em}.fa-7x{font-size:7em}.fa-8x{font-size:8em}.fa-9x{font-size:9em}.fa-10x{font-size:10em}.fa-2xs{font-size:.625em;line-height:.1em;vertical-align:.225em}.fa-xs{font-size:.75em;line-height:.0833333337em;vertical-align:.125em}.fa-sm{font-size:.875em;line-height:.0714285718em;vertical-align:.0535714295em}.fa-lg{font-size:1.25em;line-height:.05em;vertical-align:-.075em}.fa-xl{font-size:1.5em;line-height:.0416666682em;vertical-align:-.125em}.fa-2xl{font-size:2em;line-height:.03125em;vertical-align:-.1875em}.fa-fw{text-align:center;width:1.25em}.fa-ul{list-style-type:none;margin-left:var(--fa-li-margin,2.5em);padding-left:0}.fa-ul>li{position:relative}.fa-li{left:calc(var(--fa-li-width,2em) * -1);position:absolute;text-align:center;width:var(--fa-li-width,2em);line-height:inherit}.fa-border{border-color:var(--fa-border-color,#eee);border-radius:var(--fa-border-radius,.1em);border-style:var(--fa-border-style,solid);border-width:var(--fa-border-width,.08em);padding:var(--fa-border-padding,.2em .25em .15em)}.fa-pull-left{float:left;margin-right:var(--fa-pull-margin,.3em)}.fa-pull-right{float:right;margin-left:var(--fa-pull-margin,.3em)}.fa-beat{-webkit-animation-name:fa-beat;animation-name:fa-beat;-webkit-animation-delay:var(--fa-animation-delay,0s);animation-delay:var(--fa-animation-delay,0s);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,ease-in-out);animation-timing-function:var(--fa-animation-timing,ease-in-out)}.fa-bounce{-webkit-animation-name:fa-bounce;animation-name:fa-bounce;-webkit-animation-delay:var(--fa-animation-delay,0s);animation-delay:var(--fa-animation-delay,0s);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animation-duration:var(--fa-animation-duration,1s);animation-duration:var(--fa-animation-duration,1s);-webkit-animation-iteration-count:var(--fa-animation-iteration-count,infinite);animation-iteration-count:var(--fa-animation-iteration-count,infinite);-webkit-animation-timing-function:var(--fa-animation-timing,cubic-bezier(.28,.84,.42,1));animation-timing-function:var(--fa-animation-timing,cubic-bezier(.28,.84,.42,1))}.fa-fade{-webkit-animation-name:fa-fade;animation-name:fa-fade;-webkit-animation-delay:var(--fa-animation-delay,0s);animation-delay:var(--fa-animation-delay,0s);-webkit-animation-direction:var(--fa-animation-direction,normal);animation-direction:var(--fa-animation-direction,normal);-webkit-animat
+.getItem('bchGeo_city')) {
+      // Location stored in Session Storage
+      location['city'] = sessionStorage.getItem('bchGeo_city');
+      location['country'] = sessionStorage.getItem('bchGeo_country');
+      location['lat'] = sessionStorage.getItem('bchGeo_lat');
+      location['lng'] = sessionStorage.getItem('bchGeo_lng');
+      location['state'] = sessionStorage.getItem('bchGeo_state');
+      location['zipcode'] = sessionStorage.getItem('bchGeo_zipcode');
+      location['errorCode'] = sessionStorage.getItem('bchGeo_errorCode');
+      location['errorMessage'] = sessionStorage.getItem('bchGeo_errorMessage');
+    } else if (getCookie('bchGeo_city')) {
+      // Location store as cookies
+      location['city'] = getCookie('bchGeo_city');
+      location['country'] = getCookie('bchGeo_country');
+      location['lat'] = getCookie('bchGeo_lat');
+      location['lng'] = getCookie('bchGeo_lng');
+      location['state'] = getCookie('bchGeo_state');
+      location['zipcode'] = getCookie('bchGeo_zipcode');
+      location['errorCode'] = getCookie('bchGeo_errorCode');
+      location['errorMessage'] = getCookie('bchGeo_errorMessage');
+    }
+    return location;
+  }
+
+  // // analytics handoff object builder
+  function generateAnalyticsObject(eventType, data) {
+    const body = document.body;
+    const websiteEnvironment = body.getAttribute('data-environment');
+    const websiteVersion = body.getAttribute('data-version');
+    const analyticsObject = {
+      event: eventType,
+      web: {
+        buttonData: {
+          button_type: data.buttonType ? data.buttonType : 'null',
+          button_location: data.buttonLocation ? data.buttonLocation : 'null',
+        },
+        campaignData: {
+          conversion: data.conversion ? data.conversion : 'null',
+          conversion_method: data.conversionMethod ? data.conversionMethod : 'null',
+        },
+        coreData: {
+          event: eventType ? eventType : 'null',
+          session_id: sessionId ? sessionId : 'null',
+        },
+        debugData: {
+          website_environment: websiteEnvironment ? websiteEnvironment : 'null',
+          website_version: websiteVersion ? websiteVersion : 'null',
+        },
+        errorData: {
+          error_id: data.errorId ? data.errorId : 'null',
+          error_message: data.errorMessage ? data.errorMessage : 'null',
+        },
+        geoData: {
+          error_message: data.geoData.errorMessage ? data.geoData.errorMessage : 'null',
+          error_code: data.geoData.errorCode ? data.geoData.errorCode : 'null',
+          latitude: data.geoData.lat ? data.geoData.lat : 'null',
+          longitude: data.geoData.lng ? data.geoData.lng : 'null',
+          city: data.geoData.city ? data.geoData.city : 'null',
+          zipcode: data.geoData.zipcode ? data.geoData.zipcode : 'null',
+          state: data.geoData.state ? data.geoData.state : 'null',
+          country: data.geoData.country ? data.geoData.country : 'null',
+        },
+        linkData: {
+          link_name: data.linkName ? data.linkName : 'null',
+          link_type: data.linkType ? data.linkType : 'null',
+          link_url: data.linkURL ? data.linkURL : 'null',
+        },
+        mediaData: {
+          video_id: data.videoId ? data.videoId : 'null',
+          video_title: data.videoTitle ? data.videoTitle : 'null',
+          watch_percentage: data.watchPercentage ? data.watchPercentage : 'null',
+        },
+        pageData: {
+          content_type: entityType ? entityType : 'null',
+          page_name: pageName ? pageName : 'null',
+        },
+        searchData: {
+          search_results: data.searchResults ? data.searchResults : 0,
+          search_topic: data.searchTopic ? data.searchTopic : 'null',
+        },
+        userData: {
+          client_id: clientId ? clientId : 'null',
+        }
+      },
+    };
+
+    return analyticsObject;
+  }
+
+  // // Promise for location data
+   function fetchGeoLocationData() {
+     return new Promise(async (resolve, reject) => {
+       let geoLocation = [];
+       // Get the current latitude and longitude cords
+       navigator.geolocation.getCurrentPosition((position) => {
+           geoLocation['lat'] = position.coords.latitude;
+           geoLocation['lng'] = position.coords.longitude;
+
+           // Set up a geocoder using google maps api (required)
+           let geocoder = new google.maps.Geocoder();
+
+           // use the geocoder to convert the latitude and longitude cords into an address
+           geocoder.geocode({
+             location: geoLocation
+           }, (results, status) => {
+             if (status === "OK") {
+               if (results[0]) {
+                 // Just using lat and long, we will get multiple "possible" results.
+                 // // Using the first result as it should be the most accurate.
+                 for (const component of results[0].address_components) {
+                   const componentType = component.types[0];
+                   switch (componentType) {
+                     case "postal_code": {
+                       if (geoLocation['zipcode']) {
+                         geoLocation['zipcode'] = `${component.long_name}${geoLocation['zipcode']}`;
+                       } else {
+                         geoLocation['zipcode'] = `${component.long_name}`;
+                       }
+                       break;
+                     }
+
+                     case "postal_code_suffix": {
+                       geoLocation['zipcode'] = `${geoLocation['zipcode']}-${component.long_name}`;
+                       break;
+                     }
+
+                     case "locality": {
+                       // City
+                       geoLocation['city'] = component.long_name;
+                       break;
+                     }
+
+                     case "administrative_area_level_1": {
+                       // State
+                       geoLocation['state'] = component.short_name;
+                       break;
+                     }
+
+                     case "country": {
+                       geoLocation['country'] = component.short_name;
+                       break;
+                     }
+                   }
+                 }
+                 resolve(geoLocation);
+               }
+             } else if (status === 'ZERO_RESULTS') {
+               geoLocation['errorCode'] = 404;
+               geoLocation['errorMessage'] = 'Google API - No location found';
+               resolve(geoLocation);
+             } else if (status === 'OVER_DAILY_LIMIT') {
+               geoLocation['errorCode'] = 402;
+               geoLocation['errorMessage'] = 'Google API - Billing Issue';
+               resolve(geoLocation);
+             } else if (status === 'OVER_QUERY_LIMIT') {
+               geoLocation['errorCode'] = 429;
+               geoLocation['errorMessage'] = 'Google API - You are over your query quota';
+               resolve(geoLocation);
+             } else if (status === 'REQUEST_DENIED') {
+               geoLocation['errorCode'] = 403;
+               geoLocation['errorMessage'] = 'Google API - Location request denied';
+               resolve(geoLocation);
+             } else if (status === 'INVALID_REQUEST') {
+               geoLocation['errorCode'] = 400;
+               geoLocation['errorMessage'] = 'Google API - Invalid location parameters';
+               resolve(geoLocation);
+             } else {
+               geoLocation['errorCode'] = 418;
+               geoLocation['errorMessage'] = "Google API - Unknown Error";
+               resolve(geoLocation);
+             }
+           })
+         },
+         (error) => {
+           if (error.code == 1) {
+             geoLocation['errorCode'] = 403;
+             geoLocation['errorMessage'] = error.message;
+           } else if (error.code == 2) {
+             geoLocation['errorCode'] = 503;
+             geoLocation['errorMessage'] = error.message;
+           } else if (error.code == 3) {
+             geoLocation['errorCode'] = 408;
+             geoLocation['errorMessage'] = error.message;
+  <form id="searchForm">
+          <input type="text" id="searchText" placeholder="">
+        </form>
+      </div>
+    </li>
+      
+    <li class="nav-item">
+                    
+
+    
+<a href="https://jobs.bostonchildrens.org/" class="btn btn-primary-ghost" target="_blank">
+  Careers
+</a>
+
+
+          </li>
+      
+    <li class="nav-item">
+                    
+
+    
+<a href="https://secure.childrenshospital.org/site/Donation2?df_id=6865&amp;mfc_pref=T&amp;6865_donation=form1&amp;s_src=EVG00HH000000&amp;utm_source=AG&amp;utm_medium=WebExternal&amp;utm_campaign=EVG&amp;utm_content=HH0&amp;utm_id=EVG00HH000000" class="btn btn-primary-filled" target="_blank">
+  Donate
+</a>
+
+
+          </li>
+    </ul>
+
+
+
+  </nav>
+
+  </div>
+
+      <div class="region region-nav-branding">
+    <div id="block-sitebranding" class="block block-system block-system-branding-block">
+  
+    
+  <div class="navbar-brand d-flex align-items-center">
+
+    <a href="/" data-linktype="home-logo" title="Home" rel="home" class="site-logo d-block">
+    <img class="site-logo-image" src="/themes/custom/bch/images/bch-logo-452-78.png" alt="Home">
+    <span class="visually-hidden">Home</span>
+  </a>
+  
+  <div>
+    
+      </div>
+</div>
+</div>
+
+  </div>
+
+</div>
+</header>
+
+  <main role="main">
+
+  <a id="main-content" tabindex="-1"></a>
+    
+    
+  
+
+  <div class="container-fluid m-0 p-0">
+    <div class="row no-gutters">
+            <div class="order-1 order-lg-2 col-12"> 
+          <div class="region region-content">
+    <div data-drupal-messages-fallback="" class="hidden"></div>
+<div id="block-bch-content" class="block block-system block-system-main-block">
+  
+    
+      
+    
+  
+  
+  
+  
+
+
+
+                    
+              
+
+<div id="page_banner" class="banner-wrapper internal-banner">
+  <div class="banner-opacity"></div>
+  <div class="banner-inner">
+    <div class="breadcrumb-wrapper">
+      <div id="block-bch-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  
+    
+        <nav aria-label="breadcrumb">
+    <p tabindex="0" id="system-breadcrumb" class="visually-hidden">Breadcrumb</p>
+    <ol id="breadcrumb" class="breadcrumb">
+                  <li class="breadcrumb-item">
+            <a href="/" title="Home">Home</a>
+        </li>
+                        <li class="breadcrumb-item">
+            <a href="/conditions" title="Conditions">Conditions</a>
+        </li>
+                          <li class="breadcrumb-item">
+        <span>
+          Growth Hormone Deficiency
+        </span>
+      </li>
+    </ol>
+  </nav>
+
+  </div>
+
+    </div>
+    <div class="banner-window-image">
+      <div class="banner-image">
+                              
+  <div class="scalling-image-wrapper">
+    <div class="scaled-image" aria-label="little girl points into distance" style="background-image: url(https://marvel-b1-cdn.bc0a.com/f00000000067521/www.childrenshospital.org//sites/default/files/styles/xxlarge/public/2022-02/EAT%20Patient.jpg?itok=hCY952Tm)"></div>
+  </div>
+      </div>
+    </div>
+    <h1>
+      Growth Hormone Deficiency    </h1>    
+  </div>
+</div>
+<div class="internal-page-wrapper">
+  <div data-history-node-id="145897" role="article" about="/conditions/growth-hormone-deficiency" class="node node--type-bch-condition node--view-mode-full">
+    <aside>
+              <div class="contact-us-widget">
+          <p class="h2-font">Contact Us</p>
+          
+            <div class="field field--name-field-contact-us field--type-entity-reference-revisions field--label-hidden field__item">
+
+
+
+
+<div class="contact-wrapper">
+          
+    
+          
+              
+    <div class="contact-item">
+                  
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-phone"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Contact the Division of Endocrinology</div>
+      <a class="contact-info" data-linktype="Telephone Button" data-conversionmethod="Telephone" data-conversiontype="Hard" href="tel:617-355-7476" target="_blank">617-355-7476</a>
+    </div>
+  </div>
+                                
+                                        
+
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-printer"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Fax</div>
+      <a class="contact-info" data-linktype="Fax Button" data-conversionmethod="Fax" data-conversiontype="Hard" href="tel:617-730-0194" target="_blank">617-730-0194</a>
+    </div>
+  </div>
+                                
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-calendar"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Monday - Friday</div>
+      <p class="contact-info">7:00 AM - 8:00 PM</p>
+    </div>
+  </div>
+                                
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-calendar"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Saturday</div>
+      <p class="contact-info">9:30 AM - 6:00 PM</p>
+    </div>
+  </div>
+                              </div>
+
+    <div class="button-group">
+                <a href="/request-appointment" data-linktype="RAA Button" data-conversionmethod="RAA" data-conversiontype="Soft" class="btn btn-primary-filled">Request an Appointment</a>
+        
+          <a href="/patient-resources/second-opinion-program" data-linktype="Second Opinion Button" data-conversionmethod="Second Opinion" data-conversiontype="Soft" class="btn btn-primary-ghost">Request a Second Opinion</a>
+    
+                  
+                                                  
+                                                  
+                                                  
+                                                </div>
+</div>
+</div>
+      
+        </div>
+      
+                  <div class="d-none d-lg-block">
+          <div class="region region-sidebar-badge">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+</main>
+      </section>
+      </div>
+</div>
+          </div>
+  
+      </span>
+            
+              <span class="jump-content-wrapper ReadSpeaker-Body" data-jumppoint="related">
+          <span id="related" class="jump-content-beacon"></span>
+          <span id="#related"></span>
+          <h2><span class="visually-hidden">Growth Hormone Deficiency | </span>Programs &amp; Services</h2>
+            <div class="region region-conditions-treatment-relations">
+    
+
+<div class="related-content-widget related-wrapper">
+                                                                  
+        
+
+<h3>Programs</h3>
+
+
+                              
+  <div class="related-inner related-Program" data-related-type="Program" data-related-name="Neuroendocrinology Program">
+    <h4>Neuroendocrinology Program</h4>
+    <p class="related-type">
+      Program
+    </p>
+          <p>The Neuroendocrinology Program cares for endocrine disorders related to hypothalamic and pituitary region tumors, as well as the endocrine late effects of the treatments of other malignancies, hematologic disorders.</p>
+        <p class="related-learn-more">
+      <a href="/programs/neuroendocrinology-program">
+        <span class="visually-hidden">Learn more about Neuroendocrinology Program</span>
+      </a>
+    </p>
+  </div>
+
+        
+
+<h3>Departments</h3>
+
+
+                              
+  <div class="related-inner related-Department" data-related-type="Department" data-related-name="Adolescent/Young Adult Medicine">
+    <h4>Adolescent/Young Adult Medicine</h4>
+    <p class="related-type">
+      Department
+    </p>
+          <p>The Division of Adolescent and Young Adult Medicine provides medical, gynecological, nutritional, and psychological care and counseling.</p>
+        <p class="related-learn-more">
+      <a href="/departments/adolescent-and-young-adult-medicine">
+        <span class="visually-hidden">Learn more about Adolescent/Young Adult Medicine</span>
+      </a>
+    </p>
+  </div>
+
+                              
+  <div class="related-inner related-Department" data-related-type="Department" data-related-name="Endocrinology">
+    <h4>Endocrinology</h4>
+    <p class="related-type">
+      Department
+    </p>
+          <p>The Division of Endocrinology treats children with thyroid disease, Addison's disease, diabetes, and other endocrine disorders.</p>
+        <p class="related-learn-more">
+      <a href="/departments/endocrinology">
+        <span class="visually-hidden">Learn more about Endocrinology</span>
+      </a>
+    </p>
+  </div>
+
+    </div>
+  </div>
+
+        </span>
+          </article>
+
+          <article class="contact-us-section">
+        <span class="jump-content-wrapper ReadSpeaker-Contact" data-jumppoint="contact">
+          <span id="contact" class="jump-content-beacon"></span>
+          <span id="#contact"></span>
+          <p class="h2-font"><span class="visually-hidden">Growth Hormone Deficiency | </span>Contact Us</p>
+          
+            <div class="field field--name-field-contact-us field--type-entity-reference-revisions field--label-hidden field__item">
+
+
+
+
+<div class="contact-wrapper">
+          
+    
+          
+              
+    <div class="contact-item">
+                  
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-phone"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Contact the Division of Endocrinology</div>
+      <a class="contact-info" data-linktype="Telephone Button" data-conversionmethod="Telephone" data-conversiontype="Hard" href="tel:617-355-7476" target="_blank">617-355-7476</a>
+    </div>
+  </div>
+                                
+                                        
+
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-printer"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Fax</div>
+      <a class="contact-info" data-linktype="Fax Button" data-conversionmethod="Fax" data-conversiontype="Hard" href="tel:617-730-0194" target="_blank">617-730-0194</a>
+    </div>
+  </div>
+                                
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-calendar"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Monday - Friday</div>
+      <p class="contact-info">7:00 AM - 8:00 PM</p>
+    </div>
+  </div>
+                                
+                                        
+
+<div class="contact-inner">
+  <div class="contact-icon">
+    <div class="icon-small">
+      <span class="icon-ring icon-ring-tertiary icon-primary icon-calendar"></span>
+    </div>
+  </div>  
+      <div class="contact-details">
+      <div class="contact-title">Saturday</div>
+      <p class="contact-info">9:30 AM - 6:00 PM</p>
+    </div>
+  </div>
+                              </div>
+
+    <div class="button-group">
+                <a href="/request-appointment" data-linktype="RAA Button" data-conversionmethod="RAA" data-conversiontype="Soft" class="btn btn-primary-filled">Request an Appointment</a>
+        
+          <a href="/patient-resources/second-opinion-program" data-linktype="Second Opinion Button" data-conversionmethod="Second Opinion" data-conversiontype="Soft" class="btn btn-primary-ghost">Request a Second Opinion</a>
+    
+                  
+                                                  
+                                                  
+                                                  
+                                                </div>
+</div>
+</div>
+      
+        </span>
+      </article>
+    
+            <div class="d-lg-none">
+        <div class="region region-sidebar-badge">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+iframe sandbox="allow-scripts allow-same-origin" title="Adobe ID Syncing iFrame" id="destination_publishing_iframe_childrenshospital_0" name="destination_publishing_iframe_childrenshospital_0_name" style="display: none; width: 0px; height: 0px;" src="https://childrenshospital.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.childrenshospital.org" class="aamIframeLoaded"></iframe></body></html>

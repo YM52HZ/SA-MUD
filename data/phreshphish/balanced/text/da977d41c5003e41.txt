@@ -1,0 +1,11 @@
+<title>Plesk Obsidian 18.0.70</title>
+<img class="brand__logo" src="/cp/theme/images/logos/plesk/logo.svg" alt="Plesk Obsidian 18.0.70">
+<form class="pul-form login-page__form" method="post" id="form-login">
+    <input type="text" class="pul-input__input" id="login_name" name="login_name" aria-invalid="false" value="">
+    <input type="password" class="pul-input__input" id="passwd" name="passwd" aria-invalid="false" value="">
+    <input type="hidden" name="locale_id" value="default">
+    <button class="pul-button pul-button--lg pul-button--primary pul-button--fill login-page__login-button" type="button" name="send" data-action="log-in"><span class="pul-button__inner"><span>Log in</span></span></button>
+</form>
+<a href="https://support.plesk.com/hc/en-us/articles/12377667582743-How-to-log-in-to-Plesk-" target="_blank" data-action="open-how-to" class="pul-action__content"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#question-mark-circle:16"></use></svg></span>What username and password to use?</a>
+<a href="/get_password.php" data-action="reset-password" class="pul-action__content" tabindex="0" role="button"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#lock-closed:16"></use></svg></span>Forgot your password?</a>
+<a data-action="open-cookies-policy" class="pul-action__content" href="/login_up.php?modals[cookie-policy-preferences]=true"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#globe:16"></use></svg></span>Cookies policy in Plesk</a>

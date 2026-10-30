@@ -1,0 +1,16 @@
+<title></title>
+<h1>Sign In</h1>
+<p class="field-title">Login details</p>
+<mat-form-field appearance="outline" class="mat-form-field ng-tns-c63-0 mat-primary mat-form-field-type-mat-input mat-form-field-appearance-outline mat-form-field-can-float ng-untouched ng-pristine ng-invalid ng-star-inserted">
+<input matinput="" type="text" formcontrolname="username" class="mat-input-element mat-form-field-autofill-control ng-tns-c63-0 ng-untouched ng-pristine ng-invalid cdk-text-field-autofill-monitored" required="" id="mat-input-0" data-placeholder="" aria-required="true">
+</mat-form-field>
+<p class="field-title">Password</p>
+<a routerlink="/forgot-password" href="/forgot-password">Forgot?</a>
+<mat-form-field appearance="outline" class="mat-form-field ng-tns-c63-1 mat-primary mat-form-field-type-mat-input mat-form-field-appearance-outline mat-form-field-can-float ng-untouched ng-pristine ng-invalid ng-star-inserted">
+<input matinput="" formcontrolname="password" class="mat-input-element mat-form-field-autofill-control ng-tns-c63-1 ng-untouched ng-pristine ng-invalid cdk-text-field-autofill-monitored" type="password" required="" id="mat-input-1" data-placeholder="" aria-required="true">
+</mat-form-field>
+<button id="loginBtn" class="signin-button"><span class="ng-star-inserted">Sign In</span></button>
+<div class="registration-link-block"><p>Don't have account?</p><a routerlink="/signup" href="/signup">Sign Up</a></div>
+<script src="runtime.aa0d045764c1d35f.js" type="module"></script>
+<script src="polyfills.704b3364c95d9628.js" type="module"></script>
+<script src="main.31fe0c7e0ed051c7.js" type="module"></script>

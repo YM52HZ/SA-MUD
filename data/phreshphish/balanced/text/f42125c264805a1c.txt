@@ -1,0 +1,84 @@
+<html><head><title>
+	Log In
+</title>
+    <script>
+        let contactMethodsVisible = false;
+
+        function showHideMethods() {
+            contactMethodsVisible = !contactMethodsVisible;
+            if (contactMethodsVisible)
+                $('#customerContactMethodsDiv').removeClass('hidden');
+            else
+                $('#customerContactMethodsDiv').addClass('hidden');
+        }
+
+        window.ParadigmWebVersionTag = '?v=1072500';
+    </script>
+    <script>
+        window.onload = function () {
+
+            function detectIE() {
+                var ua = window.navigator.userAgent;
+                var msie = ua.indexOf('MSIE ');
+                if (msie > 0) { return parseInt(ua.substring(msie + 5, ua.indexOf('.', msie)), 10); }
+                var trident = ua.indexOf('Trident/');
+                if (trident > 0) { var rv = ua.indexOf('rv:'); return parseInt(ua.substring(rv + 3, ua.indexOf('.', rv)), 10); }
+                return false;
+            }
+            if (detectIE() != false) {
+                document.getElementById("ieWarning").removeAttribute("hidden");
+            }
+        }
+    </script>
+<body>
+    <form method="post" action="./Login.aspx?ReturnUrl=%2forderdetails.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="ctl01">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJNjg3MTE4MDg1D2QWAmYPZBYEAgEPZBYSAgUPFgIeBGhyZWYFOS9Db250ZW50L2Jvb3RzdHJhcC9ib290c3dhdGNoL2Jvb3RzdHJhcC1zYW5kc3RvbmUubWluLmNzc2QCBg8WAh8ABTUvQ29udGVudC9qUXVlcnlVSS90aGVtZXMvc21vb3RobmVzcy9qcXVlcnktdWkubWluLmNzc2QCBw8WAh8ABTIvU3R5bGVzL2Jvb3RzdHJhcC1kYXRldGltZXBpY2tlci5taW4uY3NzP3Y9MTA3MjUwMGQCCA8WAh8ABSYvc3R5bGVzL2Jvb3RzdHJhcC1zZWxlY3QuY3NzP3Y9MTA3MjUwMGQCDQ8WAh8ABS0vU3R5bGVzL0ZvbnRBd2Vzb21lL2Nzcy9hbGwubWluLmNzcz92PTEwNzI1MDBkAgMPZBYEAgEPFgIeB1Zpc2libGVoZAIFDxYCHglpbm5lcmh0bWxkZGQW+TPGepF4qYYyqg8bA1Pnz1yZsns0UkqSGC5b4z9zvw==">
+</div>
+        <input name="ctl00$gettableCustomerID" type="text" id="gettableCustomerID" hidden="">
+        <input name="ctl00$gettableIP" type="text" id="gettableIP" hidden="" value="69.164.145.168">
+        <div class="main">
+            <div style="text-align: center">
+                <div id="MainContent_loginScreen">
+                    <h2>Log In
+                    </h2>
+                    <p>
+                        Please enter your username and password.&nbsp; Please 
+                call us if you don't have an account.
+                    </p>
+                    <div id="MainContent_LicenseError" class="hidden">
+                        <b>This license is invalid. Please contact support.</b>
+                    </div>
+                    <div class="accountInfo jumbotron">
+                        <fieldset class="login">
+                            <h3>Account Information</h3>
+                            <p>
+                                <label for="MainContent_LoginUser_UserName" id="MainContent_LoginUser_UserNameLabel">Username:</label>
+                                <input name="ctl00$MainContent$LoginUser$UserName" type="text" id="MainContent_LoginUser_UserName" class="textEntry" style="width:354px;">
+                                <span id="MainContent_LoginUser_UserNameRequired" title="User Name is required." class="failureNotification" style="visibility:hidden;">*</span>
+                            </p>
+                            <p>
+                                <label for="MainContent_LoginUser_Password" id="MainContent_LoginUser_PasswordLabel">Password:</label>
+                                <input name="ctl00$MainContent$LoginUser$Password" type="password" id="MainContent_LoginUser_Password" class="passwordEntry" style="width:355px;">
+                                <span id="MainContent_LoginUser_PasswordRequired" title="Password is required." class="failureNotification" style="visibility:hidden;">*</span>
+                            </p>
+                        </fieldset>
+                        <p class="submitButton">
+                            <input type="submit" name="ctl00$MainContent$LoginUser$LoginButton" value="Log In" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$MainContent$LoginUser$LoginButton&quot;, &quot;&quot;, true, &quot;LoginUserValidationGroup&quot;, &quot;&quot;, false, false))" id="MainContent_LoginUser_LoginButton" class="btn btn-primary">
+                        </p>
+                        <h6 hidden="" id="ieWarning" style="padding-bottom: 0px; margin-bottom: 0px;" class="text-danger">Warning: You are using Internet Explorer. Some functionallity may not work as expected.<br>
+                            Please upgrade to a modern browser.</h6>
+                    </div>
+                    <input type="submit" name="ctl00$MainContent$forgotPassword" value="Forgot Password" id="MainContent_forgotPassword" class="btn btn-default btn-xs" style="float: right">
+                </div>
+            </div>
+            <div class="" style="position: fixed; bottom: 0; margin: 0px; padding: 3px 20px; border-top: 2px solid #84C23B; background-color: #002C52; max-height: 15%; overflow: auto; width: 100%; z-index: 3;">
+                <a href="https://goparagon.com">
+                    <img alt="Paragon Logo" src="/Styles/images/Paragon_Logo.png" style="display: inline-block; padding-bottom: 5px; height: 25px"></a>
+                <span style="display: inline-block; color: white; text-align: right; float: right">This website is a part of the Paradigm family of products made by <a href="https://goparagon.com">Paragon Computing Solutions, LLC</a></span>
+            </div>
+        </div>
+    </form>
+</body></html>

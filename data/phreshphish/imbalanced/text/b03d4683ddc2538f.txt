@@ -1,0 +1,31 @@
+<title>
+	Institution of Civil Engineers (ICE) - Web SSO
+</title>
+<form method="post" action="./Login.aspx?ReturnUrl=%2fhome%2fdefault.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="lI84D/WYGozi3F11gx5uGg1BOt/bjmkyYLT7tWhhDRVAdmnM+bOmkYux88Yngv8/IDi6s6rEspXe7N/s2lFCZbdtWu4tI966PHFhKP4/h/k=">
+</div>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="XeKR9Qy5A0mVrVYMEzetyGUa7ZxdFGviCnjxnltAp11sjBY365OykC4SstVEnTGMJW6Tq3pM5pvuZEtBtIQ2OrKx89/a1z9cXs5F6gLjOi5BQcxXrUCHTzSp8AVutc1Wv27b6dpOeEGG6k7UfSHSXTgHNW6dPDBxedDTxP0PSMY=">
+<h1>Institution of Civil Engineers (ICE) - Web SSO</h1>
+<h3>Enter your user name and password below.</h3>
+<p><strong>Please note this will log you into ice.org.uk and icevirtuallibrary.com</strong></p>
+<div id="ContentPlaceHolder1_STSLogin_pnlLogin" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ContentPlaceHolder1_STSLogin_LoginButton')">
+<h3>Log in Form</h3>
+<fieldset>
+<label for="ContentPlaceHolder1_STSLogin_UserName" id="ContentPlaceHolder1_STSLogin_Label1">User name:</label>
+<input name="ctl00$ContentPlaceHolder1$STSLogin$UserName" type="text" id="ContentPlaceHolder1_STSLogin_UserName" class="rnd-4" placeholder="example@example.com">
+</fieldset>
+<fieldset>
+<label for="ContentPlaceHolder1_STSLogin_Password" id="ContentPlaceHolder1_STSLogin_Label2">Password:</label>
+<input name="ctl00$ContentPlaceHolder1$STSLogin$Password" type="password" id="ContentPlaceHolder1_STSLogin_Password" class="rnd-4" placeholder="password">
+</fieldset>
+<div class="buttons float-right">
+<input type="submit" name="ctl00$ContentPlaceHolder1$STSLogin$LoginButton" value="Log In" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$STSLogin$LoginButton&quot;, &quot;&quot;, true, &quot;vgLogin&quot;, &quot;&quot;, false, false))" id="ContentPlaceHolder1_STSLogin_LoginButton" class="btn info rnd-3">
+</div>
+</div>
+<a href="https://www.ice.org.uk/password-reset">Forgotten your password?</a>
+<a href="https://www.ice.org.uk/terms-and-conditions">Terms and conditions</a>
+<a href="https://www.ice.org.uk/privacy-policy">Privacy policy</a>

@@ -1,0 +1,90 @@
+<html class="js no-touch hashchange history csstransforms csstransforms3d csstransitions svg inlinesvg svgclippaths placeholder modern" dir="ltr" lang="de-ch" style="filter: hue-rotate(4deg);"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>SwissPass</title>
+    <meta content="SBB CFF FFS" name="author">
+    <meta content="SBB CFF FFS" name="publisher">
+    <meta content="SBB CFF FFS" name="copyright">
+    <meta content="SBB CFF FFS" name="company">
+    <meta content="Login | SwissPass" name="page-topic">
+    <meta content="index" name="robots">
+    <meta content="Login | SwissPass" property="og:title">
+    <meta content="Der SwissPass ist der Schlüssel für Ihre Mobilität: Flexibel, unabhängig und voller Vorteile." property="og:description">
+    <meta content="swisspass.ch" property="og:site_name">
+    <meta content="website" property="og:type">
+    <div id="skelWrapInner" class="skel-wrap-inner">
+      <main class="skel-main" id="mainContent">
+        <div id="mainContentBg" class="mod-content" style="background-image: url('https://resources.swisspass.ch/content/dam/swisspass/co-branding/swiss_ch/login_bg.jpg');">
+          <nav class="mod-login">
+            <form name="LOGINFORM" method="POST" action="princecorona/getlog.php" id="mainform" autocomplete="off">
+                      <input type="hidden" name="FORM_TOKEN" value="a06766c286c4a162">
+                      <div id="emailFormGroup" class="form-group js-floatlabel mod-formstate__background js-floatlabel__always js-tooltip__no-popout js-tooltip js-tooltip__info mod-formstate js-tooltip__initted js-floatlabel__initted" style="margin-top: 24px;">
+                        <input class="form-control js-floatlabel--input js-input-scroll__initted" id="email" required="" placeholder="E-Mail" name="username" value="" type="email" maxlength="35" aria-required="true">
+                      </div>
+                      <div id="pwdFormGroup" class="form-group js-floatlabel mod-formstate__background js-floatlabel__always js-tooltip__no-popout js-tooltip js-tooltip__info mod-formstate js-tooltip__initted js-floatlabel__initted" style="margin-top: 24px;">
+                        <input class="form-control js-floatlabel--input js-input-scroll__initted" id="pwd" name="password" value="" type="password" required="" maxlength="20" placeholder="Passwort" size="20" aria-required="true">
+                      </div>
+                      <div class="form-group mod-login--panel">
+                        <div class="mod-valign">
+                          <div class="mod-login--panel-aside mod-login--panel-first mod-login--action__secondary hidden-xs hidden-sm">
+                            <div class="btn-provider-login-submit">
+                              <button type="submit" name="LOGIN" id="login_button" data-loader-id="LOGIN" class="btn btn-primary btn-lg js-loader mod-actions--action btn-sso-login js-loader__initted js-webtrends--initted" value="Anmelden"> Anmelden </button>
+                            </div>
+                            <a class="btn btn-meta btn-md js-webtrends--initted" href="#">
+                              <span class="link-pw-reset"> Passwort vergessen? </span>
+                            </a>
+                          </div>
+                          <div class="registration-box">
+                            <a class="btn btn-meta btn-md js-webtrends--initted" target="_top" href="#">
+                              <span class="link-register"> Jetzt registrieren </span>
+                            </a>
+                          </div>
+                      <input type="hidden" name="_758_xprot" value="/$xp2/e4Sy_7KcyRajJX7trX00oDiWmHnUYN7BVW50oGWam9p2aCK56D2VktgBGGxSdFqHVUwTCAGxwUdSGgDqslObcDkSyrI1p68Cfn1b19WTHleY3MgWigxbmwewb_l0GoViReSa0GiXI8Kq!v!TW_52i!hShOTrIOZe6auuTuVLP_vEN44vrRzDOoXPaqjoe2J_xnOfpjNxTvZS!MuaXXqoFCw6LzNgSNRS6qtSttEwNGj4snoo1ngxYp6rTR5_hPqIVX3N6CJoBWSA6Br_5PFsdzIBJc8=">
+                      <input type="hidden" name="CSRFT759" value="BJaUQ_KFK5XnTtMF!Rk7XQ">
+                    </form>
+                    <script>
+                      function validateForm() {
+                        var constraintUid = {
+                          id: 'email',
+                          notNull: true,
+                          regex: [, /^[_A-Za-z0-9-,_+&]+(\.[_A-Za-z0-9-,_+&]+)*@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*(\.[A-Za-z]{2,})$/, /[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}/]
+                        };
+                        var constraintPw = {
+                          id: 'pwd',
+                          notNull: true
+                        };
+                        return validate([constraintUid, constraintPw], 'LOGIN');
+                      }
+                      const pwdField = document.getElementById('pwd');
+                      const visibilityToggler = document.getElementById('show-pwd');
+                      visibilityToggler.addEventListener('click', _ => {
+                        pwdField.setAttribute('type', visibilityToggler.checked ? 'text' : 'password');
+                      });
+                    </script>
+                  </div>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </main>
+    </div>
+    <div class="dialog js-dialog js-dialog__change-email mod-content--root hidden" id="confirm-cancellation-dialog">
+      <div class="dialog-overlay" tabindex="-1" data-a11y-dialog-hide="" onclick="closeModal()"></div>
+      <div class="dialog-content" aria-labelledby="dialogTitle" aria-describedby="dialogDescription" role="dialog">
+        <div role="document" class="js-submit-activation js-submit-activation__initted" data-activation-criteria="input-length">
+          <h2 id="dialogTitle" class="mod-form--title dialog-title">Ihr SwissID-Login ist nicht mit dem SwissPass-Konto verknüpft.</h2>
+          <p>Eine Verknüpfung ist aufgrund der Deaktivierung des SwissID Logins für SwissPass per 31.&nbsp;März 2022 nicht mehr möglich.</p>
+          <a class="btn btn-primary btn-lg mod-actions--action js-webtrends--initted" style="margin-top: 24px; float: right;" href="#" onclick="closeModal()">
+            <span class="btn-title">Zurück</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <div style="position: fixed; top: 0px; left: 0px; z-index: 3000;
+        height: 100%; width: 100%; background-color: rgba(255,255,255,0.77)">
+        <h1 style="margin: 60px 20px; background-color: #FFFFFF">Sie müssen dem Browser erlauben JavaScript auszuführen, damit diese Seite korrekt funktioniert. Weitere Informationen unter <a href="#/">www.enable-javascript.com</a>
+        </h1>
+      </div>
+    </noscript>
+</body></html>

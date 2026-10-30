@@ -1,0 +1,52 @@
+<title>Login - Sign in | Kansas State University</title>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+<form role="form" style="width: 230px;" method="POST" id="fm1" action="/WebISO/login">
+    <fieldset>
+        <div>
+            <h1 style="font-size: 29px; margin-bottom: 22px">
+                Sign In
+            </h1>
+        </div>
+        <div>
+            <div style="margin-bottom: 17px;" class="input-wrapper">
+                <input type="text" class="ifta" placeholder=" " id="username" tabindex="1" onfocus="togglePlaceholder('eid-label', 'username')" name="username" value=""><label class="ifta-label" id="eid-label" for="eID">eID</label>
+            </div>
+            <div class="input-wrapper">
+                <input type="password" class="ifta password-field" placeholder=" " id="password" tabindex="2" onfocus="togglePlaceholder('password-label', 'password')" name="password" value=""><label class="ifta-label" id="password-label" for="password">Password</label>
+                <button tabindex="3" type="button" class="toggle-password">Show</button>
+            </div>
+        </div>
+        <div>
+            <input type="hidden" name="execution" value="e1s1"><input type="hidden" name="_eventId" value="submit"><input type="hidden" name="geolocation"><input class="purple-button" name="submit" accesskey="s" value="Sign In" tabindex="5" type="submit" style="margin-top: 20px; margin-bottom: 25px;"></div>
+    </fieldset>
+    <div class="agreement">
+        <p>
+            Students:  By clicking sign in, you agree to conduct business electronically with Kansas State University and understand you are responsible for charges incurred. 
+            See <a target="_blank" rel="noopener noreferrer" href="https://www.k-state.edu/finsvcs/cashiers/billing/financial-responsibility-agreement/" class="purple-link">Financial Responsibility Statement</a> for more information.
+        </p>
+    </div>
+</form>
+<div style="border-top: 1px solid rgb(204,204,204); margin-left:-25px; margin-right:-25px; padding-top: 21px; text-align: center;">
+    <a href="https://eid.k-state.edu/eProfile/registration.do?serviceParam=https%3A%2F%2Fk-state.instructure.com%2Flogin%2Fcas" class="purple-link">Need a K-State eID?</a>
+</div>
+<a target="_blank" rel="noopener noreferrer" href="https://www.k-state.edu/it/">
+    <div>Help</div>
+    <span class="link-icon material-symbols-rounded">
+        open_in_new
+    </span>
+</a>
+<div class="footer-vr">|</div>
+<a target="_blank" rel="noopener noreferrer" href="https://www.k-state.edu/policies/ppm/3400/3420.html">
+    <div>Terms of Use</div>
+    <span class="link-icon material-symbols-rounded">
+        open_in_new
+    </span>
+</a>
+<div class="footer-vr">|</div>
+<a target="_blank" rel="noopener noreferrer" href="https://www.k-state.edu/disclosures/privacy/">
+    <div>Privacy Statement</div>
+    <span class="link-icon material-symbols-rounded">
+        open_in_new
+    </span>
+</a>

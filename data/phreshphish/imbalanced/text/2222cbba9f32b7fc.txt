@@ -1,0 +1,222 @@
+<html lang="en-GB" dir="ltr" data-escape-initialized="true"><head>
+    <title>Convert PDF to Excel: A free online converter | Adobe Acrobat (Ireland)</title>
+    <link rel="canonical" href="https://www.adobe.com/ie/acrobat/online/pdf-to-excel.html">
+    <meta name="description" content="Convert PDF to Excel with an easy online tool. Try our free PDF to Excel converter">
+    <meta property="og:title" content="Convert PDF to Excel: A free online converter | Adobe Acrobat (Ireland)">
+    <meta property="og:description" content="Convert PDF to Excel with an easy online tool. Try our free PDF to Excel converter">
+    <meta property="og:image" content="https://www.adobe.com/ie/acrobat/online/media_10e971a2db50ab5f4627f021b6c48b40e41e26b45.png?width=1200&amp;format=pjpg&amp;optimize=medium">
+    <meta property="og:image:secure_url" content="https://www.adobe.com/ie/acrobat/online/media_10e971a2db50ab5f4627f021b6c48b40e41e26b45.png?width=1200&amp;format=pjpg&amp;optimize=medium">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Convert PDF to Excel: A free online converter | Adobe Acrobat (Ireland)">
+    <meta name="twitter:description" content="Convert PDF to Excel with an easy online tool. Try our free PDF to Excel converter">
+    <meta name="twitter:image" content="https://www.adobe.com/ie/acrobat/online/media_10e971a2db50ab5f4627f021b6c48b40e41e26b45.png?width=1200&amp;format=pjpg&amp;optimize=medium">
+    <meta name="dc-widget-version" content="4.2.0_3.2.0">
+    <meta name="dc-generate-cache-version" content="3.2.0">
+    <meta name="ims-cid" content="acrobatmiloguest">
+    <meta name="ims-guest" content="true">
+    <meta name="preloads" content="$MILOLIBS/utils/utils.js,$MILOLIBS/features/placeholders.js,$MILOLIBS/utils/decorate.js,/acrobat/scripts/utils.js,/acrobat/blocks/verb-widget/verb-widget.js,/acrobat/blocks/verb-widget/verb-widget.css,/acrobat/blocks/unity/unity.js,/acrobat/blocks/unity/unity.css,$LOCALEPREFIX/dc-shared/placeholders.json,/acrobat/scripts/contentSecurityPolicy/csp.js,/acrobat/scripts/contentSecurityPolicy/prod.js">
+    <meta name="footer" content="global-footer">
+    <meta name="header" content="global-navigation">
+    <meta name="jarvis-chat" content="off">
+    <meta name="universal-nav" content="profile, appswitcher, notifications, cart">
+    <meta name="adobe-home-redirect" content="on">
+    <meta name="checkout-workflow-step" content="commitment">
+    <meta name="gnav-source" content="https://www.adobe.com/ie/dc-shared/navigation/globalnav/localnav-acrobat-frictionless">
+    <meta name="footer-source" content="https://www.adobe.com/ie/dc-shared/navigation/footer/footer-thin">
+    <meta name="-chromeext" content="https://www.adobe.com/ie/dc-shared/fragments/shared-fragments/browser-extension/browser-extension-chrome">
+    <meta name="-edgeext" content="https://www.adobe.com/ie/dc-shared/fragments/shared-fragments/browser-extension/browser-extension-edge">
+    <meta name="comment-threshold" content="5">
+    <meta name="product-entry-cta" content="on">
+    <meta name="title-append" content="(Ireland)">
+    <meta name="product-name" content="Convert PDF to Excel">
+    <meta name="product-description" content="Convert a PDF to Excel online for free with the Adobe Acrobat online converter. Select or drag and drop a PDF file to get started straightaway.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://acrobat.adobe.com" crossorigin="">
+    <script src="/acrobat/scripts/scripts.js" type="module"></script>
+    <style>body { display: none; }</style>
+    <link rel="icon" href="https://www.adobe.com/acrobat/img/favicons/favicon.ico"><link rel="apple-touch-icon" href="https://www.adobe.com/acrobat/img/favicons/favicon-180.png">
+                <link rel="manifest" href="https://www.adobe.com/acrobat/img/favicons/favicon.webmanifest">
+    <script nomodule="" src="/acrobat/scripts/fallback.js"></script>
+    <script>
+  window.setLibs = (prodLibs, location = window.location) => {
+    const { hostname, search } = location;
+    if (!/\.hlx\.|\.aem\.|local|stage/.test(hostname)) return prodLibs;
+    const branch = new URLSearchParams(search).get('milolibs') || 'main';
+    if (branch === 'main' && hostname === 'www.stage.adobe.com') return '/libs';
+    if (branch === 'local') return 'http://localhost:6456/libs';
+    const env = hostname.includes('.hlx.') ? 'hlx' : 'aem';
+    return `https://${branch}${branch.includes('--') ? '' : '--milo--adobecom'}.${env}.live/libs`;
+  };
+
+  window.getUnityLibs = (prodLibs = '/unitylibs') => {
+    const { hostname, search } = window.location;
+    if (!/\.hlx\.|\.aem\.|local|stage/.test(hostname)) return prodLibs;
+    const branch = new URLSearchParams(search).get('unitylibs') || 'main';
+    if (branch === 'main' && hostname === 'www.stage.adobe.com') return prodLibs;
+    const env = hostname.includes('.hlx.') ? 'hlx' : 'aem';
+    return `https://${branch}${branch.includes('--')? '' : '--unity--adobecom'}.${env}.live/unitylibs`;
+  }
+
+  window.extractLocalePrefix = (pathname = window.location.pathname) => {
+    const segments = pathname.split('/').filter(Boolean);
+    if (!segments[0] || segments[0] === 'acrobat') {
+      return '';
+    }
+    return `/${segments[0]}`;
+  }
+
+  window.loadLink = (href, options = {}) => {
+    const { as, callback, crossorigin, rel, fetchpriority } = options;
+    let link = document.head.querySelector(`link[href="${href}"]`);
+    if (!link) {
+      link = document.createElement('link');
+      link.setAttribute('rel', rel);
+      if (as) link.setAttribute('as', as);
+      if (crossorigin) link.setAttribute('crossorigin', crossorigin);
+      if (fetchpriority) link.setAttribute('fetchpriority', fetchpriority);
+      link.setAttribute('href', href);
+      if (callback) {
+        link.onload = (e) => callback(e.type);
+        link.onerror = (e) => callback(e.type);
+      }
+      document.head.appendChild(link);
+    } else if (callback) {
+      callback('noop');
+    }
+    return link;
+  }
+
+  const miloLibs = setLibs('/libs');
+  const unityLibs = getUnityLibs();
+  const localePrefix =  extractLocalePrefix();
+
+
+  const preloads = document.querySelector('meta[name="preloads"]')?.content?.split(',').map(x => x.trim().replace('$MILOLIBS', miloLibs).replace('$UNITYLIBS', unityLibs).replace('$LOCALEPREFIX', localePrefix)) || [];
+  preloads.forEach((link) => {
+    if (link.endsWith('.js')) {
+      loadLink(link, { as: 'script', rel: 'preload', crossorigin: 'anonymous' });
+    } else if (link.endsWith('.css')) {
+      loadLink(link, { as: 'style', rel: 'preload' });
+    } else if (/\.(json|html|svg)$/.test(link)) {
+      loadLink(link, { as: 'fetch', rel: 'preload', crossorigin: 'anonymous' });
+    } else if (/\.(png|jpg|jpeg|gif|webp)$/.test(link)) {
+      loadLink(link, { as: 'image', rel: 'preload', fetchpriority: 'high' });
+    }
+  });
+</script><link rel="preload" as="script" crossorigin="anonymous" href="/libs/utils/utils.js"><link rel="preload" as="script" crossorigin="anonymous" href="/libs/features/placeholders.js"><link rel="preload" as="script" crossorigin="anonymous" href="/libs/utils/decorate.js"><link rel="preload" as="script" crossorigin="anonymous" href="/acrobat/scripts/utils.js"><link rel="preload" as="script" crossorigin="anonymous" href="/acrobat/blocks/verb-widget/verb-widget.js"><link rel="preload" as="style" href="/acrobat/blocks/verb-widget/verb-widget.css"><link rel="preload" as="script" crossorigin="anonymous" href="/acrobat/blocks/unity/unity.js"><link rel="preload" as="style" href="/acrobat/blocks/unity/unity.css"><link rel="preload" as="fetch" crossorigin="anonymous" href="/ie/dc-shared/placeholders.json"><link rel="preload" as="script" crossorigin="anonymous" href="/acrobat/scripts/contentSecurityPolicy/csp.js"><link rel="preload" as="script" crossorigin="anonymous" href="/acrobat/scripts/contentSecurityPolicy/prod.js">
+  <script>bazadebezolkohpepadr="
+5.9558 9.00078 15.9558Z" fill="#222222"></path></g></svg></div></div></div>
+        <div class="unity workflow-acrobat" data-block-status="loaded" daa-lh="b2|unity">
+          <div>
+            <div></div>
+          </div>
+        </div>
+      </div>
+      <div class="section" style="background: rgb(251, 251, 251);" daa-lh="s2">
+        <div class="how-to large-image seo container xlarge con-block" data-block-status="loaded" daa-lh="b1|how-to">
+          
+          
+        <div class="foreground has-image"><div class="how-to-heading">
+            
+          <h2 id="how-to-convert-a-pdf-to-excel-online" class="heading-xl">How to convert a PDF to Excel online</h2><p>Follow these easy steps to turn a PDF document into a Microsoft Excel spreadsheet:</p></div><div class="how-to-media how-to-media-large"><picture><img loading="lazy" src="/dc-shared/assets/images/frictionless/how-to-images/pdf-to-excel-how-to.svg" alt="An icon shows how Acrobat can export PDF to excel using simple document conversion technology."></picture></div><ol><li><div>Click the <strong>Select a file</strong> button above or drag and drop a PDF into the drop zone.</div></li><li><div>Select the PDF you want to convert to the XLSX file format.</div></li><li><div>Watch Acrobat automatically convert your PDF to Excel.</div></li><li><div>Download the converted file or sign in to share it.</div></li></ol></div></div>
+        <div class="section-metadata" data-block-status="loaded">
+          <div>
+            <div data-valign="middle">style</div>
+            <div data-valign="middle"></div>
+          </div>
+          <div>
+            <div data-valign="middle">background</div>
+            <div data-valign="middle">#fbfbfb</div>
+          </div>
+        </div>
+      </div>
+      <div class="section" style="background: white;" daa-lh="s3">
+        <div class="text xl-spacing-top large text-block con-block" data-block-status="loaded" daa-lh="b1|text">
+          <div class="foreground">
+            <div data-valign="middle" class="body-m">
+              <h2 id="try-our-free-pdf-to-excel-converter" class="heading-xl">Try our free PDF to Excel converter</h2>
+            </div>
+          </div>
+        </div>
+        <div class="section-metadata" data-block-status="loaded">
+          <div>
+            <div data-valign="middle">background</div>
+            <div data-valign="middle">white</div>
+          </div>
+          <div>
+            <div data-valign="middle">style</div>
+            <div data-valign="middle"></div>
+          </div>
+        </div>
+      </div>
+      <div class="section xl-spacing three-up" style="background: white;" daa-lh="s4">
+        <div class="section-metadata" data-block-status="loaded">
+          <div>
+            <div data-valign="middle">background</div>
+            <div data-valign="middle">white</div>
+          </div>
+          <div>
+            <div data-valign="middle">style</div>
+            <div data-valign="middle">xl spacing, three-up</div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b1|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/excel-pdf-converting.svg" alt="An Acrobat PDF and a spreadsheet with arrows showing how you can convert PDF to Excel online"></picture></p>
+              <h3 id="turn-pdfs-into-excel-files" class="heading-s">Turn PDFs into Excel files</h3>
+              <p class="body-m">Use our PDF to Excel converter to turn your files into Microsoft Excel spreadsheets. Simply drag and drop your PDF, then download the converted Excel file with a click or by signing in.</p>
+            </div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b2|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/fast-pdf.svg" alt="A clock representing how fast you can convert PDF to Excel"></picture></p>
+              <h3 id="convert-pdf-to-xlsx-fast" class="heading-s">Convert PDF to XLSX fast</h3>
+              <p class="body-m">Turn a PDF into an Excel file in seconds with the Acrobat PDF converter tool. Acrobat transfers your PDF tables and other content into Excel rows and columns that you can edit.</p>
+            </div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b3|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/edit-excel.svg" alt="A spreadsheet with a pen demonstrating how you can edit your Excel file"></picture></p>
+              <h3 id="edit-your-excel-file-for-free" class="heading-s">Edit your Excel file for free</h3>
+              <p class="body-m">After you convert your PDF document to XLSX, you can edit the file in Microsoft Excel for the web right from Acrobat. All you have to do is sign in.</p>
+            </div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b4|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/download-and-share.svg" alt="A download arrow with a cloud showing how you can download and share converted Excel files"></picture></p>
+              <h3 id="easily-download-or-share" class="heading-s">Easily download or share</h3>
+              <p class="body-m">Download your new Excel document onto your desktop or share it with a friend or colleague after signing in. You can also collect everyone’s feedback in a single file online.</p>
+            </div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b5|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/work-on-any-device.svg" alt="A desktop with an Acrobat PDF and a mobile device showing how you can convert PDFs to Excel on any device"></picture></p>
+              <h3 id="work-on-any-platform" class="heading-s">Work on any platform</h3>
+              <p class="body-m">You can convert PDFs into Excel documents using any web browser. The conversion process also works on any operating system, including Mac, Windows, Linux, iOS and Android.</p>
+            </div>
+          </div>
+        </div>
+        <div class="icon-block vertical small xs-spacing con-block" data-block-status="loaded" daa-lh="b6|icon-block">
+          <div class="foreground">
+            <div data-valign="middle" class="text-content">
+              <p class="icon-area"><picture><img loading="lazy" src="/dc-shared/assets/images/shared-images/frictionless/seo-icons/best-pdf.svg" alt="An Acrobat PDF ready to be converted to Excel"></picture></p>
+              <h3 id="the-best-pdf-to-excel-converter" class="heading-s">The best PDF to Excel converter</h3>
+              <p class="body-m">Adobe invented the PDF file format and delivers high-quality online PDF tools. When you want to work with the best, give our Acrobat tools a try.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section l-spacing grid-width-10" style="background
+ter" data-block-status="loaded"></footer>
+  <noscript><img src="https://www.adobe.com/akam/13/pixel_4855a943?a=dD0yYTU1ZTZhOGYwYmNlZTgwNDU2NDkxMWRmMWNkMjgzYThmMGFiMGQyJmpzPW9mZg==" style="visibility: hidden; position: absolute; left: -999px; top: -999px;" /></noscript><script type="text/javascript" src="/9muzsA9uHNcQnb65sBAWeITBELE/rQ5QztYXua7t/aR0EHxYlVws/BXBkNHU/4chFm?v=c3c43630-264d-1c5e-dc27-a80be58817d9" defer=""></script>
+
+<div id="page-load-ok-milo" style="display: none;"></div></body></html>

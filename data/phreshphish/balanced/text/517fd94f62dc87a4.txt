@@ -1,0 +1,25 @@
+<html><head>
+    <title>Nubeqa mHSPC Recreated Photo Patient Banner Animated</title>
+    <script type="text/javascript">
+        var scrollStarted = false; // test for ISI scroll
+        var clickTag1 = "https://www.nubeqa-us.com/";
+        var clickTag2 = "https://www.nubeqa-us.com/pi";
+        var clickTag3 = "https://www.fda.gov/medwatch";
+    </script>
+</head>
+
+<body style="margin: 0; overflow: hidden">
+    <div id="wrapper" style="opacity: 1; visibility: inherit;">
+        <div class="banner_image">
+                    <img src="button.png" onclick="myFT.clickTag(1); void(0);" id="bayer-logo" alt="Bayer-logo" style="opacity: 0; transform-style: preserve-3d; transform: rotate(0.02deg);">
+                    <div class="black-bg" style="opacity: 0;">
+                        Please see the full <a onclick="myFT.clickTag(2); void(0);">Prescribing Information</a>.
+                    </div>
+                    <p class="para pt-3">For important risk and use information about NUBEQA, please see<br> the full <a onclick="myFT.clickTag(4); void(0);" style="font-weight: 900;color: #0030ff;">Prescribing Information</a>.</p>
+                    <p class="para pt-2"> ©2023 Bayer. All rights reserved. BAYER, the Bayer Cross and<br> NUBEQA are registered trademarks of Bayer.</p>
+                    <p class="para pt-2" style="text-align:left;white-space:nowrap;padding-bottom: 3px;">
+                        PP-NUB-US-2182-1 02/23
+                    </p>
+        </div>
+    </div>
+</body></html>

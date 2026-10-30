@@ -1,0 +1,15 @@
+<title>ウェブメール | 管理者</title>
+<form name="loginform" class="loginform" method="POST" data-action="./auth.php">
+<input type="hidden" name="domain" value="" class="BorderRadius_On">
+<input type="hidden" name="ismultisite" value="1" class="BorderRadius_On">
+<input type="hidden" name="chglang" value="" class="BorderRadius_On">
+<input id="zonealldom" type="text" name="zonealldom" value="" class="login_input login_id BorderRadius_On" style="width:430px;" placeholder="ユーザー名前" pattern=".[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" required="" title="ユーザー名前" tabindex="1">
+<input id="paswd" type="password" name="paswd" style="width:430px;" pattern=".{4,50}" title="パスワード" value="" class="login_input login_pwd BorderRadius_On" placeholder="パスワード" tabindex="2" required="">
+<div id="ButtonBox">
+<div id="BtnBox_Left"><button type="submit" class="LButton Btn1 BorderRadius_On" tabindex="4">ログイン</button></div>
+<div id="IdSaveCheckbox">
+<span><input type="checkbox" name="save" tabindex="7" value="" class="BorderRadius_On"></span>
+<span class="Data">保つ 当方 としてログイン</span>
+</div>
+</div>
+</form>

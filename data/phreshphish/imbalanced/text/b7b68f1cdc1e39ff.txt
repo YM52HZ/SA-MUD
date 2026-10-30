@@ -1,0 +1,61 @@
+<title>Sign Up</title>
+<link href="https://www.goodreads.com/user/sign_up" rel="canonical">
+<meta property="og:title" content="Goodreads">
+<meta property="og:site_name" content="Goodreads">
+<meta property="og:image" content="https://s.gr-assets.com/assets/icons/goodreads_icon_100x100-4a7d81b31d932cfc0be621ee15a14e70.png">
+<script src="https://rules.quantcount.com/rules-p-0dUe_kJAjvkoY.js" async=""></script><script async="" src="https://sb.scorecardresearch.com/beacon.js"></script><script src="https://secure.quantserve.com/aquant.js?a=p-0dUe_kJAjvkoY" async="" type="text/javascript"></script><script id="twitter-wjs" src="https://platform.twitter.com/widgets.js"></script>
+<script>
+    if (window.csa) {
+      window.csa("Config", {
+        "Application": "GoodreadsMonolith",
+        "Events.SushiEndpoint": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod",
+        "Events.Namespace": "csa",
+        "CacheDetection.RequestID": "RY075T62CGH7C6HE42Z9",
+        "ObfuscatedMarketplaceId": "A1PQBFHBHS6YH1"
+      });
+    
+      window.csa("Events")("setEntity", {
+        session: { id: "763-2162094-3455706" },
+        page: {requestId: "RY075T62CGH7C6HE42Z9", meaningful: "interactive"}
+      });
+    }
+</script>
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="fHFOKHZDeSNHJEZU/UyIeWw8XZ0gzJdgWJ/RJh8dNrnbd2uhuOI8axtzktC9CqvX/F8+GQRNnU7MOqJiD/I73Q==">
+<div class="logo">
+<a target="" href="/"><img width="140" border="0" alt="Goodreads: Book reviews, recommendations, and discussion" src="https://s.gr-assets.com/assets/layout/v2/goodreads_logo_324-b90f6f9333575138e67e102471af5b18.png"></a>
+</div>
+<h1>
+Sign up for Goodreads
+</h1>
+<p class="intro">
+Sign up to see what your friends are reading, get book recommendations,<br>and join the world’s largest community of readers.
+</p>
+<a href="https://www.goodreads.com/ap/signin?identityProvider=LoginWithAmazon&amp;language=en_US&amp;openid.assoc_handle=amzn_goodreads_web_lwa&amp;openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.mode=checkid_setup&amp;openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&amp;openid.pape.max_auth_age=0&amp;openid.return_to=https%3A%2F%2Fwww.goodreads.com%2Fap-handler%2Fsign-in%3FIDP%3DLoginWithAmazon&amp;relyingParty=GOODREADS&amp;siteState=eyJyZXR1cm5fdXJsIjoiaHR0cHM6Ly93d3cuZ29vZHJlYWRzLmNvbS8ifQ%3D%3D">
+          <button onclick="GR_Amazon.askToConnect(auth_portal_amazon_path); return false;" class="gr-button gr-button--amazon gr-button--auth amazonConnectButton amazonSignInButton">
+            <span class="gr-button--amazon__icon"></span>
+            Continue with Amazon
+          </button>
+        </a>
+<a href="https://www.goodreads.com/ap/signin?identityProvider=APPLE&amp;language=en_US&amp;openid.assoc_handle=amzn_goodreads_web_apple&amp;openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.mode=checkid_setup&amp;openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&amp;openid.pape.max_auth_age=0&amp;openid.return_to=https%3A%2F%2Fwww.goodreads.com%2Fap-handler%2Fsign-in%3FIDP%3DAPPLE&amp;relyingParty=GOODREADS&amp;siteState=eyJyZXR1cm5fdXJsIjoiaHR0cHM6Ly93d3cuZ29vZHJlYWRzLmNvbS8ifQ%3D%3D">
+          <button onclick="GR_Apple.login(auth_portal_apple_path); return false;" class="gr-button gr-button--apple gr-button--auth appleConnectButton thirdPartySignInButton">
+            <span class="gr-button--apple__icon"></span>
+            Continue with Apple
+          </button>
+        </a>
+<a href="https://www.goodreads.com/ap/register?language=en_US&amp;openid.assoc_handle=amzn_goodreads_web_na&amp;openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&amp;openid.mode=checkid_setup&amp;openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&amp;openid.return_to=https%3A%2F%2Fwww.goodreads.com%2Fap-handler%2Fregister&amp;siteState=eyJyZXR1cm5fdXJsIjoiaHR0cHM6Ly93d3cuZ29vZHJlYWRzLmNvbS9naXZlYXdheS9lbnRlcl9jaG9vc2VfYWRkcmVzcy80MDEzMjMtYS1wb2lzb25lci1zLXRhbGUtYS1ub3ZlbCJ9">
+        <button class="gr-button gr-button--dark gr-button--auth authPortalConnectButton authPortalSignInButton">
+          Sign up with email
+        </button>
+      </a>
+<span class="signInOption">
+Already a member?
+<a href="/user/sign_in">Sign in</a>
+</span>
+<div class="legalMessage">
+By creating an account, you agree to the Goodreads
+<a target="_blank" class="gr-hyperlink" rel="noopener noreferrer" href="/about/terms">Terms of Service</a>
+and
+<a target="_blank" class="gr-hyperlink" rel="noopener noreferrer" href="/about/privacy">Privacy Policy</a>.
+</div>
+<img src="https://s.gr-assets.com/assets/facebook/login_animation-085464711e6c1ed5ba287a2f40ba3343.gif" alt="Login animation">

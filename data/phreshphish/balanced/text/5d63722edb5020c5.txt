@@ -1,0 +1,98 @@
+<script type="text/javascript">
+    
+  (function() {
+    var MAX_URL_PARAM_LENGTH = 34;
+    var CLICK_X_URL_KEY = 'nx';
+    var CLICK_Y_URL_KEY = 'ny';
+    var CREATIVE_DIMENSIONS_KEY = 'dim';
+    var AD_URL_PARAM = '&adurl=';
+
+    var relegateNavigation = '';
+    var urlParamMap = {};
+
+    urlParamMap[CLICK_X_URL_KEY] = null;
+    urlParamMap[CLICK_Y_URL_KEY] = null;
+    urlParamMap[CREATIVE_DIMENSIONS_KEY] = null;
+
+    var handleClickTagMessage = function(e) {
+      try {
+        var eventData = JSON.parse(e.data);
+      } catch (err) {
+        return;
+      }
+      if (eventData.isInitClickTag) {
+        if (eventData.clickTags) {
+          for (var i = 0; i < eventData.clickTags.length; i++) {
+            var clkTag = eventData.clickTags[i];
+            window[clkTag.name] = clkTag.url;
+          }
+        } else if (eventData.clickTag) {
+          window.clickTag = eventData.clickTag;
+        }
+        relegateNavigation = eventData.relegateNavigation;
+      }
+    };
+
+    var storeClickCoordinates = function(e) {
+      urlParamMap[CLICK_X_URL_KEY] = Math.round(e.clientX);
+      urlParamMap[CLICK_Y_URL_KEY] = Math.round(e.clientY);
+    };
+
+    var getCreativeDimensions = function() {
+      return window.innerWidth + 'x' + window.innerHeight;
+    }
+
+    var getExitClickParams = function(e) {
+      urlParamMap[CREATIVE_DIMENSIONS_KEY] = getCreativeDimensions();
+
+      var exitParams = '';
+      for (var key in urlParamMap) {
+        exitParams += '&' + key + '=';
+        if (urlParamMap[key] !== null) {
+          exitParams += urlParamMap[key];
+        }
+      }
+      return exitParams;
+    }
+
+    var appendExitClickParams = function(url) {
+      var adUrlIndex = url.toLowerCase().indexOf(AD_URL_PARAM);
+      var paramsToBeAdded = getExitClickParams();
+      if (adUrlIndex > -1 && paramsToBeAdded.length <= MAX_URL_PARAM_LENGTH) {
+        url = url.substr(0, adUrlIndex) + paramsToBeAdded +
+          url.substr(adUrlIndex);
+      };
+      return url;
+    };
+
+    if (open.call) {
+      window.open = function(open) {
+        return function(url, name, features) {
+          url = appendExitClickParams(url);
+          if (relegateNavigation === 'parent') {
+            var message = {'clickTag': url, 'isPostClickTag': true};
+            parent.postMessage(JSON.stringify(message), '*');
+          } else {
+            var args = [url, name];
+            if (features) {
+              args.push(features);
+            }
+            open.apply(window, args);
+          }
+        };
+      }(window.open);
+    }
+
+    if (window.addEventListener) {
+      window.addEventListener(
+          'message', handleClickTagMessage, false);
+      window.addEventListener('mousedown', storeClickCoordinates, true);
+    } else {
+      window.attachEvent('onmessage', handleClickTagMessage);
+    }
+  })();
+    
+  </script>
+<script>
+            window.creatopyEmbed={designData:{animations:[{type:"slide",id:2,duration:6e3,effOutDuration:0,effInDuration:0,stop:!1,elements:[{type:"element",id:19,from:0},{type:"element",id:7,from:2100}]}],customAnimations:[],hasFonts:!1,useHandCursor:!0,loopCount:0,height:250,width:970,actions:{goToSlide:[],goToUrl:[{target:"_blank",url:"https://online.vu.edu.au/online-courses/mba?utm_campaign=AFR-AlwaysOnDigital-Nov-Dec&utm_source=Nine%20Entertainment&utm_medium=display&LeadChannel=Traditional&LeadSource=Other&Keyword=AFR_AlwaysOn_NovDec_Dig_BB_Pos1_VU_MBA&VendorId=92",elementId:26}]}}};;
+            !function(){"use strict";const e=window.creatopyEmbed.designData,n=e.animations;function t(e){if(null==e)throw new Error("Unexpected null value");return e}function i(e,n){document.addEventListener("DOMContentLoaded",e,n)}function o(e){return document.getElementById(e)}function d(e){null==e||e.classList.add("hidden")}function r(e){null==e||e.classList.remove("hidden")}const s=(...e)=>{const n=e.length>0&&void 0!==e[0]?e[0]:"clickTag",t=window.location.search.substring(1).split("".concat(n,"="));if(!t[1])return"";let i=t[1].replace(/&.+$/,"");try{i=decodeURIComponent(i)}catch(e){return""}return null==i.match(/(http(s)?:\/\/.)?(www\.)?[-a-zA-Z0-9@:%._+~#=]{2,256}\.[a-z]{2,8}\b([-a-zA-Z0-9@:%_+.~#?&//=]*)/g)?"":i};function a(e){let n=e.url||window.bannerURL,{target:t}=e;const i=String(n).indexOf("bsClickTAG");if("bsClickFunc"in window){if("function"!=typeof window.bsClickFunc)throw new Error('"bsClickFunc" is not a function');let t=n,i=null;return(String(n).indexOf("bsClickTAG")>=0||String(n).indexOf("clickTag")>=0)&&(t=window[n],i=n),t&&t.indexOf("bsClickTAG")>=0&&(t=void 0),window.bsClickFunc(t,e.target,i),!1}if(-1!==i||0===String(n).indexOf("clickTag")){const e=-1!==i?null==n?void 0:n.substr(i):n;n="function"==typeof window[e]?window[e]():window[e],n||-1===i||(n=s())}else{if(!n&&!1===window.goToURLWithoutBSURL)return!1;const e=s();e&&(n=void 0===window.clickTag&&n&&e!==n&&-1===e.indexOf(n)&&-1===e.indexOf(encodeURIComponent(n))?e+encodeURIComponent(n):e,window.urlTarget&&(t=window.urlTarget))}n=function(e){return e&&0!==String(e).length?e.includes("://")||e.includes("mailto:")||e.includes("tel:")?e:"http://"+e:""}(n),window.bsOpenURL(n,t)}i((function(){var n;const{pdf:t}=e;if(t)return;const i=null==(n=o(`element-${e.elementId}`))?void 0:n.querySelector('[data-type="action"]');if(!t)throw new Error(`Element with id ${e.elementId} not found`);t.addEventListener("click",(n=>{a(e),n.stopPropagation()}))}))}));var l=(e=>(e.MOVE="move",e.ROTATE="rotate",e.SCALE="scale",e.OPACITY="opacity",e.BLUR="blur",e))(l||{});const u=Object.values(l);function c(e){return"slide"===e.type}function f(e){return"element"===e.type}class m{constructor(){this.timeOuts={}}get(e){return this.timeOuts[e]||(this.timeOuts[e]=[]),this.timeOuts[e]}add(e,n){this.timeOuts[e]||(this.timeOuts[e]=[]),this.timeOuts[e].push(n)}clear(e){this.timeOuts[e]&&this.timeOuts[e].forEach((e=>{clearTimeout(e)})),this.timeOuts[e]=[]}clearAll(){Object.keys(this.timeOuts).forEach((e=>{this.clear(+e)}))}}var w=Object.defineProperty,p=Object.defineProperties,h=Object.getOwnPropertyDescriptors,v=Object.getOwnPropertySymbols,E=Object.prototype.hasOwnProperty,g=Object.prototype.propertyIsEnumerable,y=(e,n,t)=>n in e?w(e,n,{enumerable:!0,configurable:!0,writable:!0,value:t}):e[n]=t,T=(e,n)=>{for(var t in n||(n={}))E.call(n,t)&&y(e,t,n[t]);if(v)for(var t of v(n))g.call(n,t)&&y(e,t,n[t]);return e},O=(e,n)=>p(e,h(n));class C extends EventTarget{dispatchTypedEvent(e,n){return super.dispatchEvent(n)}}const b=new C,L=b.dispatchTypedEvent,I=b.addEventListener,{dispatchTypedEvent:S}=(b.removeEventListener,b);function A(e){d(e.slideElement),S("hideSlide",new CustomEvent("hideSlide",{detail:e}))}function x(e){S("stopSlide",new CustomEvent("stopSlide",{detail:e}))}function $(e){S("playSlide",new CustomEvent("playSlide",{detail:O(T({},e),{source:"native"})}))}const k=new m;i((function(){const{animations:n,loopCount:i,preview:s,noAnimation:a}=e,l=n.filter(c),u=l.map((e=>o(`slide-${e.id}`))),f=window.setTimeout;if(a)return;let m;I("playSlide",(function(e){const{slide:n,slideIndex:o,slideElement:d,currentLoopCount:s,source:a,advanceTime:c=0}=e.detail;r(d);const w=n.id;k.clear(w);let p=n.effInDuration;if(0===o&&0===s&&(p=0),"native"!==a&&(k.clear(m.slide.id),m.slideIndex!==o&&A(O(T({},m),{currentLoopCount:s}))),n.stop)n.duration+p-c>0&&k.add(w,f((()=>{x(T({},e.detail))}),n.duration+p-c));else{const r=o>=l.length-1,a=r?s+1:s;i>0&&r&&a>=i?k.add(w,f((()=>{x(T({},e.detail))}),n.duration+p-1-c)):(k.add(w,f((()=>{A({slideIndex:o,slideElement:t(u[e]),slide:l[e],currentLoopCount:a,advanceTime:c>n.duration&&c<n.duration+n.effOutDuration?n.duration-c:0})}),n.duration+p-c)),n.duration+p-c>=0&&k.add(w,f((()=>{const e=r?0:o+1;$({slideIndex:e,slideElement:t(u[e]),slide:l[e],currentLoopCount:a,advanceTime:0})}),n.duration+p-c)))}m=e.detail})),I("stopSlide",(function({detail:{slide:{id:e}}}){k.clear(e)})),I("designReady",(()=>{u.forEach((e=>{d(e)})),(null==s?void 0:s.active)||requestAnimationFrame((()=>{$({slideIndex:0,slideElement:t(u[0]),slide:l[0],currentLoopCount:0})}))}))})),window.creatopyEmbed.eventManager=b;const D=new m;function R({element:e,domElement:n}){n&&d(n),L("hideElement",new CustomEvent("hideElement",{detail:{element:e}}))}function P({element:e,domElement:n}){n&&r(n),L("showElement",new CustomEvent("showElement",{detail:{element:e}}))}function U(e,n="running"){const t=[e.classList[e.classList.length-1]];var i;"true"===e.dataset.wordsAnimation&&t.push(e.classList[e.classList.length-2]),e.classList.remove(...t),d(e),e.offsetHeight,r(e),e.classList.add(...t),"paused"===n?M(e):(F(i=e),"true"===(null==i?void 0:i.dataset.wordsAnimation)&&i.querySelectorAll(".word").forEach(F))}function j(e){null==e||e.style.setProperty("animation-play-state","paused")}function F(e){null==e||e.style.setProperty("animation-play-state","running")}function M(e){j(e),"true"===(null==e?void 0:e.dataset.wordsAnimation)&&e.querySelectorAll(".word").forEach(j)}function q({slide:n,slides:t,elements:i,effInDuration:r=0,currentTimeouts:s,advanceTime:a,loopCount:l}){i.forEach((i=>{var c,f;const m=o(`element-${i.id}`);if(!m)throw new Error(`element-${i.id} not found`);const w=o(`effIn${i.id}`),p=o(`effOut${i.id}`),h=o(`effMid${i.id}`),v=r+(i.from||0);!i.from||0===i.from||v<=a?(P({element:i,domElement:m}),M(w),M(p)):(d(m),s.push(window.setTimeout((()=>{P({element:i,domElement:m})}),v-a)));let E=!1,g=0;const y=e.loopCount&&l+1>=e.loopCount;if(n)E=n.stop,g=n.duration,n===t[(null==t?void 0:t.length)-1]&&y&&(E=!0);else{if(!t)throw new Error("slide or slides must be provided");for(const e of t){const n=0===t.indexOf(e)&&0===l?0:e.effInDuration;if(g+=e.duration+n,e.stop){E=!0;break}}y&&(E=!0)}void 0!==i.duration&&(!E||i.duration+(i.from||0)<=g||(i.from||0)<g&&g<i.duration+(i.from||0))&&s.push(window.setTimeout((()=>{R({element:i,domElement:m})}),v+i.duration-a)),h&&(null==(c=i.midAnimation)?void 0:c.duration)&&(h.style.removeProperty("animation-name"),s.push(window.setTimeout((()=>{h.style.animationName="none"}),v+i.midAnimation.duration-a)));const T=[w,p];(null==(f=i.midAnimation)?void 0:f.animateOnHover)||T.push(h),u.forEach((e=>{const n=o(`effAdvanced${e}${i.id}`);n&&T.push(n)})),function({elements:e,effInDuration:n,currentTimeouts:t,advanceTime:i}){const o=e.filter((e=>e&&null!==e));o.length&&(n-i>0?t.push(window.setTimeout((()=>{o.forEach((e=>{U(e)}))}),n-i)):o.forEach((e=>{U(e)})))}({elements:T,effInDuration:r,currentTimeouts:s,advanceTime:a})}))}i((function(){const{noAnimation:t}=e;if(t)return;const i=n.filter(c),d=n.filter(f);function r(e){D.clear(e)}let s;function a(e,n){if(!e||function(e){return e.classList.contains("hidden")}(e))return;const t=function(e){const n=e.match(/-?\d+(\.\d+)?(ms|s)/g);return n?n.map((e=>{const n=parseFloat(e),t=e.includes("ms")?n:1e3*n;return-1===t?0:t})):[]}(window.getComputedStyle(e).animationDelay).map((e=>e-n+"ms")).join(", ");e.style.setProperty("animation-delay",t),U(e,"paused"),"true"===(null==e?void 0:e.dataset.wordsAnimation)&&e.querySelectorAll(".word").forEach((e=>a(e,n)))}function l(e,n){e.forEach((e=>{const t=n-(e.from||0);a(o(`effIn${e.id}`),t),a(o(`effOut${e.id}`),t),a(o(`effMid${e.id}`),t),u.forEach((n=>{a(o(`effAdvanced${n}${e.id}`),t)}))}))}I("playSlide",(e=>{r(s);const{slideIndex:n,slide:t,currentLoopCount:o,advanceTime:a,advanceSoasTime:l}=e.detail;!function({slideIndex:e,loopCount:n,slide:t,advanceTime:o=0,advanceSoasTime:a=0}){(0===e||a)&&(r(-1),q({elements:d,currentTimeouts:D.get(-1),slides:i,advanceTime:a,loopCount:n}));let l=t.effInDuration;l&&0===e&&0===n&&(l=0),s=e,r(e),q({slide:t,slides:i,elements:t.elements,effInDuration:l,currentTimeouts:D.get(e),advanceTime:Math.abs(o),loopCount:n})}({slideIndex:n,loopCount:o,slide:t,advanceTime:a,advanceSoasTime:l})})),I("hideSlide",(({detail:{slideIndex:e,slide:n}})=>{r(e),n.elements.forEach((e=>{R({element:e})}))})),I("stopSlide",(({detail:{slide:e,slideIndex:n,currentLoopCount:t}})=>{r(n),r(-1),requestAnimationFrame((()=>{const n=0===t?e.duration:e.effInDuration+e.duration;if(a(o(`effIn${e.id}`),n),a(o(`effOut${e.id}`),n),l(e.elements,n),d.length){let n=0;for(const o of i){const d=0===i.indexOf(o)&&0===t?0:o.effInDuration;if(n+=o.duration+d,e===o)break}l(d,n)}}))}))}));const z={fonts:!0,document:!1};function B(){"complete"!==document.readyState?setTimeout(B,50):(z.document=!0,!G&&z.fonts&&z.document&&(t(o("designContainer")).classList.remove("not-visible"),L("designReady",new Event("designReady")),G=!0))}let G=!1;function H(e,n){const t=window.innerWidth/e,i=window.innerHeight/n;return Math.min(t,i)}var _;i((function(){B();const e=s()||window.clickTag||window

@@ -1,0 +1,52 @@
+<html class="html-login" lang="fr-FR"><head>
+    <meta charset="UTF-8">
+    <title>Login - Dental Monitoring</title>
+    <link rel="stylesheet" type="text/css" href="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/css/main.css">
+    <link rel="shortcut icon" type="image/x-icon" href="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/images/favicon.ico">
+    <script src="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/js/min/jquery.js"></script>
+    <script src="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/js/min/libs.js"></script>
+    <script src="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/js/min/ui.js"></script>
+    <script>
+window.ajaxUrl = "/doctor/ajax";
+window.buildBaseUrl = "https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090";
+    </script>
+</head>
+<body locale="en" class="body-login responsive">
+
+<header class="monitoring-header">
+
+    <a class="monitoring-header-logo" href="https://dental-monitoring.com/doctor/"><img src="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/images/logo-header.png" alt="Dental Monitoring"></a>
+
+</header>
+
+<div class="main-container-wrapper">
+    <div class="main-container">
+        <div class="login-form-wrapper">
+            <h2>Log in to your DentalMonitoring account</h2>
+            <form class="cssc-form" action="#" method="post" novalidate="">
+                <ul class="box">
+                    <li class="box">
+                        <div data-name="email" class="field-wrapper field-input"><label for="input_686a78865db02">Email address</label><input id="input_686a78865db02" type="email" name="email" value=""></div>                    </li>
+                                                            <li class="box">
+                                                <input type="submit" value="Next" name="user-signin-next">
+                                            </li>
+                </ul>
+            </form>
+        </div>
+    </div>
+</div>
+<footer class="monitoring-footer">
+    <div class="monitoring-footer-inner">
+        <nav class="monitoring-footer-links">
+
+            <a href="https://dental-monitoring.com/doctor/">Home</a>
+
+            
+                        <a href="https://d2gbhxghrfctjh.cloudfront.net/regulatory/dm/production/udi/LAB_MON_A_DentalMonitoring.pdf" target="_blank">Regulatory label</a>
+            
+                                                                                                                            
+        </nav>
+        <a href="https://dental-monitoring.com" class="monitoring-footer-logo"><img src="https://d2gbhxghrfctjh.cloudfront.net/build/dm/production-1751448270090/images/logo-footer.png" alt="Dental Monitoring"></a>
+    </div>
+</footer>
+</body></html>

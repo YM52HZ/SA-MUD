@@ -1,0 +1,80 @@
+<title>Welcome to MySchoolBuilding</title>
+<form action="/msb/SignIn" method="post">
+    <div class="element short bold">
+        <div>
+            <label for="Email">Email</label>
+        </div>
+        <input class="text-box single-line" data-val="true" data-val-required="The Email field is required." id="Email" name="Email" type="text" value="">
+    </div>
+    <div class="element short bold">
+        <div>
+            <label for="Password">Password</label>
+        </div>
+        <input length="4" data-val="true" data-val-required="The Password field is required." id="Password" name="Password" type="password">
+        <div>
+            <span class="forgotLogin">
+                <a href="" onclick="javascript:window.open('/ForgotPassword?msbUser=True', 'forgotpassword', 'width=440,height=308,left=100,right=100');return false;" tabindex="0">Forgot Password?</a>
+            </span>
+        </div>
+    </div>
+    <div class="element short">
+        <div>&nbsp;</div>
+        <input type="submit" value="Sign In">
+    </div>
+</form>
+<form action="/msb/Register" method="post">
+    <div id="RegisterHereCollapse" class="collapse">
+        <div class="element first">
+            <div>
+                <label for="AccountNumber">
+                    <span>Account Number&nbsp;</span>
+                    <span data-microtip-position="right" data-microtip-size="large" role="tooltip" aria-label="The Account Number must be provided to you by your SchoolDude Administrator. You will not be able to create an account without the Account Number.">
+                        <img src="/images/information.svg" id="acct-number-tooltip-img">
+                    </span>
+                </label>
+            </div>
+            <input data-val="true" data-val-number="The field Account Number must be a number." data-val-required="The Account Number field is required." id="AccountNumber" maxlength="10" name="AccountNumber" type="text" value="">
+        </div>
+        <div class="element short">
+            <div>
+                <label for="FirstName">First Name</label>
+            </div>
+            <input class="text-box single-line" data-val="true" data-val-required="The First Name field is required." id="FirstName" name="FirstName" type="text" value="">
+        </div>
+        <div class="element short">
+            <div>
+                <label for="LastName">Last Name</label>
+            </div>
+            <input class="text-box single-line" data-val="true" data-val-required="The Last Name field is required." id="LastName" name="LastName" type="text" value="">
+        </div>
+        <div class="element first">
+            <div>
+                <label for="PhoneNumber">Phone Number</label>
+            </div>
+            <input class="text-box single-line" data-val="true" data-val-required="The Phone Number field is required." id="PhoneNumber" name="PhoneNumber" type="text" value="">
+        </div>
+        <div class="element">
+            <div>
+                <label for="EmailAddress">Email</label>
+            </div>
+            <input class="text-box single-line" data-val="true" data-val-email="The Email field is not a valid e-mail address." data-val-required="The Email field is required." id="EmailAddress" name="EmailAddress" type="text" value="">
+        </div>
+        <div class="element">
+            <div>
+                <label for="PasswordNew">New Password</label>
+            </div>
+            <input length="4" data-val="true" data-val-length="The new password you entered does not meet our security requirements for length. Please choose a password that is at least 12 characters long." data-val-length-min="12" data-val-notequalto="Email and New Password cannot be the same." data-val-notequalto-otherproperty="#EmailAddress" data-val-regex="Invalid password, please check the password strength below." data-val-regex-pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#\$%\^&amp;\*\(\)\-\+\=\[\]\{\}\|\?<>_~`;,/\\\.\:'\&quot;]).{12,}$" data-val-required="The New Password field is required." id="PasswordNew" name="PasswordNew" type="password">
+        </div>
+        <div class="element">
+            <div>
+                <label for="PasswordConfirm">Confirm Password</label>
+            </div>
+            <input length="4" data-val="true" data-val-equalto="The password does not match the confirmation password" data-val-equalto-other="*.PasswordNew" data-val-required="The Confirm Password field is required." id="PasswordConfirm" name="PasswordConfirm" type="password">
+        </div>
+        <div class="element">
+            <input type="submit" value="Register">
+        </div>
+    </div>
+</form>
+<a href="https://www.brightlysoftware.com/terms" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+<a href="https://www.brightlysoftware.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>

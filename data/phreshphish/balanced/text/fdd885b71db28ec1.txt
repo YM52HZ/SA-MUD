@@ -1,0 +1,276 @@
+<html lang="ja-JP"><head>
+	<title>ログイン画面</title>
+</head>
+
+<body class="login" onload="bodyonload();" onunload="bodyUnLoad();" oncontextmenu="return false;" tabindex="-1">
+
+<form name="frmLogin" method="post" action="DPW_LOGIN_HEAD.asp" target="F_AUTH" onkeypress="KeyPressCheck(window.event.keyCode);">
+			
+			<input type="hidden" name="LoginFlg" value="Login">
+			<input type="hidden" name="BrowserFlg" value="">
+			<input type="hidden" name="BrowserOpt" value="">
+			
+			<table width="250" cellspacing="1" cellpadding="2" border="0" bgcolor="#999999" class="tablebase" align="center" style="margin-top:70px;">
+				<tbody><tr height="30">
+					<td class="datahead" bgcolor="#336699" colspan="2">ログイン</td>
+				</tr>
+				<tr id="test" bgcolor="#ffffff" height="28" style="font:small;">
+					<td bgcolor="ffffff" class="headfont" style="text-align:right;">法人コード</td>
+					<td><input name="txtHjnCd" type="text" style="ime-mode:disabled;" class="text_integral" size="12" maxlength="8" value=""></td>
+				</tr>
+				<tr id="test" bgcolor="#ffffff" height="28" style="font:small;">
+					<td bgcolor="ffffff" class="headfont" style="text-align:right;">ユーザＩＤ</td>
+					<td><input name="txtUsrId" type="text" pattern="[0-9]*" style="ime-mode:disabled;" class="text_integral" size="16" maxlength="15"></td>
+				</tr>
+				<tr id="test" bgcolor="#ffffff" height="28" style="font:small;">
+					<td bgcolor="ffffff" class="headfont" style="text-align:right;">パスワード</td>
+					<td><input name="txtUsrPw" type="password" class="text_integral" style="ime-mode:disabled;font:normal 11pt;" size="16" maxlength="15" onfocus="this.select();"></td>
+				</tr>
+				<tr id="test" bgcolor="#ffffff" height="28" style="font:small;">
+					<td bgcolor="ffffff" class="headfont" style="text-align:right;">発注入力者コード</td>
+					<td><input name="txtPCName" type="text" class="text_normal" style="ime-mode:disabled;" size="16" maxlength="15"></td>
+				</tr>
+			</tbody></table>
+			<p class="normalfont">
+				<button type="button" class="commandbutton2" style="width:120;" onmouseover="over(this.style)" onmouseout="out(this.style)" onclick="login('Login')">ログイン</button>　
+				<button type="button" class="commandbutton2" style="width:120;" onmouseover="over(this.style)" onmouseout="out(this.style)" onclick="callreset()">クリア</button>　
+			</p>
+		</form>
+		<script language="javascript">
+			var browserName = navigator.appName;
+			var browserVersion = navigator.appVersion;
+			var flgLogin = true;
+			var errMsg = '';
+			var w_browser = "";				
+			var w_browserOpt = "";			
+			var w_Version = "";				
+			var Chrome_flg = "";
+			var iPad_flg = "-1";
+			var Safari_flg = "-1";
+			var strViewBrowser = "";		
+			var strViewVersionFull = "";	
+			var strViewVersion = "";		
+			var strSetVersion = "";			
+			var strTmp = "";
+			var osVersionFull = "";			
+			var osVersion = "";				
+			var userAgent = window.navigator.userAgent.toLowerCase();
+			var strTmp = browserVersion.substring(browserVersion.indexOf("MSIE ")+5,browserVersion.length);
+			var strName = navigator.appName;
+			var strViewMode = document.documentMode	
+
+			var iVer = 1;
+
+			var iSafari = browserVersion.indexOf("Safari");
+			if (strName.indexOf('internet explorer') != -1) {
+				strViewBrowser = 'IE';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("msie ")+5,browserVersion.length);
+				strViewVersionFull = "6.0";
+				strViewVersion = "6";
+			} else if (userAgent.toLowerCase().indexOf('msie') != -1) {
+				strViewBrowser = 'IE';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("msie ")+5,browserVersion.length);
+				strViewVersionFull = strTmp.substring(0,strTmp.indexOf(";"));
+				strViewVersion = strViewVersionFull.substring(0,strViewVersionFull.indexOf("."));
+			} else if (userAgent.toLowerCase().indexOf('trident') != -1) {
+				strViewBrowser = 'IE';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("rv:")+3,browserVersion.length);
+				strViewVersionFull = strTmp.substring(0,strTmp.indexOf(")"));
+				strViewVersion = strViewVersionFull.substring(0,strViewVersionFull.indexOf("."));
+			} else if (userAgent.toLowerCase().indexOf('chrome') != -1) {
+				strViewBrowser = 'CHROME';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("chrome/")+7,browserVersion.length);
+				strViewVersionFull = strTmp.substring(0,strTmp.indexOf(" "));
+				strViewVersion = strViewVersionFull.substring(0,strViewVersionFull.indexOf("."));
+			} else if (userAgent.toLowerCase().indexOf('crios') != -1 && userAgent.toLowerCase().indexOf('ipad') != -1) {
+				strViewBrowser = 'CHROME';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("crios/")+6,browserVersion.length);
+				strViewVersionFull = strTmp.substring(0,strTmp.indexOf(" "));
+				strViewVersion = strViewVersionFull.substring(0,strViewVersionFull.indexOf("."));
+				Chrome_flg = "1";
+			} else if (userAgent.toLowerCase().indexOf('safari') != -1) {
+				strViewBrowser = 'SAFARI';
+				strTmp = browserVersion.substring(browserVersion.toLowerCase().indexOf("version/")+8,browserVersion.length);
+				strViewVersionFull = strTmp.substring(0,strTmp.indexOf(" "));
+				strViewVersion = strViewVersionFull.substring(0,strViewVersionFull.indexOf("."));
+				Safari_flg = "1";
+			} else {
+				strViewBrowser = 'OTHER';
+				strTmp = '';
+				strViewVersionFull = '';
+			}
+			if ( strViewMode == undefined ){
+				strViewMode = "";		
+			}
+			if (browserVersion.indexOf('iPad') != -1) {
+				strTmp = browserVersion.substring(browserVersion.indexOf("OS ")+3,browserVersion.length);
+				osVersionFull = strTmp.substring(0,strTmp.indexOf(" "));
+				osVersion = strTmp.substring(0,strTmp.indexOf("_"));
+				iPad_flg = "1"
+			}else{
+				if (userAgent.toLowerCase().match(/win(dows )?nt 6\.3/)) {
+					osVersionFull = "Windows 8.1";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?nt 6\.2/)) {
+					osVersionFull = "Windows 8";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?nt 6\.1/)) {
+					osVersionFull = "Windows 7";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?nt 6\.0/)) {
+					osVersionFull = "Windows Vista";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?nt 5\.2/)) {
+					osVersionFull = "Windows Server 2003";			
+				} else if (userAgent.toLowerCase().match(/win(dows )?(nt 5\.1|XP)/)) {
+					osVersionFull = "Windows XP";				
+				} else if (userAgent.toLowerCase().match(/win(dows)? (9x 4\.90|ME)/)) {
+					osVersionFull = "Windows ME";				
+				} else if (userAgent.toLowerCase().match(/win(dows)? (nt 5\.0|2000)/)) {
+					osVersionFull = "Windows 2000";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?98/)) {
+					osVersionFull = "Windows 98";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?nt( 4\.0)?/)) {
+					osVersionFull = "Windows NT";				
+				} else if (userAgent.toLowerCase().match(/win(dows )?95/)) {
+					osVersionFull = "Windows 95";				
+				} else {
+					osVersionFull = "Other";					
+				}
+				osVersion = "";
+			}
+			w_Version = "";
+			if ( strViewBrowser == "IE" ){
+				w_Version = strSetVersion;
+			} else if ( strViewBrowser == "SAFARI" ){
+				w_Version = osVersion;
+			} else if ( strViewBrowser == "CHROME" ){
+				w_Version = strSetVersion;
+			}
+			strSetVersion = "";
+			if ( strViewBrowser == "IE" ){
+				if ( strViewVersion >= 10 ){
+					strSetVersion = "11";
+				} else if ( strViewVersion >= 9 ){
+					strSetVersion = "9";
+				} else {
+					strSetVersion = "";
+				}
+			} else if ( strViewBrowser == "SAFARI" ){
+				strViewBrowser = "IPAD";
+				strSetVersion = osVersion;
+			} else if ( strViewBrowser == "CHROME" ){
+				strSetVersion = "";
+			}
+			w_browserOpt = "";
+			if ( strViewBrowser == "IE" ){
+				if ( strViewMode != strViewVersion ){
+					w_browserOpt = strViewBrowser + strViewMode;
+				}
+			}
+			w_browser = strViewBrowser + strSetVersion;
+		</script>
+		<script language="javascript">
+		function bodyonload(){
+			if( frmLogin.txtHjnCd.value == '' ){
+				frmLogin.txtHjnCd.focus();
+			}else{
+				frmLogin.txtUsrId.focus();
+			}
+		}
+
+		function login(strFlg){
+			if (strFlg != 'Otoiawas') {
+				if( flgLogin == false ){
+					alert(errMsg);
+					return false;
+				}
+			}
+			
+			document.all.ErrMsg1.innerHTML = "";	
+			document.all.ErrMsg2.innerHTML = "";	
+			document.all.ErrMsg3.innerHTML = "";	
+			
+			var hCd = document.frmLogin.txtHjnCd.value;
+			if (hCd.length == 0) {
+				alert("法人コードを入力してください。");
+				frmLogin.txtHjnCd.focus();
+				return;
+			} else if (!gChkHankaku(hCd)) {
+				alert("法人コード" + "は半角のみで入力して下さい。");
+				frmLogin.txtHjnCd.focus();
+				return;
+			} else if (!gChkForbidden(hCd)) {
+				alert("法人コード" + "には以下の文字は使用できません。\n\n                   \' \" , | ");
+				frmLogin.txtHjnCd.focus();
+				return;
+			}
+			
+			if (strFlg != 'Otoiawas') {
+				var uId = document.frmLogin.txtUsrId.value;
+				if (uId.length == 0) {
+					alert("ユーザＩＤを入力してください。");
+					frmLogin.txtUsrId.focus();
+					return;
+				} else if (!gChkHankaku(uId)) {
+					alert("ユーザＩＤ" + "は半角のみで入力して下さい。");
+					frmLogin.txtUsrId.focus();
+					return;
+				} else if (!gChkForbidden(uId)) {
+					alert("ユーザＩＤ" + "には以下の文字は使用できません。\n\n                   \' \" , | ");
+					frmLogin.txtUsrId.focus();
+					return;
+				}
+				
+				var uPw = document.frmLogin.txtUsrPw.value;
+				if (uPw.length == 0) {
+					alert("パスワードを入力してください。");
+					frmLogin.txtUsrPw.focus();
+					return;
+				} else if (!gChkHankaku(uPw)) {
+					alert("パスワード" + "は半角のみで入力して下さい。");
+					frmLogin.txtUsrPw.focus();
+					return;
+				} else if (!gChkForbidden(uPw)) {
+					alert("パスワード" + "には以下の文字は使用できません。\n\n                   \' \" , | ");
+					frmLogin.txtUsrPw.focus();
+					return;
+				}
+				
+				var pNm = document.frmLogin.txtPCName.value;
+				if(!gChkHankaku(pNm)) {
+					alert("発注入力者コード" + "は半角のみで入力して下さい。");
+					frmLogin.txtPCName.focus();
+					return;
+				}
+				if (!gChkForbidden(pNm)) {
+					alert("発注入力者コード" + "には以下の文字は使用できません。\n\n                   \' \" , | ");
+					frmLogin.txtPCName.focus();
+					return;
+				}
+			}
+			
+			document.frmLogin.LoginFlg.value = strFlg;
+			document.frmLogin.BrowserFlg.value = w_browser;
+			document.frmLogin.BrowserOpt.value = w_browserOpt;
+			document.frmLogin.submit();
+		}
+		
+		function callreset(){
+			frmLogin.reset();
+			frmLogin.txtHjnCd.value = "";	
+			frmLogin.txtHjnCd.focus();
+			
+			document.all.ErrMsg1.innerHTML = "";	
+			document.all.ErrMsg2.innerHTML = "";	
+			document.all.ErrMsg3.innerHTML = "";	
+		}
+		
+		function KeyPressCheck(intCode){
+			if( window.event.srcElement.tagName == 'BUTTON' )	return false;
+			if( intCode == 13 ) {
+				window.event.keyCode = 0;
+				login('Login');
+			}
+		}
+		function bodyUnLoad(){
+			try{ osrWin.close();}catch(e){}
+		}
+		</script>
+</body></html>

@@ -1,0 +1,453 @@
+<html lang="en" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients no-cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>L2TP over IPsec from Windows 10 to Vigor Router | DrayTek</title>
+    <link rel="shortcut icon" href="/assets/images/2018.ico">
+
+    <!-- Reset -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/normalize.css?modified=20221116">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/animate.css?modified=20221116">
+    <!-- Bootstrap  -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/bootstrap.min.css?modified=20221116">
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-6Q7XTNKXJR&amp;cx=c&amp;gtm=457e5710za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104908318~104908320"></script><script src="https://connect.facebook.net/en_US/sdk.js?hash=627aad24fb109628ba20370289e11990" async="" crossorigin="anonymous"></script><script id="embedly-platform" async="" src="https://cdn.embedly.com/widgets/platform.js"></script><script src="/assets/js/jquery-3.7.1.js" type="text/javascript"></script>
+    <script src="/assets/2022_theme/js/bootstrap.min.js" type="text/javascript"></script>
+    <!-- 自訂  -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/base.css?modified=20221116">
+    <link rel="stylesheet" href="/assets/2022_theme/css/component.css?modified=202503241605">
+    <link rel="stylesheet" href="/assets/2022_theme/css/menu.css?modified=202504111336">
+    <link rel="stylesheet" href="/assets/2022_theme/css/animation-svg-icon.css?modified=20221116">
+    <link rel="stylesheet" href="/assets/2022_theme/css/timeline.css">
+    <link rel="stylesheet" href="/assets/2022_theme/css/video-banner.css?modified=20231102">
+    <link rel="stylesheet" href="/assets/2022_theme/css/component.css?modified=202209301818">
+    <link rel="stylesheet" href="/assets/2022_theme/css/menu.css?modified=202209301818">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="/assets/css/fontawesome.css?modified=20221116">
+    <!-- Modernizr JS -->
+    <script src="/assets/2022_theme/js/modernizr-2.6.2.min.js" type="text/javascript"></script>
+
+    <!-- owl.carousel -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/owl.carousel.min.css?modified=20221116">
+    <link rel="stylesheet" href="/assets/2022_theme/css/owl.theme.default.css?modified=20221116">
+    <script src="/assets/2022_theme/js/owl.carousel.min.js" type="text/javascript"></script>
+    <meta name="google-site-verification" content="P5AVp5W9klrvzkhV9eM6ReTtkig_TMhBBcqEB0aAd2w">
+    <script async="true" src="https://www.googletagmanager.com/gtag/js?id=UA-130621813-1" type="text/javascript"></script>
+
+    <!-- photo gallery -->
+    <link rel="stylesheet" href="/assets/2022_theme/css/magnific-popup.css">
+    <script src="/assets/2022_theme/jquery.magnific-popup.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-6Q7XTNKXJR');
+
+    </script>
+    <!-- og information -->
+    <meta property="og:title" content="L2TP over IPsec from Windows 10 to Vigor Router">
+<meta property="og:description" content="">
+<meta property="og:image" content="/assets/files/faq/2016/G58321/7-vpn_setup.jpg">
+    
+<script type="text/javascript">
+    if( top.location != document.location ){
+        location.replace(`${location.protocol}//${location.hostname}/empty`)
+    }
+</script>
+
+    <!-- Redirect -->
+    <script type="text/javascript">
+        switch(location.pathname.replace(/\/$/, "")){
+            case '/solutions/mesh/':
+                location.replace("/solutions/wireless-solution/")
+                break;
+            case '/products/draytek-wireless':
+                location.replace("/products/draytek-network-management-app/#nav-Wireless")
+                break;
+            case '/solution/case-studies':
+                location.replace("/support/case-studies/")
+                break;
+            //case "/support/latest-firmwares":
+                //location.replace("/support/resources/routers#version")
+                //break;
+            //case "/support/manuals":
+                //location.replace("/support/resources/routers#user")
+                //break;                
+            case "/products/draytek-url-reputation":
+                location.replace("/solutions/url-ip-reputation/")
+                break;
+            // Manual 轉址
+            case "/support/manuals/vigor2927lax-5":
+                location.replace("https://fw.draytek.com.tw/Vigor2927/Manual/DrayTek_QS_Vigor2927_Wired_V2.1.pdf");
+                break;
+        }
+    </script>
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        .item-slogan {
+            background-size: auto 700px;
+            background-position: 60% bottom;
+            background-image: url(/assets/2022_theme/images/2022_banner1.png);
+            background-repeat: no-repeat;
+        }
+
+        .item-slogan .banner-item-content {
+            height: inherit;
+            display: flex;
+            justify-content: center;
+        }
+
+        .item-slogan .banner-item-content h1 {
+            font-size: 3.8rem;
+            display: flex;
+            align-items: center;
+            vertical-align: middle;
+        }
+
+        @media (max-width: 990px) {
+            .item-slogan {
+                background-size: auto 70%;
+                background-position: right center;
+            }
+
+            .item-slogan .banner-item-content {
+                justify-content: start;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .owl-stage-outer {
+                width: 100% !important;
+            }
+
+            .item-slogan {
+                background-size: auto 60%;
+                background-position: 90% 10%;
+            }
+
+            .item-slogan .banner-item-content h1 {
+                align-items: end;
+            }
+        }
+
+        @media (max-width: 414px) {
+            .item-slogan {
+                background-size: auto 50%;
+                background-position: 90% 5%;
+            }
+        }
+
+        .item-wifi6 {
+            background-image: url(/assets/images/products/2866/2866ax_right_H1125.png), url(/assets/images/products/2927/2927ax_left_H1125.png);
+            background-repeat: no-repeat, no-repeat;
+            background-position: -50px bottom, 110% bottom;
+            background-size: 36% auto;
+        }
+
+        .item-wifi6 .banner-item-content {
+            top: 40%;
+            transform: translateY(-50%);
+        }
+
+        .item-wifi6 .banner-item-content img {
+            max-width: 200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 990px) {
+            .item-wifi6 {
+                background-repeat: no-repeat, no-repeat;
+                background-size: 50% auto;
+                background-position: -30% 50%, 130% 50%;
+            }
+
+            .item-wifi6 .banner-item-content img {
+                width: 40%;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .item-wifi6 {
+                background-repeat: no-repeat, no-repeat;
+                background-size: 70% auto;
+                background-position: -140% 95%, 220% 0;
+            
+tches</a></li>
+                                            <li class="hover">
+                                                <a id="switch-compare" class="compare-page" href="/products/switch-matrix">Switch Matrix &nbsp;<i class="icon-thumbnail"></i></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </div>
+                                <div class="col-lg-3 col-md-3 col-sm-12">
+                                    <li class="secondCollapse">
+                                        Software / Tools<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/products/vigoracs-3/">VigorACS 3</a></li>
+                                            <!-- <li class="hover"><a href="/products/vigoracs-2/">VigorACS 2</a></li> -->
+                                            <li class="hover"><a href="/products/vigorconnect/">VigorConnect</a></li>
+                                            <li class="hover"><a href="/products/smart-vpn-client/">Smart VPN Client</a></li>
+                                            <!--
+                                            <li class="hover"><a href="/products/draytek-network-management-app/">DrayTek Network Management Apps</a></li>
+                                            -->
+                                            <li class="hover"><a href="/products/draytek-network-management-app/#nav-Router">DrayTek Router APP</a></li>
+                                            <li class="hover"><a href="/products/draytek-network-management-app/#nav-Wireless">DrayTek Wireless APP</a></li>
+                                            <li class="hover"><a href="/products/vigorsms/">VigorSMS APP</a></li>
+                                            <li class="hover">
+                                                <!--<a href="/products/utility/">All Utilities &nbsp;<i class="icon-maintenance"></i></a>-->
+                                                <a href="/support/resources/?parent=4677,7464&amp;resources=7495">All Utilities &nbsp;<i class="icon-maintenance"></i></a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                </div>
+                                <div class="col-lg-3 col-md-3 col-sm-12">
+                                    <li class="secondCollapse">
+                                        Accessories<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/products/accessories/">All Accessories</a></li>
+                                        </ul>
+                                    </li>
+                                    <!-- <li class="u-mt-8 hover">
+                                        <a href="/products/live-demo/">Live Demo &nbsp;<i class="icon-computer"></i></a>
+                                    </li> -->
+                                </div>
+                            </div>
+                        </ul>
+                    </li>
+                    <li class="menu-list firstCollapse">
+                        <a class="menu__item" href="/solutions">Solutions</a>
+                        <ul class="dropdown navdiv" style="width: 530px; /*left: 120px;*/">
+                            <div class="row">
+                                <div class="col-lg-4 col-md-4 col-sm-12">
+                                    <li class="root_title"><a href="/solutions/">Solution Homepage</a></li>
+                                    <li class="secondCollapse">
+                                        General<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/solutions/vpn/">VPN</a></li>
+                                            <li class="hover"><a href="/solutions/ssl-vpn/">SSL VPN</a></li>
+                                            <li class="hover"><a href="/solutions/cellular-5g/">Cellular 5G</a></li>
+                                            <li class="hover"><a href="/solutions/vpn-matcher/">VPN Matcher</a></li>
+                                            <li class="hover"><a href="/solutions/load-balancing/">WAN Load-Balancing</a></li>
+                                            <li class="hover"><a href="/solutions/drayddns/">DrayDDNS</a></li>
+                                            <li class="hover"><a style="white-space: nowrap;" href="/solutions/working-from-home-vpn-solutions/">Work from Home Solution</a></li>
+                                        </ul>
+                                    </li>
+                                </div>
+                                <div class="col-lg-4 col-md-4 col-sm-12">
+                                    <li class="secondCollapse">
+                                        Security<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/solutions/iam">IAM</a></li>
+                                            <li class="hover"><a href="/solutions/url-ip-reputation/">URL/IP Reputation</a></li>
+                                            <li class="hover"><a href="/solutions/nis2-security-aligned">NIS 2 Security Aligned</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="secondCollapse">
+                                        Wireless<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/solutions/assisted-roaming/">Assisted WiFi Roaming</a></li>
+                                            <li class="hover"><a href="/solutions/hotspot-web-portal/">Hotspot Web Portal</a></li>
+                                            <li class="hover"><a href="/solutions/wireless-wan/">Wireless WAN</a></li>
+                                            <li class="hover"><a href="/solutions/wireless-solution/">Wireless Solution</a></li>
+                                        </ul>
+                                    </li>
+                                </div>
+                                <div class="col-lg-4 col-md-4 col-sm-12">
+                                    <li class="secondCollapse">
+                                        Switch<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/solutions/openflow-vigorswitch/">OpenFlow VigorSwitch</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="secondCollapse">
+                                        Central Management<i class="fas fa-angle-right fasrotate"></i>
+                                        <ul class="navdiv">
+                                            <li class="hover"><a href="/solutions/apm/">AP Management (APM)</a></li>
+                                            <li class="hover"><a href="/solutions/swm/">Switch Management (SWM)</a></li>
+                                        </ul>
+                                    </li>
+                                </div>
+                            </div>
+                        </ul>
+                    </li>
+                    <li class="menu-list firstCollapse">
+                        <a class="menu__item active" href="/support">Support</a>
+                        <ul class="dropdown navdiv" style="width: 530px;/*left: 170px;*/">
+           
+er and access the Vigor Router's LAN network.</p>
+
+<h6>Setup on Vigor Router</h6>
+<!--
+<div id="os" class="u-mt-16 u-mb-8">
+  <a id ="DrayOS_btn" href="#DrayOS" value="drayos" class="btn btn--md mr-md-3 btn--outline active" onclick="openSel_Itm(this)">DrayOS</a>
+  <a id ="Linux_btn" href="#Linux" value="linux" class="btn btn--md mr-md-3 btn--outline" onclick="openSel_Itm(this)">Linux</a>
+</div>
+-->
+<div id="os" class="u-mt-16 u-mb-8 os-btn-group">
+    <a id="DrayOS_btn" href="#drayos_section" value="drayos" class="btn btn--md mr-md-3 btn--outline active" onclick="if (!window.__cfRLUnblockHandlers) return false; selectOS(this)">DrayOS</a>
+    
+    <a id="Linux_btn" href="#linux_section" value="linux" class="btn btn--md mr-md-3 btn--outline" onclick="if (!window.__cfRLUnblockHandlers) return false; selectOS(this)"> Linux </a>
+    
+    
+    
+</div>
+<div id="drayos_section" class="os-type"><p>1. Make sure the router is connected to the Internet. Keep in mind the router's WAN IP or domain name.</p>
+<p>2. Go to <strong>VPN and Remote Access &gt;&gt; Remote Access Control Setup</strong> to make sure "Enable IPsec VPN Service" and "Enable L2TP VPN Service" are checked.</p>
+<img src="/assets/files/faq/2016/G58321/2-enable_VPN_service.jpg" alt="a screenshot of DrayOS Remote Access Control Setup">　
+<p>3. Create a remote dial-in user profile: Go to <strong>VPN and Remote Access &gt;&gt; Remote Dial-in User</strong>, click on an available index to edit the profile.</p>
+<img src="/assets/files/faq/2016/G58321/3-remote user.jpg" alt="a screenshot of DrayOS Remote Dial-in User List">
+<p>4. Edit the profile as follows:</p>
+<ol style="list-style-type: lower-alpha;">
+<li>Check <strong>Enable this profile</strong></li>
+<li>For <strong>Allowed Dial-In Type</strong>, check L2TP and set IPsec Policy to "Must"</li>
+<li>Give it a<strong> username</strong> and<strong> password</strong></li>
+<li>Click <strong>OK</strong> to save.</li>
+</ol>
+<img src="/assets/files/faq/2016/G58321/4-set_up_new_profile.jpg" alt="a screenshot of DrayOS Remote Dial-In User Setup">
+<p>5. Go to <strong>VPN and Remote Access &gt;&gt; IPsec General Setup</strong>, enter a <strong>Pre-Shared key</strong> and confirm it again. Then click<strong> OK</strong> to save.</p>
+<img src="/assets/files/faq/2016/G58321/PSK.PNG" alt="a screenshot of DrayOS IPsec General Setup">
+<p>Now, the router is ready for remote dial-in clients.  Network Administrator may check the online users from <strong>VPN and Remote Access &gt;&gt; Connection Management </strong>page.</p>
+<img src="/assets/files/faq/2016/G58321/sta.jpg" alt="a screenshot of DrayOS VPN Connection Status"></div>
+<div id="DrayOS5_section" class="d-none os-type"></div>
+<div id="linux_section" class="d-none os-type"><p>1. Navigate to&nbsp;<strong>User Management&nbsp;&gt;&gt;&nbsp;User Profile</strong>, click&nbsp;<strong>Add</strong>&nbsp;to add a new profile, and configure as followings:</p>
+<ol style="list-style-type: lower-alpha;"><ol style="list-style-type: lower-alpha;">
+<li>Check <strong>Enable</strong></li>
+<li>Type&nbsp;<strong>Username</strong>&nbsp;and&nbsp;<strong>Password</strong></li>
+<li>Select "Enable" for L2TP Dial-In</li>
+<li>Then click&nbsp;<strong>Apply</strong>&nbsp;to save the User profile.</li>
+</ol>
+<img src="/assets/files/faq/2016/G58321/3900_l2tp_user.jpg" alt="a screenshot of Vigor3900 User Profile setup">　
+<p>2. Go to&nbsp;<strong>VPN &gt;&gt;Remote Access Contro</strong>l&nbsp;and&nbsp;check <strong>Enable L2TP VPN Service</strong></p>
+<img src="/assets/files/faq/2016/G58321/3900_l2tp_access.PNG" alt="a screenshot of Vigor3900 Remote Access Control">　
+<p>3.&nbsp;Go to&nbsp;<strong>VPN &gt;&gt; IPsec General Setup&nbsp;</strong>and enter<strong> Preshared Key.</strong></p>
+<img src="/assets/files/faq/2016/G58321/3900_ipsec_general_key.PNG" alt="a screenshot of Vigor3900 IPsec General Setup">　</ol></div>
+<div id="Windows_section" class="d-none os-type"></div>
+<div id="MacOS_section" class="d-none os-type"></div>
+<div id="IOS_section" class="d-none os-type"></div>
+<h4>Connecting from Smart VPN Client</h4>
+<ol>
+ <li>Run Smart VPN client and Add a profile:</li>
+ <ul type="disc">
+  <li>Give a Profile Name</li>
+  <li>Select <strong>L2TP over IPsec</strong> for <strong>Type</strong></li>
+  <li>Enter the IP or Domain Name of the VPN Server</li>
+  <li>Enter <strong>User Name</strong> and <strong>Password</strong></li>
+  <li>
+   Click <strong>OK</strong>
+   </li>
+   <p><img src="/assets/files/faq/2016/G58321/smartvpn_profile.png"></p>
+ </ul>
+ <li>
+  Switch on <strong>Connect</strong> and then we can check VPN status when it's connected.
+  </li>
+  <p><img src="/assets/files/faq/2016/G58321/smartvpn_disconnected.png"></p>
+  <p><img src="/assets/files/faq/2016/G58321/smartvpn_connected.png"></p>
+ 
+</ol>
+
+<a id="Windows10" class="anchor"></a>
+<h4>Establishing VPN from Windows 10</h4>
+<p>1. On Windows PC, <strong>go to Settings &gt;&gt; Network &amp; Internet &gt;&gt; VPN</strong>, click <strong>Add a VPN Connection</strong>.</p>
+<img src="/assets/files/faq/2016/G58321/6-windows_add_a_VPN_connection.jpg" alt="a screenshot of Windows VPN settings">
+<p>2. Enter the router's WAN IP or domain name in Server name or address, select VPN type as “L2TP/IPsec with pre-shared key”, and enter the Pre-shared key we set in router'<strong> IPsec General Setup</strong>.</p>
+<img src="/assets/files/faq/2016/G58321/7-vpn_setup.jpg" alt="a screenshot of Windows VPN settings">
+<p>3. To establish the VPN, click on the VPN connection, and click<strong> Connect</strong>.</p>
+<img src="/assets/files/faq/2016/G58321/8-connect_vpn.jpg" alt="a screenshot of Windows VPN settings">
+<p>4. It will pop up a sign-in window, enter the username and password set in router's VPN user profile.</p>
+<img src="/assets/files/faq/2016/G58321/9-sign_in.jpg" alt="" a="" screenshot="" of="" windows="" vpn="" settings="">
+<p>5. If the credentials are correct, VPN will be connected.</p>
+<img src="/assets/files/faq/2016/G58321/10-connected.png" alt="a screenshot of Windows VPN settings">
+
+<p>Note: It's recommended to change default IPsec Key Exchange algorithms and Data Protection for higher security.</p>
+<p>It can be configured in Windows firewall with advanced security --&gt; (right panel) Properties --&gt; IPsec Settings --&gt; Customize IPsec defaults --&gt; Key Exchange (Advanced)/Data Protection (Advanced)</p>
+<img src="/assets/files/faq/2016/G58321/key.png" alt="a screenshot of Windows VPN settings">
+<h6>Trouble-Shooting</h6>
+<p>If VPN cannot establish, you may enable more protocols for authentication for a try. Go to Control Panel &gt; Network and Internet &gt; Network Connections, right-click on the connection of VPN to Vigor, and Properties. In Security Tab, enable both "PAP" and "CHAP" for Authentication, then click OK to apply.</p>
+<img src="/assets/files/faq/2016/G58321/VPN_properties.png" alt="a screenshot of Windows VPN settings">
+</div>
+</div>
+<div class="container u-mt-48 u-text-right"><p>Published On: May 12, 2016</p><script async="" defer="" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&amp;version=v3.2&amp;appId=501245113378652&amp;autoLogAppEvents=1" type="text/javascript"></script>
+<div class="fb-share-button fb_iframe_widget" data-href="https://www.draytek.com/support/knowledge-base/5390" data-layout="button" data-size="small" data-mobile-iframe="true" style="vertical-align:bottom;" fb-xfbml-state="rendered" fb-iframe-plugin-query="app_id=501245113378652&amp;container_width=1110&amp;href=https%3A%2F%2Fwww.draytek.com%2Fsupport%2Fknowledge-base%2F5390&amp;layout=button&amp;locale=en_US&amp;mobile_iframe=true&amp;sdk=joey&amp;size=small"><span style="vertical-align: bottom; width: 68px; height: 20px;"><iframe name="f18f21ccfb6096323" width="1000px" height="1000px" data-testid="fb:share_button Facebook Social Plugin" title="fb:share_button Facebook Social Plugin" frameborder="0" allowtransparency="true" allowfullscreen="true" scrolling="no" allow="encrypted-media
+f ($(this).scrollTop() > 50) {
+                    $('#topNav').addClass('is-sticky');
+                } else {
+                    $('#topNav').removeClass('is-sticky');
+                }
+            });
+        });
+        // 輪播
+        $(".owl-carousel").owlCarousel({
+            loop: true, // 循環播放
+            margin: 10, // 外距 10px
+            nav: true, // 顯示點點
+            responsive: {
+                0: {
+                    items: 1 // 螢幕大小為 0~600 顯示 1 個項目
+                },
+                600: {
+                    items: 1 // 螢幕大小為 600~1000 顯示 1 個項目
+                },
+                1000: {
+                    items: 1 // 螢幕大小為 1000 以上 顯示 1 個項目
+                }
+            }
+        });
+    </script>
+    <!-- menu手機顯示 -->
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $(function() {
+                $("#app-mobile-menu-trigger").click(function() {
+                    $(".main-menu").toggleClass("mobile-menu-activating mobile-menu-active", 1000);
+                    return false;
+                });
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        $(function() {
+            $("#app-mobile-menu-trigger").click(function() {
+                $(".menu--horizontal").toggleClass("mobile-menu-view", 1000);
+                return false;
+            });
+        });
+    </script>
+
+    <script id="rendered-js" type="text/javascript">
+        //$('#carouselFade').carousel();
+        $('#carousel-demo').carousel({
+            interval: 3000 //changes the speed
+        })
+    </script>
+    <!-- 視差卷軸 -->
+    <script src="/assets/2022_theme/js/scr_script.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        (()=>{
+            if(location.hash){
+                document.querySelector(`#os a[href="${location.hash}"]`).click()
+            }
+        })()
+    </script>
+<script type="text/javascript">
+              (function(w, d){
+               var id='embedly-platform', n = 'script';
+               if (!d.getElementById(id)){
+                 w.embedly = w.embedly || function() {(w.embedly.q = w.embedly.q || []).push(arguments);};
+                 var e = d.createElement(n); e.id = id; e.async=1;
+                 e.src = ('https:' === document.location.protocol ? 'https' : 'http') + '://cdn.embedly.com/widgets/platform.js';
+                 var s = d.getElementsByTagName(n)[0];
+                 s.parentNode.insertBefore(e, s);
+               }
+              })(window, document);
+            </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'95a82133d9d3eacc',t:'MTc1MTczMTc5Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;"></iframe><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;rayId&quot;:&quot;95a82133d9d3eacc&quot;,&quot;version&quot;:&quot;2025.6.2&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;token&quot;:&quot;09baaa35c7684bb4ba971be4e38dc1bb&quot;,&quot;b&quot;:1}" crossorigin="anonymous"></script>
+
+
+
+
+<div id="fb-root" class=" fb_reset"><div style="position: absolute; top: -10000px; width: 0px; height: 0px;"><div></div></div></div></body></html>

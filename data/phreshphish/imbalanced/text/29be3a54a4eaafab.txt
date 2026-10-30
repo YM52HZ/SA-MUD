@@ -1,0 +1,75 @@
+<title>Essential Elements Music Class</title>
+<script src="https://connect.facebook.net/signals/config/856971718036349?v=2.9.207&amp;r=stable&amp;domain=www.eemusicclass.com&amp;hme=c7027faad2bd527f2b384e7a6d6c55127377ecc46dce76c1ebbdd02e9451da4e&amp;ex_m=81%2C138%2C121%2C15%2C114%2C56%2C37%2C115%2C62%2C55%2C126%2C70%2C10%2C80%2C23%2C109%2C100%2C60%2C63%2C108%2C125%2C6%2C2%2C3%2C5%2C88%2C4%2C71%2C79%2C128%2C129%2C200%2C150%2C50%2C205%2C202%2C203%2C42%2C163%2C22%2C59%2C209%2C208%2C152%2C25%2C49%2C7%2C52%2C75%2C76%2C77%2C82%2C104%2C24%2C21%2C107%2C103%2C102%2C122%2C61%2C124%2C47%2C123%2C38%2C105%2C48%2C97%2C34%2C190%2C192%2C160%2C18%2C19%2C20%2C12%2C13%2C33%2C30%2C31%2C66%2C72%2C74%2C86%2C113%2C116%2C35%2C87%2C16%2C14%2C91%2C57%2C28%2C118%2C117%2C119%2C110%2C17%2C27%2C46%2C85%2C26%2C173%2C146%2C84%2C1%2C106%2C65%2C95%2C41%2C36%2C93%2C94%2C99%2C45%2C11%2C101%2C92%2C53%2C40%2C43%2C0%2C78%2C127%2C98%2C9%2C96%2C249%2C188%2C136%2C176%2C169%2C8%2C44%2C73%2C51%2C120%2C54%2C90%2C69%2C68%2C39%2C111%2C67%2C64%2C58%2C89%2C83%2C32%2C112%2C29%2C130" async=""></script>
+<script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'UA-145793735-2', { 'optimize_id': 'GTM-WNSJ56R'});
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MSRQ44BX');</script>
+<script src="//cdn-public.eemusicclass.com/mcdn/jquery-3.4.1.min.js" crossorigin="anonymous"></script>
+<script src="//cdn-public.eemusicclass.com/mcdn/jquery-ui-1.12.1/jquery-ui.min.js" crossorigin="anonymous"></script>
+<script src="//cdn-public.eemusicclass.com/mcdn/bootstrap-4.6.2-dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script>
+var alertType;
+
+function openAlert(text,title,type,closedelay) {
+    if (typeof(closedelay)=='undefined') {
+        closedelay = 3500;
+    }
+    console.log(closedelay);
+    if (typeof(type)=='undefined') {
+        type = 'default';
+    }
+    if (typeof(title)=='undefined') {
+        title = '';
+    }
+    alertType=type;
+    $("#systemalert").addClass('alert-'+type);
+    $("#systemalert-message").html(text);
+    if (title!='') {
+        $("#systemalert-title").removeClass('d-none');
+        $("#systemalert-title").html(title);
+    } else {
+        $("#systemalert-title").addClass('d-none');
+    }
+    $("#systemalert-message").html(text);
+    $("#systemalert").addClass(type);   
+    $("#systemalert").css('opacity', '0.0');
+    $("#systemalert").removeClass('d-none');
+    
+    $("#systemalert").animate({
+        opacity: 1.0
+    }, 250, function () {
+        window.setTimeout("closeAlert();", closedelay);
+    });
+}
+</script>
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '856971718036349');
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none" 
+       src="https://www.facebook.com/tr?id=your-pixel-id-g"> 
+</noscript>
+<a class="nav-link text-success btn btn-sm border border-success p-2 ml-1 mt-1 mt-lg-0" href="/login/" onclick="trackClickEvent('Site Nav Click','Top Nav','Login');">Login</a>
+<form class="text-center" style="color: #757575;" action="/login/execute" method="post">
+    <input type="text" placeholder="Email" name="login" id="materialLoginFormLogin" required="" class="form-control">
+    <input type="password" placeholder="Password" name="password" id="materialLoginFormPassword" required="" class="form-control">
+    <button class="btn btn-outline-info btn-rounded btn-block" type="submit">Sign in</button>
+</form>
+<a href="/login/forgot">Forgot your password?</a>
+<a href="/policy" class="small text-white">Terms and Policies</a>

@@ -1,0 +1,214 @@
+<html dir="LTR"><head id="Head1"><title>
+	Sign In
+</title>
+    <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DBIsSQ0s2djD_akThoRUDeHa/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-1WKYge3dK2/UTDzhSp5yz67wCBmi0z81tX6M3swiQAxIbgepbnchtTZFPr6x5sGi"></script>
+    <script src="https://www.google.com/recaptcha/api.js?render=6LcCbKccAAAAAHV3xrw5JbNlfMTq4qatX_wO5y42"></script>
+    <script type="text/javascript">
+        var gToken = '';
+        var useRecaptcha = 'N';
+        // ... (省略部分代码)
+    </script>
+<body bgcolor="#FFFFFF">
+    <center>
+        <form method="post" action="./" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTExODYxMDQ3ODNkZFd2IvuJckmb97Uz8Y2t+2RteUJ4YM9sxfU7VAwGB/Y6">
+</div>
+        <br>
+        <img src="images/sso_header.jpg"><br>
+        <br>
+        <font class="OraInstructionText">Enter your assigned <strong>Network/Portal</strong>
+            user name and password to log in</font>
+        <br>
+        <br>
+        <div id="PasswordSection" style="overflow: hidden;height:250px; ">
+            <table border="0" summary="">
+                <tbody><tr>
+                    <td id="c2" align="RIGHT">
+                        <label for="c2">
+                            <font class="OraFieldText">User Name</font></label>
+                    </td>
+                    <td headers="c2">
+                        <input name="TextBox_Username" type="text" maxlength="25" size="20" id="TextBox_Username">
+                    </td>
+                </tr>
+                <tr id="row_CurrentPassword">
+	<td id="c3" align="RIGHT">
+                        <font class="OraFieldText">
+                            <span id="Label_Password">Password</span></font>
+                    </td>
+	<td headers="c3">
+                        <input name="TextBox_Password" type="password" maxlength="25" id="TextBox_Password">
+                    </td>
+</tr>
+                <tr>
+                    <td id="c5">
+                        &nbsp;
+                    </td>
+                    <td headers="c5" align="left">
+                        <font class="OraFieldText">
+                            <input type="submit" name="Button_Signin" value="Login" onclick="if (!validate_login() ) return(false);" id="Button_Signin">
+                            <input type="button" name="p_request" value="Cancel" onclick="javascript:document.location.href = 'https://www.thomasbusonline.com/default.aspx'">
+                        </font>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center">
+                        <br>
+                        <a href="#" onclick="$('#TextBox_UserName1').val($('#TextBox_Username').val());show_modalForm($('#modalPasswordReset1'), $('#TextBox_UserName1'));return false;" style="font-family: Arial; font-size: smaller">Reset Password</a> &nbsp; &nbsp;
+                        &nbsp; &nbsp; <a href="#" onclick="$('#TextBox_ResetUser').val($('#TextBox_Username').val());show_modalForm($('#modalPasswordReset'), $('#TextBox_ResetUser'));return false;" style="font-family: Arial; font-size: smaller">Forgot Password</a>
+                    </td>
+                </tr>
+            </tbody></table>
+        </div>
+        <img src="images/sso_footer.gif">
+        <br>
+        <font class="OraCopyright">Unauthorized use of this site is prohibited and may subject
+            you to civil and criminal prosecution.</font>
+        <table id="modalPasswordReset" class="modal_window" cellpadding="30">
+            <tbody><tr valign="middle" align="center">
+                <td class="OraFieldText">
+                    <hr>
+                    <div style="text-align: center; width: 400px;">
+                        <b>Enter your user name to reset your password. An automated email will be sent with
+                            your login credentials to access the Thomas Built Portal.</b></div>
+                    <hr>
+                    <p style="text-align: center">
+                        <table>
+                            <tbody><tr>
+                                <td>
+                                        <label> <font class="OraFieldText">User Name</font></label>
+                                </td>
+                                <td>
+                                        <input name="TextBox_ResetUser" type="text" maxlength="25" size="20" id="TextBox_ResetUser">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td> 
+                                </td>
+                                <td>
+		                    <input type="submit" name="Button_PasswordReset" value="Forgot Password" onclick="if(!ForgotPassword()) return (false);" id="Button_PasswordReset">&nbsp;&nbsp;
+                                    <input type="button" value="Cancel" onclick="close_modal();Reset_ForgotPasswordModal() ; return false;">
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </p>
+                </td>
+            </tr>
+        </tbody></table>
+        <table id="modalPasswordReset1" class="modal_window" cellpadding="30">
+            <tbody><tr valign="middle" align="center">
+                <td class="OraFieldText">
+                    <br>
+                    <br>
+                    <hr>
+                    <div style="text-align: center; background: rgba(0, 0, 0, 0.0); width: 500px;">
+                        <b>Enter your user name and old password to reset password. You also have to enter new
+                            password and confirm password. After successful password change, use your new password
+                            to access the Thomas Built Portal.</b></div>
+                    <hr>
+                    <div id="DivResetPasswordSection">
+                        <table border="0" summary="">
+                            <tbody><tr>
+                                <td id="Td1" align="RIGHT">
+                                    <label for="c2">
+                                        <font class="OraFieldText">User Name</font></label>
+                                </td>
+                                <td headers="c2">
+                                    <input name="TextBox_UserName1" type="text" maxlength="25" size="20" id="TextBox_UserName1">
+                                </td>
+                            </tr>
+                            <tr id="Tr1">
+	<td id="Td2" align="RIGHT">
+                                    <label for="c2">
+                                        <font class="OraFieldText">Current Password</font></label>
+                                </td>
+	<td headers="c3">
+                                    <input name="TextBox_CurrentPassword1" type="password" maxlength="25" id="TextBox_CurrentPassword1">
+                                </td>
+</tr>
+                            <tr>
+                                <td id="Th1" align="RIGHT">
+                                    <label for="c3">
+                                        <font class="OraFieldText">New Password</font></label>
+                                </td>
+                                <td>
+                                    <input name="TextBox_NewPassword" type="password" maxlength="25" id="TextBox_NewPassword">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="RIGHT">
+                                    <label for="c3">
+                                        <font class="OraFieldText">Confirm Password</font></label>
+                                </td>
+                                <td>
+                                    <input name="TextBox_ConfirmPassword" type="password" maxlength="25" id="TextBox_ConfirmPassword">
+                                </td>
+                            </tr>
+                        </tbody></table>
+                    </div>
+                    <p style="text-align: center">
+                        <input type="submit" name="Button_ResetPassword" value="Reset Password" onclick="if (!validate_resetpass() ) return(false);" id="Button_ResetPassword">&nbsp;&nbsp;&nbsp;
+                        <input type="button" value="Cancel" onclick="ClearResetPassword();close_modal(); return false;"></p>
+                    <p style="text-align: center">
+                        </p><div id="Div1">
+                            <hr>
+                            <table style="border-style: none; background-color: transparent; border-width: inherit;
+                                border-color: Gray;width:90%" border="0" class="OraHintText">
+                                <tbody><tr>
+                                    <td>
+                                        <b>Password composition</b>
+                                    </td>
+                                    <td>
+                                        <b>Further password rules</b>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        1 upper-case letter as a minimum
+                                    </td>
+                                    <td>
+                                        10 characters as a minimum
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        1 lower-case letter as a minimum
+                                    </td>
+                                    <td>
+                                        25 characters as a maximum
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        1 digit as a minimum
+                                    </td>
+                                    <td>
+                                        Password was correctly repeated
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        1 special character
+                                        <br>
+                                        ~!@#$%&amp;'-+:;=?_() as a minimum
+                                    </td>
+                                    <td>
+                                        New password should be different than your last 12 passwords<br> 
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                            <hr>
+                        </div>
+                    <p></p>
+                </td>
+            </tr>
+        </tbody></table>
+	<div id="modalMask" class="ui-widget-overlay">
+        	<div class="ui-widget-shadow">
+        	</div>
+    	</div>
+    </center>
+</form>
+</body></html>

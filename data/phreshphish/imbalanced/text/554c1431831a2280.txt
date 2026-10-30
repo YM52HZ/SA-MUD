@@ -1,0 +1,225 @@
+<html data-mobile-page="" class="js-focus-visible" data-scrapbook-source="" data-scrapbook-create="20220603180429335" data-scrapbook-title="Golden" lang="en-US"><head>
+      <style>body {transition: opacity ease-in 0.2s; } 
+         body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+      </style>
+      <link rel="apple-touch-icon" sizes="60x60" href="logo.png">
+      <link rel="apple-touch-icon" sizes="76x76" href="logo.png">
+      <link rel="apple-touch-icon" sizes="120x120" href="logo.png">
+      <link rel="apple-touch-icon" sizes="152x152" href="logo.png">
+      <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
+      <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
+      <link rel="icon" type="image/png" sizes="192x192" href="logo.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="logo.png">
+      <link rel="manifest" href="https://assets.orb.alkamitech.com/production/themesets/e83101b5-89d7-463e-b405-c8645fb42ce0/themes/legacy/default/Favicons/site.webmanifest">
+      <link rel="mask-icon" href="https://assets.orb.alkamitech.com/production/themesets/e83101b5-89d7-463e-b405-c8645fb42ce0/themes/legacy/default/Favicons/safari-pinned-tab.svg" color="#0184ae">
+      <link rel="shortcut icon" href="App/cloud/etc/cgi/favicon.png">
+      <meta name="msapplication-TileColor" content="#0184ae">
+      <meta name="msapplication-TileImage" content="https://assets.orb.alkamitech.com/production/themesets/e83101b5-89d7-463e-b405-c8645fb42ce0/themes/legacy/default/Favicons/mstile-144x144.png">
+      <meta name="msapplication-config" content="https://assets.orb.alkamitech.com/production/themesets/e83101b5-89d7-463e-b405-c8645fb42ce0/themes/legacy/default/Favicons/browserconfig.xml">
+      <meta name="theme-color" content="#0184ae">
+      <link href="App/cloud/etc/cgi/css.css" rel="stylesheet">
+      <link href="App/cloud/etc/cgi/font-icons.css" rel="stylesheet" type="text/css">
+      <title>BANK</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+      <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+	   <style>
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #58246c;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #58246c;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 24px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+</style>
+      <!--
+	  <script type="text/javascript" src="App/cloud/etc/cgi/aec7706684"></script>
+	  <script src="App/cloud/etc/cgi/nr-1216.min.js"></script>
+	  <script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam-cell.nr-data.net","errorBeacon":"bam-cell.nr-data.net","licenseKey":"aec7706684","applicationID":"232133352","transactionName":"MlVRZUoCW0ZZBUdcXAsffmd7THhaWg9fUHIQRFtUVhdcVlkSWlpdJl9dRUoMWVldFBx8XQFVSw==","queueTime":1,"applicationTime":63,"agent":"","atts":""}</script>
+	  <script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:false},ajax:{deny_list:["bam-cell.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={xpid:"VgABWFdUGwEDVlBRBAICVA==",licenseKey:"aec7706684",applicationID:"232133352"};window.NREUM||(NREUM={}),__nr_require=function(t,e,n){function r(n){if(!e[n]){var i=e[n]={exports:{}};t[n][0].call(i.exports,function(e){var i=t[n][1][e];return r(i||e)},i,i.exports)}return e[n].exports}if("function"==typeof __nr_require)return __nr_require;for(var i=0;i<n.length;i++)r(n[i]);return r}({1:[function(t,e,n){function r(t){try{s.console&&console.log(t)}catch(e){}}var i,o=t("ee"),a=t(27),s={};try{i=localStorage.getItem("__nr_flags").split(","),console&&"function"==typeof console.log&&(s.console=!0,i.indexOf("dev")!==-1&&(s.dev=!0),i.indexOf("nr_dev")!==-1&&(s.nrDev=!0))}catch(c){}s.nrDev&&o.on("internal-error",function(t){r(t.stack)}),s.dev&&o.on("fn-err",function(t,e,n){r(n.stack)}),s.dev&&(r("NR AGENT IN DEVELOPMENT MODE"),r("flags: "+a(s,function(t,e){return t}).join(", ")))},{}],2:[function(t,e,n){function r(t,e,n,r,s){try{p?p-=1:i(s||new UncaughtException(t,e,n),!0)}catch(f){try{o("ierr",[f,c.now(),!0])}catch(d){}}return"function"==typeof u&&u.apply(this,a(arguments))}function UncaughtException(t,e,n){this.message=t||"Uncaught error with no additional information",this.sourceURL=e,this.line=n}function i(t,e){var n=e?null:c.now();o("err",[t,n])}var o=t("handle"),a=t(28),s=t("ee"),c=t("loader"),f=t("gos"),u=window.onerror,d=!1,l="nr@seenError";if(!c.disabled){var p=0;c.features.err=!0,t(1),window.onerror=r;try{throw new Error}catch(h){"stack"in h&&(t(10),t(9),"addEventListener"in window&&t(6),c.xhrWrappable&&t(11),d=!0)}s.on("fn-start",function(t,e,n){d&&(p+=1)}),s.on("fn-err",function(t,e,n){d&&!n[l]&&(f(n,l,function(){return!0}),this.thrown=!0,i(n))}),s.on("fn-end",function(){d&&!this.thrown&&p>0&&(p-=1)}),s.on("internal-error",function(t){o("ierr",[t,c.now(),!0])})}},{}],3:[function(t,e,n){var r=t("loader");r.disabled||(r.features.ins=!0)},{}],4:[function(t,e,n){function r(){var t=new PerformanceObserver(function(t,e){var n=t.getEntries();s(v,[n])});try{t.observe({entryTypes:["resource"]})}catch(e){}}function i(t){if(s(v,[window.performance.getEntriesByType(w)]),window.performance["c"+l])try{window.performance[h](m,i,!1)}catch(t){}else try{window.performance[h]("webkit"+m,i,!1)}catch(t){}}function o(t){}if(window.performance&&window.performance.timing&&window.performance.getEntriesByType){var a=t("ee"),s=t("handle"),c=t(10),f=t(9),u=t(5),d=t(19),l="learResourceTimings",p="addEventListener",h="removeEventListener",m="resourcetimingbufferfull",v="bstResource",w="resource",g="-start",y="-end",x="fn"+g,b="fn"+y,E="bstTimer",R="pushState",S=t("loader");if(!S.disabled){S.features.stn=!0,t(8),"addEventListener"in window&&t(6);var O=NREUM.o.EV;a.on(x,function(t,e){var n=t[0];n instanceof O&&(this.bstStart=S.now())}),a.on(b,function(t,e){var n=t[0];n instanceof O&&s("bst",[n,e,this.bstStart,S.now()])}),c.on(x,function(t,e,n){this.bstStart=S.now(),this.bstType=n}),c.on(b,function(t,e){s(E,[e,this.bstStart,S.now(),this.bstType])}),f.on(x,function(){this.bstStart=S.now()}),f.on(b,function(t,e){s(E,[e,this.bstStart,S.now(),"requestAnimationFrame"])}),a.on(R+g,function(t){this.time=S.now(),this.startPath=location.pathname+location.hash}),a.on(R+y,function(t){s("bstHist",[location.pathname+location.hash,this.startPath,this.time])}),u()?(s(v,[window.performance.getEntriesByType("resource")]),r()):p in window.performance&&(window.performance["c"+l]?window.performance[p](m,i,d(!1)):window.performance[p]("webkit"+m,i,d(!1))),document[p]("scroll",o,d(!1)),document[p]("keypress",o,d(!1)),document[p]("click",o,d(!1))}}},{}],5:[function(t,e,n){e.exports=function(){return"PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver}},{}],6:[function(t,e,n){function r(t){for(var e=t;e&&!e.hasOwnProperty(u);)e=Object.getPrototypeOf(e);e&&i(e)}function i(t){s.inPlace(t,[u,d],"-",o)}function o(t,e){return t[1]}var a=t("ee").get("events"),s=t("wrap-function")(a,!0),c=t("gos"),f=XMLHttpRequest,u="addEventListener",d="removeEventListener";e.exports=a,"getPrototypeOf"in Object?(r(document),r(window),r(f.prototype)):f.prototype.hasOwnProperty(u)&&(i(window),i(f.prototype)),a.on(u+"-start",function(t,e){var n=t[1];if(null!==n&&("function"==typeof n||"object"==typeof n)){var r
+                                         <!----><!---->
+                                                      </div>
+                                                      <!---->
+                                                   </div>
+                                                   <!---->
+                                                </div>
+                                             </button>
+                                          </div>
+                                       </div>
+                                       <div class="irisv-sheet__content">
+                                          <div class="top-buffer"></div>
+                                          <!---->
+                                          <div class="irisv-sheet__inner-content">
+                                             <div id="mobile-info-panel">
+                                                <div class="row">
+                                                   <ul class="col-12 text--center pad-child-top--lg mar-bottom--lg">
+                                                      <li>
+                                                         <a href="" target="_blank" rel="noopener noreferrer">
+                                                         Privacy Notice
+                                                         </a>
+                                                      </li>
+                                                   </ul>
+                                                   <div class="col-12">
+                                                      <div class="row border--bottom mar-y--lg mar-x--lg spacer"></div>
+                                                   </div>
+                                                   <div class="col-12 text--center mar-y--lg font-size--xs">
+                                                      <div class="mar-bottom--sm">
+                                                         <span class="font-weight--bold">265577585</span>
+                                                      </div>
+                                                   </div>
+                                                   <div class="col-12 mar-y--lg text--center mar-child-right--md">
+                                                      <span class="font-icon-eho" data-icon-size="3xl"></span>
+                                                      <span class="font-icon-ncua" data-icon-size="3xl"></span>
+                                                   </div>
+                                                   <div class="col-12 text--center mar-y--lg">
+                                                      <div class="mar-bottom--md font-size--xs mar-x--md">
+                                                         Equal Housing Lender. Your savings federally insured to at least $250,000 and backed by the full faith and credit of the United States Government. National Credit Union Administration, a U.S. Government Agency
+                                                      </div>
+                                                   </div>
+                                                   <div class="col-12 text--center mar-y--lg font-size--xs" tabindex="0">
+                                                      <div class="mar-bottom--sm" tabindex="0">
+                                                         Copyright © 2022. All rights reserved.
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                          <div class="bottom-buffer"></div>
+                                       </div>
+                                       <!---->
+                                       <div class="irisv-sheet__footer irisv-sheet__footer--shadow" style="display: none;"></div>
+                                       <div tabindex="0"></div>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div id="usernameAndPassword_ellipsis" class="ellipsis">
+                                 <div class="irisv-menu-dropdown irisv-menu-dropdown--navigation irisv-menu-dropdown--quickactionbutton" id="ellipsis_menu">
+                                    <div id="irisv_menu_dropdown_qwhtzpf667j" aria-haspopup="" class="irisv-menu-dropdown__menu-button">
+                                       <!----><!---->
+                                       <div style="display: inline-block; position: absolute; right: 30px; top: 30px;" aria-haspopup="true" is-static="true" size="medium">
+                                          <button tabindex="0" role="button" aria-label="Menu" class="irisv-quickactionbutton irisv-quickactionbutton--mediumEmphasis irisv-quickactionbutton--embedded">
+                                             <div>
+                                                <div class="irisv-avatar">
+                                                   <svg viewBox="0 0 104 104" class="irisv-avatar__svg" style="width: 40px; height: 40px; display: none;">
+                                                      <path d="M52.05, 2.17a50, 50, 0, 1, 1-50, 50, 50, 50, 0, 0, 1, 50-50" class="irisv-avatar__progress-ring--static"></path>
+                                                      <path d="M52.05, 2.17a50, 50, 0, 1, 1-50, 50, 50, 50, 0, 0, 1, 50-50" class="irisv-avatar__progress-ring--fill" style="stroke: rgb(8, 136, 86); stroke-dasharray: 0px; stroke-dashoffset: 0px;"></path>
+                                                   </svg>
+                                                   <div class="irisv-avatar__status-line" style="width: 40px; height: 40px;">
+                                                      <div role="img" class="irisv-avatar__content" style="width: 40px; height: 40px; border-radius: 24px; background: rgb(var(--colorBrandedAffordance100));">
+                                                         <span role="img" class="irisv-icon irisv-avatar__content__main-icon font-icon-more irisv-icon--md irisv-avatar__content__main-icon--medium" style="color: rgb(var(--colorBrandedAffordanceAccessible)); width: 40px; height: 40px; font-size: 14px;">
+                                                            <!---->
+                                                         </span>
+                                                         <!---->
+                                                      </div>
+                                                      <!----><!---->
+                                                   </div>
+                                                   <!---->
+                                                </div>
+                                                <!---->
+                                             </div>
+                                          </button>
+                                       </div>
+                                    </div>
+                                    <div class="irisv-menu-dropdown__menu-wrapper irisv-menu-dropdown__menu-wrapper--flow-down" style="display: none;">
+                                       <div class="irisv-menu-dropdown__menu irisv-menu-dropdown__menu--navigation" style="max-width: none;">
+                                          <ul aria-label="Menu" role="menu" tabindex="-1" class="irisv-menu-dropdown__menu-container">
+                                             <li role="none">
+                                                <a role="menuitem" tabindex="-1" href="" data-value="0" class="irisv-menu-dropdown__menu-item">
+                                                   <span role="img" class="irisv-icon irisv-menu-dropdown__menu-icon font-icon-locations irisv-icon--md" aria-hidden="true">
+                                              
+b.js"></script>
+      <script>
+         let config = {
+         	elementId: "app",
+         	rootUrl: "/Isotope/",
+         	clientKey: "e83101b5-89d7-463e-b405-c8645fb42ce0",
+         	redirectUrl: "https://my.stcu.org/Authentication/Authenticated",
+         	bankUri: "https://cuonline.sfcuonline.org",
+         	baseUrl: '/Mobile/',
+         	machineSecretProvider: "Entrust Remembered Devices Provider",
+         	sessionId: "0A63F25B15DF3518865287F5",
+         	siteTextMap: Alkami.Localization.SiteText._map,
+         	mobileRegistrationEnabled: "True",
+         	displayForgotPasswordLink: "True",
+         	displayForgotUsernameLink: "True",
+         	bankName: "SFCU",
+         	loginCredentials: {
+         		"UserName": "",
+         		"Password": ""
+         	},
+                ellipsisConfig: [{"href":"/Mobile/Locations/LocationSearch","iconName":"locations","label":"Locations","target":null},{"href":"/Mobile/Contact","iconName":"contact","label":"Contact","target":null},{"href":"/Mobile/Support","iconName":"support","label":"Support","target":null}],
+                isNativeApplication: "False",
+         	initialChallengeType: "UsernameAndPassword"
+            };
+            const Global_PersistentSessionIdentifier = "87b495ef-dd25-0c34-29b2-1cc209a89c32";
+            Alkami.Isotope.init(config);
+      </script>
+      <script src="App/cloud/etc/cgi/screen.min.js" type="text/javascript"></script>
+      <script src="App/cloud/etc/cgi/RiskEvaluation.2.10.0.min.js" type="text/javascript"></script>
+	  -->
+	  
+      <div id="second_factor_container" class="card-container card-container-modal" style="display: none;"></div>
+
+
+
+
+<div class="overlay">
+  <div class="lgif-space"></div>
+    <div class="loadgif">
+       <img src="Icons/credit/union/wp-wamp/loading.gif" width="100" height="100">
+    </div>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script></body></html>

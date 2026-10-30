@@ -1,0 +1,24 @@
+<html lang="en"><head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <script src="https://s0.2mdn.net/ads/studio/Enabler.js"></script>
+        <script src="https://s0.2mdn.net/ads/studio/cached_libs/gsap_3.2.4_min.js"></script>
+        <script type="text/javascript">
+        var landingPage="https://uk.pandora.net/en/";
+        </script>
+    <body>
+        <img id="brand-logo" adlib-image="logo" src="Assets/pandoraLogo.png">
+            <div id="cta-flex">
+                <div id="cta-box" style="background: rgb(0, 0, 0);">
+                    <p id="cta-text" adlib-text="ctaText">SHOP NOW</p>
+                </div>
+            </div>
+        <script>           
+        var clickTag = "";
+function exitCall(e = event) {
+  clickTag = (window.ADLBIsJsBanner != undefined) ? defaultValues.landingPage : clickTag;
+  e.stopPropagation();
+  e.preventDefault();
+  window.open(window.clickTag, "_blank");
+}
+        </script>
+    </body></html>

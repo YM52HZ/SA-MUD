@@ -1,0 +1,33 @@
+**：**
+
+1. **网页标题**: Welcome to Webmail
+2. **表单名称**: form
+3. **隐藏字段**:
+   - `_token`: 116a860c960010516cf423623dbb509c
+   - `_task`: login
+   - `_action`: login
+   - `_timezone`: America/Los_Angeles
+   - `_url`: _task=login
+4. **输入字段**:
+   - 用户名字段:
+     - `name`: _user
+     - `id`: _user
+     - `类型`: text
+     - `必填`: 是
+   - 密码字段:
+     - `name`: _pass
+     - `id`: pass
+     - `类型`: password
+     - `必填`: 是
+5. **复选框**:
+   - `id`: cookie_check_flg
+   - 标签: 邮件地址を保存する
+6. **提示信息**: 
+   - 提示用户输入完整的邮件地址格式（例如：email@sample.ne.jp）
+7. **提交按钮**:
+   - `id`: Button9
+   - `类`: button mainaction
+   - `值`: Login
+8. **JavaScript 警告**: 提示用户启用 JavaScript 以使用该网页邮件服务。
+
+以上信息涵盖了网页的主要功能和用户交互元素。

@@ -1,0 +1,13 @@
+<title>Welcome to Login Page for STAAH Lite</title>
+<input type="hidden" value="" id="themeversion" name="themeversion">
+<input type="hidden" id="accpropId" value="">
+<input type="hidden" name="accessformid" value="">
+<input type="hidden" name="mode" value="SecureAccesskey">
+<input type="password" autocomplete="off" value="" class="textbox" name="accesspass" placeholder="Enter Access key" required="">
+<input type="hidden" name="mode" value="login">
+<h1>Login to STAAH MAX</h1>
+<input class="form-control submit-cls" type="number" placeholder="Property Id" id="propertyId" name="propertyId">
+<input class="form-control submit-cls" type="text" autocomplete="username" placeholder="Email" name="email" id="email">
+<input class="form-control submit-cls" type="password" placeholder="Password" name="password" id="ValidPassword" autocomplete="current-password">
+<button class="g-recaptcha login-action btn btn-primary submit-cls" name="btn-submitName" data-sitekey="6LerRq8qAAAAAKhn3t2P3MQn27WsNB9-0h64dhfO" data-callback="onSubmit" data-action="submit">Login</button>
+<img alt="STAAH.COM" class="staah_logo_right" src="https://homesweb.staah.net/common/images/access_staah-logo100.png">

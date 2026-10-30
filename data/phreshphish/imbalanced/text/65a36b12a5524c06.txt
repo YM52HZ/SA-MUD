@@ -1,0 +1,33 @@
+<title>
+	東洋工業 WEB発注システム（発注）
+</title>
+<form name="aspnetForm" method="post" action="./Timeout.aspx" onsubmit="javascript:return WebForm_OnSubmit();" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_cph1_btnLogin')" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTI2NjgwNjE5MQ8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWAgIDD2QWAmYPZBYEAgEPZBYCAgEPZBYKAgMPDxYCHgdWaXNpYmxlaGRkAgUPFgIfAWhkAgcPDxYCHwFoZGQCCQ8WAh8BaGQCCw8WAh8BaGQCAw8WAh4Fc3R5bGUFDHdpZHRoOjg1MHB4OxYEAgMPFgIfAWhkAgUPZBYCAh0PDxYCHgRUZXh0ZWRkZKYVSN0wSu/JjbdJamFVfJUh+OKj1/CxgfDup65JFAMX">
+</div>
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="A1EB78AA">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAzEK7rLI35/gFchdvzzKuRxWUoC71/9ny0Ivr5+jJxxKMm8hd7PvasQAPL0TjIJnyIfLunNCHDB42R8YpHZ5B3wrar/mB8b63Pxo+ml1eiO7ocNF9ENRMuIt6bypytJkzC0tRS5Ct7smasCd0YpaV1paazq1YmfwvExTfeIVsjgBLbDFcywG5YNEsccyIV0yvTqh5xQwLL2r7crtWl6GfVPgBLZQfpnl5h6eBskIzOJEpwfaBHRfOVSo+z/NoHvWN/+O91jUkjGYiC62jYRfFxiAs5Y5oLZL/SzJJsslNNQtg==">
+</div>
+<div class="input">
+                <label for="txtStoreCd" data-hb-header="">
+                    代理店コード
+                </label>
+                <input name="ctl00$cph1$txtStoreCd" type="text" maxlength="10" id="ctl00_cph1_txtStoreCd" tabindex="1001" class="store_cd" onfocus="this.select();" style="font-family:ＭＳ Ｐゴシック;">
+                <label for="txtUserCd" data-hb-header="">
+                    担当者コード
+                </label>
+                <input name="ctl00$cph1$txtUserCd" type="text" maxlength="10" id="ctl00_cph1_txtUserCd" tabindex="1002" class="user_cd" onfocus="this.select();" style="font-family:ＭＳ Ｐゴシック;">
+                <label for="txtPass" data-hb-header="">
+                    パスワード 
+                </label>
+                <input name="ctl00$cph1$txtPass" type="password" maxlength="10" id="ctl00_cph1_txtPass" tabindex="1003" class="pass" onfocus="this.select();" style="font-family:ＭＳ Ｐゴシック;">
+            </div>
+            <div class="buttonOuter">
+                <div class="buttonContainer">
+                    <input type="submit" name="ctl00$cph1$btnIndex" value="ログイン画面へ" id="ctl00_cph1_btnIndex" tabindex="1005" style="font-family:ＭＳ Ｐゴシック;height:25px;width:130px;">
+                    <input type="submit" name="ctl00$cph1$btnLogin" value="ログイン" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$cph1$btnLogin&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ctl00_cph1_btnLogin" tabindex="1004" style="font-family:ＭＳ Ｐゴシック;height:25px;width:130px;">
+                </div>
+            </div>

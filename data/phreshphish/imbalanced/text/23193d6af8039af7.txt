@@ -1,0 +1,172 @@
+<html><head>
+    
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"><script async="" src="//www.google-analytics.com/analytics.js"></script><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"2a77a927dd","applicationID":"711075322","transactionName":"Yl1WMkZVXBdTAEcPX1sXeTB3G34LVQpdSXlbXFEeG09RBUYGVAlCTEUbHUBNQgFPTEgWXFRWfQJJ","queueTime":0,"applicationTime":121,"agent":"","atts":""}</script><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"2a77a927dd",applicationID:"711075322"};;/*! For license information please see nr-loader-rum-1.295.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={122:(e,t,r)=>{"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):"object"==typeof e[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},555:(e,t,r)=>{"use strict";r.d(t,{D:()=>o,f:()=>s});var n=r(384),i=r(122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}const o=e=>(0,i.a)(e,a)},324:(e,t,r)=>{"use strict";r.d(t,{F3:()=>i,Xs:()=>a,xv:()=>n});const n="1.295.0",i="PROD",a="CDN"},154:(e,t,r)=>{"use strict";r.d(t,{OF:()=>c,RI:()=>i,WN:()=>d,bv:()=>a,gm:()=>s,mw:()=>o,sb:()=>u});var n=r(863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),u=c&&"undefined"==typeof SharedWorker,d=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)())},241:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(154);const i="newrelic";function a(e={}){try{n.gm.dispatchEvent(new CustomEvent(i,{detail:e}))}catch(e){}}},687:(e,t,r)=>{"use strict";r.d(t,{Ak:()=>u,Ze:()=>f,x3:()=>d});var n=r(241),i=r(836),a=r(606),s=r(860),o=r(646);const c={};function u(e,t){const r={staged:!1,priority:s.P3[t]||0};l(e),c[e].get(t)||c[e].set(t,r)}function d(e,t){e&&c[e]&&(c[e].get(t)&&c[e].delete(t),p(e,t,!1),c[e].size&&g(e))}function l(e){if(!e)throw new Error("agentIdentifier required");c[e]||(c[e]=new Map)}function f(e="",t="feature",r=!1){if(l(e),!e||!c[e].get(t)||r)return p(e,t);c[e].get(t).staged=!0,g(e)}function g(e){const t=Array.from(c[e]);t.every((([e,t])=>t.staged))&&(t.sort(((e,t)=>e[1].priority-t[1].priority)),t.forEach((([t])=>{c[e].delete(t),p(e,t)})))}function p(e,t,r=!0){const s=e?i.ee.get(e):i.ee,c=a.i.handlers;if(!s.aborted&&s.backlog&&c){if((0,n.W)({agentIdentifier:e,type:"lifecycle",name:"drain",feature:t}),r){const e=s.backlog[t],r=c[t];if(r){for(let t=0;e&&t<e.length;++t)m(e[t],r);Object.entries(r).forEach((([e,t])=>{Object.values(t||{}).forEach((t=>{t[0]?.on&&t[0]?.context()instanceof o.y&&t[0].on(e,t[1])}))}))}}s.isolatedBacklog||delete c[t],s.backlog[t]=null,s.emit("drain-"+t,[])}}function m(e,t){var r=e[1];Object.values(t[r]||{}).forEach((t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}}))}},836:(e,t,r)=>{"use strict";r.d(t,{P:()=>o,ee:()=>c});var n=r(384),i=r(990),a=r(646),s=r(607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach((e=>{e.apply(o,r)}));var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach((([e,n])=>{s[n]=t,t in r||(r[t]=[])}))},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach((e=>{delete f.backlog[e]}))},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,(()=>new a.y(o))):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c)},646:(e,t,r)=>{"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},908:(e,t,r)=>{"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},606:(e,t,r)=>{"use strict";r.d(t,{i:()=>a});var n=r(908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},878:(e,t,r)=>{"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},607:(e,t,r)=>{"use strict";r.d(t,{W:()=>n});const n=(0,r(566).bz)()},566:(e,t,r)=>{"use strict";r.d(t,{LA:()=>o,bz:()=>s});var n=r(154);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function a(e,t){return e?15&e[t]:16*Math.random()|0}function s(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),i.split("").map((e=>"x"===e?a(t,r++).toString(16):"y"===e?(3&a()|8).toString(16):e)).join("")}function o(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,i=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(a(r,i++).toString(16));return s.join("")}},614:(e,t,r)=>{"use strict";r.d(t,{BB:()=>s,H3:()=>n,g:()=>u,iL:()=>c,tS:()=>o,uh:()=>i,wk:()=>a});const n="NRBA",i="SESSION",a=144e5,s=18e5,o={STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},c={SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},u={OFF:0,FULL:1,ERROR:2}},863:(e,t,r)=>{"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944:(e,t,r)=>{"use strict";r.d(t,{R:()=>i});var n=r(241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({agentIdentifier:null,drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},701:(e,t,r)=>{"use strict";r.d(t,{B:()=>a,t:()=>s});var n=r(241);const i=new Set,a={};function s(e,t){const r=t.agentIdentifier;a[r]??={},e&&"object"==typeof e&&(i.has(r)||(t.ee.emit("rumresp",[e]),a[r]=e,i.add(r),(0,n.W)({agentIdenti
+rops="{&quot;footerDataUrl&quot;:&quot;/rplink/account/sharedapi/footerdata&quot;}"><footer class="asc-footer ee-footer"><div class="asc-footer-foot"><div class="asc-footer-copy"><div><p>Ascensus, LLC provides administrative and recordkeeping services. It is not a broker-dealer or an investment advisor and does not provide tax, legal, or accounting services. Ascensus<sup>®</sup>&nbsp;and the Ascensus logo are trademarks of Ascensus, LLC. All Rights Reserved.</p>
+<p><a rel="noopener" href="https://www.ascensus.com/terms-and-conditions/" target="_blank">Terms and Conditions</a>&nbsp; |&nbsp; <a rel="noopener" href="https://www.ascensus.com/privacy-management/" target="_blank">Privacy Management</a> |&nbsp; <a rel="noopener" href="https://www.ascensus.com/security/" target="_blank">Security</a></p><p class="asc-footer-copyright">© 2025 Ascensus, LLC.</p></div></div></div></footer></div>
+
+    </div>
+        <div id="SessionTimer" data-remainingsessiontimeinms="900000" data-logouturl="/rplink/account/logout"></div>
+    
+
+
+<script src="/rplink/account/assets/js/dfp.min.js"></script>
+<script src="/rplink/account/assets/js/analytics-mvc.js"></script>
+<script src="/rplink/account/dist/client.bundle.js?v=1.0.641"></script>
+<script src="/rplink/account/dist/main.bundle.js?v=1.0.641"></script>
+<script src="/rplink/account/dist/runtime.bundle.js?v=1.0.641"></script>
+<script src="/rplink/account/dist/vendor.bundle.js?v=1.0.641"></script>
+
+<!-- GA4 - Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-SW87W3ECJE"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SW87W3ECJE');
+</script>
+
+<script type="text/javascript">
+    (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+            (i[r].q = i[r].q || []).push(arguments);
+        }, i[r].l = 1 * new Date(); a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m);
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-3129111-7', 'auto');
+    ga('send', 'pageview');
+
+    var urlArray = window.location.href.split('/');
+    var pageName = urlArray[urlArray.length-1].toLowerCase();
+    var pageName = pageName === 'index' ? 'login' : pageName;
+
+    // track time spent on individual pages
+    window.addEventListener('unload', function () {
+        var msOnPage = window.performance ? Math.round(performance.now()) : '';
+        if (msOnPage) {
+            ga('send', 'timing', 'Account Pages', 'timeOnPage', msOnPage, pageName);
+
+            gtag('event', 
+                'timing_complete',
+                {
+                    name: 'timeOnPage',
+                    value: msOnPage,
+                    event_category: 'Account Pages',
+                    event_label: pageName
+                });
+        }
+    });
+
+    (function () {
+        delegateEvent(document.body,
+            'click',
+            '[data-ga-category]',
+            function() {
+                var $target = this;
+                var category = $target.getAttribute('data-ga-category') || undefined;
+                var action = $target.getAttribute('data-ga-action') || undefined;
+                var label = $target.getAttribute('data-ga-label') || undefined;
+                var value = $target.getAttribute('data-ga-value') || undefined;
+
+                if (category && action) {
+                    ga('send', 'event', category, action, label, value);
+
+                    gtag('event',
+                        action,
+                        {
+                            event_category: category,
+                            event_label: label,
+                            value
+                        });
+                }
+            });
+
+        function delegateEvent(rootEl, eventName, selector, handler) {
+            rootEl.addEventListener(eventName, function (e) {
+                for (var target = e.target; target && target != this; target = target.parentNode) {
+                    if (matches(target, selector)) {
+                        handler.call(target, e);
+                        break;
+                    }
+                }
+            }, false);
+        }
+
+        function matches(el, selector) {
+            return (el.matches || el.matchesSelector || el.msMatchesSelector || el.webkitMatchesSelector).call(el, selector);
+        }
+    })();
+</script>
+
+<script type="text/javascript">
+    (function () {
+        window.fireflyAPI = {};
+        fireflyAPI.token = "d803501f-9dd6-458a-9939-4b989191066f";
+        fireflyAPI.serverHostUrl = "https://us.cobrowse.pega.com";
+
+        var script = document.createElement("script");
+        script.type = "text/javascript";
+        script.src = "https://us.cobrowse.pega.com/cobrowse/loadScripts";
+        script.async = true;
+        document.head.appendChild(script);
+    })();
+
+    window.onload = function () {
+        fireflyAPI.on('cobrowsingRequested',
+            function (evt) {
+                ga('send', 'event', 'CoBrowseSession', 'CoBrowseSessionRequested', 'CoBrowseStealth');
+
+                gtag('event',
+                    'CoBrowseSessionRequested',
+                    {
+                        event_category: 'CoBrowseSession',
+                        event_label: 'CoBrowseStealth'
+                    });
+            });
+
+        fireflyAPI.on('cobrowsingStarted',
+            function (evt) {
+                ga('send', 'event', 'CoBrowseSession', 'CoBrowseSessionStarted', 'CoBrowseStealth');
+
+                gtag('event',
+                    'CoBrowseSessionStarted',
+                    {
+                        event_category: 'CoBrowseSession',
+                        event_label: 'CoBrowseStealth'
+                    });
+            });
+    };
+
+    function startCoBrowse() {
+        fireflyAPI.startAPI();
+    }
+</script>
+
+    
+    <script type="text/javascript">
+        if (/[?&]/.test(location.search)) history.replaceState(null, null, "/rplink/account/login");
+        var dfp = getDeviceFingerprint();
+        document.getElementById("deviceFingerprint").value = JSON.stringify(dfp);
+        sessionStorage.setItem('ut-login-start', Date.now());
+        document.getElementById('login').addEventListener('click',
+            function () {
+                if (!document.getElementById("deviceFingerprint").value) {
+                     dfp = getDeviceFingerprint();
+                    document.getElementById("deviceFingerprint").value = JSON.stringify(dfp);
+                }
+            });
+    </script>
+
+
+    
+
+
+    <script>ReactDOM.hydrate(React.createElement(ReactComponents.WorkflowNavContainer, {"primaryButtonCaret":true,"primaryButtonSubmitEnabled":true,"primaryButtonUrl":"","primaryButtonText":"Next","primaryButtonAnalytics":"","secondaryButtonCaret":true,"secondaryButtonUrl":"","secondaryButtonText":""}), document.getElementById("react_0HNEV64HSTL1N"));
+ReactDOM.hydrate(React.createElement(ReactComponents.SponsorBanner, {"showSponsorBanner":false}), document.getElementById("react_0HNEV64HSTL1O"));
+</script>
+        <img src="https://d21y75miwcfqoq.cloudfront.net/d5d2ab48" style="position: absolute" referrerpolicy="”noreferrer-when-downgrade”">
+
+
+</body></html>

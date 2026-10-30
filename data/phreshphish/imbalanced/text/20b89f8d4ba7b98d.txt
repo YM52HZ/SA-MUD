@@ -1,0 +1,115 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Does-Robinhood-Have-24-Hour-Support-^Direct^Contact-2-2.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView" title="Show Thumbnails">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" title="Show Document Outline (double-click to expand/collapse all items)" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" title="Show Attachments" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" title="Show Layers (double-click to reset all layers to the default state)" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button" title="Find Current Outline Item">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 69px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer" title="Toggle Sidebar">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar" title="Find in Document">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false" title="Find" placeholder="Find in document…">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-previous-button" title="Find the previous occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-next-button" title="Find the next occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findEntireWord" tabindex="0">
+                        <label for="findEntireWord" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+                      </div>
+                    </div>
+
+                    <div id="findbarMessageContainer" class="toolbarHorizontalGroup" aria-live="polite">
+                      <span id="findResultsCount" class="toolbarLabel"></span>
+                      <span id="findMsg" class="toolbarLabel"></span>
+                    </div>
+                  </div>  <!-- findbar -->
+                </div>
+                <div class="toolbarHorizontalGroup hiddenSmallView">
+                  <button class="toolbarButton" type="button" id="previous" tabindex="0" data-l10n-id="pdfjs-previous-button" title="Previous Page" disabled="">
+                    <span data-l10n-id="
+ibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 53.1%; top: 18.74%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07453);" role="presentation" dir="ltr">extended</span><span style="left: 58.94%; top: 18.74%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 59.29%; top: 18.74%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07626);" role="presentation" dir="ltr">trading</span><br role="presentation"><span style="left: 4.75%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.06901);" role="presentation" dir="ltr">hours,</span><span style="left: 8.63%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 8.98%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07124);" role="presentation" dir="ltr">though</span><span style="left: 13.42%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 13.77%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08981);" role="presentation" dir="ltr">[A]833‑216‑2320[A]</span><span style="left: 26.27%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 26.62%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.0386);" role="presentation" dir="ltr">with</span><span style="left: 29.29%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 29.64%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.12754);" role="presentation" dir="ltr">some</span><span style="left: 33.19%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 33.55%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09276);" role="presentation" dir="ltr">limitations.</span><span style="left: 40.6%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 40.95%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08324);" role="presentation" dir="ltr">Robinhood</span><span style="left: 47.79%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 48.14%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09206);" role="presentation" dir="ltr">provides</span><span style="left: 53.54%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 53.89%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.03827);" role="presentation" dir="ltr">the</span><span style="left: 55.9%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 56.25%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.11075);" role="presentation" dir="ltr">24</span><span style="left: 57.85%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 58.21%; top: 21.1%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07521);" role="presentation" dir="ltr">Hour</span><br role="presentation"><span style="left: 4.75%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.06214);" role="presentation" dir="ltr">Market</span><span style="left: 9.18%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 9.54%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08981);" role="presentation" dir="ltr">[A]833‑216‑2320[A]</span><span style="left: 22.03%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr">,</span><span style="left: 22.31%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 22.67%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.09122);" role="presentation" dir="ltr">allowing</span><span style="left: 27.95%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 28.3%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07626);" role="presentation" dir="ltr">trading</span><span style="left: 32.73%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 33.09%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.10458);" role="presentation" dir="ltr">of</span><span style="left: 34.39%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 34.75%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.12621);" role="presentation" dir="ltr">select</span><span style="left: 38.55%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 38.9%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18579);" role="presentation" dir="ltr">stocks</span><span style="left: 43.1%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 43.46%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.08608);" role="presentation" dir="ltr">and</span><span style="left: 45.82%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 46.18%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif; transform: scaleX(1.24216);" role="presentation" dir="ltr">ETFs</span><span style="left: 49.37%; top: 23.47%; font-size: calc(var(--total-scale-factor) *12.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 49.73%; top: 23.47%; font-s

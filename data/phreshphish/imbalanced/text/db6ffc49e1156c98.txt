@@ -1,0 +1,62 @@
+<title>Mike Foley, Montgomery County Clerk of Courts</title>
+<img src="/Images/clerk_logo_new.png" class="img-fluid" alt="Logo">
+<a class="nav-link" href="/Default.cshtml">
+                            Home
+                        </a>
+<a class="dropdown-item" href="/ClerkOfCourts/About.cshtml">
+                                About
+                            </a>
+<a class="dropdown-item" href="/ClerkOfCourts/eFiling.cshtml">
+                                eFiling
+                            </a>
+<a class="dropdown-item" href="/ClerkOfCourts/PublicRecordStatement.cshtml">
+                                Public Record Statement
+                            </a>
+<a class="dropdown-item" href="/Forms.cshtml">
+                                Forms
+                            </a>
+<a class="dropdown-item" href="/ClerkOfCourts/RecordsRequest.cshtml">
+                                Court Records Request
+                            </a>
+<a class="dropdown-item" href="https://pro.mcohio.org/stats/" target="_blank">
+                                Case Statistics
+                            </a>
+<a class="dropdown-item" href="http://www.seconddistrictcoa.org" target="_blank">
+                                                Second District Court of Appeals Website
+                                            </a>
+<a class="dropdown-item" href="https://www.montcourt.oh.gov/" target="_blank">
+                                                Common Pleas Court General Division Website
+                                            </a>
+<a class="dropdown-item" href="https://www.montcourt.oh.gov/court-rules/" target="_blank">
+                                                Court Rules
+                                            </a>
+<a class="nav-link" href="https://www.courthousetoyou.com/" target="_blank">
+                            Help Center
+                        </a>
+<a href="https://efiling.mcohio.org" target="_blank" class="list-group-item list-group-item-action list-group-item-danger">eFILE NOW!</a>
+<a href="https://pay.montgomerycountyclerkoh.gov/" target="_blank" class="list-group-item list-group-item-action list-group-item-success">PAY ONLINE</a>
+<a href="https://bmvonline.dps.ohio.gov/bmvonline/auth/login?returnURL=%2Fbmvonline%2Fdxscheduling&amp;loginOptions=License&amp;loginOptions=Name&amp;loginOptions=DX&amp;loginOptions=OHID" target="_blank" class="list-group-item list-group-item-action list-group-item-info">SCHEDULE A DRIVING TEST</a>
+<button class="btn btn-primary" type="button" onclick="window.location.assign('https://pro.mcohio.org/pro');">I Agree</button>
+                <button class="btn btn-outline-danger ml-2" type="button" onclick="$('#DisclaimerModal').modal('hide');">Disagree</button>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            if (window.location.pathname.indexOf("Default.cshtml") > -1 || window.location.pathname.length == 1) {
+                $("#niHome").addClass("active");
+             }
+            else if (window.location.pathname.indexOf("Contact.cshtml") > -1) {
+                $("#niContact").addClass("active");
+            }
+            else if (window.location.href.indexOf("AutoTitle") > 0) {
+                $("#niAutoTitle").addClass("active");
+            }
+            else if (window.location.href.indexOf("Muni") > 0) {
+                $("#niMunicipalCourt").addClass("active");
+            }
+            else if (window.location.href.indexOf("Civil") > 0 || window.location.href.indexOf("Criminal") > 0 || window.location.href.indexOf("DomesticRelations") > 0 || window.location.href.indexOf("Garnishment") > 0 || window.location.href.indexOf("Legal/") > 0) {
+                $("#niLegal").addClass("active");
+            }
+            else
+                $("#niClerkOfCourts").addClass("active");
+
+        });
+    </script>

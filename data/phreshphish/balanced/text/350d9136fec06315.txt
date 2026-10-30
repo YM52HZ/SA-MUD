@@ -1,0 +1,333 @@
+<html lang="en"><head><style><!----> <!--?lit$885840382$-->.osano-cm-window{font-family:Helvetica,Arial,Hiragino Sans GB,STXihei,Microsoft YaHei,WenQuanYi Micro Hei,Hind,MS Gothic,Apple SD Gothic Neo,NanumBarunGothic,sans-serif;font-size:16px;font-smooth:always;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothingz:auto;display:block;left:0;line-height:1;position:absolute;top:0;width:100%;z-index:2147483638;--fade-transition-time:700ms;--slide-transition-time:400ms}.osano-cm-window--context_amp{height:100%}.osano-visually-hidden{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}.osano-cm-button{border-radius:.25em;border-style:solid;border-width:thin;cursor:pointer;flex:1 1 auto;font-size:1em;font-weight:700;line-height:1;margin:.125em;min-width:6em;padding:.5em .75em;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out}.osano-cm-button--type_icon{border-radius:50%;height:1em;line-height:0;min-width:1em;width:1em}.osano-cm-button:focus,.osano-cm-button:hover{outline:none}.osano-cm-close{border-radius:50%;border-style:solid;border-width:2px;box-sizing:content-box;cursor:pointer;height:20px;margin:.5em;min-height:20px;min-width:20px;order:0;outline:none;overflow:hidden;padding:0;width:20px;stroke-width:1px;justify-content:center;line-height:normal;text-decoration:none;transform:rotate(0deg);transition-duration:.2s;transition-property:transform,color,background-color,stroke,stroke-width;transition-timing-function:ease-out;z-index:2}.osano-cm-close:focus,.osano-cm-close:hover{transform:rotate(90deg);stroke-width:2px}.ccpa-opt-out-icon{display:flex;flex:1 1 auto}.ccpa-opt-out-icon svg{max-width:40px}.osano-cm-link{cursor:pointer;text-decoration:underline;transition-duration:.2s;transition-property:color;transition-timing-function:ease-out}.osano-cm-link:active,.osano-cm-link:hover{outline:none}.osano-cm-link:focus{font-weight:700;outline:none}.osano-cm-link--type_feature,.osano-cm-link--type_purpose,.osano-cm-link--type_specialFeature,.osano-cm-link--type_specialPurpose{cursor:help;display:block;-webkit-text-decoration:dashed;text-decoration:dashed}.osano-cm-link--type_denyAll{display:block;text-align:right}[dir=rtl] .osano-cm-link--type_denyAll{text-align:left}.osano-cm-link--type_vendor{display:block}.osano-cm-vendor-link{font-size:.75em}.osano-cm-list-item{margin:0}.osano-cm-list-item--type_term{border-top-style:solid;border-top-width:1px;font-size:.875rem;font-weight:400;margin-bottom:.25em;margin-top:.5em;padding:.5em .75rem 0;position:relative;top:-1px}.osano-cm-list-item--type_description{font-size:.75rem;font-weight:lighter;padding:0 .75rem}.osano-cm-list{list-style-position:outside;list-style-type:none;margin:0;padding:0}.osano-cm-list__list-item{text-indent:0}.osano-cm-list--type_description{margin:0 -1em}.osano-cm-list:first-of-type .osano-cm-list__list-item:first-of-type{border-top-width:0;margin-top:0;padding-top:0}.osano-cm-toggle{align-items:center;display:flex;flex-direction:row-reverse;justify-content:flex-start;margin:.25em 0;pointer-events:auto;position:relative}.osano-cm-toggle__label{margin:0 .5em 0 0}[dir=rtl] .osano-cm-toggle__label{margin:0 0 0 .5em}.osano-cm-toggle__switch{border-radius:14px;border-style:solid;border-width:2px;box-sizing:content-box;color:transparent;display:block;flex-shrink:0;height:18px;line-height:0;margin:0;position:relative;text-indent:-9999px;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out;width:40px}.osano-cm-toggle__switch:hover{cursor:pointer}.osano-cm-toggle__switch:after{border-radius:9px;border-width:0;height:18px;left:0;top:0;width:18px}.osano-cm-toggle__switch:before{border-radius:16px;border-width:2px;bottom:-6px;box-sizing:border-box;left:-6px;right:-6px;top:-6px}.osano-cm-toggle__switch:after,.osano-cm-toggle__switch:before{border-style:solid;content:"";margin:0;position:absolute;transform:translateX(0);transition-duration:.3s;transition-property:transform,left,border-color;transition-timing-function:ease-out}.osano-cm-toggle__switch:after:active,.osano-cm-toggle__switch:before:active{transition-duration:.1s}.osano-cm-toggle__switch:after:active{width:26px}.osano-cm-toggle__switch:before:active{width:34px}[dir=rtl] .osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}.osano-cm-toggle__input{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}[dir=rtl] .osano-cm-toggle__input{left:0;right:-10000px}.osano-cm-toggle__input:disabled{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch:after{background-color:transparent!important;border-bottom-width:2px;border-left-width:2px;border-radius:0;content:none;height:6px;left:3px;top:3px;transform:rotate(-45deg);transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{background-color:transparent!important;border-bottom-width:1px;border-radius:0;border-top-width:1px;content:none;height:0;left:-3px;top:7px;transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}[dir=rtl] .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:0;transform:translateX(0)}.osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{content:"";left:3px;top:3px;transform:rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{content:"";left:-1px;top:9px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{opacity:.3}.osano-cm-widget{background:none;border:none;bottom:12px;cursor:pointer;height:40px;opacity:.9;outline:none;padding:0;position:fixed;transition:transform .1s linear 0s,opacity .2s linear 0ms,visibility 0ms linear 0ms;visibility:visible;width:40px;z-index:2147483636}.osano-cm-widget--position_right{right:12px}.osano-cm-widget--position_left{left:12px}.osano-cm-widget:focus{outline:solid;outline-offset:.2rem}.osano-cm-widget:focus,.osano-cm-widget:hover{opacity:1;transform:scale(1.1)}.osano-cm-widget--hidden{opacity:0;visibility:hidden}.osano-cm-widget--hidden:focus,.osano-cm-widget--hidden:hover{opacity:0;transform:scale(1)}.osano-cm-dialog{align-items:center;box-sizing:border-box;font-size:1em;line-height:1.25;max-height:100vh;overflow:auto;padding:1.5em;position:fixed;transition-delay:0ms,0ms;transition-duration:.7s,0ms;transition-property:opacity,visibility;visibility:visible;z-index:2147483637}.osano-cm-dialog--hidden{opacity:0;transition-delay:0ms,.7s;visibility:hidden}.osano-cm-dialog--type_bar{box-sizing:border-box;display:flex;flex-direction:column;left:0;right:0}.osano-cm-dialog--type_bar .osano-cm-button{flex:none;margin:.125em auto;width:80%}@media screen and (min-widt
+on(e){if(!e&&!window._rollbarInitialized){for(var o,n,t=(r=r||{}).globalAlias||"Rollbar",a=window.rollbar,l=function(r){return new a(r)},i=0;o=window._rollbarShims[i++];)n||(n=o.handler),o.handler._swapAndProcessMessages(l,o.messages);window[t]=n,window._rollbarInitialized=!0}}}}]);
+      // End Rollbar Snippet
+    </script>
+
+    <!-- dataLayer for Google Tag Manager -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+    </script>
+
+    
+      
+
+      <!-- Google Tag Manager -->
+      <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KLLCZDX');</script>
+      <!-- End Google Tag Manager -->
+      
+      
+
+      
+
+      
+    
+
+    
+    
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+  <meta name="description" content="Get information about Burket-Truby Funeral Home in Oakmont, Pennsylvania. See reviews, pricing, contact info, answers to FAQs and more. Or send flowers directly to a service happening at Burket-Truby Funeral Home.">
+
+
+    <link rel="preload" as="font" type="font/woff2" href="https://everloved.com/static/fonts/lato/lato-v23-latin-300.716309aab2bc.woff2" crossorigin="">
+    <link rel="preload" as="font" type="font/woff2" href="https://everloved.com/static/fonts/lato/lato-v23-latin-regular.e1b3b5908c9c.woff2" crossorigin="">
+    <link rel="preload" as="font" type="font/woff2" href="https://everloved.com/static/fonts/lato/lato-v23-latin-700.de69cf9e514d.woff2" crossorigin="">
+    
+
+    <!-- SEO -->
+    
+      
+    
+
+    <!-- Our CSS -->
+    <link rel="stylesheet" href="https://everloved.com/static/css/core.f64f18eab9cb.css">
+    
+    
+  
+  <link rel="stylesheet" href="https://everloved.com/static/css/places.a5ea8ff39eb5.css">
+
+
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="https://everloved.com/static/apple-touch-icon.1ae9d9693629.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://everloved.com/static/favicon-32x32.178dfca24ff4.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://everloved.com/static/favicon-16x16.c50058e60eff.png">
+    <link rel="manifest" href="https://everloved.com/static/site.d8072523af1e.webmanifest">
+    <link rel="mask-icon" href="https://everloved.com/static/safari-pinned-tab.45f51be17113.svg" color="#7f465c">
+    <!-- <link rel="shortcut icon" href="https://everloved.com/static/favicon.38260adbd1e6.ico"> -->
+    <meta name="msapplication-TileColor" content="#7f465c">
+    <meta name="theme-color" content="#ffffff">
+
+    
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Burket-Truby Funeral Home", "address": {"@type": "PostalAddress", "streetAddress": "421 Allegheny Ave.", "addressLocality": "Oakmont", "addressRegion": "PA", "postalCode": "15139", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.5169344, "longitude": -79.84366599999998}, "telephone": "+14128283535", "url": "http://www.burket-truby.com"}</script>
+
+
+    <title>Burket-Truby Funeral Home | Oakmont, Pennsylvania | Ever Loved</title>
+  <style>      .htmx-indicator{opacity:0}      .htmx-request .htmx-indicator{opacity:1; transition: opacity 200ms ease-in;}      .htmx-request.htmx-indicator{opacity:1; transition: opacity 200ms ease-in;}      </style></head>
+  <body class=" d-flex flex-column "><div data-nosnippet="" class="osano-cm-window" dir="ltr"><!----> <!--?lit$885840382$--><div hidden="" class="osano-visually-hidden"> <span id="osano-cm-aria.newWindow"><!--?lit$885840382$-->Opens in a new window</span> <span id="osano-cm-aria.external"><!--?lit$885840382$-->Opens an external website</span> <span id="osano-cm-aria.externalNewWindow"><!--?lit$885840382$-->Opens an external website in a new window</span> </div> <!--?lit$885840382$--> <div role="dialog" id="3b700ea8-7cc0-4905-987f-e661f58a1320" aria-label="Cookie Consent Banner" aria-describedby="3b700ea8-7cc0-4905-987f-e661f58a1320__label" class=" osano-cm-window__dialog osano-cm-dialog osano-cm-dialog--hidden osano-cm-dialog--position_bottom osano-cm-dialog--type_bar "> <!--?lit$885840382$--> <button class=" osano-cm-dialog__close osano-cm-close "> <!--?lit$885840382$--><svg width="20px" height="20px" viewBox="0 0 20 20" role="img" aria-labelledby="02e8defd-e442-4db2-b9e2-66816b1052b2"> <title id="02e8defd-e442-4db2-b9e2-66816b1052b2"><!---->Close this dialog<!----></title> <line role="presentation" x1="2" y1="2" x2="18" y2="18"></line> <line role="presentation" x1="2" y1="18" x2="18" y2="2"></line> </svg> </button>  <div class=" osano-cm-dialog__content osano-cm-content "> <!--?lit$885840382$--> <span id="3b700ea8-7cc0-4905-987f-e661f58a1320__label" class=" osano-cm-content__message osano-cm-message "> <!--?lit$885840382$-->This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. <!--?lit$885840382$-->To learn more, view the following link: <!--?lit$885840382$--> </span>  <!--?lit$885840382$--> <!--?lit$885840382$--><!--?lit$885840382$--><a rel="noopener" tabindex="0" href="https://everloved.com/privacy-policy/" target="_blank" class=" osano-cm-storage-policy osano-cm-content__link osano-cm-link " aria-describedby="osano-cm-aria.newWindow"><!--?lit$885840382$-->Privacy Policy</a><!--?--><!--?lit$885840382$--> <!--?lit$885840382$--> <!--?lit$885840382$--> </div> <!--?lit$885840382$--> </div>  <!--?lit$885840382$--> <button id="4b22dbb9-c90f-42d2-9ca3-80d2e3b3d462" class=" osano-cm-window__widget osano-cm-widget osano-cm-widget--hidden osano-cm-widget--position_right " title="Cookie Preferences" aria-label="Cookie Preferences"> <svg role="img" width="40" height="40" viewBox="0 0 71.85 72.23" xmlns="http://www.w3.org/2000/svg" aria-labelledby="4b22dbb9-c90f-42d2-9ca3-80d2e3b3d462"> <path d="m67.6 36.73a6.26 6.26 0 0 1 -3.2-2.8 5.86 5.86 0 0 0 -5.2-3.1h-.3a11 11 0 0 1 -11.4-9.5 6 6 0 0 1 -.1-1.4 9.2 9.2 0 0 1 .4-2.9 8.65 8.65 0 0 0 .2-1.6 5.38 5.38 0 0 0 -1.9-4.3 7.3 7.3 0 0 1 -2.5-5.5 3.91 3.91 0 0 0 -3.5-3.9 36.46 36.46 0 0 0 -15 1.5 33.14 33.14 0 0 0 -22.1 22.7 35.62 35.62 0 0 0 -1.5 10.2 34.07 34.07 0 0 0 4.8 17.6.75.75 0 0 0 .07.12c.11.17 1.22 1.39 2.68 3-.36.47 5.18 6.16 5.65 6.52a34.62 34.62 0 0 0 55.6-21.9 4.38 4.38 0 0 0 -2.7-4.74z" stroke-width="3" class=" osano-cm-widget__outline osano-cm-outline "></path> <path d="m68 41.13a32.37 32.37 0 0 1 -52 20.5l-2-1.56c-2.5-3.28-5.62-7.15-5.81-7.44a32 32 0 0 1 -4.5-16.5 34.3 34.3 0 0 1 1.4-9.6 30.56 30.56 0 0 1 20.61-21.13 33.51 33.51 0 0 1 14.1-1.4 1.83 1.83 0 0 1 1.6 1.8 9.38 9.38 0 0 0 3.3 7.1 3.36 3.36 0 0 1 1.2 2.6 3.37 3.37 0 0 1 -.1 1 12.66 12.66 0 0 0 -.5 3.4 9.65 9.65 0 0 0 .1 1.7 13 13 0 0 0 10.5 11.2 16.05 16.05 0 0 0 3.1.2 3.84 3.84 0 0 1 3.5 2 10 10 0 0 0 4.1 3.83 2 2 0 0 1 1.4 2z" stroke-width="3" class=" osano-cm-widget__outline osano-cm-outline "></path> <g class=" osano-cm-widget__dot osano-cm-dot "> <path d="m26.6 31.43a5.4 5.4 0 1 1 5.4-5.43 5.38 5.38 0 0 1 -5.33 5.43z"></path> <path d="m25.2 53.13a5.4 5.4 0 1 1 5.4-5.4 5.44 5.44 0 0 1 -5.4 5.4z"></path> <path d="m47.9 52.33a5.4 5.4 0 1 1 5.4-5.4 5.32 5.32 0 0 1 -5.24 5.4z"></path> </g> </svg> </button>  <!--?lit$885840382$--><div role="dialog" aria-modal="true" id="32663141-f8a4-40c4-bb8a-14908b01ae08" aria-labelledby="32663141-f8a4-40c4-bb8a-14908b01ae08__label" aria-hidden="true" class=" osano-cm-window__info-dialog osano-cm-info-dialog osano-cm-info-dialog--hidden "> <!--?lit$885840382$--><!--?lit$885840382$--><span tabindex="0" aria-hidden="true" data-focus="first"></span><!--?--> <div role="presentation" class=" osano-cm-info-di
+pricing-tip collapse">This is the fee to transport your loved one from the funeral home to funeral events (or between events) in a hearse.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $300 
+
+            
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+    
+      <tr class="">
+        <td class="pricing-primary-cell">
+          <div class="pricing-title">
+            <div>
+              <img class="price-row-caret" src="https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg" width="9" height="15" alt="Right caret">
+            Body prep
+            </div>
+          </div>
+          <div class="pricing-tip collapse">This is the fee for additional preparation of the body, such as dressing and casketing.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $250 
+
+            
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+    
+      <tr class="">
+        <td class="pricing-primary-cell">
+          <div class="pricing-title">
+            <div>
+              <img class="price-row-caret" src="https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg" width="9" height="15" alt="Right caret">
+            Casket
+            </div>
+          </div>
+          <div class="pricing-tip collapse">This is the cost to purchase a casket from the funeral home. You may choose to purchase a casket online or elsewhere, if you'd wish.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $1,400 
+
+            
+              
+                -<br class="d-md-none">
+                $11,150
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+        <tr class="marketplace-pricing-row">
+          <td class="pricing-primary-cell">
+            <div class="pricing-marketplace-message">
+              Save!
+              <a class="link-secondary fw-semibold" href="/funeral-products/caskets/?flow=501" target="_blank">
+                Buy this on Ever Loved
+                <img src="https://everloved.com/static/svg/right-arrow-secondary.5d4e2571c3a8.svg" width="20" height="15" alt="Right arrow">
+              </a>
+            </div>
+          </td>
+          <td class="pricing-secondary-cell align-middle">
+            <div class="marketplace-average-price">
+              $500
+              -<br class="d-md-none">
+              $3,600
+            </div>
+          </td>
+        </tr>
+      
+    
+      <tr class="">
+        <td class="pricing-primary-cell">
+          <div class="pricing-title">
+            <div>
+              <img class="price-row-caret" src="https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg" width="9" height="15" alt="Right caret">
+            Burial vault
+            </div>
+          </div>
+          <div class="pricing-tip collapse">This is the cost to purchase a burial vault from the funeral home. A burial vault is required for most cemeteries, but you may choose to purchase one online or elsewhere, if you'd wish.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $1,250 
+
+            
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+    
+      <tr class="">
+        <td class="pricing-primary-cell">
+          <div class="pricing-title">
+            <div>
+              <img class="price-row-caret" src="https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg" width="9" height="15" alt="Right caret">
+            Flowers
+            </div>
+          </div>
+          <div class="pricing-tip collapse">This is a common price to purchase funeral flowers. You may purchase flowers through the funeral home or separately, if you wish.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $250 
+
+            
+              
+                -<br class="d-md-none">
+                $1,500
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+    
+      <tr class="">
+        <td class="pricing-primary-cell">
+          <div class="pricing-title">
+            <div>
+              <img class="price-row-caret" src="https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg" width="9" height="15" alt="Right caret">
+            Printed programs
+            </div>
+          </div>
+          <div class="pricing-tip collapse">This is the fee to purchase printed funeral programs. You may purchase programs through the funeral home or elsewhere, if you wish.</div>
+        </td>
+        <td class="pricing-secondary-cell" data-bs-toggle="tooltip" data-bs-title="This is a typical price that is not specific to this business. Contact the business for actual pricing.">
+          <div class="">
+            
+              <img class="price-indicator price-indicator-estimate" src="https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg" width="13" height="31">
+            
+             $150 
+
+            
+              
+                -<br class="d-md-none">
+                $400
+              
+            
+          </div>
+        </td>
+      </tr>
+
+      
+    
+
+    <tr class="pricing-total-row">
+      <td>Total estimated cost<br>
+        <a href="/request-pricing-update/funeral-home/burket-truby-funeral-home-oakmont-pa-15139/" class="fw-semibold">
+          Request exact pricing<img class="d-none d-md-inline ms-2" src="https://everloved.com/static/svg/right-arrow-primary.0f1678eb5166.svg" width="20" height="15" alt="Right arrow"><span class="d-md-none">.</span>
+        </a>
+      </td>
+      <td class="pricing-secondary-cell align-middle">$8,000 </td>
+    </tr>
+  </tbody></table>
+
+  
+    <p>
+    <strong>Have the price list for this funeral home?</strong> Help others by adding or updating
+    their pricing.
+      <a href="/funeral-home/burket-truby-funeral-home-oakmont-pa-15139/contribute-prices/" target="_blank" class="fw-semibold">
+        Add pricing info <img class="ms-1" src="https://everloved.com/static/svg/right-arrow-primary.0f1678eb5166.svg" width="20" height="15" alt="Right arrow">
+      </a>
+    </p>
+  
+
+  
+    </div>
+  
+</div>
+
+
+  
+
+  <div class="pricing-donations-cta">
+    <h2>Concerned about funeral costs?</h2>
+    <a href="/memorial/create
+vent-category="sitewide navigation" href="/for-charities/?flow=103">For Charities</a>
+        <a class="track-click-with-delay" data-event-action="footer-cemeteries" data-event-category="sitewide navigation" href="/cemeteries/">Cemeteries</a>
+        <a class="track-click-with-delay" data-event-action="footer-funeral-products" data-event-category="sitewide navigation" href="/funeral-products/?flow=103">Funeral Products</a>
+        <a class="track-click-with-delay" data-event-action="footer-donations" data-event-category="sitewide navigation" href="/memorial-donations/">Collect Donations</a>
+        <a class="track-click-with-delay" data-event-action="footer-hospices" data-event-category="sitewide navigation" href="/hospices/">Hospices</a>
+        <a class="track-click-with-delay" data-event-action="footer-fundraising" data-event-category="sitewide navigation" href="/funeral-fundraising/">Funeral Fundraising</a>
+        <a class="track-click-with-delay" data-event-action="footer-discussions" data-event-category="sitewide navigation" href="/grief/?flow=103">Grief Support</a>
+        <a class="track-click-with-delay" data-event-action="footer-final-wishes" data-event-category="sitewide navigation" href="/final-wishes/">Share Final Wishes</a>
+        <a class="track-click-with-delay" data-event-action="footer-city-obituaries" data-event-category="sitewide navigation" href="/obituary-search/">Obituary Search</a>
+        <a class="track-click-with-delay" data-event-action="footer-printable-resources" data-event-category="sitewide navigation" href="/printable-resources/">Printable Resources</a>
+        <a class="track-click-with-delay" data-event-action="footer-donation-orgs" data-event-category="sitewide navigation" href="/whole-body-donation/">Whole Body Donation</a>
+        <a class="track-click-with-delay" data-event-action="footer-death-doulas" data-event-category="sitewide navigation" href="/death-doulas/">Death Doulas</a>
+        <a class="track-click-with-delay" data-event-action="footer-pet-memorials" data-event-category="sitewide navigation" href="/pet-memorials/">Pet Memorials</a>
+        <a class="track-click-with-delay" data-event-action="footer-post-death-checklist" data-event-category="sitewide navigation" href="/after-death-checklist/">Post-Death Checklist</a>
+        <a class="track-click-with-delay" data-event-action="footer-event-spaces" data-event-category="sitewide navigation" href="/funeral-venues/">Event Spaces</a>
+        <a class="track-click-with-delay" data-event-action="footer-record-key-info" data-event-category="sitewide navigation" href="/key-info/">Record Key Information</a>
+        <a class="track-click-with-delay" data-event-action="footer-plan-ahead" data-event-category="sitewide navigation" href="/prepare/">Plan Ahead</a>
+        <a class="track-click-with-delay" data-event-action="footer-ai-obituary" data-event-category="sitewide navigation" href="/obituary-writing/">Write Obituary</a>
+      
+    </div>
+  
+
+  <div class="footer-right-container d-flex ">
+    <div class="legal-container d-flex">
+      <a class="track-click-with-delay" data-event-action="footer-help" data-event-category="sitewide navigation" href="https://support.everloved.com" target="_blank">Help</a>
+      <a class="track-click-with-delay" data-event-action="footer-terms" data-event-category="sitewide navigation" href="/terms-of-service/">Terms</a>
+      <a class="track-click-with-delay" data-event-action="footer-privacy" data-event-category="sitewide navigation" href="/privacy-policy/">Privacy</a>
+      <a class="track-click-with-delay" data-event-action="footer-copyright" data-event-category="sitewide navigation" href="/copyright-policy/">Copyright</a>
+      <a class="track-click-with-delay" onclick="window.Osano.cm.showDoNotSell()" data-event-action="footer-do-not-sell" data-event-category="sitewide navigation" href="#">Do Not Sell or Share My Personal Information</a>
+      <a class="track-click-with-delay" onclick="window.Osano.cm.showDrawer('osano-cm-dom-info-dialog-open')" data-event-action="footer-consent-management" data-event-category="sitewide navigation" href="#">Cookie Preferences</a>
+      
+        <a class="track-click-with-delay" data-event-action="footer-sitemap" data-event-category="sitewide navigation" href="/sitemap/">Sitemap</a>
+        <a class="track-click-with-delay" data-event-action="footer-about-us" data-event-category="sitewide navigation" href="/about-us/">About Us</a>
+        <a class="track-click-with-delay" data-event-action="footer-affiliate" data-event-category="sitewide navigation" href="/for-affiliates/">Become an Affiliate</a>
+        <a class="track-click-with-delay" data-event-action="footer-community-guidelines" data-event-category="sitewide navigation" href="/community-guidelines/">Community Guidelines</a>
+        <a class="track-click-with-delay" data-event-action="footer-affiliate-disclosure" data-event-category="sitewide navigation" href="/affiliate-disclosure/">Affiliate Disclosure</a>
+      
+    </div>
+    <div>
+      © 2025 Ever Loved, Inc.
+    </div>
+  </div>
+</div>
+
+      </footer>
+    
+
+    
+    <script>
+      if (window.document.documentMode) {
+        window.alert('Your browser is no longer supported. Please visit https://everloved.com from another browser.');
+      }
+    </script>
+
+    
+      <script id="props" type="application/json">{"arrowPrimaryPath": "https://everloved.com/static/svg/right-arrow-primary.0f1678eb5166.svg", "arrowSecondaryPath": "https://everloved.com/static/svg/right-arrow-secondary.5d4e2571c3a8.svg", "blueCirclePath": "https://everloved.com/static/svg/circle-blue.6a65035afe2d.svg", "businessEmail": "contactus@burket-truby.com", "canReceivePricingUpdateRequests": true, "caretPath": "https://everloved.com/static/svg/caret-right.bfbe3c2971f8.svg", "grayCaretPath": "https://everloved.com/static/svg/caret-gray-right.749de9b357de.svg", "questionFormErrors": {}, "originalServices": {"burial": true, "cremation": false, "body_composting": false, "liquid_cremation": false, "viewing": true, "embalming": true, "service": true, "independentEvent": false}, "pricesEdited": false, "pricingDetails": {"basic_services": {"price": 1950, "using_average_price": true, "tip": "This is the fee for the basic organizational services that the funeral home will provide. This fee is generally mandatory.", "title": "Basic services"}, "body_prep_embalming": {"price": 250, "using_average_price": true, "tip": "This is the fee for additional preparation of the body, such as dressing and casketing.", "title": "Body prep"}, "body_prep": {"price": 250, "using_average_price": true, "tip": "This is the fee for additional preparation of the body, such as washing and casketing.", "title": "Body prep"}, "burial_vault": {"price": 1250, "using_average_price": true, "tip": "This is the cost to purchase a burial vault from the funeral home. A burial vault is required for most cemeteries, but you may choose to purchase one online or elsewhere, if you'd wish.", "title": "Burial vault"}, "casket_rental": {"price": 1050, "using_average_price": true, "tip": "This is the cost to rent a casket for your loved one's viewing. A casket may be mandatory for the viewing, but you may also choose to rent one elsewhere.", "title": "Casket rental"}, "casket": {"price": 1400, "using_average_price": true, "tip": "This is the cost to purchase a casket from the funeral home. You may choose to purchase a casket online or elsewhere, if you'd wish.", "title": "Casket", "marketplace_data": {"max_price": 3600, "min_price": 500, "category_url": "/funeral-products/caskets/?flow=501"}}, "cremation_casket": {"price": 200, "using_average_price": true, "tip": "This is the cost to purchase a cremation container from the funeral home. Some funeral homes will already include this in the direct cremation price, so this may not be an additional expense. You usually can choose a cremation casket instead (which is usually more expensive), but some type of container

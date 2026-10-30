@@ -1,0 +1,74 @@
+<title>View ESO Analytics reports</title>
+<script async="" src="https://cdn.pendo.io/agent/static/8e501af4-f4b7-4082-7ad9-9754eff34f94/pendo.js"></script>
+<script>/* <![CDATA[ */<!--
+			(function (apiKey) {
+			(function (p, e, n, d, o) {
+			var v, w, x, y, z;
+			o = p[d] = p[d] || {};
+			o._q = o._q || [];
+			v = ["initialize", "identify", "updateOptions", "pageLoad", "track"];
+			for (w = 0, x = v.length; w < x; ++w)
+			(function (m) {
+			o[m] =
+			o[m] ||
+			function () {
+			o._q[m === v[0] ? "unshift" : "push"](
+			[m].concat([].slice.call(arguments, 0))
+			);
+			};
+			})(v[w]);
+			y = e.createElement(n);
+			y.async = !0;
+			y.src = "https://cdn.pendo.io/agent/static/" + apiKey + "/pendo.js";
+			z = e.getElementsByTagName(n)[0];
+			z.parentNode.insertBefore(y, z);
+			})(window, document, "script", "pendo");
+			const userAction = async () => {
+			const response = await fetch("/login/api/whoami").catch((err) => {
+			log.warn("Pendo init failed, ", err);
+			});
+			if (!response.ok) {
+			return null;
+			}
+			const authJson = await response.json();
+			return authJson;
+			};
+			userAction().then((authJson) => {
+			if (authJson != null) {
+			pendo.initialize({
+			visitor: { id: authJson.userId },
+			account: { id: authJson.agencyId },
+			});
+			}
+			});
+			})("8e501af4-f4b7-4082-7ad9-9754eff34f94");
+			-->/* ]]> */</script>
+<form class="search" action="#">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search">
+                                                <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                </div>
+                                            </form>
+<p>When your agency or department purchased the ESO Insights module, your access to the ESO Analytics module moved from your ESO Suite home page to inside the  ESO Insights module. </p>
+<p class="NoteNotInLists" data-mc-autonum="Note: "><span class="autonumber"><span class="Note">Note: </span></span>You can manage information from the ESO Analytics module through  <em>reports</em>. You manage information from the ESO<!--[CDATA[  ]]-->Insights module through  <em>dashboards</em>. This is an important terminology difference to bear in mind as you work with ESO Insights. </p>
+<p>You can still access and run your    reports in the folder and report structure you were familiar with in the ESO Analytics module. </p>
+<p class="FeedbackStatement">In a web browser, go to <a href="https://www.esosuite.net/EsoSuite" target="_blank">https://www.esosuite.net/EsoSuite</a>. </p>
+<p class="FeedbackStatement">Enter your user name, password, and agency name, then click <span class="UIElement">Let's Go</span>.</p>
+<p class="FeedbackStatement">If <a href="#" class="MCTextPopup popup popupHead MCTextPopup_Closed" data-mc-state="closed" data-aria-describedby="c6adbc37-3637-4570-bb2c-46c876e9b365" role="button">MFA<span class="MCTextPopupBody MCTextPopupBody_Closed needs-pie popupBody" aria-hidden="true" style="opacity: 0;" role="tooltip" id="c6adbc37-3637-4570-bb2c-46c876e9b365"><span class="MCTextPopupArrow"> </span>multi-factor authentication</span></a> is enabled, the <span class="UIElement">Multi-factor authentication</span> dialog box appears, displaying one or more methods you can use to verify your login credentials. The number of methods that appear in the dialog box depends on what MFA methods your ESO Suite administrators enabled in the Admin module. </p>
+<p class="FeedbackStatement">(If the <span class="UIElement">Multi-factor authentication</span> dialog box appears) Depending on which buttons appear in the dialog box, verify your login in one of the following ways.  </p>
+<p class="FeedbackStatement">Click <span class="UIElement">MFA verification via authenticator app</span>.</p>
+<p class="FeedbackStatement">The dialog box updates with boxes for entering the numbers of the authentication code, and the ESO Suite sends an authentication code to  the authenticator application installed on your device. </p>
+<p class="FeedbackStatement">Click <span class="UIElement">MFA verification via SMS</span>.</p>
+<p class="FeedbackStatement">The dialog box updates with boxes for entering the numbers of the authentication code, and the ESO Suite sends an authentication code to  the phone number recorded in your PM records and identified with MFA codes.</p>
+<p class="FeedbackStatement">Click <span class="UIElement">MFA verification via email</span>.</p>
+<p class="FeedbackStatement">Enter the authentication code sent to your agency or department email address. </p>
+<p class="FeedbackStatement">Click <span class="UIElement">Log In</span>.</p>
+<p class="FeedbackStatement">The ESO Suite landing screen appears. </p>
+<p class="FeedbackStatement">On the top side of the home screen, click <span class="UIElement">Insights</span>. </p>
+<p class="FeedbackStatement">A list of all the dashboards in the ESO Insights module appears. </p>
+<p class="FeedbackStatement">The capabilities you have in the ESO Insights module depends on what roles and permissions your ESO Suite administrator assigned to your user account. It also depends on what roles your ESO Insights manager assigned to your user account within the ESO Insights module. </p>
+<p class="FeedbackStatement">In the left pane, near the top, click the ESO Analytics icon. </p>
+<p class="FeedbackStatement">The <span class="UIElement">Analytics</span> screen appears, displaying the folder hierarchy in the left pane, and the contents of the folders in the right pane. </p>
+<p class="FeedbackStatement">Find the report you want to work with in any of these ways.</p>
+<p class="FeedbackStatement">In the right pane, in the upper right corner, in <span class="UIElement">Filter by Name</span>, begin typing characters in the name of the report you want to find. </p>
+<p class="FeedbackStatement">As you type, the list of reduces to only those reports whose names still match the characters you are entering. </p>
+<p class="Copyright">© 2023 ESO Solutions, Inc. All rights reserved - Unauthorized access to this system is prohibited by law.</p>

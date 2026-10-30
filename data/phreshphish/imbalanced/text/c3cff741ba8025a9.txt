@@ -1,0 +1,265 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en" dir="ltr" class="notile" style="--wp-header-height: 0px; --wp-main-padding-top: 8.66667px; --wp-footer-height: 64.4333px;"><head>
+		<title>MyBILH Chart - Login Page</title>
+		<link rel="canonical" href="https://mychart.bilh.org/MyChart-BILH/Authentication/Login">
+		<meta http-equiv="content-type" content="text/html; charset=utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta property="og:title" content="MyBILH Chart - Login Page">
+		<meta property="og:image" content="/MyChart-BILH/en-US/images/MyChart_city.png">
+		<meta property="og:site_name" content="Beth Israel Lahey Health">
+		<meta name="format-detection" content="telephone=no">
+					<noscript><meta http-equiv="refresh" content="0;url=/MyChart-BILH/nojs.asp" /></noscript>
+
+
+		
+		<link rel="icon" href="/MyChart-BILH/en-US/images/favicon.ico" type="image/x-icon">
+		<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/localization/requiredoptionalindicators?updateDt=1752068748">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/common.css?updateDt=1752068690">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/prelogin.css?updateDt=1752068706">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/menu.css?updateDt=1752068693">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/mobile_responsivemenu.css?updateDt=1752068690">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/component.css?updateDt=1752068687">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/themes.css?updateDt=1752068708">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/externalcolors.css?updateDt=1749834220">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/calendars.css?updateDt=1752068691">
+<link type="text/css" rel="alternate stylesheet" media="All" href="/MyChart-BILH/en-us/styles/highcontrast.css?updateDt=1752068707" disabled="" title="High Contrast">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/proxyselect.css?updateDt=1752068704">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/proxyswitch_header.css?updateDt=1752068706">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/patienticon.css?updateDt=1752068703">
+
+<link href="/MyChart-BILH/en-US/styles/bundles/sdk?v=6hbf-OFdJZjiemq1TME_cXXYwETqyQ0Fy5ZYWTmqda01" rel="stylesheet">
+		
+
+
+		<!-- Include responsive resources when appropriate -->
+<meta name="viewport" content="initial-scale=1, width=device-width">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/mobile_responsivesite.css?updateDt=1752068692">
+<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/mobile_gridadapter.css?updateDt=1752068690">
+
+		<link type="text/css" rel="stylesheet" media="All" href="/MyChart-BILH/en-us/styles/override.css?updateDt=1737663626">
+
+
+				<!--anti click-jacking script-->
+				
+				<script nonce="b769c77587fe4acdab654e3e14ab9beb" type="text/javascript">
+					if (self === top) 
+					{
+						var InitialBodyClass = document.getElementById("initialBodyClass");
+						if (InitialBodyClass) 
+						{ 
+							InitialBodyClass.parentNode.removeChild(InitialBodyClass); 
+						}
+					} 
+					else 
+					{ 
+						top.location = "/MyChart-BILH/Home/LogOut"; 
+					}
+				</script>
+				<!--end anti click-jacking script-->		<script nonce="b769c77587fe4acdab654e3e14ab9beb" type="application/ld+json">
+						{
+							"@context" : "https://schema.org",
+							"@type" : "WebSite",
+							"name" : "Beth Israel Lahey Health",
+							"url": "https://mychart.bilh.org/MyChart-BILH/Authentication/Login",
+							"alternateName" : ["Beth Israel Lahey Health MyBILH Chart", "MyBILH Chart", "BILH MyBILH Chart", "BILH"]
+						}
+					  </script>
+		
+					<script nonce="b769c77587fe4acdab654e3e14ab9beb" type="text/javascript">
+						if (typeof WP === 'undefined') {
+							WP = {};
+						}
+						WP.myPath = '/MyChart-BILH/';
+					</script>
+	</head>
+	<body class="loginPage isPrelogin hasNoCommunityLinks color1 md_login_login ready" =="">
+		<div id="mychartHiddenImage" class="hidden"><img id="hiddenImage" alt="" src="/MyChart-BILH/en-US/images/MyChart_city.png"></div> 
+		
+<div id="jsdisabled" class="overlay" style="display: none;"><div class="lightbox_overlay"></div><div class="jsdisabled"><p><span class="clearlabel">Error: </span>Please enable JavaScript in your browser before using this site.</p></div><script nonce="b769c77587fe4acdab654e3e14ab9beb" type="text/javascript">document.getElementById('jsdisabled').style.display = 'none';</script></div>		<div id="appPopupRoot" class="overlayContainer"></div>
+<div id="classicPopupRoot" class="overlayContainer">
+<div id="onboarding-content" class="jqHidden"></div>
+<div id="lightbox" class="lb_content jqHidden"></div>
+<div id="lightbox_overlay" class="lightbox_overlay lb_overlay jqHidden" csp-guid-click="b04c4ca5604842f981d44b790c3453df"></div>
+</div>
+
+		
+		
+		
+		<div id="wrap" data-hide-during-popup="true">
+			<div class="hidden" id="__CSRFContainer"><input name="__RequestVerificationToken" type="hidden" value="UiyoEE9RWiiET9vdDi2XuEkJSuBZ9OTiuMUAV3RjcaWCNte68uRfNoFsDguaR6A70L8n9Y3GwwwKHayjRyPmO2YJoTftm-3eP6PotCLp8e01" autocomplete="off"></div>  
+
+			
+
+			
+			<div id="toastWrapper" class="fitme width animToast" role="status" aria-live="polite" aria-atomic="true"></div>
+			<div id="content" class="hasSidebar"><main id="main"><a href="/MyChart-BILH/" class="logo" title="" aria-label="MyBILH Chart - Your secure online health connection"></a><div id="LoginNoCookies"><div id="noCookies" class="noCookies jqHidden"><div class="verticalCenter"><div class="icon"></div><div><p id="noCookiesButtonContainer"><a href="#" target="_top" id="noCookiesButton" role="button" class="button">Log in to MyBILH Chart</a></p></div></div></div><div id="noCookiesError" class="noCookies jqHidden"><div class="verticalCenter"><div class="icon"></div><div><span><span class="clearlabel">Error: </span>Please <a href="/MyChart-BILH/Help/Cookies" target="_blank">enable cookies</a> to log in to MyBILH Chart.
+					</span></div></div></div></div><div class="mainLoginContent beforeLoginFields">
+	<div class="mainLoginContentBody"><!--<div class="bulletinBanner">--><!--<div>COVID-19 Vaccine and General Information</div>
+	  <br />
+	  
+	  <p class="bodyTextColor">Beth Israel Lahey Health is vaccinating patients based on state guidelines. <b> Please do not contact your doctor’s office to schedule vaccine appointments.</b> <br /></p>
+	  <p class="bodyTextColor">For additional COVID-19 information, including questions about the vaccine, please visit our site at <b><u><a href="https://coronavirus.bilh.org">www.coronavirus.bilh.org</a></u></b>. Thank you and be well.</p>
+	  
+	  <br />
+	  <p class="bodyTextColorRed"><b> BILH Primary Care Practice Name Changes</b> <br /></p>
+	  <p class="bodyTextColor">Beth Israel Lahey Health is focused on making our patients and their communities healthier. Since 2019, your primary care practice has been a part of the Beth Israel Lahey Health system. Beginning in April, we will be changing the names of our practices to highlight their connection with our larger health system. You can find answers to questions you may have as well as links to other helpful resources by visiting, <u><a href="https://www.bilh.org/pcfaq">www.bilh.org/pcfaq </a></u>. <br /></p>
+	 
+	  
+	  <!--<div>COVID-19: Vaccination and General Information</div>
+	  
+	  <p class="bodyTextColor">Our doctors, nurses and entire clinical team are here for you. If you would like to connect with your doctor, we have several options for 
+	  telehealth visits by phone or video. Please contact your doctor’s off
+Jnarj2xPXiWsr264WbiN/ZXBq7CdwlszyT2kWo",
+reportOnly: false,
+},
+{
+path: "scripts/external/js-joda-timezone.min.js?v=1uOpB65sTGXgxSVTIPZEJOa5KDvlxuo7CEDjUFDK%2bIgwhwj%2bWkSdYsrAVHk32x2%2f",
+integrity: "1uOpB65sTGXgxSVTIPZEJOa5KDvlxuo7CEDjUFDK+Igwhwj+WkSdYsrAVHk32x2/",
+reportOnly: false,
+},
+{
+path: "scripts/external/react-libs.min.js?v=ZtiTh1esi06LXxqIXq1dJ4o%2bQF%2fJZe%2fGayiTe9EYgDKYRYcxPfqyY8c3PUkiTPbn",
+integrity: "ZtiTh1esi06LXxqIXq1dJ4o+QF/JZe/GayiTe9EYgDKYRYcxPfqyY8c3PUkiTPbn",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-store.js?v=kO%2fPrxw80pA0b5Eqf0inPCP0sGF%2bfQuGkwXhEvB8qYv5GCFn7K6LUI39hDk6hik7",
+integrity: "kO/Prxw80pA0b5Eqf0inPCP0sGF+fQuGkwXhEvB8qYv5GCFn7K6LUI39hDk6hik7",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-react-async-hook.js?v=GDBRl8oM48shu3MV8iooy9U08i6qv64a9tDG7YEValNwCYndi%2fu13j1B96m9IO9l",
+integrity: "GDBRl8oM48shu3MV8iooy9U08i6qv64a9tDG7YEValNwCYndi/u13j1B96m9IO9l",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-router.js?v=kFcVpS6VPf5ldef%2fpMmxWSKa5Ysjm8brEBdz5Rz%2fWUwJly7OL7ZiHLuscpatUiIl",
+integrity: "kFcVpS6VPf5ldef/pMmxWSKa5Ysjm8brEBdz5Rz/WUwJly7OL7ZiHLuscpatUiIl",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-lootkit-workflow-async.bundle.js?v=Lk5EujTTTA%2fNSVboPkAa%2fHDwUhpw2AsqNjTeakJqk%2bSGU%2fQO5Z5kc3NWNlZtuxND",
+integrity: "Lk5EujTTTA/NSVboPkAa/HDwUhpw2AsqNjTeakJqk+SGU/QO5Z5kc3NWNlZtuxND",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-form-state-hook-async.bundle.js?v=KM%2biB1mIirS46IkHow1hBBDuiF7iFM7L%2fA5ISShjPZZrtlZEBBQZyfgMpk6uFsF3",
+integrity: "KM+iB1mIirS46IkHow1hBBDuiF7iFM7L/A5ISShjPZZrtlZEBBQZyfgMpk6uFsF3",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-lootkit-async.bundle.js?v=ofVMxCUQRDxfLU%2fEmEN2gUXrmfhBnikbOdp%2b8X4osqONq%2bO6r4rMyKxp8XewUhZ%2b",
+integrity: "ofVMxCUQRDxfLU/EmEN2gUXrmfhBnikbOdp+8X4osqONq+O6r4rMyKxp8XewUhZ+",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-react-sockets-async.bundle.js?v=KMWBDKlHrCdw2XgNTPPeOg%2fGAFmUmB%2fK2f%2bXIV7C3P4Qf1oxvPfSAY3jn0ebj3kr",
+integrity: "KMWBDKlHrCdw2XgNTPPeOg/GAFmUmB/K2f+XIV7C3P4Qf1oxvPfSAY3jn0ebj3kr",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/sdk-async.bundle.js?v=BjToDiIgzCLaBTjQDhB%2beqBlUma3vV5%2b3pUKF1ToHItNBMHc4HSmnQvu7ADCVEQM",
+integrity: "BjToDiIgzCLaBTjQDhB+eqBlUma3vV5+3pUKF1ToHItNBMHc4HSmnQvu7ADCVEQM",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-react-lumberjack.bundle.js?v=Bc9Kl0AlgDhbySbiQH%2b%2f8UfhoSU0pvwO1wwe3GXOw9BM2e1Kyi7Jh6UPB7Ted2ct",
+integrity: "Bc9Kl0AlgDhbySbiQH+/8UfhoSU0pvwO1wwe3GXOw9BM2e1Kyi7Jh6UPB7Ted2ct",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-store.js?v=kO%2fPrxw80pA0b5Eqf0inPCP0sGF%2bfQuGkwXhEvB8qYv5GCFn7K6LUI39hDk6hik7",
+integrity: "kO/Prxw80pA0b5Eqf0inPCP0sGF+fQuGkwXhEvB8qYv5GCFn7K6LUI39hDk6hik7",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-react-async-hook.js?v=GDBRl8oM48shu3MV8iooy9U08i6qv64a9tDG7YEValNwCYndi%2fu13j1B96m9IO9l",
+integrity: "GDBRl8oM48shu3MV8iooy9U08i6qv64a9tDG7YEValNwCYndi/u13j1B96m9IO9l",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/ext-router.js?v=kFcVpS6VPf5ldef%2fpMmxWSKa5Ysjm8brEBdz5Rz%2fWUwJly7OL7ZiHLuscpatUiIl",
+integrity: "kFcVpS6VPf5ldef/pMmxWSKa5Ysjm8brEBdz5Rz/WUwJly7OL7ZiHLuscpatUiIl",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-react-sockets.bundle.js?v=pfhjTYoQ6FRjh1jSngSDqXLGqezGF9vKrvpcForQ%2f2ei4JSfb65nytimV7q44YCz",
+integrity: "pfhjTYoQ6FRjh1jSngSDqXLGqezGF9vKrvpcForQ/2ei4JSfb65nytimV7q44YCz",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-form-state.bundle.js?v=sxm81cDJp85Qz7NOiZUFI%2f%2f9XB9ZxsmGdB%2f5MDjnySq%2bPW1xR3qAjSX5oy5nrj3H",
+integrity: "sxm81cDJp85Qz7NOiZUFI//9XB9ZxsmGdB/5MDjnySq+PW1xR3qAjSX5oy5nrj3H",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-lootkit-workflow.bundle.js?v=xeUe2JxI9HRnzfaKAWpqzjEgajPI1H%2bRSbnrF96Biq7Ksc2FXo%2bUPsYS0Mfkl7Ht",
+integrity: "xeUe2JxI9HRnzfaKAWpqzjEgajPI1H+RSbnrF96Biq7Ksc2FXo+UPsYS0Mfkl7Ht",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-lootkit.bundle.js?v=YW0Y9PkS8oiduNbn08%2fsNwPqLdsbNfJ%2fhJfRqXibnpDvCDrHscliTM6PLDl%2b7er0",
+integrity: "YW0Y9PkS8oiduNbn08/sNwPqLdsbNfJ/hJfRqXibnpDvCDrHscliTM6PLDl+7er0",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/px-form-state-hook.bundle.js?v=Pz7BE%2foH%2bFBD3b97MQBG0SbKuXSCcEI292AHEzB1B%2fHWP36ETxeHYT90cQiBvS%2bm",
+integrity: "Pz7BE/oH+FBD3b97MQBG0SbKuXSCcEI292AHEzB1B/HWP36ETxeHYT90cQiBvS+m",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/mychart-web-server-async.bundle.js?v=F8Oc5h7etDfvyYN%2buzmS0FwPGdvtkRzz5xey7Ya%2fcqMsYV481hCb5klV4XUayvZy",
+integrity: "F8Oc5h7etDfvyYN+uzmS0FwPGdvtkRzz5xey7Ya/cqMsYV481hCb5klV4XUayvZy",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/sdk.bundle.js?v=9qEuqUI733LgJI5ATe2UQz15hBXshhRsNqEb5B%2bsuSSvuwBvI5CbBVSLX0eQWfty",
+integrity: "9qEuqUI733LgJI5ATe2UQz15hBXshhRsNqEb5B+suSSvuwBvI5CbBVSLX0eQWfty",
+reportOnly: false,
+},
+{
+path: "scripts/lib/shared/mychart-web-server.bundle.js?v=3Om1xC7EF6cm7hdrCfRhDUtHFiX1O%2fUNh7ZgpQ2M2z5jPAPR7B4PdtzWY2qP1nqG",
+integrity: "3Om1xC7EF6cm7hdrCfRhDUtHFiX1O/UNh7ZgpQ2M2z5jPAPR7B4PdtzWY2qP1nqG",
+reportOnly: false,
+},
+]
+EpicPx.scriptUpdates = {
+'access-logs-async': "ZxTE7UbrKapp4nXTERyI6dBvewR2j7ZLwvg4qA6a9bUfvscAecsZmLOPYSF94LNs",'access-logs': "wZPxiV1fn5ReAXZKhtmVKs6nmk8u9KnknUEgcHmjR4zIUO0zJp2FHYaunJE986Jq",'account-management-async': "QAyHJnDL3+Yot+71iVQdx/QFYhtbzAu3cwRlXTwmJI0HmiY1VhZY0usP6tm4u5Ux",'account-management': "ZdcQwMRfbr1KCuZsmDWHSoOZzFEAnPWX7Clc2H1zcyjQ4BO+whCEabD5xDih99AV",'action-previews-async': "r7BdYV/gwMhK7aQ7XrVkcKJWhrgAKZxLu2hAjWJskxpe+7ByilSJZJ3akegh1aPO",'action-previews': "K2UWY+W8w0/6barnDxEFnOU0SBzbAqfxxLs2ARbHh7UdWbubq0uwuNSpUw/83Bh2",'activation-async': "ccx5r1UoU0iRPBgGDgNe0PYfkiILwpSFexSrlQ9jUfblDpNNYdqqk01Rn1Vs0Ez2",'activation': "AOyp3rJEw+W6wG103PuNAcTLkOGPVjax8ukKHEDgLOYVjeJDI5xEpjbFKPzWlbNE",'address-async': "Oz8E4X0nPZqPhNv801c5BW0IsA58zyp2PuhxK353J6yTEIMaf/PVgRKQBM+fZB1L",'address': "qDzNLsbDLHGNFufNyLXq9ZlSLKgtVJ1C1/Oi6+z1bMQ3zEK1GxBuPzQKbeXY8w/T",'allergies-async': "rL/bUnyXAt5s/IKP2/0gL0iUnDaLY6+PjveSmMkFviHZZ1KaPbV+tC6HWKPrP6U5",'allergies': "vRpR63Ky82LJNEu3Ct9QNviB/7baMp/wjG+l2fxfHFaLO2WfXSJU7xyzk9HjkSA3",'attachments-async': "VdnvFMpM+ETblLZK7qqbpp86WrnHlZkpHkK5O32+gwKq9aa28AOcAaBUIvYOnOtc",'attachments': "td9Jqz9x5+4nnhKYGesQbiluKXW+yFYghJvlVVaq4SD7xr3kOv+bp5BPu3I2IlgW",'authorizations-async': "RjbubQIHPvO6gBK28huY7WKbpZikan4TPjSrzUQKLgobp3p++vZEw4Mk/GFgAyiJ",'authorizations': "FwIa0iE8NXkJNz/AqiCyGbx06rUHnqtIRq+VD3G8lP+t7cLwrVdTsy7QskwZvYdM",'authorize-sharing-async': "fzM4af9WEWS6mtguBhuqDu6uPSDoanDd3eXxwLSxoVGoIWnDikX1LDkGvghqyUjs",'authorize-sharing': "0JglV7xtQbu3l9jmqUgV2LaCkcFIdhkQLUsrcFPTTUwORRmHyE7vuALPtGx3+awU",'auto-sync-async': "lYLwOStz/oXpWDVxSvhkdFWapLrmIoFpev2eSieHIKKLmvLJZ4WtfL0dwferfybf",'auto-sync': "oSH+LcmPI8DD2pL9/gSOadRaMiY2bMQnwUV3zrcVhKX0c1ps2XXZ/zidPzjJBC8O",'auto-update-settings-async': "vv0ydHlSUmyfoDy6IKHAu1VR1ZOIFkZ/wwdtwhi8+X3D0+L8JLeqsvgyxOBNyf5W",'auto-update-settings': "6gKaLw/8hdRUyVC/nnwMdfzlfNqhOXzPom7n21pZsIk63UoAVo1p+wG48n56V6x0",'bedside-barcodes-async': "OzwpdCQ7D5uA85cW1PDgnJ6Wm7vHOsE1lZGZqsjnGaRckYiywr16ypyfDBD3r8B1",'bedside-barcodes': "zLUHwayyVBuQ6e15ZvYt8gb1qHbuDkcbnBJpdHx90eHXIL/dFSRcBfhrxMAkFWRd",'bedside-checklist-async': "kC9mDVdw6X8fRtDwopqb9oGysuxCpxXrt00t3PRdu1uRJzC0eCqVcjWSrkbLcoTZ",'bedside-checklist': "0GRcWXXcvXBz2tOXOEum5aMeORmbXqfihxpGGETZPSiDRI6TjgHO1jMdZMEB3U+C",'bedside-device-activation-async': "HLN12wMbqMmEkYqY29patSBn/caVzEVxGrNTNp1Hdpiuan/kaPGW8RkZ33AeyJNY",'bedside-device-activation': "2/rAkoYIDq0uUxulu5l0iVEYwAuipJdYp5SpkrJV+k0yW54UVR21udaC+Kg2XkYv",'bedside-homepage-async': "8EsrIn2zLNz8FodJwaRFlOo19o2fJckPNJXFvrqh5vA0AJ4qFiwVVrqUfVJtgZY9",'bedside-homepage': "ltAwTikOLft0b3CywZXZ75uuaRTTFiFXBR4TqU3XVVxLA9VxT6WFCWkVwZ1QZiyc",'bedside-info-async': "sV+G3JEekSMDD3PLygjdjUF7kRIJ97aXchQOskc4RbWRk4ZT8PdSlHJYawJyjnQG",'bedside-info': "KRTPCXs7j2VZA7SzPmOG6w2Mokf1L4Qr2h7qY2XRLnHb/5ENIrityaLOFKhfUF+g",'bedside-messages-async': "V/PDddYn01xsWFO5xU6PQ5ER0HmIKnOXDM//rB9/buNh+X8uP2OSOkSuUPuFbSmz",'bedsid
+zvgPSryGx0KD",'self-triage-async': "i9bfDFTvY/cBY5fV0eTHNmQK/CaRnNYHjVwSisl1Pa3L147l40TP6O61b9GHFOJq",'self-triage': "65Z4+r+pts3ayXL54V+CIAZ1Jz8heXOWK0Kq5Tc3w7nOzbm/XhKsK9GJnB3XEMHy",'share-everywhere-async': "e3G94TuZeKjcMK0Vp5haCZFhbOYnMmgCrii/U2e4ne/tq81MPc5AKOnkR4itrRSd",'share-everywhere': "0hEteW1TUMuku4JZh9fQsfPb8nDUQsPkYFijO71t/TDgtyNRdv4nHcGU79vWfw9p",'sharing-hub-async': "fIeK0VDrdU1IrCgfLGDio007bxUXY1l8BjfVHkIa6fryALy0sEOAVplssin4WBkN",'sharing-hub': "7Db5nB4WVnpZaKaxVlF+MiMmqkWxB8GyRimA3jqZOj+3a3GI/M1d4AROz7iRQKNU",'sms-notification-signup-async': "pkf2QHd+QELNBalKr1qZJKq0PgOHUT/oSUQaWRPRk7mz7ZqqtwqD1AaMie9KvJb+",'sms-notification-signup': "I/rh59EH3vHpCZ28Jm25UDzVafkilk5nKoquWMXvYAWlyroHwswA1ErhIzemrXhJ",'study-finder-async': "NG2Nxtpbm5BmiUZxcAzpVhw8jqEclNy/Pp/VKZ63lbkG0eNKbJsyUpyKb+D/Xs1H",'study-finder': "Vce27fnriPtSBASoQwF3xD5puu4lR1iV9cdFGPB1NmmjEc8zFGo2DXQ/Eq4z98n/",'tele-registration-async': "tBWq9+6gNFbKMZRcPkBpWTSrJBpS41M+237ahdoCw8inH+RT+gGqH6LIRBaN7W/t",'tele-registration': "qhZyV6PN6EaLsxIxLuAuhli3FSyx0yJ3mXW6Fea2jw3djureXs+V1LXXFlabjudv",'test-results-async': "AnXxYzvlx5SocCwzZ9L6DROUKdl1Wv0YzN+aK5g/YKPoTpa4IE/DGW7hk+EXJFXt",'test-results-message-async': "ghDrmXBC4smk2y2Ellgdh530SnC2NBNu+UVtZ9LBG5y15YwitzaNDGWxmjuNesU4",'test-results-message': "zJRcKvURRSHasbZ+A6rSHuqYgzR8m7yWLhwNVu3P3OUQd5gzMrlOQizIpPpNKt6k",'test-results': "Vayc0Fz3XEe7S7nKbGwrlDaZHVt6wPHqFX6FIw8PmxLarH8qkvfFv38ctab5pwrz",'text-opt-in-async': "D4DcwZxlFr+1T3RgUWthKwP0olp4OGM5G4Z3+QXGDQBIPBYxD7oXdOTonN5w+Bqz",'text-opt-in': "s+e7Cysm3DXX7WqvSEscAgvHn+WTyok5mVbi+p8Irfof+Xp/Ky70t6FgJPMGrP1f",'todo-async': "3HAEWb7P/Q7dsRFfu9z8IpoG7wcLPEpQIKbSxoPenYSFABd6kTLCIJYAjGZMU6jP",'todo-changes-async': "J2nr6oqtOeJG/SIizCQUaO0HJCI1+giziLBx/BESQmJ9J12hJErKoElYhym7H1Sk",'todo-changes': "4qSq3oOU2KdqnucNpO2UYZnjwJeCbM0zpRcYgqeugcd8dhApTDHWXd2Jaa5imTpz",'todo-onboarding-async': "97WCQMvO734Abi1hjtiy3sst/NTXCC6Pp4rkqV3rIMQ1IO50V3kU0v9YZ3KCm393",'todo-onboarding': "t2zAfQ7Fq2lAVSFp6Rid7Kaw3U0lube8eA+s4OrAB0ryqgGKbD/YpMELQ4QqsX1F",'todo-progress-async': "wS9s0ijsnnYKmcAii21pEi2cSabiHcjxFsWfSszQ7PuX3mam1reuWhYloSFN2ZZW",'todo-progress': "HbgNA8dv4M4Es1zXnHHtiLiOZgzpNvrwq/TdBmLHVrm0qEruPS41c9R+4zzdBKNS",'todo-settings-async': "1F55Zgp08phWtWGmirNDgTw6k3oCN4eJUVjQ/g6U6h5DEO/3bX+QNV7sdHPi+oQI",'todo-settings': "9GX+Rm5r10FZUsnWVS2Ehjxrd/gqxgFLhosrkGBXQoyFVAbp6OAqrGTlcv6qnH+X",'todo-tasks-async': "YJ4VoOicOFpc8bnufqm5g5boATTjAeN8IjKFzIwz97j6/7UEWHSJrR3MEfTxfLvj",'todo-tasks': "DTLlue1Sw1dlrVNT9hxbYW7D2D266N1yni7jfQoetZPlrxFY1djpal2RgL4You35",'todo': "heqVSCiXA3l2uSh/RVh/xbjOhDVMKVNczIsGYFIJfQ/ZVXPnWHjtt5mj7q4CHq2L",'track-my-health-async': "l7M1g/L3XeLous1qS+GE95NbdWhwLzvE0TC56U/l3tJrSTiKRFmRb0goclnpSF68",'track-my-health': "9S2+L8CyYDOET75JrOTx2ei+56jJvPrtjuPOrmqH4irhXSw4qBNM4szNrrBvKN7U",'travel-history-async': "Z8d6ptX9Lz6f2on6TsHFXF2xNBeL0+I1wpR7MrYJwSdOg2qHXWjK0PO8bxpvxI1O",'travel-history': "dxuBmsh/RzPXQ+y3pR5xrknyD2FRmUMhqDwbfD6h/2KawsUd9yy0LDELZmfOMMM4",'trends-async': "hQVhjA2Hom/ZgjEtyEy7lpMplGoSG+Lq2T5LqfHV/h1ohEHNPBLV+a6g9rYlpi6W",'trends-dashboard-async': "9HRVSm1diQns5TF5h5enQVjAh8NddDls/aaMEz2ghVV0ihL1XY2jkQbln6LJtQmR",'trends-dashboard': "Bw8MqTojj8kmCSzY7mOOF0eSBQqw+gcHEs3ZN1YtWOg53X2Alqm8Ib9S9TF6/9No",'trends': "ddMHvaa2+HLATYcpMokK+xhzmrfFck3K8mR7+nIMTtSjydwlz/jmY4ezLHe0py6H",'tv-utils-async': "tUpDJ5aIACaULM/7gsSbyoriz0uEYcyNyGo6O6VX/evycIM5UbDsObmn1i1gVoHN",'tv-utils': "PW56br033iU4/BIsmvNJCV2SC2m41D2gpfaYEXn7qGVQv0qg8Qkz4yUYBVJdiraD",'two-factor-authentication-async': "a8nfJtKXI/VHC4GdmUCpiBtsrg743k5rXoAWvSjV/O2xtf3a23UqIwEiI+NaFA1r",'two-factor-authentication': "NFGiSy9tt8dOJ9WpI9e9yqvpga+bveLD0P+VHw/OhdrIE/OxHpVbIMYXNKuc+d7l",'upcoming-orders-async': "bYStc7PiXJd02XkForcsgF4RJhCVp9McnpcwK3EUw0S75wmGjHmWlKKz2rhdFdmM",'upcoming-orders': "Pf7zHQjQ2aP+RQqzQzBPo1b2g1aoGngA0pMjXaXF457zYb4RL9wM1gm9UhWveF//",'virtual-assistant-async': "WdeKw+NwLEwdB+2M66rXn++voo8zpwojBlC6EUbae6aR2WhuJbx6V7SFdsXjyyjS",'virtual-assistant': "BQl1OObdEmc42RciSyX/gT0Fl5ZD+PiwbsesMtkI7iEVRBgnHiVtbfDObrKH4/BY",'visit-checklist-async': "stYE6jcQkiUrfJQkFHYdqcjcGFJu3va3ygznKlueK57L0BS/GKF5llvbpmp2FIm9",'visit-checklist': "LzOAGP5k6I57EXRlgB3vsomlC1CejmF/Eor/LRxEMCYa2QZzgTjE8AdLHjvp5XIs",'visit-details-async': "IU7tR0pgLI7JMN8+WGLcyUbl8CTSJU5WmJvh0g33S4FcxlKxxbpf/u7Ca65WtGeZ",'visit-details-past-async': "MV2leNU3RpBvol2lWT9hX8wwA6xnj6XPF5TaM7ARIKAyM6OeJUsZLrQZx/Dcw6mV",'visit-details-past': "nWKQ+oWCHkKwtb7RBz9DjSLkIs4Lf41U8NOU2+awkKyoA/vKUGFcVkCH7TWwddPT",'visit-details': "Ho5CAQC9yN8150HuROG1cvCfBx2E4khEbtFqkK7TvRrrRZq9Z5HIVebNIu3d10oF",'visit-notes-async': "g792XgpN43U6gSg8eZztO9F8KTPWz+FVbp1adcxePK1WBeVC8erygjWqB3ztot5m",'visit-notes': "UwIRnnxJTN0ZlHBiEs/BrugiZyeBSomSOq+3fyh3Yxjudenj+v2/YSMo/mpUeLLg",'visits-async': "2/KtVnEVgruOEk9VsXI3w/XaWiI9tQzA7qs4/sONoVHZqv3UIS5ZwNwv6SRfbgni",'visits-core-async': "WbmjNixQJnifHQgWfJ+nXwtz5QOGBwGixNSITNVosEmkyoLpmu82L6FuFc6BxLvR",'visits-core': "RgpUfBrdC1U2ibOreYnUCJy7VXS5jwY44pSFl9FRi4e9JbJWTJFs6TasLSd9h/UV",'visits': "3bgKrVD0KurAHCFt3wKLlxmCdnx3XptYj/zNJKFYOak+tuw/f3fAMWo1rCi3QGcz",'walk-ins-async': "94edOhl/iTTuwzwaJ3/pM9tckdJ5G9wGwnajqYqrzZeT70UFA6dUoH8U7QI6QKCC",'walk-ins': "KCMOzo6iMkXSGdNbt3WqRhOsdvwpKT8/VrxOJOGi574uqyHsP4K4XREGXhFjO1HF",'welcome-async': "73Xw1+XdLMueny+P4fQ0eKNI0e7l8LD7jSUIMVEHFISCYMdBU5EEpaWeVwwUndRP",'welcome-ui-async': "V/JyyoFRPmqgQ98TiZfd0MuCMU04WTqPn0lYu38YtldJzOD4cYyfdYSfh5etl2SP",'welcome-ui': "9FSaR+iIPkZeYVoEwuexDQ/4BvZOHMRaJrlQiEGoIbueM3vsAZgKoshT5iWwSBMn",'welcome-wizard-async': "NgORVQYTSH7IB9mrBuSkWfdSxWyjoJBulufm1cPrVrHMfV5mcsF2o5GvzTAsYEli",'welcome-wizard': "3GAiABNMJP4WG7gRyvnfQF2vDxkeb7rDXs01BM8k8NqaTOANEp/4Nq2KU7aTgXdn",'welcome': "IKeFp1G6nEpcbh+/izd0K+DPt7UpfPQVK673QjJ+1gD3rD2E+NzRM41Dhj8em499",'whiteboard-async': "32+6JbCyL6a0iL1uhdlZCXVYpzLUAP6wY9zPrSxv0dqJ2xnjI6M28fCHLc8hToF6",'whiteboard': "u7CRLUwGw8q8oXhin5Q2EbI8I0Ucj6HPPy9jEJoqqUlB7wCo7J5EK41HN1NKI3T4",'wounds-async': "pQ2EUz5Dc11lQX6KEjqYcJic+hOv4d57menzzcGm+V5UBEzF6ijXU4ytxFffrrBZ",'wounds': "f64IBBUQ0YyxxmONiKvAfSdDvwsHFNye6+SFvq/osej/J5XLSDmmRiWVxYSGOGnI",}
+</script>
+			
+		</div>
+		<div id="_templates" class="hidden">
+			
+		</div>
+		<div id="_scripts">
+			
+	<script src="/MyChart-BILH/areas/authentication/scripts/controllers/loginpagecontroller.min.js?v=KNPDvwRErXPYHXZMtH6yxg4MUZrJYL5xEcu7tzuca%2fpHy1dfn7peVYbiOV09JiaE" integrity="sha384-KNPDvwRErXPYHXZMtH6yxg4MUZrJYL5xEcu7tzuca/pHy1dfn7peVYbiOV09JiaE" type="text/javascript"></script>
+	<script nonce="b769c77587fe4acdab654e3e14ab9beb" type="text/javascript">
+	$$WP.Utilities.UI.OnUIFrameworkLoaded(function ()
+	{
+	var fullDataTileAutoFocusUsernameField = true;
+	var captchaRequired = false;
+	new $$WP.Authentication.Login.Controllers.LoginController(fullDataTileAutoFocusUsernameField, captchaRequired);
+	});
+	</script>
+
+			<script id="cspScripts" nonce="b769c77587fe4acdab654e3e14ab9beb" type="text/javascript">(function(){
+window.addEventListener( 'load', function(event){WP.DOM.Browser.checkBrowserSupported(); $$WP.CommunityUtilities.checkIfCommunityLinksAvailable(); setClientTimeZone(); jumpToAnchor();});
+$afe.select('[csp-guid-click="b04c4ca5604842f981d44b790c3453df"]').on( 'click', function(event){$$WP.Utilities.HideLightbox(this);});
+})();
+</script>
+		</div>
+		<div id="_models" class="hidden">
+			
+		</div>
+		<div id="_controllers" class="hidden">
+			
+		</div>
+		<div id="_resources" class="hidden">
+			
+		</div>
+		<div id="_authentication" class="hidden">
+			
+		</div>
+
+		<div id="__PerformanceTrackingSettings" class="hidden"><input name="__NavigationRequestMetrics" value="[&quot;WP-24e0chtuo8mLEYxYkAWUS80t8ofBtLIxosjksbMc2ADjDJSytJXCzQSWWwMNd-2FI-2BI2VeN2kNSDlDMsXma29tdgRN0SFFgwStXjOF8UTygrQ51bU1Y9UZ74DEUsFL1G-2B93tqmbzC6UWKuRgMCd9AwctQz4j8tiP-2FxlRwxq-2BY3T6cAGQq6ZMd25WR9jzc9rhiYbWfbdojtqjp-2FNy27nYXO5mrtqPAtnlSrjqHJu2o73TsPmtRRjkjST0on7xhLrK4CGRt-2FcXtTTpLdMOiUk9Z10AjMD84lOVoT0JfRKsxmTsQvs-3D-24TJATb0F2uKLtVr4sfbxejG6End1tTT5cNhPOVtRWur4-3D&quot;]" type="hidden" autocomplete="off"><input

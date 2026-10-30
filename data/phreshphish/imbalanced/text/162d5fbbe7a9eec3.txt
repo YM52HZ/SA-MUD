@@ -1,0 +1,61 @@
+<title>Login to All Access | Breaking Radio News and Free New Music</title>
+<meta name="title" content="Login to All Access | Breaking Radio News and Free New Music">
+<meta name="description" content="Login to the free members section for All Access Music Group. If you are not a member of AllAccess.com you may become one for free. Members of All Access receive up-to-the-minute breaking news on the latest changes in the music business and radio industry. Additionally, you will receive the latest charts on all the music formats based on the radio stations reports, listen to new music, reviews, opinions, industry job listing, industry contact directory, videos, and much more.&quot;">
+<meta name="image_src" content="https://www.allaccess.com/apple-touch-icon.png">
+<meta name="keywords" content="Radio Account login, Music account login, Radio Stations, Listen to Music, Music News, Radio News, Music, Radio, Radio Industry, Record Industry, New Music, Free Music, New Songs, Music Videos, Recording Artists, Internet Radio, Online Radio, Online Music">
+<meta name="copyright" content="Mediabase August 14, 2025 All Rights Reserved">
+<meta property="og:title" content="Login to All Access | Breaking Radio News and Free New Music">
+<meta property="og:type" content="article">
+<meta property="og:description" content="Login to the free members section for All Access Music Group. If you are not a member of AllAccess.com you may become one for free. Members of All Access receive up-to-the-minute breaking news on the latest changes in the music business and radio industry. Additionally, you will receive the latest charts on all the music formats based on the radio stations reports, listen to new music, reviews, opinions, industry job listing, industry contact directory, videos, and much more.&quot;">
+<meta property="og:image" content="https://www.allaccess.com/apple-touch-icon.png">
+<meta property="og:url" content="https://www.allaccess.com/login">
+<meta property="og:site_name" content="All Access">
+<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?=v2">
+<link rel="alternate" type="application/rss+xml" title="All Access Radio and Music News" href="https://feeds.feedburner.com/allaccess/radio-news">
+<link rel="canonical" href="https://www.allaccess.com/login">
+<img src="/site/api/PageView/addPageView/pageID/11" style="display:none" width="1" height="1">
+
+    <script>
+  		window.fbAsyncInit = function() {
+		    FB.init({
+		      appId            : '667115206669592',
+		      autoLogAppEvents : true,
+		      xfbml            : true,
+		      version          : 'v8.0'
+		    });
+		};
+	</script>
+	<script async="" defer="" crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js"></script>   
+
+    <form id="login-form" method="POST" onsubmit="return false;" novalidate="novalidate">
+        
+        <ul class="loginStrip">
+        	<li class="fields">
+        		<ul class="loginFields">
+        			<li>
+        				<label for="username">Username</label>
+            			<input type="text" id="username" name="username" value="" class="required" aria-required="true">
+        			</li>
+        			<li>
+        				<label for="password">Password</label>
+            			<input type="password" id="password" name="password" value="" class="required" aria-required="true">
+        			</li>
+        		</ul>        		
+        	</li>
+        	<li class="rememberMe">
+        		<input type="checkbox" id="remember-me" name="rememberMe">
+            	<label for="remember-me">Remember Me</label>
+            </li>
+            <li class="loginButton">
+            	<input class="login-button" type="image" src="/site/layout/login/img/login-button.png" name="submit">
+            </li>
+            <li class="forgotPassword">            	
+            	<a href="javascript:void(0);" onclick="Account_siteLogin.sendPasswordReset();" title="Forgot your password?" class="js-control">Forgot password?</a>
+        	</li>
+        </ul>
+    </form>
+
+    <a href="https://www.allaccess.com/top40-mainstream/cool-new-music" onclick="$.get('/site/api/Ad/trackClick3/ap/90431')" target="_blank"><img src="https://assets.allaccess.com/assets/ads/980x440/company/top40-login.jpg" width="980" height="440" data-categories="unclassified"></a>
+
+            <li><a href="https://www2.mediabase.com/mbapp/Privacy">Privacy Policy</a></li>
+            <li><a href="https://www2.mediabase.com/mbapp/Terms">Terms of Service</a></li>

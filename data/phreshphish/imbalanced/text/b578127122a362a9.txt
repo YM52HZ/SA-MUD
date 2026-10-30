@@ -1,0 +1,600 @@
+<html lang="en" class="tebra"><head><style type="text/css">@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide:not(.ng-hide-animate){display:none !important;}ng\:form{display:block;}.ng-animate-shim{visibility:hidden;}.ng-anchor{position:absolute;}</style><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="ie=edge"><title>Login | Tebra</title><script async="" crossorigin="anonymous" src="https://edge.fullstory.com/s/fs.js"></script><script src="https://cdn.jsdelivr.net/npm/regenerator-runtime@0.13.7/runtime.min.js"></script><meta http-equiv="Content-Security-Policy" content="default-src 'self' https: localhost:*; font-src 'self' https: data: localhost:*; script-src 'unsafe-inline' 'unsafe-eval' 'self' https: http://localhost:*; connect-src 'self' https: localhost:* ws://localhost:* wss://nexus-websocket-a.intercom.io wss://api-testing.sully.ai wss://api.sully.ai; worker-src 'self' blob:; style-src 'unsafe-inline' http: 'self'; img-src 'self' http://localhost:* https: blob: data:; frame-src 'self' blob: https:; object-src 'self' blob:;"><meta name="importmap-type" content="systemjs-importmap"><meta name="import-map-overrides-domains" content="denylist:app.kareo.com"><script type="systemjs-importmap" src="https://cdn.prd.cloud.tebra.com/web-app-v2/importMap.json"></script><script src="https://cdn.jsdelivr.net/npm/import-map-overrides@2.2.0/dist/import-map-overrides.js"></script><style type="text/css">.imo-unstyled {
+  border: none;
+  padding: 0;
+  width: auto;
+  overflow: visible;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: normal;
+  cursor: pointer;
+  -webkit-font-smoothing: inherit;
+  -moz-osx-font-smoothing: inherit;
+  -webkit-appearance: none;
+}
+
+.imo-unstyled::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+.imo-trigger {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  margin: 10px;
+  border-radius: 5px;
+  background-color: navajowhite;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  font-family: sans-serif;
+  z-index: 10500;
+}
+
+.imo-popup {
+  box-sizing: border-box;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  z-index: 10000;
+  background-color: black;
+  color: white;
+  font-family: sans-serif;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.imo-popup a:visited,
+imo-popup a {
+  color: white;
+}
+
+.imo-popup .imo-module-dialog {
+  left: calc(50% - 200px);
+}
+
+.imo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.imo-list {
+  margin-left: 16px;
+}
+
+.imo-list > *:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+.imo-list-container *,
+.imo-modal-container * {
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.imo-module-dialog {
+  position: fixed;
+  z-index: 30000000;
+  top: 30%;
+  max-width: 600px;
+  margin: 0 auto;
+  border: 4px solid navajowhite;
+  background-color: white;
+  padding: 1em;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+}
+
+.imo-module-dialog input {
+  width: 100%;
+  font-size: 16px;
+  box-sizing: border-box;
+  padding-right: 20px;
+}
+
+.imo-module-dialog table {
+  margin-bottom: 16px;
+}
+
+.imo-module-dialog table td:first-child {
+  text-align: right;
+  padding-right: 16px;
+  word-break: keep-all;
+}
+
+.imo-module-dialog table td {
+  word-break: break-all;
+}
+
+.imo-module-dialog.imo-overridden {
+  border: 4px solid salmon;
+}
+
+.imo-table-header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.imo-overrides-table {
+  border-collapse: collapse;
+  margin-top: 32px;
+}
+
+.imo-overrides-table tr td:first-child {
+  display: flex;
+  align-items: center;
+  padding-right: 32px;
+  position: relative;
+}
+
+.imo-needs-refresh {
+  position: absolute;
+  right: 8px;
+  font-size: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.imo-needs-refresh::before {
+  content: "\27F2";
+}
+
+.imo-status {
+  height: 16px;
+  width: 16px;
+  border-radius: 8px;
+  border: 1px solid white;
+  margin-right: 8px;
+}
+
+.imo-disabled-override {
+  background-color: lightblue;
+}
+
+.imo-next-override {
+  background-color: darkred;
+}
+
+.imo-current-override {
+  background-color: salmon;
+}
+
+.imo-default-module {
+  background-color: lightgoldenrodyellow;
+}
+
+.imo-external-override {
+  background-color: orange;
+}
+
+.imo-next-default {
+  background-color: darkgoldenrod;
+}
+
+.imo-dev-lib-override {
+  background-color: lightpink;
+}
+
+.imo-overrides-table tbody tr:hover {
+  cursor: pointer;
+  background-color: #404040;
+}
+
+.imo-overrides-table td,
+.imo-overrides-table th {
+  line-height: 18px;
+  padding: 16px;
+  border: 1px solid white;
+}
+
+.imo-add-new {
+  margin-left: 16px;
+}
+
+.imo-clear-input {
+  position: absolute;
+  top: 0;
+  right: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.imo-modal-container {
+  font-family: sans-serif;
+}
+
+.imo-modal {
+  background-color: rgba(61, 70, 77, 0.6);
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  z-index: 20000000;
+}
+
+.imo-list-search,
+.imo-list-container button,
+.imo-modal-container button {
+  font-size: 14px;
+  height: 27px;
+  line-height: 27px;
+}
+
+.imo-list-search {
+  line-height: 22px;
+  border: none;
+  padding: 5px;
+}
+</style><script src="https://cdn.jsdelivr.net/npm/systemjs@6.8.3/dist/system.min.js"></script><script src="https://cdn.jsdelivr.net/npm/systemjs@6.8.3/dist/extras/amd.min.js"></script><link href="//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,900,300italic,400italic,600italic,700italic,900italic" rel="stylesheet" type="text/css"><link rel="icon" type="image/png" href="/static/assets/favicons/tebra-product-favicon.png"><link href="/shared-assets-ui/bundle/css/krome.css" rel="stylesheet" type="text/css"><style>body {
+  overflow-y: hidden;
+}
+.root-spa {
+  position: fixed;
+  width: 100%;
+}</style><script id="branded-styles">function kuiDynamicCss(){function a(a){try{return(document.cookie.match("(^|; )"+a+"=([^;]*)")||0)[2]}catch(b){return}}function b(a){var b=document.documentElement;b.className+=(b.className?" ":"")+a}var c=a("brand");b("tebra"),c&&"tebra"!==c&&b(c)}kuiDynamicCss();</script><script src="/static/shared-assets-ui/bundle/bundle_d876dcf4f0d3343f0f38.js?v=747fa1eb38755961dedf38a24b1c334f" type="text/javascript"></script><style>.tippy-touch{cursor:pointer!important}.tippy-notransition{-webkit-transition:none!important;-o-transition:none!important;transition:none!important}.tippy-popper{max-width:400px;-webkit-perspective:800px;perspective:800px;z-index:9999;outline:0;-webkit-transition-timing-function:cubic-bezier(.165,.84,.44,1);-o-transition-timing-function:cubic-bezier(.165,.84,.44,1);transition-timing-function:cubic-bezier(.165,.84,.44,1);pointer-events:none}.tippy-popper.html-template{max-width:96%;max-width:calc(100% - 20px)}.tippy-popper[x-placement^=top] [x-arrow]{border-top:7px solid #333;border-right:7px solid transparent;border-left:7px solid transparent;bottom:-7px;margin:0 9px}.tippy-popper[x-placement^=top] [x-arrow].arrow-small{border-top:5px solid #333;border-right:5px solid transparent;border-left:5px solid transparent;bottom:-5px}.tippy-popper[x-placement^=top] [x-arrow].arrow-big{border-top:10px solid #333;border-right:10px solid transparent;border-left:10px solid transparent;bottom:-10px}.tippy-popper[x-placement^=top] [x-circle]{-webkit-transform-origin:0 33%;-ms-transform-origin:0 33%;transform-origin:0 33%}.tippy-popper[x-placement^=top] [x-circle].enter{-webkit-transform:scale(1) translate(-50%,-55%);-ms-transform:scale(1) translate(-50%,-55%);transform:scale(1) translate(-50%,-55%);opacity:1}.tippy-popper[x-placement^=top] [x-circle].leave{-webkit-transform:scale(.15) translate(-50%,-50%);-ms-transform:scale(.15) translate(-50%,-50%);transform:scale(.15) translate(-50%,-50%);opacity:0}.tippy-popper[x-placement^=top] .tippy-tooltip.light-theme [x-circle]{background-color:#fff}.tippy-popper[x-placement^=top] .tippy-tooltip.light-theme [x-arrow]{border-top:7px so
+x;
+  overflow: hidden;
+  position: absolute;
+}
+.MuiTypography-alignLeft {
+  text-align: left;
+}
+.MuiTypography-alignCenter {
+  text-align: center;
+}
+.MuiTypography-alignRight {
+  text-align: right;
+}
+.MuiTypography-alignJustify {
+  text-align: justify;
+}
+.MuiTypography-noWrap {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.MuiTypography-gutterBottom {
+  margin-bottom: 0.35em;
+}
+.MuiTypography-paragraph {
+  margin-bottom: 16px;
+}
+.MuiTypography-colorInherit {
+  color: inherit;
+}
+.MuiTypography-colorPrimary {
+  color: #004852;
+}
+.MuiTypography-colorSecondary {
+  color: #D83B4D;
+}
+.MuiTypography-colorTextPrimary {
+  color: #000;
+}
+.MuiTypography-colorTextSecondary {
+  color: #545454;
+}
+.MuiTypography-colorError {
+  color: #D83B4D;
+}
+.MuiTypography-displayInline {
+  display: inline;
+}
+.MuiTypography-displayBlock {
+  display: block;
+}
+</style><style data-jss="" data-meta="MuiButton">
+.MuiButton-root {
+  color: #000;
+  padding: 6px 16px;
+  font-size: 1rem;
+  min-width: 64px;
+  box-sizing: border-box;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms,border 250ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+  font-family: "Akkurat LL", "Helvetica - Neue", Helvetica, Arial;
+  font-weight: 400;
+  line-height: 1.5rem;
+  border-radius: 24px;
+  text-transform: capitalize;
+}
+.MuiButton-root:hover {
+  text-decoration: none;
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.MuiButton-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.5);
+}
+.MuiButton-root.MuiButton-root {
+  font-weight: 400;
+}
+.MuiButton-root.MuiButton-root, .MuiButton-root.MuiButton-root:hover, .MuiButton-root.MuiButton-root:active, .MuiButton-root.MuiButton-root.Mui-disabled, .MuiButton-root.MuiButton-root:focus {
+  box-shadow: none;
+}
+.MuiButton-root.MuiButton-root:focus-visible {
+  outline: 3px solid #004852;
+}
+@media (hover: none) {
+  .MuiButton-root:hover {
+    background-color: transparent;
+  }
+}
+.MuiButton-root:hover.Mui-disabled {
+  background-color: transparent;
+}
+.MuiButton-label {
+  width: 100%;
+  display: inherit;
+  align-items: inherit;
+  justify-content: inherit;
+}
+.MuiButton-text {
+  color: #004852;
+  padding: 6px 8px;
+}
+.MuiButton-text:hover, .MuiButton-text:active {
+  color: #417E86;
+}
+.MuiButton-text.MuiButton-text.MuiButton-text.Mui-disabled {
+  color: #CBDDE0;
+}
+.MuiButton-textPrimary {
+  color: #004852;
+}
+.MuiButton-textPrimary:hover {
+  background-color: rgba(0, 72, 82, 0.04);
+}
+@media (hover: none) {
+  .MuiButton-textPrimary:hover {
+    background-color: transparent;
+  }
+}
+.MuiButton-textSecondary {
+  color: #D83B4D;
+}
+.MuiButton-textSecondary:hover {
+  background-color: rgba(216, 59, 77, 0.04);
+}
+.MuiButton-textSecondary:hover, .MuiButton-textSecondary:active {
+  color: #B51A2C;
+}
+.MuiButton-textSecondary.MuiButton-textSecondary.MuiButton-textSecondary.Mui-disabled {
+  color: #FBCBD1;
+}
+@media (hover: none) {
+  .MuiButton-textSecondary:hover {
+    background-color: transparent;
+  }
+}
+.MuiButton-outlined {
+  border: 1px solid rgba(0, 0, 0, 0.23);
+  padding: 5px 15px;
+}
+.MuiButton-outlined.Mui-disabled {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+.MuiButton-outlinedPrimary {
+  color: #004852;
+  border: 1px solid rgba(0, 72, 82, 0.5);
+}
+.MuiButton-outlinedPrimary:hover {
+  border: 1px solid #004852;
+  background-color: rgba(0, 72, 82, 0.04);
+}
+@media (hover: none) {
+  .MuiButton-outlinedPrimary:hover {
+    background-color: transparent;
+  }
+}
+.MuiButton-outlinedSecondary {
+  color: #D83B4D;
+  border: 1px solid rgba(216, 59, 77, 0.5);
+}
+.MuiButton-outlinedSecondary:hover {
+  border: 1px solid #D83B4D;
+  background-color: rgba(216, 59, 77, 0.04);
+}
+.MuiButton-outlinedSecondary.Mui-disabled {
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}
+@media (hover: none) {
+  .MuiButton-outlinedSecondary:hover {
+    background-color: transparent;
+  }
+}
+.MuiButton-contained {
+  color: #004852;
+  border: 1px solid #8CA7A2;
+  box-shadow: 0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);
+  background-color: #fff;
+}
+.MuiButton-contained:hover {
+  box-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);
+  background-color: #d5d5d5;
+}
+.MuiButton-contained.Mui-focusVisible {
+  box-shadow: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);
+}
+.MuiButton-contained:active {
+  box-shadow: 0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);
+}
+.MuiButton-contained.Mui-disabled {
+  color: #8CB2B6;
+  border: 1px solid #D4E0DD;
+  box-shadow: none;
+  background-color: #fff;
+}
+.MuiButton-contained:hover, .MuiButton-contained:active {
+  color: #004852;
+  border: 1px solid #8CA7A2;
+  background-color: #E9EFEE;
+}
+.MuiButton-contained.MuiButton-containedVitality {
+  color: #004852;
+  border: 1px solid #FF8D6E;
+  background-color: #FF8D6E;
+}
+.MuiButton-contained.MuiButton-containedVitality:hover, .MuiButton-contained.MuiButton-containedVitality:active {
+  color: #004852;
+  border: 1px solid #FFAF95;
+  background-color: #FFAF95;
+}
+.MuiButton-contained.MuiButton-containedVitality.Mui-disabled {
+  color: #8CB2B6;
+  border: 1px solid #FFE9E3;
+  background-color: #FFE9E3;
+}
+@media (hover: none) {
+  .MuiButton-contained:hover {
+    box-shadow: 0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);
+    background-color: #F6F6F6;
+  }
+}
+.MuiButton-contained:hover.Mui-disabled {
+  background-color: rgba(0, 0, 0, 0.12);
+}
+.MuiButton-containedPrimary {
+  color: #fff;
+  background-color: #004852;
+}
+.MuiButton-containedPrimary:hover {
+  background-color: #004852;
+}
+@media (hover: none) {
+  .MuiButton-containedPrimary:hover {
+    background-color: #004852;
+  }
+}
+.MuiButton-containedSecondary {
+  color: #fff;
+  border: 1px solid #D83B4D;
+  background-color: #D83B4D;
+}
+.MuiButton-containedSecondary:hover {
+  background-color: #B51A2C;
+}
+.MuiButton-containedSecondary:hover, .MuiButton-containedSecondary:active {
+  color: #fff;
+  border: 1px solid #B51A2C;
+  background-color: #B51A2C;
+}
+.MuiButton-containedSecondary.Mui-disabled {
+  color: #fff;
+  border: 1px solid #FBCBD1;
+  background-color: #FBCBD1;
+}
+@media (hover: none) {
+  .MuiButton-containedSecondary:hover {
+    background-color: #D83B4D;
+  }
+}
+.MuiButton-disableElevation {
+  box-shadow: none;
+}
+.MuiButton-disableElevation:hover {
+  box-shadow: none;
+}
+.MuiButton-disableElevation.Mui-focusVisible {
+  box-shadow: none;
+}
+.MuiButton-disableElevation:active {
+  box-shadow: none;
+}
+.MuiButton-disableElevation.Mui-disabled {
+  box-shadow: none;
+}
+.MuiButton-colorInherit {
+  color: inherit;
+  border-color: currentColor;
+}
+.MuiButton-textSizeSmall {
+  padding: 4px 5px;
+  font-size: 0.8125rem;
+}
+.MuiButton-textSizeLarge {
+  padding: 8px 11px;
+  font-size: 0.9375rem;
+}
+.MuiButton-outlinedSizeSmall {
+  padding: 3px 9px;
+  font-size: 0.8125rem;
+}
+.MuiButton-outlinedSizeLarge {
+  padding: 7px 21px;
+  font-size: 0.9375rem;
+}
+.MuiButton-containedSizeSmall {
+  padding: 4px 10px;
+  font-size: 0.8125rem;
+}
+.MuiButton-containedSizeLarge {
+  padding: 8px 22px;
+  font-size: 0.9375rem;
+}
+.MuiButton-sizeSmall {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+.MuiButton-fullWidth {
+  width: 100%;
+}
+.MuiButton-startIcon {
+  display: inherit;
+  margin-left: -4px;
+  margin-right: 8px;
+}
+.MuiButton-startIcon.MuiButton-iconSizeSmall {
+  margin-left: -2px;
+}
+.MuiButton-endIcon {
+  display: inherit;
+  margin-left: 8px;
+  margin-right: -4px;
+}
+.MuiButton-endIcon.MuiButton-iconSizeSmall {
+  margin-right: -2px;
+}
+.MuiButton-iconSizeSmall > *:first-child {
+  font-size: 1rem;
+}
+.MuiButton-iconSizeMedium > *:first-child {
+  font-size: 1rem;
+}
+.MuiButton-iconSizeLarge > *:first-child {
+  font-size: 1rem;
+}
+</style><script src="https://js.stripe.com/v3"></script><script src="https://js.stripe.com/terminal/v1"></script><style>@import url(https://fonts.googleapis.com/css?family=S
+7416 91.645 34.5166 91.49C35.2916 91.335 36.0516 90.96 36.5116 90.315C37.1216 89.46 37.0966 88.32 37.0216 87.27C36.8066 84.34 36.3716 81.42 35.7316 78.555C35.4766 77.415 35.1816 76.27 34.6516 75.23C33.5616 73.085 31.4466 71.49 29.0866 71.03C26.7266 70.57 24.1716 71.255 22.3566 72.83C20.8016 74.185 19.8266 76.095 19.1816 78.05C18.0016 81.645 17.8266 85.565 18.6816 89.25C18.8416 89.94 19.0466 90.64 19.4766 91.205C20.0766 91.985 21.0616 92.4 22.0416 92.525C23.0216 92.65 24.0116 92.51 24.9866 92.375" stroke="#FF8D6E" stroke-linecap="round" stroke-linejoin="round"></path><path d="M77.3916 55.515C77.8866 59.74 77.6366 63.615 77.6366 65.69" stroke="#FF8D6E" stroke-linecap="round" stroke-linejoin="round"></path><path d="M66.7366 39.135C69.5416 40.24 71.6416 41.93 73.2016 43.945" stroke="#FF8D6E" stroke-linecap="round" stroke-linejoin="round"></path><path d="M80.3216 67.195C81.6316 68.845 81.8766 73.155 79.6466 75.005C78.6216 75.855 77.1366 76.185 75.9016 75.685C74.5666 75.14 73.7216 73.73 73.5366 72.3C73.2166 69.89 74.0666 67.01 76.5416 66.15C77.5016 65.815 79.2416 65.84 80.3166 67.2L80.3216 67.195Z" stroke="#FF8D6E" stroke-linecap="round" stroke-linejoin="round"></path><path d="M79.3316 68.765C80.0916 69.725 80.2316 72.225 78.9416 73.3C78.3466 73.795 77.4816 73.985 76.7666 73.695C75.9916 73.38 75.5016 72.56 75.3916 71.73C75.2066 70.33 75.6966 68.655 77.1366 68.16C77.6966 67.965 78.7016 67.98 79.3316 68.77V68.765Z" fill="#FF8D6E"></path><path d="M86.7516 124.41C87.5766 126.73 88.2066 128.695 88.5616 130.21C89.3316 133.525 89.5166 137.515 89.4066 139.715C89.2816 142.205 91.8766 140.725 92.2066 138.1C92.3766 136.775 92.6616 134.805 92.3916 132.38C92.3916 132.38 94.7816 136.94 96.0016 143.15" stroke="#004952" stroke-linecap="round" stroke-linejoin="round"></path><path d="M98.1366 133.535C99.2116 135.665 101.517 142.365 101.932 144.16" stroke="#004952" stroke-linecap="round" stroke-linejoin="round"></path><path d="M96.0016 134.54C96.9316 136.615 98.8616 142.475 99.4066 144.185" stroke="#004952" stroke-linecap="round" stroke-linejoin="round"></path><path d="M100.082 131.12C101.012 133.195 102.942 139.055 103.487 140.765" stroke="#004952" stroke-linecap="round" stroke-linejoin="round"></path><path d="M99.0166 121.025L104.287 135.595" stroke="#004952" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="MuiBox-root jss3"><h2 class="MuiTypography-root MuiTypography-h2">Sorry, your browser isn't compatible with our performance requirements.</h2></div><div class="MuiBox-root jss4"><p class="MuiTypography-root MuiTypography-body1">You may be using a browser we don’t support, or your browser needs to be upgraded to the latest version. Learn about our web platform requirements for optimal performance in the Tebra Help Center.</p></div><div class="MuiBox-root jss5"><a class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedPrimary" tabindex="0" aria-disabled="false" href="https://helpme.tebra.com/Platform/Dashboard/Web_Platform_and_Mobile_App_System_Requirements" rel="noopener noreferrer" target="_blank"><span class="MuiButton-label">See Browser Requirements<svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall" focusable="false" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"></path></svg></span><span class="MuiTouchRipple-root"></span></a></div></div></div></div></div><script>System.import('@tebra/root-config').catch((e) => {
+  // Display error message for unsuported browsers
+  if (e.name.includes('SyntaxError')) {
+    try {
+      const errorContainerEl = document.getElementById('browser-error-container');
+      errorContainerEl.style.display = 'block';
+    } catch (e) {
+      if(window && window.Rollbar) {
+        window.Rollbar.error('Failed to show browser error message', e);
+      }
+    }
+  } else {
+    if(window && window.Rollbar) {
+      window.Rollbar.error('Failed to load root-config', e);
+    }
+    setTimeout(() => {
+      window.location.reload();
+    }, 2000);
+  }
+
+})</script><import-map-overrides-full show-when-local-storage="devtools" dev-libs=""></import-map-overrides-full><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;rayId&quot;:&quot;961e454adc581263&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;version&quot;:&quot;2025.7.0&quot;,&quot;token&quot;:&quot;feea967be6b343cfb7559a1cf8ebcce2&quot;}" crossorigin="anonymous"></script>
+</body></html>

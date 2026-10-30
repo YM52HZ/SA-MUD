@@ -1,0 +1,174 @@
+<title>mi Platform | Papaya Resources LTD.</title>
+
+<link rel="apple-touch-icon" sizes="57x57" href="https://www.papayaportal.com/ico/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://www.papayaportal.com/ico/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://www.papayaportal.com/ico/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://www.papayaportal.com/ico/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://www.papayaportal.com/ico/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://www.papayaportal.com/ico/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://www.papayaportal.com/ico/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://www.papayaportal.com/ico/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://www.papayaportal.com/ico/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://www.papayaportal.com/ico/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.papayaportal.com/ico/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="https://www.papayaportal.com/ico/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.papayaportal.com/ico/favicon-16x16.png">
+<link rel="manifest" href="https://www.papayaportal.com/ico/manifest.json">
+
+<link rel="stylesheet" type="text/css" href="https://www.papayaportal.com/munoz-group/../css/main/bootstrap.css">
+<link href="https://www.papayaportal.com/munoz-group/../css/main/style.css?V=1.1" rel="stylesheet" type="text/css" media="all">
+<link href="https://www.papayaportal.com/munoz-group/../css/main/responsive.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_cn5mBoBXIA0_T7xBjxkUqUA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-/ILBq7Rf7jA0CLWzfC5SIIkhImlHzZiEPgrCxq+PnZmvQGn/khw81itGKoHNsX5D"></script>
+<script type="text/javascript" src="https://www.papayaportal.com/munoz-group/public/miplatformpublic/js/jquery-1.11.2.min.js"></script>
+<script type="text/javascript" src="https://www.papayaportal.com/munoz-group/public/miplatformpublic/js/bootstrap.min.js"></script>
+
+<img src="https://www.papayaportal.com/public/images/gui/new/logo.png" alt="img" class="imglogo">
+
+<h3>Papaya Login</h3>
+
+<form action="?" onsubmit="return false;" class="form-validate" id="loginFrm__074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" autocomplete="off" role="presentation">
+
+    <a href="#"><img src="https://www.papayaportal.com/munoz-group/public/miplatformpublic/images/keyboard'.png" width="59" height="36" alt="img"></a>
+
+    <input onkeyup="validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333();" onchange="validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333();" name="ulogin_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" id="ulogin_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" type="text" autocomplete="off" placeholder="Login" "="">
+
+    <input onkeyup="validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333();" onchange="validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333();" name="upw_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" id="upw_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" class="secure" type="password" autocomplete="new-password" placeholder="Password">
+
+    <div class="g-recaptcha" data-callback="recaptchaCallback_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" data-expired-callback="recaptchaCallbackExp_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" data-sitekey="6LeeJGEqAAAAAEjXK_Y8Zjqpp6G_NxgoEu5zOTXy" data-size="invisible">
+        <div class="grecaptcha-badge" data-style="none" style="width: 256px; height: 60px; position: fixed; visibility: hidden;">
+            <div class="grecaptcha-logo">
+                <iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-tlpkxpoqg2nj" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6LeeJGEqAAAAAEjXK_Y8Zjqpp6G_NxgoEu5zOTXy&amp;co=aHR0cHM6Ly93d3cucGFwYXlhcG9ydGFsLmNvbTo0NDM.&amp;hl=en&amp;v=_cn5mBoBXIA0_T7xBjxkUqUA&amp;size=invisible&amp;cb=49bnq423yfe5"></iframe>
+            </div>
+            <div class="grecaptcha-error"></div>
+            <textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea>
+        </div>
+        <iframe style="display: none;"></iframe>
+    </div>
+
+    <div class="credential">
+        <input name="submitBtn_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" id="submitBtn_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333" class="btn1" type="submit" value="sign me in" disabled="disabled">
+        <input onclick="location.href='https://www.papayaportal.com/munoz-group/admin/initpassreset'" name="name" class="btn2" type="button" value="forgot password?">
+
+        <span style="display: none;visibility: hidden!important;" id="validationerror" class="help-block error"><i class="glyphicon glyphicon-tint" aria-hidden="true"></i> Login Form is not valid yet!</span>
+    </div>
+</form>
+
+<script>
+    $("#submitBtn_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333").click(function () {
+        $(".blockUI").fadeIn("slow");
+        if(validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333()){
+            processLogin_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333();
+        }
+    });
+
+    function processLogin_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333() {
+        var formObj = $("#loginform_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333");
+        var formURL = "https://www.papayaportal.com/munoz-group/admin/dologinnew";
+
+        var formData = new FormData();
+        var form_data = formObj.find('input').serializeArray();
+        $.each(form_data, function (key, input) {
+            formData.append(input.name, input.value);
+        });
+        var responseg = grecaptcha.getResponse();
+        if(responseg.length > 0){
+            formData.append('g-recaptcha-response', responseg);
+        }
+
+        grecaptcha.ready(function() {
+            grecaptcha.execute('6LeeJGEqAAAAAEjXK_Y8Zjqpp6G_NxgoEu5zOTXy', {action: 'login'}).then(function(token) {
+                formData.append('g-recaptcha-response', token);
+                formData.append('token', token);
+                $.ajax({
+                    url: formURL,
+                    method: 'POST',
+                    data: formData,
+                    processData: false,
+                    contentType: false,
+                    mimeType: "multipart/form-data",
+                    cache: false,
+                    beforeSend: function () {
+                        console.log('beforeSend');
+                    },
+                    complete: function () {
+                    },
+                    success: function (data, textStatus, jqXHR) {
+                        if (data == 'notvalid') {
+                            $('#loginerror').show();
+                            $(".blockUI").fadeOut("slow");
+                            setTimeout(function(){window.location.href = 'https://www.papayaportal.com/munoz-group/'; }, 3000);
+                        } else if(data == 'notvalidexpired') {
+                            $('#loginerrorexpired').show();
+                            $(".blockUI").fadeOut("slow");
+                            setTimeout(function(){window.location.href = 'https://www.papayaportal.com/munoz-group/'; }, 3000);
+                        } else if(data == 'myModal2fa') {
+                            $("#myModal2fa").modal({
+                                backdrop: 'static',
+                                keyboard: false
+                            });
+                            $('.modal-backdrop').css('opacity','1');
+                            $('.modal-backdrop').css('background-color','rgb(64, 82, 90)');
+                        } else {
+                            window.location.href = 'https://www.papayaportal.com/munoz-group/'+data;
+                        }
+                    },
+                    error: function (jqXHR, textStatus, errorThrown) {
+                        $(".blockUI").fadeOut("slow");
+                    }
+                });
+            });
+        });
+    }
+
+    function validateForm_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333(){
+        $('#submitBtn_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333').attr('disabled', true);
+
+        if ($('#ulogin_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333').val() != '' && $('#upw_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333').val() != '' && window.captchaCheck_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333 == 1 ) {
+            $('#validationerror').hide();
+            $('#submitBtn_074071088880cc12da47842df1be5d8493891009267c61b361d98c4717c1d333').removeAttr('disabled');
+            return true;
+        }
+
+        $('#validationerror').css('display','block');
+        return false;
+    }
+
+    $("#twofabtn").click(function () {
+        var formObj = $("#twofafrm");
+        var formURL = "https://www.papayaportal.com/munoz-group/admin/checktwofakey";
+        var formData = new FormData();
+        var form_data = formObj.find('select, textarea, input').serializeArray();
+        $.each(form_data, function (key, input) {
+            formData.append(input.name, input.value);
+        });
+
+        $.ajax({
+            url: formURL,
+            method: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            mimeType: "multipart/form-data",
+            cache: false,
+            beforeSend: function () {
+            },
+            complete: function () {
+            },
+            success: function (data, textStatus, jqXHR) {
+                if (data == 'notvalid') {
+                    alert('Token is invalid, redirecting to login..');
+                    window.location.href = 'https://www.papayaportal.com/munoz-group/'+'admin/login';
+                } else if(data == '') {
+                    alert('Token has expired, redirecting to login..');
+                    window.location.href = 'https://www.papayaportal.com/munoz-group/'+'admin/login';
+                } else {
+                    window.location.href = 'https://www.papayaportal.com/munoz-group/'+data;
+                }
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+                window.location.href = 'https://www.papayaportal.com/munoz-group/'+'admin/login';
+            }
+        });
+    });
+</script>

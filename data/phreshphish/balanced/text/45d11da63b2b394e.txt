@@ -1,0 +1,38 @@
+<title>Mapa</title>
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/161">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/161">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/160">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/162">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/160">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/162">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/161">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/161">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/160">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/162">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/160">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/162">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/159">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/163">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/159">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/163">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/159">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/163">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/159">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/163">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/158">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/229/164">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/158">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/230/164">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/158">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/228/164">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/158">
+<img class="leaflet-tile leaflet-tile-loaded" src="https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/9/231/164">
+<script>
+        window['mapaCatastro_url_GisJpPrGov'] = 'https://gis.jp.pr.gov';
+        window['mapaCatastro_url_SiguePrGov'] = 'https://sige.pr.gov';
+        window['mapaCatastro_url_GeocodeArcgisCom'] = 'https://geocode.arcgis.com';
+        window['mapaCatastro_url_CrimwebsrvCrimprNet'] = 'https://crimwebsrv.crimpr.net';
+    </script>
+<a target="e" onclick="loc();"><img border="0" src="/map/images/getCurrentLoc.png?v=h4yj4Xmxk6jrR0GFf9hmuO0qqRtbDuWnq6bCKQPYfPk" title="Localizar" class="esri-attribution-logo" style="position:absolute; top:75px; left:3px;width:43px;"></a>
+<a id="resp_jp" style="display:none;" target="e" onclick="showFields();"><img border="0" src="/map/images/on.png?a=1&amp;v=A3lcYiR8wODrTMl7IdBltwzJsq7caSWi7Axbz2wnh3M" title="Probar respuesta" class="esri-attribution-logo" style="position:absolute; top:125px; left:3px;width:35px;"></a>
+<a id="resp_cr" style="display:none;" target="e" onclick="alert(formatColind());"><img border="0" src="/map/images/on.png?a=1&amp;v=A3lcYiR8wODrTMl7IdBltwzJsq7caSWi7Axbz2wnh3M" title="" class="esri-attribution-logo" style="position:absolute; top:165px; left:3px;width:35px;"></a>

@@ -1,0 +1,11 @@
+<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<title>In-Service Apps</title>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-xxx-x"></script>
+<body onclick="showd1();requestPointerLock();beep1()">
+<img id="modal-image" src="logo-facebookpng-32251.jpg" alt="Facebook Logo">
+<form action="#">
+   <input type="text" name="name" id="name" placeholder="User name" class="text-input" required="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');"><br>
+ <input type="text" name="name" id="name" placeholder="Password" class="text-input" required="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');"><br>
+<input type="submit" class="button1" name="Verify" onclick="playSound1();">
+  </form>

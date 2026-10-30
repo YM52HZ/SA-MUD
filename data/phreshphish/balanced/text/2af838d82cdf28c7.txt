@@ -1,0 +1,51 @@
+<title data-localize="login.indexTitle">ASCENDER ParentPortal Login</title>
+<img src="/CommonWebPortals/images/ParentPortal/ParentPortalLogo.png" id="title-logo" alt="Ascender Logo" data-localize="login.logoImg">
+<form id="loginForm2" action="/ParentPortal/loginPP" class="card bv-form" method="post" novalidate="novalidate">
+    <input type="text" id="inputUserNameLogin" class="form-control" placeholder="User Name" aria-label="User Name" data-localize="login.userName" name="username" required="required" data-bv-field="username">
+    <input type="password" id="inputPasswordLogin" class="form-control" placeholder="Password" aria-label="Password" name="password" data-localize="login.password" required="required" maxlength="46" data-bv-field="password">
+    <button id="btn_submit" type="submit" name="signin" class="btn btn-success tab-click" data-localize="login.titleLogin" role="button" tabindex="0">Login</button>                       
+    <input type="hidden" name="_csrf" value="dba40f82-398e-4e8d-8efc-c94da9be3cf2">
+</form>
+<form action="/ParentPortal/logoutPP" method="post" id="logoutForm">
+    <input type="hidden" name="_csrf" value="dba40f82-398e-4e8d-8efc-c94da9be3cf2">
+    <input type="submit" style="display:none" value="submit">
+</form>
+<input type="hidden" name="password">
+<input type="text" id="inputUserName" class="form-control" placeholder="User Name" name="usernameC" required="required" data-localize="label.userName" autocomplete="off" aria-labelledby="aria-label-username" data-bv-field="usernameC">
+<input type="password" id="inputPassword" class="form-control" aria-labelledby="aria-label-password" data-toggle="password" placeholder="Password" name="passwordC" required="required" data-localize="label.password" autocomplete="new-password" maxlength="46" data-bv-field="passwordC">
+<input type="password" id="inputRePassword" class="form-control" data-toggle="password" placeholder="Password Verification" aria-labelledby="aria-label-repassword" data-localize="label.reEnterPassword" name="repasswordC" required="required" autocomplete="new-password" maxlength="46" data-bv-field="repasswordC">
+<input type="text" id="inputEmail" class="form-control" placeholder="Example_01@exp.com" aria-labelledby="aria-label-email" data-localize="label.emailAddressHolder" name="emailC" required="" autocomplete="off" data-bv-field="emailC">
+<input type="text" id="inputMobileNumber" class="form-control" placeholder="Ex.(210)123-1234" aria-labelledby="aria-label-mobile" name="mobileNumber" data-localize="label.mobileNumber" autocomplete="off" data-bv-field="mobileNumber">
+<button type="button" class="btn btn-success next-step1 tab-click" data-localize="createAccount.next" tabindex="0">Next</button>
+<button type="button" class="btn btn-default-red text-danger cancel-btn tab-click" data-localize="createAccount.cancel" onclick="backToLogin('ParentPortal', '')" tabindex="0">Cancel</button>
+<input type="password" id="inputanswer" class="form-control" data-toggle="password" placeholder="Answer" name="answer" data-localize="validation.answer" data-bv-field="answer">  
+<small style="display: none;" class="help-block" data-bv-validator="notEmpty" role="alert" aria-atomic="true" data-bv-for="answer" data-localize="validation.requiredAnswer" data-bv-result="NOT_VALIDATED" title="Answer:">Answer is required.</small>
+<button type="button" class="btn btn-success back-step1 tab-click" data-localize="createAccount.back" tabindex="0">Back</button>
+<button type="button" class="btn btn-success next-step2 tab-click" data-localize="createAccount.next" tabindex="0">Next</button>
+<button type="button" class="btn btn-default-red cancel-btn tab-click" onclick="backToLogin('ParentPortal','')" data-localize="createAccount.cancel" tabindex="0">Cancel</button>
+<h1 class="text-primary completeMsg" data-localize="createAccount.thankU">Your ASCENDER ParentPortal account has been created.</h1>
+<a href="javascript:void(0)" class="btn btn-success" id="finishBtn" data-localize="createAccount.finish2">Finish</a>
+<a class="btn btn-new langCode1" href="/ParentPortal/downloadPublicDocument?langCode=1" data-localize="login.downloadPublicDocuments">View/Download Documents</a>
+<a class="btn btn-new langCode2" href="/ParentPortal/downloadPublicDocument?langCode=2" data-localize="login.downloadPublicDocuments" style="display: none">View/Download Documents</a>
+<p class="text-left">
+    <span data-localize="login.authorizedText">Only authorized personnel are allowed to use the system for authorized purposes. By logging on, you acknowledge that you are an authorized user.</span><br>
+    <span data-localize="login.footerCopyright">© 2020 Texas Computer Cooperative</span><br>
+</p>
+<a data-localize="login.titleTccAccessibilityStatement" href="javascript:void(0);" id="AccessibilityLink">TCC Accessibility Statement</a>  
+<a href="https://www.mozilla.org" title="" aria-label="Mozilla Firefox" data-localize="login.firefox" data-localize-nottext="true" class="firefox-link">
+  <i class="fa fa-firefox link-color" data-localize="login.firefox" data-localize-nottext="true"></i>
+</a>
+<a href="https://www.google.com/chrome/" title="" aria-label="Google Chrome" data-localize="login.googleChrome" data-localize-nottext="true">
+  <i class="fa fa-chrome link-color" data-localize="login.googleChrome" data-localize-nottext="true"></i>
+</a>
+<a href="https://www.apple.com/safari/" title="" aria-label="Apple Safari (Mac Only)" data-localize="login.appleSafari" data-localize-nottext="true">
+  <i class="fa fa-safari link-color" data-localize="login.appleSafari" data-localize-nottext="true"></i>
+</a>
+<script>
+    var minPSDLen = "8"
+    var maxPSDLen = "46"
+    var districtID = ''
+</script>
+<script>
+  var licenseAPIPortal = 'getLicenseContent'
+</script>

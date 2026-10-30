@@ -1,0 +1,111 @@
+<title>LiveWell - Login Page</title>
+<script nonce="3964c8f384e2497990b79f9768c32514" type="text/javascript">
+					if (self === top) 
+					{
+						var InitialBodyClass = document.getElementById("initialBodyClass");
+						if (InitialBodyClass) 
+						{ 
+							InitialBodyClass.parentNode.removeChild(InitialBodyClass); 
+						}
+					} 
+					else 
+					{ 
+						top.location = "/Chart/Home/LogOut"; 
+					}
+				</script>
+<div id="wrap" data-hide-during-popup="true">
+			<div class="hidden" id="__CSRFContainer"><input name="__RequestVerificationToken" type="hidden" value="nLQ3_OZ6qTgs5k22E5asznncBu0LIf2ptGY_1wz9nRXlFfQ9wKNFAVIpFCkzbDGjITPOEc2YNQW8q7EMWoWQEj7P-vhCcL4Buu9AmIihekM1" autocomplete="off"></div>  
+<div class="login "><form autocomplete="off" method="post" action="#" id="loginForm" target="_top"><div class="formcontents"><input class="hidden" type="hidden" id="jsenabled" name="jsenabled" value="0" autocomplete="off"><span class="exteriorLabel loginLabel usernameLabel subtle hidden hidden" aria-hidden="true">LiveWell username</span><div class="usernameOrEpicIdSection hidden" aria-hidden="true"><div class="usernameOrEpicIdLabel exteriorLabel" aria-hidden="true"><span class="loginLabel subtle hidden" aria-hidden="true">LiveWell Username or</span><img class="epicIdLogo hidden" src="/Chart/en-US/images/central/epicid-gray.svg" alt="" aria-hidden="true"></div></div><div class="legacyLabelledField "><div class="legacyLabelInputContainer"><label for="Login" class="required  ">LiveWell username</label><input data-permissive="true" class="jsreq withAutoComplete _input " type="text" id="Login" name="Login" maxlength="128" autocomplete="username" aria-describedby="errorMessage " value=""></div><a class="editUsernameButton button tertiary neutral hidden" tabindex="0" role="link" aria-label="Edit username"><svg role="img" focusable="true" class="untoggled icon size-20" alt=""><use xlink:href="/Chart/en-US/images/library.svg#edit"></use></svg><span class="editText">Edit</span></a></div><div id="passwordContainer" class="passwordContainer"><div id="passwordField" class="passwordField"><span class="exteriorLabel subtle hidden" aria-hidden="true">Password</span><div class="legacyLabelledField"><div class="legacyLabelInputContainer"><label for="Password" class="required ">Password</label><input data-permissive="true" class="jsreq withAutoComplete withVisibilityToggle _input " type="password" id="Password" name="Password" autocomplete="current-password" aria-describedby="errorMessage "></div><button type="button" class="visibilityToggle" tabindex="0" role="button" aria-label="Toggle to show or hide the password you're typing." aria-pressed="false"><svg role="img" focusable="true" class="untoggled icon size-30" alt=""><use xlink:href="/Chart/en-US/images/library.svg#_flat_eye"></use></svg><svg role="img" focusable="true" class="toggled hidden icon size-30" alt=""><use xlink:href="/Chart/en-US/images/library.svg#_flat_eyecrossedout"></use></svg></button></div></div></div><div class="loginAlerts"><div class="errorMessage" id="loginErrorMessage"><span class="alert hidden "><svg class="icon size-10" focusable="false" aria-hidden="true"><use xlink:href="/Chart/en-US/images/library.svg#banner_critical"></use></svg><span class="errorMessageText" id="errorMessage"></span></span></div></div><a class="recovery" href="/Chart/Authentication/AccountRecovery?postloginurl=Authentication%2fSecondaryValidation">
+		Forgot login information?
+	</a><input class="button tall jsreq completeworkflow" type="submit" name="submit" id="submit" value="Sign in" title="" autocomplete="off" disable="" data-disable-if-invalid="">
+</div></form>
+以下是从提供的HTML中提取的：
+
+### 星期信息
+- **星期四**
+  - 顺序: 5
+  - 缩写: Thu
+- **星期五**
+  - 顺序: 6
+  - 缩写: Fri
+- **星期六**
+  - 顺序: 7
+  - 缩写: Sat
+
+### 月份信息
+- **一月**
+  - 顺序: 1
+  - 缩写: Jan
+- **二月**
+  - 顺序: 2
+  - 缩写: Feb
+- **三月**
+  - 顺序: 3
+  - 缩写: Mar
+- **四月**
+  - 顺序: 4
+  - 缩写: Apr
+- **五月**
+  - 顺序: 5
+  - 缩写: May
+- **六月**
+  - 顺序: 6
+  - 缩写: Jun
+- **七月**
+  - 顺序: 7
+  - 缩写: Jul
+- **八月**
+  - 顺序: 8
+  - 缩写: Aug
+- **九月**
+  - 顺序: 9
+  - 缩写: Sep
+- **十月**
+  - 顺序: 10
+  - 缩写: Oct
+- **十一月**
+  - 顺序: 11
+  - 缩写: Nov
+- **十二月**
+  - 顺序: 12
+  - 缩写: Dec
+
+### 平台信息
+- **应用名称**: MyChart-Web
+- **是否为移动设备**: 否
+- **是否优化为移动端**: 否
+- **网站URL**: /Chart/
+- **公共域名**: https://0301A0PMYC1005
+- **调试模式**: 否
+- **性能监控启用**: 是
+- **单页面应用**: 否
+- **小部件模式**: 是
+
+### 脚本源
+- **脚本列表**:
+  1. scripts/external/polyfill.js
+  2. scripts/external/js-joda.min.js
+  3. scripts/external/js-joda-timezone.min.js
+  4. scripts/external/react-libs.min.js
+  5. scripts/lib/shared/epic-px-kit-async.bundle.js
+  6. scripts/lib/shared/epic-px-workflow-async.bundle.js
+  7. scripts/lib/shared/epic-px-sdk-async.bundle.js
+  8. scripts/lib/shared/epic-px-kit.bundle.js
+  9. scripts/lib/shared/epic-px-form.bundle.js
+  10. scripts/lib/shared/epic-px-workflow.bundle.js
+  11. scripts/lib/shared/mychart-client-async.bundle.js
+  12. scripts/lib/shared/epic-px-sdk.bundle.js
+  13. scripts/lib/shared/mychart-client.bundle.js
+
+### 脚本更新
+- **访问日志**: none!dhGj7kkdD9sJX9CUlxaIOnVpneqEVGtfF03NUlFfvyiGvu/bKIWyP2l+nYZqUg63
+- **账户管理**: none!Vc3rfmIJSFmPlEatjm8PadIqFMbJWb2+gVvirglJPlBStiRKEdzgolxa1ubLEOCw
+- **过敏信息**: none!x4inp6VP1c3P1q64elNDVOR/yK2Mt1zdw1RLFCbfrg18L52sZR+RRhx+17uHtpAy
+- **文档中心**: none!W0XTV+v32lW/Xa4vCjf5FfIwTu9u/bJ4AcGXV5oD/1W/6AD1/10+UTub0l8b+OoQ
+
+以上信息为提取的，涵盖了星期、月份、平台信息、脚本源及更新等内容。
+<input name="__NavigationRequestMetrics" value="[&quot;WP-24IZIukvWvHsY07o-2Bd9AqoY0z-2BUfv1kAuVvgKtsrn7J-2F-2Bs4PR-2FHsUPEblkRWn-2BQAE-2BvHp7XzQY-2FF0DcowSwj2hBaR7K2WjBKOJjyHLXRYswZg1Yye-2FXjB-2BZ219nYb76vbR61hvbUGRrFMVoyszdqG0SxylzH2nWafuGin0R-2FPcY9y06YYerodQWFiON2uEWIgENZb-2FwoHp7nKrmnG4k6kJoKFj-2FMVel-2BpjJ1VApeo1huVT5X9QZWvWJOxIkRmgmvj28H3yoR-2Ft80EFTRumNbwBqw-3D-3D-24eSZo0u-2FNDxMvZFud32lDo1Q0kBpTmghZPNF5rL08Si8-3D&quot;]" type="hidden" autocomplete="off">
+<input name="__NavigationRedirectMetrics" value="[&quot;WP-24ig-2FbbJo8YywCmWBGw4BvHTOe5x7DIqhPVSAFxVLRwTWALNlzlMKqbpWIesuhRsPxZZe-2Fczg-2B3G33q7rIZLnxbBBNaQpXMDqQjilkuleE-2BjZjekTtyPif8peExPd8-2B1oKEs-2BsI9J1h13CC3apVFhMRB1qkkawaLWlNwQaqUw7-2BQjOwh-2Fj0f91iCElJD19yJmOOM2gyz9oXoMIFzSWahu5yr-2FB5-2BS0UPd-2BcC-2BiirUhAexW9DwpY5mZDOI0Usj4rYrOsPE9nPcl6lADEOJ-2BpdnL2g-3D-3D-24X0CKYiQ2FhdKdyFZTQ4oWekt2XBhnAA0ZeGdfcuOP4s-3D&quot;]" type="hidden" autocomplete="off">
+<input name="__RedirectChainIncludesLogin" value="0" type="hidden" autocomplete="off">
+<input name="__CurrentPageLoadDescriptor" value="" type="hidden" autocomplete="off">
+<input name="__RttCaptureEnabled" value="1" type="hidden" autocomplete="off">

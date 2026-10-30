@@ -1,0 +1,108 @@
+<title>Home | doomgoom</title>
+<script id="snowday-script" async="" src="https://cdn2.editmysite.com/js/wsnbn/snowday262.js"></script><script defer="" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/js/system.js" data-cookieconsent="ignore"></script>
+<script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/imports.en.ca4535deec7d15ff.js" data-cookieconsent="ignore"></script>
+<script type="systemjs-importmap" src="https://cdn3.editmysite.com/app/checkout/assets/checkout/locale-imports-map.6079ef9a05761c6e.json" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/runtime.fb3ea664e0be4990658c.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/vue-modules.4a41b3ba298bf4563d97.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/languages/en.e6f91a35bfa9178c8709.js" data-cookieconsent="ignore"></script>
+<script defer="" type="text/javascript" src="https://cdn3.editmysite.com/app/website/js/site.dd2a943eee8460ac4da2.js" data-cookieconsent="ignore"></script>
+<input type="hidden" name="email" required="" placeholder="Email">
+<input type="hidden" name="shortAnswer" required="" placeholder="Pässword">
+<button label="Sign in">Sign in</button>
+<script data-cookieconsent="ignore" data-role="square-online-snowplow">
+
+(function (p, l, o, w, i, n, g) {
+    if (!p[i]) {
+        p.GlobalSnowplowNamespace = p.GlobalSnowplowNamespace || [];
+        p.GlobalSnowplowNamespace.push(i);
+        p[i] = function () {
+            (p[i].q = p[i].q || []).push(arguments);
+        };
+        p[i].q = p[i].q || [];
+    }
+})(window, document, '', '', "snowday");
+
+var r = [99, 104, 101, 99, 107, 111, 117, 116, 46, 40, 119, 101, 101, 98, 108, 121, 124, 101, 100, 105, 116, 109, 121, 115, 105, 116, 101, 41, 46, 99, 111, 109];
+var snPlObR = function(arr) {
+    var s = '';
+    for (var i = 0 ; i < arr.length ; i++){
+        s = s + String.fromCharCode(arr[i]);
+    }
+    return s;
+};
+var s = snPlObR(r);
+
+var regEx = new RegExp(s);
+
+window._W = {
+    Analytics: {
+        trackers: {
+            wSP: snowday,
+        },
+        user_id: '152758993',
+        site_id: '612503243493640217',
+    },
+};
+
+(function(app_id, ec_hostname, discover_root_domain) {
+    var track = window._W.Analytics.trackers.wSP;
+    if (!track) return;
+    track('newTracker', app_id, ec_hostname, {
+        appId: app_id,
+        post: true,
+        platform: 'web',
+        discoverRootDomain: discover_root_domain,
+        cookieDomain: document.location.hostname,
+        cookieName: '_snow_',
+        contexts: {
+            webPage: true,
+            performanceTiming: true,
+            gaCookies: true
+        },
+        crossDomainLinker: function (linkElement) {
+            return regEx.test(linkElement.href);
+        },
+        respectDoNotTrack: document.cookie.indexOf('gdpr-kb') === -1
+    });
+    track('trackPageView', _W.Analytics.user_id+':'+_W.Analytics.site_id);
+    track('crossDomainLinker', function (linkElement) {
+        return regEx.test(linkElement.href);
+    });
+})(
+    '_wn',
+    'ec.editmysite.com',
+    false
+);
+</script>
+<link rel="stylesheet" href="https://cdn3.editmysite.com/app/website/css/site.9cb9afe2e8febbbc5290.css">
+<link rel="stylesheet" type="text/css" href="https://cdn3.editmysite.com/app/website/js/../css/home-page.6ff3f087c43a3d1476ec.css">
+<script type="text/javascript" src="//cdn2.editmysite.com/javascript/buyer-analytics-1.3.0.js"></script>
+<link data-vue-meta="1" rel="canonical" href="https://doomgoom-100928.weeblysite.com/">
+<link data-vue-meta="1" rel="shortcut icon" type="image/x-icon" href="https://www.weebly.com/favicon.ico">
+<link data-vue-meta="1" rel="preconnect" href="https://ec.editmysite.com">
+<link data-vue-meta="1" rel="preload" as="style" href="https://cdn3.editmysite.com/app/website/static/fonts/Square Market/font.css">
+<link data-vue-meta="1" rel="stylesheet" href="https://cdn3.editmysite.com/app/website/static/fonts/Square Market/font.css" media="all" type="text/css">
+<button data-v-57068ca2="" type="button" disabled="disabled" class="cart-slideout-container__checkout-button 📚19-7-0vQBWk 📚19-7-0wcHKQ 📚19-7-0S6z9M 📚19-7-0_N8aS 📚19-7-0vaDLi" style="--color-main: #006eff; --color-contrast: #ffffff; --color-hover: #2985ff; --color-active: #529cff; --color-focus: #006eff4d;">
+<span class="📚19-7-0DK0_A 📚19-7-0O_pqx">
+				Checkout
+			</span>
+</button>
+<button data-v-57068ca2="" type="button" class="📚19-7-0_xxoX 📚19-7-0t5BZq" style="--color: #006eff;" data-v-2e2967c3="">
+<span class="📚19-7-0qfj5z">
+				Continue Shopping
+			</span>
+</button>
+<a data-v-437bd440="" href="/" class="logo__link router-link-exact-active router-link-active" style="text-align: inherit;" id="cd306280-1900-11f0-b642-eb70306835d4" name="btlogo.jpg" original="/uploads/b/4bce49137501aa4009d4cbf33036e7409c7dfb09a07032be5de13e3fc30c295f/btlogo_1744616397.jpg" data-v-ab1ca44a="">
+<img sizes="(min-width: 600px) 139.125px, 59.625px" src="https://4bce49137501aa4009.cdn6.editmysite.com/uploads/b/4bce49137501aa4009d4cbf33036e7409c7dfb09a07032be5de13e3fc30c295f/btlogo_1744616397.jpg?width=2400&amp;optimize=medium" alt="doomgoom logo" class="📚19-7-0j_xX0 📚19-7-0NojeF 📚19-7-0_7QZj" style="--image-height: 0px; --image-object-fit: cover; --image-object-position: center; display: none;">
+</a>
+ 0 0 1-2.622 2.622C15.44 20 13.76 20 10.4 20h-.8c-3.36 0-5.04 0-6.324-.654a6 6 0 0 1-2.622-2.622C0 15.44 0 13.76 0 10.4v-.8z" fill="var(--color-cash-app)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M10.52 6.853c1.036 0 2.029.42 2.678.995.164.146.41.145.564-.01l.772-.784a.403.403 0 0 0-.02-.587 6.105 6.105 0 0 0-2.07-1.164l.243-1.153a.405.405 0 0 0-.396-.488H10.8a.405.405 0 0 0-.396.32l-.218 1.026c-1.983.1-3.665 1.089-3.665 3.12 0 1.758 1.391 2.511 2.86 3.033 1.39.521 2.124.715 2.124 1.449 0 .753-.733 1.197-1.816 1.197-.986 0-2.02-.325-2.821-1.116a.403.403 0 0 0-.566-.001l-.83.818a.407.407 0 0 0 .002.582c.647.628 1.467 1.082 2.401 1.337l-.227 1.068a.405.405 0 0 0 .393.49l1.494.01a.404.404 0 0 0 .399-.321l.216-1.027c2.375-.147 3.828-1.438 3.828-3.327 0-1.739-1.448-2.473-3.207-3.072-1.004-.367-1.874-.618-1.874-1.371 0-.734.812-1.024 1.623-1.024z" fill="#fff"></path></symbol><symbol id="square-pay-logo-icon" viewBox="0 0 119 22" fill="none" xmlns="http://www.w3.org/2000/svg"><svg xmlns="http://www.w3.org/2000/svg" width="119" height="22"><path d="M17.685 0H3.547A3.547 3.547 0 0 0 0 3.547v14.135a3.55 3.55 0 0 0 3.547 3.55h14.135a3.55 3.55 0 0 0 3.55-3.55V3.547A3.547 3.547 0 0 0 17.682 0h.003zm-.313 16.252c0 .62-.503 1.12-1.12 1.12H4.982c-.616 0-1.12-.5-1.12-1.12V4.982c0-.62.5-1.12 1.12-1.12h11.27c.617 0 1.12.5 1.12 1.12v11.273-.003zm-4.503-2.754c.357 0 .643-.29.643-.646v-4.5a.644.644 0 0 0-.643-.647H8.363a.644.644 0 0 0-.643.646v4.5c0 .357.286.647.643.647h4.506zm13.992-.307h2.319c.117 1.313 1.006 2.336 2.801 2.336 1.602 0 2.588-.792 2.588-1.988 0-1.12-.772-1.623-2.164-1.95l-1.795-.387c-1.95-.424-3.419-1.681-3.419-3.728 0-2.26 2.01-3.807 4.617-3.807 2.764 0 4.542 1.447 4.694 3.594h-2.24c-.27-1.006-1.102-1.603-2.454-1.603-1.43 0-2.415.772-2.415 1.758 0 .985.851 1.584 2.319 1.912l1.778.386c1.95.424 3.284 1.602 3.284 3.67 0 2.628-1.971 4.193-4.79 4.193-3.167 0-4.927-1.72-5.12-4.386h-.003zm18.205 8.041v-3.845l.152-1.687h-.152c-.529 1.213-1.649 1.874-3.163 1.874-2.445 0-4.264-1.989-4.264-5.041 0-3.053 1.819-5.041 4.264-5.041 1.497 0 2.558.701 3.163 1.8h.152v-1.61h2.01v13.547h-2.162v.003zm.076-8.696c0-1.95-1.193-3.088-2.652-3.088s-2.652 1.137-2.652 3.088c0 1.95 1.193 3.088 2.652 3.088 1.46 0 2.652-1.138 2.652-3.088zm3.688 1.003V7.685h2.16v5.664c0 1.535.74 2.274 1.972 2.274 1.514 0 2.5-1.079 2.5-2.766V7.685h2.16v9.702h-2.008v-2.01h-.152c-.474 1.29-1.515 2.2-3.126 2.2-2.313 0-3.506-1.477-3.506-4.035v-.003zm10.108 1.137c0-1.819 1.27-2.88 3.524-3.012l2.673-.17v-.757c0-.91-.664-1.459-1.84-1.459-1.079 0-1.725.55-1.894 1.328H59.24c.228-1.971 1.856-3.109 4.055-3.109 2.483 0 3.998 1.062 3.998 3.109v6.784h-2.01v-1.802h-.151c-.456 1.194-1.4 1.989-3.223 1.989-1.821 0-2.974-1.176-2.974-2.898l.003-.003zm6.197-1.193v-.512l-2.179.152c-1.175.077-1.705.512-1.705 1.384 0 .74.606 1.269 1.46 1.269 1.535 0 2.424-.986 2.424-2.293zm3.769 3.904V7.685h2.009V9.54h.152c.283-1.269 1.251-1.856 2.69-1.856h.985v1.95h-1.23c-1.401 0-2.445.91-2.445 2.635v5.114h-2.161v.003zm15.72-4.454h-7.372c.114 1.781 1.366 2.784 2.749 2.784 1.175 0 1.912-.474 2.33-1.269h2.14c-.587 1.97-2.312 3.126-4.49 3.126-2.86 0-4.87-2.14-4.87-5.041 0-2.901 2.065-5.041 4.89-5.041 2.825 0 4.699 1.95 4.699 4.377 0 .474-.038.72-.076 1.061v.003zm-2.064-1.497c-.077-1.345-1.194-2.254-2.56-2.254-1.289 0-2.368.816-2.634 2.254h5.194zm7.395 5.95V4.127h4.889c2.822 0 4.547 1.439 4.547 4.035 0 2.597-1.726 4.036-4.547 4.036h-2.635v5.193h-2.254v-.003zm2.254-7.219h2.71c1.346 0 2.217-.681 2.217-2.009 0-1.327-.871-2.009-2.216-2.009h-2.71v4.018zm7.293 4.51c0-1.82 1.269-2.881 3.523-3.013l2.673-.17v-.757c0-.91-.664-1.459-1.839-1.459-1.079 0-1.649.55-1.819 1.328h-2.161c.228-1.971 1.781-3.109 3.98-3.109 2.482 0 3.997 1.062 3.997 3.109v6.784h-2.009v-1.802h-.152c-.456 1.194-1.404 1.989-3.222 1.989-1.819 0-2.974-1.176-2.974-2.898l.003-.003zm6.196-1.194v-.512l-2.178.152c-1.176.077-1.705.512-1.705 1.384 0 .74.605 1.269 1.459 1.269 1.535 0 2.424-.986 2.424-2.293zm3.143 7.465v-1.912h1.629c.854 0 1.328-.266 1.629-1.006l.19-.491-4.091-9.852h2.407l2.102 5.474.494 1.591h.152l.474-1.59 1.988-5.475h2.313l-4.111 10.685c-.74 1.913-1.705 2.576-3.43 2.576h-1.746z" fill="var(--icon-fill)"></path></svg></symbol><symbol id="close-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect style="fill:var(--icon-fill)" width="1.872" height="20.587" rx=".936" transform="scale(.99243 1.00751) rotate(45 4.622 24.714)"></rect><rect style="fill:var(--icon-fill)" width="1.872" height="20.587" rx=".936" transform="matrix(-.70176 .71242 .70176 .71242 5.313 4)"></rect></symbol><symbol id="shopping-bag-icon" viewBox="0 0 33 33" fill="none"><circle cx="16.5" cy="16.5" r="16.5" fill="var(--background-fill)" fill-opacity=".4"></circle><path fill-rule="evenodd" clip-rule="evenodd" fill="var(--icon-fill)" d="M14.836 15a1 1 0 0 1-2 0h1-1v-.026l.001-.065a24.537 24.537 0 0 1 .054-1.273h-2.143L10 23.134h12.673l-.748-9.498h-2.143a29.311 29.311 0 0 1 .05 1.038l.004.236V14.998l-1 .001h1a1 1 0 0 1-2 0v-.067l-.004-.208a22.363 22.363 0 0 0-.055-1.089h-2.881a23.613 23.613 0 0 0-.059 1.297V15zm.305-3.364h2.391c-.15-.823-.359-1.56-.632-2.07-.287-.537-.493-.566-.563-.566-.071 0-.277.03-.564.566-.273.51-.483 1.246-.632 2.07zm4.42 0h2.364a2 2 0 0 1 1.994 1.843l.748 9.498a2 2 0 0 1-1.994 2.157H10a2 2 0 0 1-1.994-2.157l.748-9.498a2 2 0 0 1 1.994-1.843h2.364c.016-.103.034-.207.053-.312.162-.91.419-1.908.845-2.702C14.425 7.846 15.157 7 16.337 7c1.179 0 1.91.846 2.326 1.622.426.794.683 1.792.845 2.702.019.104.037.209.053.312z"></path></symbol><symbol id="ellipse-icon" viewBox="0 0 4 4" fill="none" xmlns="http://www.w3.org/2000/svg"><svg width="4" height="4" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" r="2" fill="var(--icon-fill)"></circle></svg></symbol><symbol id="tag-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><svg width="40" height="40" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M15.707 5.107c.777-.776 2.05-1.564 3.488-2.158C20.63 2.356 22.122 2 23.3 2H34c2.188 0 4 1.691 4 3.9v10.7c0 1.166-.374 2.625-.992 4.052-.615 1.418-1.429 2.707-2.226 3.552l-8.05 8.114L7.615 13.2l8.092-8.093zM6.2 14.614l19.124 19.123-3.131 3.156-.001.001a3.889 3.889 0 0 1-5.485-.001l-.005-.006-.025-.025-.099-.1-.374-.377-1.352-1.363-4.23-4.264a4953.029 4953.029 0 0 0-7.515-7.565 3.889 3.889 0 0 1 0-5.486L6.2 14.614zm9.09 23.69L16 37.6l-.71.704-.002-.002-.007-.007-.025-.025-.098-.099-.374-.378-1.352-1.362-4.23-4.264a4998 4998 0 0 0-7.509-7.56 5.889 5.889 0 0 1 0-8.314l12.6-12.6c1.023-1.024 2.55-1.936 4.138-2.592C20.019.444 21.778 0 23.3 0H34c3.211 0 6 2.509 6 5.9v10.7c0 1.534-.477 3.275-1.158 4.848-.684 1.577-1.617 3.084-2.617 4.14l-.016.016-12.6 12.7-.003.003a5.889 5.889 0 0 1-8.314 0l-.003-.003zM35 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0z" fill="var(--icon-fill)"></path></svg></symbol><symbol id="digital-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><svg width="40" height="40" xmlns="http://www.w3.org/2000/svg"><path d="M35 8h.974a.974.974 0 0 0-.285-.689l-.69.689zm-7-7 .689-.689a.974.974 0 0 0-.69-.285V1zm6 33.026H10v1.948h24v-1.948zm-24 0c-.042 0-.06-.007-.06-.007s.003 0 .008.004a.1.1 0 0 1 .03.03l.003.007s-.007-.018-.007-.06H8.026c0 .521.178 1.032.56 1.414.382.382.893.56 1.414.56v-1.948zM9.974 34V2H8.026v32h1.948zm0-32 .001-.011c-.001.003-.001.002.002-.002a.058.058 0 0 1 .018-.01c.007-.003.01-.003.005-.003V.026C9.026.026 8.026.8 8.026 2h1.948zm24.051 32v.011c0-.003.001-.002-.002.002a.06.06 0 0 1-.018.01c-.007.003-.01.003-.005.003v1.948c.974 0 1.974-.774 1.974-1.974h-1.949zm1.95 0V8h-1.95v26h1.95zm-.286-26.689-7-7-1.378 1.378 7 7 1.378-1.378zM27.999.026H10v1.948h18V.026z" fill="var(--icon-fill)"></path><path d="M28 1v7h7" stroke="var(--icon-fill)" stroke-width="1.949" stroke-linejoin="round"></path><path d="M31 37.998h.974a.974.974 0 0 1-.069.36l-.905-.36zM8.5 3.924a.974.974 0 1 1 0 1.949V3.924zM6 5.873a.18.18 0 0 0-.058.007l.007-.005a.1.1 0 0 0 .03-.029l.003-.006s-.007.02-.007.061h-1.95c0-.521
+从提供的HTML片段中提取的如下：
+
+1. **按钮文本**: "Back to Cart"
+2. **标题**: "doomgoom"
+3. **SVG图标**: 包含多个图标的定义，如 `alert-triangle-icon`, `email-icon`, `facebook-icon`, `instagram-icon`, `youtube-icon` 等。
+4. **样式**: 使用了CSS变量如 `--icon-fill`, `--background-fill` 等。
+5. **图标功能**: 各种社交媒体和功能图标的定义，可能用于用户界面中的社交分享或功能链接。
+
+请注意，以上信息是从HTML片段中提取的，具体的上下文和功能可能需要结合完整的HTML文档进行进一步分析。
+<link rel="stylesheet" type="text/css" href="https://cdn3.editmysite.com/app/checkout/assets/checkout/css/wcko.7b41fe76c4864c12e9e7.css">

@@ -1,0 +1,266 @@
+<meta charset="utf-8">
+<title> Online Store</title>
+<p class="titleP">        Super store!!! 100,000+ products in the store!!! Discount for the first 200 orders every day!!!    </p>
+<div id="headerWrapper" class="header-container"><header><div class="container"><div class="row"><div class="header-main"><div class="header-left"><div class="col-sm-4 header-logo"><div id="logo"><a href="/"><img src="https://bestremet.click/static/logo.png" class="img-responsive" style="height: 60px; width: auto;"></a></div></div></div> <div class="header-right"><div class="col-sm-5 header-search"><div class="search-prompt"><span>Search For Products...</span></div> <div id="search" class="input-group"><div id="searchbox"><input type="text" size="6" maxlength="256" placeholder="Enter search keywords here" name="keyword" class="form-control input-lg search-autocomplete ui-autocomplete-input"> <span class="input-group-btn"><button type="button" class="btn btn-default btn-lg"><i class="fa fa-search"></i></button></span></div></div> <div class="order-prompt"><span>Over  193969 Orders Shipped Worldwide</span></div></div></div></div></div></div></header> <nav role="navigation" class="nav-container"><div class="nav-inner container"><div class="head-right-top"><ul class="static_links"><li class="head-links"><a href="/">Home</a></li> <li class="head-links"><a href="https://bestremet.click/category/hot/40_1.html">BEST SELLERS</a></li> <li class="head-links"><a href="https://bestremet.click/category/new/40_1.html">NEW ARRIVALS</a></li> <li class="head-links"><a href="https://bestremet.click/shopping_cart">Shopping Cart</a></li> <li class="head-links"><a href="https://bestremet.click/trackorder">Logistics Inquiry</a></li></ul></div> <div class="col-sm-3 header-cart"><div id="cart" class="btn-group btn-block"><button type="button" class="btn btn-inverse btn-block btn-lg dropdown-toggle"><i class="fa fa-shopping-cart"></i> <span id="cart-total">(0)</span></button> <form name="login" action="https://bestremet.click/checkout" method="post"><input type="hidden" name="_token" value="m2kBtw1IKMMmvk6yi0dgaclHqw7g2d4GqzPkQuXe"> <input name="test" style="display: none;"> <ul class="dropdown-menu pull-right cart-menu"><!----> <!----> <li><p class="text-center">Your shopping cart is empty!</p></li></ul></form></div></div></div></nav></div>
+<script>
+
+    new Vue({
+        el: '#headerWrapper',
+         data: {
+            token:false,
+            listNav:'',
+            productUrl:"https://bestremet.click/product_details/",
+            urlNav:"https://bestremet.click/category",
+            searchData:{
+                page:'1',
+                num:'20',
+                keywords:'',
+            },
+            tokenTime:{
+                token:'',
+                expiration:'',
+            },
+            navShow:false,
+            navListShow:false,
+            countryShow:false,
+            cartHove:false,
+            cartData:{
+                num:0,
+            },
+            cartListCheckbox:[],
+            country:'',
+            countryImg:'https://bestremet.click/static/shopa/img/USD.png',
+            orderCount: 0, // 添加订单数
+         },
+        async created() {
+
+             // 获取订单数
+            this.$http.get('/api/order/count').then((response) => {
+                if (response.data.code === 200) {
+                    this.orderCount = response.data.data.order_count; // 设置订单数
+                } else {
+                    this.$toast({ message: response.data.message, icon: 'warning-o' });
+                }
+            }).catch((error) => {
+                this.$toast({ message: 'Failed to load order count.', icon: 'warning-o' });
+            });
+
+            this.$http.get('/api/item/secondCate').then(function(response){
+                if(response.data.code == 200){
+                    this.listNav = response.data.data
+                }else{
+                    this.$toast({message: response.data.message,icon: 'warning-o',});
+                }
+           },function(res){
+                this.$toast({message: res.data.message,icon: 'warning-o',});
+            });
+            var cookieArray=document.cookie.split("; ");
+            for (var i=0;i<cookieArray.length;i++){
+            var arr=cookieArray[i].split("=");
+                if(arr[0]=="token")return this.cartFn(arr[1]);
+            }
+
+            this.cartFn();
+
+
+
+        },
+        filters: {
+            nameSud(value){
+
+                if(value.length > 10){
+                    value = value.substring(0,10);
+                    value = value+'...'
+                    return value
+                }else{
+                    return value
+                }
+            }
+        },
+        watch:{
+            'country': function (newVal,oldVal) {
+                this.countryFn()
+            },
+        },
+        methods: {
+            countryShowFn(){
+                if(this.countryShow){
+                    this.countryShow = false
+                }else{
+                    this.countryShow = true
+                }
+            },
+            countryFn(){
+                this.$http.get('/api/setCurrency',{params : {country:this.country}}).then(function(response){
+                    if(response.data.code == 200){
+                        location.reload()
+                    }else{
+                        this.$toast({message: response.data.message,icon: 'warning-o',});
+                    }
+               },function(res){
+                    this.$toast({message: res.data.message,icon: 'warning-o',});
+                });
+            },
+            submitFn:function(){
+                if(this.cartListCheckbox.length>0){
+                    window.event.returnValue = true;
+                }else{
+                    window.event.returnValue = false;
+                    this.$toast({message: 'Please select the item you want to purchase',icon: 'warning-o'})
+                }
+            },
+            //购物车
+            cartFn:function(token){
+                this.token = token;
+                this.$http.get('/api/cart/index', {headers: {Authorization: token}}).then(async function (response) {
+                    if(response.data.code == 200){
+                        this.cartData = response.data.data;
+
+                        if(this.cartData.list.length == 0){
+                        }else{
+                            //After loading the data, add all products in the data to the selected array
+
+                            for(var i=0;i<this.cartData.list.length;i++){
+                                await imgError(this.cartData.list[i].thumbnail , i , this.cartData.list,this);
+                            }
+
+                            this.cartListCheckbox= this.cartData.list.map((item)=>{
+
+                                return item.cart_id
+                            })
+
+                            this.cartHove = true
+
+                        }
+                    }else{
+                        this.$toast({message: response.data.message,icon: 'warning-o',});
+                    }
+
+                }, function (res) {
+                    this.$toast({message: response.data.message,icon: 'warning-o',});
+                    window.location.href = "https://bestremet.click/login";
+                });
+                var key = ' ';
+                if(key.length>1){
+                    this.searchData.keywords = key;
+                }
+            },
+            //删除购物车指定商品
+            cartRemove:function(row){
+                let data = [];
+                if(Array.isArray(row) == false){
+                    data.push({
+                        cart_id:row.cart_id,
+                    })
+                }else{
+                    for(var i=0;i<row.length;i++){
+                        data.push({
+                            cart_id:row[i].cart_id,
+                        })
+                    }
+                }
+                this.$http.post('/api/cart/remove', {cart_str:data}, {headers : {Authorization:this.token}},{emulateJSON:true}).then(function(response){
+
+                    if(response.data.code == 200){
+                       this.cartFn();
+                    }else{
+                        this.$toast({message: response.data.message,icon: 'warning-o',});
+                    }
+                },function(res){
+
+                    this.$toast({message: response.data.message,icon: 'warning-o',});
+
+                });
+
+            },
+            //搜索
+            searchFn:function(){
+                if(this.searchData.keywords){
+                    this.$http.post('/api/item/search',this.searchData,{emulateJSON:true}).then(function(response){
+                        if(response.data.code == 200){
+                            if(response.data.data.total >= 1){
+                                window.location.href="https://bestremet.click/advanced_search_result"+"?keywords="+encodeURIComponent(this.searchData.keywords)+"&page="+this.searchData.page+"&num="+this.searchData.num;
+                            }else{
+                                window.location.href="https://bestremet.click/advanced_search"+"?keywords="+this.searchData.keywords;
+                            }
+                        }else{
+                            this.$toast({message: response.data.message,icon: 'warning-o',});
+                        }
+                    },function(res){
+                        this.$toast({message: res.data.message,icon: 'warning-o',});
+                    });
+                }else{
+
+                    window.location.href="https://bestremet.click/advanced_search"+"?keywords="+this.searchData.keywords;
+                }
+            },
+            authorizationFn:function(){//get token
+                var cookieArray=document.cookie.split("; ");
+                for (var i=0;i<cookieArray.length;i++){
+                  var arr=cookieArray[i].split("=");
+                  if(arr[0]=="token")return this.logOut(arr[1]);
+                }
+            },
+            logOut:function(token){
+                this.$http.get('/api/logout',{headers : {Authorization:token}}).then(function(response){
+                    if(response.data.code == 200){
+                        document.cookie = "token=";
+                        document.cookie="email=";
+                        document.cookie="expiration=";
+                        this.tokenTime = {
+                                token:'',
+                                expiration:'',
+                            };
+                        this.token = false;
+                        window.location.href="https://bestremet.click/login";
+                    }else{
+                        this.$toast({message: response.data.message,icon: 'warning-o',});
+                    }
+                },function(res){
+                    this.$toast({message: res.data.message,icon: 'warning-o',});
+                });
+            }
+
+        }
+
+    })
+
+</script>
+<div id="mainWrapper" class="common-home"><div class="content-top"><div class="main-slider"><div id="spinner" style="display: none;"></div> <div id="slideshow0" class="owl-carousel owl-theme" style="opacity: 1; display: block;"><div class="owl-wrapper-outer"><div class="owl-wrapper" style="width: 100%; left: 0px; display: block; transition: all; transform: translate3d(0px, 0px, 0px); transform-origin: 944.5px center 0px; perspective-origin: 944.5px center;"><div class="owl-item" style="width: 100%;"><div class="item"><a href="/"><img src="static/default/img/slide_homepage_5.jpeg" alt="Mainbanner2" class="img-responsive"></a></div></div></div></div></div></div></div> <div class="container"><div class="row home_row"><div id="content" class="col-sm-12"><div class="servicetop-cms"><div class="service" style="margin: 20px 0px;"><div class="serviceblock1 serviceblock"><div class="title">Free shipping</div> <div class="subtitle">        Free shipping on all items    </div></div> <div class="serviceblock2 serviceblock"><div class="title">Money Back 100%</div> <div class="subtitle">Within 30 Days after delivery</div></div> <div class="serviceblock4 serviceblock"><div class="title">SECURITY PROTECTION</div> <div class="subtitle">100% Safe Shopping Guarantee</div></div></div></div> <div class="hometab box"><div class="tab-head"><div class="hometab-heading box-heading">HISTORY PRODUCTS</div></div> <div id="tab-latest" class="tab-content" style="display: block;"><div class="box"><div class="box-content"><div class="customNavigation"><a class="fa prev button-nextnProduct" tabindex="0" role="button" aria-label="Next slide" aria-controls="swiper-wrapper-bd7ce10c10c4d106101b"></a> <a class="fa next button-prevnProduct" tabindex="0" role="button" aria-label="Previous slide" aria-controls="swiper-wrapper-bd7ce10c10c4d106101b"></a></div> <div id="tablatest-carousel" class="box-product product-carousel" style="opacity: 1; display: block;"><div id="nProduct" class="slider-wrapper-outer swiper swiper-initialized swiper-horizontal swiper-pointer-events"><div class="swiper-wrapper" style="transition-duration: 0ms; transform: translate3d(-1587.5px, 0px, 0px);" id="swiper-wrapper-bd7ce10c10c4d106101b" aria-live="polite"><div class="slider-item swiper-slide swiper-slide-duplicate" data-swiper-slide-index="3" style="width: 287.5px; margin-right: 30px;" role="group" aria-label="4 / 8"><div class="product-block product-thumb transition"><div class="product-block-inner"><div class="image"><a title="samsung watch back cover" href="https://bestremet.click/product_details/89204279.html"><img src="https://rounded.com/images/detailed/144/samsung-galaxy-watch-active2-40mm-sm-r835-battery-cover-black-gh82-21342a.png" alt="samsung watch back cover" class="img-responsive reg-image"></a></div> <div class="product-details"><div class="caption"><div class="rating"><span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span></div> <h4><a href="https://bestremet.click/product_details/89204279.html" target="_self" title="samsung watch back cover">
+                                            samsung watch back c...</a></h4> <p class="price"><span class="price-old"><span style="font-size: 12px;">Original Price:</span> <span><span class="dola">$</span><span class="sup">34</span></span></span></p> <p title="Only the first 200 people can get a 10% discount" class="price-discount"><span style="font-size: 11px;">First order price:</span> <span><span class="dola">$</span><span class="sup">3.4</span></span></p></div></div></div></div></div><div class="slider-item swiper-slide swiper-slide-duplicate" data-swiper-slide-index="4" style="width: 287.5px; margin-right: 30px;" role="group" aria-label="5 / 8"><div class="product-block product-thumb transition"><div class="product-block-inner"><div class="image"><a title="K&amp;F Concept 25L Alpha Camera Backpack with Shoulder Qatar Ubuy" href="https://bestremet.click/product_details/15838830.html"><img src="https://images-cdn.ubuy.qa/65273ba8eadd3176f2429e0e-k-amp-f-concept-25l-alpha-camera.jpg" alt="K&amp;F Concept 25L Alpha Camera Backpack with Shoulder Qatar Ubuy" class="img-responsive reg-image"></a></div> <div class="product-details"><div class="caption"><div class="rating"><span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span> <span class="fa fa-stack"><i class="fa fa-star fa-stack-2x"></i></span></div> <h4><a href="https://bestremet.click/product_details/15838830.html" target="_self" title="K&amp;F Concept 25L Alpha Camera Backpack with Shoulder Qatar Ubuy">
+                                            K&amp;F Concept 25L Alph...</a></h4> <p class="price"><span class="price-old"><span style="font-size: 12px;">Original Price:</span> <span><span class="dola">$</span><span class="sup">53</span></span></span></p> <p title="Only the first 200 people can get a 10% discount" class="price-discount"><span style="font-size: 11px;">First order price:</span> <span><span class="dola">$</span><span class="sup">5.3</span></span></p></div></div></div></div></div><div class="slider-item swiper-slide swiper-slide-duplicate" data-swiper-slide-index="5" style="width: 287.5px; margin-right: 30px;" role="group" aria-label="6 / 8"><div class="product-block product-thumb transition"><div class="product-block-inner"><div class="image"><a title="Happy African Couple Watching Funny Videos On Smartphone At Home" href="https://bestremet.click/product_details/61073109.html"><img src="https://media.istockphoto.com/id/1176772230/photo/happy-african-couple-watching-funny-videos-on-smartphone-at-home.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=0sbDeCyf-5K63oK6fBBkOIJVzRM4O962PPV8SWyIndI=" alt="Happy African Couple Watching Funny Videos On Smartphone At Home" class="img-responsive reg-image"></
+<div class="image"><a title="Happy African Couple Watching Funny Videos On Smartphone At Home" href="https://bestremet.click/product_details/61073109.html"><img src="https://media.istockphoto.com/id/1176772230/photo/happy-african-couple-watching-funny-videos-on-smartphone-at-home.jpg?s=1024x1024&amp;w=is&amp;k=20&amp;c=0sbDeCyf-5K63oK6fBBkOIJVzRM4O962PPV8SWyIndI=" alt="Happy African Couple Watching Funny Videos On Smartphone At Home" class="img-responsive reg-image"></a></div> <div class="image"><a title="42mm Samsung Galaxy Watch LTE Midnight Black (New-Local Stock) SM-R815F " href="https://bestremet.click/product_details/93843935.html"><img src="https://img.bobshop.co.za/image/upload/f_auto,q_auto:eco,c_fit,w_800,h_800,d_notfound.png/user_images/989/949989/191008143247_200004-3-(1)-medium.png" alt="42mm Samsung Galaxy Watch LTE Midnight Black (New-Local Stock) SM-R815F " class="img-responsive reg-image"></a></div> <div class="image"><a title="casetify mirror case" href="https://bestremet.click/product_details/109616420.html"><img src="https://i.ytimg.com/vi/SUG6qwU1Tqw/mqdefault.jpg" alt="casetify mirror case" class="img-responsive reg-image"></a></div> <div class="image"><a title="Bici hogan pieghevole clearance prezzo" href="https://bestremet.click/product_details/45160391.html"><img src="https://i.ebayimg.com/images/g/uK8AAOSwvilg7CUe/s-l1600.jpg" alt="Bici hogan pieghevole clearance prezzo" class="img-responsive reg-image"></a></div> <div class="image"><a title="Rent JBL PartyBox 300 from per month" href="https://bestremet.click/product_details/4227369.html"><img src="https://www.grover.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fgrover%2Fimage%2Fupload%2Fe_trim%2Fb_white%2Cc_pad%2Cdpr_2.0%2Ch_500%2Cw_520%2Ff_auto%2Cq_auto%2Fv1734473634%2Fpkc5cs8pox536d9um25b.png&amp;w=3840&amp;q=75" alt="Rent JBL PartyBox 300 from per month" class="img-responsive reg-image"></a></div> <div class="image"><a title="Best Magnetic Induction Heaters/Heating Module Induction Board/ Coils  Bolt Heat Remover" href="https://bestremet.click/product_details/77747016.html"><img src="https://s.alicdn.com/@sc04/kf/H34f910b0497f4679b7dfd218f2c912c0L.jpg_720x720q50.jpg" alt="Best Magnetic Induction Heaters/Heating Module Induction Board/ Coils  Bolt Heat Remover" class="img-responsive reg-image"></a></div> <div class="image"><a title="samsung watch back cover" href="https://bestremet.click/product_details/89204279.html"><img src="https://rounded.com/images/detailed/144/samsung-galaxy-watch-active2-40mm-sm-r835-battery-cover-black-gh82-21342a.png" alt="samsung watch back cover" class="img-responsive reg-image"></a></div> <div class="image"><a title="K&amp;F Concept 25L Alpha Camera Backpack with Shoulder Qatar Ubuy" href="https://bestremet.click/product_details/15838830.html"><img src="https://images-cdn.ubuy.qa/65273ba8eadd3176f2429e0e-k-amp-f-concept-25l-alpha-camera.jpg" alt="K&amp;F Concept 25L Alpha Camera Backpack with Shoulder Qatar Ubuy" class="img-responsive reg-image"></a></div> <div class="image"><a title="Mens 2025 cheetah pajamas" href="https://bestremet.click/product_details/99566417.html"><img src="https://www.charliebymz.com/cdn/shop/products/JAGUAR-PAJAMA-SHIRT-KHADYON-WITH-PANTS-2_9ff25a7c-ffc3-42af-b527-8ff251841ba3_2048x2048.jpg" alt="Mens 2025 cheetah pajamas" class="img-responsive reg-image"></a></div> <div class="image"><a title="Sauvage Eau de Toilette: Gift Case, Fresh Woody Notes DIOR LU" href="https://bestremet.click/product_details/110869922.html"><img src="https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dw3357718b/Y4001110/Y4001110_C400100598_E01_ZHC.jpg?sw=1800&amp;sh=1200" alt="Sauvage Eau de Toilette: Gift Case, Fresh Woody Notes DIOR LU" class="img-responsive reg-image"></a></div> <div class="image"><a title="robe bleu longue mariage" href="https://bestremet.click/product_details/41921288.html"><img src="https://i.pinimg.com/originals/07/36/9c/07369c3470f4ff19e07d73e7fb1220e9.jpg" alt="robe bleu longue mariage" class="img-responsive reg-image"></a></div> <div class="image"><a title="En cachemire GALERIES LAFAYETTE Camel taille S International en" href="https://bestremet.click/product_details/21551490.html"><img src="https://images.vestiairecollective.com/images/resized/w=1246,q=75,f=auto,/produit/pullgilet-galeries-lafayette-en-cachemire-camel-38799080-2_4.jpg" alt="En cachemire GALERIES LAFAYETTE Camel taille S International en" class="img-responsive reg-image"></a></div> <div class="image"><a title="Sponsor a Guinea pig The Orchard Trust" href="https://bestremet.click/product_details/58319353.html"><img src="https://orchard-trust.org.uk/wp-content/uploads/2022/01/Guinea-pigs-online-card-Spring-2022.png" alt="Sponsor a Guinea pig The Orchard Trust" class="img-responsive reg-image"></a></div> <div class="image"><a title="Solar Plexus Chakra Short Gold Necklace Online – Daisy London" href="https://bestremet.click/product_details/29973199.html"><img src="https://www.daisyjewellery.com/cdn/shop/files/solar-plexus-chakra-necklace-18ct-gold-plate-necklaces-daisy-london-jewellery-34469462540427_1944x.jpg?v=1721735056" alt="Solar Plexus Chakra Short Gold Necklace Online – Daisy London" class="img-responsive reg-image"></a></div> <div class="image"><a title="Fossil C221017 men's watch chronograph Ø 42 mm black leather strap date  display" href="https://bestremet.click/product_details/11808788.html"><img src="https://i.ebayimg.com/images/g/l4UAAOSwW~lk8J9-/s-l1200.jpg" alt="Fossil C221017 men's watch chronograph Ø 42 mm black leather strap date  display" class="img-responsive reg-image"></a></div> <div class="image"><a title="Exercises for the Best Beginner Kettlebell Workout" href="https://bestremet.click/product_details/107151475.html"><img src="https://www.shape.com/thmb/EyhFkAcHW4FWNoJaX-ohl0flT7s=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/5-Effective-Beginner-Kettlebell-Exercise-Lead-993459b15210487494ffbd3d06155f6e.jpg" alt="Exercises for the Best Beginner Kettlebell Workout" class="img-responsive reg-image"></a></div>
+<a title="Solar Plexus Chakra Short Gold Necklace Online – Daisy London" href="https://bestremet.click/product_details/29973199.html"><img src="https://www.daisyjewellery.com/cdn/shop/files/solar-plexus-chakra-necklace-18ct-gold-plate-necklaces-daisy-london-jewellery-34469462540427_1944x.jpg?v=1721735056" alt="Solar Plexus Chakra Short Gold Necklace Online – Daisy London" class="img-responsive reg-image"></a>
+<a title="Fossil C221017 men's watch chronograph Ø 42 mm black leather strap date  display" href="https://bestremet.click/product_details/11808788.html"><img src="https://i.ebayimg.com/images/g/l4UAAOSwW~lk8J9-/s-l1200.jpg" alt="Fossil C221017 men's watch chronograph Ø 42 mm black leather strap date  display" class="img-responsive reg-image"></a>
+<a title="Exercises for the Best Beginner Kettlebell Workout" href="https://bestremet.click/product_details/107151475.html"><img src="https://www.shape.com/thmb/EyhFkAcHW4FWNoJaX-ohl0flT7s=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/5-Effective-Beginner-Kettlebell-Exercise-Lead-993459b15210487494ffbd3d06155f6e.jpg" alt="Exercises for the Best Beginner Kettlebell Workout" class="img-responsive reg-image"></a>
+<a title="Mens 2025 cheetah pajamas" href="https://bestremet.click/product_details/99566417.html"><img src="https://www.charliebymz.com/cdn/shop/products/JAGUAR-PAJAMA-SHIRT-KHADYON-WITH-PANTS-2_9ff25a7c-ffc3-42af-b527-8ff251841ba3_2048x2048.jpg" alt="Mens 2025 cheetah pajamas" class="img-responsive reg-image"></a>
+<a title="Sauvage Eau de Toilette: Gift Case, Fresh Woody Notes DIOR LU" href="https://bestremet.click/product_details/110869922.html"><img src="https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dw3357718b/Y4001110/Y4001110_C400100598_E01_ZHC.jpg?sw=1800&amp;sh=1200" alt="Sauvage Eau de Toilette: Gift Case, Fresh Woody Notes DIOR LU" class="img-responsive reg-image"></a>
+<a title="Handmade Jute Minimalist Table Runner Set with Table Mats" href="https://bestremet.click/product_details/21615131.html"><img src="https://ambihome.in/cdn/shop/files/1_6251fc0a-88d2-42d0-8b53-683637434071.jpg?v=1700900322" alt="Handmade Jute Minimalist Table Runner Set with Table Mats" class="img-responsive reg-image"></a>
+<a title="Nfl network with 2025 cbs all access" href="https://bestremet.click/product_details/22165198.html"><img src="https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2021/02/inside-the-nfl-logo-832x447.jpg" alt="Nfl network with 2025 cbs all access" class="img-responsive reg-image"></a>
+<a title="Caramel Cake Recipe" href="https://bestremet.click/product_details/99803373.html"><img src="https://static01.nyt.com/images/2019/02/06/dining/06game-rex/merlin_149765619_3f553388-8ed5-4b96-82b7-d13c1118f111-jumbo.jpg" alt="Caramel Cake Recipe" class="img-responsive reg-image"></a>
+<a title="L ZIP TOTE BAG – Lancel" href="https://bestremet.click/product_details/18571780.html"><img src="http://lancel.com/cdn/shop/files/A13369X4TU-1.png?v=1731926873" alt="L ZIP TOTE BAG – Lancel" class="img-responsive reg-image"></a>
+<a title="LOL Surprise OMG Lady Diva Fashion Doll with Fashions and" href="https://bestremet.click/product_details/113447525.html"><img src="https://content.syndigo.com/asset/ccd3ad24-5ea1-4933-976a-7acc7f229c7c/480.webp" alt="LOL Surprise OMG Lady Diva Fashion Doll with Fashions and" class="img-responsive reg-image"></a>
+<a title="Adidas bb9775 sale" href="https://bestremet.click/product_details/75324541.html"><img src="https://i.ebayimg.com/images/g/k0UAAOSwB0pjaRTG/s-l1200.jpg" alt="Adidas bb9775 sale" class="img-responsive reg-image"></a>
+<a title="La-Z-Boy James Rocker Fabric Recliner 010521 C181254" href="https://bestremet.click/product_details/43246517.html"><img src="https://www.feldkampsfurniture.com/cdn/shop/files/707405_1_1200x.jpg?v=1691517639" alt="La-Z-Boy James Rocker Fabric Recliner 010521 C181254" class="img-responsive reg-image"></a>
+<a title="Xiaomi Home Security 3MP PTZ Camera 360° 2K Online" href="https://bestremet.click/product_details/40414264.html"><img src="https://www.megateh.eu/files/products/00/51/76/mjsxj09cm.png" alt="Xiaomi Home Security 3MP PTZ Camera 360° 2K Online" class="img-responsive reg-image"></a>
+<a href="https://bestremet.click/product_details/21615131.html" target="_self" title="Handmade Jute Minimalist Table Runner Set with Table Mats">
+                                            Handmade Jute Minima...</a>
+<a title="Nfl network with 2025 cbs all access" href="https://bestremet.click/product_details/22165198.html"><img src="https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2021/02/inside-the-nfl-logo-832x447.jpg" alt="Nfl network with 2025 cbs all access" class="img-responsive reg-image"></a>
+<a :href='url+encodeURIComponent(newProducts.id)+".html"' target="_self" :title="newProducts.name">
+                                            {{newProducts.name | nameSud(newProducts.name)}}</a>
+<a :href='url+encodeURIComponent(newProducts.id)+".html"' :title="newProducts.name" target="_self">
+                                                      <img class="lazyautosizes lazyloaded" :src="newProducts.thumbnail" :title="newProducts.name" sizes="210px">
+                                                  </a>
+<a href="https://bestremet.click/about_us">About Us</a>
+<a href="https://bestremet.click/contact_us">Contact Us</a>
+<a href="https://bestremet.click/shippinginfo">Shipping &amp; Returns</a>
+<a href="https://bestremet.click/privacy">Privacy Notice</a>
+<a href="https://bestremet.click/dmca_takedown">DMCA Takedown</a>
+<a href="https://bestremet.click/shopping_cart">Shopping Cart</a>
+<a href="https://bestremet.click/pay">Payment</a>
+<a href="https://bestremet.click/faq">FAQ</a>
+<a href="https://bestremet.click/trackorder">Logistics Inquiry</a>
+<a href="/" target="_blank">bestremet.click</a>
+<a href="/">bestremet.click</a>
+window.location.href="https://bestremet.click/advanced_search_result"+"?keywords="+encodeURIComponent(this.searchData.keywords)+"&page="+this.searchData.page+"&num="+this.searchData.num;
+window.location.href="https://bestremet.click/advanced_search"+"?keywords="+this.searchData.keywords;

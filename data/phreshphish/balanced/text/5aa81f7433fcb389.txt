@@ -1,0 +1,240 @@
+<title>Employers NIC Calculator FY 2025/26 UK - 123Financials</title>
+<a class="navbar-brand b-logo" href="https://www.123financials.com">
+    <img class="img-fluid " src="https://www.123financials.com/storage/temp/public/120/1a1/155logo__161.png" alt="logo" srcset="https://www.123financials.com/storage/temp/public/120/1a1/155logo__161.png 161w" sizes="(max-width: 161px) 100vw, 161px">
+</a>
+<a class="nav-link btn-bg fill-btn" href="https://www.123financials.com/schedule-meeting">Schedule a meeting</a>
+<form method="post" action="" class="calculator-side-form">
+    <input type="hidden" name="calc_type" value="salary">
+    <button type="submit" class="d-none">Submit</button>
+</form>
+<form class="vatfrm-bg eu-vat-form-main calculator-result-form d-flex" id="frm">
+    <div class="form-group" style="width: 60%;">
+        <div class="calc-steps">
+            <div class="accordion" id="accordionExample">
+                <div class="card calssteps-inner">
+                    <div class="card-header" id="headingThree">
+                        <h2 class="mb-0">
+                            <button class="p-0 btn  btn-block text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseacc-calc" aria-expanded="false" aria-controls="collapseacc-calc">
+                                <h5 class="title-border-left f-medium mb-0">How this national insurance contributions calculator works? </h5>
+                            </button>
+                        </h2>
+                    </div>
+                    <div id="collapseacc-calc" class="collapse show" aria-labelledby="headingThree" data-parent="#accordionExample" style="display:block;">
+                        <div class="card-body">
+                            <div class="check-list2">
+                                <div class="d-flex align-items-center mb-4">
+                                    <span class="how_imgg"><img src="https://www.123financials.com/storage/temp/public/f7a/857/3c7wallet__64.png" srcset="https://www.123financials.com/storage/temp/public/f7a/857/3c7wallet__64.png 64w" sizes="(max-width: 64px) 100vw, 64px"></span>
+                                    <div class="justfiy-content-end">
+                                        <p>National Insurance contributions, or NICs, are calculated as a percentage of your employee's income.</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-4">
+                                    <span class="how_imgg"><img src="https://www.123financials.com/storage/temp/public/e23/6fd/0e1tax__64.png" srcset="https://www.123financials.com/storage/temp/public/e23/6fd/0e1tax__64.png 64w" sizes="(max-width: 64px) 100vw, 64px"></span>
+                                    <div class="justfiy-content-end">
+                                        <p>Enter your employees' annual gross pay, including additional benefits like overtime or bonuses, to calculate NICs.</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-4">
+                                    <span class="how_imgg"><img src="https://www.123financials.com/storage/temp/public/ffe/c35/f26home__64.png" srcset="https://www.123financials.com/storage/temp/public/ffe/c35/f26home__64.png 64w" sizes="(max-width: 64px) 100vw, 64px"></span>
+                                    <div class="justfiy-content-end">
+                                        <p>Calculate employer NI yearly, monthly, weekly, or daily.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="form-group" style="width: 35%; margin-left: 5%;">
+        <div class="form_boxdesign">
+            <h3 class="main-head mb-3">Email NI Calculator Result</h3>
+            <label class="mt-2">Enter your Email</label>
+            <input type="email" name="email-2" id="email-2" class="form-control" placeholder="Email" pattern="^([a-zA-Z0-9\+_\-]+)(\.[a-zA-Z0-9\+_\-]+)*@([a-zA-Z0-9\-]+\.)+[a-zA-Z]{2,6}$" required="">
+            <span id="error" style="display:none;color:red;">Invaild Email !!</span>
+            <span id="msgerror" style="display:none;color:red;">Please Fill All details !!</span>
+        </div>
+    </div>
+</form>
+<label for="Accept">I agree to the <a href="https://www.123financials.com/terms-conditions">Terms and conditions</a> and <a href="https://www.123financials.com/privacy-policy">Privacy policy</a>.</label></div>
+                        <div class="checkbox-box mt-1 mb-2">
+                            <input type="checkbox" id="accept" name="accept" value="Accept" required="">
+                            <label for="Accept">I agree to receive emails from 123Financials.</label>
+                        </div>
+                            <button type="button" class="btn btn-theme-one btn-anim fill-btn submitmail" id="send-button">Send</button>
+                            <span id="checkerror" style="display:none;color:red;">Please accept Terms and conditions !!</span>
+                            <span id="servererror" style="display:none;color:red;">Server Error Please check with adminstrator!!</span>
+                            <span id="successmsg" style="display:none;color:red;">Email has been sent successfully!!</span>
+                            <span id="dataerror" style="display:none;color:red;">Please Fill up the Values.</span>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/autonumeric/2.0.0/autoNumeric.min.js"></script>
+<script type="text/javascript" src="https://www.123financials.com/themes/123fs/assets/js/formulajs/formula.min.js"></script>
+<script type="text/javascript">
+ jQuery( document ).ready(function( $ ) 
+ {
+
+    $(document).on('change', '.calculator-side-form select, .calculator-side-form input', function(e){
+        $(this).closest('form').trigger('submit');
+    });
+    $(document).on('keyup', '.calculator-side-form input', function(e){
+        $(this).closest('form').trigger('submit');
+    });
+    $(document).on('submit', '.calculator-side-form', function(e)
+    {
+        e.preventDefault();
+        $.ajax({
+            url:'https://www.experlu.co.uk/api/get_data/calculator_income_tax_table?_=1655097745612',
+            type:"get",
+            cache:false,
+            contentType: "application/x-www-form-urlencoded",
+            dataType: "html",
+            success: function(data)
+            {
+                var cleanData = data.replace(/<script[^>]*>([\S\s]*?)<\/script>/gm, '');
+                var jsonData = JSON.parse(cleanData);
+                calculator_income_tax_table = jsonData.calculator_income_tax_table;
+                calculator_dividends_table = jsonData.calculator_dividends_table;
+                calculator_sole_trader_ni_table=jsonData.calculator_sole_trader_ni_table;
+                calculator_employer_ni_table = jsonData.calculator_employer_ni_table;
+                calculator_employee_ni_table = jsonData.calculator_employee_ni_table;
+                calculator_master_data_table=jsonData.calculator_master_data_table;
+                calculator_Corporate_tax_band_table=jsonData.calculator_Corporate_tax_band_table;
+                hitcal(calculator_income_tax_table,calculator_dividends_table,calculator_sole_trader_ni_table,calculator_employer_ni_table,calculator_employee_ni_table,calculator_master_data_table,calculator_Corporate_tax_band_table);
+            }
+        });
+    });
+});
+</script>
+<script type="text/javascript">
+        $(document).ready(function() 
+        {
+        $('#send-button').on('click', function() {
+            mailself();
+        });
+    });  
+       function mailself() 
+         {
+
+            var salary = [];
+            var empni = [];
+            var net = [];
+            var takehome = [];
+
+            var ip;
+
+            var email = $("#email-2").val();
+           var year = $(".cal-tax-year").val();
+            var saly = $("#salary").val();
+
+            if (saly==0) 
+            {
+             $('#dataerror').show();
+             return false;
+         }
+
+         var checkbox = document.getElementById("accept").checked;
+
+         var reg = /^([A-Za-z0-9_\-\.])+\@([A-Za-z0-9_\-\.])+\.([A-Za-z]{2,4})$/;
+
+         if (email == "" || year == "") 
+         {
+           $('#msgerror').show();
+           $('#checkerror').hide();
+           $('#error').hide();
+           return false;
+       }
+
+       if (reg.test(email) == false) 
+       {
+         $('#error').show();
+         $('#checkerror').hide();
+         $('#msgerror').hide();
+         return false;
+     }
+
+     if(checkbox == false)
+     {
+        $('#checkerror').show();
+        $('#error').hide();
+        $('#msgerror').hide();
+        return false;
+    }
+
+    else
+    {
+        $('#checkerror').hide();
+        $('#error').hide();
+        $('#msgerror').hide();
+
+    }
+    var calu_name = 'employer-nic'
+
+    $('.salary').each(function(index, value) {
+        salary.push($(this).text());
+        empni.push($('.empni:eq('+index+')').text());
+        net.push($('.net:eq('+index+')').text());
+        takehome.push($('.takehome:eq('+index+')').text());
+
+    });
+
+
+    $.getJSON('https://api.db-ip.com/v2/free/self', function(data) {
+      console.log(JSON.stringify(data, null, 2));
+      var ip=JSON.stringify(data, null, 2);
+     
+     $.ajaxSetup({
+        headers: { 'X-CSRF-Token' : $('meta[name="csrf-token"]').attr('content') } 
+        });
+
+      $.ajax({
+       url: "https://www.123financials.com/Pricing-admin/public/api/get_calculatordata",
+       type: "POST",
+       dataType: "json",
+       contentType: "application/json; charset=utf-8",
+       data: JSON.stringify({ "salary": salary, "empni": empni,"net": net,"takehome": takehome, "saly": saly,"email":email,"year":year,"calu_name":calu_name ,"ip":ip}),
+       success: function (response) 
+       {
+        $("#successmsg").show();
+        $("#servererror").hide();
+
+        $('#dataerror').hide();      
+   setTimeout(function(){// wait for 5 secs(2)
+   location.reload(); // then reload the page.(3)
+}, 9000);
+
+},
+error: function (err) {
+  $("#servererror").show();               }
+});
+  });
+
+}
+
+</script>
+<img class="img-fluid" width="172px" height="90px" src="https://www.123financials.com/storage/temp/public/a35/a07/62axero__161.png" alt="" srcset="https://www.123financials.com/storage/temp/public/a35/a07/62axero__161.png 161w" sizes="(max-width: 172px) 100vw, 172px"> 
+<img class="img-fluid" width="200px" height="60px" src="https://www.123financials.com/storage/temp/public/b7d/d24/b47zohoo__200.png" alt="" srcset="https://www.123financials.com/storage/temp/public/b7d/d24/b47zohoo__200.png 200w" sizes="(max-width: 200px) 100vw, 200px"> 
+<img class="img-fluid" width="98px" height="107px" src="https://www.123financials.com/storage/temp/public/c36/9d5/af4qb__99.jpg" alt="" srcset="https://www.123financials.com/storage/temp/public/c36/9d5/af4qb__99.jpg 99w" sizes="(max-width: 98px) 100vw, 98px"> 
+<img class="img-fluid" width="260px" height="97px" src="https://www.123financials.com/storage/temp/public/ab8/856/c7dICAEW-logo__260.png" alt="" srcset="https://www.123financials.com/storage/temp/public/ab8/856/c7dICAEW-logo__260.png 260w" sizes="(max-width: 260px) 100vw, 260px">
+<a href="https://www.123financials.com/pricing">
+<img class="img-fluid mb-2" width="64px" height="62px" src="https://www.123financials.com/storage/temp/public/39b/e44/103euro__64.png" alt="" srcset="https://www.123financials.com/storage/temp/public/39b/e44/103euro__64.png 64w" sizes="(max-width: 64px) 100vw, 64px">
+<p class="phr-text mb-0">Best Price </p>
+</a>
+<a href="https://www.123financials.com/services">
+<img class="img-fluid mb-2" width="64px" height="62px" src="https://www.123financials.com/storage/temp/public/de3/536/451medal__64.png" alt="" srcset="https://www.123financials.com/storage/temp/public/de3/536/451medal__64.png 64w" sizes="(max-width: 64px) 100vw, 64px">
+<p class="phr-text mb-0">Quality Service</p>
+</a>
+<a href="#" class="intercom-chat">
+<img class="img-fluid mb-2" width="64px" height="62px" src="https://www.123financials.com/storage/temp/public/171/114/5d0support__64.png" alt="" srcset="https://www.123financials.com/storage/temp/public/171/114/5d0support__64.png 64w" sizes="(max-width: 64px) 100vw, 64px">
+<p class="phr-text mb-0">Good Support</p>
+</a>
+<a href="https://www.123financials.com/testimonials">
+<img class="img-fluid mb-2" width="64px" height="62px" src="https://www.123financials.com/storage/temp/public/344/692/159satisfaction__64.png" alt="" srcset="https://www.123financials.com/storage/temp/public/344/692/159satisfaction__64.png 64w" sizes="(max-width: 64px) 100vw, 64px">
+<p class="phr-text mb-0">Satisfaction</p>
+</a>
+<h4 class="green-text text-uppercase">123Financials</h4>
+<p class="mb-0">123 Financials is a trading name for 123 FS Limited, a limited liability company
+    registered in England and Wales (registration number 10672557).</p>
+<div class="arcu-form-container" id="arcu-form-d9fcd602-299e-3c77-8e32-349755f270d5"><form action="https://api.anychat.one/widget/748cd5cf-5a75-316a-a785-70bc9e9edf4c/ajax" method="POST" data-id="d9fcd602-299e-3c77-8e32-349755f270d5"><div class="arcu-form-header text" style="background-color: #008749"><div class="arcu-form-header-icon"></div><div class="arcu-form-header-content">Leave your phone number. We will call you back soon!</div></div><div class="arcu-form-body"><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-formId"><input class="arcu-form-field arcu-field-formId" name="formId" type="hidden" id="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-formId" value="d9fcd602-299e-3c77-8e32-349755f270d5"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-action"><input class="arcu-form-field arcu-field-action" name="action" type="hidden" id="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-action" value="d9fcd602-299e-3c77-8e32-349755f270d5"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-tel arcu-form-group-phone arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-phone">Your phone number</label></div><input class="arcu-form-field arcu-field-phone" name="phone" type="tel" id="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-phone" placeholder="Enter your phone number"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-text arcu-form-group-name"><div class="arcu-form-label"><label for="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-name">Your name</label></div><input class="arcu-form-field arcu-field-name" name="name" type="text" id="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-name" placeholder="Enter your name"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-checkbox arcu-form-group-gdpr arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-gdpr">I agree GDPR rules</label></div><input class="arcu-form-field arcu-field-gdpr" name="gdpr" type="checkbox" id="arcu-field-d9fcd602-299e-3c77-8e32-349755f270d5-gdpr" value="1"><div class="arcu-form-field-errors"></div></div></div><div class="arcu-form-group arcu-form-button"><button class="arcu-button" id="arcu-button-undefined" type="submit" style="background-color: #008749;">Submit form</button></div><input class="ar-uuid" type="hidden" name="uuid" value="f0fdacd7-7c49-3e48-8aa8-13fa434591a2"><input class="ar-g-token" type="hidden" name="gtoken"><input class="ar-scrf-token" type="hidden" name="_csrf" value="XNVQ_DJwOy8ID99btWwSM5n-h29KqfNnj7cWeF_sCDAtsSmEWDcMZWZGjwHFHkJdzZvjWgfGlyP39VsiNpxpRg=="><input class="ar-location" type="hidden" name="location" value="https://www.123financials.com/calculator/employer-nic"></form><div class="arcu-form-success"><div class="arcu-form-success-content">Callback request sent! We will contact you soon.</div><button class="arcu-form-content-close">Close</button></div><div class="arcu-form-error"><div class="arcu-form-error-content">Error sending callback request! Please try again!</div><button class="arcu-form-content-retry">Try again</button></div></div><div class="arcu-form-container" id="arcu-form-74b224b1-0f2a-3074-b117-73882dc3aa86"><form action="https://api.anychat.one/widget/748cd5cf-5a75-316a-a785-70bc9e9edf4c/ajax" method="POST" data-id="74b224b1-0f2a-3074-b117-73882dc3aa86"><div class="arcu-form-header text" style="background-color: #008749"><div class="arcu-form-header-icon"></div><div class="arcu-form-header-content">Write a email to us!</div></div><div class="arcu-form-body"><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-formId"><input class="arcu-form-field arcu-field-formId" name="formId" type="hidden" id="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-formId" value="74b224b1-0f2a-3074-b117-73882dc3aa86"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-action"><input class="arcu-form-field arcu-field-action" name="action" type="hidden" id="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-action" value="74b224b1-0f2a-3074-b117-73882dc3aa86"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-email arcu-form-group-email arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-email">Your email</label></div><input class="arcu-form-field arcu-field-email" name="email" type="email" id="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-email" placeholder="Enter your email address"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-textarea arcu-form-group-message arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-message">Message</label></div><textarea class="arcu-form-field arcu-field-message" name="message" type="textarea" id="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-message" placeholder="Enter your message"></textarea><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-checkbox arcu-form-group-gdpr arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-gdpr">I agree GDPR rules</label></div><input class="arcu-form-field arcu-field-gdpr" name="gdpr" type="checkbox" id="arcu-field-74b224b1-0f2a-3074-b117-73882dc3aa86-gdpr" value="1"><div class="arcu-form-field-errors"></div></div></div><div class="arcu-form-group arcu-form-button"><button class="arcu-button" id="arcu-button-undefined" type="submit" style="background-color: #008749;">Submit form</button></div><input class="ar-uuid" type="hidden" name="uuid" value="f0fdacd7-7c49-3e48-8aa8-13fa434591a2"><input class="ar-g-token" type="hidden" name="gtoken"><input class="ar-scrf-token" type="hidden" name="_csrf" value="6K_2AdNr7ZsF_HDGxr-6GbDnBH7s_QBDzyeolUA40MaA4YR7giq06SirF5-h8_Nw6rIzR621ZCiuTsSjAVCS_w=="><input class="ar-location" type="hidden" name="location" value="https://www.123financials.com/calculator/employer-nic"></form><div class="arcu-form-success"><div class="arcu-form-success-content">Email sent! We will contact you soon.</div><button class="arcu-form-content-close">Close</button></div><div class="arcu-form-error"><div class="arcu-form-error-content">Error sending email! Please try again!</div><button class="arcu-form-content-retry">Try again</button></div></div><div class="arcu-form-container" id="arcu-form-12a80551-8693-3921-ae11-46ba2f19f38d"><form action="https://api.anychat.one/widget/748cd5cf-5a75-316a-a785-70bc9e9edf4c/ajax" method="POST" data-id="12a80551-8693-3921-ae11-46ba2f19f38d"><div class="arcu-form-header text" style="background-color: #008749"><div class="arcu-form-header-icon"></div><div class="arcu-form-header-content">We are offline right now. Please fill the form down below. We will reply you soon by email!</div></div><div class="arcu-form-body"><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-formId"><input class="arcu-form-field arcu-field-formId" name="formId" type="hidden" id="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-formId" value="12a80551-8693-3921-ae11-46ba2f19f38d"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-hidden arcu-form-group-action"><input class="arcu-form-field arcu-field-action" name="action" type="hidden" id="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-action" value="12a80551-8693-3921-ae11-46ba2f19f38d"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-email arcu-form-group-email arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-email">Your email</label></div><input class="arcu-form-field arcu-field-email" name="email" type="email" id="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-email" placeholder="Enter your email address"><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-textarea arcu-form-group-message arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-message">Message</label></div><textarea class="arcu-form-field arcu-field-message" name="message" type="textarea" id="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-message" placeholder="Enter your message"></textarea><div class="arcu-form-field-errors"></div></div><div class="arcu-form-group arcu-form-group-type-checkbox arcu-form-group-gdpr arcu-form-group-required"><div class="arcu-form-label"><label for="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-gdpr">I agree GDPR rules</label></div><input class="arcu-form-field arcu-field-gdpr" name="gdpr" type="checkbox" id="arcu-field-12a80551-8693-3921-ae11-46ba2f19f38d-gdpr" value="1"><div class="arcu-form-field-errors"></div></div></div><div class="arcu-form-group arcu-form-button"><button class="arcu-button" id="arcu-button-undefined" type="submit" style="background-color: #008749;">Submit form</button></div><input class="ar-uuid" type="hidden" name="uuid" value="f0fdacd7-7c49-3e48-8aa8-13fa434591a2"><input class="ar-g-token" type="hidden" name="gtoken"><input class="ar-scrf-token" type="hidden" name="_csrf" value="B7G5qlUsbDQSk-zKytyCvMP5uJlvqMpK_AFbjnbuD4lth_eeMRwaRCPflL35hOTur7rCtAHhiByOaSrLJa99_A=="><input class="ar-location" type="hidden" name="location" value="https://www.123financials.com/calculator/employer-nic"></form><div class="arcu-form-success"><div class="arcu-form-success-content">Email sent! We will contact you soon.</div><button class="arcu-form-content-close">Close</button></div><div class="arcu-form-error"><div class="arcu-form-error-content">Error sending email! Please try again!</div><button class="arcu-form-content-retry">Try again</button></div></div>

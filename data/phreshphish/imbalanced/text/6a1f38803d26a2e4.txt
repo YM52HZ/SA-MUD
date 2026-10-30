@@ -1,0 +1,167 @@
+<html class="wf-freighttextpro-i6-active wf-freighttextpro-n4-active wf-freighttextpro-i4-active wf-freighttextpro-n6-active wf-active"><head><style type="text/css">.turbo-progress-bar {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #0076ff;
+  z-index: 2147483647;
+  transition:
+    width 300ms ease-out,
+    opacity 150ms 150ms ease-in;
+  transform: translate3d(0, 0, 0);
+}
+</style>
+
+
+        <script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "https://d3gujhbyl1boep.cloudfront.net/assets/application-901b684cc53a5e92c6b7c4bd1aba961691cdc8fec8587f86d833f4913ce6ae45.js",
+    "@hotwired/stimulus": "https://d3gujhbyl1boep.cloudfront.net/assets/stimulus.min-87448d9952113eee73c97de342c35e40bc9f5cfb9376a9bab50cb6577ffe6741.js",
+    "@hotwired/stimulus-loading": "https://d3gujhbyl1boep.cloudfront.net/assets/stimulus-loading-ec6a98e84fcff2cb3d2bd4728e7ae08ddd099a99e265687820d223bd912b6e26.js",
+    "zxcvbn": "https://d3gujhbyl1boep.cloudfront.net/assets/zxcvbn-a0ea4953acde6821f19208cbf3eda933702b6ba42fbecebb820d385e03da9454.js",
+    "@hotwired/turbo-rails": "https://d3gujhbyl1boep.cloudfront.net/assets/turbo.min-8af94e148af570872ea479a7057e1ae20d2d9ba5a6b0ec5c5d58f131bb78085c.js",
+    "controllers/application": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/application-dcea8119d22286e8ad9338596deb719b1b469d760c6bd41ee85d38d76055ea26.js",
+    "controllers/auto_submit_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/auto_submit_controller-05fda81859365b34aee82dad69e545810531796c0567dfdc5e1f89cb93dec8eb.js",
+    "controllers/carousel_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/carousel_controller-0d2867571af4c30680cbea952938d208a7cff127b551a5d23d553f481566b651.js",
+    "controllers/datetime_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/datetime_controller-04ec09020a13b7fc584c789c1801ab6ef9b4999ecda2d764b09587f9b8edaafd.js",
+    "controllers/fetchify_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/fetchify_controller-f511ea068d84940159b46ec4cd6737c42cb853da385eb8dcc167deccd729dba9.js",
+    "controllers": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/index-e3f15752252609be0b232c9659d2c64893401128240d51210d40b47027963d64.js",
+    "controllers/match_fields_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/match_fields_controller-89d4bcd6c803972ccae2f1c32768c8912aa796ef0e38b4abd8fd3bb458203d44.js",
+    "controllers/nested_form_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/nested_form_controller-a35bb043269fac281f9674eb00493624f13df6241a5084ab42752e3600042f90.js",
+    "controllers/password_complexity_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/password_complexity_controller-fd4ab538b3a590448fd1dded09b172472e6e7a592fa2374e3fc0cc5503b8a49f.js",
+    "controllers/table_controller": "https://d3gujhbyl1boep.cloudfront.net/assets/controllers/table_controller-ca8930b93d56043eef64a7a111c72479cb17564232cb496ff4b001445970c0c1.js"
+  }
+}</script>
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/application-901b684cc53a5e92c6b7c4bd1aba961691cdc8fec8587f86d833f4913ce6ae45.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/stimulus.min-87448d9952113eee73c97de342c35e40bc9f5cfb9376a9bab50cb6577ffe6741.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/stimulus-loading-ec6a98e84fcff2cb3d2bd4728e7ae08ddd099a99e265687820d223bd912b6e26.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/zxcvbn-a0ea4953acde6821f19208cbf3eda933702b6ba42fbecebb820d385e03da9454.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/turbo.min-8af94e148af570872ea479a7057e1ae20d2d9ba5a6b0ec5c5d58f131bb78085c.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/application-dcea8119d22286e8ad9338596deb719b1b469d760c6bd41ee85d38d76055ea26.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/auto_submit_controller-05fda81859365b34aee82dad69e545810531796c0567dfdc5e1f89cb93dec8eb.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/carousel_controller-0d2867571af4c30680cbea952938d208a7cff127b551a5d23d553f481566b651.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/datetime_controller-04ec09020a13b7fc584c789c1801ab6ef9b4999ecda2d764b09587f9b8edaafd.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/fetchify_controller-f511ea068d84940159b46ec4cd6737c42cb853da385eb8dcc167deccd729dba9.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/index-e3f15752252609be0b232c9659d2c64893401128240d51210d40b47027963d64.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/match_fields_controller-89d4bcd6c803972ccae2f1c32768c8912aa796ef0e38b4abd8fd3bb458203d44.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/nested_form_controller-a35bb043269fac281f9674eb00493624f13df6241a5084ab42752e3600042f90.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/password_complexity_controller-fd4ab538b3a590448fd1dded09b172472e6e7a592fa2374e3fc0cc5503b8a49f.js">
+<link rel="modulepreload" href="https://d3gujhbyl1boep.cloudfront.net/assets/controllers/table_controller-ca8930b93d56043eef64a7a111c72479cb17564232cb496ff4b001445970c0c1.js">
+<script type="module">import "application"</script>
+        <!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-EWP3HBDW1K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EWP3HBDW1K');
+</script>
+
+            <title>Directors UK - News - Remembering Alvin Rakoff (1927-2024)</title>
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+        <meta name="blitz" content="mu-2ed65c79-b2a02939-a51474fe-447b98b1">
+        <script src="//use.typekit.net/yzd4hew.js"></script>
+        <style type="text/css">html{font-family:"freight-text-pro",sans-serif;}</style><style type="text/css">@font-face{font-family:freight-text-pro;src:url(https://use.typekit.net/af/ac6334/000000000000000000012059/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3) format("woff2"),url(https://use.typekit.net/af/ac6334/000000000000000000012059/27/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3) format("woff"),url(https://use.typekit.net/af/ac6334/000000000000000000012059/27/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3) format("opentype");font-weight:400;font-style:normal;font-stretch:normal;font-display:auto;}@font-face{font-family:freight-text-pro;src:url(https://use.typekit.net/af/5464d5/00000000000000000001205a/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3) format("woff2"),url(https://use.typekit.net/af/5464d5/00000000000000000001205a/27/d?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3) format("woff"),url(https://use.typekit.net/af/5464d5/00000000000000000001205a/27/a?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=i4&v=3) format("opentype");font-weight:400;font-style:italic;font-stretch:normal;font-display:auto;}@font-face{font-family:freight-text-pro;src:url(https://use.typekit.net/af/294d74/00000000000000000001210a/27/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n6&v=3) format("woff2"),url(http
+trong>, <strong>Rod Steiger</strong>, <strong>Sam Wanamaker</strong>, <strong>Shelley Winters</strong>.&nbsp;</p>
+<p>Alvin also nurtured many emerging talents during his long and illustrious career including&nbsp;<strong>Simon Russell Beale</strong> (whom Alvin cast in his first television work in 1997’s <em>A Dance to the Music of Time</em>, which would go on to win him a BAFTA for Best Actor), <strong>Michael Crawford</strong>, <strong>Judi Dench</strong>, <strong>Jeremy Irons</strong>, <strong>Alan Rickman</strong>, (whom Alvin cast in his first professional role with the 1978 production of <em>Romeo and Juliet</em>), <strong>David Threlfall</strong> and <strong>Zoë Wanamaker</strong>.</p>
+<p>Out of all of Alvin’s work it was the 1982 drama&nbsp;<em>A Voyage Round My Father</em> with <strong>Laurence Olivier </strong>(Alvin’s childhood hero) that stayed his favourite until the end. Written by<strong> John Mortimer</strong> and co-starring <strong>Alan Bates </strong>and <strong>Jane Asher</strong>, The Financial Times called the production “A work of great power.” <em>A Voyage Round My Father</em> would also gift Alvin with his second Emmy Award.</p>
+<p>Alvin and Olivier worked extremely well together so much so they would collaborate on two other occasions, <em>Mr. Halpern and Mr. Johnson</em> (1983) and <em>A Talent For Murder </em>(also 1983).&nbsp;</p>
+<p>As well as a writer, director and producer of screen and stage work, Alvin was also an author of three incredibly successful and three novels. His first titled&nbsp;<span style="text-decoration:underline;">&amp; Gillian </span>received critical praise upon publication in 1996 and was later translated into ten languages. Alvin published the first volume of a long-awaited series of autobiographies with <span style="text-decoration:underline;">I'm Just The Guy Who Says Action</span> in 2021. It received great critical and public praise, with <strong>Stephen Fry</strong> calling it “an absolute blast”. The Second volume, <span style="text-decoration:underline;">I Need Another Take, Darling</span>, was published the following year. “A mind as sharp an arrow” as his Publicist<strong> Nick Pourgourides</strong> remarked, Alvin continued working on ideas for new projects all the way into 2024, his final, 97th year. His extraordinary mind remained active even though his body was failing with old age.&nbsp;</p>
+<p>Alvin Rakoff passed away peacefully 12th October 2024, surrounded by his loving family in the same, beautiful old house in Chiswick he had bought back in 1971. He is survived by his devoted wife of 30 years,<strong> Sally Hughes</strong>, Managing Director of The Mill at Sonning Theatre, and two children from his first marriage to the late <strong>Jacqueline Hill</strong> (d. 1993): Dr. <strong>Sasha Rakoff</strong>, a charity executive and<strong> John Rakoff</strong>, a film producer. His stepson <strong>Adam Rolston</strong> is co-managing director and co-artistic director of The Mill at Sonning with Sally Hughes, and a film producer. Alvin has five grandchildren and one surviving sibling, his sister <strong>Lorraine</strong>, a retired interior designer who still lives in Toronto. Alvin was also the former President of the Directors Guild.&nbsp;</p>
+<p>Since Alvin’s passing, tributes have been pouring in…&nbsp;</p>
+<p>Stephen Fry said: “Alvin Rakoff was a giant of film, theatre and TV. His Midas touch with spotting and fostering talent introduced the world to some of the last century’s greatest stars. Typically he was working on a screenplay right up to the last.”</p>
+<p>Dame Judi Dench commented: “I have such wonderful memories of Alvin - both being directed by him and seeing him at The Mill. A very endearing person.”</p>
+<p>Michael Crawford remarked: “Alvin was a beautifully sensitive director. I feel very fortunate to have worked with him. He so rightly, had a wonderful career.”</p>
+<p>Dame<strong> Sheila Hancock</strong> remarked: “I admired him so much. He was a fantastic innovative director.”</p>
+<p>Claire Bloom said: “I have very fond memories of Alvin as a man and as a fine director.”&nbsp;</p>
+<p><strong>Wendy Craig</strong> commented: “I felt very proud to be asked to play a role <em>In Heart to Heart</em>... A young and highly respected young Canadian, Alvin Rakoff directed it with passion and flair. He was inspiring to work with, as well as patient and kind and totally dedicated to writing and directing drama. He was still working in his nineties at The Mill at Sonning, and he will be much missed by all who knew him and had the pleasure of working with him.”&nbsp;</p>
+<p>Zoë Wanamaker remarked: “He was extremely encouraging towards me during filming of <em>Paradise Postponed</em> (1986). He treated me as if I were a ‘Proper Actress’ who understood his directorial language which gave me a confidence that I’d not experienced before on television.&nbsp;Alvin liked actors and great scripts. Then in a <em>Dance To The Music Of Time</em> which he produced; we became friends.”</p></div>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news-footer">
+    <div class="container">
+
+      <div class="notch"></div>
+
+      <div class="row author-name-avatar">
+        <div class="pull-left">
+          <div class="avatar-container">
+  <img class="avatar" src="https://d3gujhbyl1boep.cloudfront.net/storage/youtubeduklogo-jpg-uqpl6nh1oomd6a8nx38ivct2ht60">
+</div>
+
+
+        </div>
+
+        <div class="pull-left">
+          <h4 class="author-name">Directors UK</h4>
+          <p class="author-strapline">Directors UK Member</p>
+        </div>
+      </div>
+
+      <div class="row author-biography">
+        <p class="serif"></p>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<section id="comments-block">
+  <div class="container">
+    <section class="row" id="campaign-comments">
+        <div class="container">
+            <div class="column" id="comments">
+                <div class="inner">
+                    <h2 class="title-red text-centered no-margin-top">Have Your Say</h2>
+
+                    <div class="new-comment row">
+                        <div class="user">
+                            
+                        </div>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="column" id="social-media">
+                <div class="social-block-facebook">
+                        <a target="_blank" href="https://www.facebook.com/pages/Directors-UK/115062731847454">
+                            <h3>Join the discussion on Facebook</h3>
+</a>                </div>
+
+            </div>
+
+        </div>
+    </section>
+</div>
+
+</section>
+
+<section id="also-like">
+  <div class="container">
+    <h3 class="text-centered title-red">You may also like</h3>
+    <div class="row">
+
+      <div class="outer-column">
+        <div class="columniser">
+            <div class="column new-post">
+              <div class="inner">
+                <a href="/news/national-transplant-week-film-competition-2013"><img class="post-image" src="https://d3gujhbyl1boep.cloudfront.net/storage/3tff26mrw7uny6hbgzzpsr5a6sjr"></a>
+                <h3 class="post-category">Industry</h3>
+                <h2 class="post-title" style="height: 92px;"><a href="/news/national-transplant-week-film-competition-2013">National Transplant Week Film Competition 2013</a></h2>
+                <h6 class="post-author serif">Directors UK</h6>
+              </div>
+            </div>
+            <div class="column new-post">
+              <div class="inner">
+                <a href="/news/directors-digest-thursday-23-november"><img class="post-image" src="https://d3gujhbyl1boep.cloudfront.net/storage/0ci0smw75vx3bfag3wbf3lj2j76q"></a>
+                <h3 class="post-category">Industry</h3>
+                <h2 class="post-title" style="height: 92px;"><a href="/news/directors-digest-thursday-23-november">Directors Digest — Thursday 23 November</a></h2>
+                <h6 class=

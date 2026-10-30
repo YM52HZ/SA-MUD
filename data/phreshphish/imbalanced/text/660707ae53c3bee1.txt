@@ -1,0 +1,247 @@
+<title>Sign in to your Zoho account and access all your apps. If you don't have an account, you can sign up for one.</title>
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/jquery-3.7.1.min.2c872dbe60f4ba70fb85356113d8b35e.js" type="text/javascript"></script>
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/xregexp-all.min.17207ceac5ac7416f9ceaf6f3d1c1d18.js" type="text/javascript" defer=""></script>
+<script src="https://static.zohocdn.com/iam/v2/components/tp_pkg/u2f-api.5efcbd46fc391c7d06fabef02b162563.js" type="text/javascript" defer=""></script>
+<script src="https://js.zohocdn.com/ichat/js/Jun_02_2025_10712833_wmsliteapi.js" integrity="sha384-0s8YK7XK5mCzNYZh6iaIfwSsiMx9e1hKWwnW6jWmMMSZYS/7WsxaQh/O/SOxyvZr" crossorigin="anonymous" type="text/javascript" defer=""></script>
+<script src="https://static.zohocdn.com/iam/v2/components/js/security.32a0b4b40f7bc7ac859e05a7b6f11882.js" type="text/javascript"></script>
+<input type="hidden" name="csrfParam" value="iamcsrcoo">
+<input type="hidden" name="csrfCookieName" value="iamcsr">
+<script type="text/javascript" nonce="3ifyk93fHXD9VMK6uq9jmQ==">
+    var serviceUrl,serviceName=undefined;
+    serviceUrl = 'https\x3A\x2F\x2Fprojects.zoho.eu\x2Fportal\x2Finspireddwellings';
+    var resetPassUrl = 'https://accounts.zoho.eu/password';
+    var resetIPUrl = 'https://accounts.zoho.eu/resetip';
+    var currentIP = "69.164.145.168";
+</script>
+<script src="https://static.zohocdn.com/iam/v2/components/js/signinnew.min.ab64e490ff2ce59cbf78a44cb16298f2.js"></script>
+<title>Zoho Accounts</title>
+<script src="https://accounts.zoho.com.au/u/multidc/info?callback=printUser&amp;dc=eu"></script><script src="https://accounts.zoho.in/u/multidc/info?callback=printUser&amp;dc=eu"></script><script src="https://accounts.zoho.jp/u/multidc/info?callback=printUser&amp;dc=eu"></script><script src="https://accounts.zoho.uk/u/multidc/info?callback=printUser&amp;dc=eu"></script><script src="https://accounts.zoho.com/u/multidc/info?callback=printUser&amp;dc=eu"></script>
+<form name="login" id="login" method="post" novalidate="">
+    <input id="login_id" placeholder="Email address or mobile number" value="" type="text" na
+<div class="textbox_div" id="password_container">
+	<input id="password" placeholder="Enter password" name="PASSWORD" type="password" class="textbox" required="" autocapitalize="none" autocomplete="current-password" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="captcha_container">
+	<input id="captcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<button class="btn blue waitbtn" id="waitbtn">
+	<span class="waittext">Waiting for approval</span>
+</button>
+<button class="btn blue" id="nextbtn"><span>Next</span></button>
+<button class="btn blue externaluser_container_submit" id="continuebtn"><span>Continue</span></button>
+<button class="btn blue" id="backupVerifybtn"><span>Verify</span></button>
+<button class="btn blue">Next</button>
+<button class="btn blue">Verify</button>
+<button class="btn blue">Send OTP</button>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocorrect="off" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocapitalize="none" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocapitalize="none" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="emailvalidate_container">
+	<input id="emailcheck" placeholder="Enter Email Address" name="EMAILCHECK" type="text" class="textbox" required="" autocapitalize="none" autocomplete="email" autocapitalize="none" maxlength="250"> 
+</div>
+<div class="textbox_div" id="emailotpverify_container">
+	<div id="emailverify" class="textbox"></div>
+</div>
+<div class="textbox_div" id="captchaverify_container">
+	<input id="verifycaptcha" placeholder="Enter CAPTCHA" type="text" name="verifycaptcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="8">
+</div>
+<div class="textbox_div" id="backupcode_container">
+	<input id="backupcode" placeholder="Backup verification code" type="text" name="backupcode" class="textbox backupcodesubmit" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="15"> 
+</div>
+<div class="textbox_div" id="passphrase_container">
+	<input id="passphrase" placeholder="Enter passphrase" type="password" name="PASSPHRASE" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off">
+</div>
+<div class="textbox_div" id="bcaptcha_container">
+	<input id="bcaptcha" placeholder="Enter CAPTCHA" type="text" name="captcha" class="textbox" required="" autocapitalize="none" autocomplete="off" autocorrect="off" maxlength="
+Top+30)<top_value){
+			document.getElementById("footer").style.top = top_value+"px"; // No I18N
+		}
+		else{
+			document.getElementById("footer").style.top = container && (container.offsetHeight+container.offsetTop+30)+"px"; // No I18N
+		}
+	}
+	window.addEventListener("resize",function(){
+		setFooterPosition();
+	});
+	window.addEventListener("load",function(){
+		setFooterPosition();
+	});
+</script>	
+<input type="checkbox" id="i18n_onclick_handler" style="display: none;"></body></html>

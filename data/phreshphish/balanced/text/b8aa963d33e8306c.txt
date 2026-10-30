@@ -1,0 +1,76 @@
+<title>Login | Tebra</title>
+<script src="https://edge.fullstory.com/s/fs.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/regenerator-runtime@0.13.7/runtime.min.js"></script>
+<script type="systemjs-importmap" src="https://cdn.prd.cloud.tebra.com/web-app-v2/importMap.json"></script>
+<link rel="icon" type="image/png" href="/static/assets/favicons/tebra-product-favicon.png">
+从提供的HTML代码中提取的如下：
+
+### 登录部分
+- **标题**: Login
+- **提示信息**: Enter your Tebra username and password.
+- **表单字段**:
+  - **邮箱**:
+    - 标签: Email
+    - 输入类型: text
+    - ID: userName
+    - 辅助文本: Required
+  - **密码**:
+    - 标签: Password
+    - 输入类型: password
+    - ID: password
+    - 辅助文本: Required
+- **按钮**:
+  - **登录按钮**:
+    - 文本: Login to Tebra
+    - ID: sign-in
+    - 类型: submit
+  - **注册链接**:
+    - 文本: Sign up today
+    - ID: sign-up-account
+    - 链接: [http://www.kareo.com/plans-and-pricing](http://www.kareo.com/plans-and-pricing)
+  - **患者门户链接**:
+    - 文本: Patient Portal
+    - ID: patient-portal-link
+    - 链接: [https://portal.kareo.com/](https://portal.kareo.com/)
+  - **问题按钮**:
+    - 文本: Trouble signing in?
+    - ID: trouble-signing-in
+
+### 广告部分
+- **标题**: Cut Documentation Time by 70% with
+- **副标题**: Tebra AI Note Assist
+- **描述**: AI-powered notes that improve accuracy and keep you HIPAA compliant.
+- **链接**: 
+  - 文本: Learn More
+  - 链接: [http://tebra.com/ai](http://tebra.com/ai)
+
+### 其他链接
+- **服务条款链接**:
+  - 文本: Terms of Service
+  - 链接: [http://www.tebra.com/tebra-terms-of-service](http://www.tebra.com/tebra-terms-of-service)
+- **隐私政策链接**:
+  - 文本: Privacy Policy
+  - 链接: [http://www.tebra.com/privacy-policy](http://www.tebra.com/privacy-policy)
+
+以上信息涵盖了登录界面、广告内容及相关链接的。
+<div class="MuiBox-root jss3"><h2 class="MuiTypography-root MuiTypography-h2">Sorry, your browser isn't compatible with our performance requirements.</h2></div><div class="MuiBox-root jss4"><p class="MuiTypography-root MuiTypography-body1">You may be using a browser we don’t support, or your browser needs to be upgraded to the latest version. Learn about our web platform requirements for optimal performance in the Tebra Help Center.</p></div><div class="MuiBox-root jss5"><a class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedPrimary" tabindex="0" aria-disabled="false" href="https://helpme.tebra.com/Platform/Dashboard/Web_Platform_and_Mobile_App_System_Requirements" rel="noopener noreferrer" target="_blank"><span class="MuiButton-label">See Browser Requirements<svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeSmall" focusable="false" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"></path></svg></span><span class="MuiTouchRipple-root"></span></a></div></div></div></div></div><script>System.import('@tebra/root-config').catch((e) => {
+  // Display error message for unsuported browsers
+  if (e.name.includes('SyntaxError')) {
+    try {
+      const errorContainerEl = document.getElementById('browser-error-container');
+      errorContainerEl.style.display = 'block';
+    } catch (e) {
+      if(window && window.Rollbar) {
+        window.Rollbar.error('Failed to show browser error message', e);
+      }
+    }
+  } else {
+    if(window && window.Rollbar) {
+      window.Rollbar.error('Failed to load root-config', e);
+    }
+    setTimeout(() => {
+      window.location.reload();
+    }, 2000);
+  }
+
+})</script><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;rayId&quot;:&quot;972c8f178bfbef0a&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}},&quot;version&quot;:&quot;2025.8.0&quot;,&quot;token&quot;:&quot;feea967be6b343cfb7559a1cf8ebcce2&quot;}" crossorigin="anonymous"></script>

@@ -1,0 +1,46 @@
+<html lang="en" class="govuk-template js-enabled"><head>
+  <meta charset="utf-8">
+  <title>
+      Sign in using Government Gateway
+    - Government Gateway
+    - GOV.UK
+  </title>
+  <form action="/login/signin/creds" method="POST" id="loginForm">
+       <input type="hidden" name="tes" value="csrfToken,user_id,password,profile:8016659064644408053::slwRg5vsUrKAQan2bc2wilXmhoYqmjguqHNWddYOcbphS09UBkGxjdAWGidxUfA2O8wJnQ0+szMaLtEYOK6/QQ=="> <input type="hidden" name="csrfToken" value="d8e6f4ae0e45583faae3a2b310f56433ad5b115a-1751637514871-02b01dadf7085351835b14ac">
+       <button type="submit" id="continue" class="govuk-button" formnovalidate="" data-module="govuk-button" data-prevent-double-click="true" data-govuk-button-init="">Sign in</button>
+      <h2 class="govuk-heading-m">New users of Government Gateway</h2>
+      <div class="govuk-body">
+       <a class="govuk-link" id="no-account" href="/login/create-account">Create sign in details</a>
+      </div>
+      <h2 class="govuk-heading-m">Problems signing in</h2>
+      <ul class="govuk-list">
+       <li><a class="govuk-link" href="/login/forgot-password" id="forgotten-password">I have forgotten my password</a></li>
+       <li><a class="govuk-link" href="/login/forgot-userid" id="forgotten-user-id">I have forgotten my Government Gateway user ID</a></li>
+       <li><a class="govuk-link" href="/login/forgot-userid-password" id="forgotten-user-id-password">I have forgotten my Government Gateway user ID and password</a></li>
+      </ul>
+     </div>
+    </div>
+    <div class="govuk-body govuk-!-margin-top-6">
+     <a class="govuk-link" href="/help?referrerUrl=%2Flogin%2Fsignin%2Fcreds" id="getHelp">Get help with this page</a>
+    </div>
+   </main>
+  </div>
+  <footer class="govuk-footer">
+   <div class="govuk-width-container">
+    <div class="govuk-footer__meta">
+     <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+      <h2 class="govuk-visually-hidden">Support links</h2>
+      <ul class="govuk-footer__inline-list">
+       <li class="govuk-footer__inline-list-item"><a id="accessibility" class="govuk-footer__link" href="/accessibility?referrerUrl=%2Flogin%2Fsignin%2Fcreds" target="_blank"> Accessibility statement</a></li>
+       <li class="govuk-footer__inline-list-item"><a id="cookies" class="govuk-footer__link" href="/cookies" target="_blank"> Cookies</a></li>
+       <li class="govuk-footer__inline-list-item"><a id="privacy-notice" class="govuk-footer__link" href="/privacy-notice" target="_blank"> Privacy notice</a></li>
+       <li class="govuk-footer__inline-list-item"><a id="terms-and-conditions" class="govuk-footer__link" href="/terms-and-conditions" target="_blank"> Terms and conditions</a></li>
+      </ul>
+     </div>
+     <div class="govuk-footer__meta-item">
+      <a class="govuk-footer__link govuk-footer__copyright-logo" href="https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/crown-copyright/">© Crown copyright</a>
+     </div>
+    </div>
+   </div>
+  </footer>
+</body></html>

@@ -1,0 +1,679 @@
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class="js" style="height: 100%;"><head>
+    <meta charset="utf-8">
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-T976B0PH5X&amp;cx=c&amp;gtm=45He58d1v9138638360za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105033763~105033765~105103161~105103163~105231383~105231385"></script><script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:true},ajax:{deny_list:[]},session_trace:{sampling_rate:0.0,mode:"FIXED_RATE",enabled:true,error_sampling_rate:0.0}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"NRJS-dd458ee62a262e06626",applicationID:"708311829"};;/*! For license information please see nr-loader-rum-1.295.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={122:(e,t,r)=>{"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):"object"==typeof e[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},555:(e,t,r)=>{"use strict";r.d(t,{D:()=>o,f:()=>s});var n=r(384),i=r(122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}const o=e=>(0,i.a)(e,a)},324:(e,t,r)=>{"use strict";r.d(t,{F3:()=>i,Xs:()=>a,xv:()=>n});const n="1.295.0",i="PROD",a="CDN"},154:(e,t,r)=>{"use strict";r.d(t,{OF:()=>c,RI:()=>i,WN:()=>d,bv:()=>a,gm:()=>s,mw:()=>o,sb:()=>u});var n=r(863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),u=c&&"undefined"==typeof SharedWorker,d=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)())},241:(e,t,r)=>{"use strict";r.d(t,{W:()=>a});var n=r(154);const i="newrelic";function a(e={}){try{n.gm.dispatchEvent(new CustomEvent(i,{detail:e}))}catch(e){}}},687:(e,t,r)=>{"use strict";r.d(t,{Ak:()=>u,Ze:()=>f,x3:()=>d});var n=r(241),i=r(836),a=r(606),s=r(860),o=r(646);const c={};function u(e,t){const r={staged:!1,priority:s.P3[t]||0};l(e),c[e].get(t)||c[e].set(t,r)}function d(e,t){e&&c[e]&&(c[e].get(t)&&c[e].delete(t),p(e,t,!1),c[e].size&&g(e))}function l(e){if(!e)throw new Error("agentIdentifier required");c[e]||(c[e]=new Map)}function f(e="",t="feature",r=!1){if(l(e),!e||!c[e].get(t)||r)return p(e,t);c[e].get(t).staged=!0,g(e)}function g(e){const t=Array.from(c[e]);t.every((([e,t])=>t.staged))&&(t.sort(((e,t)=>e[1].priority-t[1].priority)),t.forEach((([t])=>{c[e].delete(t),p(e,t)})))}function p(e,t,r=!0){const s=e?i.ee.get(e):i.ee,c=a.i.handlers;if(!s.aborted&&s.backlog&&c){if((0,n.W)({agentIdentifier:e,type:"lifecycle",name:"drain",feature:t}),r){const e=s.backlog[t],r=c[t];if(r){for(let t=0;e&&t<e.length;++t)m(e[t],r);Object.entries(r).forEach((([e,t])=>{Object.values(t||{}).forEach((t=>{t[0]?.on&&t[0]?.context()instanceof o.y&&t[0].on(e,t[1])}))}))}}s.isolatedBacklog||delete c[t],s.backlog[t]=null,s.emit("drain-"+t,[])}}function m(e,t){var r=e[1];Object.values(t[r]||{}).forEach((t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}}))}},836:(e,t,r)=>{"use strict";r.d(t,{P:()=>o,ee:()=>c});var n=r(384),i=r(990),a=r(646),s=r(607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach((e=>{e.apply(o,r)}));var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach((([e,n])=>{s[n]=t,t in r||(r[t]=[])}))},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach((e=>{delete f.backlog[e]}))},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,(()=>new a.y(o))):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c)},646:(e,t,r)=>{"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},908:(e,t,r)=>{"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},606:(e,t,r)=>{"use strict";r.d(t,{i:()=>a});var n=r(908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},878:(e,t,r)=>{"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},607:(e,t,r)=>{"use strict";r.d(t,{W:()=>n});const n=(0,r(566).bz)()},566:(e,t,r)=>{"use strict";r.d(t,{LA:()=>o,bz:()=>s});var n=r(154);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function a(e,t){return e?15&e[t]:16*Math.random()|0}function s(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),i.split("").map((e=>"x"===e?a(t,r++).toString(16):"y"===e?(3&a()|8).toString(16):e)).join("")}function o(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,i=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(a(r,i++).toString(16));return s.join("")}},614:(e,t,r)=>{"use strict";r.d(t,{BB:()=>s,H3:()=>n,g:()=>u,iL:()=>c,tS:()=>o,uh:()=>i,wk:()=>a});const n="NRBA",i="SESSION",a=144e5,s=18e5,o={STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},c={SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},u={OFF:0,FULL:1,ERROR:2}},863:(e,t,r)=>{"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944:(e,t,r)=>{"use strict";r.d(t,{R:()=>i});var n=r(241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({agentIdentifier:null,drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},701:(e,t,r)=>{"use strict";r.d(t,{B:()=>a,t:()=>s});var n=r(241);const i=new Set,a={};function s(e,t){const r=t.agentIdentifier;a[r]??={},e&&"object"==typeof e&&(i.has(r)||(t.ee.emit("rumresp",[e]),a[r]=e,i.add(r),(0,n
+-Specific Abstract Plus","Well Badger Resource Center","Well Badger","WIC","WIC Farmers Market Nutrition Program","Winnebago Mental Health Institute","WisCaregiver Careers Program","Wisconsin Conrad 30 Waiver","Wisconsin Emergency Assistance Volunteer Registry (WEAVR)","Wisconsin Funeral and Cemetery Aids Program","Wisconsin Healthcare Emergency Preparedness Program","Wisconsin Medicaid for the Elderly, Blind or Disabled","Wisconsin Resource Center","Wisconsin Senior Employment Program","Wisconsin Site Evaluation Program","Wisconsin Wayfinder","Wisconsin Well Woman Medicaid","Wisconsin Well Woman Program","Wisconsin\u0027s Assistive Technology Program","Wisconsin\u2019s Assistive Technology Program","WISE","WISH (Wisconsin Interactive Statistics on Health) Query System","WisTech","Wraparound Milwaukee"],"skip_translation_query_selectors":["#views-exposed-form-find-my-local-adrc-tribal-adrs-paragraph-block-local-adrc--2 .js-form-item-county .usa-combo-box__list","#views-exposed-form-find-my-local-adrc-tribal-adrs-paragraph-block-local-adrs--2 .js-form-item-tribe .usa-combo-box__list","#edit-field-adrc-resource-service-area ul.multiselect-combo-box__list"]},"user":{"uid":0,"permissionsHash":"60ecf58883e5abc32d0e8542f6ffe74d511e012dd7f45beacfb8e6ddb90356ca"}}</script>
+<script src="/sites/default/files/js/js_QHlRoOu3whLIHLr_t_ar647-MDgyIcfAsUVMRo0rAhc.js?scope=header&amp;delta=0&amp;language=en&amp;theme=wisdhs&amp;include=eJx1jmEKwjAMhS8k6zk8gP4taRtrXNaMJk53eyuuggMhhLwvL-Th05jK6FK9z8ADfuQhi2RGb5Bdbm2vB7jB8xdOhwdpuqoLEEdv0mruKLME4K4mCdTOlBIWWDbqm0eVLqvb6e9-e1ahKIOh24NunO-BKTolQ5rmKgtCAV6NonZLxUQVo7k--CTtqmVi0Gt3LS2geIpStkzHNurf7cmIydbzm78AfW2IRw"></script>
+<script src="/modules/contrib/google_tag/js/gtag.js?szvlwa"></script>
+<script src="/modules/contrib/google_tag/js/gtm.js?szvlwa"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KTKX5Z72" type="text/javascript"></script>
+
+  
+                              <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="9CM6M-GFRXS-H84EX-PPBEE-Y5XMX",function(){function e(){if(!o){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,i.parentNode.appendChild(e),o=!0}}function t(e){o=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(i.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",i.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"9CM6M-GFRXS-H84EX-PPBEE-Y5XMX";var i=document.currentScript||document.getElementsByTagName("script")[0],o=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!o)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),i.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="iwsjdkfydfys62fb22ia-f-f631847b4-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,o={"ak.v":"39","ak.cp":"1436694","ak.ai":parseInt("881505",10),"ak.ol":"0","ak.cr":35,"ak.ipv":4,"ak.proto":"h2","ak.rid":"e7ca926","ak.r":42862,"ak.a2":n,"ak.m":"b","ak.n":"ff","ak.bpcip":"69.164.145.0","ak.cport":57734,"ak.gh":"184.25.112.15","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1755436688","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==rjoEPtnpKSGVIif0vNGjIqh2vKLD3//VtYVXXu8Z6PWud7GnjwRQNrJ2qcQhN8ZPEWJnZF0B4tjRKA1BtUaQxVdNkfo6Fw4bJFn5STSqQpO0WFnbzbynAfvPbJDnAOPBBL33XdRanlHElwjp1RZ5/ICbvgV7KIYaXGUoknNzkfGKjl1ItX0vX8zFVLCOJFXwGqCnm2q/EiLgskxAzHHuentK0k2NZmCx3aG9kWUzcQkBJsiXG/V+Q9SMErsxGrL5K4rNXusMTZ/wistRIyoRCYeN5B59trnfl8EItdRQKaBxNeTlsyVCgljbzFNTh8qo7SGzQJvM2EyCnVQcxev13e7xMuwSJKHMeA7EJCl+WTYs/pzfjoB0v5LWwA/WDTcGXqztY53JpkoW9neazyhcIJ6LvhErTjVLbBE6Y43X1Eg=","ak.pv":"28","ak.dpoabenc":"","ak.tf":i};if(""!==t)o["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))o["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(o)},rv:function(){var e=["ak.bpcip","ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:o,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script><link href="https://s.go-mpulse.net/boomerang/9CM6M-GFRXS-H84EX-PPBEE-Y5XMX" rel="preload" as="script"><script id="boomr-scr-as" src="https://s.go-mpulse.net/boomerang/9CM6M-GFRXS-H84EX-PPBEE-Y5XMX" async=""></script><link type="text/css" rel="stylesheet" charset="UTF-8" href="https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.MOhKAPSS1-s.L.F4.O/am=gMA/d=0/rs=AN8SPfoT-dXTdPTRYQlo91QfUWPUz7dIvA/m=el_main_css"><script type="text/javascript" charset="UTF-8" src="https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.en_US.La1ZHVMN3q8.O/am=AAAE/d=1/exm=el_conf/ed=1/rs=AN8SPfqdQVymTA-PVfsV3ztTkrS5GbnPiQ/m=el_main"></script></head>
+  <body class="path-node not-front node-page node-page--node-type-page" id="top" style="position: relative; min-height: 100%; top: 0px;">
+    
+<div class="c-skiplinks">
+  <a href="#main-content" class="c-skiplinks__link u-visually-hidden u-focusable">Skip to main content</a>
+</div>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTKX5Z72"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+
+
+
+<div class="site public">
+  <div class="mobile-toggle-buttons">
+    
+<span class="usa-tooltip"><button class="c-button button--large-font-toggle usa-tooltip__trigger" data-position="left" aria-label="Toggle Larger Font" aria-pressed="false" aria-describedby="tooltip-839655" tabindex="0" data-once="large-font-toggle">
+              <i class="fa fa-font"></i>
+      </button><span class="usa-tooltip__body" id="tooltip-839655" role="tooltip" aria-hidden="true">Toggle between default and larger font</span></span>
+
+    
+<span class="usa-tooltip"><b
+8">Immunization Rates</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/lead/data.htm" class="c-menu__link" data-drupal-link-system-path="node/3501">Lead Poisoning, Childhood</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/stats/life-expectancy.htm" class="c-menu__link" data-drupal-link-system-path="node/5098">Life Expectancy</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/stats/local-data.htm" class="c-menu__link" data-drupal-link-system-path="node/5099">Local Data</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/stats/marriages.htm" class="c-menu__link" data-drupal-link-system-path="node/5102">Marriages / Divorces</a>
+                        </li>
+                                                                                                                  
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/legislative/data.htm" class="is-primary c-menu__link" data-drupal-link-system-path="node/3575">Medicaid / BadgerCare Plus</a>
+                        </li>
+                                                                                                                  
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/stats/mental-health.htm" class="is-primary c-menu__link" data-drupal-link-system-path="node/41577">Mental Health Statistics</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/occupational-health/data.htm" class="c-menu__link" data-drupal-link-system-path="node/4060">Occupational Health &amp; Safety</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/stats/prams/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/645">PRAMS (Pregnancy Risk Assessment Monitoring System)</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/stats/dhs-reporting.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/115">Reporting Data to DHS</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/disease/respiratory-data.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/80081">Respiratory Virus Data</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/std/data.htm" class="c-menu__link" data-drupal-link-system-path="node/5344">Sexually Transmitted Diseases</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/stats/aoda.htm" class="c-menu__link" data-drupal-link-system-path="node/5060">Substance Use</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/wish/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/5707">WISH (Wisconsin Interactive Statistics on Health) Query System</a>
+                        </li>
+               </ul>
+       </div>
+       </div>
+       </div>
+      
+              </li>
+                                                                                                                                              
+      
+      
+      <li class="c-menu__item usa-nav__primary-item has-subnav is-expanded">
+                            <button type="button" class="c-menu__link js-top-level has-subnav is-expanded usa-nav__link usa-accordion__button" aria-expanded="false" aria-controls="extended-mega-nav-section-substance-use-disorders-21"><span>Diseases &amp; Conditions</span></button>
+                  
+      <div id="extended-mega-nav-section-substance-use-disorders-21" class="usa-nav__submenu usa-megamenu" hidden="">
+      <div class="grid-row">
+      <div class="usa-col">
+      <ul class="usa-nav__submenu-list">
+                                                                                        
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/disease/a-z.htm" class="c-menu__link" data-drupal-link-system-path="node/34656">A-Z Listing of Topics</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/disease/childhood-communicable-diseases.htm" class="c-menu__link" data-drupal-link-system-path="node/29216">Childhood Communicable Diseases</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/disease/chronic-disease.htm" class="c-menu__link" data-drupal-link-system-path="node/2603">Chronic Disease Prevention</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/covid-19/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/41804">COVID-19</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/disease/prevention.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/138">Disease Prevention</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/disease/reporting.htm" class="c-menu__link" data-drupal-link-system-path="node/64550">Disease Reporting</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/fight-bite/index.htm" class="c-menu__link" data-drupal-link-system-path="node/34801">Fight the Bite!</a>
+   
+                                        
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/immunization/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/140">Immunization</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/ips/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/744">Individual Placement and Support</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/injury-prevention/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/3469">Injury and Violence Prevention</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/lead/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/18033">Lead Poisoning Prevention</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/lgbthealth/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/627">LGBTQ Health</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/prevention-healthy-living/maternal-and-child-health.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/637">Maternal and Child Health</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/mh/phlmhindex.htm" class="c-menu__link" data-drupal-link-system-path="node/16249">Mental Health</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/nutrition/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/660">Nutrition and Food Assistance</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/physical-activity/index.htm" class="c-menu__link" data-drupal-link-system-path="node/4147">Nutrition and Physical Activity</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/occupational-health/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/4061">Occupational Health</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/oral-health/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/669">Oral Health Program</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/peer-services/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/36659">Peer Services</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/real-talks/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/74703">Real Talks Wisconsin: Change the Conversation on Substance Use</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/international/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/630">Refugee Health Program</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/resilient/index.htm" class="c-menu__link" data-drupal-link-system-path="node/43772">Resilient Wisconsin</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/small-talks/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/42162">Small Talks: How WI Prevents Underage Drinking</a>
+                        </li>
+                                                                                    
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item">
+                              <a href="/aoda/phlsasindex.htm" class="c-menu__link" data-drupal-link-system-path="node/16257">Substance Use</a>
+                        </li>
+                                                                                                                                        
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/prevent-suicide/index.htm" class="is-primary c-menu__link is-collapsed" data-drupal-link-system-path="node/40135">Suicide Prevention</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/sr/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/33104">Supervised Release</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/tobaccoischanging/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/31845">Tobacco is Changing</a>
+                        </li>
+                                                                                                          
+      
+      
+      <li class="c-menu__item usa-nav__submenu-item is-collapsed">
+                              <a href="/statehealthplan/index.htm" class="c-menu__link is-collapsed" data-drupal-link-system-path="node/25967">Wisconsin State Health Plan</a>
+                        </li>
+               </ul>
+       </div>
+       </div>
+       </div>
+      
+              </li>
+
+ href="#">
+                                      <span lang="my" xml:lang="my">
+                      <strong>ဗမာစာ</strong> (Myanmar (Burmese))
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="pa" xml:lang="pa">
+                      <strong>ਪੰਜਾਬੀ</strong> (Punjabi)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="ps" xml:lang="ps">
+                      <strong>پښتو</strong> (Pashto)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="ru" xml:lang="ru">
+                      <strong>Русский</strong> (Russian)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="rw" xml:lang="rw">
+                      <strong>Kinyarwanda</strong> (Kinyarwanda)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="so" xml:lang="so">
+                      <strong>Soomaaliga</strong> (Somali)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="sq" xml:lang="sq">
+                      <strong>Shqip</strong> (Albanian)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="sw" xml:lang="sw">
+                      <strong>Kiswahili</strong> (Swahili)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="uk" xml:lang="uk">
+                      <strong>Українська</strong> (Ukrainian)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="ur" xml:lang="ur">
+                      <strong>اردو</strong> (Urdu)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="vi" xml:lang="vi">
+                      <strong>Tiếng Việt</strong> (Vietnamese)
+                    </span>
+                                  </a>
+              </li>
+                          <li class="usa-language__submenu-item">
+                <a href="#">
+                                      <span lang="zh-CN" xml:lang="zh-CN">
+                      <strong>简体中文</strong> (Chinese (Simplified))
+                    </span>
+                                  </a>
+              </li>
+                                  </ul>
+              </li>
+    </ul>
+  </div>
+
+  
+  
+  
+
+
+
+
+
+         
+      
+</header>
+
+ </div>
+
+    
+    
+
+  
+        
+
+
+<div class="l-breadcrumb">
+          
+
+
+
+
+
+
+
+  
+  
+    
+
+  
+              
+<nav aria-label="Breadcrumbs" class="usa-breadcrumb  usa-breadcrumb--wrap" role="navigation">
+    <div class="grid-container grid-container-widescreen">
+    <ol class="usa-breadcrumb__list">
+                      <li class="usa-breadcrumb__list-item">
+          <a class="usa-breadcrumb__link" href="/">
+            <span>Home</span>
+          </a>
+        </li>
+                              <li class="usa-breadcrumb__list-item">
+          <a class="usa-breadcrumb__link" href="/health-care-coverage/index.htm">
+            <span>Health Care &amp; Coverage</span>
+          </a>
+        </li>
+                              <li class="usa-breadcrumb__list-item">
+          <a class="usa-breadcrumb__link" href="/badgercareplus/index.htm">
+            <span>BadgerCare Plus</span>
+          </a>
+        </li>
+                              <li class="usa-breadcrumb__list-item usa-current" aria-current="page">
+          <span>
+            BadgerCare Plus: Covered Services and Copays
+          </span>
+        </li>
+                  </ol>
+  </div>
+</nav>
+
+  
+  
+  
+  
+
+      </div>
+
+  
+      
+  
+      
+  
+  <main id="main-content">
+            
+
+
+    
+        
+        
+<div class="grid-container grid-container-widescreen">
+    
+  <div class="c-page-layout  c-page-layout--left ">
+
+          <aside class="c-page-layout__left" aria-label="section navigation sidebar">
+                
+
+
+
+
+  <div class="usa-overlay--sidenav c-mobile-sidenav__overlay"></div>
+<div id="block-sidebar-nav-main" class="c-mobile-sidenav">
+          <button class="c-mobile-sidenav__button" type="button" aria-expanded="false" aria-controls="drawer-section-menu-adrc" aria-label="Open section menu"></button>
+    <div class="c-mobile-sidenav__drawer" id="drawer-section-menu-adrc">
+                  
+<nav class="sidenav-wrapper" aria-label="Secondary navigation">
+
+
+                                <ul class="usa-sidenav usa-sidenav--section-main">
+                    
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/index.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/1978">BadgerCare Plus: Home</a>
+
+              </li>
+                
+      
+                                    
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/forwardhealth/apply.htm" class="is-primary usa-sidenav__link" data-drupal-link-system-path="node/28105">Apply for Benefits</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/publications.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/1979">Forms and Publications</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/faq.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/79981">BadgerCare Plus FAQs</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/enrolldata.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/1976">Enrollment Data</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/library/collection/p-13040" class="usa-sidenav__link" data-drupal-link-system-path="library/collection/p-13040">HIPAA Privacy Information</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/member-info.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/34119">Member Information</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/fpl.htm" class="usa-sidenav__link" data-drupal-link-system-path="node/1977">Monthly Income Limits</a>
+
+              </li>
+                
+      
+      
+      
+      
+      <li class="usa-sidenav__item">
+                <a href="/badgercareplus/contacts.htm
+"VIpgJd-ZVi9od-l4eHX-hSRGPd" href="https://translate.google.com" target="_blank"><img src="https://www.gstatic.com/images/branding/googlelogo/1x/googlelogo_color_42x16dp.png" width="37px" height="14px" style="padding-right: 3px" alt="Google Translate">Translate</a></span></div></div>
+                            <div>
+                
+
+
+
+
+
+  <div id="block-sitebranding" class="usa-logo c-block">
+
+  
+  
+    
+
+  
+      
+    
+          
+<span class="c-site-slogan">Protecting and promoting the health and safety of the people of Wisconsin</span>
+      
+  
+  
+  </div>
+
+
+
+
+
+              </div>
+            </div>
+                                  </div>
+          <div class="usa-footer__contact-links tablet:grid-col-auto desktop:grid-col-5">
+                  
+              
+
+<div class="usa-footer__social-links">
+  <div class="grid-row">
+    <h2 class="grid-col-auto c-social-heading">Connect with DHS</h2>
+  </div>
+  <div class="grid-row">
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="https://www.facebook.com/DHSWI/" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/facebook.svg" alt="Facebook" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="https://www.instagram.com/dhs.wi/" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/instagram.svg" alt="Instagram" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="http://twitter.com/DHSWI" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/twitter.svg" alt="Twitter" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="https://www.youtube.com/user/dhswi" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/youtube.svg" alt="YouTube" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="https://www.linkedin.com/company/wisconsin-department-of-health-services" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/linkedin.svg" alt="LinkedIn" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="/news/rss.xml" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/rss_feed.svg" alt="RSS" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+      <div class="grid-col-auto">
+                        <a class="usa-social-link" href="/aboutdhs/alerts.htm" target="_blank">
+        <img class="usa-social-link__icon" src="/themes/custom/wisdhs/dist/images/placeholder.svg" data-src="/themes/custom/wisdhs/dist/images/usa-icons/mail.svg" alt="Mail" width="40" height="46" data-once="footer">
+      </a>
+    </div>
+    </div>
+</div>
+
+
+                          </div>
+        </div>
+          </div>
+  </div>
+  </footer>
+</div>
+
+        </div>
+</div>
+
+  </div>
+
+    
+          
+
+
+<a href="#top" class="c-back-to-top" title="Back to top" aria-hidden="true" tabindex="-1">
+  <svg class="c-icon c-icon--back-to-top" role="img"><title>Back to top</title><use href="/themes/custom/wisdhs/dist/images/sprite.artifact.svg#angle-up"></use></svg></a>
+        <script src="/sites/default/files/js/js_BgNFJRcjg_JzAp5MP9DppLDd3ODsqHSZIRULJa1Gs-g.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=wisdhs&amp;include=eJx1jmEKwjAMhS8k6zk8gP4taRtrXNaMJk53eyuuggMhhLwvL-Th05jK6FK9z8ADfuQhi2RGb5Bdbm2vB7jB8xdOhwdpuqoLEEdv0mruKLME4K4mCdTOlBIWWDbqm0eVLqvb6e9-e1ahKIOh24NunO-BKTolQ5rmKgtCAV6NonZLxUQVo7k--CTtqmVi0Gt3LS2geIpStkzHNurf7cmIydbzm78AfW2IRw"></script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script src="https://siteimproveanalytics.com/js/siteanalyze_6136576.js" async=""></script>
+<script src="/sites/default/files/js/js_p-JtH5KJaGIJLPkC58yie8ofst_Ehx_ye8SBeuSV3dI.js?scope=footer&amp;delta=3&amp;language=en&amp;theme=wisdhs&amp;include=eJx1jmEKwjAMhS8k6zk8gP4taRtrXNaMJk53eyuuggMhhLwvL-Th05jK6FK9z8ADfuQhi2RGb5Bdbm2vB7jB8xdOhwdpuqoLEEdv0mruKLME4K4mCdTOlBIWWDbqm0eVLqvb6e9-e1ahKIOh24NunO-BKTolQ5rmKgtCAV6NonZLxUQVo7k--CTtqmVi0Gt3LS2geIpStkzHNurf7cmIydbzm78AfW2IRw"></script>
+
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"NRJS-dd458ee62a262e06626","applicationID":"708311829","transactionName":"NFYEMBRXX0MHUhVQCg0cJREVQl5dSVQPTQwXSkgKCVJUHgVQD1YLClAHCFxGUFcD","queueTime":7,"applicationTime":731,"atts":"GBETRlxNTBxEUEMDHh5O","errorBeacon":"bam.nr-data.net","agent":""}</script>
+
+  
+
+<div id="goog-gt-tt" class="VIpgJd-yAWNEb-L7lbkb skiptranslate" style="border-radius: 12px; margin: 0 0 0 -23px; padding: 0; font-family: 'Google Sans', Arial, sans-serif;" data-id=""><div id="goog-gt-vt" class="VIpgJd-yAWNEb-hvhgNd"><div class="VIpgJd-yAWNEb-hvhgNd-Ud7fr"><img src="https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg" width="24" height="24" alt=""><div class=" VIpgJd-yAWNEb-hvhgNd-IuizWc-i3jM8c " dir="ltr">Original text</div></div><div class="VIpgJd-yAWNEb-hvhgNd-k77Iif"><div id="goog-gt-original-text" class="VIpgJd-yAWNEb-nVMfcd-fmcmS VIpgJd-yAWNEb-hvhgNd-axAV1"></div></div><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid ltr"><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid-B7I4Od ltr" dir="ltr"><div class="VIpgJd-yAWNEb-hvhgNd-UTujCb">Rate this translation</div><div class="VIpgJd-yAWNEb-hvhgNd-eO9mKe">Your feedback will be used to help improve Google Translate</div></div><div class="VIpgJd-yAWNEb-hvhgNd-xgov5 ltr"><button id="goog-gt-thumbUpButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Good translation" aria-label="Good translation" aria-pressed="false"><span id="goog-gt-thumbUpIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7H2v13h16c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM7 18H4V9h3v9zm14-7l-3 7H9V8l4.34-4.34L12 9h9v2z"></path></svg></span><span id="goog-gt-thumbUpIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7v13h11c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM5 7H1v13h4V7z"></path></svg></span></button><button id="goog-gt-thumbDownButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Poor translation" aria-label="Poor translation" aria-pressed="false"><span id="goog-gt-thumbDownIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7h5V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zM17 6h3v9h-3V6zM3 13l3-7h9v10l-4.34 4.34L12 15H3v-2z"></path></svg></span><span id="goog-gt-thumbDownIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0

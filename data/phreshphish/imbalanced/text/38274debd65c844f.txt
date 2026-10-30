@@ -1,0 +1,34 @@
+<title>New User Registration</title>
+<script type="text/javascript" src="/cpl/ruxitagentjs_ICA7NVfqrux_10319250807130352.js" data-dtconfig="app=aacadea08727dadc|owasp=1|featureHash=ICA7NVfqrux|rdnt=1|uxrgce=1|cuc=k0r04eyk|mel=100000|expw=1|dpvc=1|lastModification=1754940504967|postfix=k0r04eyk|tp=500,50,0|srbbv=2|agentUri=/cpl/ruxitagentjs_ICA7NVfqrux_10319250807130352.js|reportUrl=/cpl/rb_bf89598pmg|rid=RID_212522615|rpid=1511478824|domain=mycno.com"></script>
+<form action="/cpl/public/register" method="post" id="registrationForm">
+    <input type="text" class="form-control" id="firstName" placeholder="First Name" maxlength="50" autofocus="" name="name.given" value="">
+    <input type="text" class="form-control" id="lastName" placeholder="Last Name" maxlength="50" autofocus="" name="name.family" value="">
+    <input type="tel" class="form-control" id="mobilePhone" placeholder="###-###-####" maxlength="12" autofocus="" onkeyup="if (!window.__cfRLUnblockHandlers) return false; formatMobileNumber(this)" name="mobilePhone" value="">
+    <input type="email" class="form-control" id="username" placeholder="Email" maxlength="100" autofocus="" name="username" value="">
+    <input type="email" class="form-control" id="email" placeholder="Email" maxlength="100" autofocus="" name="email" value="">
+    <input type="password" class="form-control" id="password" placeholder="Password" autofocus="" name="password" value="">
+    <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm Password" autofocus="" name="confirmPassword" value="">
+    <a href="https://www.bankerslife.com/privacy-center/website-privacy-policy/">here</a>
+    <a href="https://washingtonnational.com/privacy-policy/">here</a>
+    <input type="checkbox" style="display: none" onclick="if (!window.__cfRLUnblockHandlers) return false; toggleSecret(event, this)">
+    <input type="checkbox" style="display: none" onclick="if (!window.__cfRLUnblockHandlers) return false; toggleSecret(event, this)">
+</form>
+<p class="terms"><strong><span class="terms-strong">Payment Transactions</span></strong></p>
+<p class="terms"><span class="terms-font-style">COMPANY may make available to its policyholders the ability to make payments in connection with certain COMPANY products through its websites or a third-party service provider. If you wish to make a payment transaction, you may be asked to supply certain relevant information such as credit card number, its expiration date, or your bank account number, billing address, or financial institution routing number depending upon the capability of the COMPANY websites and/or the payment processing methods made available.</span></p>
+<p class="terms"><span class="terms-font-style">By using the Site for transactions or payments, you agree to the following transaction and payment terms and conditions.</span></p>
+<p class="terms"><span class="terms-font-style">COMPANY may use a third-party to complete the transaction requested by you.  COMPANY and the third-party will use reasonable efforts to process all transactions in conformance with the information provided by you. Neither COMPANY nor the third-party shall have any liability for incomplete or erroneous transactions caused by your provision of inaccurate information, your lack of sufficient funds or credit, by misuse of your password or for circumstances not subject to the COMPANY’S or third-party’s control. You agree that if this transaction is unable to be completed for any reason whatsoever COMPANY is released from any and all liability of whatever nature, including with respect to any forfeiture of insurance arising out of the nonpayment. COMPANY and the third-party reserve the right not to process any transaction which COMPANY or business partner, in their sole discretion, believe may be erroneous, unauthorized, or otherwise invalid. Your use of this Site is with the understanding that COMPANY may provide and transmit your information to business partner to complete the processing of your transaction request. Except to the extent necessary to process a transaction, COMPANY endeavors to use is best efforts to maintain the confidentiality of all information provided by you.</span></p>
+<p class="terms"><strong><span class="terms-strong">Privacy Policy</span></strong></p>
+<p class="terms"><span class="terms-font-style">Your use of the Site is also governed by Our Privacy Policy. The COMPANY'S Privacy Policy is incorporated by reference into these Terms and Conditions. Please access our Privacy Policy for Bankers Life <a href="https://www.bankerslife.com/privacy-center/website-privacy-policy/">here</a> and for Washington National <a href="https://washingtonnational.com/privacy-policy/">here</a>.</span></p>
+<div class="form-check">
+    <input type="checkbox" class="form-check-input" id="termsConsent" value="checked" name="termsConsent"><input type="hidden" name="_termsConsent" value="on">
+    <label class="form-check-label required" for="termsConsent"> I accept the Terms and Conditions </label>
+    <div class="alert alert-danger" style="display:none;" id="termsConsent-error"></div>
+</div>
+<input type="hidden" id="id" name="id" value="">
+<input type="button" class="btn btn-secondary" value="Reset" onclick="if (!window.__cfRLUnblockHandlers) return false; this.form.reset();clearForm();">
+<input type="submit" class="btn btn-primary" value="Continue" id="submit" onclick="if (!window.__cfRLUnblockHandlers) return false; return validateForm();">
+<script type="text/javascript">
+    var passwordPatternStr = "^(?:(?=(?:.*[~!@#\\$%\\^\u0026\\*\\(\\)\\-_=\\+\\[\\]\\{\\}\\|;:,\\.<>\\\/\\?]){1,})(?=(?:.*[0123456789]){1,})(?=(?:.*[ABCDEFGHIJKLMNOPQRSTUVWXYZ]){1,})(?=(?:.*[abcdefghijklmnopqrstuvwxyz]){1,}))(?!.*(.)\\1{2,}).{8,255}$";
+    var passwordPolicyMessage = "<ul>\n\t<li>Password must be between 8 and 255 characters<\/li>\n\t<li>Password cannot have more than 2 repeated characters<\/li>\n\t<li>Password must have a minimum of 5 unique characters<\/li>\n\t<li>Password must have at least 1 of the following characters: ~!@#$%^\u0026*()-_=+[]{}|;:,.<>\/?<\/li>\n\t<li>Password must have at least 1 of the following characters: 0123456789<\/li>\n\t<li>Password must have at least 1 of the following characters: ABCDEFGHIJKLMNOPQRSTUVWXYZ<\/li>\n\t<li>Password must have at least 1 of the following characters: abcdefghijklmnopqrstuvwxyz<\/li>\n<\/ul>\n";
+    var passwordPattern = /^(?:(?=(?:.*[~!@#\$%\^&\*\(\)\-_=\+\[\]\{\}\|;:,\.<>\/\?]){1,})(?=(?:.*[0123456789]){1,})(?=(?:.*[ABCDEFGHIJKLMNOPQRSTUVWXYZ]){1,})(?=(?:.*[abcdefghijklmnopqrstuvwxyz]){1,}))(?!.*(.)\1{2,}).{8,255}$/;
+</script>

@@ -1,0 +1,235 @@
+<html><head>
+<link rel="shortcut icon" href="/ins.ico">
+<title>InterCommerce Network Services - Home</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link rel="stylesheet" href="global.css" type="text/css">
+<link href="webcws/includes2/modal.css" rel="stylesheet" type="text/css">
+<script language="JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+// privacy-policy
+const closeModal = () => { 
+    const Modal = document.querySelector(".modal")
+    
+    Modal.classList.add("agree")
+}
+
+//-->
+</script>
+<script>
+document.onkeydown = (e) => {
+    if (e.key == 123) {
+        e.preventDefault();
+    }
+    if (e.ctrlKey && e.shiftKey && e.key == 'I') {
+        e.preventDefault();
+    }
+    if (e.ctrlKey && e.shiftKey && e.key == 'C') {
+        e.preventDefault();
+    }
+    if (e.ctrlKey && e.shiftKey && e.key == 'J') {
+        e.preventDefault();
+    }
+    if (e.ctrlKey && e.key == 'U' && e.target.closest('.modal')) {
+        e.preventDefault();
+    }
+};
+
+document.addEventListener('contextmenu', function(e) {
+    if (e.target.closest('.modal')) {
+        e.preventDefault();
+    }
+});
+</script>
+
+    <style type="text/css">
+        .style1
+        {
+            height: 17px;
+        }
+    </style>
+
+</head>
+
+<body bgcolor="#666666" text="#000000" onload="MM_preloadImages('Images/nav-home_2.gif','Images/nav-msgboard_2.gif','Images/nav-contact_2.gif','Images/login-reg_2.gif','Images/login-pwd_2.gif','Images/nav-iccustoms_2.gif','Images/nav-cservice_2.gif','Images/nav-aboutus_2.gif','Images/nav-products_2.gif','Images/nav-services_2.gif')">
+<table width="650" border="0" cellspacing="0" cellpadding="0" align="center" height="1000">
+    <tbody><tr> 
+        <td colspan="8" height="1" bgcolor="#333333"><img src="Images/spacer.gif" width="1" height="1"></td>
+    </tr>
+    <tr> 
+        <td bgcolor="#333333" width="1" rowspan="34"><img src="Images/spacer.gif" width="1" height="1"> 
+        </td>
+        <td bgcolor="#FFFFFF" height="61" colspan="6"> 
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tbody><tr> 
+                    <td width="48%"><img src="Images/INS-logo.jpg" width="299" height="80"></td>
+                    <td width="52%" valign="bottom" align="right">&nbsp;</td>
+                </tr>
+            </tbody></table>
+        </td>
+        <td bgcolor="#333333" width="1" rowspan="34"><img src="Images/spacer.gif" width="1" height="1"></td>
+    </tr>
+    <tr> 
+        <td bgcolor="#DBDBDB" bordercolor="#FFFFFF" height="1" colspan="6" background="Images/dot_H.gif"><img src="Images/spacer.gif" width="1" height="1"><img src="Images/spacer.gif" width="1" height="1"></td>
+    </tr>
+    <tr> 
+        <td bgcolor="#DBDBDB" bordercolor="#FFFFFF" height="12" colspan="6">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#DBDBDB" bordercolor="#FFFFFF" height="1" colspan="6" background="Images/dot_H.gif"><img src="Images/spacer.gif" width="1" height="1"></td>
+    </tr>
+    <tr> 
+        <td bgcolor="#999999" bordercolor="#FFFFFF" height="100" rowspan="4" width="170"> 
+            <table width="94" border="0" cellspacing="0" cellpadding="1" height="100" align="center">
+                <tbody><tr> 
+                    <td bgcolor="#666666"> 
+                        <table width="84" height="100" border="0" cellpadding="0" cellspacing="0">
+                            <tbody><tr> 
+                                <td align="center" valign="middle" height="100"> <table width="66" border="0" cellspacing="0" cellpadding="0" bgcolor="#E5E5E5">
+                            <tbody><tr> 
+                                <td height="21" valign="top"><a href="/Login.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image16','','Images/nav-home_2.gif',1)"><img name="Image16" border="0" src="Images/nav-home_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <tr> 
+                                <td height="21" valign="top"><a href="aboutus.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image17','','Images/nav-aboutus_2.gif',1)"><img name="Image17" border="0" src="Images/nav-aboutus_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <tr> 
+                                <td height="21" valign="top"><a href="../products.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image18','','Images/nav-products_2.gif',1)"><img name="Image18" border="0" src="Images/nav-products_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <tr> 
+                                <td height="21" valign="top"><a href="../services.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image19','','Images/nav-services_2.gif',1)"><img name="Image19" border="0" src="Images/nav-services_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <tr> 
+                                <td valign="top" height="21"><a href="ICCustoms/download_area.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image241','','Images/nav-iccustoms_2.gif',1)"><img name="Image241" border="0" src="Images/nav-iccustoms_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <tr> 
+                                <td valign="top" height="21"><a href="../clientservice.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image201','','Images/nav-cservice_2.gif',1)"><img name="Image201" border="0" src="Images/nav-cservice_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                            <!--
+							Carie 06282024: As per sir ernest, hide this message board because the details is not correct
+							<tr> 
+                                <td valign="top" height="21"><a href="../msgboard.asp" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image211','','Images/nav-msgboard_2.gif',1)"><img name="Image211" border="0" src="Images/nav-msgboard_1.gif" width="131" height="20"></a></td>
+                            </tr>
+							-->
+                            <tr> 
+                                <td valign="top" height="2"><a href="../contact.asp" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image221','','Images/nav-contact_2.gif',1)"><img name="Image221" border="0" src="Images/nav-contact_1.gif" width="131" height="20"></a></td>
+                            </tr>
+                        </tbody></table>
+                    </td>
+                </tr>
+            </tbody></table>
+                    </td>
+                </tr>
+            </tbody></table>
+        </td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" colspan="3">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+  
+      </div>-->
+            </div>
+    
+    
+        </div></td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td bgcolor="#FFFFFF" height="12" width="16">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="195">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="8">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="219">&nbsp;</td>
+        <td bgcolor="#FFFFFF" height="12" width="17">&nbsp;</td>
+    </tr>
+    <tr> 
+        <td colspan="8" height="1" bgcolor="#333333"><img src="Images/spacer.gif" width="1" height="1"></td>
+    </tr>
+    <tr> 
+        <td colspan="8" height="10" bgcolor="#333333"> 
+            <table width="100%" border="0" cellspacing="0" cellpadding="4">
+                <tbody><tr> 
+                    
+<td height="1"><font size="1"><a class="btmlink" href="..\home.asp">[Home]</a>&nbsp; 
+  <a class="btmlink" href="..\aboutus.asp">[About Us]</a>&nbsp; <a class="btmlink" href="..\products.asp">[Products]</a>&nbsp; <a class="btmlink" href="..\services.asp">[Services]</a>&nbsp; 
+  <a class="btmlink" href="..\clientservice.asp">[Client Service]</a>&nbsp; <a class="btmlink" href="..\careers.asp">[Careers]</a>&nbsp; 
+  <!--<a class="btmlink" href="..\msgboard.asp">[Message Board]</a>&nbsp;--> <a class="btmlink" href="../ICCustoms/">[IC.Customs]</a>&nbsp; <a class="btmlink" href="..\contact.asp">[Contact 
+  Us]</a></font></td>
+
+                </tr>
+            </tbody></table></td>
+    </tr>
+</tbody></table>
+<div class="modal">
+    <div class="modal-container">
+        <div class="modal-container-head">
+            <p>Privacy Policy</p>
+        </div>
+        <div class="modal-container-content">
+            <div>
+                
+                <p>
+                    I hereby authorize InterCommerce Network Services, Inc. (INS) to collect and process the data I have provided herein for the purpose of consummating my transactions with government trade regulatory agencies, e.g., the Bureau of Customs, the Philippine Economic Zone Authority, the Board of Investments, the Freeport Zone Authority, the Department of Agriculture including the Bureau of Animal Industry, the Bureau of Fisheries and Aquatic Resources, the Bureau of Plant Industry, National Meat Inspection Service, and other third parties, thru the value-added services of INS, as well as the use of other services provided by INS.</p>
+                <p>
+                    I understand that my personal data is protected in accordance with the Data Privacy Act of the Philippines (Republic Act No. 10173) and that INS will handle my data with utmost care and in compliance with applicable data protection laws. I acknowledge that INS may share my data with authorized third parties, such as government trade regulatory agencies, for the purpose of facilitating my transactions and providing value-added services.</p>
+            </div>
+        </div>
+        <div class="modal-container-footer">
+            <button onclick="closeModal()">I Agree</button>
+        </div>
+    </div>
+<div>
+
+
+</div></div></body></html>

@@ -1,0 +1,101 @@
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://service.force.com/embeddedservice/ https://cdn.content.aws-dev2-uswest2.aws.sfdc.cl/ https://cdn.content.aws-prod1-useast1.aws.sfdc.cl/ https://payments.salesforce.com/ https://js.stripe.com/ https://www.paypal.com/sdk/js https://checkoutshopper-live.adyen.com/ https://checkoutshopper-test.adyen.com/ https://pal-test.adyen.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://pay.google.com import: blob: https://uip.canary.lwc.dev https://consolidated/sfsites/c/cms/media/MCP3QWLVVW5FGBPOYDFL3QHZSUZY https://tagmanager.google.com https://stats.g.doubleclick.net https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://edge.fullstory.com https://rs.fullstory.com https://cir-api.c1nacloud.com https://*.walkme.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com; object-src 'self' www.google.com; style-src 'self' 'unsafe-inline' https://service.force.com/embeddedservice/ https://fonts.googleapis.com/css2 https://fonts.googleapis.com/css https://checkoutshopper-live.adyen.com/ https://checkoutshopper-test.adyen.com/ blob: https://cona.lightning.force.com https://cona.file.force.comundefined https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.salesforce.com https://cona.file.force.com https://cona.my.site.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://cona.my.salesforce-scrt.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com; img-src 'self' data: blob: https://cona.my.salesforce.com https://cona.file.force.com https://img.youtube.com https://i.ytimg.com https://i.vimeocdn.com https://login.salesforce.com/icons/ https://payments.salesforce.com/icons/ https://cdn.content.aws-prod1-useast1.aws.sfdc.cl/icons/ https://cdn.content.aws-dev2-uswest2.aws.sfdc.cl/icons/ https://*.adyen.com https://www.sandbox.paypal.com https://www.paypal.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://www.gstatic.com https://usa324.sfdc-yfeipo.salesforce.com/icons/ https://cona.lightning.force.com https://cona.file.force.comundefined https://apple-resources.s3.amazonaws.com https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.site.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://play.google.com https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://cona.my.salesforce-scrt.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com; media-src 'self' blob: https://cona.lightning.force.com https://cona.file.force.comundefined https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.salesforce.com https://cona.file.force.com https://cona.my.site.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://cona.my.salesforce-scrt.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com;  frame-src 'self' https://service.force.com/embeddedservice/ https://usa324.sfdc-yfeipo.salesforce.com https://sfdc-link-preview-staging.sfdc.sh https://sfdc-link-preview.hk.salesforce.com https://cdn.embedly.com https://www.youtube.com https://player.vimeo.com https://play.vidyard.com https://player.cloudinary.com https://fast.wistia.net https://players.brightcove.net https://s1.adis.ws https://scormanywhere.secure.force.com https://appiniummastertrial.secure.force.com https://js.stripe.com/ https://www.paypal.com https://www.sandbox.paypal.com https://checkoutshopper-live.adyen.com/ https://checkoutshopper-test.adyen.com/ https://pal-test.adyen.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://pay.google.com https://*.a.forceusercontent.com/lightningmaps/ https://*.a.forceusercontent.com https://location.force.com https://cona.file.force.com https://cona.lightning.force.com https://cona.file.force.comundefined https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.salesforce.com https://cona.my.site.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://cona.my.salesforce-scrt.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com; font-src 'self' data: https://fonts.gstatic.com/ https://cona.lightning.force.com https://cona.file.force.comundefined https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.salesforce.com https://cona.file.force.com https://cona.my.site.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://cona.my.salesforce-scrt.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com; connect-src 'self' https://www.paypal.com https://www.sandbox.paypal.com https://cona.my.salesforce-scrt.com https://fonts.googleapis.com/css2 https://payments.salesforce.com/ https://cdn.content.aws-dev2-uswest2.aws.sfdc.cl/ https://checkoutshopper-live.adyen.com/ https://checkoutshopper-test.adyen.com/ https://js.stripe.com/ https://www.google.com/recaptcha/ https://o11y.sfproxy-core1.sfdc-yfeipo.svc.sfdcfc.net/ui-telemetry https://cona.lightning.force.com https://cona.file.force.comundefined https://cona.preview.salesforce-experience.com https://cona--c.vf.force.com https://cona.my.salesforce.com https://cona.file.force.com https://cona.my.site.com https://shyrka-prod-usw2.s3.us-west-2.amazonaws.com https://*.cac1.pure.cloud wss://*.cac1.pure.cloud https://*.nr-data.net https://*.newrelic.com https://*.usw2.pure.cloud wss://*.usw2.pure.cloud https://stage.snappayglobal.com https://edge.fullstory.com https://rs.fullstory.com https://stats.g.doubleclick.net https://tagmanager.google.com https://www.google-analytics.com https://www.googletagmanager.com https://www.gstatic.com https://cir-api.c1nacloud.com https://www.snappayglobal.com https://*.live-preview.salesforce-experience.com https://api.cquotient.com https://api.cac1.pure.cloud https://*.my-coke.com https://cdn.appdynamics.com https://pdx-col.eum-appdynamics.com https://zn294isfkpuoptdjm-conacx.siteintercept.qualtrics.com https://siteintercept.qualtrics.com https://*.walkme.com http://s3.walkmeusercontent.com https://*.qualtrics.com https://*.kameleoon.io https://*.kameleoon.eu https://*.kameleoon.com https://*.signalfx.com;  ">
+<title></title>
+<script type="text/javascript">globalThis.LWR = globalThis.LWR || {};
+Object.assign(globalThis.LWR, {
+  "bootstrapModule": "@lwrjs/app-service/communities_app/module/amd/v/0_17_9",
+  "autoBoot": false,
+  "rootComponents": [
+    "webruntime/app/v/1_66_1007-256_0"
+  ],
+  "requiredModules": [
+    "lwc/v/8_16_5",
+    "@lwrjs/app-service/communities_app/module/amd/v/0_17_9"
+  ],
+  "importMappings": {
+      "@view/privacy_policy": "/webruntime/view/374dfcefce50cbff63558fd4c0248909/prod/en-US/privacy_policy_view",
+      "@view/privacy_1": "/webruntime/view/3590eb18fafe5ca58a1a5534ec651b03/prod/en-US/privacy_1_view"
+  }
+});</script>
+<script src="/webruntime/view/3f81d083a08b9dd81b623f5a5072961e/prod/en-US/aboutMyCoke_1_view"></script>
+<script src="/webruntime/view/fec98ba0b01d48eab0d35fb09cbb4f6b/prod/en-US/custom_Theme_Layout_Full_Width_1_view"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<script>var DataLayerEvents=function(){"use strict";return class{constructor(){this.resetEvents(),this._subscribers=[]}resetEvents(){this._events=new Proxy([],{set:(s,t,e)=>{const r=s[t],i=Reflect.set(s,t,e);return"length"!==t&&r!==e&&this.emitEvents(),i}})}subscribe(s){this._subscribers.find((t=>t.constructor.toString()===s.constructor.toString()))||this._subscribers.push(s)}unsubscribe(s){this._subscribers=this._subscribers.filter((t=>t!==s))}push(s){this._events.push(s)}emitEvents(){if(this._subscribers.length){const s=[...this._events];this.resetEvents(),this._subscribers.forEach((t=>{try{"function"==typeof t.next&&t.next(s)}catch(s){"function"==typeof t.error&&t.error(s)}}))}}size(){return this._events.length}}}();</script><script>window.dataLayerEvents = new DataLayerEvents();
+window.document.addEventListener('experience_interaction', (event) => {
+window.dataLayerEvents.push(event);
+});
+window.document.addEventListener('click', (event) => {
+window.dataLayerEvents.push(event);
+});
+window.ECEngmtEvtDispatchers = [];
+window.expTagMgrConfig = {};
+</script><script async="" src="/webruntime/framework/c04ada1c94/prod/o11y-event-dispatcher"></script><script async="" src="/webruntime/framework/24c5ce6126/prod/experience-web-sdk"></script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PN4M7V6X');</script>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PN4M7V6X"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>
+var grecaptchaReady = false;
+var onloadCallback = function(){ grecaptchaReady = true; };
+var verifyCallback = function(token) {
+document.dispatchEvent(new CustomEvent('grecaptchaVerified', {'detail': {response: token }}));
+};
+var errorCallback = function() {
+document.dispatchEvent(new CustomEvent('grecaptchaError'));
+};
+document.addEventListener('grecaptchaRender', function(e) {
+onloadCallback = function() {
+grecaptchaReady = true;
+grecaptcha.render(e.detail.element, {
+'sitekey': '6Ldn5CArAAAAACjJHhxJFo8cXy4-5z0iFPYJq2_O',
+'callback': verifyCallback,
+'error-callback': errorCallback,
+'size': 'invisible',
+'badge': e.detail.hasOwnProperty('badge') ? e.detail.badge : 'bottomright'
+});
+};
+if (grecaptchaReady) {
+onloadCallback();
+}
+});
+document.addEventListener('grecaptchaReset', function() {
+grecaptcha.reset();
+});
+document.addEventListener('grecaptchaExecute', function() {
+grecaptcha.execute();
+});
+</script>
+<script src="https://www.google.com/recaptcha/api.js?render=explicit&amp;onload=onloadCallback" async="" defer=""></script>
+<title>AboutMyCoke</title>
+<script id="mt_script_2096720288" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/player/resources/wmjQuery360.js"></script>
+<link href="https://cdn.walkme.com/users/e389b199a97c4de8ac54a03ffcdbf3e5/scripts/prelib-plugin-28f0f5d9-c1c7-3165-8edb-50f1cae5a765.js" rel="preload" as="script" id="wm_link0">
+<link href="https://cdn.walkme.com/player/lib/walkme_lib_20250824-170657-9ee9254c-30e5efe9.br.js" rel="preload" as="script" id="wm_link1">
+<link href="https://cdn.walkme.com/users/e389b199a97c4de8ac54a03ffcdbf3e5/walkme_config_08623c7818524b958749260c13ff4607.js" rel="preload" as="script" id="wm_link2">
+<link href="https://papi.walkme.com" rel="preconnect" id="wm_link3">
+<script id="mt_script_2102942734" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/users/e389b199a97c4de8ac54a03ffcdbf3e5/scripts/prelib-plugin-28f0f5d9-c1c7-3165-8edb-50f1cae5a765.js"></script>
+<script id="mt_script_2106079033" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/player/lib/walkme_lib_20250824-170657-9ee9254c-30e5efe9.br.js"></script>
+<script async="" src="https://cdn.walkme.com/users/e389b199a97c4de8ac54a03ffcdbf3e5/walkme_config_08623c7818524b958749260c13ff4607.js" id="mt_script_2108705457" class="walkme-to-remove"></script>
+<script async="" src="https://cdn.walkme.com/users/e389b199a97c4de8ac54a03ffcdbf3e5/data_08623c7818524b958749260c13ff4607.br.js" id="mt_script_21174218" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/13.3fb7d41b.walkme_lib.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/7.757911bd.walkme_lib.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/11.438c3f2a.walkme_lib.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/25.37a6b846.walkme_lib.js" class="walkme-to-remove"></script>
+<script async="" src="https://cdn.walkme.com/canary/deepui/0/main.js" id="mt_script_2119991436" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/30.0ff5c4cc.walkme_lib.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/24.b33eba39.walkme_lib.js" class="walkme-to-remove"></script>
+<script async="" src="https://cdn.walkme.com/deepui/p/prebuild/user/e389b199a97c4de8ac54a03ffcdbf3e5/0/08623c7818524b958749260c13ff4607/data_lang-en.js?cb=wm-deepui-um-cb" id="mt_script_2122241704" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250824-170657-9ee9254c-30e5efe9.br/53.1ca3a301.walkme_lib.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/canary/deepui/0/1.143bd5321a243cd7ede4.js" class="walkme-to-remove"></script>
+<script charset="utf-8" src="https://cdn.walkme.com/canary/deepui/0/3.143bd5321a243cd7ede4.js" class="walkme-to-remove"></script>
+<a href="/" class="logostyle" lwc-75gh833lovl="" title="myCoke Home"><div class="global-header__logo" lwc-75gh833lovl=""><img lwc-75gh833lovl="" src="/webruntime/org-asset/00b285fad5/resource/0817V0000000O7S/img/MyCoke_Logo.svg" alt="MyCoke Logo"><span class="slds-assistive-text" lwc-75gh833lovl="">myCoke Home</span></div></a>
+<button lwc-6jqnkni3avv="" class="all-buttons slds-button slds-button_outline-brand button-secondary-light button-text-large button-width-normal button-padding-small" title="" aria-label="Register Now">Register Now</button>
+<button lwc-6jqnkni3avv="" class="all-buttons slds-button slds-button_brand button-primary-light button-text-large button-width-normal button-padding-small" title="" aria-label="Sign In">Sign In</button>
+<a href="https://cona.my.site.com/mycokelogin" rel="noopener noreferrer noopener noreferrer" target="_blank"><u>login to myCoke</u></a>
+<a href="https://www.cokesolutions.com" rel="noopener noreferrer noopener noreferrer" target="_blank"><u>CokeSolutions</u></a>
+<a href="https://cokecanada.com/our-customers/new-customers" rel="noopener noreferrer noopener noreferrer" target="_blank"><u>this link</u></a>
+<a href="https://www.my-coke.com/SelfRegister" rel="noopener noreferrer noopener noreferrer" target="_blank">register now</a>
+<span class="linklight" lwc-7hkk7lh82rr="">Your information is also processed in accordance with this Bottler's Privacy Policy, which is linked to in the&nbsp;<a class="link linklight linkforceunderline" lwc-7hkk7lh82rr="" href="/privacy/?redirect=false">Privacy Policy</a></span>
+<a lwc-7hkk7lh82rr="" class="link linklight slds-m-right--large"><c-cona-b-2-b-navigation-menu-items lwc-7hkk7lh82rr="" role="none"><a href="/terms-of-use/?redirect=false">Terms &amp; Condition</a></c-cona-b-2-b-navigation-menu-items></a>
+<a lwc-7hkk7lh82rr="" class="link linklight slds-m-right--large"><c-cona-b-2-b-navigation-menu-items lwc-7hkk7lh82rr="" role="none"><a href="/privacy/?redirect=false">Privacy</a></c-cona-b-2-b-navigation-menu-items></a>

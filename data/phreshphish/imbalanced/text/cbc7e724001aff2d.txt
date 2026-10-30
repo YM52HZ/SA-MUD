@@ -1,0 +1,36 @@
+<html lang="en"><head>
+        <title>Signin</title>
+    </head>
+    <body class="cem-site no-toolbar no-toolbar mchire" id="desktop" style="opacity: 1;">
+        <div id="mchire_login">
+            <div class="mchire-login">
+                <div class="mchire-login-top">
+                    <div class="mchire-login-form">
+                        <label class="">
+                            Login with your <br> McDonald's Employee ID
+                        </label>
+                        <a href="/sso/saml/?provider=McHire">
+                            <button class="btn">Login</button>
+                        </a>
+                        <a href="/signup">
+                            Not using McHire yet?
+                        </a>
+                    </div>
+                    <div class="team-text"><a href="/login?next=/candidates/all-candidates">Paradox team login</a></div>
+                </div>
+                <div id="mchire-footer">
+                    © 2016-2025 McHire by <a href="https://www.paradox.ai/">Paradox</a>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            window.media_url = 'https://dw510c0u56cc6.cloudfront.net/media/';
+            window.static_url = 'https://dw510c0u56cc6.cloudfront.net/static/';
+            window.index_url = '/candidates/inbox';
+            window.is_staff =  0;
+            window.is_iframe =  0;
+            window.is_smashfly_theme =  0;
+        </script>
+        <input type="hidden" name="csrfmiddlewaretoken" value="lulzYP9FbmLmoiJbNT9rtyOAHHj4MBXTjqYeunKHossCeL4bLMo0EPFqL1GxmwTe">
+    </body>
+</html>

@@ -1,0 +1,73 @@
+<title>
+	PrimeroEdge School Nutrition Software
+</title>
+<div style="margin: 100px auto -50px auto; width: 300px">
+	<img src="images/PDE Official Logo.jpg" alt="Pennsylvania Department of Education" style="width: 300px">
+</div>
+<form method="post" action="./login.aspx?redirectURL=https%3a%2f%2fwww.paschoolmealsses.com%2fpos%2fposhome.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="loginform">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="pL2DRxKMdtvMpYEU/7W0SweyXM6kztpmj6e+mLCXA/sGA9lIJx25vsnVtWiUfNvXBtNg56DMb2jEf3e739DYTe+d0L75Wx51fGwLUeqPVgk2GDyT/0cPfzEj9EqgrdMhAb+I9WxRtzGt+hQllFQocMozU/2FtTGaVXy0qSIH46tSiqFiEcr+Cg6+8r66fo07ZGhTlcVPgibddVMHJrhAQVI2vnNmBJu2D0W7e4i/ZsD7Rj5VGOo05HHWzy1pCIGvjg+7luwNRWZetC2SC8AX5ZWcaRkyXtm8wnSgteca1CSCm2JqghMjPV6zEGjvMP5IkPoZeZB/VsaytTNYKQ6zpASlAEjil1kk5Npt7Sn3IMtSK67wwK531dzvaouVq5/RT7jdoKJBcPENwgh3912aD9uYYT9Tnu5MDIJnf3eIwFGe0DEkedzZajNKxhvomn8vm2pE+vJJU2PCFlNkPk6jmB4Qa4LzzTLZ0Ehf4Znatljw8OhlGAIrC1Wz7PZ4/WDwT0kOL5DTjscf/awB4qljl3YgMb83WawiJ0CfWEoX9rzIcgEACp/4cAQ/ePFv5azWVpF3J6bIGvtYfwvcD8wLGrlwkHXPqb2VfcsACjAbyyWYpyyUrRimfYn9CZ9K0mItA94dN7nHugEO6JHXuIWWu6xnUI9OBSIhLRb2UbYlB3tVd/xk2J176cjWdqueAoSiKyZmgCphM/SEKjuxRIjeeUkbHsVKOHFqm5sekA5aio+bCJgg">
+</div>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="jmwNB7PojPRvkk08hALjsuThDcu/Ymcj+UGNA4tVSe89N3TcWi1zNAWBmlBRsriplkFjovcoC2qW/1FTKCoRiE9eF8CBOUhVFTJmzxMuLG3Pqsf6QugvSqxxUGNfh3JCGPKd6VmAgK/OrkzyR738QVvtVaLyT7dl/GGKpFLYQC5TTC6XsHbJ05VmaKKtfiHneDDps1dO/ZDtdJfdpiRcfE/06fE=">
+</div>
+		<input type="hidden" name="hdnShowPreAppSection" id="hdnShowPreAppSection">
+		<div id="login" role="main">
+			<div id="logincontainer">
+				<div id="loginheader"></div>
+				<div id="loginouter">
+					<div id="logininner">
+						<div class="login-logo">
+							<img src="images/logo-banner-primeroedge.svg" alt="">
+						</div>
+						<h1 class="login-heading">Login to your account</h1>
+						<p class="login-des">Welcome ! Please enter your details.</p>
+                        <div id="divloginBoxes">
+                            <div>
+                                <label for="UserNameTextBox" class="label-bold">User Name</label>
+                                <input name="UserNameTextBox" type="text" maxlength="50" id="UserNameTextBox" class="LoginTextBox" aria-label="Please Enter Username Here" autocomplete="off" placeholder="Enter User Name" style="width:100%;">
+                                <span id="RequiredFieldValidator1" style="color:Red;color:#8f3838;visibility:hidden;">*</span>
+                            </div>
+                            <div style="margin-top: 1.5em">
+                                <label for="PasswordTextBox" class="label-bold">Password</label>
+                                <input name="PasswordTextBox" type="password" maxlength="255" id="PasswordTextBox" class="LoginTextBox" autocomplete="off" aria-label="Please Enter Password Here" placeholder="Enter Password" style="width:100%;">
+                                <span id="RequiredFieldValidator2" style="color:Red;color:#8f3838;visibility:hidden;">*</span>
+                            </div>
+                            <div id="divRequireAffirmationBeforeLogin" class="padtop20 clearfix" style="width: 230px;">
+                                <div class="divFloatLeft" style="width: 10%; margin-top: 8px;">
+                                    <label for="ckbRequireAffirmationBeforeLogin" style="display: none">Require Affirmation Before Login</label>
+                                    <span class="checkbox"><input id="ckbRequireAffirmationBeforeLogin" type="checkbox" name="ckbRequireAffirmationBeforeLogin" onchange="javascript:fnOnChangeRequireAffirmation(ckbRequireAffirmationBeforeLogin,LoginButton);"></span>
+                                </div>
+                                <div class="divFloatLeft" style="width: 90%;">
+                                    <div id="divRequireAffirmationBeforeLoginText">I have read and agree to the <a target="_blank" href="https://www.paschoolmealsses.com/TOS/PA_Security_Statement.html">PDE Certification Agreement</a>.</div>
+                                </div>
+                            </div>
+                            <div style="margin-top: 1.5em;">
+                                <div style="float: left; width: 100%">
+                                    <input type="submit" name="LoginButton" value="Sign in" id="LoginButton" disabled="disabled" class="aspNetDisabled defaultbutton">
+                                </div>
+                                <div style="float: left; width: 100%; text-align: center;">
+                                    <a id="lnkForgotPassword" class="asphl" href="javascript:__doPostBack('lnkForgotPassword','')">Forgot Password</a>
+                                </div>
+                                <div style="clear: both">
+                                </div>
+                            </div>
+							<div id="loginmessages">
+								<div id="LoginValidationSummary" class="validationsummarybox" style="color:#8F3838;display:none;">
+
+</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div id="loginfooter"></div>
+				<a href="https://www.primeroedge.com" target="_blank" rel="noopener noreferrer" class="publiclink" title="PrimeroEdge School Nutrition Software">About PrimeroEdge</a>
+			</div>
+		</div>       
+</form>

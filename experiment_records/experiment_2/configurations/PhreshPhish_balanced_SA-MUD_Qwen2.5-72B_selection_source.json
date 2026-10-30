@@ -1,0 +1,30 @@
+{
+  "state": "complete",
+  "best_k": 12,
+  "best_metrics": {
+    "k": 12,
+    "evaluated": 50,
+    "dropped": 0,
+    "tp": 20,
+    "tn": 25,
+    "fp": 0,
+    "fn": 5,
+    "accuracy": 0.9,
+    "precision": 1.0,
+    "recall": 0.8,
+    "f1": 0.8888888888888888
+  },
+  "tested_ks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "criterion": "highest F1 on 50 valid-val samples; tie smallest k",
+  "updated_at": "2026-10-08T19:24:03+08:00"
+}

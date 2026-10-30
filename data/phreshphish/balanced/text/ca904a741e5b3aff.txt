@@ -1,0 +1,765 @@
+<html lang="en-US" class="js"><head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<script async="" src="//static.olark.com/jsclient/loader.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-K3H9H5G"></script><script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v25.4 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>What is RFID - How Does RFID Work - AB&amp;R</title>
+	<link rel="canonical" href="https://abr.com/what-is-rfid-how-does-rfid-work/">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="article">
+	<meta property="og:title" content="What is RFID - How Does RFID Work - AB&amp;R">
+	<meta property="og:url" content="https://abr.com/what-is-rfid-how-does-rfid-work/">
+	<meta property="og:site_name" content="AB&amp;R">
+	<meta property="article:modified_time" content="2025-06-17T18:36:27+00:00">
+	<meta name="twitter:card" content="summary_large_image">
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://abr.com/what-is-rfid-how-does-rfid-work/","url":"https://abr.com/what-is-rfid-how-does-rfid-work/","name":"What is RFID - How Does RFID Work - AB&amp;R","isPartOf":{"@id":"https://abr.com/#website"},"datePublished":"2023-10-19T06:59:21+00:00","dateModified":"2025-06-17T18:36:27+00:00","breadcrumb":{"@id":"https://abr.com/what-is-rfid-how-does-rfid-work/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://abr.com/what-is-rfid-how-does-rfid-work/"]}]},{"@type":"BreadcrumbList","@id":"https://abr.com/what-is-rfid-how-does-rfid-work/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://abr.com/"},{"@type":"ListItem","position":2,"name":"What is RFID &#8211; How Does RFID Work"}]},{"@type":"WebSite","@id":"https://abr.com/#website","url":"https://abr.com/","name":"AB&amp;R","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://abr.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="dns-prefetch" href="//unpkg.com">
+<link rel="dns-prefetch" href="//www.googletagmanager.com">
+<link rel="alternate" type="application/rss+xml" title="AB&amp;R » Feed" href="https://abr.com/feed/">
+<link rel="alternate" type="application/rss+xml" title="AB&amp;R » Comments Feed" href="https://abr.com/comments/feed/">
+<link rel="alternate" type="application/rss+xml" title="AB&amp;R » What is RFID – How Does RFID Work Comments Feed" href="https://abr.com/what-is-rfid-how-does-rfid-work/feed/">
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v9.6.1 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-05GQSBF1JW" data-cfasync="false" data-wpfc-render="false" type="text/javascript" async=""></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var mi_version = '9.6.1';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/abr.com\/what-is-rfid-how-does-rfid-work\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-05GQSBF1JW',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-05GQSBF1JW', {"forceSSL":"true","link_attribution":"true"} );
+															window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'even
+4 is option A and .page-id-28869 is option B sandbox*/
+
+/* Page Ids changed for A and B for SwiftDecoder site*/
+
+/* ========================
+   NG NATIONAL OPTION A: .page-id-28794 --changed to 29658 for SwiftDecoder--
+   ======================== */
+
+.page-id-29658 .pr-\[25px\] {
+	padding-right: 0;
+}
+
+.page-id-29658 #main form {
+	margin: 20px 0 0 0 !important;
+}
+
+/* Add padding-top to section below hero */
+.page-id-29658 #main section:nth-child(2) {
+	padding-top: 30px;
+}
+
+.page-id-29658 #main .w-full.wp-lg-screen\:w-4\/12 h3 {
+	font-weight: 700;
+	margin-bottom: 0;
+}
+
+/* Feature cards */
+.ng-national .feature-cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5em;
+	margin-bottom: 2em;
+}
+.ng-national .feature-cards__card-image {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 30px;
+	margin-bottom: 16px;
+}
+.ng-national .feature-cards__card {
+	background: #fff;
+	width: 100%;
+	border: 1px solid #d7d7d7;
+	padding: 1em;
+}
+@media (max-width: 600px) {
+	.ng-national .feature-cards {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1em;
+		margin-bottom: 2em;
+	}
+	.ng-national .feature-cards__card {
+		display: flex;
+		align-items: center;
+	}
+	.ng-national .feature-cards__card-image {
+		margin-right: 18px;
+		margin-bottom: 0;
+	}
+	.feature-cards__card:first-child img {
+		width: 35px;
+	}
+}
+.ng-national .feature-cards__card p {
+	display: none;
+}
+.ng-national .feature-cards__card-image img {
+	max-width: 50px;
+	margin: 0;
+}
+.ng-national .feature-cards__card-content h3 {
+	font-size: 14px;
+	margin: 0 0 .2em;
+	line-height: 1.4;
+	font-weight: 700;
+}
+.ng-national .feature-cards__card-content h4 {
+	font-size: 14px;
+	color: var(--tw-prose-body);
+	font-weight: 400;
+	line-height: 1.4;
+	margin: 0 !important;
+}
+.ng-national .feature-cards__card:last-child {
+	grid-column: 1 / -1;
+}
+
+/* Honeywell CT47 Feature */
+.page-id-29658 .product-feature {
+	display: flex;
+	gap: 1.5rem;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin-top: 3em;
+}
+.page-id-29658 .product-feature__image {
+	flex: 0 1 auto;
+}
+.page-id-29658 .product-feature__content {
+	flex: 1 0;
+}
+.page-id-29658 .product-feature__content h3 {
+	margin: 1em 0 0;
+}
+.page-id-29658 .product-feature__image img {
+	width: 100%;
+	max-width: 128px;
+	margin: 0;
+}
+@media (max-width: 800px) {
+	.page-id-29658 .product-feature {
+		display: flex;
+		gap: 1.5rem;
+		flex-wrap: wrap;
+		justify-content: center;
+		margin-top: 3em;
+		margin-bottom: 0.5em;
+	}
+	.page-id-29658 .product-feature__content h3 {
+		margin: 0;
+	}
+}
+@media (max-width: 600px) {
+	.page-id-29658 .product-feature__image img {
+		max-width: 70px;
+	}
+}
+
+/* Section below YouTube video */
+.wp-lg-screen\:w-1\/2 h2 {
+	margin: 1em 0 0.75em;
+}
+
+/* Product section at the bottom of the page */
+.page-id-29658 .product-cards {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1rem;
+	max-width: 1400px;
+	margin: 0 auto;
+}
+.page-id-29658 .product-cards__card {
+	background: #fff;
+	display: flex;
+	flex-direction: column;
+	padding: 2rem 1rem;
+	width: 100%;
+	border: 1px solid #d7d7d7;
+	text-align: center;
+}
+@media (min-width: 768px) {
+	.page-id-29658 .product-cards__card {
+		width: calc(33.33333333% - 2.8rem);
+	}
+}
+.page-id-29658 .product-cards__card-image {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.page-id-29658 .product-cards__card-content h3 {
+	font-size: 1.25rem;
+	font-weight: 700;
+	margin-top: 1rem;
+	text-transform: none;
+	letter-spacing: 0;
+}
+.page-id-29658 .product-cards__card-content p {
+	font-size: 1rem;
+	margin-bottom: 1rem;
+}
+.page-id-29658 .product-cards__card-content a {
+	position: relative;
+	color: #C83521;
+	display: grid;
+	place-items: center;
+	font-size: 14px;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+	font-weight: 600;
+	line-height: 1.2;
+	height: auto;
+	padding: 18px 0;
+	white-space: normal;
+}
+.page-id-29658 .product-cards__card-content a:hover, .page-id-29658 .product-cards__card-content a:focus {
+	background-color: #f0f0f0 !important;
+	color: #C83521;
+}
+.page-id-29658 .product-cards__card-image img {
+	max-height: 12rem;
+}
+
+/* YouTube video in right column */
+.youtube-container {
+	position: relative;
+	width: 100%;
+	height: 0;
+	padding-bottom: 56.25%;
+}
+.youtube-container iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}
+
+
+
+/* ========================
+   NG NATIONAL OPTION B: .page-id-28869 -- changed to 29658 for SwiftDecoder page--
+   ======================== */
+
+.page-id-29658 #main form {
+	margin: 20px 0 0 0 !important;
+}
+
+.page-id-29658 .pr-\[25px\] {
+	padding-right: 0;
+}
+
+/* Add padding-top to section below hero */
+.page-id-29658 #main section:nth-child(2) {
+	padding-top: 30px;
+}
+
+.page-id-29658 #main .w-full.wp-lg-screen\:w-4\/12 h3 {
+	font-weight: 700;
+	margin-bottom: 0;
+}
+
+/* Feature cards */
+.ng-national .feature-cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5em;
+	margin-bottom: 2em;
+}
+.ng-national .feature-cards__card-image {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 30px;
+	margin-bottom: 16px;
+}
+.ng-national .feature-cards__card {
+	background: #fff;
+	width: 100%;
+	border: 1px solid #d7d7d7;
+	padding: 1em;
+}
+@media (max-width: 600px) {
+	.ng-national .feature-cards {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 1em;
+		margin-bottom: 2em;
+	}
+	.ng-national .feature-cards__card {
+		display: flex;
+		align-items: center;
+	}
+	.ng-national .feature-cards__card-image {
+		margin-right: 18px;
+		margin-bottom: 0;
+	}
+}
+.ng-national .feature-cards__card p {
+	display: none;
+}
+.ng-national .feature-cards__card-image img {
+	max-width: 50px;
+	margin: 0;
+}
+.ng-national .feature-cards__card-content h3 {
+	font-size: 14px;
+	margin: 0 0 .2em;
+	line-height: 1.4;
+	font-weight: 700;
+}
+.ng-national .feature-cards__card-content h4 {
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.4;
+	margin: 0 !important;
+}
+.page-id-29658 .ng-national .feature-cards__card:last-child {
+	grid-column: 3;
+}
+
+/* Honeywell CT47 Feature */
+.page-id-29658 .product-feature {
+	display: flex;
+	gap: 1.5rem;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin-top: 3em;
+}
+.page-id-29658 .product-feature__image {
+	flex: 0 1 auto;
+}
+.page-id-29658 .product-feature__content {
+	flex: 1 0;
+}
+.page-id-29658 .product-feature__content h3 {
+	margin: 1em 0 0;
+}
+.page-id-29658 .product-feature__image img {
+	width: 100%;
+	max-width: 128px;
+	margin: 0;
+}
+@media (max-width: 800px) {
+	.page-id-29658 .product-feature {
+		display: flex;
+		gap: 1.5rem;
+		flex-wrap: wrap;
+		justify-content: center;
+		margin-top: 3em;
+		margin-bottom: 0.5em;
+	}
+	.page-id-29658 .product-feature__content h3 {
+		margin: 0;
+	}
+}
+@media (max-width: 600px) {
+	.page-id-29658 .product-feature__image img {
+		max-width: 70px;
+	}
+}
+
+/* Section below YouTube video */
+.wp-lg-screen\:w-1\/2 h2 {
+	margin: 1em 0 0.75em;
+}
+
+/* Product section at the bottom of the page */
+.page-id-29658 .product-cards {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 1rem;
+	max-width: 1400px;
+	margin: 0 auto;
+}
+.page-id-29658 .product-cards__card {
+	background: #fff;
+	display: flex;
+	flex-direction: column;
+	padding: 2rem 1rem;
+	width: 100%;
+	border: 1px solid #d7d7d7;
+	text-align: center;
+}
+@media (min-width: 768px) {
+	.page-id-29658 .product-cards__card {
+		width: calc(33.33333333% - 2.8rem);
+	}
+}
+.page-id-29658 .product-cards__card-image {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.page-id-29658 .product-cards__card-content h3 {
+	font-size: 1.25rem;
+	font-weight: 700;
+	margin-top: 1rem;
+	text-transform: none;
+	letter-spacing: 0;
+}
+.page-id-29658 .product-cards__card-content p {
+	font-size: 1rem;
+	margin-bottom: 1rem;
+}
+.page-id-29658 .product-cards__card-content a {
+	position: relative;
+	color: #C83521;
+	display: grid;
+	place-items: center;
+	font-size: 14px;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+	font-weight: 600;
+	line-height: 1.2;
+	height: auto;
+	padding: 18px 0;
+	white-space: 
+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"></head>
+	<body class="wp-singular page-template-default page page-id-26355 wp-theme-abr-theme" x-data="{ mobileNav: false }">
+				<!-- Google Tag Manager (noscript) snippet added by Site Kit -->
+		<noscript>
+			<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3H9H5G" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+		</noscript>
+		<!-- End Google Tag Manager (noscript) snippet added by Site Kit -->
+		<!-- start Simple Custom CSS and JS -->
+<!-- begin olark code -->
+<script>
+;(function(o,l,a,r,k,y){if(o.olark)return;
+r="script";y=l.createElement(r);r=l.getElementsByTagName(r)[0];
+y.async=1;y.src="//"+a;r.parentNode.insertBefore(y,r);
+y=o.olark=function(){k.s.push(arguments);k.t.push(+new Date)};
+y.extend=function(i,j){y("extend",i,j)};
+y.identify=function(i){y("identify",k.i=i)};
+y.configure=function(i,j){y("configure",i,j);k.c[i]=j};
+k=y._={s:[],t:[+new Date],c:{},l:a};
+})(window,document,"static.olark.com/jsclient/loader.js");
+/* Add configuration calls below this comment */
+olark.identify('3865-222-10-1728');</script>
+<!-- end olark code --><!-- end Simple Custom CSS and JS -->
+
+					
+<header class="relative top-0 left-0 w-full px-[1%] flex flex-col pt-[25px] pb-[25px] lg:pt-[50px] z-[125]">
+
+	<div class="flex flex-row items-center justify-center pt-[35px] xl:pt-0 xl:justify-end gap-[15px] xl:mb-[8px]">
+		<div class="hidden xl:block">
+			<nav class="header__menu-container"><ul id="menu-top-navigation" class="header__menu header__menu--topnav" role="navigation"><li id="menu-item-11" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-11"><a href="/blog"><span class="menu-item-text">Blog</span></a></li>
+<li id="menu-item-13" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-13"><a href="https://myaccount.abr.com/"><span class="menu-item-text">Support</span></a></li>
+<li id="menu-item-29482" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-29482"><a href="https://abr.com/contact-us/"><span class="menu-item-text">Contact Us</span></a></li>
+<li id="menu-item-14" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-14"><a href="tel:6026511600"><span class="menu-item-text">Call Us</span></a></li>
+</ul></nav>		</div>
+	</div>
+
+	<div class="flex flex-row items-center justify-around lg:justify-between">
+
+		<div class="flex flex-row items-center justify-start">
+			<div>
+				<a href="https://abr.com" class="outline-black" aria-label="Link to Home Page">
+					<img width="2615" height="977" src="https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal.png" class="header__logo-img" alt="" decoding="async" fetchpriority="high" srcset="https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal.png 2615w, https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal-300x112.png 300w, https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal-1024x383.png 1024w, https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal-768x287.png 768w, https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal-1536x574.png 1536w, https://abr.com/wp-content/uploads/2023/10/ABR2016VECTORHorizontal-2048x765.png 2048w" sizes="(max-width: 2615px) 100vw, 2615px">				</a>
+			</div>
+
+			<div class="hidden xl:flex xl:flex-row xl:items-center gap-[31px] xl:ml-24">
+				<nav class="header__menu-container"><ul id="menu-primary-menu" class="header__menu header__menu--gray" role="navigation"><div class="wrapper-level-0  menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children" x-data="{ childExpand: false }"><div class="flex flex-row items-center justify-start hover:text-secondary" x-on:click="childExpand = ! childExpand"><span class="menu-item-text mr-[6px]" :class="{'text-secondary': childExpand}">Solutions</span><svg width="14" height="14" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" :class="{'rotate
+"><a class="menu-item-text" href="https://abr.com/about/careers/">Careers</a></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><a class="menu-item-text" href="/clients">Clients</a></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><a class="menu-item-text" href="/partners">Partners</a></div></div></div></div></ul></nav>			</div>
+		</div>
+
+		<div class="flex-row items-center hidden gap-5 xl:flex">
+			
+<div itemscope="" itemtype="http://schema.org/WebSite">
+	<form role="search" id="searchform" class="search-form" method="get" action="https://abr.com/">
+		<meta itemprop="target" content="https://abr.com/?s={s}">
+		<div class="flex flex-row">
+			<input class="text-[12px] text-[#67768b] border-[#67768b] border-r-0 border p-[8px] focus:outline-none" itemprop="query-input" type="search" id="search-field" value="" placeholder="Search" name="s">
+			<button class="cursor-pointer border-l-0 border border-[#67768b] p-[8px]" type="submit">
+				<svg class="w-[12px] h-[12px]" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+					<path d="M23.7726 22.6943L17.5762 16.5969C19.1989 14.834 20.1959 12.5024 20.1959 9.93682C20.1951 4.44852 15.6745 0 10.0977 0C4.52092 0 0.000366211 4.44852 0.000366211 9.93682C0.000366211 15.4251 4.52092 19.8736 10.0977 19.8736C12.5073 19.8736 14.7173 19.0402 16.4532 17.6546L22.6737 23.776C22.9768 24.0746 23.4688 24.0746 23.7719 23.776C24.0757 23.4775 24.0757 22.9929 23.7726 22.6943ZM10.0977 18.3448C5.37914 18.3448 1.55399 14.5804 1.55399 9.93682C1.55399 5.29321 5.37914 1.52884 10.0977 1.52884C14.8164 1.52884 18.6415 5.29321 18.6415 9.93682C18.6415 14.5804 14.8164 18.3448 10.0977 18.3448Z" fill="currentColor"></path>
+				</svg>
+
+			</button>
+		</div>
+	</form>
+</div>
+
+			<a class="text-white text-[12px] bg-[#c83521] no-underline uppercase font-bold px-[15px] py-[8px] hover:opacity-100 hover:text-white" href="/contact-us" aria-label="Click to go to Contact Page">
+				Call Us 800.281.3056
+			</a>
+
+		</div>
+
+
+		<div class="flex flex-col items-end justify-center w-1/2 xl:hidden">
+			<button type="button" class="flex flex-col items-center align-middle" x-on:click="mobileNav = ! mobileNav" :aria-expanded="mobileNav" aria-controls="mobile-navigation" aria-label="Navigation Menu" aria-expanded="false">
+				<svg width="42" height="24" viewBox="0 0 42 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+					<rect width="42" height="2" fill="black"></rect>
+					<rect y="11" width="42" height="2" fill="black"></rect>
+					<rect y="22" width="42" height="2" fill="black"></rect>
+				</svg>
+			</button>
+		</div>
+
+	</div>
+	<section x-show="mobileNav" id="mobile-navigation" class="w-full h-full p-5" x-transition:enter="transition duration-150" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100 " x-transition:leave="transition duration-150" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0" tabindex="-1" aria-labelledby="mobile-menu" style="display: none;">
+		<nav class="header__menu-container"><ul id="menu-primary-menu-1" class="header__menu header__menu--mobile" role="navigation"><div class="wrapper-level-0  menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]" x-on:click="childExpand = ! childExpand"><span href="#" class=" menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children">Solutions</span><svg xmlns="http://www.w3.org/2000/svg" width="9" height="14" viewBox="0 0 9 14" fill="none" :class="{'rotate-90': childExpand}">
+			<path d="M0.999999 1L7 7L1 13" stroke="black" stroke-width="2" stroke-linecap="round"></path>
+			  </svg></div><div class="ml-5 submenu" x-show="childExpand" x-transition="" style="display: none;"><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/asset-tracking-management/" class=" menu-item menu-item-type-custom menu-item-object-custom">Asset Tracking &amp; Management</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/card-identification/" class=" menu-item menu-item-type-custom menu-item-object-custom">Card Identification</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/inventory-tracking/" class=" menu-item menu-item-type-custom menu-item-object-custom">Inventory Tracking</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/mobile-workforce/" class=" menu-item menu-item-type-custom menu-item-object-custom">Mobile Workforce</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/personnel-tracking/" class=" menu-item menu-item-type-custom menu-item-object-custom">Personnel Tracking</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/print-and-apply/" class=" menu-item menu-item-type-custom menu-item-object-custom">Print and Apply</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/print-on-demand/" class=" menu-item menu-item-type-custom menu-item-object-custom">Print On Demand</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/rfid/" class=" menu-item menu-item-type-custom menu-item-object-custom">RFID</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/rtls/" class=" menu-item menu-item-type-custom menu-item-object-custom">RTLS</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/tool-tracking/" class=" menu-item menu-item-type-custom menu-item-object-custom">Tool Tracking</a></div></div><div class="wrapper-level-1  menu-item menu-item-type-custom menu-item-object-custom" x-data="{ childExpand: false }"><div class="w-full flex flex-row justify-between items-center py-[10px] border-b border-[#eaeaea]"><a href="/solutions/yard-management/" class=" menu-item menu-item-type-custom menu-item-object-custom">Yard Management</a></div></div></div></div><div class="wrapper-level-0  menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children" x-data="{ childExpa
+ px-[5%] py-[10px]" id="flexible-solution-section-block_a295db55f27444d916cd126b9fdda0e7">
+                                    <div class="flex flex-col items-start justify-center">
+                    
+                        
+                        
+                        
+                                                    
+<div class="w-full text-[18px] leading-7 lg:leading-9">
+			<h1 class="text-secondary text-[40px] leading-[50px] font-bold text-left my-5">
+			What is RFID and How Does RFID Work?		</h1>
+		
+			<h2 class="mt-0 font-semibold text-[30px] leading-[42px] text-black text-left">
+			WHAT IS RFID?		</h2>
+	
+			<p>RFID is an acronym for “radio-frequency identification” and refers to a technology whereby digital data encoded in RFID tags or smart labels (defined below) are captured by a reader via radio waves. RFID is similar to barcoding in that data from a tag or label are captured by a device that stores the data in a database. RFID, however, has several advantages over systems that use&nbsp;barcode asset tracking software. The most notable is that RFID tag data can be read outside the line-of-sight, whereas barcodes must be aligned with an optical scanner.&nbsp;If you are considering implementing an&nbsp;<a href="http://www.abr.com/solutions/rfid/">RFID solution</a>, take the next step and&nbsp;contact the RFID experts&nbsp;at AB&amp;R® (American Barcode and RFID).</p>
+	
+</div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                    
+                        
+                        
+                        
+                                                    
+<div class="w-full text-[18px] leading-7 lg:leading-9">
+		
+			<h2 class="mt-0 font-semibold text-[30px] leading-[42px] text-black text-left">
+			HOW DOES RFID WORK?		</h2>
+	
+			<p>RFID belongs to a group of technologies referred to as Automatic Identification and Data Capture (AIDC). AIDC methods automatically identify objects, collect data about them, and enter those data directly into computer systems with little or no human intervention. RFID methods utilize radio waves to accomplish this. At a simple level, RFID systems consist of three components: an RFID tag or smart label, an RFID reader, and an antenna. RFID tags contain an integrated circuit and an antenna, which are used to transmit data to the RFID reader (also called an interrogator). The reader then converts the radio waves to a more usable form of data. Information collected from the tags is then transferred through a communications interface to a host computer system, where the data can be stored in a database and analyzed at a later time.</p>
+	
+</div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                    
+                        
+                        
+                        
+                                                    
+<div class="w-full text-[18px] leading-7 lg:leading-9">
+		
+			<h2 class="mt-0 font-semibold text-[30px] leading-[42px] text-black text-left">
+			RFID TAGS AND SMART LABELS		</h2>
+	
+			<p>As stated above, an RFID tag consists of an integrated circuit and an antenna. The tag is also composed of a protective material that holds the pieces together and shields them from various environmental conditions. The protective material depends on the application. For example, employee ID badges containing RFID tags are typically made from durable plastic, and the tag is embedded between the layers of plastic. RFID tags come in a variety of shapes and sizes and are either passive or active. Passive tags are the most widely used, as they are smaller and less expensive to implement. Passive tags must be “powered up” by the RFID reader before they can transmit data. Unlike passive tags, active RFID tags have an onboard power supply (e.g., a battery), thereby enabling them to transmit data at all times. For a more detailed discussion, refer to this article:&nbsp;<a title="Passive RFID Tags vs. Active RFID Tags" href="http://www.abr.com/passive-rfid-tags-vs-active-rfid-tags/">Passive RFID Tags vs. Active RFID Tags.</a></p>
+<p>Smart labels differ from RFID tags in that they incorporate both RFID and barcode technologies. They’re made of an adhesive label embedded with an RFID tag inlay, and they may also feature a barcode and/or other printed information. Smart labels can be encoded and printed on-demand using desktop label printers, whereas programming RFID tags are more time consuming and requires more advanced equipment.</p>
+	
+</div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                    
+                        
+                        
+                        
+                                                    
+<div class="w-full text-[18px] leading-7 lg:leading-9">
+		
+			<h2 class="mt-0 font-semibold text-[30px] leading-[42px] text-black text-left">
+			RFID APPLICATIONS		</h2>
+	
+			<h3>RFID TECHNOLOGY IS EMPLOYED IN MANY INDUSTRIES TO PERFORM SUCH TASKS AS:</h3>
+<p>– Inventory management<br>
+– Asset tracking<br>
+– Personnel tracking<br>
+– Controlling access to restricted areas<br>
+– ID Badging<br>
+– Supply chain management<br>
+– Counterfeit prevention (e.g. in the pharmaceutical industry)</p>
+	
+</div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                    
+                        
+                        
+                        
+                                                    
+<div class="w-full text-[18px] leading-7 lg:leading-9">
+		
+			<h2 class="mt-0 font-semibold text-[30px] leading-[42px] text-black text-left">
+			RFID APPLICATIONS		</h2>
+	
+			<p>Although RFID technology has been in use since World War II, the demand for RFID equipment is increasing rapidly, in part due to<a title="DoD RFID Compliance Mandate" href="http://www.abr.com/dod-rfid-compliance-mandate/">&nbsp;mandates issued by the U.S. Department of Defense (DoD)&nbsp;</a>and Wal-Mart requiring their suppliers to enable products to be traceable by RFID.</p>
+<p>Whether or not RFID compliance is required, applications that currently use barcode technology are good candidates for upgrading to a system that uses RFID or some combination of the two. RFID offers many advantages over the barcode, particularly the fact that an RFID tag can hold much more data about an item than a barcode can. In addition, RFID tags are not susceptible to the damages that may be incurred by barcode labels, like ripping and smearing.</p>
+<p>From the read distance to the types of tags available,&nbsp;RFID has come a long way since World War II and there is a bright future ahead.&nbsp;<a href="http://www.abr.com/evolution-of-rfid/">Review the evolution of RFID.</a></p>
+<p>For more information about how RFID works and how to integrate this technology into your business processes, read our&nbsp;<i><a title="RFID" href="http://www.abr.com/rfid/">RFID&nbsp;</a><a title="RFID" href="http://www.abr.com/rfid/">Basics</a>.</i></p>
+	
+</div>

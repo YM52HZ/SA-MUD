@@ -1,0 +1,346 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head>
+<title>
+505 Area Code 505 | ZipCode.org
+</title>
+<link rel="stylesheet" href="../../includes/css/stylesheet_20120906a.css" type="text/css" media="screen, projection">
+<link rel="canonical" href="http://zipcode.org/areacode/505">
+<meta name="robots" content="index">
+<meta http-equiv="content-language" content="en">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Cache-Control" content="public">
+<meta http-equiv="Expires" content="Sun, 7 Sep 2025 22:35:33 EST">
+<meta name="description" content="505 Area Code. EASY URL: 'ZipCode.orgareacode/505' for Area Code 505 location and information">
+<meta name="keywords" content="505 Area Code, Area Code 505, 505 Area Code Location, Where is area code 505, 505 area code zip codes">
+<script type="text/javascript" async="" src="https://ssl.google-analytics.com/ga.js"></script><script type="text/javascript">
+var _gaq = _gaq || [];
+_gaq.push(['_setAccount', 'UA-31243069-1']);
+_gaq.push(['_trackPageview']);
+(function() {
+var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+})();
+</script>
+
+	
+		<script src="/includes/javascript/jquery/jquery.js"></script>
+	
+	<script>
+		function jumpOff(jumpOffType) {
+			var cid = $("#" + jumpOffType).val();
+			var countryCode = $("#selJumpOffCountry").val();
+			$("#trydnisgroup").val(countryCode);
+			var dest = $("#selJumpOffDestination").val().split("|");
+			if (dest.length == 2) {
+				$("#trytocountry").val(dest[0]);
+				$("#trytocountrycodeiso").val(dest[1]);
+				var ringTo = dest[0];
+				if (ringTo != 1)
+					ringTo = "+" + ringTo;
+				$("#tryringto").val(ringTo);
+				}
+			$("#frmJumpOff").attr("action","https://tollfreeforwarding.com?cid=" + cid).submit();
+			}
+			
+		$(document).ready(function() {
+			$.post("/includes/functions/ajax_actions.cfm?action=checkJumpOffCountryContent",function(results) {
+				if ($.trim(results).toLowerCase() == "refresh") {
+					$("#selJumpOffCountry").load(
+						"https://tollfreeforwarding.com/content/ajax_actions.cfm?tnbajaxaction=getdnisgroupoptions&tnbselectval=",function(response,status,xhr) {
+							if (status == "success")
+								$.post("/includes/functions/ajax_actions.cfm?action=updateJumpOffCountryContent",{content:response},function(){});
+						});
+					}
+				else
+					$("#selJumpOffCountry").html(results);
+				});	
+			/*
+			$("#selJumpOffCountry").load(
+				"https://tollfreeforwarding.com/content/ajax_actions.cfm?tnbajaxaction=getdnisgroupoptions&tnbselectval=",function() {
+				});
+			*/
+			$("#selJumpOffCountry").change(function() {
+					if ($(this).val() == "")
+						$(this).prop("selectedIndex",0);
+					});
+					
+			$.post("/includes/functions/ajax_actions.cfm?action=checkJumpOffDestinationContent",function(results) {
+				if ($.trim(results).toLowerCase() == "refresh") {
+					$("#selJumpOffDestination").load(
+						"https://tollfreeforwarding.com/content/ajax_actions.cfm?tnbajaxaction=getdestinationoptions&tnbselectval=",function(response,status,xhr) {
+							if (status == "success")
+								$.post("/includes/functions/ajax_actions.cfm?action=updateJumpOffDestinationContent",{content:response},function(){});
+						});
+					}
+				else
+					$("#selJumpOffDestination").html(results);
+				});	
+			/*
+			$("#selJumpOffDestination").load(
+				"https://tollfreeforwarding.com/content/ajax_actions.cfm?tnbajaxaction=getdestinationoptions&tnbselectval=",function() {
+				});
+			*/
+			$("#selJumpOffDestination").change(function() {
+					if ($(this).val() == "")
+						$(this).prop("selectedIndex",0);
+					});
+			});
+	</script>
+</head>
+<body>
+<div class="Top_Spacer"></div>
+<div class="clear">&nbsp;</div>
+<div class="Header_Image_Area">
+<a href="/"><img alt="ZipCode.org" border="0" src="/site_images/site_layout_images/header.jpg"></a>
+</div>
+<div class="clear">&nbsp;</div>
+<div class="Search_Bar">
+<a href="/" class="Search_Bar_Text">Home</a>
+<a href="/zip_code_search" class="Search_Bar_Text">Zip Code Search</a>
+<a href="/about_us" class="Search_Bar_Text">About Us</a>
+<a href="/copyright" class="Search_Bar_Text">Copyright</a>
+<a href="/privacy_policy" class="Search_Bar_Text">Privacy Policy</a>
+</div>
+<div class="clear">&nbsp;</div>
+<div class="Light_Blue_Spacer_5"></div>
+<div class="clear"></div>
+<div class="Breadcrumb_HTML_Block">
+<div class="HTML_Block_Detail">
+<div class="Breadcrumb_Link_Column">
+<a href="/" class="Breadcrumb_Link_Text">Home</a> &gt; <a href="/state/arizona" class="Breadcrumb_Link_Text">Arizona</a> &gt; 505 Area Code<br class="list">
+<a href="/" class="Breadcrumb_Link_Text">Home</a> &gt; <a href="/state/newmexico" class="Breadcrumb_Link_Text">New Mexico</a> &gt; 505 Area Code<br class="list">
+<a href="/" class="Breadcrumb_Link_Text">Home</a> &gt; <a href="/state/texas" class="Breadcrumb_Link_Text">Texas</a> &gt; 505 Area Code<br class="list">
+</div>
+<div class="Virtual_Phone_Numbers_Column">
+</div>
+<div class="clear"></div>
+</div>
+</div>
+<div class="clear"></div>
+<div class="Light_Blue_Spacer_Bottom_Border_5"></div>
+<div class="clear"></div>
+<div class="Spacer_5"></div>
+<div class="clear"></div>
+<div class="HTML_Block">
+<div class="HTML_Block_Detail">
+<h1>505 Area Code 505</h1>
+</div>
+</div>
+<div class="clear"></div>
+<div class="Spacer_5"></div>
+<div class="clear"></div>
+<div class="Section_Header_Bar">
+<h2 class="Section_Header_Bar">505 Area Code Demographic Information</h2>
+</div>
+<div class="clear"></div>
+<div class="Spacer_5"></div>
+<div class="clear"></div>
+<div class="HTML_Block">
+<div class="HTML_Block_Detail">
+<div class="HTML_Block_Text_Area">
+<div class="Area_Code_HTML_Block_Label">
+Population:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+1,813,338
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Male Population:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+891,476
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Female Population:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+921,862
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Avg House Value:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+$90,246
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Avg Household Income:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+$30,811
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Avg Persons Per Household:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+2.68
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Median Age:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+37.92
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Median Age (Male):
+</div>
+<div class="Area_Code_HTML_Block_Text">
+37.31
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Median Age (Female):
+</div>
+<div class="Area_Code_HTML_Block_Text">
+38.49
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Total Zip Codes:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+426
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Total Counties:
+</div>
+<div class="Area_Code_HTML_Block_Text">
+33
+</div>
+<div class="Area_Code_HTML_Block_Label">
+Covers These States
+</div>
+<div class="Area_Code_HTML_Block_Text">
+<table style="width:95%;margin-left: auto;margin-right: auto;">
+<tbody><tr>
+<td>
+<a href="/state/arizona" class="Area_Code_State_Link_Text">Arizona</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="/state/newmexico" class="Area_Code_State_Link_Text">New Mexico</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="/state/texas" class="Area_Code_State_Link_Text">Texas</a>
+</td>
+</tr>
+</tbody></table>
+</div>
+</div>
+<div class="HTML_Block_Spacer">&nbsp;</div>
+<div class="HTML_Block_Jump_Off_Tool">
+<form name="frmJumpOff" id="frmJumpOff" action="https://tollfreeforwarding.com" method="post">
+<input type="hidden" name="get" id="get" value="22751">
+<input type="hidden" name="fwd" id="fwd" value="22752">
+<input type="hidden" name="trydnisgroup" id="trydnisgroup" value="US2">
+<input type="hidden" name="
+ECTOR" class="List_Link_Text">Ector , TX</a><br class="list">
+</div>
+<div style="width:225px;float:left;">
+<a href="/county/NM/EDDY" class="List_Link_Text">Eddy , NM</a><br class="list">
+<a href="/county/NM/GRANT" class="List_Link_Text">Grant , NM</a><br class="list">
+<a href="/county/AZ/GREENLEE" class="List_Link_Text">Greenlee , AZ</a><br class="list">
+<a href="/county/NM/GUADALUPE" class="List_Link_Text">Guadalupe , NM</a><br class="list">
+<a href="/county/NM/HARDING" class="List_Link_Text">Harding , NM</a><br class="list">
+<a href="/county/NM/HIDALGO" class="List_Link_Text">Hidalgo , NM</a><br class="list">
+<a href="/county/TX/HUDSPETH" class="List_Link_Text">Hudspeth , TX</a><br class="list">
+<a href="/county/NM/LEA" class="List_Link_Text">Lea , NM</a><br class="list">
+<a href="/county/NM/LINCOLN" class="List_Link_Text">Lincoln , NM</a><br class="list">
+<a href="/county/NM/LOSALAMOS" class="List_Link_Text">Los Alamos , NM</a><br class="list">
+</div>
+<div style="width:225px;float:left;">
+<a href="/county/NM/LUNA" class="List_Link_Text">Luna , NM</a><br class="list">
+<a href="/county/AZ/MARICOPA" class="List_Link_Text">Maricopa , AZ</a><br class="list">
+<a href="/county/NM/MCKINLEY" class="List_Link_Text">Mckinley , NM</a><br class="list">
+<a href="/county/NM/MORA" class="List_Link_Text">Mora , NM</a><br class="list">
+<a href="/county/NM/OTERO" class="List_Link_Text">Otero , NM</a><br class="list">
+<a href="/county/TX/PECOS" class="List_Link_Text">Pecos , TX</a><br class="list">
+<a href="/county/NM/QUAY" class="List_Link_Text">Quay , NM</a><br class="list">
+<a href="/county/NM/RIOARRIBA" class="List_Link_Text">Rio Arriba , NM</a><br class="list">
+<a href="/county/NM/ROOSEVELT" class="List_Link_Text">Roosevelt , NM</a><br class="list">
+<a href="/county/NM/SANJUAN" class="List_Link_Text">San Juan , NM</a><br class="list">
+</div>
+<div style="width:225px;float:left;">
+<a href="/county/NM/SANMIGUEL" class="List_Link_Text">San Miguel , NM</a><br class="list">
+<a href="/county/NM/SANDOVAL" class="List_Link_Text">Sandoval , NM</a><br class="list">
+<a href="/county/NM/SANTAFE" class="List_Link_Text">Santa Fe , NM</a><br class="list">
+<a href="/county/NM/SIERRA" class="List_Link_Text">Sierra , NM</a><br class="list">
+<a href="/county/NM/SOCORRO" class="List_Link_Text">Socorro , NM</a><br class="list">
+<a href="/county/NM/TAOS" class="List_Link_Text">Taos , NM</a><br class="list">
+<a href="/county/NM/TORRANCE" class="List_Link_Text">Torrance , NM</a><br class="list">
+<a href="/county/NM/UNION" class="List_Link_Text">Union , NM</a><br class="list">
+<a href="/county/NM/VALENCIA" class="List_Link_Text">Valencia , NM</a><br class="list">
+</div>
+</div>
+<div class="clear"></div>
+</div>
+<div class="Spacer_10"></div>
+<div class="clear"></div>
+<div class="Section_Header_Bar">
+<h2 class="Section_Header_Bar">505 Area Code covers 334 Cities</h2>
+</div>
+<div class="clear"></div>
+<div class="Spacer_5"></div>
+<div class="clear"></div>
+<div class="HTML_Block">
+<div class="HTML_Block_Detail">
+<div style="width:40px;float:left;">&nbsp;</div>
+<div style="width:225px;float:left;">
+<a href="/city/NM/ABIQUIU" class="List_Link_Text">Abiquiu, NM</a><br class="list">
+<a href="/city/NM/ALAMOGORDO" class="List_Link_Text">Alamogordo, NM</a><br class="list">
+<a href="/city/NM/ALBUQUERQUE" class="List_Link_Text">Albuquerque, NM</a><br class="list">
+<a href="/city/NM/ALCALDE" class="List_Link_Text">Alcalde, NM</a><br class="list">
+<a href="/city/NM/ALGODONES" class="List_Link_Text">Algodones, NM</a><br class="list">
+<a href="/city/NM/ALTO" class="List_Link_Text">Alto, NM</a><br class="list">
+<a href="/city/NM/AMISTAD" class="List_Link_Text">Amistad, NM</a><br class="list">
+<a href="/city/NM/ANGELFIRE" class="List_Link_Text">Angel Fire, NM</a><br class="list">
+<a href="/city/NM/ANIMAS" class="List_Link_Text">Animas, NM</a><br class="list">
+<a href="/city/NM/ANTHONY" class="List_Link_Text">Anthony, NM</a><br class="list">
+<a href="/city/NM/ANTONCHICO" class="List_Link_Text">Anton Chico, NM</a><br class="list">
+<a href="/city/NM/ARAGON" class="List_Link_Text">Aragon, NM</a><br class="list">
+<a href="/city/NM/ARENASVALLEY" class="List_Link_Text">Arenas Valley, NM</a><br class="list">
+<a href="/city/NM/ARREY" class="List_Link_Text">Arrey, NM</a><br class="list">
+<a href="/city/NM/ARROYOHONDO" class="List_Link_Text">Arroyo Hondo, NM</a><br class="list">
+<a href="/city/NM/ARROYOSECO" class="List_Link_Text">Arroyo Seco, NM</a><br class="list">
+<a href="/city/NM/ARTESIA" class="List_Link_Text">Artesia, NM</a><br class="list">
+<a href="/city/NM/AZTEC" class="List_Link_Text">Aztec, NM</a><br class="list">
+<a href="/city/NM/BARD" class="List_Link_Text">Bard, NM</a><br class="list">
+<a href="/city/NM/BAYARD" class="List_Link_Text">Bayard, NM</a><br class="list">
+<a href="/city/NM/BELEN" class="List_Link_Text">Belen, NM</a><br class="list">
+<a href="/city/NM/BENT" class="List_Link_Text">Bent, NM</a><br class="list">
+<a href="/city/NM/BERNALILLO" class="List_Link_Text">Bernalillo, NM</a><br class="list">
+<a href="/city/NM/BLANCO" class="List_Link_Text">Blanco, NM</a><br class="list">
+<a href="/city/NM/BLOOMFIELD" class="List_Link_Text">Bloomfield, NM</a><br class="list">
+<a href="/city/NM/BLUEWATER" class="List_Link_Text">Bluewater, NM</a><br class="list">
+<a href="/city/NM/BOSQUE" class="List_Link_Text">Bosque, NM</a><br class="list">
+<a href="/city/NM/BOSQUEFARMS" class="List_Link_Text">Bosque Farms, NM</a><br class="list">
+<a href="/city/NM/BRIMHALL" class="List_Link_Text">Brimhall, NM</a><br class="list">
+<a href="/city/NM/BROADVIEW" class="List_Link_Text">Broadview, NM</a><br class="list">
+<a href="/city/NM/BUCKHORN" class="List_Link_Text">Buckhorn, NM</a><br class="list">
+<a href="/city/NM/BUENAVISTA" class="List_Link_Text">Buena Vista, NM</a><br class="list">
+<a href="/city/NM/CABALLO" class="List_Link_Text">Caballo, NM</a><br class="list">
+<a href="/city/NM/CANJILON" class="List_Link_Text">Canjilon, NM</a><br class="list">
+<a href="/city/NM/CANNONAFB" class="List_Link_Text">Cannon Afb, NM</a><br class="list">
+<a href="/city/NM/CANONES" class="List_Link_Text">Canones, NM</a><br class="list">
+<a href="/city/NM/CAPITAN" class="List_Link_Text">Capitan, NM</a><br class="list">
+<a href="/city/NM/CAPROCK" class="List_Link_Text">Caprock, NM</a><br class="list">
+<a href="/city/NM/CAPULIN" class="List_Link_Text">Capulin, NM</a><br class="list">
+<a href="/city/NM/CARLSBAD" class="List_Link_Text">Carlsbad, NM</a><br class="list">
+<a href="/city/NM/CARRIZOZO" class="List_Link_Text">Carrizozo, NM</a><br class="list">
+<a href="/city/NM/CASABLANCA" class="List_Link_Text">Casa Blanca, NM</a><br class="list">
+<a href="/city/NM/CAUSEY" class="List_Link_Text">Causey, NM</a><br class="list">
+<a href="/city/NM/CEBOLLA" class="List_Link_Text">Cebolla, NM</a><br class="list">
+<a href="/city/NM/CEDARCREST" class="List_Link_Text">Cedar Crest, NM</a><br class="list">
+<a href="/city/NM/CEDARVALE" class="List_Link_Text">Cedarvale, NM</a><br class="list">
+<a href="/city/NM/CERRILLOS" class="List_Link_Text">Cerrillos, NM</a><br class="list">
+<a href="/city/NM/CERRO" class="List_Link_Text">Cerro, NM</a><br class="list">
+<a href="/city/NM/CHACON" class="List_Link_Text">Chacon, NM</a><br class="list">
+<a href="/city/NM/CHAMA" class="List_Link_Text">Chama, NM</a><br class="list">
+<a href="/city/NM/CHAMISAL" class="List_Link_Text">Chamisal, NM</a><br class="list">
+<a href="/city/NM/CHAPARRAL" class="List_Link_Text">Chaparral, NM</a><br class="list">
+<a href="/city/NM/CHIMAYO" class="List_Link_Text">Chimayo, NM</a><br class="list">
+<a href="/city/NM/CHURCHROCK" class="List_Link_Text">Church Rock, NM</a><br class="list">
+<a href="/city/NM/CIMARRON" class="List_Link_Text">Cimarron, NM</a><br class="list">
+<a href="/city/NM/CLAUNCH" class="List_Link_Text">Claunch, NM</a><br class="list">
+<a href="/city/NM/CLAYTON" class="List_Link_Text">Clayton, NM</a><br class="list">
+<a href="/city/NM/CLEVELAND" class="List_Link_Text">Cleveland, N

@@ -1,0 +1,87 @@
+**：**
+
+1. **网页标题**: Sign in to your account
+
+2. **字符集**: UTF-8
+
+3. **视口设置**: width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes
+
+4. **页面ID**: ConvergedSignIn
+
+5. **语言**: en-US
+
+6. **主要链接**:
+   - 登录链接: [https://login.microsoftonline.com/common/login](https://login.microsoftonline.com/common/login)
+   - 注册链接: [https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa](https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa)
+   - 重置密码链接: [https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess](https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess)
+
+7. **其他重要链接**:
+   - 隐私政策: [https://privacy.microsoft.com/en-US/privacystatement](https://privacy.microsoft.com/en-US/privacystatement)
+   - 服务协议: [https://www.microsoft.com/en-US/servicesagreement/](https://www.microsoft.com/en-US/servicesagreement/)
+
+8. **JavaScript 配置**:
+   - `fShowPersistentCookiesWarning`: false
+   - `showCantAccessAccountLink`: true
+   - `fEnableShowResendCode`: true
+
+9. **错误代码**: 50058
+
+10. **公司显示名称**: Microsoft Services
+
+以上信息为网页的，涵盖了标题、字符集、主要链接及其他重要配置。
+<script type="text/javascript" nonce="Bdix-qH0DTHAl_1haj6xcQ">//<![CDATA[
+!function(t,e){!function(){var n=e.getElementsByTagName("head")[0];n&&n.addEventListener&&(n.addEventListener("error",function(e){null!==e.target&&"cdn"===e.target.getAttribute("data-loader")&&t.$Loader.OnError(e.target)},!0),n.addEventListener("load",function(e){null!==e.target&&"cdn"===e.target.getAttribute("data-loader")&&t.$Loader.OnSuccess(e.target)},!0))}()}(window,document);
+//]]></script>
+
+<link rel="prefetch" href="https://login.live.com/Me.htm?v=3">
+<link rel="shortcut icon" href="https://aadcdn.msauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico">
+
+<script type="text/javascript" nonce="Bdix-qH0DTHAl_1haj6xcQ">
+    ServerData = $Config;
+</script>
+
+<link data-loader="cdn" crossorigin="anonymous" href="https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/converged.v2.login.min_wyfpxtvrgudp2mrjlpyxva2.css" rel="stylesheet">
+
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/shared/1.0/content/js/ConvergedLogin_PCore_Rs7tMB_3QFRW_ArXlMd2Ag2.js" integrity="sha384-dYYFWi8jAzwoIAB05lC6sf0oYkq8CLgzLyV/XH5r2fZjcgxwGGm66d2cwQocY6j8" nonce="Bdix-qH0DTHAl_1haj6xcQ"></script><script charset="utf-8" nonce="Bdix-qH0DTHAl_1haj6xcQ" src="https://aadcdn.msauth.net/shared/1.0/content/js/oneDs_f891683d1850d7ab47e8.js"></script>
+
+<script data-loader="cdn" crossorigin="anonymous" src="https://aadcdn.msauth.net/ests/2.1/content/cdnbundles/ux.converged.login.strings-en.min_qgq4-j9fyzcexrzp9a5a6g2.js" nonce="Bdix-qH0DTHAl_1haj6xcQ"></script>
+
+<script charset="utf-8" nonce="Bdix-qH0DTHAl_1haj6xcQ" src="https://aadcdn.msauth.net/shared/1.0/content/js/asyncchunk/convergedlogin_pcustomizationloader_23ef905c40c591d8d403.js"></script><script charset="utf-8" nonce="Bdix-qH0DTHAl_1haj6xcQ" src="https://aadcdn.msauth.net/shared/1.0/content/js/asyncchunk/convergedlogin_pstringcustomizationhelper_754c5f5e6fb1302ec276.js"></script>
+
+<form name="f1" id="i0281" novalidate="novalidate" spellcheck="false" method="post" target="_top" autocomplete="off" data-bind="visible: !isLoginPageHidden(), autoSubmit: forceSubmit, attr: { action: postUrl }, ariaHidden: !!activeDialog(), css: { 'provide-min-height': svr.fUseMinHeight }" action="https://login.microsoftonline.com/common/login" class="provide-min-height">
+    <input type="hidden" name="ps" data-bind="value: postedLoginStateViewId" value="">
+    <input type="hidden" name="psRNGCDefaultType" data-bind="value: postedLoginStateViewRNGCDefaultType" value="">
+    <input type="hidden" name="psRNGCEntropy" data-bind="value: postedLoginStateViewRNGCEntropy" value="">
+    <input type="hidden" name="psRNGCSLK" data-bind="value: postedLoginStateViewRNGCSLK" value="">
+    <input type="hidden" data-bind="attr: { name: svr.sCanaryTokenName }, value: svr.canary" name="canary" value="wX2VTeZeFs8uOw4X8ky4NFNouuN2YPrQLpskOl741zo=4:1:CANARY:dYjPzOtT2YWXQGBPvOFVqVd6RsQfXWk5vGj5lFdeHNs=">
+    <input type="hidden" name="ctx" data-bind="value: ctx" value="rQQIARAAjZFPaNNwFMeTZatddVs3QcTTqEPUrWmSpm1a2GHr1q3707S1a9OKjDT5pfu1SX5ZfunWduziydMYgiIDmXgcgmMn8eTFyy7uKEPFk8gOY-w0QdAWrwrC4_F9vO_hfd_H4-JplqeZuxRHM7GRKBuNljWO8ctsUPPzLBPxCyFV8TMcy_IRIQI0XrCHPN5y-nn2y7dPc2Ovf5xWdx_e2SFHbNlUkUHrEDsY2Gu0YrcVNGVY0QGGMqYVZOyRN1ccx8KxQADVHR2hGo00DSogGA519gFDhnrgDUkekeR3ktzrGmHYqBBUw1E_UKOKP6JEWL8QBWpblZmyEtYElReOuwbEibqzwnUasmELnHe5NVuuGMB0digLNOesUjwZTlYnGmKu0ipNFUMLhXxNLCw6Ka4ExTjDl6amGwuFTGMxl2yKuZVqsVVpivEkThqsrs5MQ9FsZyiEmJI0t1IMZq0yF1oC0qSerCKoGPmaLM3pxWAGahIzvkfd-HvKTsQDqg_ZFdmELdmByMSH1MS_zQFaBZpc151hZAETqsOWjTSog-G2RYcmWJYVBWD8kSKPusmT7mvubm__dWKYuH2LoWJut8dLdKaLbvJlTxvawNbPz49330--co3-yj4ZJw57AusSl8-BEkhgoS6u85JQa_KpRArV6ymumLYzCxauiXqEZ1tonI-x2y5y23X1wNXrpryEj4qn2UPXgIFlna5iumyj9Tb5Mxf56BLxtvd_SD_zkHue0WRGKkrp7D3JWkhiHvkdpMXnl8rx1WW8yGZsPG9N5ROJRohpon0PeXSZPL4ieFyKLkMDD9Ebvj9PWHZQDZi-2IavYeBlRemoNVmvA-yL3fe1T_U92NzcfNdHXPRvnZ89_XB8fjp7MjCmFqvplujkuGJBysxMptfERH41r4azOKNJhVpobaYa0hMqmE3h8X0v8bVdg8TF4Iuu3w2">
+        <input type="hidden" name="hpgrequestid" data-bind="value: svr.sessionId" value="ddfc8e0f-9f92-42c5-ac06-2bf">
+<input type="hidden" id="i0327" data-bind="attr: { name: svr.sFTName }, value: flowToken" name="flowToken" value="AQABIQEAAABVrSpeuWamRam2jAF1XRQEwnB65sn6bGqE491CAOl0QhbMnnhtr4llD-X2i0DB0pwzgrlaQmK0avgzM-Yp4oREHesKHgkZeL9a3AjK2gABjqrvbziq5bw9EuRbLpimLEMRqJRGGem3Or1_AN7Nz8Csgq0Op919rxnQ8G8O1RKAVdXKNvluzAgggtx5EtkQ1g7v88gWEvfvyg6cWnfJG3klPI9ZYcIruEavIjDba5vz5OE5zjE_JkSsDV6FmnIZpVIDUqxJNWSvMXAlIfmM3dA96UjAZw1dPJ14qaqJ2-oxWI_bhsWv9TkzFOeC-RSXfdSt8WRqpb3ScWrT0Ax5Y387jYcu3RHweNXL8pYHCxleKuCWn9Bwu9pGxsDPGVgdOAdDcvAtFAYmfEonsVHay6n7RVDv0n13kYgWf-O1-74SBXwhawhj_NU4hhsVo75w8P79gaMsij03BCmjmh_eVElS0HDKSJ1OZyHh9kIo45qnTEu6fXlfOZi3CCAF1J3iCh7kyxMUJnmaDn-gq1fJEJGJ40uxbT7GnQwyFz2P6sQf2XQ9yI2683XbjglZlFm0p78gAA">
+        <input type="hidden" name="PPSX" data-bind="value: svr.sRandomBlob" value="">
+        <input type="hidden" name="NewUser" value="1">
+        <input type="hidden" name="FoundMSAs" data-bind="value: svr.sFoundMSAs" value="">
+        <input type="hidden" name="fspost" data-bind="value: svr.fPOST_ForceSignin ? 1 : 0" value="0">
+        <input type="hidden" name="i21" data-bind="value: wasLearnMoreShown() ? 1 : 0" value="0">
+        <input type="hidden" name="CookieDisclosure" data-bind="value: svr.fShowCookieBanner ? 1 : 0" value="0">
+        <input type="hidden" name="IsFidoSupported" data-bind="value: isFidoSupported() ? 1 : 0" value="1">
+        <input type="hidden" name="isSignupPost" data-bind="value: isSignupPost() ? 1 : 0" value="0">
+        <input type="hidden" name="DfpArtifact" data-bind="value: dfpResult()" value="">
+        <input type="hidden" name="i19" data-bind="value: timeOnPage" value="">
+        <a id="ftrTerms" data-bind="
+            text: termsText,
+            href: termsLink,
+            click: termsLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://www.microsoft.com/en-US/servicesagreement/" class="footer-content ext-footer-content footer-item ext-footer-item">Terms of use</a>
+        <a id="ftrPrivacy" data-bind="
+            text: privacyText,
+            href: privacyLink,
+            click: privacyLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://privacy.microsoft.com/en-US/privacystatement" class="footer-content ext-footer-content footer-item ext-footer-item">Privacy &amp; cookies</a>

@@ -1,0 +1,311 @@
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style type="text/css">:root, :host {
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Solid";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Regular";
+  --fa-font-light: normal 300 1em/1 "Font Awesome 6 Light";
+  --fa-font-thin: normal 100 1em/1 "Font Awesome 6 Thin";
+  --fa-font-duotone: normal 900 1em/1 "Font Awesome 6 Duotone";
+  --fa-font-sharp-solid: normal 900 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-regular: normal 400 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-light: normal 300 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-sharp-thin: normal 100 1em/1 "Font Awesome 6 Sharp";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+}
+
+svg:not(:root).svg-inline--fa, svg:not(:host).svg-inline--fa {
+  overflow: visible;
+  box-sizing: content-box;
+}
+
+.svg-inline--fa {
+  display: var(--fa-display, inline-block);
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}
+.svg-inline--fa.fa-2xs {
+  vertical-align: 0.1em;
+}
+.svg-inline--fa.fa-xs {
+  vertical-align: 0em;
+}
+.svg-inline--fa.fa-sm {
+  vertical-align: -0.0714285705em;
+}
+.svg-inline--fa.fa-lg {
+  vertical-align: -0.2em;
+}
+.svg-inline--fa.fa-xl {
+  vertical-align: -0.25em;
+}
+.svg-inline--fa.fa-2xl {
+  vertical-align: -0.3125em;
+}
+.svg-inline--fa.fa-pull-left {
+  margin-right: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-pull-right {
+  margin-left: var(--fa-pull-margin, 0.3em);
+  width: auto;
+}
+.svg-inline--fa.fa-li {
+  width: var(--fa-li-width, 2em);
+  top: 0.25em;
+}
+.svg-inline--fa.fa-fw {
+  width: var(--fa-fw-width, 1.25em);
+}
+
+.fa-layers svg.svg-inline--fa {
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.fa-layers-counter, .fa-layers-text {
+  display: inline-block;
+  position: absolute;
+  text-align: center;
+}
+
+.fa-layers {
+  display: inline-block;
+  height: 1em;
+  position: relative;
+  text-align: center;
+  vertical-align: -0.125em;
+  width: 1em;
+}
+.fa-layers svg.svg-inline--fa {
+  -webkit-transform-origin: center center;
+          transform-origin: center center;
+}
+
+.fa-layers-text {
+  left: 50%;
+  top: 50%;
+  -webkit-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  -webkit-transform-origin: center center;
+          transform-origin: center center;
+}
+
+.fa-layers-counter {
+  background-color: var(--fa-counter-background-color, #ff253a);
+  border-radius: var(--fa-counter-border-radius, 1em);
+  box-sizing: border-box;
+  color: var(--fa-inverse, #fff);
+  line-height: var(--fa-counter-line-height, 1);
+  max-width: var(--fa-counter-max-width, 5em);
+  min-width: var(--fa-counter-min-width, 1.5em);
+  overflow: hidden;
+  padding: var(--fa-counter-padding, 0.25em 0.5em);
+  right: var(--fa-right, 0);
+  text-overflow: ellipsis;
+  top: var(--fa-top, 0);
+  -webkit-transform: scale(var(--fa-counter-scale, 0.25));
+          transform: scale(var(--fa-counter-scale, 0.25));
+  -webkit-transform-origin: top right;
+          transform-origin: top right;
+}
+
+.fa-layers-bottom-right {
+  bottom: var(--fa-bottom, 0);
+  right: var(--fa-right, 0);
+  top: auto;
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: bottom right;
+          transform-origin: bottom right;
+}
+
+.fa-layers-bottom-left {
+  bottom: var(--fa-bottom, 0);
+  left: var(--fa-left, 0);
+  right: auto;
+  top: auto;
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: bottom left;
+          transform-origin: bottom left;
+}
+
+.fa-layers-top-right {
+  top: var(--fa-top, 0);
+  right: var(--fa-right, 0);
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: top right;
+          transform-origin: top right;
+}
+
+.fa-layers-top-left {
+  left: var(--fa-left, 0);
+  right: auto;
+  top: var(--fa-top, 0);
+  -webkit-transform: scale(var(--fa-layers-scale, 0.25));
+          transform: scale(var(--fa-layers-scale, 0.25));
+  -webkit-transform-origin: top left;
+          transform-origin: top left;
+}
+
+.fa-1x {
+  font-size: 1em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+.fa-4x {
+  font-size: 4em;
+}
+
+.fa-5x {
+  font-size: 5em;
+}
+
+.fa-6x {
+  font-size: 6em;
+}
+
+.fa-7x {
+  font-size: 7em;
+}
+
+.fa-8x {
+  font-size: 8em;
+}
+
+.fa-9x {
+  font-size: 9em;
+}
+
+.fa-10x {
+  font-size: 10em;
+}
+
+.fa-2xs {
+  font-size: 0.625em;
+  line-height: 0.1em;
+  vertical-align: 0.225em;
+}
+
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.0833333337em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.0714285718em;
+  vertical-align: 0.0535714295em;
+}
+
+.fa-lg {
+  font-size: 1.25em;
+  line-height: 0.05em;
+  vertical-align: -0.075em;
+}
+
+.fa-xl {
+  font-size: 1.5em;
+  line-height: 0.0416666682em;
+  vertical-align: -0.125em;
+}
+
+.fa-2xl {
+  font-size: 2em;
+  line-height: 0.03125em;
+  vertical-align: -0.1875em;
+}
+
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-ul {
+  list-style-type: none;
+  margin-left: var(--fa-li-margin, 2.5em);
+  padding-left: 0;
+}
+.fa-ul > li {
+  position: relative;
+}
+
+.fa-li {
+  left: calc(var(--fa-li-width, 2em) * -1);
+  position: absolute;
+  text-align: center;
+  width: var(--fa-li-width, 2em);
+  line-height: inherit;
+}
+
+.fa-border {
+  border-color: var(--fa-border-color, #eee);
+  border-radius: var(--fa-border-radius, 0.1em);
+  border-style: var(--fa-border-style, solid);
+  border-width: var(--fa-border-width, 0.08em);
+  padding: var(--fa-border-padding, 0.2em 0.25em 0.15em);
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: var(--fa-pull-margin, 0.3em);
+}
+
+.fa-beat {
+  -webkit-animation-name: fa-beat;
+          animation-name: fa-beat;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+          animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  -webkit-animation-timing-function: var(--fa-animation-timing, ease-in-out);
+          animation-timing-function: var(--fa-animation-timing, ease-in-out);
+}
+
+.fa-bounce {
+  -webkit-animation-name: fa-bounce;
+          animation-name: fa-bounce;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+          animation-iteration-count: var(--fa-animation-iteration-count, infinite);
+  -webkit-animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+          animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));
+}
+
+.fa-fade {
+  -webkit-animation-name: fa-fade;
+          animation-name: fa-fade;
+  -webkit-animation-delay: var(--fa-animation-delay, 0s);
+          animation-delay: var(--fa-animation-delay, 0s);
+  -webkit-animation-direction: var(--fa-animation-direction, normal);
+          animation-direction: var(--fa-animation-direction, normal);
+  -webkit-animation-duration: var(--fa-animation-duration, 1s);
+          animation-duration: var(--fa-animation-duration, 1s);
+  -webkit-animation-iteration-coun
+:null}]}],[\"$\",\"footer\",null,{\"className\":\"bg-white pb-5 pt-7 font-sans text-xs text-[#8a8d91]\",\"children\":[\"$\",\"div\",null,{\"className\":\"mx-auto max-w-[62.5rem] px-4\",\"children\":[[\"$\",\"ul\",null,{\"className\":\"mx-4 space-x-3 border-b pb-3\",\"children\":[[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"English (UK)\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Tiếng Việt\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"中文(台灣)\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"한국어\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"日本語\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Français (France)\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"ภาษาไทย\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Español\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Português (Brasil)\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Deutsch\"}],[\"$\",\"li\",null,{\"className\":\"inline-block pt-px\",\"children\":\"Italiano\"}]]}],[\"$\",\"ul\",null,{\"children\":[[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Sign Up\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Log in\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Messenger\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Facebook Lite\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Video\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Places\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Games\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Marketplace\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Meta Pay\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Meta Store\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Meta Quest\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Meta AI\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Instagram\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Threads\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Fundraisers\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Services\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Voting Information Centre\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Privacy Policy\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Privacy Centre\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Groups\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"About\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Create ad\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Create Page\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Developers\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Careers\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Cookies\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"AdChoices\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Terms\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Help\"}],[\"$\",\"li\",null,{\"className\":\"ml-4 inline-block pt-1\",\"children\":\"Contact uploading and non-usersSettings\"}]]}],[\"$\",\"p\",null,{\"className\":\"ml-4 mt-5\",\"children\":\"Meta © 2024\"}]]}]}]]}],null],null]},[[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[\"$\",\"$Ld\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$f\",\"errorStyles\":[],\"errorScripts\":[],\"template\":[\"$\",\"$Le\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":\"$10\",\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":\"$11\",\"children\":\"404\"}],[\"$\",\"div\",null,{\"style\":\"$12\",\"children\":[\"$\",\"h2\",null,{\"style\":\"$13\",\"children\":\"This page could not be found.\"}]}]]}]}]],\"notFoundStyles\":[],\"styles\":[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/css/f167cc95d06c37a4.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]]}]}],null],null],\"couldBeIntercepted\":false,\"initialHead\":[false,\"$L14\"],\"globalErrorComponent\":\"$15\",\"missingSlots\":\"$W16\"}]]\n"])</script><script>self.__next_f.push([1,"14:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"2\",{\"children\":\"Facebook - log in or sign up\"}],[\"$\",\"meta\",\"3\",{\"name\":\"description\",\"content\":\"Connect with friends and the world around you on Facebook.\"}],[\"$\",\"link\",\"4\",{\"rel\":\"icon\",\"href\":\"/favicon.ico\",\"type\":\"image/x-icon\",\"sizes\":\"16x16\"}],[\"$\",\"meta\",\"5\",{\"name\":\"next-size-adjust\"}]]\n9:null\n"])</script><next-route-announcer style="position: absolute;"></next-route-announcer></body></html>

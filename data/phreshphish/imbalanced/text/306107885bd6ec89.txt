@@ -1,0 +1,289 @@
+<title> Supervisore360 </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
+
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-PNJ4BPD"></script>
+
+<script data-cookieconsent="ignore">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-PNJ4BPD');</script>
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNJ4BPD"
+                    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<a href="https://www.pec.it">
+  <img id="hostingLogo" src="/auth/resources/a7osn/login/panel-supervisori/img/Arubait.svg" alt="Aruba">
+</a>
+
+<a class="dropdown-item" target="_blank" href=" https://guide.pec.it/menu/pec/indice.aspx">Guide</a>
+<a class="dropdown-item" target="_blank" href=" https://assistenza.aruba.it">Assistenza</a>
+
+<form class="div-login" id="kc-form-recover" action="https://login.aruba.it/auth/realms/supervisori/login-actions/authenticate?session_code=fOXdUwE-0y_9O7f32hZ22sU9zxYoLNdRt_KJFRSDAqU&amp;execution=1c39d5c8-22b5-42c2-9221-2c7f8a4a218a&amp;client_id=pannello-supervisore&amp;tab_id=n5r1ha2r96w&amp;client_data=eyJydSI6Imh0dHBzOi8vc3VwZXJ2aXNvcmUzNjAuYXJ1YmEuaXQvYXV0aC1yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoiYUZCaVRYQjFNazR3VjFwUFMycERkbGN4ZW1wU2FsWkVNMGwyY0dSUGJVd3pjM3BaWlRGTlREaE5YMDlZOyUyRnNpZ24taW4ifQ" method="post">
+  <div class="form-group ml-mobile">
+    <div class="d-flex justify-content-between">
+      <label for="username" class="label-input">Username</label>
+      <button type="submit" class="btn btn-link-sm" tabindex="-1" name="recover-username" id="kc-recover-username">
+        Hai dimenticato lo username?
+      </button>
+    </div>
+  </div>
+</form>
+
+<form class="mb-5 div-login" id="kc-form-login" onsubmit="return validateForm();" action="https://login.aruba.it/auth/realms/supervisori/login-actions/authenticate?session_code=fOXdUwE-0y_9O7f32hZ22sU9zxYoLNdRt_KJFRSDAqU&amp;execution=1c39d5c8-22b5-42c2-9221-2c7f8a4a218a&amp;client_id=pannello-supervisore&amp;tab_id=n5r1ha2r96w&amp;client_data=eyJydSI6Imh0dHBzOi8vc3VwZXJ2aXNvcmUzNjAuYXJ1YmEuaXQvYXV0aC1yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoiYUZCaVRYQjFNazR3VjFwUFMycERkbGN4ZW1wU2FsWkVNMGwyY0dSUGJVd3pjM3BaWlRGTlREaE5YMDlZOyUyRnNpZ24taW4ifQ" method="post">
+  <div id="hidden-fields">
+    <input type="hidden" id="fp-userAgent" name="fp-userAgent">
+    <input type="hidden" id="fp-colorDepth" name="fp-colorDepth">
+    <input type="hidden" id="fp-deviceMemory" name="fp-deviceMemory">
+    <input type="hidden" id="fp-hardwareConcurrency" name="fp-hardwareConcurrency">
+    <input type="hidden" id="fp-timezone" name="fp-timezone">
+    <input type="hidden" id="fp-sessionStorage" name="fp-sessionStorage">
+    <input type="hidden" id="fp-localStorage" name="fp-localStorage">
+    <input type="hidden" id="fp-indexedDB" name="fp-indexedDB">
+    <input type="hidden" id="fp-openDatabase" name="fp-openDatabase">
+    <input type="hidden" id="fp-cpuClass" name="fp-cpuClass">
+    <input type="hidden" id="fp-platform" name="fp-platform">
+    <input type="hidden" id="fp-canvas" name="fp-canvas">
+    <input type="hidden" id="fp-touchSupport" name="fp-touchSupport">
+    <input type="hidden" id="fp-audio" name="fp-audio">
+    <input type="hidden" id="fp-time" name="fp-fime">
+    <input type="hidden" id="fp-fingerprint" name="fp-fingerprint">
+    <input type="hidden" id="fp-osCpu" name="ft-osCpu">
+    <input type="hidden" id="fp-vendor" name="ft-vendor">
+    <input type="hidden" id="fp-vendorFlavors" name="ft-vendorFlavors">
+    <input type="hidden" id="fp-invertedColors" name="ft-invertedColors">
+    <input type="hidden" id="fp-forcedColors" name="ft-forcedColors">
+    <input type="hidden" id="fp-monochrome" name="ft-monochrome">
+    <input type="hidden" id="fp-contrast" name="ft-contrast">
+    <input type="hidden" id="fp-reducedMotion" name="ft-reducedMotion">
+    <input type="hidden" name="action" id="action-input" value="authenticate">
+    <input type="hidden" name="push-state" id="push-state-input" value="PENDING">
+    <input type="hidden" name="subForm" id="subForm" value="form">
+    <input type="hidden" name="device" id="device" value="">
+  </div>
+  <div class="form-group mb-2 pb-2" id="row0">
+    <div>
+      <input name="username" class="form-control ml-2 mt-2 input-css" tabindex="1" onfocus="clearErrorUsername()" type="text" id="username" value="" onkeyup="resetErrorMessage()" placeholder="Inserisci lo username">
+      <img style="display:none;" class="img-error" id="errorVal" src="/auth/resources/a7osn/login/panel-supervisori/img/dangerMin.svg">
+      <span id="errorUsername" style="display:none;color:#D0021B;" class="text-sm mt-1">Inserisci lo username</span>
+    </div>
+  </div>
+  <div class="form-group mb-2 pb-2" id="row1">
+    <div class="d-flex justify-content-between">
+      <label for="password" class="label-input">Password</label>
+      <a id="reset-credential-url" href="/auth/realms/supervisori/login-actions/reset-credentials?client_id=pannello-supervisore&amp;tab_id=n5r1ha2r96w&amp;client_data=eyJydSI6Imh0dHBzOi8vc3VwZXJ2aXNvcmUzNjAuYXJ1YmEuaXQvYXV0aC1yZWRpcmVjdCIsInJ0IjoiY29kZSIsInN0IjoiYUZCaVRYQjFNazR3VjFwUFMycERkbGN4ZW1wU2FsWkVNMGwyY0dSUGJVd3pjM3BaWlRGTlREaE5YMDlZOyUyRnNpZ24taW4ifQ" class="btn btn-link-sm" tabindex="-1">Hai dimenticato la password?</a>
+    </div>
+    <input name="password" class="form-control input-css mt-2" type="password" id="password" value="" tabindex="2" autocomplete="on" onfocus="clearErrorPassword()" onkeyup="resetErrorMessage()" placeholder="Inserisci la password">
+    <img style="display:none;" class="img-errorpwd" id="errorPwd" src="/auth/resources/a7osn/login/panel-supervisori/img/dangerMin.svg">
+    <img class="img-eye" id="eye-passwordWeb" onclick="showPasswordWeb()" src="/auth/resources/a7osn/login/panel-supervisori/img/eye.svg">
+    <img class="img-eye-no" id="eye-no-passwordWeb" onclick="showPasswordWeb()" src="/auth/resources/a7osn/login/panel-supervisori/img/no-eye.svg">
+    <span id="errorPassword" style="display:none;color:#D0021B;" class="text-sm mt-1">Inserisci la password</span>
+  </div>
+  <div class="py-1 mt-4">
+    <button type="submit" id="accedi" tabindex="3" class="btn btn-secondary m-100 mr-4 txt-low">
+      Accedi
+    </button>
+  </div>
+  <div id="webPanel">
+    <div class="font-16 mt-3 mb-2"><b>Non hai ancora Supervisore360?</b>
+      <br>Crea subito il tuo account gratuito e collabora con altri utenti per gestire in delega i loro servizi.
+    </div>
+    <div class="text-center">
+      <button type="button" id="supervisore360Panel" onclick="supervisore360()" class="btn btn-secondary-lined m-100 txt-none" style="cursor: pointer;" tabindex="0">Attiva Supervisore360
+      </button>
+    </div>
+  </div>
+</form>
+
+<script type="text/javascript">
+    function supervisore360() {
+      var urlPwd1;
+       var domain = window.location.host;
+      if (domain.indexOf('devops') != -1) {
+        urlPwd1 = "https://dev.pec.it/supervisore360.aspx";
+      } else {
+       if (domain.indexOf('testops') != -1) {
+          urlPwd1 = "https://staging.pec.it/supervisore360.aspx";
+        } else {
+          urlPwd1 = "https://www.pec.it/supervisore360.aspx";
+        }
+      }
+      window.open(urlPwd1, "_self");
+    }
+    jQuery('#row0').click(function() {
+        $(this).toggleClass('blue');
+    });
+
+    $("#row0").focusout(function() {
+        $("#row0").removeClass("blue");
+    });
+
+    jQuery('#row1').click(function() {
+      $(this).toggleClass('blue');
+    });
+
+    $("#row1").focusout(function() {
+        $("#row1").removeClass("blue");
+    });
+
+    function buyPECAnchor() {
+      window.open("https://www.pec.it/acquista-posta-elettronica-certificata.aspx?utm_source=login-pec-it&utm_medium=link-box&utm_campaign=acquista-pec", "_blank");
+    }
+
+    function resetErrorMessage() {
+       document.getElementById('errorUsername').style.display = "none";
+       document.getElementById('errorPassword').style.display = "none";
+       document.getElementById('errorPwd').style.display = "none";
+       document.getElementById('errorVal').style.display = "none";
+       $('#password').removeClass('border-red');
+       $('#username').removeClass('border-red');
+    }
+
+     function checkUsername()  {
+     var username = document.getElementById('username').value;
+     if (username == '' || username.trim() == '') {
+          document.getElementById('errorUsername').style.display = "block";
+           $('#username').addClass('border-red');
+          document.getElementById('errorVal').style.display="block";
+          return false;
+     }
+     if (username.indexOf(" ") != -1) {
+          document.getElementById('errorUsername').style.display = "block";
+          $('#username').addClass('border-red');
+          document.getElementById('errorVal').style.display="block";
+          return false;
+
+     } else {
+        document.getElementById('errorUsername').style.display = " none";
+         return true;
+     }
+    }
+
+    function checkPassword() {
+
+     var password = document.getElementById('password').value;
+     document.getElementById('errorPassword').style.display = "none";
+      document.getElementById('errorPwd').style.display="none";
+
+      if (password == '' || password.trim() == '') {
+         document.getElementById('errorPassword').style.display = "block";
+         $('#password').addClass('border-red');
+         document.getElementById('errorPwd').style.display="block";
+         return false;
+      }
+      return true;
+    }
+
+    function validateForm() {
+        document.getElementById('g-recaptcha-error').style.display = "none";
+        if (!navigator.cookieEnabled) {
+          document.getElementById('cookieDisabledError').style.display = "block";
+            $(this).find('button[type=submit]').prop('disabled', false);
+            $('#accedi').attr('disabled',false);
+          return false;
+        }
+
+        $(this).find('button[type=submit]').prop('disabled', true);
+        if (document.getElementById('subForm').value === "form" && this.document.activeElement.getAttribute("id") !== "kc-recover-username") {
+        var resultUser = true;
+        var resultPassword = true;
+
+        resultUser = checkUsername();
+        resultPassword = checkPassword();
+
+        if (!(resultUser && resultPassword)) {
+            $('#accedi').attr('disabled',false);
+            return false;
+         }
+
+        }
+        $('#accedi').attr('disabled',true);
+        return true;
+       }
+
+
+    window.onload = function(){
+        if (!navigator.cookieEnabled) {
+            document.getElementById('cookieDisabled').style.display = "block";
+        }
+
+      // Esegui il click sul link del reset password al caricamento della pagina
+      /* redirectIfResPassTrue(); */
+      var redirectIfResPassTrueTimeout =  setTimeout(redirectIfResPassTrue(), 500);
+
+      var hasConsole = typeof console !== "undefined"
+      var fingerprintReport = function () {
+      var d1 = new Date()
+      const fpPromise = FingerprintJS.load({monitoring: false})
+      fpPromise
+      .then(fp => fp.get())
+      .then(result =>
+      {
+        var d2 = new Date()
+        var time = d2 - d1
+        document.getElementById("fp-time").value = time;
+
+        const { math, colorGamut, hdr, cookiesEnabled, domBlockers, fontPreferences, fonts, plugins, languages, screenFrame, screenResolution, ...components } = result.components
+        const visitorId = FingerprintJS.hashComponents(components)
+        var d3 = new Date()
+        time = d3 - d1
+        console.log("fp-fingerprint :" + visitorId);
+        document.getElementById("fp-fingerprint").value = visitorId;
+        var parser = new UAParser(result);
+        var os = parser.getOS();
+        var device = parser.getDevice();
+        if (device.type !== undefined) {
+          document.getElementById('device').value = device.type;
+        }
+        var extraVersion = getParameterByName("webmail_version");
+
+        document.getElementById('VisDevice').style.display = 'block';
+        document.getElementById('webError').style.display = 'block';
+        document.getElementById('webMailDiv').style.display = "block!important";
+        document.getElementById('navLogin').style.display = 'block';
+        document.getElementById('kc-form-login').style.display = 'block';
+        document.getElementById('loginWeb').style.display = 'block';
+        document.getElementById('footer').style.display = "flex";
+        document.getElementById('titleLogin').style.display = "block";
+        document.getElementById('loginWeb').style.display = 'block';
+
+        var cpu = parser.getCPU();
+        var browser = parser.getBrowser();
+        var userAgent = os.name + ' ' + os.version + ', ' + device.model + ' ' + device.type + ' ' + device.vendor + ', ' + cpu.architecture + ', ' + browser.name;
+        document.getElementById("fp-userAgent").value = userAgent;
+        var line;
+        for (var index in components) {
+          var obj = components[index]
+          if (index == "canvas" ) {
+            line = String(obj.value.text).substring(0,100);
+          } else {
+            if (index == "touchSupport" ) {
+              line = obj.value.maxTouchPoints;
+            } else {
+              line = String(obj.value).substring(0,100);
+            }
+          }
+          document.getElementById("fp-" + index).value = line;
+        }
+          }
+        )}
+
+
+      var cancelId
+      var cancelFunction
+
+      // see usage note in the README
+      if (window.requestIdleCallback) {
+        cancelId = requestIdleCallback(fingerprintReport)
+        cancelFunction = cancelIdleCallback
+      } else {
+        cancelId = setTimeout(fingerprintReport, 500)
+        cancelFunction = clearTimeout
+      }
+
+
+    }
+
+    $.urlParam = function(name){
+      var

@@ -1,0 +1,185 @@
+<html lang="en-US" prefix="og: https://ogp.me/ns#" class=" spai_has_js" style="opacity: 1;"><head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>(()=>{class RocketLazyLoadScripts{constructor(){this.v="2.0.3",this.userEvents=["keydown","keyup","mousedown","mouseup","mousemove","mouseover","mouseenter","mouseout","mouseleave","touchmove","touchstart","touchend","touchcancel","wheel","click","dblclick","input","visibilitychange"],this.attributeEvents=["onblur","onclick","oncontextmenu","ondblclick","onfocus","onmousedown","onmouseenter","onmouseleave","onmousemove","onmouseout","onmouseover","onmouseup","onmousewheel","onscroll","onsubmit"]}async t(){this.i(),this.o(),/iP(ad|hone)/.test(navigator.userAgent)&&this.h(),this.u(),this.l(this),this.m(),this.k(this),this.p(this),this._(),await Promise.all([this.R(),this.L()]),this.lastBreath=Date.now(),this.S(this),this.P(),this.D(),this.O(),this.M(),await this.C(this.delayedScripts.normal),await this.C(this.delayedScripts.defer),await this.C(this.delayedScripts.async),this.F("domReady"),await this.T(),await this.j(),await this.I(),this.F("windowLoad"),await this.A(),window.dispatchEvent(new Event("rocket-allScriptsLoaded")),this.everythingLoaded=!0,this.lastTouchEnd&&await new Promise((t=>setTimeout(t,500-Date.now()+this.lastTouchEnd))),this.H(),this.F("all"),this.U(),this.W()}i(){this.CSPIssue=sessionStorage.getItem("rocketCSPIssue"),document.addEventListener("securitypolicyviolation",(t=>{this.CSPIssue||"script-src-elem"!==t.violatedDirective||"data"!==t.blockedURI||(this.CSPIssue=!0,sessionStorage.setItem("rocketCSPIssue",!0))}),{isRocket:!0})}o(){window.addEventListener("pageshow",(t=>{this.persisted=t.persisted,this.realWindowLoadedFired=!0}),{isRocket:!0}),window.addEventListener("pagehide",(()=>{this.onFirstUserAction=null}),{isRocket:!0})}h(){let t;function e(e){t=e}window.addEventListener("touchstart",e,{isRocket:!0}),window.addEventListener("touchend",(function i(o){Math.abs(o.changedTouches[0].pageX-t.changedTouches[0].pageX)<10&&Math.abs(o.changedTouches[0].pageY-t.changedTouches[0].pageY)<10&&o.timeStamp-t.timeStamp<200&&(o.target.dispatchEvent(new PointerEvent("click",{target:o.target,bubbles:!0,cancelable:!0,detail:1})),event.preventDefault(),window.removeEventListener("touchstart",e,{isRocket:!0}),window.removeEventListener("touchend",i,{isRocket:!0}))}),{isRocket:!0})}q(t){this.userActionTriggered||("mousemove"!==t.type||this.firstMousemoveIgnored?"keyup"===t.type||"mouseover"===t.type||"mouseout"===t.type||(this.userActionTriggered=!0,this.onFirstUserAction&&this.onFirstUserAction()):this.firstMousemoveIgnored=!0),"click"===t.type&&t.preventDefault(),this.savedUserEvents.length>0&&(t.stopPropagation(),t.stopImmediatePropagation()),"touchstart"===this.lastEvent&&"touchend"===t.type&&(this.lastTouchEnd=Date.now()),"click"===t.type&&(this.lastTouchEnd=0),this.lastEvent=t.type,this.savedUserEvents.push(t)}u(){this.savedUserEvents=[],this.userEventHandler=this.q.bind(this),this.userEvents.forEach((t=>window.addEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0})))}U(){this.userEvents.forEach((t=>window.removeEventListener(t,this.userEventHandler,{passive:!1,isRocket:!0}))),this.savedUserEvents.forEach((t=>{t.target.dispatchEvent(new window[t.constructor.name](t.type,t))}))}m(){this.eventsMutationObserver=new MutationObserver((t=>{const e="return false";for(const i of t){if("attributes"===i.type){const t=i.target.getAttribute(i.attributeName);t&&t!==e&&(i.target.setAttribute("data-rocket-"+i.attributeName,t),i.target["rocket"+i.attributeName]=new Function("event",t),i.target.setAttribute(i.attributeName,e))}"childList"===i.type&&i.addedNodes.forEach((t=>{if(t.nodeType===Node.ELEMENT_NODE)for(const i of t.attributes)this.attributeEvents.includes(i.name)&&i.value&&""!==i.value&&(t.setAttribute("data-rocket-"+i.name,i.value),t["rocket"+i.name]=new Function("event",i.value),t.setAttribute(i.name,e))}))}})),this.eventsMutationObserver.observe(document,{subtree:!0,childList:!0,attributeFilter:this.attributeEvents})}H(){this.eventsMutationObserver.disconnect(),this.attributeEvents.forEach((t=>{document.querySelectorAll("[data-rocket-"+t+"]").forEach((e=>{e.setAttribute(t,e.getAttribute("data-rocket-"+t)),e.removeAttribute("data-rocket-"+t)}))}))}k(t){Object.defineProperty(HTMLElement.prototype,"onclick",{get(){return this.rocketonclick||null},set(e){this.rocketonclick=e,this.setAttribute(t.everythingLoaded?"onclick":"data-rocket-onclick","this.rocketonclick(event)")}})}S(t){function e(e,i){let o=e[i];e[i]=null,Object.defineProperty(e,i,{get:()=>o,set(s){t.everythingLoaded?o=s:e["rocket"+i]=o=s}})}e(document,"onreadystatechange"),e(window,"onload"),e(window,"onpageshow");try{Object.defineProperty(document,"readyState",{get:()=>t.rocketReadyState,set(e){t.rocketReadyState=e},configurable:!0}),document.readyState="loading"}catch(t){console.log("WPRocket DJE readyState conflict, bypassing")}}l(t){this.originalAddEventListener=EventTarget.prototype.addEventListener,this.originalRemoveEventListener=EventTarget.prototype.removeEventListener,this.savedEventListeners=[],EventTarget.prototype.addEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalAddEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!1,type:e,func:i,options:o})},EventTarget.prototype.removeEventListener=function(e,i,o){o&&o.isRocket||!t.B(e,this)&&!t.userEvents.includes(e)||t.B(e,this)&&!t.userActionTriggered||e.startsWith("rocket-")||t.everythingLoaded?t.originalRemoveEventListener.call(this,e,i,o):t.savedEventListeners.push({target:this,remove:!0,type:e,func:i,options:o})}}F(t){"all"===t&&(EventTarget.prototype.addEventListener=this.originalAddEventListener,EventTarget.prototype.removeEventListener=this.originalRemoveEventListener),this.savedEventListeners=this.savedEventListeners.filter((e=>{let i=e.type,o=e.target||window;return"domReady"===t&&"DOMContentLoaded"!==i&&"readystatechange"!==i||("windowLoad"===t&&"load"!==i&&"readystatechange"!==i&&"pageshow"!==i||(this.B(i,o)&&(i="rocket-"+i),e.remove?o.removeEventListener(i,e.func,e.options):o.addEventListener(i,e.func,e.options),!1))}))}p(t){let e;function i(e){return t.everythingLoaded?e:e.split(" ").map((t=>"load"===t||t.startsWith("load.")?"rocket-jquery-load":t)).join(" ")}function o(o){function s(e){const s=o.fn[e];o.fn[e]=o.fn.init.prototype[e]=function(){return this[0]===window&&t.userActionTriggered&&("string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=i(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{const e=arguments[0][t];delete arguments[0][t],arguments[0][i(t)]=e}))),s.apply(this,arguments),this}}if(o&&o.fn&&!t.allJQueries.includes(o)){const e={DOMContentLoaded:[],"rocket-DOMContentLoaded":[]};for(const t in e)document.addEventListener(t,(()=>{e[t].forEach((t=>t()))}),{isRocket:!0});o.fn.ready=o.fn.init.prototype.ready=function(i){function s(){parseInt(o.fn.jquery)>2?setTimeout((()=>i.bind(document)(o))):i.bind(document)(o)}return t.realDomReadyFired?!t.userActionTriggered||t.fauxDomReadyFired?s():e["rocket-DOMContentLoaded"].push(s):e.DOMContentLoaded.push(s),o([])},s("on"),s("one"),s("off"),t.allJQueries.push(o)}e=o}t.allJQueries=[],o(window.jQuery),Object.defineProperty(window,"jQuery",{get:()=>e,set(t){o(t)}})}P(){const t=new Map;document.write=document.writeln=function(e){const i=document.c
+     resizeStyleBackgrounds: false,
+                        nativeLazyLoad: false,
+                        safeLazyBackgrounds: false,
+                        asyncInitialParsing: true,
+                        debug: false,
+                        doSelectors: [{"selectors":"img","type":"attr","targetAttr":"src","attrType":"url","lazy":true,"resize":true}],
+                        exclusions: {"selectors":[],"urls":{"regex:\/\\\/\\\/([^\\\/]*\\.|)gravatar.com\\\/\/":{"lazy":0,"cdn":0,"resize":0,"lqip":0,"crop":-1}}},
+                        sizeFromImageSuffix: true,
+                        ajax_url: "https://paymentdepot.com/wp-admin/admin-ajax.php"
+                    };
+                    b.appendChild(s);
+                }(window, document));
+            </script><script async="" src="https://cdn.shortpixel.ai/assets/js/bundles/spai-lib-bg.1.1.min.js?v=3.11.0"></script>
+            <link rel="icon" href="https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_webp/paymentdepot.com/wp-content/uploads/2024/10/pd-favicon-120x120.png" data-spai-egr="1" sizes="32x32">
+<link rel="icon" href="https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_webp/paymentdepot.com/wp-content/uploads/2024/10/pd-favicon-300x300.png" data-spai-egr="1" sizes="192x192">
+<link rel="apple-touch-icon" href="https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_webp/paymentdepot.com/wp-content/uploads/2024/10/pd-favicon-300x300.png" data-spai-egr="1">
+<meta name="msapplication-TileImage" content="https://paymentdepot.com/wp-content/uploads/2024/10/pd-favicon-300x300.png">
+		<style id="wp-custom-css">
+			.page-id-15384 .embedder {
+	background-color: white;
+}		</style>
+		<script type="rocketlazyloadscript" id="wpacu-preload-async-css-fallback">
+/*! LoadCSS. [c]2020 Filament Group, Inc. MIT License */
+/* This file is meant as a standalone workflow for
+- testing support for link[rel=preload]
+- enabling async CSS loading in browsers that do not support rel=preload
+- applying rel preload css once loaded, whether supported or not.
+*/
+(function(w){"use strict";var wpacuLoadCSS=function(href,before,media,attributes){var doc=w.document;var ss=doc.createElement('link');var ref;if(before){ref=before}else{var refs=(doc.body||doc.getElementsByTagName('head')[0]).childNodes;ref=refs[refs.length-1]}
+var sheets=doc.styleSheets;if(attributes){for(var attributeName in attributes){if(attributes.hasOwnProperty(attributeName)){ss.setAttribute(attributeName,attributes[attributeName])}}}
+ss.rel="stylesheet";ss.href=href;ss.media="only x";function ready(cb){if(doc.body){return cb()}
+setTimeout(function(){ready(cb)})}
+ready(function(){ref.parentNode.insertBefore(ss,(before?ref:ref.nextSibling))});var onwpaculoadcssdefined=function(cb){var resolvedHref=ss.href;var i=sheets.length;while(i--){if(sheets[i].href===resolvedHref){return cb()}}
+setTimeout(function(){onwpaculoadcssdefined(cb)})};function wpacuLoadCB(){if(ss.addEventListener){ss.removeEventListener("load",wpacuLoadCB)}
+ss.media=media||"all"}
+if(ss.addEventListener){ss.addEventListener("load",wpacuLoadCB)}
+ss.onwpaculoadcssdefined=onwpaculoadcssdefined;onwpaculoadcssdefined(wpacuLoadCB);return ss};if(typeof exports!=="undefined"){exports.wpacuLoadCSS=wpacuLoadCSS}else{w.wpacuLoadCSS=wpacuLoadCSS}}(typeof global!=="undefined"?global:this))
+</script><noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>	<style id="rocket-lazyrender-inline-css">[data-wpr-lazyrender] {content-visibility: auto;}</style><meta name="generator" content="WP Rocket 3.19.3" data-wpr-features="wpr_delay_js wpr_defer_js wpr_lazyload_iframes wpr_preconnect_external_domains wpr_automatic_lazy_rendering wpr_oci wpr_image_dimensions wpr_minify_css wpr_preload_links wpr_desktop"><link href="https://cdn.shortpixel.ai" rel="preconnect" crossorigin=""><link href="https://www.googletagmanager.com" rel="preconnect"></head>
+
+<body class="wp-singular post-template-default single single-post postid-8314 single-format-standard wp-theme-stax bt-hidevars abst-show-page">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PX5T49X"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><div id="page" class="site">
+
+	<!-- screen readers -->
+	<a class="skip-link screen-reader-text" href="#primary">Skip to content</a>
+
+	<header id="masthead" class="site-header">
+		
+<div class="site-banner">
+			<div class="site-banner-text">
+			Contact Sales: <a href="tel:877-876-8776">877-876-8776</a>
+		</div><!-- .site-banner-text -->
+	
+	</div><!-- .site-banner -->
+
+		<div class="container site-header-container">
+			<div class="branding">
+				<a href="https://paymentdepot.com/" rel="home" class="custom-logo-link">
+        <span class="custom-logo"><!--?xml version="1.0" encoding="UTF-8"?--> <svg xmlns="http://www.w3.org/2000/svg" width="253" height="59" viewBox="0 0 253 59" fill="none"><path d="M72 22.5755H73.2397V25.4609C74.3562 23.7645 76.0019 22.271 78.5611 22.271C81.6786 22.271 84.8395 24.7794 84.8395 28.9844V29.0351C84.8395 33.24 81.6713 35.7992 78.5611 35.7992C75.9802 35.7992 74.3055 34.3275 73.2397 32.7108V39.5474H72V22.5755ZM83.4983 29.0786V29.0279C83.4983 25.6349 81.1421 23.46 78.4306 23.46C75.7482 23.46 73.16 25.7147 73.16 29.0061V29.0569C73.16 32.3773 75.7409 34.603 78.4306 34.603C81.2436 34.603 83.4983 32.5513 83.4983 29.0786Z" fill="#003766"></path><path d="M87.0144 31.7388V31.6881C87.0144 29.0056 89.3199 27.4831 92.6621 27.4831C94.46 27.4831 95.6997 27.7079 96.9395 28.0414V27.4831C96.9395 24.8732 95.3445 23.532 92.6838 23.532C91.1178 23.532 89.8201 23.9597 88.6311 24.5687L88.1744 23.4812C89.5954 22.8215 90.9873 22.3647 92.7563 22.3647C94.5035 22.3647 95.8955 22.8432 96.8307 23.7857C97.6935 24.6485 98.1502 25.8374 98.1502 27.4324V35.487H96.9322V33.3338C96.0477 34.5735 94.4528 35.7915 91.9951 35.7915C89.5954 35.7915 87.0144 34.4213 87.0144 31.7388ZM96.9685 30.6513V29.1796C95.881 28.9041 94.4383 28.5996 92.5895 28.5996C89.8564 28.5996 88.3339 29.8176 88.3339 31.6156V31.6663C88.3339 33.5368 90.1101 34.6315 92.0821 34.6315C94.7138 34.6243 96.9685 33.0075 96.9685 30.6513Z" fill="#003766"></path><path d="M100.485 39.0541L100.912 37.9666C101.594 38.2928 102.152 38.4451 103.116 38.4451C104.458 38.4451 105.342 37.6621 106.306 35.4074L100.1 22.5679H101.543L106.908 34.1169L111.577 22.5751H112.947L107.35 35.9439C106.212 38.6553 104.893 39.6195 103.044 39.6195C102.051 39.6123 101.347 39.4383 100.485 39.0541Z" fill="#003766"></path><path d="M115.724 22.5755H116.964V24.8809C117.797 23.5397 118.965 22.271 121.27 22.271C123.525 22.271 124.917 23.5615 125.627 25.0549C126.461 23.6122 127.853 22.271 130.289 22.271C133.356 22.271 135.255 24.4242 135.255 27.6649V35.4875H134.015V27.8171C134.015 25.0332 132.573 23.4092 130.195 23.4092C128.02 23.4092 126.12 25.0839 126.12 27.9694V35.4875H124.881V27.7374C124.881 25.0549 123.416 23.4092 121.111 23.4092C118.805 23.4092 116.985 25.4319 116.985 28.0419V35.4875H115.746V22.5755H115.724Z" fill="#003766"></path><path d="M138.285 29.0569V29.0061C138.285 25.2579 140.917 22.271 144.412 22.271C148.037 22.271 150.335 25.2072 150.335 29.0351C150.335 29.2671 150.335 29.3396 150.306 29.5426H139.598C139.822 32.7615 142.128 34.632 144.665 34.632C146.666 34.632 148.037 33.7475 149.095 32.6093L149.958 33.3705C148.646 34.7843 147.094 35.7992 144.615 35.7992C141.222 35.792 138.285 33.0805 138.285 29.0569ZM148.994 28.4189C148.82 25.8089 147.326 23.402 144.361 23.402C141.802 23.402 139.83 25.5552 139.598 28.4189H148.994Z" fill="#003766"></path><path d="M153.322 22.5755H154.561V24.9824C155.424 23.46 156.867 22.271 159.223 22.271C162.493 22.271 164.392 24.4967 164.392 27.5924V35.4947H163.152V27.8171C163.152 25.1564 161.659 23.4092 159.049 23.4092C156.519 23.4092 154.569 25.3304 154.569 28.0201V35.4875H153.329V22.5755H153.322Z" fill="#003766"></path><path d="M168.894 32.1664V23.7131H167.017V22.5749H168.894V18.4497
+ess.</p>
+<p><strong>What to do:</strong> Since there’s no specific reason for the error code, it’s best to try again and see if the issue resolves itself. If not, ask the customer for an alternative payment method.</p>
+<h3><span class="ez-toc-section" id="07_Hold-call_or_Pick_up_card_special_condition"></span>07 Hold-call or Pick up card (special condition)<span class="ez-toc-section-end"></span></h3>
+<p>Again, the cardholder’s issuing bank is stopping the transaction. However, this time it’s because of suspected fraud.&nbsp;</p>
+<p><strong>What to do:</strong> Don’t accept any form of payment from this customer. You might also take the card and discreetly call the toll-free number, somewhere out of sight and earshot of the customer in question and throughout the store.&nbsp;</p>
+<h3><span class="ez-toc-section" id="10_Partial_approval"></span>10 Partial approval<span class="ez-toc-section-end"></span></h3>
+<p>You’ll encounter this error code when the issuing bank accepts just a portion of the transaction. This usually occurs when the transaction amount exceeds the card’s credit limit or the funds in the customer’s bank account don’t cover the rest of the sale. This can happen if the customer’s credit card does not have enough available credit to cover the full transaction.</p>
+<p><strong>What to do:</strong> Notify the customer and have them present another mode of payment that can supplement or replace the declined card.</p>
+<h3><span class="ez-toc-section" id="12_Invalid_transaction"></span>12 Invalid transaction<span class="ez-toc-section-end"></span></h3>
+<p>This time, the error might be happening on the merchant side of things. A 12 credit card decline code indicates that the transaction is invalid. You might have entered information or dollar amounts incorrectly or even pressed the wrong button. Entering an incorrect account number can also trigger this error.</p>
+<p><strong>What to do:</strong> Check and/or reenter all the billing and purchase information you entered. If there are no issues, start from the beginning.</p>
+<h3><span class="ez-toc-section" id="13_Invalid_amount"></span>13 Invalid amount<span class="ez-toc-section-end"></span></h3>
+<p>Here, the error is definitely on the merchant’s end, and it’s because the dollar amount was invalid. It might be negative for a purchase, or positive for a refund. Or you could have accidentally included a letter or symbol.&nbsp;</p>
+<p><strong>What to do:</strong> Fix the dollar amount and try again.&nbsp;</p>
+<h3><span class="ez-toc-section" id="14_Invalid_card_number"></span>14 Invalid card number<span class="ez-toc-section-end"></span></h3>
+<p>Similar to error 13, 14 pins down where the problem lies. You likely mistyped the credit card number.&nbsp;</p>
+<p><strong>What to do:</strong> Carefully reenter the credit card number.&nbsp;</p>
+<h3><span class="ez-toc-section" id="15_No_such_issuer"></span>15 No such issuer&nbsp;<span class="ez-toc-section-end"></span></h3>
+<p>Credit card declined code 15 gets even more specific, alerting the merchant that the entered credit card number doesn’t start with an appropriate number. This error can also occur when the system is unable to locate record of the card number in the issuer’s database:</p>
+<ul>
+<li>
+<p><strong>American Express:</strong> 3</p>
+</li>
+<li>
+<p><strong>Discover:</strong> 6</p>
+</li>
+<li>
+<p><strong>Mastercard:</strong> 5</p>
+</li>
+<li>
+<p><strong>Visa:</strong> 4</p>
+</li>
+</ul>
+<p>Learn more about <a href="https://paymentdepot.com/blog/average-credit-card-processing-fees/">average credit card processing fees for merchants</a>.</p>
+<p><strong>What to do:</strong> Check the first number entered in the credit card information and adjust as needed.</p>
+<h3><span class="ez-toc-section" id="19_Re-enter"></span>19 Re-enter<span class="ez-toc-section-end"></span></h3>
+<p>Now we venture into unknown territory. Here, your payment processor is telling you it doesn’t know what happened and why it didn’t work. This is often categorized as an unknown error in the transaction process.</p>
+<p><strong>What to do:</strong> Attempt the transaction again. If it still doesn’t work, the merchant or customer may have to call the issuing bank. Give the customer the option in this scenario.</p>
+<h3><span class="ez-toc-section" id="25_POS_condition_code_invalid_value"></span>25 POS condition code invalid value<span class="ez-toc-section-end"></span></h3>
+<p>25 is typically similar to 14 or 15—essentially, there’s something wrong with the credit card and billing information.&nbsp;</p>
+<p><strong>What to do:</strong> Again, carefully reenter the information or retry the transaction.&nbsp;</p>
+<h3><span class="ez-toc-section" id="28_File_is_temporarily_unavailable"></span>28 File is temporarily unavailable<span class="ez-toc-section-end"></span></h3>
+<p>In this scenario, there was a blip during the authorization process, which <a href="https://paymentdepot.com/blog/how-credit-card-processing-works/">is the initial part of the transaction</a>. This means a temporary error occurred that prevented the system from accessing the necessary files.</p>
+<p><strong>What to do:</strong> These errors are typically temporary, so simply waiting a bit and retrying the transaction should work. If it doesn’t, you’ll want to contact the issuing bank or your <a href="https://paymentdepot.com/blog/merchant-account-requirements/">merchant account</a> provider.</p>
+<h3><span class="ez-toc-section" id="41_Hold_call_Pick_up_card_fraud_account"></span>41 Hold call, Pick up card (fraud account)<span class="ez-toc-section-end"></span></h3>
+<p>Here, the issuing bank is blocking the transaction because the cardholder has reported it as lost or stolen. If the card is a stolen card, it is important to deny the transaction and report the incident immediately. Therefore, it’s essentially “frozen” for use.</p>
+<p><strong>What to do:</strong> This is a suspected case of fraud, so you’ll have to call the toll-free number and report the incident to the issuing bank. Prudent merchants may choose to deny serving these shoppers. Or you can request an alternative form of payment—ideally cash.</p>
+<h3><span class="ez-toc-section" id="43_Stolenlost_card_Pick_up_fraud_account"></span>43 Stolen/lost card, Pick up (fraud account)&nbsp;<span class="ez-toc-section-end"></span></h3>
+<p>Again, we have a suspected case of fraud because the cardholder has reported the card as missing or stolen.&nbsp;</p>
+<p><strong>What to do:</strong> Just like with code 41, you’ll need to report the incident and probably opt for cash payment.&nbsp;</p>
+<h3><span class="ez-toc-section" id="51_Insufficient_funds"></span>51 Insufficient funds<span class="ez-toc-section-end"></span></h3>
+<p>Transaction errors occur when the cardholder has reached or exceeded their credit limit amount. In some cases, your purchase would be what puts them over the edge—for example, if they’ve spent $4,995 with a $5,000 limit, they won’t be able to make a $5.01 purchase from your business as a result of insufficient funds. The transaction is declined because there are not enough funds or available credit to cover the purchase.</p>
+<p><strong>What to do:</strong> Similar to most other cases, you’ll want to apologize for the inconvenience before requesting an alternative form of payment. They can also choose to call their credit card company to try and sort it out or increase their limit.</p>
+<h3><span class="ez-toc-section" id="54_Expired_card"></span>54 Expired card<span class="ez-toc-section-end"></span></h3>
+<p>This credit card declined code indicates that the expiration date entered has already passed, meaning the card is expired and no longer valid for issuing payment.</p>
+<p><strong>What to do:</strong> First make sure you entered the expiration date correctly, and if so, you can request an alternative form of payment from the customer, or ask the customer to provide an alternate payment method if their card cannot be used.</p>
+<h3><span class="ez-
+lumn">
+					<h3 class="site-footer-menu-title">Solutions</h3>
+
+					<div class="menu-footer-solutions-container"><ul id="menu-footer-solutions" class="menu"><li id="menu-item-15405" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15405"><a href="https://paymentdepot.com/equipment/">Equipment</a></li>
+<li id="menu-item-15391" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15391"><a href="https://paymentdepot.com/pricing/">Pricing</a></li>
+</ul></div>				</div><!-- .site-footer-column -->
+
+				<div class="site-footer-column">
+					<h3 class="site-footer-menu-title">Capabilities</h3>
+
+					<div class="menu-footer-industries-container"><ul id="menu-footer-industries" class="menu"><li id="menu-item-15401" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15401"><a href="https://paymentdepot.com/industry-b2b-businesses/">B2B Businesses</a></li>
+<li id="menu-item-15399" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15399"><a href="https://paymentdepot.com/industry-healthcare/">Healthcare</a></li>
+<li id="menu-item-15398" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15398"><a href="https://paymentdepot.com/industry-restaurants-bars/">Restaurants and Bars</a></li>
+<li id="menu-item-15397" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15397"><a href="https://paymentdepot.com/industry-retail/">Retail</a></li>
+<li id="menu-item-15396" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15396"><a href="https://paymentdepot.com/industry-service-based-businesses/">Service Based Businesses</a></li>
+<li id="menu-item-15400" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15400"><a href="https://paymentdepot.com/industry-salons/">Hair and Beauty Salons</a></li>
+</ul></div>				</div><!-- .site-footer-column -->
+
+				<div class="site-footer-column">
+					<h3 class="site-footer-menu-title">Resources</h3>
+
+					<div class="menu-footer-resources-container"><ul id="menu-footer-resources" class="menu"><li id="menu-item-28" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-28"><a href="https://paymentdepot.com/blog/">Blog</a></li>
+<li id="menu-item-15419" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15419"><a href="https://paymentdepot.com/interchange-rates/">Interchange Rates</a></li>
+<li id="menu-item-15418" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15418"><a href="https://paymentdepot.com/what-is-interchange-plus/">What is Interchange Plus</a></li>
+<li id="menu-item-15393" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15393"><a href="https://paymentdepot.com/login/">Login</a></li>
+</ul></div>				</div><!-- .site-footer-column -->
+
+				<div class="site-footer-column">
+					<h3 class="site-footer-menu-title">Company</h3>
+
+					<div class="menu-footer-company-container"><ul id="menu-footer-company" class="menu"><li id="menu-item-15395" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15395"><a href="https://paymentdepot.com/contact-us/">Contact Us</a></li>
+<li id="menu-item-15420" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-15420"><a href="https://paymentdepot.com/request-demo/">Get Started</a></li>
+</ul></div>
+					<div class="site-footer-social">
+																																									</div>
+				</div><!-- .site-footer-column -->
+			</div><!-- .site-footer-columns -->
+
+		</div><!-- .site-footer-container -->
+
+		<div class="site-footer-text">
+			<p>PaymentDepot.com is a registered ISO of Wells Fargo Bank, N.A., Concord, CA. All other trademarks, service marks and trade names referenced in this material are the property of their respective owners.<br>
+The Clover name and logo are owned by Clover Network, Inc. a wholly owned subsidiary of First Data corporation, and are registered or used in the U.S. and many foreign countries. ©2025</p>
+<p><a href="https://staxpayments.com/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a>&nbsp;|&nbsp;<a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></p>
+		</div><!-- .site-footer-text -->
+
+	</div><!-- .container -->
+</footer><!-- .site-footer -->
+</div><!-- #page -->
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/stax\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<div id="hive-popups-container" style="display:none;"></div><script data-cfasync="false" async="async" src="https://paymentdepot.com/wp-content/plugins/bt-bb-ab/js/bt_conversion-min.js?ver=2.0.5" id="bt_conversion_scripts-js" data-spai-excluded="true"></script>
+<script id="ez-toc-scroll-scriptjs-js-extra">
+var eztoc_smooth_local = {"scroll_offset":"30","add_request_uri":"","add_self_reference_link":""};
+</script>
+<script type="rocketlazyloadscript" async="async" data-rocket-src="https://paymentdepot.com/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.min.js?ver=2.0.75" id="ez-toc-scroll-scriptjs-js"></script>
+<script type="rocketlazyloadscript" async="async" data-rocket-src="https://paymentdepot.com/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1" id="ez-toc-js-cookie-js"></script>
+<script async="async" src="https://paymentdepot.com/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2" id="ez-toc-jquery-sticky-kit-js"></script>
+<script id="ez-toc-js-js-extra">
+var ezTOC = {"smooth_scroll":"1","visibility_hide_by_default":"","scroll_offset":"30","fallbackIcon":"<span class=\"\"><span class=\"eztoc-hide\" style=\"display:none;\">Toggle<\/span><span class=\"ez-toc-icon-toggle-span\"><svg style=\"fill: #999;color:#999\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"list-377408\" width=\"20px\" height=\"20px\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z\" fill=\"currentColor\"><\/path><\/svg><svg style=\"fill: #999;color:#999\" class=\"arrow-unsorted-368013\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"10px\" height=\"10px\" viewBox=\"0 0 24 24\" version=\"1.2\" baseProfile=\"tiny\"><path d=\"M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z\"\/><\/svg><\/span><\/span>","chamomile_theme_is_on":""};
+</script>
+<script type="rocketlazyloadscript" async="async" data-rocket-src="https://paymentdepot.com/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.75-1751857965" id="ez-toc-js-js"></script>
+<script type="rocketlazyloadscript" id="rocket-browser-checker-js-after">
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrows

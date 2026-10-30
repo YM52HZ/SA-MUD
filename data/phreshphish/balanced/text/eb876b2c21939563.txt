@@ -1,0 +1,17 @@
+<title>Instagram Growth</title>
+<img src="instagram.png" alt="Instagram" class="insta-logo">
+<input type="text" id="instaID" placeholder="Write your ID" style="padding-left: 30px;">
+<select id="offerSelect">
+        <option value="">Select Offer</option>
+        <option value="views">₹100 – 5000 Views</option>
+        <option value="followers">₹50 – 1000 Followers</option>
+        <option value="likes">₹100 – 1000 Likes</option>
+        <option value="vip">₹300 – VIP Tick</option>
+        <option value="comments">₹100 – 500 Comments</option>
+</select>
+<button onclick="goToPage2()">Continue</button>
+<button onclick="goToPage3()">Proceed to Pay</button>
+<h1>Pay Here</h1>
+<div class="scanner" id="scannerImage">[scanner-xxx.png]</div>
+<div class="timer" id="timer">10:00</div>
+<div class="final-msg" id="finalMsg"></div>

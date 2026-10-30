@@ -1,0 +1,121 @@
+<base href="https://hisc461.clearcareonline.com/">
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-JCYFGZLEW5&amp;cx=c&amp;_slc=1"></script>
+<script async="" src="https://cdn.pendo.io/agent/static/1445c6be-13d2-49c4-65d9-0c54bf1d9c1e/pendo.js"></script>
+<script async="" src="//www.google-analytics.com/analytics.js"></script>
+<title>Login | WellSky Personal Care</title>
+<script type="text/javascript" charset="utf-8" src="https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/js/packages/jquery-1.8.2.min.js"></script>
+<script type="text/javascript" integrity="sha384-q8pVyAK2InF9wi3dnZ5Wkzj906k+Rvjw1V125dWmOTXWa9vnbqqdWRqUSY5AioHg" src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.8.24/jquery-ui.min.js" crossorigin="anonymous">
+</script>
+<script type="text/javascript" charset="utf-8" src="https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/js/packages/audiojs/audio.js"></script>
+<script>
+    var MEDIA_URL = 'https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/';
+    var add_shifts_from_calendar;
+    var ONLOAD_QUEUE = [
+        function () {
+            add_shifts_from_calendar = $('div#calendar').length;
+        }
+    ];
+    var DASHBOARD_OPEN_SHIFT_A = null;
+    var IS_PROD = true;
+    var ENABLE_WEB_AND_MARKETING_ANALYTICS = true;
+    var COUNTRY = {
+        'name': 'United States',
+        'postal_code_mask': '?99999',
+        'phone_mask': '?(999) 999-9999',
+        'phone_mask_with_extension': '(999) 999-9999? x999999',
+        'distanceLabel': 'Mileage'
+    };
+    var AGENCY = {
+        'id': '4439',
+        'name': 'Bloomington Senior Care LLC',
+        'subdomain': 'hisc461',
+        'state': 'IN',
+        'pay_live_in_hours_to_count': false,
+        'bill_live_in_hours_to_count': false,
+        'new_invoices': true,
+        'payroll_qb': false,
+        'location_name': 'Location',
+        'has_tags': true,
+        'qoc_enabled': true,
+        'qoc_can_create_cic': false,
+        'safety_module_enabled': true,
+        'employment_screening_enabled': false,
+        'employment_screening_available': true,
+        'es_activation_stage': 0
+    };
+    var URLS = {
+        'receivables_invoices_payments': '/accounting/billing/receivables/',
+        'receivables_payment_page': '/accounting/billing/receivables/payment/',
+        'receivables_check_duplicate_invo
+<script language="javascript">
+        var CIC_EXCLUDE_INACTIVE_PARTICIPANTS = true
+    </script>
+<body class="login-forms-rebranded" style="background-image: url(&quot;https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/img/wellsky/ws_bg.png&quot;); display: block;">
+    <div id="ajax-loading">
+        <div id="ajax-loading-horizontal">
+            <img src="https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/img/full-screen-ajax-loading.gif">
+        </div>
+    </div>
+    <div class="container_24">
+        <div id="main">
+            <div class="float_right_top">
+                <a href="/login/">Login</a> |
+                <a href="http://fp.clearcareonline.com">Forgot Password</a>
+            </div>
+            <a id="logo" href="/">
+                <img src="https://logos-clearcare.s3.amazonaws.com/hisc004/Logo-Horizontal-PMS-New%20Beg%20copy.jpg" alt="Bloomington Senior Care LLC">
+            </a>
+            <a id="powered-by" class="rebranding-img" style="margin-top:-35px" href="http://clearcareonline.com/blog/" title="WellSky Personal Care Inc.">
+                <img src="https://dcjfzgbarmze.cloudfront.net/b96f82911f1b9a0be0ae8dadd278d1a6debad326/img/wellsky/WellSky_PersonalCare_RGB.png">
+            </a>
+            <div id="title" class="ui-state-active">
+                <div id="title_page">
+                    <h1>Login</h1>
+                </div>
+            </div>
+            <div id="content">
+                <div class="block">
+                    <div class="grid_10 prefix_6">
+                        <form id="id_form" action="/login/?ts=1752591274.2" method="post" class="form_login Bizible-Exclude" data-url="/multilogin/">
+                            <input type="hidden" name="csrfmiddlewaretoken" value="NI0K6423iivRjg0ECABvhH43fio3lwgW">
+                            <div class="login-wellsky-logo">
+                                <img src="/media/img/wellsky/ws_logo_with_text.png"><br>
+                                <span>Personal Care</span>
+                            </div>
+                            <div id="div_username">
+                                <p id="empty_field_sso" style="color: red"></p>
+                                <label for="id_username">Username:</label>
+                                <input id="id_username" maxlength="254" name="username" type="text">
+                            </div>
+                            <div id="div_password" style="display: none;">
+                                <label for="id_password">Password:</label>
+                                <input id="id_password" name="password" type="password">
+                            </div>
+                            <br>
+                            <div id="login-forgot-password">
+                                <a href="http://fp.clearcareonline.com">Forgot Password</a>
+                            </div>
+                            <div class="login-buttons">
+                                <input id="id_btn_sso" type="submit" value="Continue">
+                                <input id="id_btn_signin" value="Login" style="display: none;" type="undefined">
+                                <input type="hidden" name="next" value="/dashboard/">
+                            </div>
+                        </form>
+                        <div id="main-footer-demo-link">
+                            <a href="/clients/demo/" target="_blank">Demo Page</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="footer">
+            <span>Powered By <a href="http://clearcareonline.com/" target="_blank">WellSky Personal Care Inc.</a></span>
+            |
+            <span><a href="/clients/demo/" target="_blank">Demo Page</a></span>
+        </div>
+    </div>
+    <script type="text/javascript">
+        var FIREBASE_CLIENT_CONFIG = {'apiKey': '[REDACTED]', 'messagingSenderId': '360398221564', 'databaseURL': 'https://amber-fire-8317.firebaseio.com', 'storageBucket': 'amber-fire-8317.appspot.com', 'projectId': 'amber-fire-8317', 'authDomain': 'amber-fire-8317.firebaseapp.com'};
+    </script>
+<div class="ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"><span class="ui-dialog-title" id="ui-dialog-title-resubscribe-dialog">Send Confirmation Message</span><a href="#" class="ui-dialog-titlebar-close ui-corner-all" role="button"><span class="ui-icon ui-icon-closethick">close</span></a></div>
+<div class="ui-dialog-buttonpane ui-widget-content ui-helper-clearfix"><div class="ui-dialog-buttonset"><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">Cancel</span></button><button type="button" class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only" role="button" aria-disabled="false"><span class="ui-button-text">Send</span></button></div></div>

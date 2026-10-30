@@ -1,0 +1,34 @@
+<title>FitPerks Rewards - Login</title>
+<img src="https://wwwperkvillecom.s3.amazonaws.com/images/9710/LOGO_URI/20240724110824" alt="FitPerks Rewards" class="banner_logo img-fluid">
+<form id="signin-form" action="/login/" method="post" data-parsley-validate="" data-parsley-whitespace="trim" novalidate="">
+        <input type="hidden" name="csrfmiddlewaretoken" value="ur0CcMl5C8u9uDX7x0NJxDzrRp7QPvPE">
+        <input type="hidden" name="form_type" value="signin">
+        <input aria-invalid="false" aria-required="true" class="form-control input-lg" data-parsley-maxlength="255" data-parsley-required="true" data-parsley-required-message="This field is required." data-parsley-type="email" id="id_username" maxlength="255" name="username" placeholder="Email" tabindex="1" type="text" data-parsley-id="4">
+        <input aria-invalid="false" aria-required="true" class="form-control input-lg" data-parsley-maxlength="128" data-parsley-required="true" data-parsley-required-message="This field is required." id="id_password" maxlength="128" name="password" placeholder="Password" tabindex="1" type="password" data-parsley-id="6">
+        <input id="id_redirect_to" name="redirect_to" type="hidden">
+        <span class="btn-brand">
+          <button tabindex="1" type="submit" class="btn btn-primary btn-lg btn-submit submit-form">Sign In</button>
+        </span>
+</form>
+<form id="join-form" action="/login/" method="post" data-parsley-validate="" data-parsley-whitespace="trim" novalidate="">
+        <input type="hidden" name="csrfmiddlewaretoken" value="ur0CcMl5C8u9uDX7x0NJxDzrRp7QPvPE">
+        <input type="hidden" name="form_type" value="join">
+        <input aria-invalid="false" aria-required="true" class="form-control input-lg" data-parsley-maxlength="254" data-parsley-required="true" data-parsley-required-message="This field is required." data-parsley-type="email" id="id_email" maxlength="254" name="email" placeholder="Email" type="text" data-parsley-id="10">
+        <input id="id_redirect_to" name="redirect_to" type="hidden">
+        <span class="btn-brand">
+          <button type="submit" class="btn btn-primary btn-lg btn-submit submit-form">Sign Up</button>
+        </span>
+</form>
+<form id="reset-form" action="/login/" method="post" data-parsley-validate="" data-parsley-whitespace="trim" novalidate="">
+        <input type="hidden" name="csrfmiddlewaretoken" value="ur0CcMl5C8u9uDX7x0NJxDzrRp7QPvPE">
+        <input type="hidden" name="form_type" value="reset">
+        <input aria-invalid="false" aria-required="true" class="form-control input-lg" data-parsley-maxlength="254" data-parsley-required="true" data-parsley-required-message="This field is required." data-parsley-type="email" id="id_email" maxlength="254" name="email" placeholder="Email" type="text" data-parsley-id="14">
+        <span class="btn-brand">
+          <button type="submit" class="btn btn-primary btn-lg btn-submit submit-form">Reset</button>
+        </span>
+</form>
+<div class="row-fluid legal_copy">
+          Perkville is the software that powers this rewards program. By continuing, you agree to Perkville's <a href="https://info.perkville.com/terms" target="_blank">Terms of Service</a> and <a href="https://info.perkville.com/privacy" target="_blank">Privacy Policy</a>. Must be 18 years old or over.
+        </div><!-- end row -->
+<a href="https://info.perkville.com/terms" class="nav-item">TERMS</a>
+<a href="https://info.perkville.com/privacy" class="nav-item">PRIVACY</a>

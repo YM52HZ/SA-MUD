@@ -1,0 +1,241 @@
+<html lang="en-US" xmlns:og="http://opengraphprotocol.org/schema/" class="no-js no-svg"><head><meta charset="UTF-8"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\/7\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf("?")==-1){if(href.indexOf("#")==-1){document.location.href=href+"?nowprocket=1"}else{document.location.href=href.replace("#","?nowprocket=1#")}}else{if(href.indexOf("#")==-1){document.location.href=href+"&nowprocket=1"}else{document.location.href=href.replace("#","&nowprocket=1#")}}}}</script><script>class RocketLazyLoadScripts{constructor(e){this.triggerEvents=e,this.eventOptions={passive:!0},this.userEventListener=this.triggerListener.bind(this),this.delayedScripts={normal:[],async:[],defer:[]},this.allJQueries=[]}_addUserInteractionListener(e){this.triggerEvents.forEach((t=>window.addEventListener(t,e.userEventListener,e.eventOptions)))}_removeUserInteractionListener(e){this.triggerEvents.forEach((t=>window.removeEventListener(t,e.userEventListener,e.eventOptions)))}triggerListener(){this._removeUserInteractionListener(this),"loading"===document.readyState?document.addEventListener("DOMContentLoaded",this._loadEverythingNow.bind(this)):this._loadEverythingNow()}async _loadEverythingNow(){this._delayEventListeners(),this._delayJQueryReady(this),this._handleDocumentWrite(),this._registerAllDelayedScripts(),this._preloadAllScripts(),await this._loadScriptsFromList(this.delayedScripts.normal),await this._loadScriptsFromList(this.delayedScripts.defer),await this._loadScriptsFromList(this.delayedScripts.async),await this._triggerDOMContentLoaded(),await this._triggerWindowLoad(),window.dispatchEvent(new Event("rocket-allScriptsLoaded"))}_registerAllDelayedScripts(){document.querySelectorAll("script[type=rocketlazyloadscript]").forEach((e=>{e.hasAttribute("src")?e.hasAttribute("async")&&!1!==e.async?this.delayedScripts.async.push(e):e.hasAttribute("defer")&&!1!==e.defer||"module"===e.getAttribute("data-rocket-type")?this.delayedScripts.defer.push(e):this.delayedScripts.normal.push(e):this.delayedScripts.normal.push(e)}))}async _transformScript(e){return await this._requestAnimFrame(),new Promise((t=>{const n=document.createElement("script");let r;[...e.attributes].forEach((e=>{let t=e.nodeName;"type"!==t&&("data-rocket-type"===t&&(t="type",r=e.nodeValue),n.setAttribute(t,e.nodeValue))})),e.hasAttribute("src")?(n.addEventListener("load",t),n.addEventListener("error",t)):(n.text=e.text,t()),e.parentNode.replaceChild(n,e)}))}async _loadScriptsFromList(e){const t=e.shift();return t?(await this._transformScript(t),this._loadScriptsFromList(e)):Promise.resolve()}_preloadAllScripts(){var e=document.createDocumentFragment();[...this.delayedScripts.normal,...this.delayedScripts.defer,...this.delayedScripts.async].forEach((t=>{const n=t.getAttribute("src");if(n){const t=document.createElement("link");t.href=n,t.rel="preload",t.as="script",e.appendChild(t)}})),document.head.appendChild(e)}_delayEventListeners(){let e={};function t(t,n){!function(t){function n(n){return e[t].eventsToRewrite.indexOf(n)>=0?"rocket-"+n:n}e[t]||(e[t]={originalFunctions:{add:t.addEventListener,remove:t.removeEventListener},eventsToRewrite:[]},t.addEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.add.apply(t,arguments)},t.removeEventListener=function(){arguments[0]=n(arguments[0]),e[t].originalFunctions.remove.apply(t,arguments)})}(t),e[t].eventsToRewrite.push(n)}function n(e,t){let n=e[t];Object.defineProperty(e,t,{get:()=>n||function(){},set(r){e["rocket"+t]=n=r}})}t(document,"DOMContentLoaded"),t(window,"DOMContentLoaded"),t(window,"load"),t(window,"pageshow"),t(document,"readystatechange"),n(document,"onreadystatechange"),n(window,"onload"),n(window,"onpageshow")}_delayJQueryReady(e){let t=window.jQuery;Object.defineProperty(window,"jQuery",{get:()=>t,set(n){if(n&&n.fn&&!e.allJQueries.includes(n)){n.fn.ready=n.fn.init.prototype.ready=function(t){e.domReadyFired?t.bind(document)(n):document.addEventListener("rocket-DOMContentLoaded",(()=>t.bind(document)(n)))};const t=n.fn.on;n.fn.on=n.fn.init.prototype.on=function(){if(this[0]===window){function e(e){return e.split(" ").map((e=>"load"===e||0===e.indexOf("load.")?"rocket-jquery-load":e)).join(" ")}"string"==typeof arguments[0]||arguments[0]instanceof String?arguments[0]=e(arguments[0]):"object"==typeof arguments[0]&&Object.keys(arguments[0]).forEach((t=>{delete Object.assign(arguments[0],{[e(t)]:arguments[0][t]})[t]}))}return t.apply(this,arguments),this},e.allJQueries.push(n)}t=n}})}async _triggerDOMContentLoaded(){this.domReadyFired=!0,await this._requestAnimFrame(),document.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._requestAnimFrame(),window.dispatchEvent(new Event("rocket-DOMContentLoaded")),await this._requestAnimFrame(),document.dispatchEvent(new Event("rocket-readystatechange")),await this._requestAnimFrame(),document.rocketonreadystatechange&&document.rocketonreadystatechange()}async _triggerWindowLoad(){await this._requestAnimFrame(),window.dispatchEvent(new Event("rocket-load")),await this._requestAnimFrame(),window.rocketonload&&window.rocketonload(),await this._requestAnimFrame(),this.allJQueries.forEach((e=>e(window).trigger("rocket-jquery-load"))),window.dispatchEvent(new Event("rocket-pageshow")),await this._requestAnimFrame(),window.rocketonpageshow&&window.rocketonpageshow()}_handleDocumentWrite(){const e=new Map;document.write=document.writeln=function(t){const n=document.currentScript,r=document.createRange(),i=n.parentElement;let o=e.get(n);void 0===o&&(o=n.nextSibling,e.set(n,o));const a=document.createDocumentFragment();r.setStart(a,0),a.appendChild(r.createContextualFragment(t)),i.insertBefore(a,o)}}async _requestAnimFrame(){return new Promise((e=>requestAnimationFrame(e)))}static run(){const e=new RocketLazyLoadScripts(["keydown","mousemove","touchmove","touchstart","touchend","wheel"]);e._addUserInteractionListener(e)}}RocketLazyLoadScripts.run();</script>
+		
+		<meta http-equiv="x-ua-compatible" content="ie=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">		
+		<link href="/gb/en/blog/wp-content/themes/rcconnect_UK_2017/images/favicon.ico" type="image/vnd.microsoft.icon" rel="shortcut icon">
+								<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<!-- GENERATED BY RING CENTRAL ALL-IN-ONE TAGS PLUGIN -->
+		<meta property="fb:app_id" content="519654138372698">
+		<meta property="og:locale" content="en_GB">
+		<meta property="og:type" content="article">
+				<meta property="og:title" content="How to Listen to Voicemail and Ways to Access it | RingCentral UK Blog">
+						<meta property="og:description" content="Learn how to listen to and check your voicemail by following these quick and easy steps.">
+						<meta property="og:url" content="https://www.ringcentral.com/gb/en/blog/ringcentral-answers/how-to-listen-to-check-your-voicemail-quick-easy-steps/">
+				<meta property="og:site_name" content="RingCentral UK Blog">
+		<meta property="article:published_time" content="2022-08-15 09:00:51">
+		<meta property="article:modified_time" content="2025-03-12 11:59:43">
+							
+			<meta property="og:image" content="https://www.ringcentral.com/gb/en/blog/wp-content/uploads/2022/09/how-to-listen-to-voicemail-in-RingCentral-UK-Blog-640x427.jpg">
+			<meta property="og:image:secure_url" content="https://www.ringcentral.com/gb/en/blog/wp-content/uploads/2022/09/how-to-listen-to-voicemail-in-RingCentral-UK-Blog-640x427.jpg">
+			
+						<meta property="og:image:width" content="640">
+						<meta property="og:image:height" content="427">
+				<meta property="twitter:card" content="summary_large_image">
+				<meta property="twitter:url" content="https://www.ringcentral.com/gb/en/blog/ringcentral-answers/how-to-listen-to-check-your-voicemail-quick-easy-steps/">
+						<meta property="twitter:title" c
+18.382C424.485 118.382 431.39 117.331 437.923 115.224C444.442 113.129 450.355 110.086 455.641 106.142C460.934 102.191 465.516 97.3774 469.364 91.7335C473.207 86.0784 476.162 79.6524 478.22 72.4555H443.239C441.597 77.8154 439.004 82.2826 435.463 85.8682C431.903 89.4611 427.207 91.2539 421.349 91.2539C417.86 91.2539 414.982 90.7781 412.721 89.7894C410.46 88.823 408.634 87.4802 407.25 85.7907C405.863 84.0901 404.882 82.1055 404.318 79.8553C403.757 77.6051 403.48 75.1373 403.48 72.4555C403.48 70.7069 403.565 68.881 403.783 66.9812C403.986 65.0962 404.296 63.1079 404.698 61.0421C406.546 50.2743 409.748 42.1773 414.263 36.7731C418.771 31.3763 424.271 28.6945 430.76 28.6945C436.101 28.6945 440.233 30.0741 443.161 32.8481C446.09 35.6148 447.562 39.5692 447.562 44.7152C447.562 45.1284 447.533 45.4862 447.474 45.7813ZM551.122 63.6157C551.225 63.0698 551.284 62.2656 551.284 61.1737C551.284 57.6877 550.082 54.7514 547.71 52.3721C545.312 49.9854 542.324 48.7939 538.735 48.7939C533.637 48.7939 529.513 50.1108 526.355 52.7778C523.197 55.4486 521.191 59.0489 520.32 63.6157H551.122ZM517.383 80.9054C517.28 81.4329 517.199 81.9826 517.147 82.5211C517.081 83.0597 517.066 83.6057 517.066 84.159C517.066 88.3016 518.42 91.5736 521.131 94.0156C523.857 96.4687 527.222 97.675 531.228 97.675C533.954 97.675 536.577 97.0516 539.059 95.8195C541.56 94.5616 543.619 92.7098 545.245 90.1903H577.693C575.299 95.5133 572.178 99.9584 568.323 103.555C564.453 107.13 560.204 110.04 555.523 112.287C550.845 114.493 545.932 116.082 540.775 117.005C535.595 117.919 530.542 118.384 525.536 118.384C519.449 118.384 513.85 117.621 508.751 116.094C503.639 114.577 499.238 112.298 495.553 109.251C491.849 106.222 488.975 102.5 486.913 98.0845C484.848 93.6763 483.804 88.6188 483.804 82.8494C483.804 81.4329 483.903 79.9832 484.058 78.5187C484.202 77.0579 484.405 75.5824 484.623 74.0441C485.818 67.098 488.157 60.7605 491.639 55.0612C495.11 49.3619 499.371 44.5221 504.421 40.5566C509.478 36.5837 515.126 33.5219 521.371 31.3381C527.631 29.1654 534.171 28.0846 541.011 28.0846C547.861 28.0846 553.918 29.0658 559.193 31.0172C564.453 32.9649 568.902 35.691 572.488 39.1696C576.059 42.6445 578.788 46.8904 580.625 51.8888C582.477 56.8725 583.399 62.3689 583.399 68.3485C583.399 72.0448 582.96 76.2206 582.097 80.9054H517.383ZM625.346 32.9698H594.392L579.714 118.382H613.622L621.115 74.8606C621.989 69.3199 623.616 64.9892 625.999 61.8979C628.393 58.8066 632.218 57.261 637.43 57.261C641.116 57.261 643.635 58.2349 644.993 60.1936C646.354 62.1451 647.036 64.5871 647.036 67.5271C647.036 69.3863 646.874 71.2713 646.553 73.2338L638.714 118.382H672.637L681.416 67.1951C682.069 63.4989 682.409 59.9797 682.409 56.6118C682.409 48.1347 680.177 41.6534 675.721 37.212C671.257 32.7632 664.256 30.5241 654.687 30.5241C648.172 30.5241 642.473 31.8632 637.582 34.5155C632.694 37.201 627.858 41.1222 623.066 46.342L625.346 32.9698ZM735.326 117.738C731.508 117.938 728.003 118.118 724.79 118.229C721.6 118.343 718.634 118.38 715.911 118.38C710.802 118.38 706.516 118.133 703.045 117.654C699.562 117.174 696.788 116.289 694.723 115.045C692.657 113.806 691.192 112.128 690.314 110.069C689.447 108.029 689.02 105.406 689.02 102.26C689.02 100.308 689.16 98.1025 689.429 95.6494C689.702 93.2074 690.093 90.5035 690.643 87.5745L696.847 51.9032H684.774L688.046 32.3264H700.588L705.324 5.75179H738.727L734.009 32.3264H750.303L747.034 51.9032H730.737L725.37 82.9929C725.148 83.9816 724.993 84.8558 724.875 85.66C724.761 86.4937 724.706 87.2204 724.706 87.877C724.706 89.9538 725.37 91.4257 726.664 92.311C727.985 93.1742 730.42 93.6021 734.009 93.6021H739.384L735.326 117.738ZM788.103 32.9698H757.286L742.626 118.382H776.531L781.585 88.8783C783.211 79.6672 786.066 73.1748 790.143 69.4822C794.223 65.797 799.726 63.9415 806.68 63.9415C807.879 63.9415 809.048 64.0596 810.199 64.2625C810.424 64.3073 810.649 64.3518 810.873 64.3962L811.294 64.4793C812.052 64.6289 812.801 64.7769 813.526 64.9265L819.572 31.0184C818.856 30.928 818.146 30.8147 817.486 30.7093L817.486 30.7091L817.367 30.6901C816.658 30.5831 815.924 30.5241 815.164 30.5241C802.22 30.5241 792.334 37.1014 785.506 50.2485H785.163L788.103 32.9698ZM849.266 99.1371C852.184 99.1371 854.777 98.617 857.005 97.5288C859.23 96.4442 861.104 94.9466 862.616 93.0284C864.155 91.1323 865.328 88.9079 866.206 86.3441C867.083 83.7988 867.674 81.0654 868.006 78.1253C864.97 79.4238 861.886 80.3718 858.798 80.9879C855.711 81.5781 852.815 82.231 850.159 82.9393C847.499 83.6439 845.194 84.6436 843.312 85.9531C841.398 87.2516 840.232 89.2473 839.801 91.9881V92.9546C839.801 94.8211 840.579 96.3078 842.165 97.4402C843.737 98.5912 846.112 99.1371 849.266 99.1371ZM864.94 118.566L864.741 106.821C859.215 111.365 853.745 114.446 848.352 116.017C842.988 117.581 837.093 118.378 830.671 118.378C827.093 118.378 823.658 117.976 820.408 117.175C817.151 116.36 814.322 115.084 811.935 113.328C809.534 111.594 807.63 109.466 806.217 106.883C804.819 104.349 804.104 101.265 804.104 97.6723C804.104 96.1562 804.255 94.4778 804.602 92.637C805.682 86.211 808.051 81.1942 811.684 77.5459C815.325 73.9123 819.571 71.1715 824.407 69.3271C829.217 67.4716 834.352 66.2026 839.723 65.4833C842.032 65.1822 844.272 64.8913 846.442 64.6095C849.325 64.2353 852.084 63.877 854.719 63.5319C859.333 62.9232 863.258 62.1338 866.449 61.0862C869.644 60.0459 871.488 58.183 871.909 55.4643C871.909 55.2504 871.949 55.0585 871.997 54.8962C872.045 54.7302 872.071 54.5495 872.071 54.3318C872.082 53.0186 871.687 51.9857 870.931 51.2332C870.171 50.4807 869.271 49.9015 868.234 49.5068C867.213 49.1305 866.11 48.8723 864.907 48.6953C863.716 48.5329 862.723 48.4518 861.971 48.4518C860.761 48.4518 859.499 48.5329 858.145 48.6953C856.788 48.8723 855.497 49.2523 854.305 49.8536C853.11 50.4512 852.007 51.2885 850.971 52.3731C849.941 53.4686 849.196 54.9294 848.765 56.7812H816.166C816.93 52.196 818.45 48.1604 820.737 44.6264C823.016 41.0962 826.259 38.0971 830.427 35.6625C834.622 33.2168 839.742 31.3391 845.828 30.0407C851.915 28.7164 859.215 28.0893 867.674 28.0893C875.395 28.0893 881.732 28.602 886.653 29.6423C891.607 30.6604 895.499 32.1618 898.314 34.1242C901.143 36.0646 903.105 38.4107 904.186 41.122C905.267 43.837 905.828 46.8877 905.828 50.263C905.828 52.314 905.684 54.4388 905.415 56.6005C905.138 58.7806 904.776 61.0566 904.352 63.4544L897.495 103.39C897.196 105.234 897.019 106.758 897.019 107.942C897.019 109.156 897.225 110.207 897.668 111.126C898.1 112.048 898.93 113.118 900.11 114.316L899.988 118.566H864.94ZM164.706 26.7555C164.697 26.7619 164.695 26.7594 164.678 26.727C164.655 26.684 164.603 26.5883 164.467 26.3903L164.46 26.3818C164.197 26.0531 163.786 25.537 163.139 24.9775C161.858 23.8561 159.719 22.5059 156.185 21.8456C154.444 21.5321 152.957 21.5173 151.718 21.6501C148.671 21.9711 146.863 23.1847 146.247 23.6569C146.074 23.7897 146.085 23.8081 146.085 23.8081C144.786 25.1029 142.669 25.114 141.356 23.8081C140.05 22.4986 140.05 20.3885 141.356 19.0753C141.68 18.747 144.919 15.652 151.017 15.0102C152.883 14.822 155.008 14.8663 157.358 15.2795V15.2758C166.979 16.9911 170.461 23.2253 170.682 23.7565C171.509 25.387 170.848 27.4085 169.192 28.2311C168.827 28.4229 168.432 28.5409 168.034 28.5778C166.698 28.718 165.341 28.0245 164.706 26.7555ZM153.155 42.3399C157.943 42.3546 161.831 39.0568 161.857 34.9437C161.886 30.8565 158.013 27.4848 153.225 27.459C148.422 27.4479 144.523 30.7532 144.516 34.8736C144.493 38.9609 148.359 42.3178 153.155 42.3399Z" fill="#FF7A00"></path>
+		<path fill-rule="evenodd" clip-rule="evenodd" d="M65.8562 51.2376H50.7097L54.6088 27.9314H72.5367C76.5539 27.9314 79.8296 28.7208 82.3159 30.2886C84.8243 31.8748 86.0601 34.3389 86.0601 37.7032C86.0601 38.8025 86.0158 39.6103 85.9015 40.1489C85.2559 44.2915 83.2381 47.1651 79.8628 48.7956C76.4986 50.415 71.8321 51.2376 65.8562 51.2376ZM39.1268 117.899L46.143 76.9897H57.8736C64.7128 76.9897 69.4124 77.8308 71.9688 79.5055C74.5215 81.2135 75.8089 84.1092 75.8089 88.2408C75.8089 90.7455 75.4769 93.7667 74.8203 97.367C7
+sing-voicemail-in-ringCentral-app-768x512.jpg 768w, /gb/en/blog/wp-content/uploads/2022/09/accessing-voicemail-in-ringCentral-app.jpg 1470w" sizes="(max-width: 640px) 100vw, 640px" /></noscript></p>
+<p>&nbsp;</p>
+<h3><strong>Over the phone</strong></h3>
+<p><span style="font-weight: 400;">You can check your voicemails on your RingCentral IP desk phone by dialling ‘*86’. On non-RingCentral phones, call your RingCentral Main Number, and enter your extension number. Alternatively, call your RingCentral Direct Number.</span></p>
+<p><span style="font-weight: 400;">Next, press the ‘asterisk’ key (*) and enter your voicemail PIN, followed by the ‘hash’ key (#). Then listen to the options or press ‘one’ to listen to your voice messages.</span></p>
+<h3><strong>Through your online account&nbsp;</strong></h3>
+<p><span style="font-weight: 400;">Another option is listening to your voicemail messages through your online RingCentral account. After you log in, click ‘Messages’, then ‘Inbox’. If you signed in as an Administrator, click the Admin Portal in the top right-hand corner. Then switch to ‘My Extension’ to view your voicemail messages.</span></p>
+<p><span style="font-weight: 400;">You can listen to your voicemails by clicking the ‘Play’ button next to each message. Other options include viewing the voicemail transcript or downloading the recording.</span></p>
+<h2><strong>Other ways to check your voicemail on Android</strong></h2>
+<p><span style="font-weight: 400;">If you have a new voicemail message, a voicemail icon will appear in the status bar. You can bring up your notifications and tap ‘new voicemail’ to dial your voicemail box. Or you can check your voicemail by:</span></p>
+<ul>
+<li><span style="font-weight: 400;">Using a third-party app</span></li>
+<li><span style="font-weight: 400;">Using an enabled visual voicemail</span></li>
+</ul>
+<h3><strong>Using a third-party app</strong></h3>
+<p><span style="font-weight: 400;">You can use a third-party visual voicemail app to view your voicemails. Many mobile service carriers have their own voicemail app, such as the AT&amp;T Visual Voicemail app. Also, some apps let you access your voicemail via the internet on your laptop or desktop computer. For instance, Verizon customers can access voicemail by entering their username and passcode on the Verizon Call Assistant webpage.</span></p>
+<p><span style="font-weight: 400;">Many third-party voicemail apps include </span><a href="https://www.ringcentral.co.uk/office/features/voicemail/voicemail-to-email.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span style="font-weight: 400;">voicemail-to-email</span></a><span style="font-weight: 400;"> transcription. Transcription is available in English or Spanish with Android 8.0 and above. You can turn on voicemail transcription in your phone app.</span></p>
+<p><span style="font-weight: 400;">Screenshot of Google Play</span></p>
+<h3><strong>Using an enabled visual voicemail</strong></h3>
+<p><span style="font-weight: 400;">If you enable visual voicemail on your Android phone, you can view your messages as a list. To turn on visual voicemail, tap the three dots (…) in the top right-hand corner of your phone app. Open your voicemail settings, and turn on visual voicemail. Bear in mind, though, that not all regions and carriers offer visual voicemail.</span></p>
+<p><span style="font-weight: 400;">On some Android devices, such as the Samsung Galaxy S21 Ultra, you have to enable a separate visual voicemail app. You may also have to grant permissions, like accessing your call logs and contacts. Plus, some carriers let you use visual voicemail for more than one SIM.</span></p>
+<h2><strong>Other ways to check your voicemail on iPhone</strong></h2>
+<p><span style="font-weight: 400;">Two other ways you can check voicemails on your iPhone are:</span></p>
+<ul>
+<li><span style="font-weight: 400;">Use voicemail transcription – turns voicemails into text. The message must be in English and of high quality. It’s also only available with iOS 10 or later</span></li>
+<li><span style="font-weight: 400;">Ask Siri</span></li>
+</ul>
+<h3><strong>Ask Siri</strong></h3>
+<p><span style="font-weight: 400;">To listen to voicemails with Siri, activate Siri by pressing and holding the ‘Home’ button or saying, ‘Hey Siri’. You can then ask if you have any voicemails. Siri will display any new messages and ask if you want to play them. Say ‘Yes’ or tap the voicemail you want to hear.</span></p>
+<p><span style="font-weight: 400;">Once you hear the message, you can tell Siri to return the call, play the next message, repeat the message, and so on. If there are no new messages, Siri will play your saved messages, starting with the most recent.</span></p>
+<h2><strong>Voicemail shortcut keys&nbsp;</strong></h2>
+<p><span style="font-weight: 400;">Most voicemail providers have shortcut keys for options both during and after playback. Different phone carriers use different shortcut keys, but they usually have the following options:</span></p>
+
+<table id="tablepress-5" class="tablepress tablepress-id-5">
+<thead>
+<tr class="row-1 odd">
+	<th class="column-1">During playback</th><th class="column-2">After playback</th>
+</tr>
+</thead>
+<tbody class="row-hover">
+<tr class="row-2 even">
+	<td class="column-1">* Rewind<br>
+* Pause<br>
+* Fast forward <br>
+* Decrease playback speed<br>
+* Increase playback speed<br>
+* Announce sender, time, and date<br>
+* Increase playback volume<br>
+* Delete message<br>
+* Skip message<br>
+</td><td class="column-2">* Save message<br>
+* Delete message <br>
+* Reply with a text message <br>
+* Return the call<br>
+* Replay message<br>
+* Send a copy<br>
+* Play message envelope information <br>
+* Other options<br>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- #tablepress-5 from cache -->
+<h3><strong>RingCentral voicemail keys</strong></h3>
+<p><span style="font-weight: 400;">To manage your </span><strong><a href="https://www.ringcentral.co.uk/office/features/voicemail/overview.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">RingCentral voicemails</a></strong><span style="font-weight: 400;"><strong>,</strong> you can use the following phone keys:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘1’</b><span style="font-weight: 400;"> to replay the voicemail&nbsp;</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘2’</b><span style="font-weight: 400;"> to save the voicemail&nbsp;</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘3’</b><span style="font-weight: 400;"> to delete the voicemail&nbsp;</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘4’</b><span style="font-weight: 400;"> to return the call</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘5’</b><span style="font-weight: 400;"> to forward the voicemail to a different extension on your account&nbsp;</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Press ‘6’</b><span style="font-weight: 400;"> to skip the voicemail </span></li>
+<li style="font-weight: 400;" aria-level="1"><strong><b>Press ‘*’</b><span style="font-weight: 400;"> (asterisk key) to exit the voicemail</span></strong></li>
+</ul>
+<p><img decoding="async" class="aligncenter wp-image-24718 size-large" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20640%20461'%3E%3C/svg%3E" alt="RingCentral voicemail keys" width="640" height="461" data-lazy-srcset="/gb/en/blog/wp-content/uploads/2022/09/RingCentral-voicemail-keys-640x461.jpg 640w, /gb/en/blog/wp-content/uploads/2022/09/RingCentral-voicemail-keys-300x216.jpg 300w, /gb/en/blog/wp-content/uploads/2022/09/RingCentral-voicemail-keys-768x553.jpg 768w, /gb/en/blog/wp-content/uploads/2022/09/RingCentral-voicemail-keys-1536x1106.jpg 1536w, /gb/en/blog/wp-content/uploads/2022/09/RingCentral-voicemail-keys-scaled.jpg 2048w" data-lazy-sizes="(max-width: 640px) 100vw, 640px" data-lazy-src="/gb/en/blog/wp-c
+SRC_GOOGLE" data-dl-name="Australia" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">
+					<span>Australia</span>
+					<span>En</span>
+				</a>
+			</li>
+			<li><a title="RingCentral Canada - Virtual Office Phone System" hreflang="en-ca" href="https://www.ringcentral.com/ca/en/?bmid=FSRC_GOOGLE" data-dl-name="Canada" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>Canada</span><span>En</span></a></li>
+			<li><a title="RingCentral China - Virtual Office Phone System" hreflang="zh-cn" href="https://www.ringcentral.com/cn/zh/?bmid=FSRC_GOOGLE" data-dl-name="China" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>China</span><span>Zh</span></a></li>
+			<li><a title="RingCentral France - Virtual Office Phone System" hreflang="fr-fr" href="https://www.ringcentral.com/fr/fr/?bmid=FSRC_GOOGLE" data-dl-name="France" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">
+					<span>France</span>
+					<span>Fr</span>
+				</a>
+			</li>
+			<li><a title="RingCentral Germany - Virtual Office Phone System" hreflang="de-de" href="https://www.ringcentral.com/de/de/?bmid=FSRC_GOOGLE" data-dl-name="Germany" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">
+					<span>Germany</span>
+					<span>De</span>
+				</a>
+			</li>
+			<li><a title="RingCentral Ireland - Virtual Office Phone System" hreflang="en-ie" href="https://www.ringcentral.com/ie/en/?bmid=FSRC_GOOGLE" data-dl-name="Ireland" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>Ireland</span><span>En</span></a></li>
+			<li><a title="RingCentral Mexico - Virtual Office Phone System" hreflang="mx-es" href="https://www.ringcentral.com/mx/es/?bmid=RCUS_INTDOMAINS" data-dl-name="Mexico" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>Mexico</span><span>Es</span></a></li>
+			<li><a title="RingCentral Netherlands - Virtual Office Phone System" hreflang="en-nl" href="https://www.ringcentral.com/nl/en/?bmid=FSRC_GOOGLE" data-dl-name="Netherlands" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>Netherlands</span><span>En</span></a></li>
+			<li><a title="RingCentral Singapore - Virtual Office Phone System" hreflang="en-sg" href="https://www.ringcentral.com/sg/en/?bmid=FSRC_GOOGLE" data-dl-name="Singapore" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer"><span>Singapore</span><span>En</span></a></li>
+			<li aria-selected="true" class="active">
+				<a title="RingCentral United Kingdom - Virtual Office Phone System" hreflang="en-gb" href="https://www.ringcentral.com/gb/en/?bmid=FSRC_GOOGLE" data-dl-name="United Kingdom" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">
+					<span class="active-icon" aria-hidden="true">
+						<svg xmlns="http://www.w3.org/2000/svg" id="svg--743591743" role="img" viewBox="0 0 14 10">
+							<path d="M5.109 7.64L12.264.485a.883.883 0 1 1 1.248 1.248L6.045 9.2a.883.883 0 0 1-.936.202.883.883 0 0 1-.936-.202L.624 5.652a.883.883 0 1 1 1.248-1.248L5.11 7.64z"></path>
+						</svg>
+					</span>
+					<span>United Kingdom</span>
+					<span>En</span>
+				</a>
+			</li>
+			<li>
+				<a title="RingCentral US - Virtual Office Phone System" hreflang="en-us" href="https://www.ringcentral.com/?bmid=FSRC_GOOGLE" data-dl-name="United States" data-dl-element="link" data-dl-additional-info="footer country select" tabindex="-1" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">
+					<span>United States</span>
+					<span>En</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+	<span class="footer-country-select-shevron svg-icon" aria-hidden="true">
+		<svg width="12" height="6" viewBox="0 0 12 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M6 4.52113L1.66871 0.113141C1.5201 -0.0377134 1.27915 -0.0377136 1.13054 0.113141L0.861458 0.386286C0.712847 0.53714 0.712847 0.781723 0.861458 0.932577L5.73092 5.88686C5.87953 6.03771 6.12047 6.03771 6.26908 5.88686L11.1385 0.932577C11.2872 0.781723 11.2872 0.53714 11.1385 0.386286L10.8695 0.113141C10.7208 -0.0377136 10.4799 -0.0377135 10.3313 0.113141L6 4.52113Z" fill="white"></path>
+		</svg>
+	</span>
+</button>				</div>
+
+
+                <ul id="footer-menu" class="footer-menu"><li id="menu-item-27222" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-27222"><a href="#">Products</a>
+<ul class="sub-menu">
+	<li id="menu-item-27223" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27223"><a href="https://www.ringcentral.com/gb/en/office/product-overview.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">RingCentral MVP™</a></li>
+	<li id="menu-item-27224" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27224"><a href="https://www.ringcentral.com/gb/en/teams/overview.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Message</a></li>
+	<li id="menu-item-27225" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27225"><a href="https://www.ringcentral.com/gb/en/video.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Video</a></li>
+	<li id="menu-item-27226" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27226"><a href="https://www.ringcentral.com/gb/en/solutions/office/call.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Phone</a></li>
+	<li id="menu-item-27227" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27227"><a href="https://www.ringcentral.com/gb/en/fax/features/how-it-works.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Fax</a></li>
+	<li id="menu-item-27228" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27228"><a href="https://www.ringcentral.com/gb/en/webinar.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">RingCentral Webinar™</a></li>
+	<li id="menu-item-27229" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27229"><a href="https://www.ringcentral.com/gb/en/effortless-customer-engagement.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Customer experience</a></li>
+	<li id="menu-item-27230" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27230"><a href="https://www.ringcentral.com/gb/en/office/phone-system-features.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Features</a></li>
+	<li id="menu-item-27231" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27231"><a href="https://www.ringcentral.com/gb/en/office/voip-phone.html" data-wpel-link="external" target="_blank" rel="external noopener noreferrer">Phones and headsets</a></li>
+</ul>
+</li>
+<li id="menu-item-27232" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-child
+-1" role="dialog" aria-labelledby="videoModal" aria-hidden="true">
+	<div class="modal-dialog modal-lg">
+	<div class="modal-content">
+		<div class="modal-body">
+		<button type="button" class="close" data-dismiss="modal" aria-hidden="true">Close X</button>
+		<div>
+			<iframe width="100%" height="550" src="" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe>
+		</div>
+		</div>
+	</div>
+	</div>
+</div>
+	<script type="text/plain" class="optanon-category-C0004">
+		_linkedin_partner_id = "593794";
+		window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+		window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+	</script><script type="text/plain" class="optanon-category-C0004">
+		(function(){var s = document.getElementsByTagName("script")[0];
+		var b = document.createElement("script");
+		b.type = "text/javascript";b.async = true;
+		b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+		s.parentNode.insertBefore(b, s);})();
+	</script>
+	<noscript>
+		<img height="1" width="1" style="display:none;" alt="" src="https://dc.ads.linkedin.com/collect/?pid=593794&fmt=gif" />
+	</noscript>
+		<script type="rocketlazyloadscript" data-rocket-type="text/javascript">
+		WebFontConfig = {
+			google: { families: [ 'Noto+Serif:400i' ] },
+			custom: {
+				families: ['Proxima Nova'],
+				urls: ['/gb/en/blog/wp-content/themes/rcconnect_UK_2017/css/webfonts.css']
+			}
+		};
+		
+		(function() {
+			var wf = document.createElement('script');
+			wf.src = ('https:' == document.location.protocol ? 'https' : 'http') +
+			'://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js';
+			wf.type = 'text/javascript';
+			wf.async = 'true';
+			var s = document.getElementsByTagName('script')[0];
+			s.parentNode.insertBefore(wf, s);
+		})(); 
+		
+	</script>
+	<script type="text/javascript" id="rc-blog-marketo-js-extra">
+/* <![CDATA[ */
+var submission = {"callurl":"https:\/\/rcbloguk.wpengine.com\/gb\/en\/blog\/wp-content\/plugins\/rc-blog-marketo\/submit-data.php"};
+var mrktsettings = {"ajax_url":"https:\/\/rcbloguk.wpengine.com\/gb\/en\/blog\/wp-admin\/admin-ajax.php","ajax_nonce":"c8e0224d0c"};
+var submission = {"callurl":"https:\/\/rcbloguk.wpengine.com\/gb\/en\/blog\/wp-content\/plugins\/rc-blog-marketo\/submit-data.php"};
+var mrktsettings = {"ajax_url":"https:\/\/rcbloguk.wpengine.com\/gb\/en\/blog\/wp-admin\/admin-ajax.php","ajax_nonce":"c8e0224d0c"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" src="https://rcbloguk.wpengine.com/gb/en/blog/wp-content/cache/min/1/gb/en/blog/wp-content/plugins/rc-blog-marketo/js/scripts.js?ver=1750746228" id="rc-blog-marketo-js" defer=""></script>
+<script type="rocketlazyloadscript" data-minify="1" data-rocket-type="text/javascript" src="https://rcbloguk.wpengine.com/gb/en/blog/wp-content/cache/min/1/gb/en/blog/wp-content/plugins/rc-reoptimize/js/custom.js?ver=1750746228" id="rc-reoptimize-js" defer=""></script>
+<script type="text/javascript" id="toc-front-js-extra">
+/* <![CDATA[ */
+var tocplus = {"smooth_scroll":"1","smooth_scroll_offset":"130"};
+var tocplus = {"smooth_scroll":"1","smooth_scroll_offset":"130"};
+/* ]]> */
+</script>
+<script class="optanon-category-C0002" type="text/plain" src="/gb/en/blog/wp-content/plugins/table-of-contents-plus/front.min.js?ver=2309" id="toc-front-js" defer=""></script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-browser-checker-js-after">
+/* <![CDATA[ */
+"use strict";var _createClass=function(){function defineProperties(target,props){for(var i=0;i<props.length;i++){var descriptor=props[i];descriptor.enumerable=descriptor.enumerable||!1,descriptor.configurable=!0,"value"in descriptor&&(descriptor.writable=!0),Object.defineProperty(target,descriptor.key,descriptor)}}return function(Constructor,protoProps,staticProps){return protoProps&&defineProperties(Constructor.prototype,protoProps),staticProps&&defineProperties(Constructor,staticProps),Constructor}}();function _classCallCheck(instance,Constructor){if(!(instance instanceof Constructor))throw new TypeError("Cannot call a class as a function")}var RocketBrowserCompatibilityChecker=function(){function RocketBrowserCompatibilityChecker(options){_classCallCheck(this,RocketBrowserCompatibilityChecker),this.passiveSupported=!1,this._checkPassiveOption(this),this.options=!!this.passiveSupported&&options}return _createClass(RocketBrowserCompatibilityChecker,[{key:"_checkPassiveOption",value:function(self){try{var options={get passive(){return!(self.passiveSupported=!0)}};window.addEventListener("test",null,options),window.removeEventListener("test",null,options)}catch(err){self.passiveSupported=!1}}},{key:"initRequestIdleCallback",value:function(){!1 in window&&(window.requestIdleCallback=function(cb){var start=Date.now();return setTimeout(function(){cb({didTimeout:!1,timeRemaining:function(){return Math.max(0,50-(Date.now()-start))}})},1)}),!1 in window&&(window.cancelIdleCallback=function(id){return clearTimeout(id)})}},{key:"isDataSaverModeOn",value:function(){return"connection"in navigator&&!0===navigator.connection.saveData}},{key:"supportsLinkPrefetch",value:function(){var elem=document.createElement("link");return elem.relList&&elem.relList.supports&&elem.relList.supports("prefetch")&&window.IntersectionObserver&&"isIntersecting"in IntersectionObserverEntry.prototype}},{key:"isSlowConnection",value:function(){return"connection"in navigator&&"effectiveType"in navigator.connection&&("2g"===navigator.connection.effectiveType||"slow-2g"===navigator.connection.effectiveType)}}]),RocketBrowserCompatibilityChecker}();
+/* ]]> */
+</script>
+<script type="text/javascript" id="rocket-preload-links-js-extra">
+/* <![CDATA[ */
+var RocketPreloadLinksConfig = {"excludeUris":"\/gb\/en\/blog(\/wp-content\/themes\/rcconnect_UK_2017\/js\/cookieScripts.js|\/(.+\/)?feed\/?.+\/?|\/(?:.+\/)?embed\/|\/(index\\.php\/)?wp\\-json(\/.*|$))|\/wp-admin\/|\/logout\/|\/wp-login.php","usesTrailingSlash":"1","imageExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif","fileExt":"jpg|jpeg|gif|png|tiff|bmp|webp|avif|php|pdf|html|htm","siteUrl":"\/gb\/en\/blog","onHoverDelay":"100","rateThrottle":"3"};
+/* ]]> */
+</script>
+<script type="rocketlazyloadscript" data-rocket-type="text/javascript" id="rocket-preload-links-js-after">
+/* <![CDATA[ */
+(function() {
+"use strict";var r="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},e=function(){function i(e,t){for(var n=0;n<t.length;n++){var i=t[n];i.enumerable=i.enumerable||!1,i.configurable=!0,"value"in i&&(i.writable=!0),Object.defineProperty(e,i.key,i)}}return function(e,t,n){return t&&i(e.prototype,t),n&&i(e,n),e}}();function i(e,t){if(!(e instanceof t))throw new TypeError("Cannot call a class as a function")}var t=function(){function n(e,t){i(this,n),this.browser=e,this.config=t,this.options=this.browser.options,this.prefetched=new Set,this.eventTime=null,this.threshold=1111,this.numOnHover=0}return e(n,[{key:"init",value:function(){!this.browser.supportsLinkPrefetch()||this.browser.isDataSaverModeOn()||this.browser.isSlowConnection()||(this.regex={excludeUris:RegExp(this.config.excludeUris,"i"),images:RegExp(".("+this.config.imageExt+")$","i"),fileExt:RegExp(".("+this.config.fileExt+")$","i")},this._initListeners(this))}},{key:"_initListeners",value:function(e){-1<this.config.onHoverDelay&&document.addEventListener("mouseover",e.listener.bind(e),e.listenerOptions),document.addEventListener("mousedown",e.listener.bind(e),e.listenerOptions),document.addEventListener("touchstart",e.listener.bind(e),e.listenerOptions)}},{key:"listener",value:function(e){var t=e.target.closest("a"),n=this._prepareUrl(t);if(null!==n)switch(e.type){case"mousedown":case"touchstart":this._addPrefetchLink(n);break;case"mouseover":this._earlyPrefetch(t,n,"mouseout")}}},{key:"_earlyPrefetch

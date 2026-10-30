@@ -1,0 +1,117 @@
+**：**
+
+1. **网页标题**: Sign in to your account
+
+2. **字符集**: UTF-8
+
+3. **视口设置**: width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes
+
+4. **页面ID**: ConvergedSignIn
+
+5. **语言**: en-US
+
+6. **主要链接**:
+   - **登录链接**: https://login.microsoftonline.com/common/login
+   - **注册链接**: https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&response_type=code&client_id=51483342-085c-4d86-bf88-cf50c7252078&response_mode=form_post&redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa
+   - **重置密码链接**: https://passwordreset.microsoftonline.com/?ru=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2freprocess%3fctx%3drQQIARAAjZFLaBNRFIZnOm2Msdq0oogglFhErPO6M-lMAl20TVsTk8bGNEkjEm7mkbmdxw0zkzaJdOdCUKQbUXyAr1VXpStxpTupIN2ILxCXUkGkuGgXgiluFYTDzzmcf3H-84UCIsMDhjtDdSQ-FONjsaoOOBrygk6LPCfRclRVaA7wvCjJkqaLsjsQCj-59_bIrnzj9pvKzXcDJ159uksOudBRsc04vqe5i5rL6C7y27TT8LwqbNg0rDGKsUqeNHy_7sVZFjd8C2OTwbqOFE0YiTIKtlkbIot9RpKbJPmVJFe7hjg-JguqINJAFThakoFAyzKs0orEjUQFSZIAUD529WXHGr4B9gS7qK1tdwV1F9ZszfHvUnWtlaqXJ5IjyYWxZjZfa5cTGS6dT5mZ9pg_086ZZcSJ5eI8SOfnQCaRac2AyWZn18pcTHpJm7fU6UmUdTwEi1GuXEoZ80KuXgXROa00biUXMFLsgglLKWtemEV6iRtdpY7_PeVexHXqIHZr0EFt6CPseBvU2L_NLKNqOmxY_iCuaw5SB-su1pGlDXYsFnK0ClQUzfPeU-RmN7nVfTTYHe49RgwSp09xVDwYDIWJvWmnm3zc04Fm3BL3_br6eerpy56fj77dJzZ62GKRVcH5qpXKnfdQzCyw3My4zxlzrVZMaJdy6cbwJMIybxXVpdFonF8JkCuBw-uB_UEqTESoiQv8RqDP9qDFLHhM1cVLHfY_AuS1fcTz_f9D-k6IXA0Nj5hA8cUSl1wc9_1EoWlOFKC92DSXmhNLTmw6YUxHjQIENp3EayFy8wD5sVcOBRQLItsbYK5E_jyh4mNTcyLxK5Gm7VUUZa9bhFZD8yLxS5HOqZHLy8vLLw4SO4eubzzYff1h-_u5rb6z56TslANnY3mnNpxLFLCZ9hwVGFrGZQtguGDn8uU6yCan0gvi6FqY-NKpfmKn_2HXbw2
+
+7. **其他重要链接**:
+   - **注销链接**: https://login.live.com/logout.srf?iframed_by=https%3a%2f%2flogin.microsoftonline.com
+   - **忘记用户链接**: https://login.microsoftonline.com/forgetuser
+   - **隐私声明链接**: https://privacy.microsoft.com/en-US/privacystatement
+   - **服务协议链接**: https://www.microsoft.com/en-US/servicesagreement/
+
+8. **错误代码**: 50058
+
+9. **公司显示名称**: Microsoft Services
+
+10. **国家/地区**: US
+
+以上信息为网页的。
+<link rel="prefetch" href="https://login.live.com/Me.htm?v=3">
+<link rel="shortcut icon" href="https://aadcdn.msftauth.net/shared/1.0/content/images/favicon_a_eupayfgghqiai7k9sol6lg2.ico">
+
+<form name="f1" id="i0281" novalidate="novalidate" spellcheck="false" method="post" target="_top" autocomplete="off" data-bind="visible: !isLoginPageHidden(), autoSubmit: forceSubmit, attr: { action: postUrl }, ariaHidden: !!activeDialog(), css: { 'provide-min-height': svr.fUseMinHeight }" action="https://login.microsoftonline.com/common/login" class="provide-min-height">
+
+    <input type="email" name="loginfmt" id="i0116" maxlength="113" class="form-control ltr_override input ext-input text-box ext-text-box" aria-required="true" data-report-event="Signin_Email_Phone_Skype" data-report-trigger="click" data-report-value="Email_Phone_Skype_Entry" data-bind="
+                    attr: { lang: svr.fApplyAsciiRegexOnInput ? null : 'en',
+                    autocomplete: svr.fEnablePasskeyAutofillUI ? 'username webauthn' : 'username' },
+                    externalCss: {
+                        'input': true,
+                        'text-box': true,
+                        'has-error': usernameTextbox.error },
+                    ariaLabel: tenantBranding.unsafe_userIdLabel || str['CT_PWD_STR_Username_AriaLabel'],
+                    ariaDescribedBy:
+                     svr.fWin10HostAccessibilityFix ?
+                        'winBodyHeader winBodySubHeader loginHeader' + (pageDescription &amp;&amp; !svr.fHideLoginDesc ? ' loginDescription usernameError' : ' usernameError') :
+                        'loginHeader' + (pageDescription &amp;&amp; !svr.fHideLoginDesc ? ' loginDescription usernameError' : ' usernameError'),
+                    textInput: usernameTextbox.value,
+                    hasFocusEx: usernameTextbox.focused,
+                    placeholder: $placeholderText" autocomplete="username webauthn" aria-label="Enter your email, phone, or Skype." aria-describedby="loginHeader usernameError" placeholder="Email, phone, or Skype" data-report-attached="1">
+
+    <input name="passwd" type="password" id="i0118" data-bind="moveOffScreen, textInput: passwordBrowserPrefill" class="moveOffScreen" tabindex="-1" aria-hidden="true">
+
+    <input type="hidden" name="ps" data-bind="value: postedLoginStateViewId" value="">
+    <input type="hidden" name="psRNGCDefaultType" data-bind="value: postedLoginStateViewRNGCDefaultType" value="">
+    <input type="hidden" name="psRNGCEntropy" data-bind="value: postedLoginStateViewRNGCEntropy" value="">
+    <input type="hidden" name="psRNGCSLK" data-bind="value: postedLoginStateViewRNGCSLK" value="">
+    <input type="hidden" data-bind="attr: { name: svr.sCanaryTokenName }, value: svr.canary" name="canary" value="WW/d2KblJRKsi9kV/0NBt0hUyy93zXRLu+Eio81lWdw=5:1:CANARY:H7OFnaQ9Tng+RDVokLsnd2heMr/V2+VmRTZp2OIFLj4=">
+    <input type="hidden" name="ctx" data-bind="value: ctx" value="rQQIARAAjZFLaBNRFIZnOm2Msdq0oogglFhErPO6M-lMAl20TVsTk8bGNEkjEm7mkbmdxw0zkzaJdOdCUKQbUXyAr1VXpStxpTupIN2ILxCXUkGkuGgXgiluFYTDzzmcf3H-84UCIsMDhjtDdSQ-FONjsaoOOBrygk6LPCfRclRVaA7wvCjJkqaLsjsQCj-59_bIrnzj9pvKzXcDJ159uksOudBRsc04vqe5i5rL6C7y27TT8LwqbNg0rDGKsUqeNHy_7sVZFjd8C2OTwbqOFE0YiTIKtlkbIot9RpKbJPmVJFe7hjg-JguqINJAFThakoFAyzKs0orEjUQFSZIAUD529WXHGr4B9gS7qK1tdwV1F9ZszfHvUnWtlaqXJ5IjyYWxZjZfa5cTGS6dT5mZ9pg_086ZZcSJ5eI8SOfnQCaRac2AyWZn18pcTHpJm7fU6UmUdTwEi1GuXEoZ80KuXgXROa00biUXMFLsgglLKWtemEV6iRtdpY7_PeVexHXqIHZr0EFt6CPseBvU2L_NLKNqOmxY_iCuaw5SB-su1pGlDXYsFnK0ClQUzfPeU-RmN7nVfTTYHe49RgwSp09xVDwYDIWJvWmnm3zc04Fm3BL3_br6eerpy56fj77dJzZ62GKRVcH5qpXKnfdQzCyw3My4zxlzrVZMaJdy6cbwJMIybxXVpdFonF8JkCuBw-uB_UEqTESoiQv8RqDP9qDFLHhM1cVLHfY_AuS1fcTz_f9D-k6IXA0Nj5hA8cUSl1wc9_1EoWlOFKC92DSXmhNLTmw6YUxHjQIENp3EayFy8wD5sVcOBRQLItsbYK5E_jyh4mNTcyLxK5Gm7VUUZa9bhFZD8yLxS5HOqZHLy8vLLw4SO4eubzzYff1h-_u5rb6z56TslANnY3mnNpxLFLCZ9hwVGFrGZQtguGDn8uU6yCan0gvi6FqY-NKpfmKn_2HXbw2">
+    <input type="hidden" name="hpgrequestid" data-bind="value: svr.sessionId" value="07349568-84fd-46de-a4c1-05f4a1eb9c00">
+
+    <div class="form-group" data-bind="
+                    htmlWithBindings: html['WF_STR_SignUpLink_Text'],
+                    childBindings: {
+                        'signup': {
+                            href: svr.urlSignUp || '#',
+                            ariaLabel: svr.urlSignUp ? str['WF_STR_SignupLink_AriaLabel_Text'] : str['WF_STR_SignupLink_AriaLabel_Generic_Text'],
+                            click: signup_onClick } }">No account? <a href="https://login.live.com/oauth20_authorize.srf?scope=openid+profile+email+offline_access&amp;response_type=code&amp;client_id=51483342-085c-4d86-bf88-cf50c7252078&amp;response_mode=form_post&amp;redirect_uri=https%3a%2f%2flogin.microsoftonline.com%2fcommon%2ffederation%2foauth2msa&amp;state=rQQIARAAjVFLaBNRFJ3XSdM0tjatKCIIJRYR42Rm3kw6k0AXadNP0qSxMU3SiITJfJrX-YXM5Fu6cyEo0o0oVcHfKqvSlbjSnVSQbkStIC6lgkhx0S4EE9wqCJfDvZyzuOcct5P109BPXcQ7EBoL0sFgUYEUIdCMQrA0xRF8QBIJCtI0y_GcrLB8ZcTteXr_3ckj_tbdt4Xb70fOvv60CfoLGqrJftHU2-BcybbLVogkzaqtmabqNxUFiTIzHujypC4gjXwOwC4AXwFo94xRdJBnJIYloMRQBMdDhuB5oUiIHDUeYDiOg1Dc6xlKhqt2CXbBrKCWfNDjUirCii4b9iZelpuxcn4qOh5dDTeS6ZVWPpKg4umYmmiF7YVWSs0jis1nl2E8vQQTkURzAU43OlwzcSVqRXVak2anUdKwkJANUPlcrLTMpMpFGFiSc5NadNVEop5RhVxMW2YWkZKjJtr4mb-77FrcxgfNyopgoJZgI9OwdvDwv8WkX5IVoarZo2ZZNpA0Wq6YCtLk0Y5EQ4ZcEERRtqwPONh1gH3HKZfDM3AaG8UunKfwkMvl9mDd69ABnvR2mindYft-Xf888-xV78_H3x5gO71kNktKcL6oxVLzFgqqGZJamLSp0lKzGWRauVS86ptGJk9rWak-EQjRG06w4Tyx7ex34R7Mi09dpnecQ7olaP5Vy1-smHVLrvxwght92Iv-_2n6nhu03b5xFYo2m6OitUnbjmQa6lRG0GsNtd6YqhvB2UhpNlDKCFAnouaWG-weA1sDYG-AdztFTUC6NeJf8_7JoWCbqmx4Q2vehm4VRLG71QStKlve0FVv51vvtfX19ZeD2OHxmzsPj958PPg-tz90aY5LzhjCYjBtrPhSkYypxi1DgiU5USEz0JfRU-l8GSajM_FVdmLLg33pzDB2OPyo5zc1&amp;estsfed=1&amp;uaid=15d59ba338f9978cce5f8ed7121dc8db&amp;signup=1&amp;lw=1&amp;fl=easi2&amp;fci=9199bf20-a13f-4107-85dc-02114787ef48" id="signup" aria-label="Create a Microsoft account">Create one!</a></div>
+
+    <a id="cantAccessAccount" name="cannotAccessAccount" data-bind="
+                        text: svr.fEnableLivePreview ? cantAccessYourAccountText : unsafe_cantAccessYourAccountText,
+                        click: accessRecoveryLink ? null : cantAccessAccount_onClick,
+                        attr: { target: accessRecoveryLink &amp;&amp; '_blank' },
+                        href: accessRecoveryLink || '#'" href="#">Can’t access your account?</a>
+
+    <input type="submit" id="idSIButton9" class="win-button button_primary high-contrast-overrides button ext-button primary ext-primary" data-report-event="Signin_Submit" data-report-trigger="click" data-report-value="Submit" data-bind="
+                attr: primaryButtonAttributes,
+                css: { 'high-contrast-overrides': svr.fUseHighContrastDetectionMode },
+                externalCss: {
+                    'button': true,
+                    'primary': true },
+                value: primaryButtonText() || str['CT_PWD_STR_SignIn_Button_Next'],
+                hasFocus: focusOnPrimaryButton,
+                click: svr.fEnableLivePreview ?  function() { } : primaryButton_onClick,
+                clickBubble: !svr.fEnableLivePreview,
+                enable: isPrimaryButtonEnabled,
+                visible: isPrimaryButtonVisible,
+                preventTabbing: primaryButtonPreventTabbing" value="Next" data-report-attached="1">
+<input type="hidden" name="flowToken" value="AQABIQEAAABVrSpeuWamRam2jAF1XRQE7ailz_i6lGOqRdTC8IIThjr-ioSfj3CFU__gMkUoYjweQ22rC94aOMp9oNAKSbyGvY-4ld-WezrTZlVnKl157c2jmfqXr3kHGaCMPpxIJEYqKvLtKx2NKsSR9qdqVhR0sZ9GKSn8NfW8c5usgLzHxIO8BhHBBi9uVdGKOe4n4YbBUvWZgIM2cwZN6d5TetmuGVrS3REW0wVMCjXtYuciO97sfcqIHM62X-ju3uy4NJWHIJO6O1w8d31VQhHDgKLu6SPFE1V7J8oLzrKZNcK1Gs4-I0kyFdgDBr7d-q2bwb3jnntZlgNjkktd-XI9y4vrQyqhpuH80HNIbcgLX9wvslMfYrkAVo3Agt8FFNKs6LAr93ocFI9FdBJ9Xu_8ekMaN7JA6KZFPnzymwg2uDUHDt4bUmWpHIywCwkv-ZPbd02W0EgJJISUYn90ClbbS1pLOGm7xgziwVqqT_2NH1rlMu-84_y9jzqf3fEm-QteEpYc473x2mOXL-gzgsUdnoyTqF25jtoxwxd4ToXFNcEMJP-AFt_Y0loqVml2HVqQSaYgAA">
+        <input type="hidden" name="PPSX" data-bind="value: svr.sRandomBlob" value="">
+        <input type="hidden" name="NewUser" value="1">
+        <input type="hidden" name="FoundMSAs" data-bind="value: svr.sFoundMSAs" value="">
+        <input type="hidden" name="fspost" data-bind="value: svr.fPOST_ForceSignin ? 1 : 0" value="0">
+        <input type="hidden" name="i21" data-bind="value: wasLearnMoreShown() ? 1 : 0" value="0">
+        <input type="hidden" name="CookieDisclosure" data-bind="value: svr.fShowCookieBanner ? 1 : 0" value="0">
+        <input type="hidden" name="IsFidoSupported" data-bind="value: isFidoSupported() ? 1 : 0" value="1">
+        <input type="hidden" name="isSignupPost" data-bind="value: isSignupPost() ? 1 : 0" value="0">
+        <input type="hidden" name="DfpArtifact" data-bind="value: dfpResult()" value="">
+        <input type="hidden" name="i19" data-bind="value: timeOnPage" value="">
+    <a id="ftrTerms" data-bind="
+            text: termsText,
+            href: termsLink,
+            click: termsLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://www.microsoft.com/en-US/servicesagreement/" class="footer-content ext-footer-content footer-item ext-footer-item">Terms of use</a>
+        <a id="ftrPrivacy" data-bind="
+            text: privacyText,
+            href: privacyLink,
+            click: privacyLink_onClick,
+            externalCss: {
+                'footer-content': true,
+                'footer-item': true,
+                'has-background': !useDefaultBackground,
+                'background-always-visible': hasDarkBackground }" href="https://privacy.microsoft.com/en-US/privacystatement" class="footer-content ext-footer-content footer-item ext-footer-item">Privacy &amp; cookies</a>

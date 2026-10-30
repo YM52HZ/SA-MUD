@@ -1,0 +1,39 @@
+<title>Array: length - JavaScript | MDN</title>
+<a class="login-link" rel="nofollow" href="/users/fxa/login/authenticate/?next=%2Fen-US%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FArray%2Flength">Log in</a>
+<a href="/users/fxa/login/authenticate/?next=%2Fen-US%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FArray%2Flength" target="_self" rel="nofollow" class="button primary mdn-plus-subscribe-link"><span class="button-wrap">Sign up for free</span></a>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-PWTK27XVWP&amp;cx=c&amp;gtm=457e5790za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104909302~104909304~104935091~104935093"></script>
+<a class="pong" data-glean="pong: pong->click top-banner" href="/pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyN01DVllJNDUzWUNBQjRZS1FVQ1dZSVAyN1dDS1lERVozSkNBQkk0MjNNQ0FZSVRLM0tDNkJJVEtRWUZUU0k0MjNJRlRCSUVLN0VDVFNEVDUzSUhFWUk1MlFMQzZTREs1M0VDVE5DWUJaNTJL.yBphKKaOAIZrH%2F69RMlCcJRqYoU8mT9xAEOPavC%2BlNw%3D&amp;version=2" target="_blank" rel="sponsored noreferrer">
+<img src="/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTY2MDgwLzE3NDk1MDUwMzMtVHdpbGlvLVNlZ21lbnRfbG9nb19zcXVhcmUucG5n.RNrewOGEIoU62gQyyFWgGhL%2Buv6J%2Bwy7PhsDC9pWy%2Fo%3D" aria-hidden="false" alt="Twilio Segment" height="50">
+<span>Your data, built your way. Twilio Segment. For data you can depend on.</span>
+</a>
+<button title="Open main menu" type="button" class="button action has-icon main-menu-toggle" aria-haspopup="menu" aria-label="Open main menu" aria-expanded="false">
+<span class="button-wrap"><span class="icon icon-menu "></span><span class="visually-hidden">Open main menu</span></span>
+</button>
+<form action="/en-US/search" class="search-form search-widget" id="top-nav-search-form" role="search">
+<label id="top-nav-search-label" for="top-nav-search-input" class="visually-hidden">Search MDN</label>
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="top-nav-search-menu" aria-expanded="false" aria-labelledby="top-nav-search-label" autocomplete="off" id="top-nav-search-input" role="combobox" type="search" class="search-input-field" name="q" placeholder="   " required="" value="">
+<button type="submit" class="button action has-icon search-button">
+<span class="button-wrap"><span class="icon icon-search "></span><span class="visually-hidden">Search</span></span>
+</button>
+</form>
+<a class="pong" data-glean="pong: pong->click side" href="/pong/click?code=aHR0cHM6Ly9zcnYuYnV5c2VsbGFkcy5jb20vYWRzL2NsaWNrL3gvR1RORDQyN01DVllJNDUzWUNBN0xZS1FVQ1dZSVAyNzdDRUFJNFozSkNBQkk0MjNOQzZTREVLSktDNkJJVEtRWUZUU0k0MjNJRlRCSUVLN0VDVFNEVDUzSUhFWUk1MlFMQzZTREs1M0VDVE5DWUJaNTJL.rYwLdUpmtvlH5C%2FTPyjP2kPOG2fMHlSCjWGrYsYqUCg%3D&amp;version=2" target="_blank" rel="sponsored noreferrer">
+<img src="/pimg/aHR0cHM6Ly9zdGF0aWM0LmJ1eXNlbGxhZHMubmV0L3V1LzIvMTYyNjkwLzE3NDM3MTkxNDktTUROX1NpZGViYXJfSW1hZ2VfNTAweDUwMC5wbmc%3D.Ud74lIn07%2F0n2IWHmsjNHUWUcdplzAjsDAUZsk0SVU0%3D" aria-hidden="false" alt="Couchbase, Inc." width="125" height="125">
+<div class="content"><strong>The Data Platform Born for Critical Apps</strong><span>Build mobile and AI applications on a flexible, scalable data platform</span><span class="pong-cta external">Explore Now</span></div></a>
+<a class="no-pong" data-glean="pong: pong->plus" href="/en-US/plus?ref=nope">Don't want to see ads?</a>
+<h1>Array: length</h1>
+<a href="#try_it">Try it</a>
+<a href="#value">Value</a>
+<a href="#description">Description</a>
+<a href="#examples">Examples</a>
+<a href="#specifications">Specifications</a>
+<a href="#browser_compatibility">Browser compatibility</a>
+<a href="#see_also">See also</a>
+<a href="https://survey.alchemer.com/s3/7634825/MDN-baseline-feedback?page=%2Fen-US%2Fdocs%2FWeb%2FJavaScript%2FReference%2FGlobal_Objects%2FArray%2Flength&amp;level=high" data-glean="baseline_link_feedback" class="feedback-link" target="_blank" rel="noreferrer">Report feedback</a>
+<p class="last-modified-date">This page was last modified on<!-- --> <time datetime="2025-06-20T13:53:07.000Z">Jun 20, 2025</time> by<!-- --> <a href="/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/length/contributors.txt" rel="nofollow">MDN contributors</a>.</p>
+<a class="contribute" href="https://github.com/mdn/content/blob/main/CONTRIBUTING.md" title="This will take you to our contribution guidelines on GitHub." target="_blank" rel="noopener noreferrer">Learn how to contribute</a>.
+<title>Array: length - JavaScript | MDN</title>
+<a href="https://www.mozilla.org/privacy/websites/" class="footer-moz-link" target="_blank" rel="noopener noreferrer">Website Privacy Notice</a>
+<a href="https://www.mozilla.org/privacy/websites/#cookies" class="footer-moz-link" target="_blank" rel="noopener noreferrer">Cookies</a>
+<a href="https://www.mozilla.org/about/legal/terms/mozilla" class="footer-moz-link" target="_blank" rel="noopener noreferrer">Legal</a>
+<a href="https://www.mozilla.org/about/governance/policies/participation/" class="footer-moz-link" target="_blank" rel="noopener noreferrer">Community Participation Guidelines</a>

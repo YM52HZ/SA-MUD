@@ -1,0 +1,70 @@
+[
+  {
+    "version": "latest",
+    "id": "b7280f7ed0cb5dd8",
+    "attempt": 1,
+    "started_at": "2026-10-09T03:38:18+08:00",
+    "payload_sha256": "c61e012d8e73e8b7e4947cd3721637a25bd5f27f4150b31df07cbb783c30040d",
+    "outcome": "error",
+    "error": "HTTPSConnectionPool(host='6354wy34ok57.vicp.fun', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))",
+    "finished_at": "2026-10-09T03:38:23+08:00",
+    "elapsed_seconds": 5.016,
+    "pred": null
+  },
+  {
+    "version": "latest",
+    "id": "b7280f7ed0cb5dd8",
+    "attempt": 2,
+    "started_at": "2026-10-09T03:38:25+08:00",
+    "payload_sha256": "c61e012d8e73e8b7e4947cd3721637a25bd5f27f4150b31df07cbb783c30040d",
+    "outcome": "error",
+    "error": "HTTPSConnectionPool(host='6354wy34ok57.vicp.fun', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))",
+    "finished_at": "2026-10-09T03:38:30+08:00",
+    "elapsed_seconds": 5.016,
+    "pred": null
+  },
+  {
+    "version": "latest",
+    "id": "b7280f7ed0cb5dd8",
+    "attempt": 3,
+    "started_at": "2026-10-09T03:38:34+08:00",
+    "payload_sha256": "c61e012d8e73e8b7e4947cd3721637a25bd5f27f4150b31df07cbb783c30040d",
+    "http_status": 400,
+    "response": {
+      "error": {
+        "code": 400,
+        "message": "request (34508 tokens) exceeds the available context size (32768 tokens), try increasing it",
+        "type": "exceed_context_size_error",
+        "n_prompt_tokens": 34508,
+        "n_ctx": 32768
+      }
+    },
+    "outcome": "error",
+    "error": "400 Client Error: Bad Request for url: https://6354wy34ok57.vicp.fun/v1/chat/completions",
+    "finished_at": "2026-10-09T03:38:39+08:00",
+    "elapsed_seconds": 5.578,
+    "pred": null
+  },
+  {
+    "version": "latest",
+    "id": "b7280f7ed0cb5dd8",
+    "attempt": 4,
+    "started_at": "2026-10-09T03:38:45+08:00",
+    "payload_sha256": "c61e012d8e73e8b7e4947cd3721637a25bd5f27f4150b31df07cbb783c30040d",
+    "http_status": 400,
+    "response": {
+      "error": {
+        "code": 400,
+        "message": "request (34508 tokens) exceeds the available context size (32768 tokens), try increasing it",
+        "type": "exceed_context_size_error",
+        "n_prompt_tokens": 34508,
+        "n_ctx": 32768
+      }
+    },
+    "outcome": "error",
+    "error": "400 Client Error: Bad Request for url: https://6354wy34ok57.vicp.fun/v1/chat/completions",
+    "finished_at": "2026-10-09T03:38:55+08:00",
+    "elapsed_seconds": 9.219,
+    "pred": null
+  }
+]

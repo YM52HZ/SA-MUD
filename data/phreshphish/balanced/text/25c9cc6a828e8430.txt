@@ -1,0 +1,17 @@
+<title>外苑前駅の出口・地図 - 駅の情報 - ジョルダン</title>
+<script>
+if(location.protocol == 'http:' && location.hostname == 'www.jorudan.co.jp') {
+	location.replace(location.href.replace(/http:/, 'https:'));
+}
+</script>
+<form action="https://www.jorudan.co.jp/jt/cgi/qsearch/qsearch.cgi" method="get" id="qsearch" onsubmit="return qSearch_sbmt_v3(this)">
+	<input type="text" id="qsearch_text" name="s" maxlength="200" value="" placeholder="東京→京都" aria-label="だいたい案内">
+	<button type="submit" id="qsearch_sbmt" aria-label="検索"><em class="icon_base icon_base_search"></em></button>
+</form>
+<a href="/webuser/login.cgi?nexturl=%2feki%2feki_%25E5%25A4%2596%25E8%258B%2591%25E5%2589%258D_map.html" class="navR_a eventclick_btn" data-action="login_nav" rel="nofollow"><em id="pusr_logoff_i" class="icon_base icon_base_login"></em><span class="label">ログイン/無料登録</span></a>
+<input type="hidden" name="eok1" value="0">
+<input type="hidden" name="Cmap1" value="">
+<input type="hidden" name="rf" value="eki">
+<input type="text" id="eki1_in" name="eki1" value="外苑前" size="40" maxlength="200" autocomplete="off">
+<input type="submit" name="S" value="検索" class="btn search">
+<input type="hidden" name="pg" value="2">

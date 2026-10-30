@@ -1,0 +1,326 @@
+<html lang="en" style=""><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="generator" content="Sitecore">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    
+        
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title>First aid attendants - WorkSafeBC</title>
+
+    <!-- Stylesheets -->
+    <link href="/css/flexslider.css?v=1" rel="stylesheet">
+    <link href="/css/titatoggle-dist-min.css?v=1" rel="stylesheet">
+    <link href="/css/worksafebc.min.css?v=6" rel="stylesheet">
+    <link href="/css/font-awesome.min.css?v=1" rel="stylesheet">
+    <link href="/css/jasny-bootstrap.min.css?v=1" rel="stylesheet">
+    <link href="/css/simplePagination.css?v=1" rel="stylesheet">
+    <link href="/css/jquery.leaveNotice.css?v=1" rel="stylesheet">
+    <link href="/css/fullCalendar-min.css?v=1" rel="stylesheet">
+    <link href="/css/fullCalendar.print.css?v=1" rel="stylesheet" media="print">
+    <link href="/css/tipso.min.css?v=1" rel="stylesheet">
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <!-- jQuery -->
+    <script async="" src="//www.googletagmanager.com/gtm.js?id=GTM-5SDQMJ"></script><script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="/js/jquery.validate.min.js?v=1"></script>
+    <script src="/sitecore%20modules/Web/ExperienceForms/scripts/jquery.validate.unobtrusive.min.js"></script>
+    <script src="/sitecore%20modules/Web/ExperienceForms/scripts/jquery.unobtrusive-ajax.min.js"></script>
+    <script src="/js/es6-promise.auto.min.js?v=1"></script>
+</head>
+<body style="">
+
+    
+
+<!-- Google Tag Manager -->
+<noscript>
+    <iframe src="//www.googletagmanager.com/ns.html?id=GTM-5SDQMJ" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window, document, 'script', 'dataLayer', 'GTM-5SDQMJ');</script>
+<!-- End Google Tag Manager -->
+    <div class="main_wrapper container-fluid clearfix wsbc-alert">
+
+        
+<header class="row header_notifications">
+    
+    <div class="header_wrapper col-lg-12 col-md-12 col-sm-12">
+    
+
+        <div class="header_top row">
+            <div class="header_inner_wrapper col-xl-8 col-xl-offset-2 col-lg-10 col-lg-offset-1 col-md-12 col-sm-12">
+                <h1 class="navbar-header col-xl-3 col-lg-3 col-md-4 col-sm-4 col-xs-6">
+                    <a href="/">
+                        <img src="/img/worksafebc_logo.jpg" alt="WorkSafeBC Home">
+                    </a>
+                </h1>
+
+                <nav class="secondary_nav">
+                    <ul class="navbar-nav hidden-md hidden-sm hidden-xs">
+                                <li><a href="/en/forms-resources#f:language-facet=[English]">Forms &amp; Resources</a></li>
+        <li><a href="/en/law-policy">Law &amp; Policy</a></li>
+        <li><a href="/en/about-us">About Us</a></li>
+        <li><a href="/en/contact-us">Contact Us</a></li>
+
+                        <li class="registration">
+    <a href="https://op.online.worksafebc.com/">Log in to online services</a>
+</li>
+                    </ul>
+                </nav>
+
+                <div class="menu_button col-xs-6 visible-xs-block" data-toggle="offcanvas" data-target="#mobileMenu" data-canvas="body">
+                    <span>Menu</span>
+                </div>
+
+                <div class="visible-md-block visible-sm-block">
+                    
+
+<div id="md-global-search" class="SearchBoxWrapper" style="display: block;">
+    <input class="SearchBoxInput QueryBox" type="text" autocapitalize="none" autocorrect="off" form="dummy-form" placeholder="Search worksafebc.com">
+    <a class="SearchBoxButton"><i class="fa fa-search"></i></a>
+</div>
+
+
+<script type="text/javascript">
+    $(function() {
+        $("#md-global-search .SearchBoxButton").click(function () {
+            var searchValue = $(this).siblings("input").val();
+            var currentPath = window.location.pathname;
+            if (searchValue != null && searchValue != '') {
+                window.location.href = '/en/search#q=' + encodeURIComponent(searchValue) + '&sort=Relevancy&f:language-facet=[English]';
+            } else {
+                window.location.href = '/en/search#sort=relevancy&f:language-facet=[English]';
+            }
+
+            //redirect if path is not the same
+            if (currentPath != window.location.href) { return false; }
+
+            //if already on search page reload
+            if (currentPath.match(/search$/) != null && currentPath.match(/search$/).length && currentPath.match(/decisions-search$/) == null && currentPath.match(/news-events/) == null)
+                location.reload();
+        });
+        $("#md-global-search .SearchBoxInput").keyup(function(event) {
+            if (event.keyCode === 13) {
+                var searchValue = $(this).val();
+                var currentPath = window.location.pathname;
+                if (searchValue != null && searchValue != '') {
+                    window.location.href = '/en/search#q=' + encodeURIComponent(searchValue) + '&sort=Relevancy&f:language-facet=[English]';
+                } else {
+                    window.location.href = '/en/search#sort=relevancy&f:language-facet=[English]';
+                }
+
+                //redirect if path is not the same
+                if (currentPath != window.location.href) { return false; }
+
+                //if already on search page reload
+                if (currentPath.match(/search$/) != null && currentPath.match(/search$/).length  && currentPath.match(/decisions-search$/) == null && currentPath.match(/news-events/) == null)
+                    location.reload();
+            }
+        });
+    });
+</script>
+                </div>
+            </div>
+        </div>
+        <div class="header_bottom row hidden-xs">
+            
+<nav class="main-nav col-xl-8 col-xl-offset-2 col-lg-10 col-lg-offset-1 col-md-12 col-sm-12">
+    <div class="primary_nav">
+        <ul class="navbar-nav">
+                <li data-dropdown="248E02ADCA2D40798076484212E1D2CE">
+                        <a href="/en/health-safety">Health &amp; Safety</a>
+                </li>
+                <li data-dropdown="90536DF9620440899A48F0B0ED3726B1">
+                        <a href="/en/insurance">Insurance</a>
+                </li>
+                <li data-dropdown="691B31E41F13442CA91D4F4AB13F2740">
+                        <a href="/en/claims">Claims</a>
+                </li>
+                <li data-dropdown="65BA28236D63471894697582667C9582">
+                        <div class="no_link">I Am a...</div>
+                </li>
+        </ul>
+
+        <div class="search_bar visible-lg-block visible-xl-block">
+            
+
+<div id="global-search" class="SearchBoxWrapper" style="display: block;">
+    <input class="SearchBoxInput QueryBox" type="text" autocapitalize="none" autocorrect="off" form="dummy-form" placeholder="Search worksafebc.com">
+    <a class="SearchBoxButton"><i class="fa fa-search"></i></a>
+</div>
+
+
+<script type="text/javascript">
+    $(function() {
+        $("#global-search .SearchBoxButton").click(function () {
+            var searchValue = $(this).siblings("input").val();
+            var 
+ace. This includes having the right number of first aid attendants on site who have a first aid certificate at the required level issued from a WorkSafeBC-approved agency.</p>
+
+                <div class="jump_links_rendering jump_links clearfix">
+        <ul class="left_links col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    <li data-mh="jumplink-group" style=""><span>First aid attendant responsibilities</span></li>
+                    <li data-mh="jumplink-group" style=""><span>Availability of first aid attendant</span></li>
+        </ul>
+
+        <ul class="right_links col-xl-6 col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    <li data-mh="jumplink-group" style=""><span>Backup for absent first aid attendants</span></li>
+                    <li data-mh="jumplink-group" style=""><span>Related resources</span></li>
+        </ul>
+
+  </div>
+    <div class="clearfix"></div>
+
+
+            <p>
+Your <a href="/resources/health-safety/forms/first-aid-assessment-worksheet?lang=en">first aid assessment</a>&nbsp;and <a href="/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities#Schedule3A">Schedule 3-A: Minimum Levels of First Aid</a> will help you determine whether your workplace is required to have a first aid attendant(s) on site. Your first aid assessment will also identify what certification each attendant should have.
+</p>
+<p>
+Each first aid attendant must:
+</p>
+<ul>
+    <li>Be at least 16 years old
+    </li>
+    <li>Have successfully completed a first aid training course or first aid examination developed or approved by WorkSafeBC
+    </li>
+    <li>Have a first aid certificate in good standing at the level required issued by WorkSafeBC or an agency approved by WorkSafeBC (see <a href="/en/health-safety/create-manage/first-aid-requirements/certificates-accepted-in-bc">first aid certificates accepted in B.C.</a>)
+    </li>
+</ul>
+<h2>
+First aid attendant responsibilities
+</h2>
+<p>
+As an employer, you must ensure your first aid attendants understand their responsibilities and fulfill them to the best of their abilities. These responsibilities include:
+</p>
+<ul>
+    <li>Promptly providing injured workers with a level of care within the scope of each attendant's training
+    </li>
+    <li>Objectively recording reported signs and symptoms of injuries and/or exposures
+    </li>
+    <li>Referring injured workers to medical treatment if injuries are serious or beyond the scope of an attendant's training
+    </li>
+    <li>Being physically and mentally capable of safely and effectively performing all related duties
+    </li>
+</ul>
+<h2>
+Availability of first aid attendant
+</h2>
+<p>
+At the worksite, the first aid attendant must always be available to provide treatment as quickly as possible if a worker is injured. As an employer, this means you must not assign the attendant work tasks that could interfere with his or her ability to provide immediate first aid treatment.
+</p>
+<p>
+To ensure timely and effective first aid services are always available in your workplace, here are a few key things to consider:
+</p>
+<ul>
+    <li>During all working hours, attendants must be present in the area they serve — even when workers may not actually be working, such as during lunch or coffee breaks.
+    </li>
+    <li>Attendants must be ready to receive or attend to&nbsp; injured workers without delay, usually within three to five minutes of being called.
+    </li>
+    <li>At each worksite, the central first aid service should be within 10 minutes of all workers.
+    </li>
+</ul>
+<h2>
+Backup for absent first aid attendants
+</h2>
+<p>
+Sometimes, the regular workplace first aid attendant will be away from the workplace. Absences might be planned, such as vacations or appointments. They might also be unplanned, such as if an attendant is ill or some other circumstance arises.
+</p>
+<p>
+As an employer, you are expected to have procedures in place to provide proper coverage for absences. In the case of planned absences, a substitute first aid attendant should be ready to take over all related duties. For unplanned absences, a substitute attendant must be in place by the halfway point of a shift.
+</p>
+<h2>
+Related resources
+</h2>
+<p>
+If you're looking for information about first aid attendant training or how to become certified, visit our <a href="/en/health-safety/education-training-certification/first-aid-attendant">certification page</a>.</p>
+
+            
+            
+
+            <div class="clearfix"></div>
+        </section>
+
+    </div>
+
+    <div class="bottom_full_width col-xl-8 col-xl-offset-2 col-lg-10 col-lg-offset-1 col-md-12 col-sm-12">
+        
+        
+    </div>
+</div>
+
+<div id="95280D0D6C5C43D7B1D5834805857E87" class="updated-date" hidden="">2024-11-01 14:58:30</div>
+        </main>
+
+        <footer class="row">
+    <div class="footer_top"></div>
+
+    
+<div class="main_footer col-xl-8 col-xl-offset-2 col-lg-10 col-lg-offset-1 col-md-12 col-sm-12 hidden-xs">
+        <div class="col-md-3 col-sm-3 col-xs-12">
+            <section class="footer_content footer_first">
+                <ul>
+                    <li>
+                            <h2>
+                                <span>I am a...</span>
+                            </h2>
+
+                        <ul>
+                                    <li><a href="/en/for-workers">Worker</a></li>
+                                    <li><a href="/en/for-employers">Employer</a></li>
+                                    <li><a href="/en/for-employers/small-businesses">Small business owner</a></li>
+                                    <li><a href="/en/health-care-providers">Health care provider</a></li>
+                                    <li><a href="/en/vocational-rehabilitation-providers">Vocational rehabilitation provider</a></li>
+                                    <li><a href="/en/health-safety/create-manage/joint-health-safety-committees">Health &amp; safety committee member</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                
+            </section>
+        </div>
+        <div class="col-md-3 col-sm-3 col-xs-12">
+            <section class="footer_content ">
+                <ul>
+                    <li>
+                            <h2>
+                                <span>How do I...</span>
+                            </h2>
+
+                        <ul>
+                                    <li><a href="/en/claims/report-workplace-injury-illness">Report a workplace injury or disease</a></li>
+                                    <li><a href="/en/forms-resources#sort=relevancy&amp;f:content-type-facet=[Forms]">Find a form</a></li>
+                                    <li><a href="/en/law-policy/occupational-health-safety/searchable-ohs-regulation">Search the OHS Regulation &amp; related materials</a></li>
+                                    <li><a href="/en/review-appeal">Request a review of a decision</a></li>
+                                    <li><a href="/en/insurance/why-clearance-letter">Check if my contractor is insured</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                
+            </section>
+        </div>
+        <div class="col-md-3 col-sm-3 col-xs-12">
+            <section class="footer_content ">
+                <ul>
+                    <li>
+                            <h2>
+                                <a class="border_bottom" href="/en/about-us">About us</a>
+                            </h2>
+
+                        <ul>
+                                    <li><a href="/en/about-us/careers">Careers</a></li>
+                                    <li><a href="/en/about-us/news-events">News &amp; events</a></li>
+                                    <li><a href="/en/about-us/bid-opportunities">Doing business with WorkSafeBC</a></li>
+                                    <li><a href="/en/about-us/research-services">Research opportunitie

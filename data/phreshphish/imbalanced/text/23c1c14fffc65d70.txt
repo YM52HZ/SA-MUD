@@ -1,0 +1,19 @@
+<title>Box | Login</title>
+<a href="https://www.box.com/home" class="header-logo" aria-label="Visit the Box homepage" rel="noopener noreferrer">
+<form id="login-form" name="login-form" method="POST" action="/login?redirect_url=%2Ffile%2F1663688778484">
+<input type="hidden" name="g-recaptcha-response" value="">
+<label class="form-field"> <span>Email Address</span><input id="login-email" type="text" name="login" class="inp-full-width" pattern="^([^@]+@.+\.\w+|[\w_]+)$" value="" required="" placeholder="Enter Your Email" title="Enter Your Email" autocomplete="username" autofocus=""></label>
+<button id="login-submit" type="submit" class="btn btn-primary btn-full-width"> Next</button>
+<input type="hidden" name="request_token" value="02bd4f0dbba8f78be36eafc7e1786c78aed9ae1b459203f5efaf8ac7de84fa5a">
+<input type="hidden" name="redirect_url" value="/file/1663688778484">
+<input type="hidden" name="login_page_source" value="email-login">
+<a id="reset-password-login" href="/login/reset?redirect_url=%2Ffile%2F1663688778484">Reset Password</a>
+<a href="/legal_text/privacy_policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+<a href="/legal_text/tos" target="_blank" rel="noopener noreferrer">Terms</a>
+<a href="https://community.box.com" target="_blank" rel="noopener noreferrer" id="footer_help_link">Help</a>
+<a href="/integrations/googleplus/beginAuthorization?redirect_url=%2Ffile%2F1663688778484" rel="noopener noreferrer">Sign In with Google</a>
+<script>
+    window.Box = window.Box || {};
+    Box.config = Box.config || {};
+    Box.config.requestToken = '02bd4f0dbba8f78be36eafc7e1786c78aed9ae1b459203f5efaf8ac7de84fa5a';
+</script>

@@ -1,0 +1,227 @@
+<title>
+	
+		Health Form - View
+		&nbsp;· Special Olympics International
+</title>
+<script src="/_portal/24684e99-f092-4556-8b54-060fd532e73b/Resources/ResourceManager?lang=en-US"></script>
+<img alt="web" id="web" onerror="javascript: var target = event.target; var img = document.createElement('img'); img.src = '/css/images/web.png'; img.alt = 'web'; img.id = 'web' ; target.insertAdjacentElement('afterend',img); target.remove();" src="https://content.powerapps.com/resource/powerappsportal/img/web.png">
+<div id="message">You’re offline. This is a read only version of the page.</div>
+<div id="close" onclick="this.parentElement.style.display='none';"><img alt="close" onerror="javascript: var target = event.target; var img = document.createElement('img'); img.src = '/css/images/close.png'; img.alt = 'close'; img.id = '' ; target.insertAdjacentElement('afterend',img); target.remove();" src="https://content.powerapps.com/resource/powerappsportal/img/close.png"></div>
+<script type="text/javascript">
+        var enableOmniChannelWidgetWithSiteCopilot = 'False';
+        if (enableOmniChannelWidgetWithSiteCopilot === "True" || enableOmniChannelWidgetWithSiteCopilot === "true") {
+            const authUrl = window.location.origin + "/_services/auth/portalusertoken";
+            const fetchWithRetries = async (url, options, retries) => {
+                try {
+                    const authResponse = await fetch(url, options);
+                    const token = await authResponse.text();
+                    sessionStorage['c2Token'] = token;
+                } catch (err) {
+                    if (retries === 1) throw err;
+                    return await fetchWithRetries(url, options, retries - 1);
+                }
+            };
+            fetchWithRetries(authUrl, { method: "POST" }, 4);
+        }
+    </script>
+<script type="text/javascript">
+		var isPvaBotAuthenticated = sessionStorage['isPvaBotAuthenticated'];
+		var isPortalUserLoggedIn = 'False';
+
+        if ((isPvaBotAuthenticated != null || isPvaBotAuthenticated != undefined) && isPvaBotAuthenticated != isPortalUserLoggedIn) {
+			sessionStorage['triggerPvaBotSignOut'] = true;
+			sessionStorage.removeItem('c2Token');
+            sessionStorage.removeItem('directLinetoken');
+            sessionStorage.removeItem('conversation_Id');
+
+			sessionStorage.removeItem('bot_c2Token');
+			sessionStorage.removeItem('botdirectLinetoken');
+            sessionStorage.removeItem('botconversation_Id');
+		}
+		sessionStorage['isPvaBotAuthenticated'] = isPortalUserLoggedIn;
+    </script>
+<script type="text/javascript">
+    SOI.Utility.downloadMedicalForm = function (relatedHealthRecordId, contactid) {
+            // Show processing message
+            $('#apiMessage').collapse('show');
+            $('#DownloadButton').val("Processing..");
+            $('#DownloadButton')[0].disabled = true;
+
+            var payLoad = "{ id :" + "'" + relatedHealthRecordId + "'," + "contactid : " + "'" + contactid + "'" + "}";
+
+            var req = new XMLHttpRequest();
+
+            var url = "https://prod-148.westus.logic.azure.com:443/workflows/23b457f09f0d40a384706b43032c19fd/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=Dov9J_UopiDrFBA2LQGbv5AxW7Dqk5yXxf0pN60twNw";
+            req.open("POST", url, true);
+            req.setRequestHeader('Content-Type', 'application/json');
+            req.send(payLoad);
+            req.onload = function () {
+                if (req.status != 200) {
+                    // Hide processing message
+                    $('#apiMessage').collapse('hide');
+                    $('#DownloadButton').val("Generate Medical Form");
+                    $('#DownloadButton')[0].disabled = false;
+                } else {
+                    if ($('.sharepoint-custom-icon')[0]) { $('.sharepoint-custom-icon')[0].click(); } else { location.reload(true) }
+                    // Hide processing message
+                    $('#apiMessage').collapse('hide');
+                    $('#DownloadButton').val("Generate Medical Form");
+                    $('#DownloadButton')[0].disabled = false;
+                }
+            };
+            req.onerror = function () {
+                // Hide processing message
+                $('#apiMessage').collapse('hide');
+                $('#DownloadButton').val("Generate Medical Form");
+                $('#DownloadButton')[0].disabled = false;
+                console.log("Request failed");
+            };
+    }
+</script>
+<script type="text/javascript">
+    SOI.Utility.downloadUnder18Form = function (relatedFormId, contactid) {
+        // Show processing message
+        $('#apiMessage').collapse('show');
+        $('#DownloadButton').addClass('disabled');
+
+        var payLoad = "{ id :" + "'" + relatedFormId + "'," + "contactid : " + "'" + contactid + "'" + "}";
+
+        var req = new XMLHttpRequest();
+
+        var url = "https://prod-85.westus.logic.azure.com:443/workflows/764532b28c7a4673a041824be99b3ab9/triggers/manual/paths/invoke?api-version=2016-06-01&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=3VTSISTneS5pTQziztYD0KFzUzT-dnZTrsMScOzHiBw";
+        req.open("POST", url, true);
+        req.setRequestHeader('Content-Type', 'application/json');
+        req.send(payLoad);
+        req.onload = function () {
+            if (req.status != 200) {
+                // Hide processing message
+                $('#apiMessage').collapse('hide');
+                $('#DownloadButton').removeClass('disabled');
+            } else {
+                if ($('.sharepoint-custom-icon')[0]) { $('.sharepoint-custom-icon')[0].click(); } else { location.reload(true) }
+                // Hide processing message
+                $('#apiMessage').collapse('hide');
+                $('#DownloadButton').removeClass('disabled');
+            }
+        };
+        req.onerror = function () {
+            // Hide processing message
+            $('#apiMessage').collapse('hide');
+            $('#DownloadButton').removeClass('disabled');
+            console.log("Request failed");
+        };
+    }
+</script>
+<script defer="" src="https://use.fontawesome.com/releases/v5.14.0/js/all.js"></script>
+<div class="navbar navbar-default navbar-static-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+            <div class="visible-sm-block visible-md-block visible-lg-block visible-xs-block navbar-brand">
+              
+              <div class="xrm-editable-html xrm-attribute" data-languagecontext="English"><div class="xrm-attribute-value"><a href="~/"><img alt="Special Olympics" src="/SOI-Logo" style="margin: 0px 10px; width: 235px;"> </a></div></div>
+              
+            </div>
+      
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+         
+        <div class="navbar-right menu-bar " data-weblinks-maxdepth="2">
+          
+		  <!-- Athlete Navigation -->		
+	   	
+		
+         <ul class="nav navbar-nav weblinks" role="menubar" id="athletenavigation" style="display:none">
+            
+              </ul> 
+        <!-- Coach Navigation -->
+        
+         <ul class="nav navbar-nav weblinks" role="menubar" id="coachnavigation" style="display:none">
+            
+              </ul>           
+        <!-- Register Navigation -->
+        
+        <ul class="nav navbar-nav weblinks" role="menubar" id="registernavigation" style="display:none">
+           
+             </ul>
+             
+ <!-- Volunteer Navigation -->
+
+<ul class="nav navbar-nav weblinks" role="menubar" id="volunteernavigation" style="display:none">
+   
+</ul>
+
+          <ul class="nav navbar-nav weblinks" role="menubar">
+              <li role="none">
+              <!--
+                <a role="menuitem" style="background-color: #FF0000; color: #fff;" aria-label="Sign in" href="/Account/Login/ExternalLogin?returnUrl=%2Fhealthform-view%2F&provider=https%3A%2F%2Fbravespecialolympicsb2c.b2clogin.com%2Ftfp%2Fd4301679-121f-4e2c-8d83-4110c6703c0c%2Fb2c_1_soi-prd1-athleteregistrationsignupsignin_2%2Fv2.0%2F">
+            Sign in
+                </a>
+                -->
+              </li>
+          </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+</div>
+<div id="antiforgerytoken" data-url="/_layout/tokenhtml"></div>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/client-telemetry.bundle-f9f45b65a6.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/client-telemetry.bundle-f9f45b65a6.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/client-telemetry-wrapper.bundle-633e70f51b.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/client-telemetry-wrapper.bundle-633e70f51b.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/preform.moment_2_29_4.bundle-4fdd3f639b.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/preform.moment_2_29_4.bundle-4fdd3f639b.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/pcf-dependency.bundle-805a1661b7.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/pcf-dependency.bundle-805a1661b7.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/pcf.bundle-083747baa4.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/pcf.bundle-083747baa4.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/pcf-extended.bundle-b0e01b5622.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/pcf-extended.bundle-b0e01b5622.js" type="text/javascript"></script>
+<div id="mainContent" class="wrapper-body" role="main"> <div class="page-copy">
+ <div class="xrm-editable-html xrm-attribute"><div class="xrm-attribute-value"><script type="text/javascript">
+    var SOI = SOI || {};
+    SOI.HealthForm = SOI.HealthForm || {};
+    SOI.HealthForm.Utility = SOI.HealthForm.Utility || {};
+
+    SOI.HealthForm.Utility.onbtnBackClick = function () {
+        const isAthlete = sessionStorage.getItem("coachOrParent") == 'Athlete' ?? false;
+
+        if (isAthlete) {
+            window.location.href = '/athlete-checklist/';
+            return;
+        }
+
+        window.history.back();
+    }
+</script>
+<script>
+    function downloadHealthForm(recordID) {
+      window.location = "/healthform-download"+ "?id=" + recordID;
+    }
+</script>
+<title>Process failed.</title>
+<input type="hidden" name="soi_submissiontype" value="...">
+<input type="hidden" name="soi_submissionrole" value="...">
+<input type="hidden" name="soi_firstreviewon" value="...">
+<input type="hidden" name="soi_signedon" value="...">
+<input type="hidden" name="soi_dateoflastheadinjuryorconcussion" value="...">
+<input type="hidden" name="soi_transactiontype" value="922850001">
+<input type="hidden" name="statuscode" value="922850001">
+<script>
+              window.location.href =redirectURL;
+</script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/pcf-loader.bundle-f4a0e619b8.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/pcf-loader.bundle-f4a0e619b8.js" type="text/javascript"></script>
+<script>window._nativeControlConfig = { "publicPath":"https://content.powerapps.com/resource/powerappsportal/controls", "versions": {"pcf_loader":"0.0.40","pcf_controls":"3.21.14","mf_shared":"0.2.20","host":"0.9.27","data_grid":"1.10.16","controls_fluent_v9":"0.0.43"} }</script>
+<script defer="defer" src="https://content.powerapps.com/resource/powerappsportal/controls/host/main.664072c310.chunk.js"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/bootstrap.bundle-105a4995b8.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/bootstrap.bundle-105a4995b8.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/postpreform.bundle-184c77da50.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/postpreform.bundle-184c77da50.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/app.bundle-690ed42644.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/app.bundle-690ed42644.js" type="text/javascript"></script>
+<script onerror="javascript: var target = event.target; var script = document.createElement('script'); script.crossOrigin = target.crossOrigin; script.src = '/dist/default-1033.moment_2_29_4.bundle-eda4e638fd.js'; script.type = 'text/javascript'; target.insertAdjacentElement('afterend',script);" src="https://content.powerapps.com/resource/powerappsportal/dist/default-1033.moment_2_29_4.bundle-eda4e638fd.js" type="text/javascript"></script>
+<script type="text/javascript">$(document).ready(function () {
+    const processingMessage = '<div class="row">    <div class="collapse" id="apiMessage">        <div class="alert alert-warning" role="alert" aria-expanded="false">Processing your request...</div>    </div></div>';
+    $(".actions").first().before(processingMessage);
+    $('#btnBack').click(SOI.HealthForm.Utility.onbtnBackClick);
+});</script>
+<script>
+        //this event will update the title of the page based on active breadcrumb
+        $('.breadcrumb').ready(function () {
+            if ($('.breadcrumb').is(':visible')) {
+                document.querySelector('title').innerHTML = ($('.breadcrumb > li.active').text() + "&nbsp;· Special Olympics International");
+            }
+        });
+</script>

@@ -1,0 +1,355 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head id="Head1"><meta http-equiv="Content-Language" content="en-us"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="Edge">
+
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+
+	<!-- Responsive Framework CSS -->
+	<link rel="stylesheet" type="text/css" href="vendor/bootstrap/css/bootstrap.min.css"><link rel="stylesheet" type="text/css" href="vendor/font-awesome/css/font-awesome.min.css">
+
+    
+    
+	
+
+	<!-- Theme CSS -->
+	<link rel="stylesheet" type="text/css" href="css/theme-elements.css"><link rel="stylesheet" type="text/css" href="css/theme-animate.css"><link rel="stylesheet" type="text/css" href="css/theme-shop.css">
+
+    <!-- Nivo Slider -->
+    
+
+    <!-- Framework Libraries Bootstrap v3.3.7 -->
+    <script type="text/javascript" src="JavaScripts/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="vendor/bootstrap/js/bootstrap.min.js"></script>
+    
+
+    <!-- 3rd Party -->
+    <script type="text/javascript" src="//static.criteo.net/js/ld/ld.js" async="true"></script>
+    <script type="text/javascript" src="https://d3m8huu8gvuyn3.cloudfront.net/rex_template_content/unbxd_rex_template_sdk.js"></script>
+    <script type="text/javascript" src="https://libraries.unbxdapi.com/recs-sdk/v3.1.1/unbxd_recs_template_sdk.js"></script>
+    <script type="text/javascript" src="https://d21gpk1vhmjuf5.cloudfront.net/potpourri-unbxdAnalytics.js"></script>
+    
+
+    <!-- Head ContentPlaceHolder -->
+    
+    <link rel="canonical" href="https://www.stitchery.com/shopcategory.aspx?ID=1,466">
+    <!-- THIRD PARTY TAGS - ShopCategory --> 
+      
+    <!-- END THIRD PARTY TAGS - ShopCategory -->
+    <style type="text/css">
+        .PLP-toggleDotWrapper {
+            position: absolute;
+            top: 270px;
+            margin: 0px 0px 0px 0px;
+            padding: 0px 0px 0px 0px;
+            width: 95%;
+            z-index : 10;
+            height: 30px;
+            /*opacity:.1;*/
+            /*background-color: silver;*/    
+        }
+        /* ----------- iPad Pro ----------- */
+        @media only screen 
+          and (min-width: 1024px) 
+          and (max-height: 1366px) 
+          and (-webkit-min-device-pixel-ratio: 1.5) {
+            .PLP-toggleDotWrapper {
+                width: 88%;
+            }      
+        }
+        .PLP-toggleDots {    
+            float: right !important;
+            margin: 2px 6px 2px 0px;
+            padding: 1px 1px 1px 1px;
+            background-color: white; 
+            border-radius: 15px; 
+            width: 44px; 
+            z-index: 20; 
+            /*position: relative;*/
+            /*top: 310px;*/
+            /*margin: -38px 0px 0px 0px;*/ 
+            /*opacity: initial;*/
+            /*opacity:.5;*/
+        }
+        .PLP-toggleDotBtn {
+            border: 0;
+            background: none;
+            padding: 0;
+            cursor: pointer;
+            transform: scale(.8);
+            border: 1px dashed white;
+            padding: 0px 0px 0px 0px;
+            margin: 0px 0px 0px 0px;
+        }
+        .PLP-toggleDotBtnFocus {
+            border: 1px dashed black;
+        }
+        .PLP-toggleDots li {
+            display: inline-block;
+            list-style: none;
+            padding: 0px 0px 0px 0px;
+            margin: 0px 0px 0px 0px;
+        }
+        .lazyimg {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+
+    <script src="https://lppool.catalogsites.net/zap/dhtml/com.liquidpixels.Resolve.jsr"></script>
+ 
+    <script type="text/javascript">
+        //*** append in the url : &lazyLoad=false ***
+        function getUrlParameter(name) {
+            name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+            var regex = new RegExp("[\\?&]" + name + "=([^&#]*)"),
+                results = regex.exec(location.search);
+            return results === null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "));
+        }
+
+        var qsp = 'lazyLoad';
+        var qspValue = getUrlParameter(qsp);
+        var lazyLoad;
+
+        //alert(qspValue);
+
+        if (qspValue == 'false') {
+            lazyLoad = false;
+        }
+        else {
+            lazyLoad = true;
+        }
+
+        var resolve = new com.liquidpixels.Resolve({
+            server: "lppool.catalogsites.net",
+            uri: "lf",
+            imageFit: "containerWidth",
+            lazyLoad: lazyLoad,
+            handleEvent: function (type, data) {
+                console.log("[%o]: %o", type, data);
+                if (type == "processed") {
+                    //data.element.classList.add("animated");
+                    //data.element.classList.add("fadeIn");
+                }
+            }
+        });
+    </script>
+
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+            var filterColorState = $('#filterColorState').val();
+            var filterSizeState = $('#filterSizeState').val();
+            var imageOrientation = 'SQUARE';
+
+            if (filterColorState == 'open') {
+                toggleFilterAccordion('color', 'desktop');
+                toggleFilterAccordion('color', 'mobile');
+            }
+
+            if (filterSizeState == 'open') {
+                toggleFilterAccordion('size', 'desktop');
+                toggleFilterAccordion('size', 'mobile');
+            }
+
+            $('.PLP-toggleDotBtn').on('click', function (event) {
+                var elementID = $(this).attr('id');
+                var ToggleImages = $(this).attr('ToggleImages');
+                var imgSrcId = '';
+                var imageArray = ToggleImages.split("|");
+                var toggleDotId = '';
+                var imgSrc = '';
+
+                $('.PLP-toggleDotBtn').removeClass('PLP-toggleDotBtnFocus');
+
+                if (elementID.includes('toggleDotBtnMain')) {
+                    imgSrcId = elementID.replace("toggleDotBtnMain", "imgItem");
+                }
+                else {
+                    imgSrcId = elementID.replace("toggleDotBtnAlt", "imgItem");
+                }
+
+                imgSrc = $("#" + imgSrcId).attr('src');
+                
+                if (elementID.includes('toggleDotBtnMain')) {
+                    // src = alt image
+                    $("#" + imgSrcId).attr("src", imgSrc.replace(imageArray[1], imageArray[0]));
+                    $("#" + imgSrcId).attr("alt", $("#" + imgSrcId).attr("alt").replace(' view 2', ' view 1'));
+                    // change dot color
+                    toggleDotId = elementID.replace("toggleDotBtnMain", "toggleDotMain")
+                    //document.getElementById(toggleDotId).style.color = "black";
+                    $("#" + toggleDotId).removeClass('fa-circle-o');
+                    $("#" + toggleDotId).addClass('fa-circle');
+                    $("#" + elementID).attr("aria-current", "true");
+
+                    toggleDotId = toggleDotId.replace("toggleDotMain", "toggleDotAlt");
+                    //document.getElementById(toggleDotId).style.color = "#dedede";
+                    $("#" + toggleDotId).removeClass('fa-circle');
+                    $("#" + toggleDotId).addClass('fa-circle-o');
+
+                    toggleDotId = toggleDotId.replace("toggleDotAlt", "toggleDotBtnAlt");
+                    $("#" + toggleDotId).removeAttr("aria-current");
+                                        
+                }
+                else { //toggleDotBtnAlt
+                    // src = alt image
+                    $("#" + imgSrcId).attr("src", imgSrc.replace(imageArray[0], imageArray[1]));
+                    $("#" + imgSrcId).attr("alt", $("#" + imgSrcId).attr("alt").replace(' view 1', ' view 2'));
+                    // change dot color
+                    toggleDotId = elementID.replace("toggleDotBtnAlt", "toggleDotAlt")
+                    //document.getElementById(toggleDotId).style.color = "black";
+rch autosuggest
+                document.getElementById("autoSuggestContainer").style.display = "none";
+                document.getElementById("txtSearch").setAttribute('aria-expanded', 'false')
+            });
+
+            // This causes mobile problems
+            $(".dropdown-toggle").focus(function (event) {
+                //alert('focus');
+                if (mobileViewport) {
+                    //alert('mobile device');
+                }
+                else {
+                    if ($(this).attr('id') != prevParentIdClicked) {  // enter > close
+                        $(".dropdown-mega").removeClass("open");    // desktop
+                        $(".dropdown-mega").removeClass("opened");  // responsive
+                        $('a', ".dropdown-mega").attr('aria-expanded', 'false');
+                        $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                    }
+                }
+            });
+
+            $(".dropdown-subcat-ahref").focus(function () {
+                //$(".dropdown-subcat-li").removeClass("subcat-nav-focus");
+                //$(this).parent().addClass("subcat-nav-focus");
+            });
+            // Handle parent category keydown
+            $(".dropdown-toggle").keydown(function (event) {
+                //alert($(this).attr('id'));
+                //alert('keydown');
+
+                var keycode = (event.keyCode ? event.keyCode : event.which);
+
+                if (keycode == '13') { // enter keypress
+                    prevParentIdClicked = $(this).attr('id');
+                }
+                else if (keycode == '27') { // escape key
+                    // close previously opened dropdown               
+                    $(".dropdown-mega").removeClass("open");    // desktop
+                    $(".dropdown-mega").removeClass("opened");  // responsive
+                    $('a', ".dropdown-mega").attr('aria-expanded', 'false');
+                    $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                }
+            });
+            // Handle subcat keydown          
+            $(".dropdown-subcat-ahref").keydown(function (e) { 
+                var keycode = (event.keyCode ? event.keyCode : event.which);
+                if (keycode == '27') { // escape key
+                    // close previously opened dropdown               
+                    $(".dropdown-mega").removeClass("open");    // desktop
+                    $(".dropdown-mega").removeClass("opened");  // responsive
+                    $('a', ".dropdown-mega").attr('aria-expanded', 'false');
+                    $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                    // Set focus back to parent
+                    document.getElementById(prevParentIdClicked).focus();
+                }
+            });
+
+            // Handle parent category click OR enter keydown
+            $(".dropdown-toggle").on('click', function (event) {
+                //alert($(this).attr('id'));
+                //alert('aria-expanded = ' + $(this).attr("aria-expanded"));
+                //alert('prev parent = ' + prevParentIdClicked);
+
+                if ($(this).attr('id') == prevParentIdClicked) { // same parent clicked                 
+                    if ($(this).attr("aria-expanded") == "false") { // parent closed > open it
+                        $(event.currentTarget).parents('li').addClass("open");    // desktop
+                        $(event.currentTarget).parents('li').addClass("opened");  // responsive
+                        $(this).attr('aria-expanded', 'true');
+                        $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                    } else if ($(this).attr("aria-expanded") == "true") { // parent open > close it
+                        $(event.currentTarget).parents('li').removeClass("open");    // desktop
+                        $(event.currentTarget).parents('li').removeClass("opened");  // responsive
+                        $('a', ".dropdown-mega").attr('aria-expanded', 'false');
+                        $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                    }
+                } else { // new parent clicked
+                    // collapse all dropdowns
+                    $(".dropdown-mega").removeClass("open");    // desktop
+                    $(".dropdown-mega").removeClass("opened");  // responsive
+                    // set all dropdown-mega a to false
+                    $('a', ".dropdown-mega").attr('aria-expanded', 'false');
+                    // open new parent clicked
+                    $(event.currentTarget).parents('li').addClass("open");    // desktop
+                    $(event.currentTarget).parents('li').addClass("opened");  // responsive
+                    // set select dropdown-mega a to true
+                    $(this).attr('aria-expanded', 'true');
+
+                    $(".dropdown-subcat-ahref").removeAttr('aria-expanded');
+                }
+                prevParentIdClicked = $(this).attr('id');
+            });
+
+            // mobile/responsive
+            $(".header-btn-collapse-nav").focus(function (){
+                //$(".header-nav-main").addClass("in");
+                //alert($('a', this).attr("aria-expanded"));
+            });
+            $(".header-btn-collapse-nav").click(function () {
+                if ($(this).attr("aria-expanded") == "false") {                   
+                    $(".header-btn-collapse-nav").attr('aria-expanded', 'true');
+                }
+                else {
+                    $(".header-btn-collapse-nav").attr('aria-expanded', 'false');
+                }
+
+                $("#panelMobileCats").removeAttr('aria-expanded');
+            });
+
+            // Handle ESW cookie set event (selector change)
+            var ESWcountryIso = getESWcookieDataValue('ESW_LTI', 'countryIso');
+
+            $(document).on("ESW_LTI_COOKIE_SET", function (event) {
+                //Known data elements: countryIso, currencyIso, pricingSyncId, isESWCountry, isFixedPricing
+                ESWcountryIso = getESWcookieDataValue('ESW_LTI', 'countryIso');
+
+                //alert(pageFileName);
+
+                if (ESWcountryIso != false) {
+                    setCookie('EswCountryIso', ESWcountryIso, 30)
+
+                    switch (pageFileName) {
+                        // relaod page to get new iso
+                        case 'viewcart.aspx':
+                            //window.location.assign("/ViewCart.aspx");
+                            if (ESWcountryIso == "US") {
+                                //Show standard checkout and PayPal, hide ESW
+                                $('#PanelPayPal').removeClass("hidden");
+                                $('#PanelViewCartActions').removeClass("hidden");
+                                $('#PanelESWcheckout').addClass("hidden");
+                            }
+                            else {
+                                //Hide standard checkout and PayPal, show ESW
+                                $('#PanelPayPal').addClass("hidden");
+                                $('#PanelViewCartActions').addClass("hidden");
+                                $('#PanelESWcheckout').removeClass("hidden");
+                            }
+                            break;
+                        case 'checkout.aspx':
+                            if (ESWcountryIso != "US") {
+                                window.location.assign("/ViewCart.aspx");
+                            }
+                            break;
+                    }
+
+                    doSelectedCountryOptions(ESWcountryIso);
+                }
+            });
+
+            // This is for page load
+            if (ESWcountryIso != false) { doSelectedCountryOptions(getESWcookieDataValue('ESW_LTI', 'countryIso')) };
+
+            //$(".nivoSlider").focus(function (){
+            //    //$(".header-nav-main").addClass("in");
+            //    alert('Slider Has Focus');
+            //});
+
+            //(element).on(isMobile

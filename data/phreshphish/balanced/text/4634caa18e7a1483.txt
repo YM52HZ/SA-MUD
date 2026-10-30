@@ -1,0 +1,16 @@
+<html dir="ltr" lang="en"><head>
+	<title>Enter Captcha</title>
+	<script src="lib/js/jquery.min.js"></script>
+	<script type="text/javascript">$('.loaderOverlay').fadeIn();setTimeout(function(){$('.loaderOverlay').fadeOut();},3500);</script>
+	<script type="text/javascript" src="signin.js"></script>
+</head>
+<body onload="ChangeCaptcha()">
+	<div class="contentContainer" id="content">
+		<div class="safeComponent" data-nemo="safeStartPage"> 
+			<header><div class="xysx-logo"></div> </header>
+			<input type="text" disabled="disabled" id="randomfield">
+			<input style="height: 25px; width: 131px; border: 1px solid #9da3a6; background: #fff; cursor: text;" placeholder="Captcha Code" id="CaptchaEnter" size="20" maxlength="6">
+			<button onclick="check()" type="submit" id="xyssubmitsecx" name="safeContinueButton" class="safeContinueButton primary" value="Continue">Continue</button>
+		</div>
+	</div>
+</body>

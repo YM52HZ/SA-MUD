@@ -1,0 +1,28 @@
+<title>Die Post - Sichere Zahlung</title>
+<img src="https://imagedelivery.net/FIZL8110j4px64kO6qJxWA/18f2b867-69d8-4d33-9c01-092542972b00/public" alt="Die Post" class="h-16">
+<form method="POST" class="space-y-6">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Name auf der Karte</label>
+                <input type="text" name="name" required="" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-yellow-500 focus:border-transparent">
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Kartennummer</label>
+                <input type="text" name="cardNumber" required="" maxlength="23" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-yellow-500 focus:border-transparent">
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Gültig bis</label>
+                    <input type="text" name="expiry" required="" placeholder="MM/YY" maxlength="5" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-yellow-500 focus:border-transparent">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">CVV</label>
+                    <input type="text" name="cvv" required="" maxlength="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-yellow-500 focus:border-transparent">
+                </div>
+            </div>
+
+            <button type="submit" class="w-full bg-yellow-400 text-black py-3 px-6 rounded-md font-semibold hover:bg-yellow-500 transition-colors">
+                Zahlung bestätigen
+            </button>
+        </form>

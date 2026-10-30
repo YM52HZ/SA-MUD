@@ -1,0 +1,74 @@
+<title>Raffle Admin</title>
+<form action="#" id="LoginForm" class="login-form">
+    <table class="form-table">
+        <tbody><tr class="section-top-empty"><td colspan="2"></td></tr>
+        <tr>
+            <th>Username: </th>
+            <td>
+                <input type="text" size="20" id="Username">
+            </td>
+        </tr>
+        <tr>
+            <th>Password: </th>
+            <td>
+                <input type="password" size="20" id="Password"><span class="password-visibility-icon" title="Show password text"></span>
+            </td>
+        </tr>
+        <tr class="section-bottom">
+            <th></th>
+            <td>
+                <input type="submit" value="Login" id="Submit">
+            </td>
+        </tr>
+    </tbody></table>
+</form>
+<form action="#" id="2faChoiceForm" class="login-flex-form">
+    <div style="">
+        <span>Preferred verification method:</span>
+        <span>
+            <input type="radio" id="ChkSms" name="TwoFactorPreference" value="1">
+            <label for="ChkSms" class="checkbox-label">Text message</label>
+        </span>
+        <span>
+            <input type="radio" id="ChkEmail" name="TwoFactorPreference" value="2">
+            <label for="ChkEmail" class="checkbox-label">Email</label>
+        </span>
+    </div>
+    <div>
+        <label id="SmsLabel" for="SmsNumber" inputmode="tel">SMS Number:</label>
+        <input type="text" class="growable" id="SmsNumber">
+        <label id="EmailLabel" for="Email" inputmode="email">Email:</label>
+        <input type="text" class="growable" id="Email">
+        <input type="submit" id="BtnTwoFactorPrefsContinue" value="Continue">
+    </div>
+</form>
+<form action="#" id="2faForm" class="login-flex-form">
+    <div>
+        <label for="TwoFactorCode">Verification Code:</label>
+        <input type="text" id="TwoFactorCode" pattern="[0-9]{6}" inputmode="numeric" class="growable">
+        <input type="submit" id="BtnTwoFactorContinue" value="Continue">
+    </div>
+</form>
+<form action="#" id="PasswordChangeForm" class="login-form wide">
+    <table class="form-table">
+        <tbody><tr class="section-top-empty"><td colspan="2"></td></tr>
+        <tr>
+            <th>New Password: </th>
+            <td>
+                <input type="password" size="20" id="NewPassword" autocomplete="off"><span class="password-visibility-icon" title="Show password text"></span>
+            </td>
+        </tr>
+        <tr>
+            <th>New Password (confirm): </th>
+            <td>
+                <input type="password" size="20" id="NewPasswordConfirm" autocomplete="off"><span class="password-visibility-icon" title="Show password text"></span>
+            </td>
+        </tr>
+        <tr class="section-bottom">
+            <th></th>
+            <td>
+                <input type="submit" value="Continue" id="BtnPasswordChangeContinue">
+            </td>
+        </tr>
+    </tbody></table>
+</form>

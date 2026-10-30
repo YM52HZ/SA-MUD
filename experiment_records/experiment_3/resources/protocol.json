@@ -1,0 +1,79 @@
+{
+  "run_id": "latency_cost_comparison_20261010",
+  "purpose": "R2-3: local inference latency/cost measurements for baselines (Texception, deepBF), no new API calls; LLM-side values gathered from existing logs",
+  "no_api_calls": true,
+  "no_training": true,
+  "no_original_results_overwritten": true,
+  "device": "cpu",
+  "torch_threads": 12,
+  "timing_protocol": {
+    "warmup_iterations": 50,
+    "rounds": 3,
+    "batch_size_main": 1,
+    "shuffle_seed_per_round": 20261010,
+    "per_sample_fields": [
+      "encode_ms",
+      "forward_ms",
+      "total_ms"
+    ],
+    "throughput_batches": [
+      32,
+      128
+    ],
+    "throughput_repeats": 3,
+    "rss_sample_every": 25,
+    "prob_tolerance": 1e-06,
+    "clock": "time.perf_counter_ns"
+  },
+  "sources": {
+    "test_sets": {
+      "balanced": {
+        "baseline_test_csv": "data\\phreshphish\\balanced\\baseline_test.csv",
+        "baseline_test_csv_sha256": "2a970d7bb439834a2128f8eb83b48ed1ab0eb328d33119f62f8a46c147dfc386",
+        "n_rows": 400,
+        "split_test_txt": "data\\phreshphish\\balanced\\split_test.txt",
+        "split_test_txt_sha256": "627375c1764408d2a03a316636f8f0b411de721fbd4edd290e1ca4fdeba35830"
+      },
+      "imbalanced": {
+        "baseline_test_csv": "data\\phreshphish\\imbalanced\\baseline_test.csv",
+        "baseline_test_csv_sha256": "be0b5a0229421335e97206b00b06cd721452950ea0755b3cf60b4e1bab51dfdb",
+        "n_rows": 400,
+        "split_test_txt": "data\\phreshphish\\imbalanced\\split_test.txt",
+        "split_test_txt_sha256": "83bb345a83eca819fb412aab015497e6b6f5704da78fca91247638d069bd3759"
+      }
+    },
+    "weights": {
+      "texception": {
+        "balanced": {
+          "path": "output\\baseline_model_only_20261004\\balanced_texception\\best.pt",
+          "sha256": "3eb166006ed599dfa4cfba437090095b19fbb143c3c87f0c45fb1ddeebffa31b"
+        },
+        "imbalanced": {
+          "path": "output\\baseline_model_only_20261004\\imbalanced_texception\\best.pt",
+          "sha256": "329071b369d8b8a8f34d6dcb9823fe4372b2980f9ea0159be691a7799edc0744"
+        }
+      },
+      "deepbf": {
+        "balanced": {
+          "path": "output\\deepbf_weight_recovery_20261007\\balanced\\model.pt",
+          "sha256": "9133168a9d753580a4c5d726749f75824b55627b51f4f6f787632e9b8b245de1"
+        },
+        "imbalanced": {
+          "path": "output\\deepbf_weight_recovery_20261007\\imbalanced\\model.pt",
+          "sha256": "89463ecb6a8c53513370032b548c60f51aeed091968305ea00ee65f7fe25c0ba"
+        }
+      }
+    },
+    "train_inputs": {
+      "balanced": {
+        "baseline_train_csv": "data\\phreshphish\\balanced\\baseline_train.csv",
+        "baseline_train_csv_sha256": "50da39d89c2d3160352125c3371e17978ae84a1e5215a068b5e639a97036eda8"
+      },
+      "imbalanced": {
+        "baseline_train_csv": "data\\phreshphish\\imbalanced\\baseline_train.csv",
+        "baseline_train_csv_sha256": "58c970483778ee51e849ad807e480b989c3c3d5b3f12ab356e555b4a2f42eddb"
+      }
+    }
+  },
+  "created_at": "2026-10-10T00:41:26+0800"
+}

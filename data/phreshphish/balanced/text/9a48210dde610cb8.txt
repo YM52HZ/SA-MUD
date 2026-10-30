@@ -1,0 +1,186 @@
+<html dir="ltr" lang="en" xml:lang="en" class="yui3-js-enabled"><head>
+    <title>C4ELink: Log in to the site</title>
+    <link rel="shortcut icon" href="https://c4elink.org/theme/image.php/lambda/theme/1757019761/favicon">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="keywords" content="moodle, C4ELink: Log in to the site">
+<link rel="stylesheet" type="text/css" href="https://c4elink.org/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.css"><script charset="utf-8" id="yui_3_17_2_1_1757074673292_8" src="https://c4elink.org/theme/yui_combo.php?m/1757019761/core/dock/dock-loader-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1757074673292_18" src="https://c4elink.org/theme/yui_combo.php?m/1757019761/core/event/event-min.js&amp;m/1757019761/filter_mathjaxloader/loader/loader-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1757074673292_24" src="https://c4elink.org/theme/yui_combo.php?m/1757019761/block_navigation/navigation/navigation-min.js" async=""></script><link charset="utf-8" rel="stylesheet" id="yui_3_17_2_1_1757074673292_32" href="https://c4elink.org/theme/yui_combo.php?3.17.2/cssbutton/cssbutton-min.css"><script charset="utf-8" id="yui_3_17_2_1_1757074673292_33" src="https://c4elink.org/theme/yui_combo.php?m/1757019761/core/widget/widget-focusafterclose-min.js&amp;3.17.2/plugin/plugin-min.js&amp;m/1757019761/core/lockscroll/lockscroll-min.js&amp;m/1757019761/core/notification/notification-dialogue-min.js&amp;m/1757019761/core/tooltip/tooltip-min.js&amp;m/1757019761/core/popuphelp/popuphelp-min.js" async=""></script><script charset="utf-8" id="yui_3_17_2_1_1757074673292_38" src="https://c4elink.org/theme/yui_combo.php?3.17.2/event-mousewheel/event-mousewheel-min.js&amp;3.17.2/event-resize/event-resize-min.js&amp;3.17.2/event-hover/event-hover-min.js&amp;3.17.2/event-touch/event-touch-min.js&amp;3.17.2/event-move/event-move-min.js&amp;3.17.2/event-flick/event-flick-min.js&amp;3.17.2/event-valuechange/event-valuechange-min.js&amp;3.17.2/event-tap/event-tap-min.js" async=""></script><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://c4elink.org/theme/styles.php/lambda/1757019761_1/all">
+<script type="text/javascript">
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/c4elink.org","sesskey":"gSr1fEAsu6","themerev":"1757019761","slasharguments":1,"theme":"lambda","iconsystemmodule":"core\/icon_system_standard","jsrev":"1757019761","admin":"admin","svgicons":true,"usertimezone":"America\/New_York","contextid":1};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/c4elink.org\/lib\/yuilib\/3.17.2\/","comboBase":"https:\/\/c4elink.org\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/c4elink.org\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/c4elink.org\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/c4elink.org\/theme\/yui_combo.php?m\/1757019761\/","combine":true,"comboBase":"https:\/\/c4elink.org\/theme\/yui_combo.php?","ext":false,"root":"m\/1757019761\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-formchangechecker":{"requires":["base","event-focus","moodle-core-event"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-languninstallconfirm":{"requires":["base","node","moodle-core-notification-confirm","moodle-core-notification-alert"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-tooltip":{"requires":["base","node","io-base","moodle-core-notification-dialogue","json-parse","widget-position","widget-position-align","event-outside","cache-base"]},"moodle-core-dock":{"requires":["base","node","event-custom","event-mouseenter","event-resize","escape","moodle-core-dock-loader","moodle-core-event"]},"moodle-core-dock-loader":{"requires":["escape"]},"moodle-core-popuphelp":{"requires":["moodle-core-tooltip"]},"moodle-core-checknet":{"requires":["base-base","moodle-core-notification-alert","io-base"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-confirmcancel":{"requires":["node","node-event-simulate","moodle-core-notification-confirm"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-formatchooser":{"requires":["base","node","node-event-simulate"]},"moodle-course-modchooser":{"requires":["moodle-core-chooserdialogue","moodle-course-coursebase"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-form-passwordunmask":{"requires":[]},"moodle-form-showadvanced":{"requires":["node","base","selector-css3"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-qbankmanager":{"requires":["node","selector-css3"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-question-preview":{"requires":["base","dom","event-delegate","event-key","core_qu
+<i class="fa fa-user"></i>
+                    </label>
+                    <input type="text" name="username" autocomplete="off" placeholder=" Username" id="username" size="15" value="" style="margin-bottom:10px;" aria-label="Enter username text box" aria-required="true">
+                    <label for="password" id="pass">
+                        <i class="fa fa-key"></i>
+                    </label>
+                    <input type="password" name="password" id="password" autocomplete="off" placeholder=" Password" size="15" value="" aria-required="true" aria-label="Enter password text box">
+                    <input type="submit" id="loginbtn" value="" title="Login" aria-label="submit login">
+                </div>
+                <div class="clearer"></div>
+
+                    <input type="checkbox" name="showpassword" id="test">
+                        <label for="test">Show Password</label>
+                    <div class="rememberpass">
+                        <input type="checkbox" name="rememberusername" id="rememberusername" value="1">
+                        <label for="rememberusername">Remember username</label>
+                    </div>
+                <div class="forgetpass">
+                    <a href="https://c4elink.org/login/forgot_password.php">Forgotten your username or password?</a>
+                </div>
+                <input id="anchor" type="hidden" name="anchor" value="">
+                <script>document.getElementById('anchor').value = location.hash;</script>
+            </form>
+
+            <div class="desc">
+                Cookies must be enabled in your browser
+                <span class="helptooltip">
+    <a href="https://c4elink.org/help.php?component=moodle&amp;identifier=cookiesenabled&amp;lang=en" title="Help with Cookies must be enabled in your browser" aria-haspopup="true" target="_blank"><img class="icon iconhelp" alt="Help with Cookies must be enabled in your browser" title="Help with Cookies must be enabled in your browser" src="https://c4elink.org/theme/image.php/lambda/core/1757019761/help">
+</a>
+</span>
+            </div>
+
+
+
+    </div>
+
+    <div class="signuppanel">
+
+    </div>
+</div></div>				<style>
+					#page-login-index #block-login{margin:auto;}
+					#page-login-index #block-login #submit{margin: -34px 80px;}
+					#page-login-index .rememberpass{width: 225px;margin: auto;padding-left: 0px;}
+					#page-login-index .forgetpass{margin: 18px auto 0px;}
+					#page-login-index .loginbox .loginpanel .desc{width: 300px;margin: 11px auto 5px auto !important;}
+				</style>
+	          </div></section>
+    </div>
+
+    <a href="#top" class="back-to-top" role="complementary" aria-label="back to top button"><i class="fa fa-chevron-circle-up fa-3x"></i><span class="lambda-sr-only">Back</span></a>
+
+</div>
+
+	<footer id="page-footer" class="container-fluid">
+			<div class="row-fluid">
+		<aside id="block-region-footer-left" class="span4 block-region" data-blockregion="footer-left" data-droptarget="1"></aside><aside id="block-region-footer-middle" class="span4 block-region" data-blockregion="footer-middle" data-droptarget="1"></aside><aside id="block-region-footer-right" class="span4 block-region" data-blockregion="footer-right" data-droptarget="1"></aside> 	</div>
+
+	<div class="footerlinks">
+    	<div class="row-fluid">
+     	<!-- removed by @rah 
+            <p class="helplink"></p>
+            -->
+    		<div class="footnote">©2025 Connect For Education Inc. All rights reserved.</div>		</div>
+        
+            		
+    	        
+   	</div>
+	
+<script type="text/javascript">
+//<![CDATA[
+
+						 $(document).ready(function(){
+	    setTimeout(function(){
+        obj = 'body.has_dock #dock .dockeditem';
+        $(obj).each(function( key, value ) {
+            var dockitem_width = $(this).find('h2').width();
+            $(this).find('.dockedtitle>div').css('height', dockitem_width +15);
+            //console.log(dockitem_width +15);
+          });
+    }, 2500);
+	});
+						 
+//]]>
+</script>
+<style>.searchcourse{display:none !important}</style><style>#page-grade-report-grader-index .floater.heading.floating {
+    left: 1px !important;
+}</style><style>#page-message-edit .preferences-page-container .checkbox-container {
+    display: none !important;
+}</style><script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=375f09dc-a050-412a-a0c5-955326f25bd1"> </script>
+    <style>#page-mod-page-view table tr td {
+    text-align: left !important;
+}</style><div class="logininfo">You are not logged in.</div>	</footer>
+
+    <script type="text/javascript">
+//<![CDATA[
+var require = {
+    baseUrl : 'https://c4elink.org/lib/requirejs.php/1757019761/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://c4elink.org/lib/javascript.php/1757019761/lib/jquery/jquery-3.2.1.min',
+        jqueryui: 'https://c4elink.org/lib/javascript.php/1757019761/lib/jquery/ui-1.12.1/jquery-ui.min',
+        jqueryprivate: 'https://c4elink.org/lib/javascript.php/1757019761/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+      // Stub module for 'process'. This is a workaround for a bug in MathJax (see MDL-60458).
+      '*': { process: 'core/first' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script type="text/javascript" src="https://c4elink.org/lib/javascript.php/1757019761/lib/requirejs/require.min.js"></script>
+<script type="text/javascript">
+//<![CDATA[
+require(['core/first'], function() {
+;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp(function(videojs) {
+        videojs.options.flash.swf = "https://c4elink.org/media/player/videojs/videojs/video-js.swf";
+videojs.addLanguage("en",{
+ "Audio Player": "Audio Player",
+ "Video Player": "Video Player",
+ "Play": "Play",
+ "Pause": "Pause",
+ "Replay": "Replay",
+ "Current Time": "Current Time",
+ "Duration Time": "Duration Time",
+ "Remaining Time": "Remaining Time",
+ "Stream Type": "Stream Type",
+ "LIVE": "LIVE",
+ "Loaded": "Loaded",
+ "Progress": "Progress",
+ "Progress Bar": "Progress Bar",
+ "progress bar timing: currentTime={1} duration={2}": "{1} of {2}",
+ "Fullscreen": "Fullscreen",
+ "Non-Fullscreen": "Non-Fullscreen",
+ "Mute": "Mute",
+ "Unmute": "Unmute",
+ "Playback Rate": "Playback Rate",
+ "Subtitles": "Subtitles",
+ "subtitles off": "subtitles off",
+ "Captions": "Captions",
+ "captions off": "captions off",
+ "Chapters": "Chapters",
+ "Descriptions": "Descriptions",
+ "descriptions off": "descriptions off",
+ "Audio Track": "Audio Track",
+ "Volume Level": "Volume Level",
+ "You aborted the media playback": "You aborted the media playback",
+ "A network error caused the media download to fail part-way.": "A network error caused the media download to fail part-way.",
+ "The media could not be loaded, either because the server or network failed or because the format is not supported.": "The media could not be loaded, either because the server or network failed or because the format is not supported.",
+ "The media playback was aborted due to a corruption problem or because the media used features your browser did not support.": "The media playback was aborted due to a corruption problem or because the media used features your browser did not support.",
+ "No compatible source was found for this media.": "No compatible source was found for this media.",
+ "The media is encrypted and we do not have the keys to decrypt it.": "The media is encrypted and we do not have the keys to decrypt it.",
+ "Play Video": "Play Video",
+ "Close": "Close",
+ "Close Modal Dialog": "Close Modal Dialog",
+ "Modal Window": "Modal Window"

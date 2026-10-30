@@ -1,0 +1,111 @@
+<title>Rainfall Reports</title>
+<a href="https://www.weather.gov" class="header-nws"><img src="/bundles/templating/images/header/header.png" alt="National Weather Service"></a>
+<a href="http://www.commerce.gov" class="header-doc"><img src="/bundles/templating/images/header/header_doc.png" alt="United States Department of Commerce"></a>
+<a href="http://www.noaa.gov" class="header-noaa" title="National Oceanic and Atmospheric Administration"></a>
+<a href="#" onclick="goBack();">HOME</a>
+<form method="get" action="https://search.usa.gov/search" style="margin-bottom: 0; margin-top: 0;">
+    <input type="hidden" name="v:project" value="firstgov">
+    <label for="query">Search For</label>
+    <input type="text" name="query" id="query" size="12">
+    <input type="submit" value="Go">
+    <p>
+        <input type="radio" name="affiliate" checked="checked" value="nws.noaa.gov" id="nws">
+        <label for="nws" class="search-scope">NWS</label>
+        <input type="radio" name="affiliate" value="noaa.gov" id="noaa">
+        <label for="noaa" class="search-scope">All NOAA</label>
+    </p>
+</form>
+<form name="getForecast" id="getForecast" action="https://forecast.weather.gov/zipcity.php" method="get">
+    <label for="inputstring">Local forecast by <br>"City, St" or ZIP code</label>
+    <input id="inputstring" name="inputstring" type="text" value="Enter location ..." onclick="this.value=''" autocomplete="off">
+    <input name="btnSearch" id="btnSearch" type="submit" value="Go">
+</form>
+<form id="myfcst-form" action="/widgets/MyForecastWidget.php" style="display: block;">
+    <span id="myfcst-title">Customize Your <strong>Weather.gov</strong></span>
+    <div id="myfcst-input-block">
+        <input type="text" name="myfcst-location-input" id="myfcst-location-input" value="City, ST">
+        <label for="myfcst-location-input">Enter Your City, ST or ZIP Code</label><br>
+        <input type="checkbox" name="myfcst-remember" id="myfcst-remember">
+        <label for="myfcst-remember">Remember Me</label>
+    </div>
+    <div class="myfcst-footer">
+        <input type="submit" value="Get Weather" id="myfcst-submit">
+        <p class="myfcst-policy"><a href="/privacy.php">Privacy Policy</a></p>
+    </div>
+</form>
+<div class="location">
+    <h1 class="location-pagetitle">Rainfall Reports</h1>
+</div>
+<a href="https://forecast.weather.gov/product.php?site=NWS&amp;issuedby=BOU&amp;product=HWO">Current Hazards</a>
+<a href="https://www.weather.gov/erh/ghwo?wfo=bou"> Experimental Graphical Hazardous Weather Outlook</a>
+<a href="http://forecast.weather.gov/product.php?site=BOU&amp;issuedby=BOU&amp;product=LSR&amp;format=CI&amp;version=1&amp;glossary=1"> Storm and Precipitation Reports</a>
+<a href="https://www.weather.gov/crh/outlooks"> Outlooks</a>
+<a href="https://www.weather.gov/crh/stormreports?sid=bou"> Submit a Storm Report</a>
+<a href="/">Current Conditions</a>
+<a href="http://www.weather.gov/source/crh/snowmap.html?sid=bou"> Local Snowfall Reports</a>
+<a href="http://www.weather.gov/source/crh/icemap.html?sid=bou"> Local Ice Accumulation Reports</a>
+<a href="https://www.star.nesdis.noaa.gov/GOES/wfo.php?wfo=bou"> Satellite</a>
+<a href="/crh/snowfall"> Snowfall Analysis</a>
+<a href="http://water.noaa.gov/precip/"> Observed Precipitation</a>
+<a href="https://www.weather.gov/wrh/hazards?obs=true&amp;wfo=bou"> Observations</a>
+<a href="http://www.weather.gov/source/crh/lsrmap.html?sid=bou"> Local Storm Reports</a>
+<a href="http://www.weather.gov/wrh/hazards?obs=true&amp;wfo=bou"> Regional Obs</a>
+<a href="/bou/obs_and_climate"> Local Obs</a>
+<a href="https://radar.weather.gov/?settings=v1_eyJhZ2VuZGEiOnsiaWQiOm51bGwsImNlbnRlciI6Wy05NS4wMSwzNy4wMl0sImxvY2F0aW9uIjpudWxsLCJ6b29tIjo0fSwiYW5pbWF0aW5nIjpmYWxzZSwiYmFzZSI6InN0YW5kYXJkIiwiYXJ0Y2MiOmZhbHNlLCJjb3VudHkiOmZhbHNlLCJjd2EiOmZhbHNlLCJyZmMiOmZhbHNlLCJzdGF0ZSI6ZmFsc2UsIm1lbnUiOnRydWUsInNob3J0RnVzZWRPbmx5IjpmYWxzZSwib3BhY2l0eSI6eyJhbGVydHMiOjAuOCwibG9jYWwiOjAuNiwibG9jYWxTdGF0aW9ucyI6MC44LCJuYXRpb25hbCI6MC42fX0%3D">Radar</a>
+<a href="https://www.weather.gov/radarliteloop?radarid=KFTG"> Local Standard Radar (low bandwidth)</a>
+<a href="https://radar.weather.gov/region/northrockies/standard"> Regional Standard Radar (low bandwidth) </a>
+<a href="https://www.weather.gov/crh/pqpf?sid=bou"> Experimental Probabilistic Quantitative Precipitation Forecast</a>
+<a href="/bou/fire"> Fire Weather</a>
+<a href="https://www.wpc.ncep.noaa.gov/heatrisk/?wfo=bou"> Experimental Heat Risk</a>
+<a href="/bou/winter"> Winter Weather</a>
+<a href="http://forecast.weather.gov/product.php?site=BOU&amp;issuedby=BOU&amp;product=AFD&amp;format=CI&amp;version=1&amp;glossary=1"> Forecast Discussion</a>
+<a href="http://forecast.weather.gov/gridpoint.php?site=bou&amp;TypeDefault=graphical"> Hourly Forecasts</a>
+<a href="/bou/WarmingShelter"> Warming Shelter Decision Support Services</a>
+<a href="https://www.weather.gov/bou/AvalancheWeather"> Avalanche Weather Information</a>
+<a href="http://weather.gov/bou/heatrisk"> Local Heat Risk</a>
+<a href="/bou/aviation"> Aviation</a>
+<a href="http://www.swpc.noaa.gov/products/alerts-watches-and-warnings"> Space Weather</a>
+<a href="https://water.noaa.gov/wfo/bou"> National Water Prediction Service (NWPS)</a>
+<a href="https://www.weather.gov/wrh/climate?wfo=bou"> Local</a>
+<a href="http://www.drought.gov/drought/"> Drought</a>
+<a href="https://www.weather.gov/wrh/climate?wfo=bou"> Local</a>
+<a href="/bou/events"> Event Summaries</a>
+<a href="https://www.climate.gov/"> NOAA Climate Service</a>
+<a href="/bou/droughtDetermination"> Drought Determination</a>
+<a href="/bou/local_climate"> Local Climate</a>
+<a href="http://avalanche.state.co.us/forecasts/watches-and-warnings/"> Colorado Avalanche Hazards</a>
+<div class="footer-legal">
+    <div class="footer-legal-content">
+        <div class="one-sixth-first" id="footer_legal_gov">
+            <a href="http://www.usa.gov"><img src="/bundles/templating/images/footer/usa_gov.png" alt="usa.gov" width="110" height="30"></a>
+        </div>
+        <div class="one-half-first" id="footer_legal_info">
+            <p>
+                <a href="http://www.commerce.gov">US Dept of Commerce</a><br>
+                <a href="http://www.noaa.gov">National Oceanic and Atmospheric Administration</a><br>
+            </p>
+        </div>
+    </div>
+</div>
+<div class="one-third-last" id="footer_required_links">
+            <div class="div-half">
+                <a href="https://www.weather.gov/disclaimer">Disclaimer</a><br>
+                <a href="http://www.cio.noaa.gov/services_programs/info_quality.html">Information Quality</a><br>
+                <a href="https://www.weather.gov/help">Help</a><br>
+                <a href="/glossary">Glossary</a>
+            </div>
+
+            <div class="div-half">
+                <a href="https://www.weather.gov/privacy">Privacy Policy</a><br>
+                <a href="https://www.noaa.gov/foia-freedom-of-information-act">Freedom of Information Act (FOIA)</a><br>
+                <a href="https://www.weather.gov/about">About Us</a><br>
+                <a href="https://www.weather.gov/careers">Career Opportunities</a>
+            </div>
+        </div>
+    
+<script type="text/javascript" src="//www.weather.gov/js/govshutdown.js"></script>
+
+<p>Thank you for visiting a National Oceanic and Atmospheric Administration (NOAA) website. The link you have selected will take you to a non-U.S. Government website for additional information.</p>
+<p>NOAA is not responsible for the content of any linked website not operated by NOAA. This link is provided solely for your information and convenience, and does not imply any endorsement by NOAA or the U.S. Department of Commerce of the linked website or any information, products, or services contained therein.</p>
+<p>You will be redirected to: <span class="nwsexit-link"></span></p>
+<p style="margin-top:20px;"><a href="#" class="nwsexit-url" style="padding:8px 16px; font-size:18px; text-decoration:none; font-weight:bold; margin-right:20px; border-radius: 5px; background:#ED7A08; color:#fff;">Continue</a><a href="#" class="nwsexit-url nwsexit-hide" style="padding:8px 16px; font-size:18px; text-decoration:none; font-weight:bold; margin-right:20px; border-radius: 5px; background:#ED7A08; color:#fff;" target="_blank">New Window</a><a href="#" class="nwsexit-cancel" style="padding:8px 16px; font-size:18px; text-decoration:none; font-weight:normal; margin-right:20px; border-radius: 5px; background:#aaa; color:#fff;">Cancel</a></p>

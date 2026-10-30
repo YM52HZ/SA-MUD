@@ -1,0 +1,28 @@
+<base href="https://crun.eurecia.com:443/eurecia/">
+<title>Connexion | Eurécia : le SIRH des PME</title>
+<a class="logo" id="logoEurecia">
+    <img src="fw/eurecia/image/app/eurecia_default_new_logo.svg" onerror="if (this.src != 'fw/eurecia/image/app/eurecia_default_new_logo.svg') this.src = 'fw/eurecia/image/app/eurecia_default_new_logo.svg';">
+</a>
+<form name="LoginForm" method="post" action="/eurecia/login.do">
+    <input type="hidden" name="requestedURL" value="">
+    <input type="hidden" name="requestParams" value="" id="requestParams">
+</form>
+<div id="mini-logo"><img src="fw/eurecia/image/app/logo_transparent_blue.svg" alt="Eurecia : le SIRH des PME"></div>
+<a href="https://eurecia.com" target="_blank" class="showHelp">Vous n'êtes pas client ? Découvrez Eurécia</a>
+<form name="LoginForm" method="post" action="/eurecia/login.do">
+    <input type="hidden" name="requestedURL" value="">
+    <input type="hidden" name="requestParams" value="" id="requestParams">
+    <input type="hidden" name="isStayConnected" value="" id="stayConnected">
+    <input type="checkbox" id="stayConnectedCb" onchange="document.getElementById('stayConnected').setAttribute('value',this.checked)">
+</form>
+<a href="https://eurecia.com" class="showHelp" target="_blank">Vous n'êtes pas client ? Découvrez Eurécia</a>
+<a class="showHelp" @click="showHelp()">Problème de connexion ?</a>
+<a href="https://help.eurecia.com/hc/fr/articles/115000678445" target="_blank" class="link-no-style">
+    <i class="icon-question-circle-o"></i>
+</a>
+<a target="_blank" href="https://help.eurecia.com/hc/fr/articles/115000678445">Centre d'aide</a>
+<script type="text/javascript">
+    function ssoLogin() {
+        window.location.replace(localStorage.getItem('ssoUrl'));
+    }
+</script>

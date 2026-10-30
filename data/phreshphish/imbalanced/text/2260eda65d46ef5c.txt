@@ -1,0 +1,558 @@
+<html lang="en" class="css-loaded" style="--scroll-width: 17px;"><head><style><!----> <!--?lit$908840787$-->.osano-cm-window{font-family:Helvetica,Arial,Hiragino Sans GB,STXihei,Microsoft YaHei,WenQuanYi Micro Hei,Hind,MS Gothic,Apple SD Gothic Neo,NanumBarunGothic,sans-serif;font-size:16px;font-smooth:always;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothingz:auto;display:block;left:0;line-height:1;position:absolute;top:0;width:100%;z-index:2147483638;--fade-transition-time:700ms;--slide-transition-time:400ms}.osano-cm-window--context_amp{height:100%}.osano-visually-hidden{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}.osano-cm-button{border-radius:.25em;border-style:solid;border-width:thin;cursor:pointer;flex:1 1 auto;font-size:1em;font-weight:700;line-height:1;margin:.125em;min-width:6em;padding:.5em .75em;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out}.osano-cm-button--type_icon{border-radius:50%;height:1em;line-height:0;min-width:1em;width:1em}.osano-cm-button:focus,.osano-cm-button:hover{outline:none}.osano-cm-close{border-radius:50%;border-style:solid;border-width:2px;box-sizing:content-box;cursor:pointer;height:20px;margin:.5em;min-height:20px;min-width:20px;order:0;outline:none;overflow:hidden;padding:0;width:20px;stroke-width:1px;justify-content:center;line-height:normal;text-decoration:none;transform:rotate(0deg);transition-duration:.2s;transition-property:transform,color,background-color,stroke,stroke-width;transition-timing-function:ease-out;z-index:2}.osano-cm-close:focus,.osano-cm-close:hover{transform:rotate(90deg);stroke-width:2px}.ccpa-opt-out-icon{display:flex;flex:1 1 auto}.ccpa-opt-out-icon svg{max-width:40px}.osano-cm-link{cursor:pointer;text-decoration:underline;transition-duration:.2s;transition-property:color;transition-timing-function:ease-out}.osano-cm-link:active,.osano-cm-link:hover{outline:none}.osano-cm-link:focus{font-weight:700;outline:none}.osano-cm-link--type_feature,.osano-cm-link--type_purpose,.osano-cm-link--type_specialFeature,.osano-cm-link--type_specialPurpose{cursor:help;display:block;-webkit-text-decoration:dashed;text-decoration:dashed}.osano-cm-link--type_denyAll{display:block;text-align:right}[dir=rtl] .osano-cm-link--type_denyAll{text-align:left}.osano-cm-link--type_vendor{display:block}.osano-cm-vendor-link{font-size:.75em}.osano-cm-list-item{margin:0}.osano-cm-list-item--type_term{border-top-style:solid;border-top-width:1px;font-size:.875rem;font-weight:400;margin-bottom:.25em;margin-top:.5em;padding:.5em .75rem 0;position:relative;top:-1px}.osano-cm-list-item--type_description{font-size:.75rem;font-weight:lighter;padding:0 .75rem}.osano-cm-list{list-style-position:outside;list-style-type:none;margin:0;padding:0}.osano-cm-list__list-item{text-indent:0}.osano-cm-list--type_description{margin:0 -1em}.osano-cm-list:first-of-type .osano-cm-list__list-item:first-of-type{border-top-width:0;margin-top:0;padding-top:0}.osano-cm-toggle{align-items:center;display:flex;flex-direction:row-reverse;justify-content:flex-start;margin:.25em 0;pointer-events:auto;position:relative}.osano-cm-toggle__label{margin:0 .5em 0 0}[dir=rtl] .osano-cm-toggle__label{margin:0 0 0 .5em}.osano-cm-toggle__switch{border-radius:14px;border-style:solid;border-width:2px;box-sizing:content-box;color:transparent;display:block;flex-shrink:0;height:18px;line-height:0;margin:0;position:relative;text-indent:-9999px;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out;width:40px}.osano-cm-toggle__switch:hover{cursor:pointer}.osano-cm-toggle__switch:after{border-radius:9px;border-width:0;height:18px;left:0;top:0;width:18px}.osano-cm-toggle__switch:before{border-radius:16px;border-width:2px;bottom:-6px;box-sizing:border-box;left:-6px;right:-6px;top:-6px}.osano-cm-toggle__switch:after,.osano-cm-toggle__switch:before{border-style:solid;content:"";margin:0;position:absolute;transform:translateX(0);transition-duration:.3s;transition-property:transform,left,border-color;transition-timing-function:ease-out}.osano-cm-toggle__switch:after:active,.osano-cm-toggle__switch:before:active{transition-duration:.1s}.osano-cm-toggle__switch:after:active{width:26px}.osano-cm-toggle__switch:before:active{width:34px}[dir=rtl] .osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}.osano-cm-toggle__input{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}[dir=rtl] .osano-cm-toggle__input{left:0;right:-10000px}.osano-cm-toggle__input:disabled{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch:after{background-color:transparent!important;border-bottom-width:2px;border-left-width:2px;border-radius:0;content:none;height:6px;left:3px;top:3px;transform:rotate(-45deg);transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{background-color:transparent!important;border-bottom-width:1px;border-radius:0;border-top-width:1px;content:none;height:0;left:-3px;top:7px;transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}[dir=rtl] .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:0;transform:translateX(0)}.osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{content:"";left:3px;top:3px;transform:rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{content:"";left:-1px;top:9px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{opacity:.3}.osano-cm-widget{background:none;border:none;bottom:12px;cursor:pointer;height:40px;opacity:.9;outline:none;padding:0;position:fixed;transition:transform .1s linear 0s,opacity .2s linear 0ms,visibility 0ms linear 0ms;visibility:visible;width:40px;z-index:2147483636}.osano-cm-widget--position_right{right:12px}.osano-cm-widget--position_left{left:12px}.osano-cm-widget:focus{outline:solid;outline-offset:.2rem}.osano-cm-widget:focus,.osano-cm-widget:hover{opacity:1;transform:scale(1.1)}.osano-cm-widget--hidden{opacity:0;visibility:hidden}.osano-cm-widget--hidden:focus,.osano-cm-widget--hidden:hover{opacity:0;transform:scale(1)}.osano-cm-dialog{align-items:center;box-sizing:border-box;font-size:1em;line-height:1.25;overflow:auto;padding:1.5em;position:fixed;transition-delay:0ms,0ms;transition-duration:.7s,0ms;transition-property:opacity,visibility;visibility:visible;z-index:2147483637}.osano-cm-dialog--hidden{opacity:0;transition-delay:0ms,.7s;visibility:hidden}.osano-cm-dialog--type_bar{box-sizing:border-box;display:flex;flex-direction:column;left:0;right:0}.osano-cm-dialog--type_bar .osano-cm-button{flex:none;margin:.125em auto;width
+ 5.38 5.38 0 0 1 -5.33 5.43z"></path> <path d="m25.2 53.13a5.4 5.4 0 1 1 5.4-5.4 5.44 5.44 0 0 1 -5.4 5.4z"></path> <path d="m47.9 52.33a5.4 5.4 0 1 1 5.4-5.4 5.32 5.32 0 0 1 -5.24 5.4z"></path> </g> </svg> </button>  <!--?lit$908840787$--><div role="dialog" aria-modal="true" id="a1b062a6-21fa-4ffd-95c5-496d3e0f0b57" aria-labelledby="a1b062a6-21fa-4ffd-95c5-496d3e0f0b57__label" aria-hidden="true" class=" osano-cm-window__info-dialog osano-cm-info-dialog osano-cm-info-dialog--hidden "> <!--?lit$908840787$--><!--?lit$908840787$--><span tabindex="0" aria-hidden="true" data-focus="first"></span><!--?--> <div role="presentation" class=" osano-cm-info-dialog__info osano-cm-info osano-cm-info--position_right "> <!--?lit$908840787$--><div role="presentation" class=" osano-cm-info__info-dialog-header osano-cm-info-dialog-header "> <p role="heading" aria-level="1" id="a1b062a6-21fa-4ffd-95c5-496d3e0f0b57__label" class=" osano-cm-info-dialog-header__header osano-cm-header "> <!--?lit$908840787$--> </p> <!--?lit$908840787$--> <button class=" osano-cm-info-dialog-header__close osano-cm-close "> <!--?lit$908840787$--><svg width="20px" height="20px" viewBox="0 0 20 20" role="img" aria-labelledby="fce9725d-1fb8-49c1-8327-c922cc1465bb"> <title id="fce9725d-1fb8-49c1-8327-c922cc1465bb"><!---->Close Cookie Preferences<!----></title> <line role="presentation" x1="2" y1="2" x2="18" y2="18"></line> <line role="presentation" x1="2" y1="18" x2="18" y2="2"></line> </svg> </button> <!--?lit$908840787$--> </div> <div role="presentation" class=" osano-cm-info__info-views osano-cm-info-views osano-cm-info-views--hidden osano-cm-info-views--position_0 "> <!--?lit$908840787$--> </div> </div> <!--?lit$908840787$--><!--?lit$908840787$--><span tabindex="0" aria-hidden="true" data-focus="last"></span><!--?--> </div> </div>
+
+<div class="template-wrapper">
+
+<!-- Include Navigation -->
+
+
+
+
+
+
+
+<!-- Overlay -->
+<div class="nav-overlay"></div>
+
+<!-- Main Navigation -->
+<nav class="navigation-main navigation-with-dropdown">
+    <div class="container">
+        <div class="navigation-main__row">
+            <div class="navigation-main__left">
+                <!-- Logo -->
+                <a href="/" class="logo">
+                    <img src="https://paytrace.net/hubfs/paytrace_website/logos_and_identity/logo.svg" width="190" alt="Logo">
+                </a>
+            </div>
+            <div class="navigation-main__right">
+
+                <!-- Menu -->
+                <div class="menu-wrap">
+                    <ul class="nav">
+                        <li class="dropdown payment-mega-menu-wrap">
+
+                            <a href="#" target="_self" class=" " data-toggle="dropdown">
+                                PAYMENT SOLUTIONS
+                            </a>
+
+
+                            <span class="dropdown-toggle-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512">
+                                    <!--! Font Awesome Pro 6.2.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+                                    <path d="M137.4 374.6c12.5 12.5 32.8 12.5 45.3 0l128-128c9.2-9.2 11.9-22.9 6.9-34.9s-16.6-19.8-29.6-19.8L32 192c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9l128 128z"></path>
+                                </svg>
+                            </span>
+
+
+                            
+                        <div class="dropdown-menu nav-item__dropdown payment-mega-menu">
+                                <div class="mega-menu-row">
+                                    <div class="col-left">
+                                        <strong class="heading">
+                                            PAYMENT SOLUTIONS<br><i style="font-weight: 600">for</i> BUSINESS
+                                        </strong>
+                                        <div class="text-content">
+                                            Innovative, scalable payment solutions to save you time and fuel growth.
+                                        </div>
+                                    </div>
+                                    <div class="col-right">
+                                        <aside class="mega-menu-sidebar">
+                                            <strong class="mega-menu-sidebar__title">
+                                                Solutions
+                                            </strong>
+                                            <div class="mega-menu-sidebar__list">
+                                                <a href="https://paytrace.net/b2b" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">B2B Payment Solutions</strong>
+
+                                                    <strong class="sidebar-item__description">Helping your business get paid faster</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/merchant-services" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Merchant Services</strong>
+
+                                                    <strong class="sidebar-item__description">All-in-one payments processing</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/online-payments" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Online Payments</strong>
+
+                                                    <strong class="sidebar-item__description">Start accepting payments online</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/point-of-sale" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Point of Sale</strong>
+
+                                                    <strong class="sidebar-item__description">In-store solutions</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/marketplace" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Solutions Marketplace</strong>
+
+                                                    <strong class="sidebar-item__description">Embedded payments in ERP systems and business applications</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </aside>
+                                        <aside class="mega-menu-sidebar">
+                                            <strong class="mega-menu-sidebar__title">
+                                                Features
+                                            </strong>
+                                            <div class="mega-menu-sidebar__list">
+                                                <a href="https://paytrace.net/trace-ar" class="sidebar-item">
+            
+                                    </div>
+                                        </aside>
+                                        <aside class="mega-menu-sidebar">
+                                            <strong class="mega-menu-sidebar__title">
+                                                Features
+                                            </strong>
+                                            <div class="mega-menu-sidebar__list">
+                                                <a href="https://paytrace.net/trace-ar" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Trace AR™</strong>
+
+                                                    <strong class="sidebar-item__description">Accounts receivable automation</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/trace-ach" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Trace ACH™</strong>
+
+                                                    <strong class="sidebar-item__description">Accept ACH Payments</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/virtual-terminal" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Virtual Terminal</strong>
+
+                                                    <strong class="sidebar-item__description">Process manual or in-person payments</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/interchange-optimization" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Interchange Optimization</strong>
+
+                                                    <strong class="sidebar-item__description">Create savings by optimizing payments</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/credit-card-surcharging" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Surcharging</strong>
+
+                                                    <strong class="sidebar-item__description">Reduce your card processing costs</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/payment-link" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Payment Link</strong>
+
+                                                    <strong class="sidebar-item__description">E-invoicing and online payment buttons</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/protect" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Protect</strong>
+
+                                                    <strong class="sidebar-item__description">Hosted payment fields for online payments</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </aside>
+                                        <aside class="mega-menu-sidebar">
+                                            <strong class="mega-menu-sidebar__title">
+                                                Partner With Us
+                                            </strong>
+                                            <div class="mega-menu-sidebar__list">
+                                                <a href="https://paytrace.net/partners" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Sales Partner Programs</strong>
+
+                                                    <strong class="sidebar-item__description">Boost revenue selling PayTrace B2B payment solutions</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/integration-partners" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Integration Partners</strong>
+
+                                                    <strong class="sidebar-item__description">Expand business by embedding payments into your solution</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://paytrace.net/developers" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Developers &amp; API</strong>
+
+                                                    <strong class="sidebar-item__description">Documentation and sandbox access for e-commerce, retail, and business</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                                <a href="https://nabancard.wd1.myworkdayjobs.com/nab" class="sidebar-item">
+                                                    <strong class="sidebar-item__title">Careers</strong>
+
+                                                    <strong class="sidebar-item__description">Be a part of our success</strong>
+
+                                                    <div class="sidebar-item__image">
+
+                                                    </div>
+                                                </a>
+                                            </div>
+                                        </aside>
+                                    </div>
+                                </div>
+                            </div></div>
+                    <div data-id="4" data-title="RESOURCES" class="nav-item ">
+                        <button class="nav-item__toggle" aria-label="Toggle Dropdown Menu">
+                            <span class="caption">RESOURCES</span>
+                            <span class="dropdown-toggle-icon">
+                                <svg viewBox="0 0 320 512">
+                                    <path d="M137.4 374.6c12.5 12.5 32.8 12.5 45.3 0l128-128c9.2-9.2 11.9-22.9 6.9-34.9S301 191.9 288 191.9L32 192c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9l128 128z">
+iv>
+    </div>
+</section></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div>
+</div>
+</div>
+</main>
+
+<!-- Include Global Footer -->
+
+
+<div id="hs_cos_wrapper_footer" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><footer class="footer">
+  <div class="container">
+
+    <div class="footer__top">
+      <div class="col-left">
+        <!-- Logo -->
+        
+          <a href="/" class="logo">
+            <img src="https://paytrace.net/hubfs/paytrace_website/logos_and_identity/logo-white.svg" alt="logo-white" width="190">
+          </a>
+        
+
+        <ul class="footer-links">
+          
+            <li>
+              <a href="/get-started" class="link-item" target="_self">
+                
+                  <picture class="link-item__icon">
+                    <img src="https://paytrace.net/hubfs/paytrace_website/paytrace_blog_media/icon-sched-demo.svg" alt="icon-sched-demo" loading="lazy">
+                  </picture>
+                
+                <p class="link-item__title">Connect with Sales</p>
+              </a>
+            </li>
+          
+            <li>
+              <a href="/contact" class="link-item" target="_self">
+                
+                  <picture class="link-item__icon">
+                    <img src="https://paytrace.net/hubfs/paytrace_website/5star-support.svg" alt="5star-support" loading="lazy">
+                  </picture>
+                
+                <p class="link-item__title">Contact 5-star Support</p>
+              </a>
+            </li>
+          
+        </ul>
+      </div>
+
+      <div class="col-right">
+        
+          <aside class="footer-sidebar">
+            <strong class="footer-sidebar__title">PAYMENT SOLUTIONS <br><i>for</i> BUSINESS</strong>
+            <ul>
+              
+                <li>
+                  <a href="/b2b" target="_self">
+                    B2B Payment Solutions
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/merchant-services" target="_self">
+                    Merchant Services
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/online-payments" target="_self">
+                    Online Payments
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/point-of-sale" target="_self">
+                    Point-of-Sale Solutions
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/trace-ar" target="_self">
+                    Accounts Receivable Automation
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/marketplace" target="_self">
+                    Solutions Marketplace
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/developers" target="_self">
+                    Developers &amp; API
+                  </a>
+                </li>
+              
+            </ul>
+          </aside>
+        
+          <aside class="footer-sidebar">
+            <strong class="footer-sidebar__title">RESOURCES</strong>
+            <ul>
+              
+                <li>
+                  <a href="/demo-videos" target="_self">
+                    Demo Videos
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/industries" target="_self">
+                    Industry Verticals
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/product-matrix" target="_self">
+                    Product Matrix
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/resources/merchant-onboarding/" target="_self">
+                    Merchant Onboarding
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/training" target="_self">
+                    Partner Training
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="https://www.youtube.com/@PayTrace/playlists" target="_blank">
+                    Webinars
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/blog" target="_self">
+                    Blog
+                  </a>
+                </li>
+              
+            </ul>
+          </aside>
+        
+          <aside class="footer-sidebar">
+            <strong class="footer-sidebar__title">COMPANY</strong>
+            <ul>
+              
+                <li>
+                  <a href="/contact" target="_self">
+                    5-star Support
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="https://paytrace.net/blog/tags/Events%20Calendar" target="_blank">
+                    Events Calendar
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/partners/#partner-now" target="">
+                    Become a Sales Partner
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/integration-partners" target="_self">
+                    Integrate Payments
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="/community" target="_self">
+                    Community
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="https://nabancard.wd1.myworkdayjobs.com/nab" target="_blank">
+                    Careers
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="https://help.paytrace.com/" target="_blank">
+                    Help Center
+                  </a>
+                </li>
+              
+                <li>
+                  <a href="https://status.paytrace.com/" target="_blank">
+                    System Status
+                  </a>
+                </li>
+              
+            </ul>
+          </aside>
+        
+      </div>
+    </div>
+
+    <!-- Socials -->
+    <ul class="footer-socials">
+      
+      
+      
+    </ul>
+
+    <div class="footer__bot">
+      <div class="col-left">
+        <p class="copyright">© 2025 PayTrace, Inc. A North American Bancard (NAB) company. All rights reserved.</p>
+      </div>
+      <div class="col-right">
+        <a target="_blank" href="https://mkmdesignco.com/" class="author">Site by MKM Design.</a>
+        
+        <ul class="links">
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</footer></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="hide">
+  
+
+
+
+  
+    <div class="paytrace-modal paytrace-modal" data-modal-id="merchant_services">
+
+      
+      <button class="close-modal" aria-label="Close Modal" title="Close Modal">
+        <svg viewBox="0 0 20 20">
+          <path d="m10.707 10.5 5.646-5.646a.5.5 0 0 0-.707-.707L10 9.793 4.354 4.147a.5.5 0 0 0-.707.707L9.293 10.5l-5.646 5.646a.5.5 0 0 0 .708.707l5.646-5.646
+                   5.646 5.646a.498.498 0 0 0 .708 0 .5.5 0 0 0 0-.707L10.709 10.5z"></path>
+        </svg>
+      </button>
+
+      <div class="modal-inner">
+        
+        
+          <h2 class="modal-title">Start saving with PayTrace Merchant Services</h2>
+        
+
+        
+        
+          <div class="modal-subtitle text-content"><span>Please share a few details and we’ll connect with you shortly!</span></div>
+        
+
+        
+        
+          <script type="text/javascript" src="//js.hsforms.net/forms/e

@@ -1,0 +1,13 @@
+<title>アクセス権がありません</title>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-C1Q20M74SV"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-C1Q20M74SV');
+</script>
+<input type="hidden" id="modal_user_id" value="100017" class="fw-disabled">
+<form id="logoutForm" method="post" action="//top/logout" target="_parent"><input type="hidden" name="REQUESTABLE_TOKEN_KEY" value=""></form>
+<form id="smartphoneForm" method="post" action="//main/changemode" target="_parent"><input type="hidden" name="REQUESTABLE_TOKEN_KEY" value=""></form>
+<a href="javascript:document.getElementById('logoutForm').submit();">ログアウト</a>

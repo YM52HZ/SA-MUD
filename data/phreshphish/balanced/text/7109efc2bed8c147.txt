@@ -1,0 +1,155 @@
+<title>The Erie County Auditor</title>
+
+<a class="header-logo" href="/">
+    <img id="HeaderLogoImage" src="/media/LOGO1.png?height=106&amp;token=Kp%2FOYSRyokT221qGhkpyiarA%2BbZj7kwURg4z8NqTVVw%3D" alt="Erie County">
+</a>
+
+<div class="header-official-name">RICHARD H. JEFFREY</div>
+<div class="header-county-name">Erie County Auditor | Erie County, Ohio</div>
+
+<form method="post" id="QuickSearchForm" action="/Search/Search/QuickSearch">
+    <div class="input-group">
+        <input name="quickSearch" id="quickSearch" placeholder="Search by parcel number, owner name, or address" class="form-control" aria-label="Quick Search">
+        <button class="btn btn-primary" aria-label="Quick Search Submit"><span class="fa fa-search"></span></button>
+    </div>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8LGHuoOz57RAoFyHANhO8k3sil-Z6yYdeZQID5Btv5h2tzYwae2TFC6w94UjuLWqsislDHpY7DEBGeC5Rn81olWwfyYzTJZaZ3mD1eRPI2bmW2hBovIVTr5jY8cC6H5d_UpLgNNYL0LPDC_BkX28ebo">
+</form>
+
+<form method="post">
+    <input type="hidden" id="Sort" name="Sort" value="">
+    <input type="hidden" id="SortDir" name="SortDir" value="ASC">
+    <input type="hidden" data-val="true" data-val-required="The PageNumber field is required." id="PageNumber" name="PageNumber" value="1">
+    <input type="hidden" data-val="true" data-val-required="The RowsPerPage field is required." id="RowsPerPage" name="RowsPerPage" value="20">
+    <input type="hidden" data-val="true" data-val-required="The SearchType field is required." id="SearchType" name="SearchType" value="Name">
+
+    <div class="card mt-3">
+        <div class="card-header">
+            <span class="fw-bold">Name</span>
+        </div>
+        <div class="card-body">
+            <div class="mb-3 row">
+                <label class="col-md-4 col-form-label fw-semibold" for="TaxYear">Tax Year</label>
+                <div class="col-md-8">
+                    <select class="form-select" data-val="true" data-val-required="The TaxYear field is required." id="TaxYear" name="TaxYear">
+                        <option selected="selected" value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="mb-3 row">
+                <label class="col-md-4 col-form-label" for="Type">Name Type</label>
+                <div class="col-md-8">
+                    <select class="form-control" data-val="true" data-val-required="The Type field is required." id="Type" name="Type">
+                        <option selected="selected" value="ListedAs">Listed Name</option>
+                        <option value="DeededAs">Deeded Name</option>
+                    </select>
+                </div>
+            </div>
+            <div class="mb-3 row">
+                <label class="col-md-4 col-form-label fw-semibold" for="Name">Name</label>
+                <div class="col-md-8">
+                    <input type="text" class="form-control" autofocus="" id="Name" name="Name" value="">
+                </div>
+            </div>
+            <div class="mb-3 row">
+                <div class="col-md-4 col-form-label fw-semibold">Included Property Types</div>
+                <div class="col-md-8">
+                    <label class="fw-normal mb-2">
+                        <input type="checkbox" checked="checked" data-val="true" data-val-required="The IncludeRealEstate field is required." id="IncludeRealEstate" name="IncludeRealEstate" value="true"> Real Estate
+                    </label>
+                    <br>
+                    <label class="fw-normal mb-2">
+                        <input type="checkbox" checked="checked" data-val="true" data-val-required="The IncludeManufacturedHome field is required." id="IncludeManufacturedHome" name="IncludeManufacturedHome" value="true"> Manufactured Home
+                    </label>
+                    <br>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary">Search</button>
+        <button type="button" class="btn btn-secondary" id="ClearButton">Clear</button>
+    </div>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8LGHuoOz57RAoFyHANhO8k3sil-Z6yYdeZQID5Btv5h2tzYwae2TFC6w94UjuLWqsislDHpY7DEBGeC5Rn81olWwfyYzTJZaZ3mD1eRPI2bmW2hBovIVTr5jY8cC6H5d_UpLgNNYL0LPDC_BkX28ebo">
+    <input name="IncludeRealEstate" type="hidden" value="false">
+    <input name="IncludeManufacturedHome" type="hidden" value="false">
+</form>
+
+<form method="get" id="ClearForm" action="/Search/Name/Clear" class="collapse">
+    <button type="submit" class="btn btn-secondary mt-3">Clear</button>
+</form>
+
+<footer>
+    <hr>
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-12 col-md">
+
+                <div class="row mb-1">
+                    <div class="fw-bold col-lg-3">Address:</div>
+                    <div class="font-weight-light col-lg-9">
+                        <span class="multiline">247 Columbus Ave. Rm. 210
+
+Sandusky, OH 44870-2635</span>
+                    </div>
+                </div>
+                <div class="row mb-1">
+                    <div class="fw-bold col-lg-3">Phone:</div>
+                    <div class="font-weight-light col-lg-9">
+                        <a href="tel:(419) 627-7746">(419) 627-7746</a>
+                    </div>
+                </div>
+                <div class="row mb-1">
+                    <div class="fw-bold col-lg-3">Fax:</div>
+                    <div class="font-weight-light col-lg-9">
+                        <a href="tel:(419) 627-7740">(419) 627-7740</a>
+                    </div>
+                </div>
+                <div class="row mb-1">
+                    <div class="fw-bold col-lg-3">Email:</div>
+                    <div class="font-weight-light col-lg-9">
+                        <a href="mailto:ecao@eriecounty.oh.gov">
+                            ecao@eriecounty.oh.gov
+                        </a>
+                    </div>
+                </div>
+                <div class="row mb-1">
+                    <div class="fw-bold col-lg-3">Hours:</div>
+                    <div class="font-weight-light col-lg-9">
+                        <span class="multiline">Mon-Fri. 8am - 4pm</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md text-center">
+            </div>
+            <div class="col-6 col-md">
+                <ul class="list-unstyled">
+                    <li>Last Updated: 08/16/2025 10:30 PM</li>
+                    <li>P<a class="HiddenLink" tabindex="-1" href="/Login">o</a>wered By: <a href="http://www.issgweb.com" target="_blank">ISSG Inc</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    $('#ClearButton').removeClass('collapse');
+    $('#ClearForm').addClass('collapse');
+    $('#ClearButton').click(function () {
+        window.location.href = '/Search/Name/Clear';
+    });
+
+    $('document').ready(function () {
+        $('#Name').focus().select();
+    });
+</script>
+<script>
+    $('document').ready(function () {
+        $('#quickSearch').change(function () {
+            $('#QuickSearchForm').submit();
+        });
+    });
+</script>

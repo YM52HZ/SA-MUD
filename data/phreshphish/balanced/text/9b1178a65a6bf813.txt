@@ -1,0 +1,32 @@
+<title>Sacroiliac Pain: Exercises  | Kaiser Permanente</title>
+<script type="text/javascript" src="https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js" data-routing="env=prod,tier=publish,ams=Kaiser Permanente (Walnut)"></script>
+<script type="text/javascript">
+  const initMYCRedirect = () => {
+    try {
+      const isSignedOn = /isSignedOn=true/.test(document.cookie);
+      if (isSignedOn) {
+        const isMYCPilotUsr = /myChartPilotUser=true/.test(document.cookie);
+        const mycURLDOM = document.querySelector("meta[name='myc:url']");
+        const mycUrl = mycURLDOM?.getAttribute('content');
+        console.log('[initMYCRedirect]: Checking cookie MYC ..');
+        if (isMYCPilotUsr && mycUrl) {
+          console.log('[initMYCRedirect]: Redirecting to MYC Page..');
+          redirectToNewURL(mycUrl);
+        }
+      }
+    } catch (err) {
+      console.log('[initMYCRedirect]: Something went wrong initMYCRedirect', err);
+    }
+  }
+
+  const redirectToNewURL = (destUrl) => {
+    if (destUrl != window.location.href) {
+      window.location.href = destUrl;
+    }
+  }
+  initMYCRedirect();
+</script>
+<meta name="kp:region" content="National">
+<meta name="kp:kp-category" content="Health Topics">
+<meta name="kp:publication-type" content="page">
+<meta name="description" content="Here are some examples of exercises for you to try. The exercises may be suggested for a condition or for rehabilitation. Start each exercise slowly. Ease off the exercises if you start to have pain. You will be told when to start these exercises and which ones will work best for you.">

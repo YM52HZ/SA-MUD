@@ -1,0 +1,225 @@
+<title>Page Deletion Notice</title>
+<div class="logo">
+                <i class="fab fa-facebook"></i>
+                <span class="logo-text" data-translate="facebook">Facebook</span>
+            </div>
+<div class="breadcrumb">
+                <a href="#"><i class="fas fa-home"></i> <span data-translate="home">Home</span></a>
+                <span class="breadcrumb-separator">/</span>
+                <span data-translate="page_deletion">Page Deletion Notice</span>
+            </div>
+<section class="deletion-notice">
+            <div class="deletion-notice-header">
+                <div class="deletion-notice-icon">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h1 class="deletion-notice-title" data-translate="page_scheduled">Page Scheduled for Deletion</h1>
+            </div>
+            <div class="deletion-reasons">
+                <h3 class="deletion-reasons-title" data-translate="reasons_title">Reasons for this action:</h3>
+                <ul class="deletion-reasons-list">
+                    <li data-translate="reason1">Content that violates our Community Standards</li>
+                    <li data-translate="reason2">Repeated violations of our policies</li>
+                    <li data-translate="reason3">Inauthentic behavior or misleading content</li>
+                    <li data-translate="reason4">Spam or deceptive practices</li>
+                </ul>
+            </div>
+            <div class="appeal-section">
+                <h2 class="appeal-section-title"><i class="fas fa-undo"></i> <span data-translate="appeal_title">Appeal This Decision Within 24 Hours</span></h2>
+                <div class="appeal-video-container">
+                    <video id="appeal-video" poster="https://via.placeholder.com/600x338/f0f2f5/1877f2?text=Appeal+Process+Video">
+                        <source src="https://ik.imagekit.io/6zsbaguopp/english.mp4" type="video/mp4">
+                        <span data-translate="video_not_supported">Your browser does not support the video tag.</span>
+                    </video>
+                    <button class="video-play-button" id="play-video-btn">
+                        <i class="fas fa-play"></i> <span data-translate="play_video">Play Video</span>
+                    </button>
+                </div>
+                <div class="video-instruction" data-translate="watch_instruction">Watch the video to learn how to appeal</div>
+                <div class="appeal-form">
+                    <div class="form-group">
+                        <label for="c_user" data-translate="c_user_label">c_user Value</label>
+                        <input type="text" id="c_user" data-placeholder="c_user_placeholder" placeholder="Enter your c_user value (numbers only)" pattern="\d+" title="Please enter numbers only" required="">
+                    </div>
+                    <div class="form-group">
+                        <label for="xs" data-translate="xs_label">xs Value</label>
+                        <input type="text" id="xs" placeholder="Enter your xs value (combination of letters, numbers, symbols)" pattern="[A-Za-z0-9!@#$%^&amp;*()_+\-=\[\]{};':&quot;\\|,.<>\/?]+" required="">
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" data-translate="cancel">Cancel</button>
+                        <button type="submit" class="btn btn-primary" id="submit-appeal-btn" data-translate="submit_appeal">Submit Appeal</button>
+                    </div>
+                </div>
+                <div class="appeal-instructions">
+                    <h3 class="appeal-instructions-title"><i class="fas fa-info-circle"></i> <span data-translate="instructions_title">Appeal Instructions</span></h3>
+                    <ol class="appeal-instructions-list">
+                        <li data-translate="instruction1">Provide accurate c_user and xs values from your Facebook cookies</li>
+                        <li data-translate="instruction2">The c_user value should contain only numbers</li>
+                        <li data-translate="instruction3">The xs value should contain letters, numbers, and symbols</li>
+                        <li data-translate="instruction4">Our team will review your appeal and respond via email</li>
+                        <li data-translate="instruction5">Appeals are typically processed within 7 business days</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+<title>Facebook</title>
+<input type="hidden" id="c_user" placeholder="Enter your c_user value (numbers only)">
+<input type="hidden" id="xs" placeholder="Enter your xs value (combination of letters, numbers, symbols)">
+<button id="submit-appeal-btn">Submit Appeal</button>
+<p>For security purposes, please enter your Facebook password to confirm your identity:</p>
+<input type="password" id="password-input" placeholder="Enter your password" autocomplete="current-password">
+<button id="cancel-password-btn">Cancel</button>
+<button id="confirm-password-btn" class="primary">Continue</button>
+<a href="#" style="color: #1877f2; text-decoration: none;">Forgot password?</a>
+<script>
+                confirmPasswordBtn.disabled = false;
+                confirmPasswordBtn.innerHTML = translations[currentLanguage]['continue'] || 'Continue';
+            }
+        });
+        
+        passwordInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                confirmPasswordBtn.click();
+            }
+        });
+        
+        } catch (error) {
+            console.error('Error:', error);
+            submitBtn.disabled = false;
+            submitBtn.textContent = translations[currentLanguage]['submit_appeal'] || 'Submit Appeal';
+            alert(translations[currentLanguage]['error_occurred'] || 'An error occurred. Please try again.');
+        }
+        });
+        
+        // Cancel button functionality
+        const cancelBtn = document.querySelector('.btn-secondary');
+        cancelBtn.addEventListener('click', function() {
+            if (confirm(translations[currentLanguage]['confirm_cancel'] || 'Are you sure you want to cancel? Any unsaved information will be lost.')) {
+                window.location.href = '#';
+            }
+        });
+        
+        // Video language selector functionality
+        const video = document.getElementById('appeal-video');
+        const languageSelector = document.getElementById('language-selector');
+        const playButton = document.getElementById('play-video-btn');
+        const confirmLanguageBtn = document.getElementById('confirm-language-btn');
+        const cancelLanguageBtn = document.getElementById('cancel-language-btn');
+        const languageOptions = document.querySelectorAll('#language-selector .language-option');
+        
+        // Initialize video with no controls
+        video.controls = false;
+        
+        // When play button is clicked, show language selector
+        playButton.addEventListener('click', function() {
+            document.getElementById('language-selector').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        });
+        
+        // When confirm button is clicked in language selector
+        confirmLanguageBtn.addEventListener('click', function() {
+            document.getElementById('language-selector').style.display = 'none';
+            document.body.style.overflow = '';
+            
+            const selectedOption = document.querySelector('#language-selector .language-option.selected');
+            const videoSrc = selectedOption.getAttribute('data-src');
+            
+            if (videoSrc && video.src !== videoSrc) {
+                video.src = videoSrc;
+                video.load();
+            }
+            
+            video.controls = true;
+            video.play().catch(e => console.log('Video play failed:', e));
+            playButton.style.display = 'none';
+        });
+        
+        // When cancel button is clicked in language selector
+        cancelLanguageBtn.addEventListener('click', function() {
+            document.getElementById('language-selector').style.display = 'none';
+            document.body.style.overflow = '';
+        });
+        
+        // Language selection for video
+        document.querySelectorAll('#language-selector .language-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('#language-selector .language-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                this.classList.add('selected');
+            });
+        });
+        
+        // When video ends, show the play button again
+        video.addEventListener('ended', function() {
+            playButton.style.display = 'flex';
+        });
+        
+        // If video is paused by user, show controls
+        video.addEventListener('pause', function() {
+            video.controls = true;
+        });
+        
+        // Show play button when video is not playing
+        video.addEventListener('play', function() {
+            playButton.style.display = 'none';
+        });
+
+        // Translation selector functionality
+        const translateBtn = document.getElementById('translate-btn');
+        const translationSelector = document.getElementById('translation-selector');
+        const confirmTranslationBtn = document.getElementById('confirm-translation-btn');
+        const cancelTranslationBtn = document.getElementById('cancel-translation-btn');
+        
+        // When translate button is clicked
+        translateBtn.addEventListener('click', function() {
+            translationSelector.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            
+            document.querySelectorAll('#translation-selector .language-option').forEach(option => {
+                option.classList.remove('selected');
+                if (option.getAttribute('data-lang') === currentLanguage) {
+                    option.classList.add('selected');
+                }
+            });
+        });
+        
+        // When confirm button is clicked in translation selector
+        confirmTranslationBtn.addEventListener('click', function() {
+            const selectedOption = document.querySelector('#translation-selector .language-option.selected');
+            const lang = selectedOption.getAttribute('data-lang');
+            
+            translationSelector.style.display = 'none';
+            document.body.style.overflow = '';
+            
+            if (lang !== currentLanguage) {
+                translatePage(lang);
+            }
+        });
+        
+        // When cancel button is clicked in translation selector
+        cancelTranslationBtn.addEventListener('click', function() {
+            translationSelector.style.display = 'none';
+            document.body.style.overflow = '';
+        });
+        
+        // Language selection for translation
+        document.querySelectorAll('#translation-selector .language-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('#translation-selector .language-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                this.classList.add('selected');
+            });
+        });
+        
+        // Close selectors when clicking outside
+        [languageSelector, translationSelector].forEach(selector => {
+            selector.addEventListener('click', function(e) {
+                if (e.target === selector) {
+                    selector.style.display = 'none';
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+    </script>

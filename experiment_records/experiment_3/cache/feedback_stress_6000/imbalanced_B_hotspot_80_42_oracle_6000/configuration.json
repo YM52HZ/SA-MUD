@@ -1,0 +1,11 @@
+{
+  "dataset": "imbalanced",
+  "part": "B",
+  "mode": "hotspot",
+  "rate": 80,
+  "seed": 42,
+  "arm": "oracle",
+  "budget": 6000,
+  "phase": "replay",
+  "endpoint": "https://api.147ai.cn/v1/chat/completions"
+}

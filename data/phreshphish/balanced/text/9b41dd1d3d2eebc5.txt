@@ -1,0 +1,257 @@
+<html lang="en-GB" dir="ltr" slick-uniqueid="3" class="g-offcanvas-css3"><head>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+                <link rel="icon" type="image/x-icon" href="/images/template/favicon/favicon.ico">
+        
+            
+    <meta charset="utf-8">
+	<base href="https://www.e-zpassiag.com/">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title>E-ZPass Group - Home</title>
+	<link href="/?format=feed&amp;type=rss" rel="alternate" type="application/rss+xml" title="RSS 2.0">
+	<link href="/?format=feed&amp;type=atom" rel="alternate" type="application/atom+xml" title="Atom 1.0">
+	<link href="/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon">
+	<link href="/index.php?option=com_fsf&amp;view=css&amp;layout=default" rel="stylesheet">
+	<link href="/plugins/system/jcemediabox/css/jcemediabox.css?1d12bb5a40100bbd1841bfc0e498ce7b" rel="stylesheet">
+	<link href="/plugins/system/jcemediabox/themes/standard/css/style.css?50fba48f56052a048c5cf30829163e4d" rel="stylesheet">
+	<link href="/components/com_roksprocket/layouts/features/themes/slideshow/slideshow.css" rel="stylesheet">
+	<link href="/cache/mod_latestnewsenhanced/style_40.css?434189b24e5dda4a4a51872534d1de42" rel="stylesheet">
+	<link href="/modules/mod_latestnewsenhanced/styles/common_styles-min.css?434189b24e5dda4a4a51872534d1de42" rel="stylesheet">
+	<link href="/media/gantry5/assets/css/font-awesome.min.css" rel="stylesheet">
+	<link href="/media/gantry5/engines/nucleus/css-compiled/nucleus.css" rel="stylesheet">
+	<link href="/templates/g5_hydrogen/custom/css-compiled/hydrogen_13.css" rel="stylesheet">
+	<link href="/media/gantry5/assets/css/bootstrap-gantry.css" rel="stylesheet">
+	<link href="/media/gantry5/engines/nucleus/css-compiled/joomla.css" rel="stylesheet">
+	<link href="/media/jui/css/icomoon.css" rel="stylesheet">
+	<link href="/templates/g5_hydrogen/custom/css-compiled/hydrogen-joomla_13.css" rel="stylesheet">
+	<link href="/templates/g5_hydrogen/custom/css-compiled/custom_13.css" rel="stylesheet">
+	<script type="application/json" class="joomla-script-options new">{"csrf.token":"fe2d883235ea37f1c0dd9a2a52ca0df2","system.paths":{"root":"","base":""}}</script>
+	<script src="/media/jui/js/jquery.min.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="/media/jui/js/jquery-noconflict.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="https://e-zpassiag.com/components/com_fsf/assets/js/main.js"></script>
+	<script src="/media/system/js/caption.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="/plugins/system/jcemediabox/js/jcemediabox.js?0c56fee23edfcb9fbdfe257623c5280e"></script>
+	<script src="/media/system/js/mootools-core.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="/media/system/js/core.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script src="/components/com_roksprocket/assets/js/mootools-mobile.js"></script>
+	<script src="/components/com_roksprocket/assets/js/rokmediaqueries.js"></script>
+	<script src="/components/com_roksprocket/assets/js/roksprocket.js"></script>
+	<script src="/components/com_roksprocket/assets/js/moofx.js"></script>
+	<script src="/components/com_roksprocket/layouts/features/assets/js/features.js"></script>
+	<script src="/components/com_roksprocket/layouts/features/themes/slideshow/slideshow.js"></script>
+	<script src="/media/jui/js/bootstrap.min.js?434189b24e5dda4a4a51872534d1de42"></script>
+	<script>
+jQuery(window).on('load',  function() {
+				new JCaption('img.caption');
+			});
+JCEMediaBox.init({popup:{width:"",height:"",legacy:0,lightbox:0,shadowbox:0,resize:1,icons:1,overlay:1,overlayopacity:0.8,overlaycolor:"#000000",fadespeed:500,scalespeed:500,hideobjects:0,scrolling:"fixed",close:2,labels:{'close':'Close','next':'Next','previous':'Previous','cancel':'Cancel','numbers':'{$current} of {$total}'},cookie_expiry:"",google_viewer:0},tooltip:{className:"tooltip",opacity:0.8,speed:150,position:"br",offsets:{x: 16, y: 16}},base:"/",imgpath:"plugins/system/jcemediabox/img",theme:"standard",themecustom:"",themepath:"plugins/system/jcemediabox/themes",mediafallback:0,mediaselector:"audio,video"});
+if (typeof RokSprocket == 'undefined') RokSprocket = {};
+Object.merge(RokSprocket, {
+	SiteURL: 'https://e-zpassiag.com/',
+	CurrentURL: 'https://e-zpassiag.com/',
+	AjaxURL: 'https://e-zpassiag.com/index.php?option=com_roksprocket&amp;task=ajax&amp;format=raw&amp;ItemId=101'
+});
+
+window.addEvent('domready', function(){
+		RokSprocket.instances.slideshow = new RokSprocket.Slideshow();
+});
+
+window.addEvent('domready', function(){
+	RokSprocket.instances.slideshow.attach(61, '{"animation":"crossfade","autoplay":"1","delay":"5"}');
+});
+window.addEvent('load', function(){
+   var overridden = false;
+   if (!overridden && window.G5 && window.G5.offcanvas){
+       var mod = document.getElement('[data-slideshow="61"]');
+       mod.addEvents({
+           touchstart: function(){ window.G5.offcanvas.detach(); },
+           touchend: function(){ window.G5.offcanvas.attach(); }
+       });
+       overridden = true;
+   };
+});
+
+jQuery(function($){ initTooltips(); $("body").on("subform-row-add", initTooltips); function initTooltips (event, container) { container = container || document;$(container).find(".hasTooltip").tooltip({"html": true,"container": "body"});} });
+	</script>
+
+    <!--[if (gte IE 8)&(lte IE 9)]>
+        <script type="text/javascript" src="/media/gantry5/assets/js/html5shiv-printshiv.min.js"></script>
+        <link rel="stylesheet" href="/media/gantry5/engines/nucleus/css/nucleus-ie9.css" type="text/css"/>
+        <script type="text/javascript" src="/media/gantry5/assets/js/matchmedia.polyfill.js"></script>
+        <![endif]-->
+                        <link rel="apple-touch-icon" sizes="57x57" href="/images/template/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/images/template/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/images/template/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/images/template/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/images/template/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/images/template/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/images/template/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/images/template/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/template/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/template/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/template/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/template/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/template/favicon/favicon-16x16.png">
+<link rel="manifest" href="/images/template/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="images/template/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,800" rel="stylesheet">
+            </head>
+
+    <body class="gantry frontpage site com_content view-featured no-layout no-task dir-ltr  frontpage itemid-101 outline-13 g-offcanvas-left g-home g-style-preset1">
+        
+                    
+
+        <div id="g-offcanvas" data-g-offcanvas-swipe="1" data-g-offcanvas-css3="1" style="">
+                        <div class="g-grid">                        
+
+        <div class="g-block hidden size-100">
+    
+															
+								
+																	<div class="newsintro">
+										<p><em>CW34.com - February 17, 2025 -&nbsp;</em>The Florida Attorney General's (AG) Office is cracking down on fraudulent SunPass websites.</p>
+<p>Last week, the AG's office announced in collaboration with the Florida Department of Law Enforcement's Cyber Fraud Analytical Support Team that it had shut down hundreds of fraudulent websites that target SunPass users with fake toll notices and phishing schemes. The AG's office says the scams are in an attempt to steal people's personal and financial information. <a href="https://cw34.com/newsletter-daily/florida-attorney-general-shuts-down-fake-sunpass-sites-targeting-toll-users-with-phishing-scams-florida-february-17-2025" target="_blank" rel="noopener">Read more &gt;&gt;</a></p>																			</div>
+								
+								
+																							</div>
+						</div>
+					</div>
+				</li>
+					</ul>
+						
+		
+	</div>
+				</div></div>
+            
+        </div>
+        </div>
+            </div>
+            </div>
+        
+    </section>
+                                
+                <footer id="g-footer">
+                <div class="g-container">                                <div class="g-grid">                        
+
+        <div class="g-block size-25 copyright">
+             <div id="copyright-1039-particle" class="g-content g-particle">            ©
+    2009 -     2025
+    E-ZPass Interagency Group
+            </div>
+        </div>
+                    
+
+        <div class="g-block size-13">
+             <div id="social-6366-particle" class="g-content g-particle">            <div class="g-social social">
+                    <a target="_blank" href="https://twitter.com/ezpassgroup" title="Follow Us" aria-label="Follow Us">
+                <span class="fa fa-twitter"></span>                <span class="g-social-text">Follow Us</span>            </a>
+            </div>
+            </div>
+        </div>
+                    
+
+        <div class="g-block size-62">
+             <div id="menu-6524-particle" class="g-content g-particle">            <nav class="g-main-nav" role="navigation" data-g-hover-expand="true">
+    <ul class="g-toplevel">
+                                                                                                    
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-101 active g-standard  ">
+            <a class="g-menu-item-container" href="/">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Home</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-separator g-menu-item-102 g-parent g-standard  ">
+            <div class="g-menu-item-container" data-g-menuparent="">                                                                            <span class="g-separator g-menu-item-content">            <span class="g-menu-item-title">About Us</span>
+            </span>
+                                            <span class="g-menu-parent-indicator"></span>                            </div>                                            <ul class="g-dropdown g-inactive g-fade g-dropdown-right">
+            <li class="g-dropdown-column">
+                        <div class="g-grid">
+                        <div class="g-block size-100">
+            <ul class="g-sublevel">
+                <li class="g-level-1 g-go-back">
+                    <a class="g-menu-item-container" href="#" data-g-menuparent=""><span>Back</span></a>
+                </li>
+                                                                                                            
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-112  ">
+            <a class="g-menu-item-container" href="/about-us/overview" title="Overview">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Overview</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-113  ">
+            <a class="g-menu-item-container" href="/about-us/members">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Members</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-114  ">
+            <a class="g-menu-item-container" href="/about-us/executive-board">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Executive Board</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-115  ">
+            <a class="g-menu-item-container" href="/about-us/staff">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Staff</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-140  ">
+            <a class="g-menu-item-container" href="/about-us/statistics">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">Statistics</span>
+            
+                    </span>
+                                                </a>
+                                </li>
+    
+    
+            </ul>
+        </div>
+            </div>
+
+            </li>
+        </ul>
+            </li>
+    
+                                                                                        
+        <li class="g-menu-item g-menu-item-type-component g-menu-item-103 g-parent g-standard g-menu-item-link-parent ">
+            <a class="g-menu-item-container" href="/about-e-zpass">
+                                                                <span class="g-menu-item-content">
+                                    <span class="g-menu-item-title">About E-ZPass</span>
+            
+                    </span>
+                    <span class="g-menu-parent-indicator" data-g-menuparent=""></span>                            </a>
+                                                        <ul class="g-dropdown g-inactive g-fade g-dropdown-right">
+            <li class="g-dropdown-column">
+                        <div class="g-grid">
+                        <div class="g-block size-100">
+            <ul class="g-sublevel">
+                <li class="g-level-1 g-go-back">
+                    <a class="g-menu-item-container" href="#" data-g-menuparent=""><span>Back</span></a>
+                </li>
+                                                                                                            
+        <li class="g-menu-item g

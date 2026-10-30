@@ -1,0 +1,44 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <title>Bulk Whatsapp Provider | Best Whatsapp Provider |Bulk Whatsapp API |Bulk Whatsapp Services |Bulk Email Services </title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/js/all.min.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="bg-dark">
+    <div id="layoutAuthentication">
+        <div id="layoutAuthentication_content">
+            <main>
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-5">
+                            <div class="card shadow-lg border-0 rounded-lg mt-5">
+                                <div class="card-header">
+                                    <h5 class="text-center font-weight-light my-4">Whatsapp User Login</h5>
+                                </div>
+                                <div class="card-body">
+                                    <form action="db/account_login.php" method="post">
+                                            <div class="form-floating mb-3">
+                                                <input class="form-control" name="username" id="inputText" type="text" placeholder="User ID" required="">
+                                                <label for="inputEmail">User ID</label>
+                                            </div>
+                                            <div class="form-floating mb-3">
+                                                <input class="form-control" name="password" id="inputPassword" type="password" placeholder="Password" required="">
+                                                <label for="inputPassword">Password</label>
+                                            </div>
+                                            <div class="form-check mb-3">
+                                                <input class="form-check-input" id="inputRememberPassword" type="checkbox" value="">
+                                                <label class="form-check-label" for="inputRememberPassword">Remember Password</label>
+                                            </div>
+                                            <div class="d-flex align-items-center justify-content-between mt-4 mb-0">
+                                                <input type="submit" name="login" value="Sign In" class="btn btn-primary btn-block" style="background-color:#343a40;">
+                                            </div>
+                                        </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body></html>

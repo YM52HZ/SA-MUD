@@ -1,0 +1,422 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<!--inc gdpr -->
+<!-- Quantcast Choice. Consent Manager Tag v2.0 (for TCF 2.0) -->
+<script async="" type="text/javascript" src="https://cmp.inmobi.com/tcfv2/60/cmp2.js?referer=www.protoselidaefimeridon.gr"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-Y3MBQVMBNQ&amp;cx=c&amp;gtm=45He57u1h1v834588928za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105087538~105087540~105103161~105103163"></script><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202507300101/show_ads_impl_fy2021.js?bust=31093796"></script><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202507300101/slotcar_library_fy2021.js?bust=31093796"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-T944WL5"></script><script async="" type="text/javascript" src="https://cmp.inmobi.com/choice/xYUyeNk0GyRH8/www.protoselidaefimeridon.gr/choice.js?tag_version=V3"></script><script async="true" type="text/javascript">
+
+var adsbygoogle = window.adsbygoogle || [];
+(adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;
+
+</script>
+
+
+<!-- InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+<script async="true" type="text/javascript">
+(function() {
+  var host = window.location.hostname;
+  var element = document.createElement('script');
+  var firstScript = document.getElementsByTagName('script')[0];
+  var url = 'https://cmp.inmobi.com'
+    .concat('/choice/', 'xYUyeNk0GyRH8', '/', host, '/choice.js?tag_version=V3');
+  var uspTries = 0;
+  var uspTriesLimit = 3;
+  element.async = true;
+  element.type = 'text/javascript';
+  element.src = url;
+
+  firstScript.parentNode.insertBefore(element, firstScript);
+
+  function makeStub() {
+    var TCF_LOCATOR_NAME = '__tcfapiLocator';
+    var queue = [];
+    var win = window;
+    var cmpFrame;
+
+    function addFrame() {
+      var doc = win.document;
+      var otherCMP = !!(win.frames[TCF_LOCATOR_NAME]);
+
+      if (!otherCMP) {
+        if (doc.body) {
+          var iframe = doc.createElement('iframe');
+
+          iframe.style.cssText = 'display:none';
+          iframe.name = TCF_LOCATOR_NAME;
+          doc.body.appendChild(iframe);
+        } else {
+          setTimeout(addFrame, 5);
+        }
+      }
+      return !otherCMP;
+    }
+
+    function tcfAPIHandler() {
+      var gdprApplies;
+      var args = arguments;
+
+      if (!args.length) {
+        return queue;
+      } else if (args[0] === 'setGdprApplies') {
+        if (
+          args.length > 3 &&
+          args[2] === 2 &&
+          typeof args[3] === 'boolean'
+        ) {
+          gdprApplies = args[3];
+          if (typeof args[2] === 'function') {
+            args[2]('set', true);
+          }
+        }
+      } else if (args[0] === 'ping') {
+        var retr = {
+          gdprApplies: gdprApplies,
+          cmpLoaded: false,
+          cmpStatus: 'stub'
+        };
+
+        if (typeof args[2] === 'function') {
+          args[2](retr);
+        }
+      } else {
+        if(args[0] === 'init' && typeof args[3] === 'object') {
+          args[3] = Object.assign(args[3], { tag_version: 'V3' });
+        }
+        queue.push(args);
+      }
+    }
+
+    function postMessageEventHandler(event) {
+      var msgIsString = typeof event.data === 'string';
+      var json = {};
+
+      try {
+        if (msgIsString) {
+          json = JSON.parse(event.data);
+        } else {
+          json = event.data;
+        }
+      } catch (ignore) {}
+
+      var payload = json.__tcfapiCall;
+
+      if (payload) {
+        window.__tcfapi(
+          payload.command,
+          payload.version,
+          function(retValue, success) {
+            var returnMsg = {
+              __tcfapiReturn: {
+                returnValue: retValue,
+                success: success,
+                callId: payload.callId
+              }
+            };
+            if (msgIsString) {
+              returnMsg = JSON.stringify(returnMsg);
+            }
+            if (event && event.source && event.source.postMessage) {
+              event.source.postMessage(returnMsg, '*');
+            }
+          },
+          payload.parameter
+        );
+      }
+    }
+
+    while (win) {
+      try {
+        if (win.frames[TCF_LOCATOR_NAME]) {
+          cmpFrame = win;
+          break;
+        }
+      } catch (ignore) {}
+
+      if (win === window.top) {
+        break;
+      }
+      win = win.parent;
+    }
+    if (!cmpFrame) {
+      addFrame();
+      win.__tcfapi = tcfAPIHandler;
+      win.addEventListener('message', postMessageEventHandler, false);
+    }
+  };
+
+  makeStub();
+
+  var uspStubFunction = function() {
+    var arg = arguments;
+    if (typeof window.__uspapi !== uspStubFunction) {
+      setTimeout(function() {
+        if (typeof window.__uspapi !== 'undefined') {
+          window.__uspapi.apply(window.__uspapi, arg);
+        }
+      }, 500);
+    }
+  };
+
+  var checkIfUspIsReady = function() {
+    uspTries++;
+    if (window.__uspapi === uspStubFunction && uspTries < uspTriesLimit) {
+      console.warn('USP is not accessible');
+    } else {
+      clearInterval(uspInterval);
+    }
+  };
+
+  if (typeof window.__uspapi === 'undefined') {
+    window.__uspapi = uspStubFunction;
+    var uspInterval = setInterval(checkIfUspIsReady, 6000);
+  }
+})();
+</script>
+<!-- End InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+
+<script type="text/javascript">	
+( function() {
+	
+	var insertAdsByGoogleJs = function() {
+		var element = document.createElement('script');
+		var firstScript = document.getElementsByTagName('script')[0];
+		var url = "//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
+		element.async = true;
+		element.type = 'text/javascript';
+		element.src = url;
+		document.getElementsByTagName('head')[0].appendChild(element);
+	};
+	
+	var insertFacebookComments = function() {
+		var element = document.createElement('script');
+		var firstScript = document.getElementsByTagName('script')[0];
+		var url = "https://connect.facebook.net/el_GR/sdk.js#xfbml=1&version=v9.0&appId=1504502566514240&autoLogAppEvents=1";
+		element.async = true;
+		element.type = 'text/javascript';
+		element.src = url;
+		element.defer = '';
+		element.crossorigin = 'anonymous';
+		element.nonce = 'pCCZFH9B';
+		document.getElementsByTagName('body')[0].appendChild(element);
+	};
+	
+	
+
+	var cnt = 0;
+	var consentSetInterval = setInterval(function(){
+	cnt += 1;
+	
+	if( cnt === 600 )
+		
+		clearInterval(consentSetInterval);
+		
+		if( typeof window.__tcfapi !== 'undefined' ) { 
+		  
+			clearInterval( consentSetInterval );
+			window.__tcfapi( 'addEventListener', 2, function( tcData,listenerSuccess ) {
+			
+			if ( listenerSuccess ) {
+			  
+			  if( tcData.eventStatus === 'tcloaded' || tcData.eventStatus === 'useractioncomplete' ) {
+				
+				if ( ! tcData.gdprApplies ) {
+					
+					insertAdsByGoogleJs();
+					(adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=0;
+					(adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=0;
+					insertFacebookComments();
+					
+					console.log("!gdprApplies");
+					
+				}else {
+				  
+				  var googleHasConsent = false;
+				  
+				  if (tcData.purpose.consents[1]) {
+					
+					if(tcData.vendor.consents[755] && tcData.vendor.legitimateInterests[755]) {
+						
+						if( tcData.purpose.consents[2] && tcData.purpose.consents[7] && tcData.purpose.consents[9] && tcData.purpose.consents[10] ) {
+							
+							googleHasConsent = true;
+							
+							if( tcData.purpose.consents[3] && tcData.purpose.consents[4] ){
+								
+								var personalized_ads = true;
+								
+							}else{
+								
+								var personalized_ads = false;
+								
+							}
+							console.log("Accept.");
+						}
+						
+					}
+					
+				  }else{
+						console.log("Refuse");
+						// insertOtherAds();
+						// adnow();
+						
+				  }
+				  
+				  if(googleHasConsent){
+					  
+					//28-5-24 removeOtherAds();
+					insertAdsByGoogleJs();
+					insertFacebookComments();
+					
+					if(personalized_ads){
+						
+						(adsb
+s/thessalia/">
+							Θεσσαλία
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/thessalias/kosmos/">
+							Κόσμος
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/thessalias/eleftherialarisas/">
+							Ελευθερία Λάρισσας
+						</option></optgroup><optgroup label="Κρήτης">
+						<option value="https://www.protoselidaefimeridon.gr/kritis/neakriti/">
+							Νέα Κρήτη
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/kritis/xaniwtikanea/">
+							Χανιώτικα Νέα
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/kritis/anatoli/">
+							Ανατολή
+						</option></optgroup><optgroup label="Λοιπές">
+						<option value="https://www.protoselidaefimeridon.gr/topikes/politis/">
+							Πολίτης Κύπρου
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/athinaika-nea/">
+							Αθηναϊκά Νέα
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/triasio/">
+							Θριάσιο
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/epikairotita-dutikis-attikis/">
+							Επικαιρότητα Δ. Α.
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/peloponnisos/">
+							Πελοπόννησος
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/gnomi/">
+							Γνώμη της Πάτρας
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/politeiaaxaiki/">
+							Πολιτεία Αχαϊκή
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/patrisilias/">
+							Πατρις Ηλείας
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/proti/">
+							Πρώτη
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/proini/">
+							Πρωινή Ηλείας
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/eleftheriakalamatas/">
+							Ελευθερία Καλαμάτας
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/suneidisi/">
+							Συνείδηση
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/koinignomi/">
+							Κοινή Γνώμη Κυκλάδων
+						</option>
+						<option value="https://www.protoselidaefimeridon.gr/topikes/ialithiachiou/">
+							Αλήθεια Χίου
+						</option></optgroup><optgroup label="Περιοδικά"></optgroup><optgroup label="Ένθετα"></optgroup>
+						</select>
+					</div><div style="clear:both;height:10px"></div><div>
+						<div id="slider1">
+							
+							<div class="viewport">
+								<ul class="overview">
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/dimokratia/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mdimokratia.JPG" title="Δημοκρατία" alt="Δημοκρατία" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/eleftherostypos/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/meleftherostypos.JPG" title="Ελεύθερος Τύπος" alt="Ελεύθερος Τύπος" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/tanea/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mtanea.JPG" title="Τα Νέα" alt="Τα Νέα" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/makelio/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mmakelio.JPG" title="Μακελειό" alt="Μακελειό" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/estia/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mestia.JPG" title="Εστία" alt="Εστία" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/espresso/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mespresso.JPG" title="Espresso" alt="Espresso" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/iefimerida/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/miefimerida.JPG" title="Των συντακτών" alt="Των συντακτών" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/kontranews/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mkontranews.JPG" title="Kontra News" alt="Kontra News" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/starpress/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mstarpress.JPG" title="Star Press" alt="Star Press" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/to-manifesto/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mto-manifesto.JPG" title="Το Manifesto" alt="Το Manifesto" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/voice/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mvoice.JPG" title="Finance and Markets Voice" alt="Finance and Markets Voice" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/ethnikoskiriks/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/methnikoskiriks.JPG" title="Εθνικός Κήρυξ" alt="Εθνικός Κήρυξ" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/apogeumatini/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/mapogeumatini.JPG" title="Απογευματινή" alt="Απογευματινή" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.protoselidaefimeridon.gr/politikes/eleftheriora/" style="text-decoration:none;color:#D63333;">
+							<img src="https://www.protoselidaefimeridon.gr/efimerides/25084/meleftheriora.JPG" title="Ελεύθερη Ώρα" alt="Ελεύθερη Ώρα" style="width:100%;float:left;display:inline-block;">
+						</a>
+					</li></ul>
+							</div>
+							
+						</div>
+			</div>
+			
+				<div style="clear:both;height:7px;"></div>		</div>
+		
+		<div class="sidebar">
+		
+			
+			
+			<div align="center" class="add_side" id="add_side_top_300x250">
+				<div id="NOADSENSE" style="display:none"></div>
+				<!-- new 300x250 -->
+				<ins class="adsbygoogle" style="display:inline-block;width:300px;height:250px" data-ad-client="ca-pub-7629933607329629" data-ad-slot="6876469826" data-adsbygoogle-status="done" data-ad-status="filled"><div id="aswift_1_host" style="border: medium; height: 250px; width: 300px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_1" name="aswift_1" style="left:0;position:a
+serraikontharros", value: "https://www.protoselidaefimeridon.gr/thessalonikis/serraikontharros/25-08-4"},{label: "Σερραϊκή Εβδομάδα", label2: "seraikievdomada", value: "https://www.protoselidaefimeridon.gr/thessalonikis/seraikievdomada/25-08-4"},{label: "Νέα Εγνατία", label2: "neaegnatia", value: "https://www.protoselidaefimeridon.gr/thessalonikis/neaegnatia/25-08-4"},{label: "Πέλλα news", label2: "pellanews", value: "https://www.protoselidaefimeridon.gr/thessalonikis/pellanews/25-08-4"},{label: "Πρωινός Τύπος Δρ.", label2: "proinostyposdramas", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proinostyposdramas/25-08-4"},{label: "Χρονικά Δράμας", label2: "xronikatisdramas", value: "https://www.protoselidaefimeridon.gr/thessalonikis/xronikatisdramas/25-08-4"},{label: "Ορίζοντες Press", label2: "orizonteskastorias", value: "https://www.protoselidaefimeridon.gr/thessalonikis/orizonteskastorias/25-08-4"},{label: "Ολύμπιο Βήμα", label2: "olympiovima", value: "https://www.protoselidaefimeridon.gr/thessalonikis/olympiovima/25-08-4"},{label: "Τοπική Φωνή Πρέβεζας", label2: "topiki-fwni-prevezas", value: "https://www.protoselidaefimeridon.gr/thessalonikis/topiki-fwni-prevezas/25-08-4"},{label: "Χρονικά Δυτικής Μακεδονίας", label2: "xronikadytikismakedonias", value: "https://www.protoselidaefimeridon.gr/thessalonikis/xronikadytikismakedonias/25-08-4"},{label: "Πρωινή Γρεβενών", label2: "proini-grevenon", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proini-grevenon/25-08-4"},{label: "Μαχητής Γρεβενών", label2: "maxitis-grevenon", value: "https://www.protoselidaefimeridon.gr/thessalonikis/maxitis-grevenon/25-08-4"},{label: "Πρωινός λόγος Κοζάνης", label2: "proinoslogoskozanis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proinoslogoskozanis/25-08-4"},{label: "Πρωινή Κοζάνης", label2: "proini-kozanis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proini-kozanis/25-08-4"},{label: "Πτολεμαίος", label2: "ptolemeos", value: "https://www.protoselidaefimeridon.gr/thessalonikis/ptolemeos/25-08-4"},{label: "Ερμής", label2: "ermis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/ermis/25-08-4"},{label: "Ο Χρόνος Κοζάνης", label2: "ochronoskozanis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/ochronoskozanis/25-08-4"},{label: "Θάρρος Κοζάνης", label2: "tharroskozani", value: "https://www.protoselidaefimeridon.gr/thessalonikis/tharroskozani/25-08-4"},{label: "Ηπειρωτικός Αγών", label2: "agwn", value: "https://www.protoselidaefimeridon.gr/thessalonikis/agwn/25-08-4"},{label: "Ανεξάρτητος Ηπείρου", label2: "aneksartitos", value: "https://www.protoselidaefimeridon.gr/thessalonikis/aneksartitos/25-08-4"},{label: "Νέοι Αγώνες", label2: "neoiagones", value: "https://www.protoselidaefimeridon.gr/thessalonikis/neoiagones/25-08-4"},{label: "Ελευθερία Ηπείρου", label2: "eleftheriahpeirou", value: "https://www.protoselidaefimeridon.gr/thessalonikis/eleftheriahpeirou/25-08-4"},{label: "Τιτάνη", label2: "titanh", value: "https://www.protoselidaefimeridon.gr/thessalonikis/titanh/25-08-4"},{label: "Πρωινά Νέα Ιωαννίνων", label2: "proina-nea-ioanninon", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proina-nea-ioanninon/25-08-4"},{label: "Πρωινός λόγος Ιωαννίνων", label2: "proinos-logos-ioanninon", value: "https://www.protoselidaefimeridon.gr/thessalonikis/proinos-logos-ioanninon/25-08-4"},{label: "Ελεύθερη Θράκη", label2: "eleftherithraki", value: "https://www.protoselidaefimeridon.gr/thessalonikis/eleftherithraki/25-08-4"},{label: "Φωνή της Ξάνθης", label2: "fonitisxanthis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/fonitisxanthis/25-08-4"},{label: "Αγώνας Θράκης", label2: "agonasthrakis", value: "https://www.protoselidaefimeridon.gr/thessalonikis/agonasthrakis/25-08-4"},{label: "Ταχυδρόμος", label2: "taxydromos", value: "https://www.protoselidaefimeridon.gr/thessalias/taxydromos/25-08-4"},{label: "Θεσσαλία", label2: "thessalia", value: "https://www.protoselidaefimeridon.gr/thessalias/thessalia/25-08-4"},{label: "Αλήθεια της Καρδίτσας", label2: "alitheia", value: "https://www.protoselidaefimeridon.gr/thessalias/alitheia/25-08-4"},{label: "Λαμιακός Τύπος", label2: "lamiakostypos", value: "https://www.protoselidaefimeridon.gr/thessalias/lamiakostypos/25-08-4"},{label: "Κόσμος", label2: "kosmos", value: "https://www.protoselidaefimeridon.gr/thessalias/kosmos/25-08-4"},{label: "Ελευθερία Λάρισσας", label2: "eleftherialarisas", value: "https://www.protoselidaefimeridon.gr/thessalias/eleftherialarisas/25-08-4"},{label: "Μαγνησία", label2: "magnisia", value: "https://www.protoselidaefimeridon.gr/thessalias/magnisia/25-08-4"},{label: "Πρωινός λόγος Τρικάλων", label2: "proinoslogostrikalon", value: "https://www.protoselidaefimeridon.gr/thessalias/proinoslogostrikalon/25-08-4"},{label: "Επικαιρότητα", label2: "epikairotita", value: "https://www.protoselidaefimeridon.gr/thessalias/epikairotita/25-08-4"},{label: "Larissanet", label2: "larisanet", value: "https://www.protoselidaefimeridon.gr/thessalias/larisanet/25-08-4"},{label: "Πολιτεία Λαρισαίων", label2: "politeia-larisaion", value: "https://www.protoselidaefimeridon.gr/thessalias/politeia-larisaion/25-08-4"},{label: "Η Γνώμη Καρδίτσας", label2: "gnomi-karditsas", value: "https://www.protoselidaefimeridon.gr/thessalias/gnomi-karditsas/25-08-4"},{label: "Πατρίς", label2: "patrida", value: "https://www.protoselidaefimeridon.gr/kritis/patrida/25-08-4"},{label: "Νέα Κρήτη", label2: "neakriti", value: "https://www.protoselidaefimeridon.gr/kritis/neakriti/25-08-4"},{label: "Άποψη του νότου", label2: "apopsinotou", value: "https://www.protoselidaefimeridon.gr/kritis/apopsinotou/25-08-4"},{label: "Αντίλαλος Μεσαράς", label2: "antilalos", value: "https://www.protoselidaefimeridon.gr/kritis/antilalos/25-08-4"},{label: "Χανιώτικα Νέα", label2: "xaniwtikanea", value: "https://www.protoselidaefimeridon.gr/kritis/xaniwtikanea/25-08-4"},{label: "Αγώνας της Κρήτης", label2: "agonastiskritis", value: "https://www.protoselidaefimeridon.gr/kritis/agonastiskritis/25-08-4"},{label: "Διαδρομές Χανιώτικα Νέα", label2: "xaniwtikaneadiadromes", value: "https://www.protoselidaefimeridon.gr/kritis/xaniwtikaneadiadromes/25-08-4"},{label: "Σελινιώτικα Νέα", label2: "seliniotikanea", value: "https://www.protoselidaefimeridon.gr/kritis/seliniotikanea/25-08-4"},{label: "Ρεθεμνιώτικα Νέα", label2: "rethemniotikanea", value: "https://www.protoselidaefimeridon.gr/kritis/rethemniotikanea/25-08-4"},{label: "Κρητική Επιθεώρηση", label2: "kritikiepithewrisi", value: "https://www.protoselidaefimeridon.gr/kritis/kritikiepithewrisi/25-08-4"},{label: "Ανατολή", label2: "anatoli", value: "https://www.protoselidaefimeridon.gr/kritis/anatoli/25-08-4"},{label: "Νέοι Ορίζοντες", label2: "neoiorizontes", value: "https://www.protoselidaefimeridon.gr/kritis/neoiorizontes/25-08-4"},{label: "Αλήθεια", label2: "alithiakritis", value: "https://www.protoselidaefimeridon.gr/kritis/alithiakritis/25-08-4"},{label: "Η Φωνή του Μαλεβιζίου", label2: "foni-tou-maleviziou", value: "https://www.protoselidaefimeridon.gr/kritis/foni-tou-maleviziou/25-08-4"},{label: "Χαραυγή Κυπρου", label2: "xaravgi-kuprou", value: "https://www.protoselidaefimeridon.gr/topikes/xaravgi-kuprou/25-08-4"},{label: "Αλήθεια Κύπρου", label2: "alitheia-kuprou", value: "https://www.protoselidaefimeridon.gr/topikes/alitheia-kuprou/25-08-4"},{label: "Δημόσιος Υπάλληλος Κύπρου", label2: "dimosios-ypallilos-kuprou", value: "https://www.protoselidaefimeridon.gr/topikes/dimosios-ypallilos-kuprou/25-08-4"},{label: "Financial Mirror Kύπρου", label2: "financial-mirror", value: "https://www.protoselidaefimeridon.gr/topikes/financial-mirror/25-08-4"},{label: "Ο Φιλελεύθερος Κύπρου", label2: "o-fileleftheros-kuprou", value: "https://www.protoselidaefimeridon.gr/topikes/o-fileleftheros-kuprou/25-08-4"},{label: "Πολίτης Κύπρου", label2: "politis", value: "https://www.protoselidaefimeridon.gr/topikes/politis/25-08-4"},{label: "Οικονομική Καθ

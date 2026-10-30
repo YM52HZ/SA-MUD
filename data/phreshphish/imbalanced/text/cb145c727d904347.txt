@@ -1,0 +1,25 @@
+<title>Inspection Express Admin Portal</title>
+<form action="/console/Auth/Login" id="loginForm" method="post">
+<input name="__RequestVerificationToken" type="hidden" value="KSbLqCoclYmloxVuOMiTBybDY-0C1LoZ_gstOlQX6l9gGi0bdL5zkCCCrjvB1hv2dG5l8z1x6xIjICYqDKNVb7d5dcATPi66htLej2LssRQ1">
+<input id="ReturnUrl" name="ReturnUrl" type="hidden" value="/console/apps/admin-portal-app/help-dialog/e922ccfd-752f-4916-8a1b-11095c1b1466">
+<input data-val="true" data-val-required="The RunGoogleCaptchaV2 field is required." id="RunGoogleCaptchaV2" name="RunGoogleCaptchaV2" type="hidden" value="False">
+<input data-val="true" data-val-number="The field V3Score must be a number." id="V3Score" name="V3Score" type="hidden" value="">
+<input data-val="true" data-val-required="Unable to process login request from this browser. Please contact our support." id="DeviceGuid" name="DeviceGuid" type="hidden" value="0dec202f-67b3-0706-1ee6-f0ed5bb4ff82">
+<input data-val="true" data-val-required="The LoginActivityGuid field is required." id="LoginActivityGuid" name="LoginActivityGuid" type="hidden" value="dec53d7d-4cbb-43ab-bcbd-0d4683e5c97e">
+<input class="form-control" data-val="true" data-val-required="The Email field is required." id="loginEmail" inputmode="email" name="Email" placeholder="Email" style="padding-left:30px;" type="text" value="">
+<input style="padding-left:30px;" class="form-control" data-val="true" data-val-required="The Password field is required." id="loginPassword" name="Password" onkeydown="loginPasswordKeyDown(event)" placeholder="Password" type="password">
+<button id="loginButton" type="button" class="width-100 btn btn-sm btn-primary" onclick="submitLoginForm(false)">
+                  <i class="icon-key"></i>
+                  Login
+                </button>
+<div id="forgot-box" class="forgot-box widget-box no-border">
+<form action="/console/Auth/RequestResetPassword" id="resetPasswordForm" method="post">
+<input type="hidden" name="IsFromDevice" value="False">
+<input style="padding-left:30px;" class="form-control" data-val="true" data-val-required="The Email field is required." id="Email" name="Email" placeholder="Email" type="text" value="">
+<button id="requestResetPasswordButton" type="submit" class="width-100 btn btn-sm btn-danger">
+                  Reset Password
+                </button>
+</form>
+<a href="https://ipropertyexpress.com/privacy-policy/" target="_blank">Privacy Policy</a>
+<a href="https://ipropertyexpress.com/terms-of-use/" target="_blank">Terms of Service</a>
+<a href="https://ipropertyexpress.com/cookies/" target="_blank">Cookie Policy</a>

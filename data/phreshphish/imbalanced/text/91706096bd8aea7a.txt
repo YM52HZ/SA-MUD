@@ -1,0 +1,53 @@
+<html lang="en"><head>
+  <meta name="referrer" content="origin">
+  
+  <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="9c76fc12-10d5-4df1-99e9-a1b22b65ab92"></script>
+  <script type="text/javascript">
+    function OptanonWrapper() {
+      OneTrust.OnConsentChanged(_ => {
+        const csrfParam = document.querySelector("meta[name=csrf-param]")?.content;
+        const csrfToken = document.querySelector("meta[name=csrf-token]")?.content;
+
+        const formData = new FormData();
+        formData.set(csrfParam, csrfToken);
+        navigator.sendBeacon("/cookie_consent_changed", formData)
+      });
+    }
+  </script>
+
+  <title>
+      Log in to your FreeAgent account
+  </title>
+
+  <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="wShxRHpIdYpFBGZYCmymcqWWzmudy9Rl1vHYwHhsYeMJsBdtkkJM47UJkEDbulmop8gKTKWccOcKnv9B5uGaOQ">
+  <meta name="description" content="Ready to take care of business? Log in to your FreeAgent account here.">
+
+  <form data-turbo="false" data-testid="email-login-form" class="Form Form-fullWidth" id="new_login" name="email_login_form" action="/sessions" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="DxCKD9ymdfM48WpRC3_NBLNWmU_dzxHWubHpwUt__ckYenpTWBBC-OKQO9RHC2_xFm-CSa001ssUn2yVvGJV2Q" autocomplete="off">
+  <div class="Form--largeFields">
+    <label class="FormElement FormElement-label" for="login_email">Email address</label>
+    <input autocomplete="off" autofocus="autofocus" class="FormElement FormElement-input" type="email" name="login[email]" id="login_email">
+    <label class="FormElement FormElement-label" for="login_password">Password</label>
+    <div class="FormElementGroup FormElement-fullWidth" data-controller="register-password"><input autocomplete="off" spellcheck="false" data-register-password-target="password" class="FormElement FormElement-input" type="password" name="login[password]" id="login_password"><button class="Button" type="button" data-action="register-password#toggle" data-register-password-target="button">Show</button></div>
+  </div>
+    <div class="fe-l-flex fe-l-flex--baseline fe-l-flex--start fe-u-flexWrap--wrap fe-u-marginTop--smaller fe-u-marginBottom--default js-remember">
+      <div class="FormElement-checkbox"><input name="login[remember_me]" type="hidden" value="0" autocomplete="off"><input data-action="input->remember-me#sync" type="checkbox" value="1" name="login[remember_me]" id="login_remember_me"><span></span></div>
+      <label class="FormElement FormElement-label" for="login_remember_me">Keep me logged in</label>
+      <span>
+        <span role="presentation" class="fe-u-marginLeft--smallest fe-u-marginRight--smallest fe-u-fontWeight--bold">·</span><a class="js-forgot_password" href="/forgot">Reset my password</a>
+      </span>
+    </div>
+
+  <input type="submit" name="commit" value="Log me in!" id="login_submit" data-login="1" data-event-type="gtm-tracked-link" data-event-action="Success" data-event-category="Login" data-event-label="FreeAgent" data-disable-with="Logging in..." class="fe-Button fe-Button--large fe-Button--primary fe-Button--block js-login_button">
+  
+  <form data-turbo="false" data-remember-me-target="form" action="https://dartmouthroeltd.freeagent.com/auth/open_id_connect_oauth2?iss=https://accounts.google.com&amp;target=zICBpl9yYWlsc4OkZGF0Ydk2Z2lkOi8vZnJlZWFnZW50L1VrTGltaXRlZENvbXBhbnkvNzM4MzcyP2V4cGlyZXNfaW49MzAwo2V4cMcLB85oZMQgzjeTJGsAo3B1cqdkZWZhdWx0--72d69d5201adf41327a60c2923ded50f0ba8c3e2" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="-boIi6286VlR1S63ji-3l8F6wo8PH699aZRMVA2-zZ8uKy8WFwcI6bbPD8JOdc0WzI2IP3gpXyExx26jfCossA" autocomplete="off">
+                  
+                  <button name="button" type="submit" class="fe-BrandedButton fe-BrandedButton--google" id="google_login" data-login="1" data-event-type="gtm-tracked-link" data-event-action="Success" data-event-category="Login" data-event-label="Google">Sign in with Google</button>
+</form>
+</div>
+</div>      </div>
+    </div>
+  </main>
+  
+</div>
+</body></html>

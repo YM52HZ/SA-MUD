@@ -1,0 +1,24 @@
+<title>LAWATS Home - LAWATS</title>
+<input id="success" name="success" type="hidden" value="">
+<input id="error" name="error" type="hidden" value="Please select employer to view report of change.">
+<input type="hidden" value="False" data-val="false" data-val-required="The EmailSent field is required." id="EmailSent" name="EmailSent">
+<input type="hidden" value="False" data-val="true" data-val-required="The ResendEmail field is required." id="ResendEmail" name="ResendEmail">
+<div class="card-heading">Log In to Existing Employer or Agent Account</div>
+<label for="Input_UserName">UserName</label>
+<input class="form-control form-control-sm" type="text" data-val="true" data-val-length="The UserName must be at least 5 and at max 50 characters long." data-val-length-max="50" data-val-length-min="5" data-val-regex="UserName can only contain a valid username." data-val-regex-pattern="^(?=.*\d*)(?=.*[a-z]*)(?=.*[A-Z]*)(?!.*[!@#$%^*_.&amp;()\-\=\+\[\]\{\}\|\\;:'&quot;,&lt;&gt;?\/ ]).{5,50}$" data-val-required="The UserName field is required." id="Input_UserName" maxlength="50" name="Input.UserName" value="">
+<label for="Input_Password">Password</label>
+<input class="form-control form-control-sm" type="password" data-val="true" data-val-required="The Password field is required." id="Input_Password" name="Input.Password">
+<div class="form-group">
+    <button type="submit" class="btn btn-sm btn-outline-primary shadow">SIGN IN</button>
+</div>
+<input type="hidden" value="None" data-val="true" data-val-required="The aid field is required." id="aid" name="aid">
+<span class="card-heading">Account Verification</span>
+<label class="required" for="token">Security Code</label>
+<input class="form-control form-control-sm tfa-token" autocomplete="off" data-val="false" type="text" id="token" name="token" value="">
+<button type="submit" class="btn btn-sm btn-outline-primary shadow tfa-token-submit" data-dismiss="modal" disabled=""><i class="fa fa-save"></i> Submit</button>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8CyFbMB-MSRJuaiDzM8QFMJuvijS9pE1T0n8CcczX7S0Qvm2_ximaRPbsyUOLY5Ta1wHHgQMOLOhY7VJgho2AfqelhBZl80sODfdm3im8BVekP3YiKl1P19bF5dnktTIHLSad7hBB9eX2BgLIInlDGM">
+<a href="./Register?tid=1" class="btn btn-sm btn-outline-primary shadow">Register as an Employer</a>
+<a href="./Register?tid=2" class="btn btn-sm btn-outline-primary shadow">Register as an Agent</a>
+<a href="https://laors9.laworks.net/lastarsregistration" target="_blank">Don't have UI <b>Employer Account Number (EAN)</b>? Click to register your business with LWC.</a>
+<a href="https://www.louisianaworks.net/hire/vosnet/Guest.aspx?guesttype=EMP&amp;whereto=EMPLOYSEPNOTICE" target="_blank">File Employee Separation Notice</a>
+<a href="/lawatsemployer/Home/Privacy">Privacy</a>

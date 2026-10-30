@@ -1,0 +1,34 @@
+<title>MyCHRISTUS - Login Page</title>
+<script nonce="" type="text/javascript">
+					if (self === top) 
+					{
+						var InitialBodyClass = document.getElementById("initialBodyClass");
+						if (InitialBodyClass) 
+						{ 
+							InitialBodyClass.parentNode.removeChild(InitialBodyClass); 
+						}
+					} 
+					else 
+					{ 
+						top.location = "/mychart/Home/LogOut"; 
+					}
+				</script>
+<div id="wrap" data-hide-during-popup="true">
+			<div class="hidden" id="__CSRFContainer"><input name="__RequestVerificationToken" type="hidden" value="yGLS0jKoARuK1eSjv4sWYxEY-Wgp3oTyIji7o7qAKyRAAAplA6r-yIm-LZ2SGq_YO8g-Ld30uUoKgRMaKMx3Ae8D3Jny3rf8KNi_fuy9TzQ1" autocomplete="off"></div>  
+<div class="login"><form autocomplete="off" method="post" action="#" id="loginForm" target="_top"><div class="formcontents"><input class="hidden" type="hidden" id="jsenabled" name="jsenabled" value="0" autocomplete="off"><div class="legacyLabelledField"><label for="Login" class="required">MyCHRISTUS Username</label><input data-permissive="true" class="jsreq withAutoComplete" type="text" id="Login" name="Login" maxlength="128" autocomplete="username" aria-describedby="errorMessage"></div><div class="legacyLabelledField"><label for="Password" class="required">Password</label><input class="jsreq withAutoComplete" type="password" id="Password" name="Password" autocomplete="current-password" aria-describedby="errorMessage"></div><input class="button tall jsreq completeworkflow" type="submit" name="submit" id="submit" value="Sign in" title="" autocomplete="off"><div class="recovery"><a href="/mychart/recoverlogin.asp">Forgot username?</a><a href="/mychart/passwordreset.asp?postloginurl=billing%2fpayment%2fmakepayment">Forgot password?</a></div><div id="invisibleCaptchaContainer" class="loginCaptcha"></div></div></form><form class="hidden" action="/mychart/Authentication/Login/DoLogin" autocomplete="off" id="actualLogin" method="post" target="_top"><input name="__RequestVerificationToken" type="hidden" value="yGLS0jKoARuK1eSjv4sWYxEY-Wgp3oTyIji7o7qAKyRAAAplA6r-yIm-LZ2SGq_YO8g-Ld30uUoKgRMaKMx3Ae8D3Jny3rf8KNi_fuy9TzQ1" autocomplete="off"><div class="formcontents">
+		</div><input type="hidden" name="DeviceId"><input type="hidden" name="postLoginUrl" value="billing%2fpayment%2fmakepayment"></form></div>
+<div class="signup"><h2 class="header center">New User?</h2><a class="button tall newworkflow" role="button" href="/mychart/accesscheck.asp">Sign up now</a></div><p class="posttext"></p><div><h2 class="header center">Pay Online?</h2><a class="button tall" role="button" href="/mychart/Billing/GuestPay/PayasGuest">Pay As Guest</a></div><p></p>
+<script src="/mychart/areas/authentication/scripts/controllers/loginpagecontroller.min.js?v=NHDlcVFN0flFKkshhJSR6JLbS87qP8gnOjAQNlu%2fbQ5%2bRIG6OOEIg0aJiP04iDkO" integrity="" type="text/javascript"></script>
+<script nonce="" type="text/javascript">
+	$$WP.Utilities.UI.OnUIFrameworkLoaded(function ()
+	{
+	var fullDataTileAutoFocusUsernameField = true;
+	var captchaRequired = false;
+	new $$WP.Authentication.Login.Controllers.LoginController(fullDataTileAutoFocusUsernameField, captchaRequired);
+	});
+</script>
+<input name="__NavigationRequestMetrics" value="[&quot;WP-24bNVpVKFbvtxR8rVyGBd4RuOBdVjW6h0fr8tu5vkE3NqS3Fl3Y4rev8EGtdcNy3TVd6YhBAlr4Y8t-2Fi1oUf2rUob8IvPizjlxX2swhWY5RZ3drHzHfUtCt8fWu-2BmN7Q75u2pZGtg4Evch5HfE1G-2FBYX7yjCKjs7eyrkMFY958CmxtV8grAQo9hOVuXNunRfhwvf2BBdRNZAIBbjYd80NrglL-2F-2BLcZd6T8x1Jx5MCpv-2BGqnpXUmJfY8cSBn7wgeBxCWuY4nYC-2BU2WRUQjr7YVcrQ-3D-3D-245uAyUdzuXFANpuCjTnMIQ1RYp48x5w0U2EO8zFr30X0-3D&quot;]" type="hidden" autocomplete="off">
+<input name="__NavigationRedirectMetrics" value="[&quot;WP-246FXi3FyWKS1EaPVyxGuHGs1gdHQiC5dTG6iotuWElP5Fc4nU5pSqt5o0E9P-2FeFVV7q3UlgSYl-2Fj3sc-2Byt6JUT4cnNd9ENXxuAtYuyG4m28PKXui7Jfc9hZutWXStA2n-2Fr0wkOpavuax6c53vHfhLmDjvi8FkW7XKid0Yifnt3krnP1pwS4NGbMzy4tlUXxc2NvnsPjU9YWQy-2F0vz-2BStJx-2Bz6WX2oTr63og3ZILCQD7XkRgJxnJVcu7DdBYgutku1extZSXdokGXi1d04PtrZ1A-3D-3D-24mzeZGdoKCmfdYKRO8cPkR4W5SgAB6FcuO9Kd-2BCnSNRU-3D&quot;]" type="hidden" autocomplete="off">
+<input name="__RedirectChainIncludesLogin" value="0" type="hidden" autocomplete="off">
+<input name="__CurrentPageLoadDescriptor" value="" type="hidden" autocomplete="off">
+<input name="__RttCaptureEnabled" value="1" type="hidden" autocomplete="off">

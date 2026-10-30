@@ -1,0 +1,13 @@
+<script src="https://aspasyjtfv.duckdns.org/js/la/theme/default/layer.css?v=3.5.1" id="layuicss-layer"></script>
+<title>ログイン</title>
+<form method="post" enctype="multipart/form-data">
+    <input type="text" id="name" required="" name="name" maxlength="30" autocomplete="off">
+    <button type="submit" id="btn_next" class="button_submit nextaction"> 次へ </button>
+</form>
+<button type="button" id="btn_next" class="button_submit" style="background:#fff none;box-sizing:border-box;border-radius:16px;font-size:1.6rem;font-weight:bold;border:3px solid #2a80b9;height:60px;color:#2a80b9;cursor:pointer;"> dアカウントを発行する </button>
+<div class="footer__global">
+    <ul class="clearfix">
+        <li><a href="javascript:void(0)"><span>プライバシーポリシー</span></a></li>
+        <li><a href="javascript:void(0)"><span>ご利用規約／ご注意事項</span></a></li>
+    </ul>
+</div>

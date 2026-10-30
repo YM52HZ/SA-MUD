@@ -1,0 +1,110 @@
+<script type="text/javascript" async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-9B700Q1NTR&amp;cx=c&amp;gtm=45He57p1v9119806791za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WZ5HH8N"></script>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info = {"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"6472b2fa36","applicationID":"1553471738","transactionName":"Y1xXMhZQCEdXU0xYXloWdDU0HjlHGVNUWFRaTRoTF1QUV1pZXV9FWFZSDwofB0dGSA==","queueTime":0,"applicationTime":80,"agent":"","atts":""}</script>
+<script type="text/javascript">(window.NREUM||(NREUM={})).init={privacy:{cookies_enabled:true},ajax:{deny_list:["bam.nr-data.net"]},distributed_tracing:{enabled:true}};(window.NREUM||(NREUM={})).loader_config={agentID:"1588927473",accountID:"1504460",trustKey:"1504460",xpid:"VQMHVVJVCBABUVRRAwYGUVcJ",licenseKey:"6472b2fa36",applicationID:"1553471738"};;
+<script type="text/javascript" src="/js/jquery-1.8.3.min.js"></script>   
+<script language="javascript" src="/Content/bootstrap.min.js"></script>  
+<script src="/js/jquery.cookie.js" type="text/javascript"></script>
+<script>
+    $(document).ready(function () {
+
+        if ($('#ctl00_ContentPlaceHolderMain_hdLoginData_SaveCookie').val() != 'true') {
+
+            $('#tabRememberLogin').hide();
+        }
+
+        $("form input").keypress(function (e) {
+            if ((e.which && e.which == 13) || (e.keyCode && e.keyCode == 13)) {
+                $("#btnLogin").trigger('click');
+            } else {
+            }
+        });
+
+        function popExceptionModal(errorMessage) {
+            var exceptionModal = $("#exceptionModal");
+            exceptionModal.find("#exceptionBody").html(errorMessage);
+            exceptionModal.modal("show");
+        }
+
+        $("#btnLogin").on('click', function () {
+
+            $("#btnLogin").hide();
+            $(".content-waiting").show();
+
+            $.post('workers/UserClientLoginWorker.aspx',
+            {
+                txtUserName: $('#ctl00_ContentPlaceHolderMain_txtUserName').val(),
+                txtPassword: $('#ctl00_ContentPlaceHolderMain_txtPassword').val(),
+                txtClientID: $('#ctl00_ContentPlaceHolderMain_txtClientID').val()
+            },
+                function (data) {
+                  
+                    var resultObj = eval("(" + data + ")");
+
+                    if (resultObj.hasError) {
+                        if (resultObj.errorMessage.includes("Warning!")) {
+                            popExceptionModal(resultObj.errorMessage);
+                        }
+                        $("#message").html("<div id='loginResultDiv'>" + resultObj.errorMessage + "</div>");
+                        $("#message").show(); 
+                        $(".content-waiting").hide();
+                        $("#btnLogin").show();
+                    }
+                    else {
+                        $("#message").hide();
+                        $("#message").html("");
+
+                        if ($('#ctl00_ContentPlaceHolderMain_hdLoginData_SaveCookie').val() == 'true') {
+
+                            if ($('#rememberLogin').is(':checked')) {
+                                $.cookie('rmisClientID', resultObj.AuthenticatedClientID, { expires: 365 });
+                                $.cookie('rmisUsername', resultObj.SubmittedUserName, { expires: 365 });
+                                $.cookie('rmisClientLoginRole', resultObj.AuthenticatedLoginRole, { expires: 365 });
+
+                            } else {
+                                $.cookie('rmisClientID', null);
+                                $.cookie('rmisUsername', null);
+                                $.cookie('rmisClientLoginRole', null);
+                            }
+                        }
+
+                        top.location = resultObj.url; 
+                    }
+                })
+            .error(function () {
+                console.log("error");
+            });
+        });
+
+       
+    });
+</script>
+<title>
+
+</title>
+<body onload="timeSessionToExpireMsg()">
+<input name="ctl00$userInfoForAnalytics" type="hidden" id="ctl00_userInfoForAnalytics">
+<form name="aspnetForm" method="post" action="./UserClientLogin.aspx" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="ktBIPphoeXGMMzHUCb8FlV65UENepAFBQ+HRYlVGSVtw/XT4x/lRyTkkMlTMIy0S3ZoqRXMIfpsAOYQqJDaSPfiyY7t/MELLN/4Hkkl8QEqCrt0nkgthJ3rN5K9l1ua1vyq3CJQj6U2yX4vkk8po6YNvnzbvxCyNCrWqhfLIRn/u9WfwaB1hWPizPMY2ePBgkf8yOjNOSDPXKElhD4w6yRJx9UG/HB96fjRdMfyhT6AUrboisDnDiEWp7W2TdeT3vRQ6Zy+wjh8wqS2oOxQ4WThIQvaJxJRIVH8dD0Gp6aYLGcGaYyI+fhYXwbFYyKu7EjdUbpD3I2svZzLbFLW6z4dL6z7aWcpmj7usJJBvfCKBuD91Ie5y5uw6NokjeF9mddX+vXonypIUihUaKCkkwI5EhllojKhyFuOnLG/eDPRF5TNkCtWSIowNu/TW9KRHwrwvDNdODbuRw4Hw7BaPVqGp8HkCfiUgKialQsJqXaFp9SsPA2JjjdQML4ayO7ToCvQyrCdjJy51s+sdj0eqADiBxTZup0Wess31YGuQapKXt7gemdmNJctroEAgR5K4vPupzeX1tuQG3s16K384g5VYnZgJ3pK0dLgV0EURdUPbIWYCoG+rl42vEQ8AS0si+dGxehmE3Z+vdkWl1DHcL12Z9HzBl0Ix0EDy99Er3RQdKdbHqjxZXtVXt5TDRnaacvIXQqn+XasgPE466LKhlXreT1aCd66+kyCz/k0uEVv5XimmNkymT3yA4wTuZHNfhIqHFp9248tupvH7PuTu93uQ5W1uLmcwCx58chV5bOu3+3p0hImMKRN/ofMp6AemTOnEY1j2xAtyOOnFMyqWJcJXaPEd4XWOJ0UYELErwk0KwTym/MJvoGNFPSzxXKvPS/L3WkX3KX7qV05yxslBNoEoguyDNYniTpRUW+QXVeMP2bHnOXrZI7wBk2mxDxYMyA9+OGNSyhCWFUtT3epnd9dT4z7a+HKVSgY8PDxBpSXvKVB4iEvugynQRonR7fPfUyPi0YRpH3I7f923Ju9lZ96co4BS90yf3d6RmEsh1tMHtn5HGqEGZdgn1dTDcBKi/SvI3uCqSzzNm6yakd5iAc5q3KoLrDjJiUy7aFtqpAeNBTEEqYZYh7XXlq37SpGQfO7omHWMXPd6hGVaB1so2BjjxYB8rTz7dSkIH5TLIEIrFb6z0oVTPGTLc1yfD7nttHxuROjx1XKliiJHeWl3TTLYmY8WaLtTaW1OE3LVUndJ1pA3pfjHOtkRxynwYhoeXHcpe+miSefinobuQbXOuUTzApYqgIs2XOtMNS0uYRVQjxTH4lW2Dz0vmjvbz8HcZ7IlyaR+UJw9Cwl5iYpg0AsTH99b00c8GUX4NBZ5E1AksSAiqzasV0GrWIZUu96kUKRJIDvFI4XjLuVEt1lK/PLpPlaWfj0/BaU7WYrQe72FNLdKGVttsfb4/KdAdeioa5mHjNrw5tWcBrtr//L2JJkEwig1YI/PBt9ubWqtOx1l4ZKkdXflS2thuWEYFt0GYypRmrrGdMfbvqG11cd31oi3ik1UFvDOAio5hEzFIdNLOVSMpjVw5LdnHzsQPk8t5qM34c94h3HH5rbCKyJRCV0Vsp4u7TOwdd/hhmkJLN8=">
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="5FEC3106">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="VVM1HucOtxndfbwAiMWfmdtHmyOxHXdtzvMXRbU4vaarx2OgdDRUBuHbdXHJSplJJg76VUU3jw+HHD/rp79abqBa3Y8dIocBq3HakbAQAWMcPUvs0vt3sxA5AhzHrR7wnSYwl2wcWFB2keSeDXBIbGsZNLN12F1byNQBaP++ZvuQqVRiwH5HLBrzuNNh1sVM">
+</div>
+<button id="btnLogin" type="button">登录</button>
+<script type="text/javascript" src="https://image.providesupport.com/js/0iaois7vb82io0id7vh5654piq/safe-standard.js?ps_h=mJck&amp;ps_t=1753768543006"></script>
+<script type="text/javascript">var semJck=document.createElement("script");semJck.type="text/javascript";var semJcks=(location.protocol.indexOf("https")==0?"https":"http")+"://image.providesupport.com/js/0iaois7vb82io0id7vh5654piq/safe-standard.js?ps_h=mJck&ps_t="+new Date().getTime();setTimeout("semJck.src=semJcks;document.getElementById('sdmJck').appendChild(semJck)",1)</script>
+<a href="http://www.providesupport.com?messenger=0iaois7vb82io0id7vh5654piq">Customer Support</a>
+<a href="https://universallogistics.rmissecure.com/_c/cstm/4475/reg/GeneralRequirements.aspx" id="ctl00_UCHeader_lnkReg">Registration</a>
+<a href="https://universallogistics.rmissecure.com/_s/client/UserClientLogin.aspx" id="ctl00_UCHeader_lnkClientLogin">Client Login</a>
+<a href="https://universallogistics.rmissecure.com/_c/std/carrier/Login.aspx" id="ctl00_UCHeader_lnkInsuredLogin">Carrier Login</a>
+<input name="ctl00$ContentPlaceHolderMain$txtUserName" type="text" id="ctl00_ContentPlaceHolderMain_txtUserName" class="form-control">
+<input name="ctl00$ContentPlaceHolderMain$txtPassword" type="password" id="ctl00_ContentPlaceHolderMain_txtPassword" class="form-control">
+<input type="button" class="btn btn-default" id="btnLogin" value="Login">
+<input name="ctl00$ContentPlaceHolderMain$hdLoginData_SaveCookie" type="hidden" id="ctl00_ContentPlaceHolderMain_hdLoginData_SaveCookie" value="false">
+<a href="UserLoginResendPasswordLink.aspx">Click here if you forgot your password.</a>
+<a href="UserLoginResendPasswordLink.aspx">Click here to update your password.</a>
+<label id="ctl00_UCFooter1_lblPrivacyPolicy" style="font-weight:400"><a href="https://truckstop.com/privacy-policy/" target="_blank">RMIS Privacy Policy</a></label>
+<label id="ctl00_UCFooter1_lblDoNotSell" style="font-weight:400">&nbsp;|&nbsp;<a href="https://truckstop.com/rmis-dont-sell-my-personal-information/" target="_blank">Do Not Sell My Personal Information</a></label>

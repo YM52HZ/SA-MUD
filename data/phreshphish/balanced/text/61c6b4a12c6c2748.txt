@@ -1,0 +1,231 @@
+<html><head>
+<script type="text/javascript">
+/*HTML Business for Java, 6.0*/
+ur_system = {doc : window.document , mimepath :"/com.sap.portal.design.urdesigndata/themes/portal/scni_supp_conn/common/", stylepath : "/com.sap.portal.design.urdesigndata/themes/portal/scni_supp_conn/", is508 : false, domainrelaxing : "MINIMAL"};
+var popup_emptydoc = "/htmlb/jslib/emptyhover.html";</script>
+<link rel="stylesheet" href="/com.sap.portal.theming.webdav.themeswebdavlistener/Portal/prtl_std/scni_supp_conn/nn7.css?v=a7688f6f468a4b62239bef8d927e0a0f">
+
+<!-- EPCF: BOB Core -->
+<meta http-equiv="content-script-type" content="text/javascript">
+<script type="text/javascript" src="/com.sap.portal.epcf.loader/script/optimize/js13_epcf.js?rid=579c1770b7e5b77ace0f778d90f49b80"></script>
+<script type="text/javascript">
+<!--
+EPCM.relaxDocumentDomain();
+EPCM.init( {
+Level:1,
+DynamicTop:false, // [service=true nestedWinOnAlias=false]
+UAType:21, // [Mozilla]
+UAVersion:5.0,
+UAPlatform:1, // [Win]
+UIPMode:"1", // [Default=1, User=0, Personalize=true]
+UIPModeOptions:"",
+UIPWinFeatures:"",
+UIPPortalPath:"https://fcagroup.esupplierconnect.com:443/irj/portal/supplier_connect",
+UIPPopupComp:"https://fcagroup.esupplierconnect.com:443/irj/servlet/prt/portal/prtroot/com.sap.portal.epcf.admin.WorkProtectPopup",
+UIPPopupCompSize:"dialogWidth:450px; dialogHeight:200px; status:no",
+UIPPopupMsgNN:"Your\x20current\x20page\x20contains\x20unsaved\x20data.\r\nDo\x20you\x20want\x20to\x20continue\x20with\x20navigation\x20and\x20open\x20a\x20new\x20window\x3f",
+UIPPopupMsgND:"Your\x20current\x20page\x20contains\x20unsaved\x20data.\r\nDo\x20you\x20want\x20to\x20discard\x20the\x20changes\x20and\x20open\x20the\x20content\x20in\x20the\x20same\x20window\x3f",
+DBGException:false,
+nervousFingerTimeout:"0",
+DBCookie:false
+} );
+EPCM.DSM.init( {
+TerminatorURL:"/irj/servlet/prt/portal/prtroot/com.sap.portal.dsm.Terminator",
+WinEmptyUrl:"/com.sap.portal.dsm/images/empty.gif",
+NavAcrossSubFramesUrl:"disabled",
+omitTerminationPopup:false,
+useCatalogWindowID:false,
+servletIncludeSupport:true,
+runInIEMode:false,
+prefetchSessionTerminationURLs:true,
+disableSAML2andSPNEGOonLogoff:false,
+omitLogoffPopup:false,
+ForcedUserDebug:false,
+KeepAliveActive:false,
+KeepAliveDelta:840,
+dsmMethodGetKey:"",
+KeepAliveStopAfter:36000
+} );
+function SAPWP_receiveSessInfo( sessInfo, frameRef ){
+  EPCM.DSM.processSession( sessInfo, frameRef );
+}
+//-->
+</script>
+<!-- EPCF: EOB Core -->
+<link rel="SHORTCUT ICON" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.images/com.fiat.sc.fd.masthead/ni_favicon.ico" type="image/x-icon"><link rel="SHORTCUT" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.images/com.fiat.sc.fd.masthead/ni_favicon.ico" type="image/x-icon"><link rel="ICON" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.images/com.fiat.sc.fd.masthead/ni_favicon.ico" type="image/x-icon"><title>Global Home - FCA Fiat Chrysler Automobiles eSupplierConnect eSupplier Connect Supplier Connect eSC Supplier Portal Chrysler Group LLC FGA Fiat Group Automobiles FIASA Mopar Powertrain Technologies</title><meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"><meta name="description" content="Chrysler,Portal,Suppliers"><meta name="google-site-verification" content="Q6LoM8hRBUdqR709JNQCfEASbay_LNt5GKDaNWxBvPU"><meta name="msvalidate.01" content="F99B37828C92AE789178F4B46797EF7D"><script src="/com.sap.portal.navigation.helperservice/scripts/HistoryFramework.js?rid=41b024e16c97b119159afd8d91129cf4"></script><script src="/com.sap.portal.navigation.helperservice/scripts/NavigationFramework.js?rid=41b024e16c97b119159afd8d91129cf4"></script><script src="/com.sap.portal.navigation.helperservice/scripts/FrameworkSupport.js?rid=41b024e16c97b119159afd8d91129cf4"></script><script src="/com.sap.portal.navigation.helperservice/scripts/HeaderlessSupport.js?rid=41b024e16c97b119159afd8d91129cf4"></script><script src="/com.sap.portal.navigation.afp.resources/scripts/lsapi.js?rid=6db2d4acc2b5e743dfecd18d911b2b95"></script><script src="/com.sap.portal.navigation.afp.resources/scripts/helpCenterPlugin.js?rid=6db2d4acc2b5e743dfecd18d911b2b95"></script><script src="/com.sap.portal.navigation.afp.resources/scripts/JSUtils.js?rid=6db2d4acc2b5e743dfecd18d911b2b95"></script><script src="/com.sap.portal.navigation.afp.resources/scripts/sessionPlugin.js?rid=6db2d4acc2b5e743dfecd18d911b2b95"></script><script src="/com.sap.portal.navigation.objbased/scripts/OBN.js?rid=f5e15e6b0d9c93f0284f958d911a15a8"></script><script src="/com.sap.portal.httpconnectivity.httpauthentication/scripts/CAManagerScript.js?rid=55e87911082815f30307ad8d90f5476c"></script><script src="/com.sap.portal.pagebuilder/scripts/pagesupport.js?rid=a742110a2f1efeef204df78d90f5643c"></script><link rel="STYLESHEET" href="/com.sap.portal.theming.webdav.themeswebdavlistener/UR/ur/scni_supp_conn/nn7.css?rid=bfaeaab261984839267a3f8d911a920d&amp;v=a7688f6f468a4b62239bef8d927e0a0f" type="text/css"><script src="/htmlb/jslib/controls_nn6.js"></script><script src="/htmlb/jslib/sapUrMapi_nn7.js"></script><script src="/htmlb/jslib/popup_nn7.js"></script></head><body class="prtlBody urFontBaseFam urScrl" style="max-height:100vh;overflow:hidden"><div id="urFrames"><iframe id="sapPopupMainId_X0" name="sapPopupMainId_X0" src="/com.sap.portal.design.urdesigndata/themes/portal/scni_supp_conn/common/emptyhover.html" style="visibility:hidden;z-index:1001;display:block;position:absolute;top:-5000;width:0;height:0" frameborder="0" border="no" scrolling="no" tabindex="-1"></iframe><iframe id="sapPopupMainId_X1" name="sapPopupMainId_X1" src="/com.sap.portal.design.urdesigndata/themes/portal/scni_supp_conn/common/emptyhover.html" style="visibility:hidden;z-index:1001;display:block;position:absolute;top:-5000;width:0;height:0" frameborder="0" border="no" scrolling="no" tabindex="-1"></iframe></div><script src="/htmlb/jslib/languages/urMessageBundle_en.js"></script><script src="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.scripts/jquery-min.js?rid=c84cdec562cf6d24ba1ecf8d90f07153"></script><script src="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.scripts/anon_layout_scripts.js?timestamp=1412253358364&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153"></script><link rel="STYLESHEET" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.styles/scni_frwk.css?timestamp=1658577658183&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153" type="text/css"><link rel="STYLESHEET" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.styles/scni_anonymous_esc.css?timestamp=1675336284770&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153" type="text/css"><link rel="STYLESHEET" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.cookies/cookies.css?timestamp=1430814055544&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153" type="text/css"><script src="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.cookies/cookies.js?timestamp=1431267275730&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153"></script><link rel="STYLESHEET" href="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.styles/scni_anon_header_esc.css?timestamp=1658577650492&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153" type="text/css"><script src="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.scripts/jquery.slides.min.js?rid=c84cdec562cf6d24ba1ecf8d90f07153"></script><script src="/com.sap.portal.resourcerepository/repo//com.fiat.sc.fd.new_identity/com.fiat.sc.fd.scripts/scni_anon_header.js?timestamp=1412325483560&amp;rid=c84cdec562cf6d24ba1ecf8d90f07153"></script><script src="/com.sap.portal.navigation.contentarea/scripts/light_workArea.js?rid=61ff26443ca9523453c4258d911a2418"></script><script src="/com.sap.portal.runtime.gwtintegration/scripts/lib.js?rid=2f82c5bbdcc3785
+4.5px; display: block;" id="dialog" class="window">
+		<div>
+		<div style="width: 1349px; font-size: 32pt; color: white; height: 1106px; display: block; opacity: 0.4; z-index: 100001;" id="mask">
+		</div>
+			
+			
+
+
+
+<title>Popup page</title>
+<link href="/irj/go/km/docs/SC_Suppliers/Anonymous%20Site/Popup/css/style.css" rel="stylesheet" media="screen">
+
+
+
+	<div id="banner-2020" class="banner-eng">
+		<div class="banner-2020-backdrop" style="z-index: 100002">
+			<div class="banner-2020">
+				<div class="banner-2020__title">
+					<small> visit  <a target="_blank" style="color: #243882 !important;" href="https://www.stellantis.com/">stellantis.com</a></small>
+				</div>
+				<div class="banner-2020__image" style="padding: 1.2rem">
+					<img src="/irj/go/km/docs/SC_Suppliers/Anonymous%20Site/Popup/img/stellantis.png" alt="stellantis logo">
+				</div>
+				<div class="banner-2020__button-wrapper">
+					<div class="banner-2020__button-fca">
+						<a class="banner-2020__link close agree" target="_blank " href="#" alt="go to FCA Supplier Portal" data-track_event-id="99" data-track_event-category="generic_link" data-track_event-action="click" data-track_event-label="fcagroup.com" data-track_file-type="html" data-track_file-date="2021-XX-XX"> <span class="banner-2020__link-text">to remain on <strong>eSupplierConnect
+									Supplier Portal</strong></span> <span class="banner-2020__link-cta">CLICK
+								HERE</span>
+						</a>
+					</div>
+					<div class="banner-2020__button-stellantis">
+						<a class="banner-2020__link" target="_blank" href="http://b2b.psa-peugeot-citroen.com/Pages/en-US/Home.aspx" alt="go to Groupe PSA Supplier Portal" data-track_event-id="99" data-track_event-category="generic_link" data-track_event-action="click" data-track_event-label="stellantis.com" data-track_file-type="html" data-track_file-date="2021-XX-XX">
+							<span class="banner-2020__link-text">to continue to <strong>B2B
+									Supplier Portal / ORION</strong></span> <span class="banner-2020__link-cta">CLICK
+								HERE</span>
+						</a>
+					</div>
+				</div>
+				<img class="banner-2020__background" src="/irj/go/km/docs/SC_Suppliers/Anonymous%20Site/Popup/img/banner-bg.png" alt="background banner">
+			</div>
+		</div>
+	</div>
+
+
+
+
+		</div>
+	</div>
+</div>
+
+<!-- jagan popup end -->
+<script>
+	
+    jQuery(function() {
+      jQuery('#slides').slidesjs({
+        width: 990,
+        height: 250,
+        play: {
+          auto: true,
+          interval: 4000,
+          swap: true
+        },
+        callback: {
+            loaded: function(number) {
+        		adjustScrollerWidth(number);
+        	}
+        }
+      });
+    });
+
+    jQuery(document).ready(function() {
+    	//adjustHeaderPosition();
+    	//resizeContentArea();
+    	//jagan popup start
+    	
+    	var value = "X";
+    	 if(value=="X"){
+        	var id = '#dialog';
+    		//Get the screen height and width
+    		var maskHeight = $(document).height();
+    		var maskWidth = $(window).width();
+    	
+    		//Set heigth and width to mask to fill up the whole screen
+    		$('#mask').css({'width':maskWidth,'height':maskHeight});
+    		
+    		//transition effect		
+    		$('#mask').fadeIn(500);	
+    		$('#mask').fadeTo("slow",0.4);	
+    	
+    		//Get the window height and width
+    		var winH = $(window).height();
+    		var winW = $(window).width();
+                  
+    		//Set the popup window to center
+    		$(id).css('top',  winH/2-$(id).height()/2);
+    		$(id).css('left', winW/2-$(id).width()/2);
+    	
+    		//transition effect
+    		$(id).fadeIn(2000); 	
+    	
+    	//if close button is clicked
+    	$('.window .close').click(function (e) {
+    		//Cancel the link behavior
+    		e.preventDefault();
+    		
+    		$('#mask').hide();
+    		$('.window').hide();
+    	});		
+    	
+    	//if mask is clicked
+    	$('#mask').click(function () {
+    		$(this).hide();
+    		$('.window').hide();
+    	});
+        } 
+	//jagan popup end
+    	//nascondo tutti gli iframe con height = 0. In caso contrario firefox me li visualizza comunque
+    	jQuery('iframe[height="0"]').hide();
+
+    	//inizio codice per slide show
+    	var quantitaImmagini=jQuery('.scroller img').length; /*<--calcolo quantita immagini*/
+    	var lunghezzaDivScroll=990*quantitaImmagini;/*<-- calcolo Lunghezza div da scrollare*/
+    	jQuery('.scroller').css('width',lunghezzaDivScroll);/*<-- applico Lunghezza div da scrollare*/
+    	
+    	jQuery('.scroller img').each(function(index){
+    		jQuery('#paginatorDiv').append('<a id="'+index+'"></a>');/*<--Creo la paginazione-->*/
+    		jQuery(this).attr("id",'img'+index);
+    	});
+    	
+    	jQuery('#paginatorDiv a:first-child').addClass('selected');/*<--Applico lo stato selezionato per il primo elemento della paginazione-->*/
+    	
+    	timeoutGallery = setInterval(initslideshow, 4000);
+    	
+    	/*AZIONE TASTO*/
+    	jQuery('#paginatorDiv a').click(function(event){
+    			if(!event.isTrigger){
+    			clearInterval(timeoutGallery);
+    			timeoutGallery = null;
+    		}
+    		var id = jQuery(this).attr('id');
+    		var daScrollare = (id*990);
+    		jQuery('.scroller').animate({
+    			left: -daScrollare}, 
+    			500, 
+    			function() {
+    				jQuery('#paginatorDiv a.selected').removeClass('selected');
+    				jQuery('#'+id).addClass('selected');
+    			});
+    		if(!event.isTrigger && !timeoutGallery){
+    			timeoutGallery = setInterval(initslideshow, 4000);
+    		}	
+    	})
+    	//fine codice per slide show
+    });
+  </script></td></tr><tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.contentarea.light, mignhohmoibmbhmaeomkehjikcpehdhc -->
+<script type="text/javascript"> if(self.EPCM){EPCM.relaxDocumentDomain();}else{var d=window.location.hostname; if (d.search(/^\d+\.\d+\.\d+\.\d+$/)>=0) {} else { var l=d.indexOf(".");if (l>=0) {d=d.substr(l+1)} } if (document.domain != d) {document.domain = d;}}
+</script><script type="text/javascript">workArea.iviewId='pcd:com.sap.portal.system/pcc/rt_content/com.sap.portal.pcc/StagingAreaId/Anonymous/Global/Home2_0_0/GlobalHome.00-EmptyRegion_en_US';workArea.isPage=true;workArea.refreshUrl='\x2firj\x2fservlet\x2fprt\x2fportal\x2fprtpos\x2fcom\x21252esap\x21252eportal\x21252enavigation\x21252eportallauncher\x21252eanonymous\x217b\x213b1\x217d.pcd\x21253aportal\x21255fcontent\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252esupplier\x21255fconnect\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252enewIdentity\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252erev2\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252elayout\x21252fcom\x21252efiat\x21252esc\x21252edk\x21252escni\x21255fsupp\x21255fconn\x21255fanon\x21255fdesktop\x21252fframeworkPages\x21252fcom\x21252efiat\x21252esc\x21252efp\x21252esupp\x21255fconn\x21255flfp\x21255fanon.com\x21252esap\x21252eportal\x21252elightcontentarea\x217brefresh\x217d\x2d\x2d\x2fprttarget\x2fpcd\x21253aportal_content\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252esupplier_connect\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252enewIdentity\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252erev2\x21252fcom\x21252efiat\x21252esc\x21252efd\x21252elayout\x21252fcom\x21252efiat\x21252esc\x21252edk\x21252escni_supp_conn_anon_desktop\x21252fframeworkPages\x21252fcom\x21252efiat\x21252esc\x21252efp\x21252esupp_conn_lfp_anon.com\x21252esap\x21252eportal\x21252elightcontentarea\x2fprtroot\x2fcom.sap.portal.navigation.portallauncher.anonymous\x3famp\x253bfullscroll\x3dtrue\x26guest_user\x3dGuest_FI\x26QuickLink\x3dglobal';if(typeof pageTitleBar!='undefined'){pageTitleBar.enableExpand();pageTitleBar.enableRefresh();pageTitleBar.disablePersonalize();pageTitleBar.disableHelp();pageTitleBar.enableDetails();}workArea.method='GET';</script>
+<!-- EPCF: Component com.sap.portal.pagebuilder.pageBuilder, pmljnbccioffcjgacgfapdjikcpehdhe -->
+
+<script type="text/javascript">var emptyDocumentUrl = "/com.sap.portal.pagebuilder/html/EmptyDocument.html";</script>
+
+<!-- EPCF: Component com.sap.portal.layouts.default.fullWidth, phnibcfcojgpjdakpjnfbfjikcpehdoc -->
+
+
+
+
+
+<script typ
+ style="width:100%" cellspacing="0" cellpadding="0" class="prtlPageConR"><tbody><tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.masthead.BrowserDocumentModeiView, offoolmgbfablemgfgnhgbjikcpehdhc -->
+</td></tr></tbody></table>
+<script type="text/javascript">if(!self.containers){containers=[]}var technicalHiddenContainer = {numOfIViews:1};containers['technicalHiddenContainer'] = technicalHiddenContainer;</script>
+ 
+			</div>
+<iframe title="cookie iFrame" id="iFrame1" allowtransparency="true" src="https://cookielaw.emea.fcagroup.com/CookieLawProduct/resources/generatehtml?key=3137" style="width: 100%;height: 100%; z-index: 2147483647; border: none; cursor: pointer; position: fixed; top: 0; left: 0; background: transparent;"></iframe></body></html>

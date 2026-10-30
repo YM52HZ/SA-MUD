@@ -1,0 +1,427 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- CSRF Token -->
+  <meta name="csrf-token" content="uJ56Qr5tDEM481WxNNgeRiwWQU5GabJn3q5K30l3">
+
+  <meta name="description" content="Just For Fans is an innovative platform that allows content creators to generate revenue through their skills and passions.">
+  <meta name="keywords" content="donations,support,creators,jusforfans,subscription,content donations,support,creators,jusforfans,subscription,content">
+
+  <meta name="theme-color" content="#ff467c">
+  <title> Just for Fans</title>
+
+  <link href="https://justforfans.app/public/img/favicon-1692970413.png" rel="icon">
+
+  <link href="https://justforfans.app/public/css/core.min.css?v=2.9" rel="stylesheet">
+<link href="https://justforfans.app/public/css/feather.css" rel="stylesheet">
+<link href="https://justforfans.app/public/css/bootstrap-icons.css?v=2.9" rel="stylesheet">
+<link href="https://justforfans.app/public/css/icomoon.css" rel="stylesheet">
+
+
+
+  <link href="https://justforfans.app/public/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://justforfans.app/public/css/styles.css?v=2.9" rel="stylesheet">
+<link href="https://justforfans.app/public/js/plyr/plyr.css?v=2.9" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-223370969-1&amp;cx=c&amp;gtm=45je57a0v883538422za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104908318~104908320~104909302~104909304"></script><script type="text/javascript">
+// Global variables
+  var URL_BASE = "https://justforfans.app";
+  var lang = 'en';
+  var _title = ' Just for Fans';
+  var session_status = "off";
+  var totalPosts =  0 ;
+  var ReadMore = "View all";
+  var copiedSuccess = "Link successfully copied.";
+  var copied = "Copied!";
+  var copy_link = "Copy link";
+  var loading = "Loading...";
+  var please_wait = "Please wait...";
+  var error_occurred = "Error occurred";
+  var error_oops = "Oops...";
+  var error_reload_page = "Oops...Error occurred, please reload the page";
+  var ok = "Ok";
+  var user_count_carousel =  0;
+  var no_results_found = "No results have been found";
+  var no_results = "No results";
+  var is_profile = false;
+  var error_scrollelement = false;
+  var captcha = true;
+  var alert_adult = true;
+  var error_internet_disconnected = "The connection has been lost";
+  var announcement_cookie = "ZX6JevIuLakerQzvr6ZR";
+  var resend_code = "Resend code";
+  var resending_code = "Resending code...";
+</script>
+
+<style type="text/css" media="print">
+    * { display: none; }
+</style>
+
+<style type="text/css" media="print">
+    body { visibility: hidden; display: none }
+</style>
+<style type="text/css">
+   @media  print {
+     body {
+       display: none;
+     }
+   }
+</style>
+
+
+<style type="text/css">
+
+
+
+.bg-gradient {
+  background: url('https://justforfans.app/public/img/background-1693580575.png');
+  background-size: cover;
+}
+
+a.social-share i {color: #797979; font-size: 32px;}
+a:hover.social-share { text-decoration: none; }
+.btn-whatsapp {color: #50b154 !important;}
+.close-inherit {color: inherit !important;}
+.btn-twitter { background-color: #1da1f2;  color:#fff !important;}
+
+@media (max-width: 991px) {
+  .navbar-user-mobile {
+    font-size: 20px;
+  }
+}
+.or {
+display:flex;
+justify-content:center;
+align-items: center;
+color:grey;
+}
+
+.or:after,
+.or:before {
+  content: "";
+  display: block;
+  background: #adb5bd;
+  width: 50%;
+  height:1px;
+  margin: 0 10px;
+}
+
+.icon-navbar { font-size: 23px; vertical-align: bottom;  }
+
+.btn {border-radius: 50rem!important;}
+
+.navbar_background_color { background-color: #ffdcf5 !important; }
+.link-scroll a.nav-link:not(.btn), .navbar-toggler:not(.text-white) { color: #000000 !important; }
+
+@media (max-width: 991px) {
+  .navbar .navbar-collapse, .dd-menu-user, .dropdown-item.balance:hover
+  { background-color: #ffdcf5 !important; color: #000000 !important; }
+  .navbar-collapse .navbar-toggler span { background-color: #000000 !important; }
+  .dropdown-divider { border-top-color: #ffdcf5 !important;}
+  }
+
+.footer_background_color { background-color: #ffdcf5 !important; }
+.footer_text_color, .link-footer:not(.footer-tiny) { color: #000000; }
+
+
+:root {
+  --plyr-color-main: #ff467c;
+}
+:root {
+  --swiper-theme-color: #ff467c;
+}
+:root {
+  --color-media-wrapper:  #454545 ;
+  --color-pulse-media-wrapper:  #373737 ;
+}
+
+.plyr--video.plyr--stopped .plyr__controls {display: none;}
+
+@media (min-width: 767px) {
+  .login-btn { padding-top: 12px !important;}
+}
+
+::selection{ background-color: #ff467c; color: white; }
+::moz-selection{ background-color: #ff467c; color: white; }
+::webkit-selection{ background-color: #ff467c; color: white; }
+
+body a,
+a:hover,
+a:focus,
+a.page-link,
+.btn-outline-primary,
+.btn-link {
+    color: #ff467c;
+}
+.text-primary {
+    color: #ff467c!important;
+}
+
+a.text-primary.btnBookmark:hover, a.text-primary.btnBookmark:focus {
+  color: #ff467c!important;
+}
+.dropdown-menu {
+  font-size: 16px !important;
+  line-height: normal !important;
+  padding: .5rem !important;
+}
+.dropdown-item {
+  border-radius: 5px;
+}
+.btn-primary:not(:disabled):not(.disabled).active,
+.btn-primary:not(:disabled):not(.disabled):active,
+.show>.btn-primary.dropdown-toggle,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary,
+.btn-primary.disabled,
+.btn-primary:disabled,
+.custom-checkbox .custom-control-input:checked ~ .custom-control-label::before,
+.page-item.active .page-link,
+.page-link:hover,
+.owl-theme .owl-dots .owl-dot span,
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span
+ {
+    background-color: #ff467c;
+    border-color: #ff467c;
+}
+.bg-primary,
+.dropdown-item:focus,
+.dropdown-item:hover,
+.dropdown-item.active,
+.dropdown-item:active,
+.tooltip-inner,
+.custom-range::-webkit-slider-thumb,
+.custom-range::-webkit-slider-thumb:active {
+    background-color: #ff467c!important;
+}
+
+.custom-range::-moz-range-thumb:active,
+.custom-range::-ms-thumb:active {
+  background-color: #ff467c!important;
+}
+
+.custom-checkbox .custom-control-input:indeterminate ~ .custom-control-label::before,
+.custom-control-input:focus:not(:checked) ~ .custom-control-label::before,
+.btn-outline-primary {
+  border-color: #ff467c;
+}
+.custom-control-input:not(:disabled):active~.custom-control-label::before,
+.custom-control-input:checked~.custom-control-label::before,
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:not(:disabled):not(.disabled):active,
+.list-group-item.active,
+.btn-outline-primary:not(:disabled):not(.disabled).active,
+.badge-primary {
+    color: #fff;
+    background-color: #ff467c;
+    border-color: #ff467c;
+}
+.popover .arrow::before { border-top-color: rgba(0,0,0,.35) !important; }
+.bs-tooltip-bottom .arrow::before {
+  border-bottom-color: #ff467c!important;
+}
+.arrow::before {
+  border-top-color: #ff467c!important;
+}
+.nav-profile li.active {
+  border-bottom: 3px solid #ff467c!important;
+}
+.button-avatar-upload {left: 0;}
+input[type='file'] {overflow: hidden;}
+.badge-free { top: 10px; right: 10px; background: rgb(0 0 0 / 65%); color: #fff; font-size: 12px;}
+
+.btn-facebook, .btn-twitter, .btn-google {position: relative;}
+.btn-facebook i, .btn-twitter i  {
+  position: absolute;
+    left: 10px;
+    bottom: 14px;
+    width: 36px;
+}
+
+.btn-google img  {
+  position: absolute;
+    left: 18px;
+    bottom: 12px;
+    width: 18px;
+}
+
+.button-search {top: 0;}
+
+@media (min-width: 768px) {
+  .pace {display:none !important;}
+}
+
+@media (min-width: 992px) {
+  .menuMobile {display:none !important;}
+}
+
+.pace{-webkit-pointer-events:none;pointer-events:none;-webkit-user-select:none;-moz-user-select:none;user-select:none}
+.pace-inactive{display:none}
+.pace .pace-progress{background:#ff467c;position:fixed;z-index:2000;top:0;right:100%;widt
+rtant;
+  }
+  .buttons-mobile-nav {
+    right: 32px !important;
+  }
+
+  
+</style>
+
+</head>
+
+<body class="pace-running "><div class="pace pace-active"><div class="pace-progress" style="transform: translate3d(34.2548%, 0px, 0px);" data-progress-text="34%" data-progress="34">
+  <div class="pace-progress-inner"></div>
+</div>
+<div class="pace-activity"></div></div>
+    <div class="btn-block text-center showBanner padding-top-10 pb-3 display-none" style="display: block; opacity: 0.0000154212;">
+    <i class="fa fa-cookie-bite"></i> This site uses cookies, by continuing to use the service, you accept our use of cookies
+          <a href="https://justforfans.app/p/cookies" class="mr-2 text-white link-border" target="_blank">Cookies Policy</a>
+        <button class="btn btn-sm btn-primary" id="close-banner">Got it!
+    </button>
+  </div>
+
+  <div id="mobileMenuOverlay" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false"></div>
+
+  
+      <div class="modal fade" tabindex="-1" id="alertAdult">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-body p-4">
+          <p>Attention! This site contains adult content, by accessing you acknowledge that you are 18 years of age.</p>
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <a href="https://google.com" class="btn e-none p-0 mr-3">Leave</a>
+          <button type="button" class="btn btn-primary" id="btnAlertAdult">I am of age</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="popout popout-error font-default"></div>
+
+  <style type="text/css">
+   @media (max-width:576px) {
+   .mobile-padding-bottom { margin-bottom: 100px !important; }
+   }
+</style>
+<header>
+   <nav class="navbar navbar-expand-lg navbar-inverse fixed-top p-nav  scroll ">
+      <div class="container container-lg-3 d-flex position-relative">
+                  <a class="navbar-brand" href="https://justforfans.app">
+                  <img src="https://justforfans.app/public/img/logo-1693151352.png" data-logo="logo-1693151352.png" data-logo-2="logo_2-1693141887.png" alt="Just for Fans" class="logo align-bottom max-w-100">
+                  </a>
+                  <button class="navbar-toggler  text-white " type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+         <i class="fa fa-bars"></i>
+         </button>
+                  <div class="collapse navbar-collapse navbar-mobile" id="navbarCollapse">
+            <div class="d-lg-none text-right pr-2 mb-2">
+               <button type="button" class="navbar-toggler close-menu-mobile" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false">
+               <span></span>
+               <span></span>
+               </button>
+            </div>
+                        <ul class="navbar-nav mr-auto">
+               <form class="form-inline my-lg-0 position-relative" method="get" action="https://justforfans.app/creators">
+                  <input id="searchCreatorNavbar" class="form-control input-search  border-0 " type="text" required="" name="q" autocomplete="off" minlength="3" placeholder="Find a creator" aria-label="Search">
+                  <button class="btn btn-outline-success my-sm-0 button-search e-none" type="submit"><i class="fa fa-search"></i></button>
+                  <div class="dropdown-menu dd-menu-user position-absolute" style="width: 95%; top: 48px;" id="dropdownCreators">
+                     <button type="button" class="d-none" id="triggerBtn" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"></button>
+                     <div class="w-100 text-center display-none py-2" id="spinnerSearch">
+                        <span class="spinner-border spinner-border-sm align-middle text-primary"></span>
+                     </div>
+                     <div id="containerCreators"></div>
+                     <div id="viewAll" class="display-none mt-2">
+                        <a class="dropdown-item border-top py-2 text-center" href="#">View all</a>
+                     </div>
+                  </div>
+                  <!-- dropdown-menu -->
+               </form>
+               
+       			<li class="nav-item">
+                  <a class="nav-link" href="https://justforfans.app">Home</a>
+               </li>
+
+       	 		<li class="nav-item">
+                  <a class="nav-link" href="https://justforfans.app/creators">Explore Creators</a>
+	                </li>
+
+	                <li class="nav-item">
+                  <a class="nav-link" href="https://justforfans.app/shop">Shop</a>
+               </li>
+
+               <li class="nav-item">
+                  <a class="nav-link" href="https://justforfans.app/academy.html">Academy</a>
+               </li>
+               
+            </ul>
+                        <ul class="navbar-nav ml-auto">
+                              <li class="nav-item mr-1">
+                  <a class="nav-link login-btn " href="https://justforfans.app/login">Login</a>
+               </li>
+                              <li class="nav-item">
+                  <a class="nav-link btn btn-main btn-primary pr-3 pl-3" href="https://justforfans.app/signup">Getting started <small class="pl-1"><i class="fa fa-long-arrow-alt-right"></i></small></a>
+               </li>
+                                          </ul>
+         </div>
+      </div>
+   </nav>
+</header>  
+  <main role="main">
+    
+
+
+  <!-- jumbotron -->
+  <div class="jumbotron homepage m-0 bg-gradient">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5 second">
+          <h1 class="display-4 pt-5 mb-3 text-white text-center-sm">Stop sharing the best of you for free!</h1>
+          <p class="text-white text-center-sm">Just For Fans is an innovative platform that allows content creators to generate revenue through their skills and passions. With a focus on creativity, confidence, and authenticity, the platform offers a unique opportunity for professional growth and personal expression.</p>
+          <p>
+            <a href="https://justforfans.app/creators" class="btn btn-lg btn-primary btn-w-mb px-4 mr-2" role="button">Explore</a>
+
+            <a href="https://justforfans.app/signup" class="btn btn-lg btn-main btn-outline-light btn-w px-4">
+              Getting started <small class="pl-1"><i class="fa fa-long-arrow-alt-right"></i></small></a>
+          </p>
+        </div>
+        <div class="col-lg-7 first">
+          <img src="https://justforfans.app/public/img/home_index-1693937084.png" class="img-center img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ./ jumbotron -->
+
+  <div class="section py-5 py-large">
+    <div class="container">
+        <div class="btn-block text-center mb-5">
+          <h1 class="txt-black">Start earning money now!</h1>
+          <p>
+            You have the oportunity to increase your earns, public all contents by yourself without third or intermediaries.
+          </p>
+          </div>
+
+          <div class="row">
+            <div class="col-lg-4">
+              <div class="text-center">
+                <img src="https://justforfans.app/public/img/image_index_1-1693580858.png" class="img-center img-fluid" width="120">
+                <h5 class="mt-3">Create an free account</h5>
+                <p class="text-muted mt-3">You can create a free account follow your favorites influencers, artists and content creators.</p>
+              </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="text-center">
+              <img src="https://justforfans.app/public/img/image_index_2-1693580858.jpg" class="img-center img-fluid" width="120">
+              <h5 class="mt-3">Create great content</h5>
+              <p class="text-muted mt-3">Be content creator. Win your finance freedom.</p>
+            </div>
+        </div>
+
+        <div class="co

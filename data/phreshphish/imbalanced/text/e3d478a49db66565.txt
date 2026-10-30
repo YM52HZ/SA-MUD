@@ -1,0 +1,70 @@
+<html lang="it"><head>
+
+    <title>hyperSIC</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+    <script src="script/jquery.min.js?v=3.7.1"></script>
+
+    <script src="script/bootstrap-3.4.1/js/bootstrap.min.js"></script>
+    
+<script type="text/javascript" id="popupScripts" src="templatelibrary/menutop/scripts/xmodal.js?v=1.3"></script>
+<nav id="header" class="navbar hs-navbar navbar-fixed-top" role="navigation">
+    <div class="container-fluid">
+        <div class="navbar-header hs-navbar-margin-top">
+            <a title="" class="navbar-brand" href="default.aspx" target="contenuto" style="color: #FFFFFF">
+                <img id="ctl00_Testata2_imgLogoHyperSICHeaderSx" src="templatelibrary/menutop/img/logoheader/logo.gif" style="border-width:0px;">
+                <span id="ctl00_Testata2_LabelComune" class="hidden-xs hidden-sm hidden-md logo-left">API BAS S.P.A.</span>
+            </a>
+        </div>
+
+        <ul class="nav navbar-nav navbar-right">
+            
+            <li class="hs-navbar-margin-top">
+                <a id="ctl00_Testata2_lnkHomeAziendaHeader" class="navbar-brand hs-logo" rel="noopener noreferrer" href="http://www.apkappa.it" target="_blank" style="color: #FFFFFF"><img id="ctl00_Testata2_imgLogoHyperSICHeaderDx" src="templatelibrary/menutop/ximg/logohs.svg" style="border-width:0px;"></a>
+            </li>
+        </ul>
+    </div>
+</nav>
+    <div class="container-fluid internal-page">
+        <div class="row">
+            <form name="FormLogin" method="post" action="./login.aspx" id="FormLogin">
+<div>
+<input type="hidden" name="__AntiXsrfToken" id="__AntiXsrfToken" value="7194d39d750f4d4cb3cafd98f689d7d2">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="omkWK7YWxGdl7fPjCOqDJsbcGqCi4lMWyb6yB0H3rzpcyHI3jo+QRgXrVnDpdO3W5ZLKQ9ILIE41/KKIbQqGEQbqlDsy9YCuTixt9H/kM8k2bo9UPGg9CCthheC++HK62ySxk9Dlao1EibZJhg51B1wgVPP4IjIOLBhqo/ukYy37dm3OsOM0j6kVNQ/XkHr6aWWG4QLG2wEmpehVlCbflwbs9rS4cQtkQvK4343W5m2xskSMZpK7mNR9ampBSVliR6O7K5NiTxnQzb0EPwImsqYQJGDsAe92dEG9C1FpgAaHg7gKebhABf45TAdgWQSgjeqg6zG4GWwzNuzgjrK9SDy7pzfYPmvt9xlnXxjeiiNAPAjZRBIo+E97wC0BkKuELtzi1P+E4bc3c1mIIO8qC59VnIdptU/aXmooHSKvh2KbGAvyHBP3QnKfhbWCIjGA7rMnoqxiL0Uyb/XrnDEBlrQZJ3o62FUlKTUyJtPvy6DR4l7aNv3tZjpCedIs2kUDnhdxStlvhLAy4OiVw/mct6AM6rXPDXXhh2Nkf2sXd62brq4rncGZXqvyAcHQAONH53lg+fHP7nsVfobXn2V3L064v90f7DMOJtsmHvO1rKda+v2cG4U3KzqyXXTpLZIDKaaX+Ooj1KbJhzLa0Q1h4452gSwtBGlleCNnXKvbYN5b7McsKgMyoBQsSDdszDs+uKiTl4/BKF49cZo5/ZMNRiBTlXB3PIwYzGe3nl+ojwLeKbATdg3gcEFcxzBP8va5jJlNR4s7dur/L/G99UayAbN9EHPgFvZKCmWrOfmSq9dRBPCCht3OGwGUKkP/+t9IX6RFp7aREpAERdSay2cJZU1me62+kvZXrhgmsMbgNQnVsmOaRaJH8C2VKt0hkhZe2Xv6vEEBp6ZwA/lVQBiYzznoVeD8aOPFyxst+6jiNls4Ofa9tqm2MXF08+1GyfaChksyh2658DViVZDN4Avs8IfT4nuFl6jh3QQ4XTdRRa02jXeB4ebLKOtzjJrJ7NieXZ5IFDpASizDpBhhjupfA/WEGEOAYltKWuL47fCQscpga/xetpCAS0/Ks+PNnu946agbCke5zoyturWN1tKhUp5h6dEoTfX6y0VzRkHB2jW4xSiZWicRI3ovIzm3OfqbOkhKxgzeGy4+fgKAmxlVpkAFhvzNj6yTL8CcRa41DmLY75rSBHEQ75lv1Pne6hsNj5DAp+JaiOwKlPgge107p4ALKE+ZDM6wdX06I8+ORBdjaec+PzDpKRSR59g8Ea9ROkxhfF1QRow1RSx0bdyt8rS7VOPg82TqFP4xOPaFJDRV7AIolG2UXlBKEH2s8p4lRTITeBzEnNIBJ4I8c6MZf+ZlriU6Dc2ruwxRK99NZjVpz7zvv3YFDMk3qvUnk4wYZxaCrlbdfH7BqaRVb6iPO/Eq+vH0KdFATioCMgy5RcNPrbFmmfXyeFRCluvaLXFfDF2iXUINybms3lvyllPRSCteVUNtYZ8OZBAQRRtk+jEZC8q/tdsbWaxGqkzc9sqAWo7dTkoLAimYGSJeMj9VTyrIrPtqyDb/NWMw0sc4qbmr39DsnPpiC4R160SqC5Rc0vPv/MYTxQ8HaC12likj3RD9OAS6hbTWOyow2jSGONr3XIao+8DPuUi7m51u4N8S">
+</div>
+
+<input type="submit" name="ctl00$BtnLogin" value="Login" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$BtnLogin&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="ctl00_BtnLogin" class="btn btn-lg btn-success" style="width: 100%">&nbsp;
+                    <b><span id="ctl00_LabelErrore">Per accedere a questa funzionalità è necessario inserire Login e Password.</span></b>
+                
+</div>
+                
+                <div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="2521B10A">
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="j51z1u8l4SphY2z+/ps+3ldZijtyT0g2asEO0Oa/IPh5lF7b7pZVze2DDDs29oyBrsa1OqlwAFmKpqX8oi7e4GL8fg3ZWJ67R5UGns3baTBEYF3o3J5Ox9KuEErBBVicdDqaayCvPd1T9rLZHTpwNTiR8dR8qrjt4VUygmz/TLy8yeiVJdIGxsYajekWThS7T49OOvoP9+FdRHyu0oRC6ODtaui9vQG4qpUYbr/7PzCJ9uvSkZu65ScHt7bWNXio8cEs78eWUJO8CXqhzQ/IguLN3+7UIIlMhWtOYsxBxuc=">
+</div>
+<footer>
+	<div class="container-fluid">	
+		<div class="row">
+		      <hr>
+		      <div>
+		          <p class="navbar-left">
+					<span id="ctl00_Fondopagina2_LabelUser">&lt; Non Autenticato &gt;</span>
+					<span id="ctl00_Fondopagina2_LabelHostname" class="apshwaws7">[Cloud] -</span>&nbsp;
+					<span>hyperSIC® 2007-</span>
+					<span id="ctl00_Fondopagina2_LabelYearCopy">2025</span>
+					  <a id="ctl00_Fondopagina2_lnkHomeAzienda" rel="noopener noreferrer" title="APKAPPA s.r.l" href="http://www.apkappa.it" target="_blank">APKAPPA s.r.l</a>
+				</p>
+		      </div>
+		      <div>
+		        <p class="navbar-right">
+		 			<span id="ctl00_Fondopagina2_LabelToday">17/07/2025</span>
+				</p>
+		      </div>
+		</div>
+	</div>
+</footer>

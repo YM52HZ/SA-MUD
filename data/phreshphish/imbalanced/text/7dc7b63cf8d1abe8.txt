@@ -1,0 +1,8 @@
+<title>MediaValet</title>
+<img alt="MediaValet" id="login-logo" data-mv-logo-large="data-mv-logo-large" ng-src="https://styles.mediavalet.net/logos/USAL_vertical_rgb_lightbg0824.png?v13699" src="https://styles.mediavalet.net/logos/USAL_vertical_rgb_lightbg0824.png?v13699">
+<form class="sign-in-form ng-pristine ng-valid" data-ng-submit="login()">
+<input id="username" type="text" placeholder="Username" data-ng-model="username" aria-label="Username" class="ng-pristine ng-untouched ng-valid ng-empty" aria-invalid="false">
+<input id="password" type="password" placeholder="Password" data-ng-model="password" aria-label="Password" spellcheck="false" class="ng-pristine ng-untouched ng-valid ng-empty" aria-invalid="false">
+<button class="login-big-button button--login ng-binding inactive" data-mv-disable-if="!username || !password" data-disable-class="inactive" type="submit" disabled="">Login</button>
+</form>
+<a class="sign-in__recover-password ng-binding" ui-sref="login.recover-password" href="/recover-password">Forgot your password?</a>

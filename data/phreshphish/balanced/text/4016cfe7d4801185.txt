@@ -1,0 +1,18 @@
+<title>PMS Manager</title>
+<script async="" src="https://bolt.new/badge.js?s=e9fe8c2f-1ba6-453b-a442-f0c2318f338d"></script>
+<form class="space-y-6">
+<div>
+<label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+<input id="email" type="email" class="block w-full pl-10 pr-3 py-3 border rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 border-gray-300 bg-white" placeholder="Enter your email address" value="">
+</div>
+<div>
+<label for="password" class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+<input id="password" type="password" class="block w-full pl-10 pr-12 py-3 border rounded-lg shadow-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all duration-200 border-gray-300 bg-white" placeholder="Enter your password" value="">
+<button type="button" class="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-400 hover:text-gray-600 transition-colors duration-200">
+</button>
+</div>
+<button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98]">Sign In</button>
+</form>
+<a href="#" class="font-medium text-blue-600 hover:text-blue-500 transition-colors duration-200">Forgot your password?</a>
+<a href="#" class="hover:text-gray-700 transition-colors duration-200">Privacy Policy</a>
+<a href="#" class="hover:text-gray-700 transition-colors duration-200">Terms of Service</a>

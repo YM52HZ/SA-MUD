@@ -1,0 +1,12 @@
+<title>Trane Technologies Learning Management System - Login to Services</title>
+<input type="hidden" name="in_portid" value="5">
+<input type="hidden" name="in_redirecturl" value="https://mylearning.tranetechnologies.com/sso/idp/sec/trane-ext-curatr?in_sessionid=$XLR8_SESSIONID$&amp;in_encode_redirecturl=2">
+<h2 class="table_heading">Login to Trane Technologies Learning Management System</h2>
+<input type="text" id="inputUsername" name="in_userlogin" value="" maxlength="100" class="ctrl txt">
+<input type="password" id="inputPassword" autocomplete="off" name="in_password" maxlength="100" class="ctrl txt">
+<input type="submit" name="in_action" value="Login" alt="Login" class="primary btn login">
+<a href="" onclick="openDialogBox('Password Reset','clmaforgotpassword.prmain?in_portid=5&amp;in_selfContained=Y&amp;in_region=corp&amp;in_language_identifier=en-us', '500', false,'','' ); return false;"><span>Forgotten Password??</span></a>
+<a href="#" onclick="openDialogBox('Help','clmsPages.prView?in_portid=5&amp;in_language_identifier=en-us&amp;in_region=corp&amp;in_page=HELP&amp;in_selfContained=Y','', false,'','' ); return false;" class="loggedout-home-link"><span>Need Help?</span></a>
+<a href="https://mylearning.tranetechnologies.com/sso/saml/auth/ircli?RelayState=https://mylearning.tranetechnologies.com/sso/idp/sec/trane-ext-curatr?in_sessionid=$XLR8_SESSIONID$XLR8AMPERSANDin_encode_redirecturl=2">Trane Technologies Network ID users login here</a>
+<li><a href="https://mylearningcontent.tranetechnologies.com/public_ir_content/pages/Terms_of_Use.pdf" target="_blank">Terms of Use</a></li>
+<li><a href="https://www.tranetechnologies.com/en/index/privacy-policy.html" target="_blank">Privacy</a></li>

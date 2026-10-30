@@ -1,0 +1,32 @@
+<title>instagram</title>
+<script>window.__BUILD_VERSION__ = '5afdb3c1-20250807-1723';</script>
+<script>function adjustBodyHeight() {
+      const body = document.body;
+      const app = document.getElementById('app')
+      const viewportHeight = Math.max(window.innerHeight, document.documentElement.clientHeight);
+
+      // 判断是否为独立模式（iOS 或 PWA）
+      const isStandalone =
+        window.navigator.standalone || window.matchMedia('(display-mode: standalone)').matches;
+
+      body.style.height = isStandalone ? '100vh' : viewportHeight + 'px';
+      // app.style.height = isStandalone ? '100vh' : viewportHeight + 'px';
+    }
+
+    function debounce(fn, delay) {
+      let timer = null;
+      return function () {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          fn();
+        }, delay);
+      };
+    }
+
+    // 防抖处理 resize
+    const adjustBodyHeightDebounced = debounce(adjustBodyHeight, 100);
+
+    window.addEventListener('resize', adjustBodyHeightDebounced);
+    window.addEventListener('DOMContentLoaded', adjustBodyHeight);</script>
+<div id="app" style="height: 100%;">
+<div data-v-b3c092fc="" class="loading-page"><div data-v-b3c092fc="" class="start-up"><div data-v-b3c092fc="" class="start-info" style="background: url(&quot;https://d1y6809ipmcbzp.cloudfront.net/system/202506/47d581ef5c054c4ead8a3c8233010319&quot;) no-repeat;"></div><span data-v-b3c092fc="" class="down-time"> 5s(跳过) </span></div><div data-v-b3c092fc="" class="loadingText">线路读取完成，请稍后</div></div>

@@ -1,0 +1,527 @@
+<html lang="en"><head>
+<title>GNU ddrescue Manual</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-15">
+<meta name="description" content="GNU ddrescue Manual">
+<meta name="generator" content="makeinfo 4.13+">
+<link title="Top" rel="top" href="#Top">
+<link href="http://www.gnu.org/software/texinfo/" rel="generator-home" title="Texinfo Homepage">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<style type="text/css"><!--
+  pre.display { font-family:inherit }
+  pre.format  { font-family:inherit }
+  pre.smalldisplay { font-family:inherit; font-size:smaller }
+  pre.smallformat  { font-family:inherit; font-size:smaller }
+  pre.smallexample { font-size:smaller }
+  pre.smalllisp    { font-size:smaller }
+  span.sc    { font-variant:small-caps }
+  span.roman { font-family:serif; font-weight:normal; } 
+  span.sansserif { font-family:sans-serif; font-weight:normal; } 
+--></style>
+</head>
+<body>
+<div class="node">
+<a name="Top"></a>
+<p></p><hr>
+Next:&nbsp;<a rel="next" accesskey="n" href="#Introduction">Introduction</a>,
+Up:&nbsp;<a rel="up" accesskey="u" href="#dir">(dir)</a>
+
+</div>
+
+<h2 class="unnumbered">GNU ddrescue Manual</h2>
+
+<p>This manual is for GNU ddrescue (version 1.29.1, 21 March 2025).
+
+</p><ul class="menu">
+<li><a accesskey="1" href="#Introduction">Introduction</a>:           Purpose and features of GNU ddrescue
+</li><li><a accesskey="2" href="#Basic-concepts">Basic concepts</a>:         Blocks, clusters, devices, files, sectors, etc
+</li><li><a accesskey="3" href="#Important-advice">Important advice</a>:       Read this or risk losing your data
+</li><li><a accesskey="4" href="#Algorithm">Algorithm</a>:              How ddrescue recovers the data
+</li><li><a accesskey="5" href="#Output">Output</a>:                 Meaning of ddrescue's screen output
+</li><li><a accesskey="6" href="#Invoking-ddrescue">Invoking ddrescue</a>:      Command-line interface
+</li><li><a accesskey="7" href="#Argument-syntax">Argument syntax</a>:        By convention, options start with a hyphen
+</li><li><a accesskey="8" href="#Mapfile-structure">Mapfile structure</a>:      Detailed format of the mapfile
+</li><li><a accesskey="9" href="#Emergency-save">Emergency save</a>:         Saving the mapfile in case of trouble
+</li><li><a href="#Optical-media">Optical media</a>:          Copying CD-ROMs and DVDs
+</li><li><a href="#Examples">Examples</a>:               A small tutorial with examples
+</li><li><a href="#Direct-disc-access">Direct disc access</a>:     Bypassing the kernel cache
+</li><li><a href="#Command-mode">Command mode</a>:           Copying parts of the input file on demand
+</li><li><a href="#Fill-mode">Fill mode</a>:              Selectively overwriting the output file
+</li><li><a href="#Generate-mode">Generate mode</a>:          Generating an approximate mapfile
+</li><li><a href="#Ddrescuelog">Ddrescuelog</a>:            Tool for ddrescue mapfiles
+</li><li><a href="#Invoking-ddrescuelog">Invoking ddrescuelog</a>:   Command-line interface
+</li><li><a href="#Problems">Problems</a>:               Reporting bugs
+</li><li><a href="#Concept-index">Concept index</a>:          Index of concepts
+</li></ul>
+
+   <pre class="sp">
+</pre>
+Copyright © 2004-2025 Antonio Diaz Diaz.
+
+   <p>This manual is free documentation: you have unlimited permission to copy,
+distribute, and modify it.
+
+</p><div class="node">
+<a name="Introduction"></a>
+<p></p><hr>
+Next:&nbsp;<a rel="next" accesskey="n" href="#Basic-concepts">Basic concepts</a>,
+Previous:&nbsp;<a rel="previous" accesskey="p" href="#Top">Top</a>,
+Up:&nbsp;<a rel="up" accesskey="u" href="#Top">Top</a>
+
+</div>
+
+<h2 class="chapter">1 Introduction</h2>
+
+<p><a name="index-introduction-1"></a>
+<a href="http://www.gnu.org/software/ddrescue/ddrescue.html">GNU ddrescue</a>
+is a data recovery tool. It copies data from one file or block
+device (hard disc, cdrom, etc) to another, trying to rescue the good parts
+first in case of read errors.
+
+   </p><p>The basic operation of ddrescue is fully automatic. That is, you don't have
+to wait for an error, stop the program, restart it from a new position, etc.
+
+   </p><p>If you use the mapfile feature of ddrescue, the data are rescued
+efficiently, (only the blocks needed are read). Also you may interrupt the
+rescue at any time and resume it later at the same point. The mapfile is an
+essential part of ddrescue's effectiveness. Use it unless you know what you
+are doing.
+
+   </p><p>Ddrescue does not write zeros to the output when it finds bad sectors in the
+input, and does not truncate the output file if not asked to. So, every time
+you run it on the same output file, it tries to fill in the gaps without
+wiping out the data already rescued.
+
+   </p><p>Automatic merging of backups: If you have two or more damaged copies of a
+file, cdrom, etc, and run ddrescue on all of them, one at a time, with the
+same output file, you will probably obtain a complete and error-free file. 
+This is so because the probability of having the same area damaged in all
+copies is low (if the errors are randomly located). Using the mapfile, only
+the blocks needed are read from the second and successive copies.
+
+   </p><p>Ddrescue recommends <a href="http://www.nongnu.org/lzip/lzip.html">lzip</a> for
+compression of backups because the lzip format
+is designed for long-term archiving and provides data recovery capabilities
+which nicely complement those of ddrescue. (Ddrescue reads as many sectors
+as it can, while lziprecover uses other data to repair the sectors that
+ddrescue was not able to read). If the cause of file corruption is a damaged
+medium, the combination ddrescue&nbsp;+&nbsp;lziprecover<!-- /@w --> is the recommended option
+for recovering data from damaged files. See <a href="#lziprecover_002dexample">lziprecover-example</a>,
+<a href="#lziprecover_002dexample2">lziprecover-example2</a>, and <a href="#lziprecover_002dexample3">lziprecover-example3</a>, for examples. 
+See the
+<a href="http://www.nongnu.org/lzip/manual/lziprecover_manual.html">lziprecover manual</a>
+for details about lziprecover.
+
+   </p><p>Because ddrescue needs to read and write at random places, it only works on
+seekable (random access) input and output files. Therefore, the only way of
+creating a compressed image with ddrescue is to create a normal
+(uncompressed) image first, and then compress that image.
+
+   </p><p>If your system supports it, ddrescue can use direct disc access to read the
+input file, bypassing the kernel cache.
+
+   </p><p>One of the strengths of ddrescue is that it is interface-agnostic, and so
+can be used for any kind of device supported by your kernel (ATA, SATA,
+SCSI, old MFM drives, floppy discs, or even flash media cards like SD).
+
+   </p><p>Ddrescue also features a 'fill mode' able to selectively overwrite parts of
+the output file, which has a number of interesting uses like wiping data,
+marking bad areas, or even, in some cases, "repair" damaged sectors.
+
+</p><div class="node">
+<a name="Basic-concepts"></a>
+<p></p><hr>
+Next:&nbsp;<a rel="next" accesskey="n" href="#Important-advice">Important advice</a>,
+Previous:&nbsp;<a rel="previous" accesskey="p" href="#Introduction">Introduction</a>,
+Up:&nbsp;<a rel="up" accesskey="u" href="#Top">Top</a>
+
+</div>
+
+<h2 class="chapter">2 Basic concepts</h2>
+
+<p><a name="index-basic-concepts-2"></a>
+     </p><dl>
+<dt>Block</dt><dd>Any amount of data. A block is described by its starting position and its
+size. The starting position (or beginning position) is the lowest position
+in the block. The end of the block is its starting position plus its size.
+
+     <br></dd><dt>Cluster</dt><dd>Group of consecutive sectors read or written in one go.
+
+     <br></dd><dt>Device</dt><dd>Piece of hardware containing data. Hard disc drives, cdrom drives, USB
+pendrives, are devices. <samp><span class="file">/dev/hda</span></samp>, <samp><span class="file">/dev/sdb</span></samp>, are device names
+(file names associated to devices).
+
+     <br></dd><dt>File</dt><dd>Files are
+d. <var>initial</var> is the size to
+skip on the first read error or slow read, in bytes. <var>max</var> is the
+maximum size to skip. The values given are rounded to the next multiple of
+sector size. The skip size is doubled for each read error or slow read until
+it reaches <var>max</var> or, if <var>max</var> is omitted, 1% of the size of
+<var>infile</var>, and is reset to <var>initial</var> when good data are found. Valid
+values range from 64&nbsp;KiB<!-- /@w --> to 1&nbsp;EiB<!-- /@w -->. <var>initial</var> defaults to
+<var>infile_size</var>&nbsp;/&nbsp;100_000<!-- /@w --> with a minimum value of 64&nbsp;KiB<!-- /@w -->. An
+<var>initial</var> value of 0 disables skipping entirely.
+
+     <p>If ddrescue is having difficulties skipping away from a large area with
+scattered errors, or if the device has large bad areas at regular intervals,
+you may increase the initial skip size with this option. Inversely, if
+ddrescue is skipping too much, leaving large non-tried areas behind each
+error (which will be read later in the usually slower backwards direction),
+you may reduce the maximum skip size, or disable skipping.
+
+     </p><p><samp><span class="option">--skip-size</span></samp> is independent from <samp><span class="option">--cluster-size</span></samp>. The size
+to skip is calculated from the end of the block that just failed.
+
+     <br></p></dd><dt><code>-L</code></dt><dt><code>--loose-domain</code></dt><dd>Accept an incomplete synthetic (user fabricated) domain mapfile or test-mode
+mapfile, and fill the gaps in the list of data blocks with non-tried blocks. 
+The blocks in the mapfile may be unordered, may overlap other blocks of the
+same status, and don't need to be contiguous. This option allows making
+quick edits to a mapfile without all the size calculations involved in
+making all data blocks contiguous again.
+
+     <p><a name="g_t_002d_002ddomain_002dmapfile"></a><br></p></dd><dt><code>-m </code><var>file</var></dt><dt><code>--domain-mapfile=</code><var>file</var></dt><dd>Restrict the rescue domain to the blocks marked as finished in the mapfile
+<var>file</var>. This is useful for merging partially recovered images of
+backups, or if the destination drive fails during the rescue. Use a hyphen
+'<samp><span class="samp">-</span></samp>' as <var>file</var> to read the domain mapfile from standard input.
+
+     <p>Specialized tools like ddrutility or partclone can produce a domain mapfile
+listing all the used blocks in a partition, making the rescue more efficient. 
+Trailing empty space in the partition is not copied to <var>outfile</var>. If you
+need <var>outfile</var> to be the same size as the partition (to mount it, for
+example), you may use <samp><span class="option">--extend-outfile=&lt;partition_size&gt;</span></samp> or
+<samp><span class="option">--preallocate</span></samp>. <samp><span class="option">--extend-outfile</span></samp> increases the size without
+writing data to <var>outfile</var>, and may therefore be more efficient than
+<samp><span class="option">--preallocate</span></samp>. Partclone saves the size of the partition as the
+value of '<samp><span class="samp">current_pos</span></samp>' in the domain mapfile.
+
+     </p><p><a name="g_t_002d_002dretrim"></a><br></p></dd><dt><code>-M</code></dt><dt><code>--retrim</code></dt><dd>Mark all failed blocks inside the rescue domain as non-trimmed before
+beginning the rescue. The effect is similar to <samp><span class="option">--retry-passes=1</span></samp>,
+but the bad sectors are tried in a different order, making perhaps possible
+to rescue some of them.
+
+     <br></dd><dt><code>-n</code></dt><dt><code>--no-scrape</code></dt><dd>Skip the scraping phase. Avoids spending a lot of time trying to rescue the
+most difficult parts of the file.
+
+     <br></dd><dt><code>-N</code></dt><dt><code>--no-trim</code></dt><dd>Skip the trimming phase. Especially useful in the first parts of a
+multi-part rescue.
+
+     <br></dd><dt><code>-o </code><var>bytes</var></dt><dt><code>--output-position=</code><var>bytes</var></dt><dd>Starting position of the image of the rescue domain in <var>outfile</var>, in
+bytes. Defaults to <samp><span class="option">--input-position</span></samp>. The bytes below <var>bytes</var>
+aren't touched if they exist and truncation is not requested. Else they are
+set to 0.
+
+     <p><a name="g_t_002d_002dreopen_002don_002derror"></a><br></p></dd><dt><code>-O</code></dt><dt><code>--reopen-on-error</code></dt><dd>Close <var>infile</var> and then reopen it after every read error encountered. If
+<samp><span class="option">--min-read-rate</span></samp> is set, also close and reopen <var>infile</var> after
+every slow read encountered during the first two passes of the copying
+phase. Use this option if you notice a permanent drop in transfer rate after
+finding read errors or slow areas. But be warned that most probably the
+slowing-down is intentionally caused by the kernel in an attempt to increase
+the probability of reading data from the device. This option may also be
+needed to reset the error status of the input device when using the option
+<samp><span class="option">--continue-on-errno</span></samp>. See <a href="#g_t_002d_002dmin_002dread_002drate">--min-read-rate</a>, <a href="#g_t_002d_002dcontinue_002don_002derrno">--continue-on-errno</a>.
+
+     <br></dd><dt><code>-p</code></dt><dt><code>--preallocate</code></dt><dd>Preallocate space on disc for <var>outfile</var>. Only space for regular files
+can be preallocated. If preallocation succeeds, rescue will not fail due to
+lack of free space on disc. If ddrescue can't determine the size to
+preallocate, you may need to specify it with some combination of the options
+<samp><span class="option">--input-position</span></samp>, <samp><span class="option">--output-position</span></samp>, <samp><span class="option">--size</span></samp>, and
+<samp><span class="option">--domain-mapfile</span></samp>.
+
+     <br></dd><dt><code>-P[</code><var>lines</var><code>]</code></dt><dt><code>--data-preview[=</code><var>lines</var><code>]</code></dt><dd>Show <var>lines</var> lines of the latest data read in '<samp><span class="samp">16-byte&nbsp;hex&nbsp;+&nbsp;ASCII</span></samp>'<!-- /@w -->
+format. Valid values for <var>lines</var> range from 1 to 32. If <var>lines</var> is
+omitted, a default value of 3 is used.
+
+     <br></dd><dt><code>-q</code></dt><dt><code>--quiet</code></dt><dd>Quiet operation. Suppress all messages.
+
+     <br></dd><dt><code>-r </code><var>n</var></dt><dt><code>--retry-passes=</code><var>n</var></dt><dd>Exit after the given number of retry passes. Defaults to 0. -1 means
+infinity. Every bad sector is tried only once in each pass. The direction is
+reversed after each pass. To retry bad sectors detected on a previous run,
+you must specify a nonzero number of retry passes.
+
+     <p>A command like '<samp><span class="samp">ddrescue&nbsp;-f&nbsp;-r-1&nbsp;/dev/sdcard&nbsp;/dev/null&nbsp;mapfile</span></samp>'<!-- /@w --> can
+be used to read repeatedly until the device controller succeeds and remaps
+the bad sectors internally.
+
+     <br></p></dd><dt><code>-R</code></dt><dt><code>--reverse</code></dt><dd>Reverse the direction of all passes (copying, trimming, scraping, and
+retrying). Every pass that is normally run forwards is now run backwards,
+and vice versa. <samp><span class="option">-R</span></samp> does not modify the size of the blocks copied
+during each phase, just the order in which they are tried.
+
+     <br></dd><dt><code>-s </code><var>bytes</var></dt><dt><code>--size=</code><var>bytes</var></dt><dd>Maximum size of the rescue domain in bytes. It limits the amount of input
+data to be copied. -1 removes any previous size limit. If ddrescue can't
+determine the size of the input file, you may need to specify it with this
+option. Note that this option does not specify the size of the resulting
+<var>outfile</var>. For example, the following command creates an <var>outfile</var>
+300 bytes long, but only writes data on the last 200 bytes:
+
+  
+copied by dd, potentially losing
+data. Also dd may create an image larger than the original if the
+'<samp><span class="samp">sync</span></samp>' conversion and a block size larger than the sector size are
+specified.
+
+   </p><p>In the special case of reading CD-ROMs (but not DVDs), the specialized tool
+dvdisaster may be a better option than ddrescue for recovering data because
+dvdisaster can read and analyze raw CD sectors, which ddrescue can't.
+
+   </p><p>Recordable CD and DVD media keep their data only for a finite time
+(typically for some years). After that time, data loss develops slowly with
+read errors growing from the outer region towards the inside. It is a good
+idea to make two (or more) copies of every important CD-ROM/DVD you burn so
+that you can later recover them with ddrescue.
+
+   </p><p>If you have only one copy of a CD-ROM or DVD that fails when being copied,
+and if you have access to multiple optical media drives, you have a better
+chance of recovering the bad sectors since one drive may fail to read a
+particular sector, but another drive might be able to squeeze the data out
+of it, depending on the laser frequency and the sensitivity of the
+laser-sensor that reads the reflected laser light.
+
+</p><p class="noindent">Example 1: Rescue a CD-ROM in <samp><span class="file">/dev/cdrom</span></samp>.
+
+</p><pre class="example">     ddrescue -n -b2048 /dev/cdrom cdimage mapfile
+     ddrescue -d -r1 -b2048 /dev/cdrom cdimage mapfile
+       (if bad-sector size is zero, cdimage now contains a complete image
+        of the CD-ROM and you can write it to a blank CD-ROM)
+</pre>
+   <pre class="sp">
+</pre>
+Example 2: Rescue a CD-ROM in <samp><span class="file">/dev/cdrom</span></samp> from two copies.
+
+<pre class="example">     ddrescue -n -b2048 /dev/cdrom cdimage mapfile
+     ddrescue -d -b2048 /dev/cdrom cdimage mapfile
+       (insert second copy in the CD drive)
+     ddrescue -d -r1 -b2048 /dev/cdrom cdimage mapfile
+       (if bad-sector size is zero, cdimage now contains a complete image
+        of the CD-ROM and you can write it to a blank CD-ROM)
+</pre>
+   <pre class="sp">
+</pre>
+Example 3: Rescue a CD-ROM in <samp><span class="file">/dev/cdrom</span></samp> using two CD drives from two
+different computers, writing the image into an USB drive mounted on
+<samp><span class="file">/mnt/mem</span></samp>.
+
+<pre class="example">     ddrescue -n -b2048 /dev/cdrom /mnt/mem/cdimage /mnt/mem/mapfile
+     ddrescue -d -r1 -b2048 /dev/cdrom /mnt/mem/cdimage /mnt/mem/mapfile
+       (umount the USB drive and move both USB drive and CD-ROM to second
+        computer)
+     ddrescue -d -r1 -b2048 /dev/cdrom /mnt/mem/cdimage /mnt/mem/mapfile
+       (if bad-sector size is zero, /mnt/mem/cdimage now contains a complete
+        image of the CD-ROM and you can write it to a blank CD-ROM)
+</pre>
+   <pre class="sp">
+</pre>
+Example 4: Merge the partially recovered images of 3 identical DVDs using
+their mapfiles as domain mapfiles.
+
+<pre class="example">     ddrescue -m mapfile1 dvdimage1 dvdimage mapfile
+     ddrescue -m mapfile2 dvdimage2 dvdimage mapfile
+     ddrescue -m mapfile3 dvdimage3 dvdimage mapfile
+       (if bad-sector size is zero, dvdimage now contains a complete image
+        of the DVD and you can write it to a blank DVD)
+</pre>
+   <pre class="sp">
+</pre>
+<a name="lziprecover_002dexample"></a>Example 5: Recover a lzip compressed backup from two copies on CD-ROM with
+error-checked merging of copies.
+
+<pre class="example">     ddrescue -d -r1 -b2048 /dev/cdrom cdimage1 mapfile1
+     mount -t iso9660 -o loop,ro cdimage1 /mnt/cdimage
+     cp /mnt/cdimage/backup.tar.lz rescued1.tar.lz
+     umount /mnt/cdimage
+       (insert second copy in the CD drive)
+     ddrescue -d -r1 -b2048 /dev/cdrom cdimage2 mapfile2
+     mount -t iso9660 -o loop,ro cdimage2 /mnt/cdimage
+     cp /mnt/cdimage/backup.tar.lz rescued2.tar.lz
+     umount /mnt/cdimage
+     lziprecover -m -v -o backup.tar.lz rescued1.tar.lz rescued2.tar.lz
+       Input files merged successfully.
+     lziprecover -tv backup.tar.lz
+       backup.tar.lz: ok
+</pre>
+   <div class="node">
+<a name="Examples"></a>
+<p></p><hr>
+Next:&nbsp;<a rel="next" accesskey="n" href="#Direct-disc-access">Direct disc access</a>,
+Previous:&nbsp;<a rel="previous" accesskey="p" href="#Optical-media">Optical media</a>,
+Up:&nbsp;<a rel="up" accesskey="u" href="#Top">Top</a>
+
+</div>
+
+<h2 class="chapter">11 A small tutorial with examples</h2>
+
+<p><a name="index-examples-14"></a>
+This tutorial is for those already able to use the dd command. If you don't
+know what dd is, better search the net for some introductory material about
+dd and GNU ddrescue first.
+
+   </p><p>A failing drive tends to develop more and more errors as time passes. 
+Because of this, you should rescue the data from a drive as soon as you
+notice the first error. Be diligent because every time a physically damaged
+drive powers up and is able to output some data, it may be the very last
+time that it ever will.
+
+   </p><p>You should make a copy of the failing drive with ddrescue, and then try to
+repair the copy. If your data are really important, use the first copy as a
+master for a second copy, and try to repair the second copy. If something
+goes wrong, you have the master intact to try again.
+
+   </p><p>If you are trying to rescue a whole partition, first repair the copy with
+e2fsck or some other tool appropriate for the type of partition you are
+trying to rescue, then mount the repaired copy somewhere and try to recover
+the files in it.
+
+   </p><p>If the drive is so damaged that the file system in the rescued partition
+can't be repaired or mounted, you will have to browse the rescued data with
+an hex editor and extract the desired parts by hand, or use a file recovery
+tool like photorec.
+
+   </p><p>If the partition table is damaged, you may try to rescue the whole disc,
+then try to repair the partition table and the partitions on the copy.
+
+   </p><p>If the damaged drive is not listed in <samp><span class="file">/dev</span></samp>, then you cannot rescue it. 
+At least not with ddrescue.
+
+   </p><p>See <a href="#Optical-media">Optical media</a>, for rescue examples of CD-ROMs and DVDs.
+
+   </p><pre class="sp">
+</pre>
+Example 1: Fully automatic rescue of a whole disc with two ext2 partitions
+in <samp><span class="file">/dev/sda</span></samp> to <samp><span class="file">/dev/sdb</span></samp>.<br>
+Note: you don't need to partition <samp><span class="file">/dev/sdb</span></samp> beforehand, but if the
+partition table on <samp><span class="file">/dev/sda</span></samp> is damaged, you'll need to recreate it
+somehow on <samp><span class="file">/dev/sdb</span></samp>.
+
+<pre class="example">     ddrescue -f -r3 /dev/sda /dev/sdb mapfile
+     fdisk /dev/sdb
+     e2fsck -v -f /dev/sdb1
+     e2fsck -v -f /dev/sdb2
+</pre>
+   <pre class="sp">
+</pre>
+Example 2: Rescue an ext2 partition in <samp><span class="file">/dev/sda2</span></samp> to <samp><span class="file">/dev/sdb2</span></samp>.<br>
+Note: you need to create the partition sdb2 with fdisk first. sdb2 should be
+of appropriate type and size.
+
+<pre class="example">     ddrescue -f -n /dev/sda2 /dev/sdb2 mapfile
+     ddrescue -d -f -r3 /dev/sda2 /dev/sdb2 mapfile
+     e2fsck -v -f /dev/sdb2
+     mount -t ext2 -o ro /dev/sdb2 /mnt
+       (read rescued files from /mnt)
+</pre>
+   <pre class="sp">
+</pre>
+Example 3: While rescuing the whole drive <samp><span class="file">/dev/sda</span></samp> to
+<samp><span class="file">/dev/sdb</span></samp>, <samp><span class="file">/dev/sda</span></samp> freezes up at position 12345678.
+
+<pre class="example">     ddrescue -f /dev/sda /dev/sdb mapfile         # /dev/sda freezes here
+       (restart /dev/sda or reboot computer)
+       (restart copy at a safe distance from the troubled sector)
+     ddrescue -f -i 12350000 /dev/sda /dev/sdb mapfile
+       (then copy backwards down to the troubled sector)
+     ddrescue -f -R /dev/sda /dev/sdb mapfile
+</pre>
+   <pre class="sp">
+</pre>
+Example 4: While
+e[=</code><var>type</var><code>]</code></dt><dd>Complete a synthetic (user fabricated) <var>mapfile</var> by filling the gaps
+with blocks of type <var>type</var>, and write the completed mapfile to standard
+output. <var>type</var> is one of the block status characters defined in the
+chapter Mapfile structure (see <a href="#Mapfile-structure">Mapfile structure</a>). If <var>type</var> is not
+specified, the gaps are filled with non-tried blocks. All gaps in
+<var>mapfile</var> are filled. Domain options are ignored.
+
+     <br></dd><dt><code>-d</code></dt><dt><code>--delete-if-done</code></dt><dd>Delete the given <var>mapfile</var> if all the blocks in the rescue domain have
+been successfully recovered. The exit status is 0 if <var>mapfile</var> could be
+deleted, 1 otherwise. If the mapfile is read from standard input, behave
+like <samp><span class="option">--done-status</span></samp>. (There is nothing to delete).
+
+     <br></dd><dt><code>-D</code></dt><dt><code>--done-status</code></dt><dd>Test if all the blocks in the rescue domain have been successfully recovered. 
+The exit status is 0 if all tested blocks are finished, 1 otherwise.
+
+     <br></dd><dt><code>-f</code></dt><dt><code>--force</code></dt><dd>Force overwrite of <var>mapfile</var>.
+
+     <br></dd><dt><code>-F </code><var>name</var></dt><dt><code>--format=</code><var>name</var></dt><dd>Select the input format for <samp><span class="option">--create-mapfile</span></samp>, or the output format
+for <samp><span class="option">--list-blocks</span></samp>. The valid names are '<samp><span class="samp">list</span></samp>', '<samp><span class="samp">bitmap</span></samp>',
+'<samp><span class="samp">bitmap-be</span></samp>' (big endian), and '<samp><span class="samp">bitmap-le</span></samp>' (little endian). Plain
+'<samp><span class="samp">bitmap</span></samp>' is equivalent to '<samp><span class="samp">bitmap-le</span></samp>'. The default format is
+'<samp><span class="samp">list</span></samp>' (a list of block numbers). In a big endian bitmap the first
+block is represented by the most significant bit of the first byte. In a
+little endian bitmap the first block is represented by the least significant
+bit of the first byte.
+
+     <br></dd><dt><code>-i </code><var>bytes</var></dt><dt><code>--input-position=</code><var>bytes</var></dt><dd>Starting position of the rescue domain, in bytes. Defaults to 0. It refers
+to a position in the original <var>infile</var>.
+
+     <br></dd><dt><code>-l </code><var>types</var></dt><dt><code>--list-blocks=</code><var>types</var></dt><dd>By default print on standard output the sector numbers of the blocks
+specified as any of <var>types</var> in <var>mapfile</var> and included in the rescue
+domain. The list format is one sector number per line in decimal, like the
+output of the program '<samp><span class="samp">badblocks</span></samp>', so that it can be used as input for
+e2fsck or other similar filesystem repairing tool.
+
+     <p>If a bitmap <samp><span class="option">--format</span></samp> is specified, write to standard output a
+bitmap of the endianness chosen, with ones for the sectors specified and
+zeros for sectors from other block types. The bits set to 1 in the bitmap
+should be equivalent to the list of blocks.
+
+     </p><p><var>types</var> contains one or more of the block status characters defined in
+the chapter Mapfile structure (see <a href="#Mapfile-structure">Mapfile structure</a>). If the output
+numbers or bits are being created displaced from their position in the input
+domain, the offset between <samp><span class="option">-i</span></samp> and <samp><span class="option">-o</span></samp> must be a multiple of
+the block size. In this case, remember to specify <samp><span class="option">-o</span></samp> because it
+defaults to the same value given to <samp><span class="option">-i</span></samp>, producing a default offset
+of 0.
+
+     </p><p>A sector is listed (or set to 1 in bitmap output) if selected, even
+partially. (The positions and sizes of the mapfile blocks are not required
+to be multiples of the sector size).
+
+     <br></p></dd><dt><code>-L</code></dt><dt><code>--loose-domain</code></dt><dd>Accept an incomplete synthetic (user fabricated) domain mapfile or
+compare-as-domain mapfile, and fill the gaps in the list of data blocks with
+non-tried blocks. The blocks in the mapfile may be unordered, may overlap
+other blocks of the same status, and don't need to be contiguous. This
+option allows making quick edits to a mapfile without all the size
+calculations involved in making all data blocks contiguous again.
+
+     <br></dd><dt><code>-m </code><var>file</var></dt><dt><code>--domain-mapfile=</code><var>file</var></dt><dd>Restrict the rescue domain to the blocks marked as finished in the mapfile
+<var>file</var>.
+
+     <br></dd><dt><code>-n</code></dt><dt><code>--invert-mapfile</code></dt><dd>Invert the types of the blocks in <var>mapfile</var> which are included in the
+rescue domain, and write the resulting mapfile to standard output. Finished
+blocks ('<samp><span class="samp">+</span></samp>') are changed to bad-sector ('<samp><span class="samp">-</span></samp>'), all other types are
+changed to finished. <samp><span class="option">--invert-mapfile</span></samp> is equivalent to
+<samp><span class="option">--change-types=?*/-+,++++-</span></samp>
+
+     <br></dd><dt><code>-o </code><var>bytes</var></dt><dt><code>--output-position=</code><var>bytes</var></dt><dd>Starting position of the image of the rescue domain in the original
+<var>outfile</var>, in bytes. It is used by the options <samp><span class="option">--create-mapfile</span></samp>,
+<samp><span class="option">--list-blocks</span></samp>, and <samp><span class="option">--shift</span></samp>. Defaults to
+<samp><span class="option">--input-position</span></samp>.
+
+     <br></dd><dt><code>-p </code><var>file</var></dt><dt><code>--compare-mapfile=</code><var>file</var></dt><dd>Compare the types of the blocks included in the rescue domain. The exit
+status is 0 if all the blocks tested are the same in both <var>file</var> and
+<var>mapfile</var>, 1 otherwise.
+
+     <br></dd><dt><code>-P </code><var>file</var></dt><dt><code>--compare-as-domain=</code><var>file</var></dt><dd>Compare only the blocks marked as finished in the rescue domain. The exit
+status is 0 if all the blocks tested are the same in both <var>file</var> and
+<var>mapfile</var>, 1 otherwise. Two files comparing equal with this option are
+equivalent when used as domain mapfiles.
+
+     <br></dd><dt><code>-q</code></dt><dt><code>--quiet</code></dt><dd>Quiet operation. Suppress all messages.
+
+     <br></dd><dt><code>-s </code><var>bytes</var></dt><dt><code>--size=</code><var>bytes</var></dt><dd>Maximum size of the rescue domain in bytes. It refers to a size in the
+original <var>infile</var>. -1 removes any previous size limit.
+
+     <br></dd><dt><code>-t</code></dt><dt><code>--show-status</code></dt><dd>Print a summary of the contents of each <var>mapfile</var> to the standard
+output. This option allows more than one <var>mapfile</var>. If the domain
+setting options are used, the summary can be restricted to one or several
+parts of <var>mapfile</var>.
+
+     <br></dd><dt><code>-v</code></dt><dt><code>--verbose</code></dt><dd>Verbose mode. Further -v's (up to 4) increase the verbosity level.
+
+     <br></dd><dt><code>-x </code><var>file</var></dt><dt><code>--xor-mapfile=</code><var>file</var></dt><dd>Perform a logical XOR (exclusive OR) operation between the finished blocks
+in <var>file</var> and those in <var>mapfile</var>, and write the resulting mapfile to
+standard output. In other words, in the resulting mapfile a block is only
+shown as finished if it was finished in either of the two input mapfiles but
+not in both.
+
+     <br></dd><dt><code>-y </code><var>file</var></dt><dt><code>--and-mapfile=</code><var>file</var></dt><dd>Perform a logical AND operation between the finished blocks in <var>file</var>
+and those in <var>mapfile</var>, and write the re

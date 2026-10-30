@@ -1,0 +1,63 @@
+<title>Plesk Obsidian 18.0.70</title>
+<img class="brand__logo" src="/cp/theme/images/logos/plesk/logo.svg" alt="Plesk Obsidian 18.0.70">
+<span class="brand__edition">web host edition</span>
+<form class="pul-form login-page__form" method="post" id="form-login">
+  <div id="loginSection">
+    <div class="pul-section-item pul-section-item--vertical pul-form-field pul-form-field-text">
+      <div class="pul-section-item__title">
+        <div class="pul-form-field__label"><label for="login_name">Username</label></div>
+      </div>
+      <div class="pul-section-item__value">
+        <div><span class="pul-input pul-input--size-fill pul-form-field-text__input"><input type="text" class="pul-input__input" id="login_name" name="login_name" aria-invalid="false" value=""></span></div>
+      </div>
+    </div>
+    <div class="pul-section-item pul-section-item--vertical pul-form-field pul-form-field-password">
+      <div class="pul-section-item__title">
+        <div class="pul-form-field__label"><label for="passwd">Password</label></div>
+      </div>
+      <div class="pul-section-item__value">
+        <div>
+          <div class="pul-form-field-password__control pul-form-field-password__control--fill">
+            <div class="pul-form-field-password__field pul-form-field-password__field--fill">
+              <span class="pul-input pul-input--size-fill pul-input--affix pul-form-field-password__input">
+                <input type="password" class="pul-input__input" id="passwd" name="passwd" aria-invalid="false" value="">
+                <span class="pul-input__suffix">
+                  <button class="pul-button pul-button--ghost pul-button--empty pul-form-field-password__button--show" type="button" aria-labelledby="tooltip-0">
+                    <span class="pul-button__inner">
+                      <span class="pul-icon pul-icon--size-16 pul-button__icon" aria-hidden="true">
+                        <svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#eye-closed:16"></use></svg>
+                      </span>
+                      <span></span>
+                    </span>
+                  </button>
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <input type="hidden" name="locale_id" value="default">
+  </div>
+  <div class="pul-section pul-section--vertical pul-form__footer">
+    <div>
+      <div class="pul-section-item pul-section-item--vertical pul-form-field">
+        <div class="pul-section-item__title">
+          <div class="pul-form-field__label"><label></label></div>
+        </div>
+        <div class="pul-section-item__value">
+          <div>
+            <button class="pul-button pul-button--lg pul-button--primary pul-button--fill login-page__login-button" type="button" name="send" data-action="log-in">
+              <span class="pul-button__inner"><span>Log in</span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <input type="image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAUEBAAAACwAAAAAAQABAAACAkQBADs=" style="border: 0px; height: 0px; width: 0px; position: absolute;">
+</form>
+<a href="https://docs.plesk.com/en-US/obsidian/cookies" target="_blank" class="pul-link cookie-policy-info__link" rel="noopener noreferrer">Cookies collect information<span class="pul-icon pul-link__external-icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#arrow-diagonal-out:16"></use></svg></span></a>
+<a href="https://support.plesk.com/hc/en-us/articles/12377667582743-How-to-log-in-to-Plesk-" target="_blank" data-action="open-how-to" class="pul-action__content"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#question-mark-circle:16"></use></svg></span>What username and password to use?</a>
+<a href="/get_password.php" data-action="reset-password" class="pul-action__content" tabindex="0" role="button"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#lock-closed:16"></use></svg></span>Forgot your password?</a>
+<a data-action="open-cookies-policy" class="pul-action__content" href="/login_up.php?modals[cookie-policy-preferences]=true"><span class="pul-icon pul-icon--size-16 pul-action__icon" aria-hidden="true"><svg focusable="false"><use href="/ui-library/images/symbols.svg?5310351284e83529c337#globe:16"></use></svg></span>Cookies policy in Plesk</a>

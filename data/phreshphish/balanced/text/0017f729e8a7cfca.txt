@@ -1,0 +1,29 @@
+<title>Single Sign-On</title>
+<img _ngcontent-lkb-c33="" alt="" class="sign-on-logo" src="../assets/logo?organizationName=belldata">
+<div _ngcontent-lkb-c33="" class="sign-on-intro">Sign on to continue to <span class="bold-text break-all">BETiS4</span></div>
+<form _ngcontent-lkb-c33="" novalidate="" id="username-realm-form" autocomplete="off" focusfirstfield="" focusfirstinvalidfield="" class="ng-untouched ng-pristine ng-invalid">
+  <div _ngcontent-lkb-c33="" class="form-field">
+    <label _ngcontent-lkb-c33="" for="rawUsername" class="input-label">User name</label>
+    <input _ngcontent-lkb-c33="" autocomplete="off" formcontrolname="rawUsername" id="rawUsername" maxlength="64" required="" type="text" class="input-text-field ng-untouched ng-pristine ng-invalid">
+  </div>
+  <div _ngcontent-lkb-c33="" class="form-field">
+    <label _ngcontent-lkb-c33="" for="realm" class="input-label">Realm</label>
+    <sso-custom-select _ngcontent-lkb-c33="" formcontrolname="realmDisplayName" id="realm" selectedvalue="realmDisplayName" _nghost-lkb-c32="" class="ng-untouched ng-pristine ng-valid">
+      <div _ngcontent-lkb-c32="" class="select-container">
+        <div _ngcontent-lkb-c32="" tabindex="-1" class="input-container">
+          <input _ngcontent-lkb-c32="" autocomplete="off" readonly="" type="text" placeholder="belldata" id="realm">
+          <span _ngcontent-lkb-c32="" class="arrow-down-font">▼</span>
+        </div>
+      </div>
+    </sso-custom-select>
+  </div>
+  <div _ngcontent-lkb-c33="" class="mt-half flex-space-between-contents">
+    <button _ngcontent-lkb-c33="" type="submit" class="btn btn-primary">
+      <span _ngcontent-lkb-c33="">Continue</span>
+    </button>
+  </div>
+</form>
+<div _ngcontent-lkb-c27="" id="copyright-text" class="float-left inline-block">
+  <span _ngcontent-lkb-c27="" class="inline-block"><span _ngcontent-lkb-c27="" style="font-weight: bold;">©</span><span _ngcontent-lkb-c27="" class="corporation">International Systems Research Co.</span></span><span _ngcontent-lkb-c27="" class="cg-nowrap">2008-2025 - All rights reserved</span>
+</div>
+<img _ngcontent-lkb-c27="" alt="" src="assets/images/cloudgateuno.svg">

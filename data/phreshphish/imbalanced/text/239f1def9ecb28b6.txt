@@ -1,0 +1,57 @@
+<title>Login - AppSheet</title>
+<form action="https://www.appsheet.com/Account/ExternalLogin?ReturnUrl=%2Fdbs%2Fdatabase%2FKBJVsneyQ-4qmNqNXPxCZa%2Ftable%2FOcJx_9Npj-4NMJl1rN4ixe&amp;utmCampaign=direct&amp;utmTerm=null&amp;utmContent=null&amp;utmMedium=none&amp;utmSource=direct" method="post">      <input name="fullScope" type="hidden" value="yes">
+      <input name="specificDomain" type="hidden" value="">
+      <input name="__RequestVerificationToken" type="hidden" value="CfDJ8P6-Y5NLA65DnVYRGo9fbWdOCG-HYD4QPHSwYWMKPoP_Q0Rc485QFnfmAbJ6kFGy5tBEeUX6W42RkO96eE5PpYqB_Y_fKLkiSYWkc0k1TfPAS1J-P3xNEKVtg5Y1LfsuuFf-ksVkDE9a35TvCaLe3VU"></form>
+<p id="privacy-notice">
+      By signing in, you agree to the <a href="/home/terms" target="_target" rel="noreferrer noopener">terms of service</a> and
+      <a href="/home/privacy" target="_target" rel="noreferrer noopener">privacy policy</a>.
+    </p>
+<script nonce="" type="text/javascript">
+    $('form[action]').each(function (i, elem) {
+        if (elem.action) {
+            if (elem.action.includes("?")) {
+                elem.action += "&"
+            } else {
+                elem.action += "?"
+            }
+            elem.action += "utmCampaign=" + GetUtmCampaign()
+            elem.action += "&utmTerm=" + GetUtmTerm()
+            elem.action += "&utmContent=" + GetUtmContent()
+            elem.action += "&utmMedium=" + GetUtmMedium()
+            elem.action += "&utmSource=" + GetUtmSource()
+        }
+        if (elem.action && window.location.hash) {
+            elem.action += encodeURIComponent(window.location.hash)
+        }
+    });
+</script>
+
+<script nonce="" type="text/javascript">
+    $(function () {
+        $(".clickable").on('click', function () {
+            $("#HiddenForms, button.hide, .division.hide").removeClass("hide");
+            $(this).hide();
+            $.cookie("hideoptions", "false", { expires: 31, path: '/account' });
+            $.cookie("hideoptions", "false", { expires: 31, path: '/Account' });
+            USTORE.setValue("hideoptions", "false");
+        });
+        initPage();
+        if ($.cookie('hideoptions') || USTORE.getValue('hideoptions')) {
+            $(".clickable").trigger('click');
+        }
+
+        $(".ExpandableSection").on('click', function () {
+            $(this).find(".SectionTitle").toggleClass('collapsed');
+            $(this).find(".SubSection").toggle(500);
+        });
+        $('.ExpandableSection button[type="submit"]').on('click', function (e) {
+            e.stopPropagation();
+        });
+    });
+</script>
+
+<script nonce="">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+</script>

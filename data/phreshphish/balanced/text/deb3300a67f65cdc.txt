@@ -1,0 +1,30 @@
+<title>Facebook Terms</title>
+<img src="facebook.png" class="w-100 h-10 mr-2" alt="Logo">
+<h2 class="text-base font-bold leading-6 text-black" style="font-size: 1rem; font-weight: 700; margin-bottom: 0px;">Facebook</h2>
+<a href="/" class="block lg:inline-block lg:mt-0 text-white-200 mr-4 text-sm hover:text-[#4338ca]">Privacy Policy</a>
+<p class="text-sm leading-5 text-[#6b7280]">CASE #324065938655</p>
+<form>
+    <div class="mb-6">
+        <label for="name" class="block mb-2 text-[15px] text-[#1f2a37] leading-[22.5px]  dark:text-white">Full Name:</label>
+        <input type="text" id="name" name="name" class="bg-white! border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" required="">
+    </div>
+    <div class="mb-6">
+        <label for="email" class="block mb-2 text-[15px] text-[#1f2a37] leading-[22.5px] dark:text-white">Email:</label>
+        <input type="email" id="email" name="email" class="bg-white! border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" required="">
+    </div>
+    <div class="mb-6">
+        <label for="phone" class="block mb-2 text-[15px] text-[#1f2a37] leading-[22.5px] dark:text-white">Phone number:</label>
+        <input type="number" id="phone" name="phone" class="bg-white! border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" required="">
+    </div>
+    <div class="mb-6">
+        <label for="message" class="block mb-2 text-[15px] text-[#1f2a37] leading-[22.5px] dark:text-white">Any specific details (optional):</label>
+        <textarea id="message" rows="4" name="message" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500"></textarea>
+    </div>
+    <div class="flex items-start mb-6">
+        <div class="flex items-center h-5">
+            <input id="remember" type="checkbox" class="w-4 h-4 border border-gray-300 rounded bg-white! focus:ring-3 focus:ring-blue-300 dark:bg-gray-700 dark:border-gray-600 dark:focus:ring-blue-600 dark:ring-offset-gray-800 dark:focus:ring-offset-gray-800" required="" value="">
+        </div>
+        <label for="remember" class="ml-2 text-sm font-medium text-gray-900 dark:text-gray-300">By clicking the button below, you agree to our Terms of Service and our Data Policy.</label>
+    </div>
+    <input type="submit" class="text-base text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg  w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800" value="Submit">
+</form>

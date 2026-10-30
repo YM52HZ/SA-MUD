@@ -1,0 +1,54 @@
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-NSFHFJ28"></script>
+    <script type="text/javascript" src="/Account/ruxitagentjs_ICANVfqru_10317250630095842.js" data-dtconfig="rid=RID_-1708974602|rpid=705403102|domain=premera.com|reportUrl=/Account/rb_bf20735ddj|app=3b2b848a3fd76f3e|cuc=cokfkd6g|owasp=1|mel=100000|featureHash=ICANVfqru|dpvc=1|lastModification=1753969676050|tp=500,50,0|rdnt=1|uxrgce=1|srbbv=2|agentUri=/Account/ruxitagentjs_ICANVfqru_10317250630095842.js"></script>
+    <title>Log In</title>
+    <script type="text/javascript" src="/Account/Scripts/jquery-1.8.2.min.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery"></script>
+    <script type="text/javascript" src="/Account/Scripts/app/accountCore.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="app/accountCore"></script>
+    <script type="text/javascript" src="/Account/Scripts/respond.min.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="respond"></script>
+    <script type="text/javascript" src="/Account/Scripts/bootstrap.min.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="bootstrap"></script>
+    <script type="text/javascript" src="/Account/Scripts/jquery.validate.min.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery-validation"></script>
+    <script type="text/javascript" src="/Account/Scripts/jquery.validate.unobtrusive.min.js" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="jquery-validation-unobtrusive"></script>
+</head>
+<body>
+    <form action="https://account.premera.com/siteminderagent/forms/login.fcc?SMType=33554433&amp;SMRealmoid=06-29cd7234-fa6e-4b74-82ff-192a8c906ea4&amp;SMGuid=&amp;SMAuthReason=0&amp;SMMethod=GET&amp;SMAgentName=&amp;Target=https%3a%2f%2faccount.premera.com%2fAccount%2fpremera%2fUser%2fAccount%2fEdit" autocomplete="off" id="loginForm" method="post" novalidate="novalidate">
+        <input name="__RequestVerificationToken" type="hidden" value="xTdGYZ2_2ivP0SBArk_tRke2GMB6vs0hM9wYdDCD5JJ2v3b7rgMfxbCjwIMxXX2w_2Ov-GStP9BuQZgDQlC0ZWcCz8A1">
+        <div class="row-fluid">
+            <div class="span6">
+                <label for="User">User ID</label>
+                <input class="span12" data-val="true" data-val-required="User ID is required." id="User" maxlength="30" name="User" required="required" type="text" value="">
+            </div>
+        </div>
+        <div class="row-fluid">
+            <div class="span6">
+                <label for="Password">Password</label>
+                <input class="span12" data-val="true" data-val-required="Password is required." id="Password" maxlength="30" name="Password" required="required" type="password">
+            </div>
+        </div>
+        <div class="row-fluid">
+            <div class="span12">
+                <input type="submit" class="btn" id="submitButton" value="Secure Log In">
+            </div>
+        </div>
+    </form>
+    <footer id="footer">
+        <div class="container-fluid">
+            <div class="row-fluid">
+                <div class="span12">
+                    <p>
+                        <text>
+                            Terms &amp; Conditions for <a target="_blank" href="https://www.premera.com/ak/visitor/terms-and-conditions/">Alaska</a> or <a target="_blank" href="https://www.premera.com/wa/visitor/terms-and-conditions/">Washington and other states</a>.
+                        </text>
+                        |
+                        <text>
+                            Privacy Practices for <a target="_blank" href="https://www.premera.com/ak/visitor/privacy-policy/">Alaska</a> or <a target="_blank" href="https://www.premera.com/wa/visitor/privacy-policy/">Washington and other states</a>.
+                        </text>
+                        |
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>

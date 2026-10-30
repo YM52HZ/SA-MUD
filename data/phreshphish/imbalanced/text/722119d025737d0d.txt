@@ -1,0 +1,393 @@
+<html class="no-js modern" lang="en" xmlns="http://www.w3.org/1999/xhtml" style="height: 100%;"><!--<![endif]--><head>
+        <!-- Google tag (gtag.js) -->
+        <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/07cvpCr3Xe3g2ttJNUkC6W0J/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-TG5g5Dk43Fs+5i/7xL9a4bBQ4Pg/EAutBT8nLaRiYl1GoFPQDxyCkJYzTQEw2Njo" nonce=""></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-99YV61QD2T&amp;cx=c&amp;gtm=457e5881za200zb9123148041&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105033763~105033765~105103161~105103163~105231383~105231385" nonce=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-55270915-2&amp;cx=c&amp;gtm=45je5881v9123148041za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105033766~105033768~105103161~105103163~105231383~105231385" nonce=""></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-C84ME5J32D" nonce=""></script>
+        <script nonce="">
+            window.dataLayer = window.dataLayer || [];
+            gtag('set', 'cookie_flags', 'Secure');
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+
+                    gtag('config', 'G-C84ME5J32D');
+                
+                    gtag('config', 'UA-55270915-2');
+                        </script>
+  
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <title>MyMeter</title>
+    <meta name="author" content="Accelerated Innovations LLC">
+    <meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1.0">
+
+            <link rel="manifest" href="/skins/default/manifest.json">
+        <meta name="apple-itunes-app" content="app-id=498509750">
+    
+    <link rel="stylesheet" href="/dist/css/Bootstrap.min.css?v=CPckXqxNG9Lwrsqp3dBLuZ0sc-Y">
+
+    <link rel="stylesheet" href="/dist/css/Summernote.min.css?v=rXEiAwv2XC5DmvJtA7n6abcDoDg">
+    <link rel="stylesheet" href="/dist/css/IonRangeSlider.min.css?v=KfxcrFJ-phsqDX5NkGMpknV0zSs">
+    <link rel="stylesheet" href="/dist/css/all.min.css?v=R28Aqgn8_6vPYr1991EJDZfjw8c">
+
+    <link href="/Resource/Less?name=consumer" rel="stylesheet">
+
+
+    <!--[if lt IE 11]>
+        <script src="~/dist/js/jquerybackwardscompatible.min.js"></script>
+    <![endif]-->
+    <!--[if gte IE 11]><!-->
+    <script src="/dist/js/jquery.min.js?v=ftNYaOzfA-XtFv8iugX65mL5eRc" nonce=""></script>
+    <!--<![endif]-->
+    <script src="/dist/js/jqueryvalidation.min.js?v=Ii1Jjf6FqBUA4fTaLR5ieyY3I4U" nonce=""></script>
+    <script src="/dist/js/JavascriptBackwardsCompatible.min.js?v=p5RjK1eWFiDdjjyFauWkMpI4WL4" nonce=""></script>
+    <script src="/dist/js/BaseJs.min.js?v=aWCe15lFsOOb27XydBXc8KOXTJ8" nonce=""></script>
+
+
+    <script type="text/javascript" nonce="">
+        window.appPath = '';
+    </script>
+
+    
+
+        <link rel="icon" href="https://mymeter-skins.s3.us-west-2.amazonaws.com/289/favicon.png">
+
+    <link href="/Content/ej2/material.css" rel="stylesheet">
+
+    <script src="/Scripts/ej2/ej2.min.js" nonce=""></script>
+
+    
+    <script type="text/javascript" nonce="">
+
+        //if query string contains a key equal to the supplied value it returns the value otherwise true
+        function queryString(ji) {
+            var hu = window.location.search.substring(1).split("&");
+            for (var i = 0; i < hu.length; i++) {
+                var ft = hu[i].split("=");
+                if (ft[0] == ji) {
+                    return ft[1] || true;
+                }
+            }
+            return false;
+        }
+
+        function showUVWidgetFromSupportQuery(showWidget) {
+            if (showWidget) {
+                if (typeof (window['UserVoice']) == 'undefined') {
+                    var timer = setInterval(function () {
+                        if (typeof (window['UserVoice']) != 'undefined') {
+                            window.UserVoice.showPopupWidget();
+                            if ($(".uvOverlay1").length > 0) {
+                                clearInterval(timer);
+                            }
+                        }
+                    }, 25);
+                } else {
+                    window.UserVoice.showPopupWidget();
+                }
+            }
+        }
+
+        $(document).ready(function () {
+            //add autocomplete attribute set to off on text and email fields
+            $("input[type='text'],input[type='email']").each(function () {
+                $(this).attr("autocomplete", "off");
+            });
+
+            //show uv widget of query string contains 'support'
+            showUVWidgetFromSupportQuery(queryString('support'));
+        });
+
+        $(document).on("click", "#confirmation, #close", function () {
+            $("#accountInformation").hide();
+        });
+
+        $(document).on("click", ".toggleForgotPassword", function () {
+            processAjax({
+                'url': '/Home/ClearForgotPasswordDetails',
+                "loadingContainer": "#accountInformation",
+                'success': function() {
+                    $('#accountInformation input[type=text]').removeClass('input-validation-error');$('#accountInformation input[type=text],input[type=email]').attr('autocomplete', 'off');
+                    bootstrap.Modal.getOrCreateInstance($('#PasswordResetModal')).show();
+                }
+            });
+        });
+
+        $(document).on('click', '.registrationBtn', function (evt) {
+            evt.preventDefault();
+            if ($("#requiredTerms").prop("checked") == false) {
+                $(".uncheckedBox").text("Check box to continue");
+                return false;
+            }
+
+            $('.generalRegistrationError .field-validation-error').empty();
+
+            var form = $('#registration');
+            if (form.valid()) {
+                processAjax({
+                    'url': '/Home/Register',
+                    'data': form.serialize(),
+                    "loadingContainer": "#signup", lock: true,
+                    'success': function(data) {
+                        if (data != null && data.ErrorArray != null) {
+                            $('.registerUsingExternalSystem').text('');
+                            $('#registration').validate().showErrors(data.ErrorArray);
+                            $('#Password').val(''); $('#ConfirmPassword').val('');
+                        }
+                    }
+                });
+
+            }
+            else {
+                $('#Password').val('');
+                $('#ConfirmPassword').val('');
+            }
+        });
+        $(document).on('click', '#requiredTerms', function (evt) {
+            if ($("#requiredTerms").prop("checked") == true) {
+                $(".uncheckedBox").text("");
+            }
+        });
+        $(document).on('submit', '.loginMain form', function (evt) {
+            evt.preventDefault();
+            var form = $('.loginMain form');
+            if (form.valid()) {
+                processAjax({ 
+                    'url': '/Home/Login', 'data': form.serialize(), 
+                    "loadingContainer": ".loginMain", lock: true,
+                    "success": function(data) {
+                        if (data != null) {
+                            if (data.LoginErrorMessage != null) {
+                                var errorArray = {};
+                                errorArray['LoginErrorMessage'] = data.LoginErrorMessage;
+                                $('.loginMain form').validate().showErrors(errorArray);
+                                $('#LoginPassword').val('');
+                                $('#LoginEmail').attr('placeholder','');
+                            }
+                            if (data.SecretQuestionError != null) {
+             
+rivacy-policy/">Terms of Service &amp; Privacy Policy</a></li>
+
+                </ul>
+                <div class="translateAndVersion">
+                    <div id="google_translate_element"><div class="skiptranslate goog-te-gadget" dir="ltr" style=""><div id=":0.targetLanguage" style="white-space: nowrap;" class="goog-te-gadget-simple"><img src="https://www.google.com/images/cleardot.gif" class="goog-te-gadget-icon" alt="Google Translate" style="background-image: url(&quot;https://translate.googleapis.com/translate_static/img/te_ctrl3.gif&quot;); background-position: -65px 0px;"><span style="vertical-align: middle;"><a aria-haspopup="true" class="VIpgJd-ZVi9od-xl07Ob-lTBxed" href="#"><span>Select Language</span><img src="https://www.google.com/images/cleardot.gif" alt="" width="1" height="1"><span style="border-left: 1px solid rgb(187, 187, 187);">​</span><img src="https://www.google.com/images/cleardot.gif" alt="" width="1" height="1"><span style="color: rgb(118, 118, 118);" aria-hidden="true">▼</span></a></span></div></div></div>
+                    <span class="mainLogo">v9.5.1.3 Powered By: <span>My Meter</span></span>
+                    <script type="text/javascript" nonce="">
+                        function googleTranslateElementInit() {
+                            new google.translate.TranslateElement({ pageLanguage: 'en', includedLanguages: 'ar,bn,de,es,fr,hi,id,ja,ko,pa,pt,ru,vi,zh-CN', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+
+                            // modify google translate widget for ada compliance
+                            $('img.goog-te-gadget-icon').attr('alt', 'Google Translate');
+                            $('div#goog-gt-tt div.logo img').attr('alt', 'translate');
+                            $('div#goog-gt-tt .original-text').css('text-align', 'left');
+                            $('.goog-te-gadget-simple .goog-te-menu-value span').css('color', '#000000');
+                            $('.goog-te-combo').attr('aria-label', 'google translate languages');
+                            $('svg.goog-te-spinner').attr('title', 'Google Translate Spinner');
+                            $('iframe.goog-te-menu-frame').removeAttr('frameborder');
+                            $('#goog-gt-votingInputSrcLang').attr('aria-label', 'sl');
+                            $('#goog-gt-votingInputTrgLang').attr('aria-label', 'tl');
+                            $('#goog-gt-votingInputSrcText').attr('aria-label', 'query');
+                            $('#goog-gt-votingInputTrgText').attr('aria-label', 'gtrans');
+                            $('#goog-gt-votingInputVote').attr('aria-label', 'vote');
+                        }
+                    </script>
+                    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" nonce=""></script>
+                </div>
+            </div>
+            
+
+        </footer>
+
+    <div id="FeedbackModalPlacholder"></div>
+    
+<div id="PrivacyModal" class="modal fade">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Privacy Policy</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">               
+                
+                <p>© 2016 Accelerated Innovations, LLC All rights reserved.</p>
+                
+                <p>The trademarks or service marks displayed herein are the sole property of their respective entity or licensee and may be used only with permission of the entity including but not limited to the Teams, Leagues and Organizations noted herein, MyMeter, and Accelerated Innovations, LLC.</p>
+                
+                <p>Use of the Website signifies your agreement to the Terms of Use and Privacy Policy</p>
+                
+                <p>Terms of Use</p>
+                
+                <ol>
+                    <li>GENERAL</li>
+                </ol>
+                
+                <p>Users of this Website are subject to this Agreement. References to this Website and all materials contained in this Website along with otherwise accessible via Happen/MyMeter controlled Websites, other products or services will be referred to herein collectively as MyMeter Entities. By using this Website or the other MyMeter Entities or by clicking a box that states you agree to this Agreement, you agree to be bound by this Agreement. If you do not agree to this Agreement, do not use this Website or the MyMeter Entities.</p>
+                
+                <p>Except for any materials noted herein, the MyMeter Entities is owned by Accelerated Innovations, LLC. The applicable owners and licensors retain all rights to the MyMeter, but not limited to all copyright, trademark and other proprietary rights, however denominated. You may download one copy of the MyMeter Entities on any single computer for your personal, non-commercial home use, you must not reproduce, prepare derivative works based upon, distribute, perform or display the MyMeter Entities without first obtaining the written permission of Accelerated Innovations, LLC and the teams or organizations noted herein.</p>
+                
+                <p>By using this Website you acknowledge that you have reviewed all terms and conditions applicable to the product or service in question and agree to be bound by the terms and conditions.</p>
+                
+                <p>You shall not use the MyMeter Entities for any illegal, inappropriate, indecent or otherwise purpose.</p>
+                
+                <p>Third party text, photo, graphic, audio and/or video material contained on or incorporated in the MyMeter Entities shall not be published, broadcast, rewritten for broadcast or publication or redistributed directly or indirectly in any medium. Neither these materials nor any portion thereof may be stored in a computer except for personal and non-commercial use. No third party provider will be held liable in any way to any Website user or to any third party or to any other person who may receive information in the materials or to any other person whatsoever, for any delays, inaccuracies, errors or omissions there from or in the transmission or delivery of all or any part thereof or for any damages arising from any of the foregoing or occasioned thereby.</p>
+                
+                <ol start="2">
+                    <li>SUBMISSIONS</li>
+                </ol>
+                <p>MyMeter Entities may offer opportunities for you to transmit messages, information, ideas, opinions, images, audio, video, creative works or other information or material (collectively, as Submissions) in connection with various features including, but not limited to, profiles, forums, bulletin boards, wiki, vanity email, auctions, contests, games, blogs, audio and/or video submissions, message boards, Q&amp;A features and chat features (collectively, as Public Forums). You are solely responsible for your Submissions and must use the Public Forum in a responsible manner. MyMeter Entities may also offer opportunities for you to transmit messages, information, ideas, opinions, images, audio, video, creative works or other information or material via third party social networking websites and products (collectively as Third Party Social Network) Any use of Third Party Social Network is subject to the then current terms of use of the applicable third party website or product and not this Agreement, unless you are notified otherwise, in which case the terms and conditions set forth in such notification will apply.</p>
+                
+                <p>In order to participate in MyMeter Entities, you will be asked to register an account by providing certain personal information such as your name and/or email addres
+ Customer Service at 651-757-4200. If you want to close your account with us and have us delete the personal information in it (except for information that we keep for record-keeping purposes), you should contact Accelerated Innovations LLC Customer Service at 651-757-4200.</p>
+                
+                <ol start="5">
+                    <li>Choice</li>
+                </ol>
+                
+                <p>Our registration and order forms contain a box to place your name, address, email, and or cell phone number indicating your consent to receive special offers and promotions from us. By providing us with this information you give us your consent to use your personal information for these purposes, we and our partners will only use it to complete the transaction or provide the service or product you have requested. Your consent also indicates that you consent to receive communications or solicitations, but if you later change your mind, you can revise your preferences by accessing your profile section within your Website account and removing your personal information.</p>
+                
+                <ol start="6">
+                    <li>Links</li>
+                </ol>
+                
+                <p>Our Website contains links to other websites produced by operated by unrelated third parties. In addition, if you click on an advertisement on our Website, you may be directed to a web page within our Website or to a third party website or product. Please note that we are not responsible for the privacy practices of third party websites or products. We encourage you to be aware of this when your leave our Website and to read the privacy policies of every website and product that collects personally identifiable information from you. This Privacy Policy applies only to this Website, unless you are notified otherwise upon accessing any third party website or product, in which case the terms and conditions set forth in such notification will apply.</p>
+                
+                <ol start="7">
+                    <li>Special Rules For Children</li>
+                </ol>
+                
+                <p>Because of federal law, we cannot knowingly collect any personal information from a child under the age of thirteen without the consent of that child's parent. The statements in this Privacy Policy generally about our collection and use of personal information also apply to our treatment of personal information from children under the age of thirteen. Some services on our Website require the submission of a credit card number along with personal information in connection with a purchase, other services on our Website require the submission of personal information to the Website. None of these services are available to children under the age of thirteen and any such child is prohibited from using said services.</p>
+                
+                <ol start="8">
+                    <li>Contact Us; Privacy Administrator</li>
+                </ol>
+                
+                <p>If you have questions or concerns about this Privacy Policy, you can contact us at:</p>
+                <p>Accelerated Innovations, LLC</p>
+                <p>Privacy Administrator</p>
+                <p>366 Jackson Street Suite 100</p>
+                <p>Saint Paul, MN 55101</p>
+                <p>Phone: (651) 757‐4200</p>
+                <p>Fax: (651) 757‐4250</p>
+                <p>Or send an e‐mail to support@acceleratedinnovations.com</p>
+                
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div><!-- /.modal-content -->
+    </div><!-- /.modal-dialog -->
+</div><!-- /.modal -->
+    <div class="modal fade" id="CustomModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-lg">
+            <div id="CustomModalContent" class="modal-content">
+            </div>
+        </div>
+    </div>
+
+
+    <script src="/Scripts/jquery.tablesorter.js" nonce=""></script>
+    <script src="/Scripts/jquery.tablesorter.widgets.js" nonce=""></script>
+    <script src="/Scripts/Libs/jquery.extensions.js" nonce=""></script>
+    <script src="/Scripts/plugins.js" nonce=""></script>
+    <script src="/Scripts/jquery.masonry.js" nonce=""></script>
+    <script src="/Scripts/JqueryPlugins/jquery.placeholder.js" nonce=""></script>
+
+
+    <script src="/dist/js/Summernote.min.js?v=z0EzIlTkjHRe2-63sNPSITsEXk0" nonce=""></script>
+    <script src="/dist/js/IonRangeSlider.min.js?v=5HAOWLJ1mepds_wfJWfEKSShVQM" nonce=""></script>
+
+
+    <script nonce="">
+        var advancedValidationSettings = {
+            success: function (label, element) {
+                var describedBy = $(element).attr("aria-describedBy")
+                    .replace(new RegExp("(.*)\\s+" + element.id + "-error(.*)"), "$1 $2")
+                    .trim();
+
+                if (describedBy) {
+                    $(element).attr("aria-describedBy", describedBy);
+                } else {
+                    $(element).removeAttr("aria-describedBy");
+                }
+            }
+        };
+
+        $.validator.unobtrusive.options = advancedValidationSettings;
+    </script>
+
+    <script type="text/javascript" nonce="">
+
+        $(document).ready(function (e) {
+            if ($(window).width() >= 768)
+                removeDataToggleAttr();
+        });
+
+        $(window).resize(function () {
+
+            if ($(window).width() >= 768)
+                removeDataToggleAttr();
+            else
+                addDataToggleAttr();
+        });
+
+        function removeDataToggleAttr() {
+            $('.mainNav li').each(function (i, ele) {
+                if ($(this).attr("data-target")) {
+                    $(ele).removeAttr("data-toggle", "collapse");
+                    $('.subNav').removeClass('collapse');
+                    $('.subNav').css("height", "");
+                }
+            });
+        }
+
+        function addDataToggleAttr() {
+            $('.mainNav li').each(function (i, temp) {
+                if ($(this).attr("data-target")) {
+                    $(this).attr("data-toggle", "collapse");
+                    $('.subNav').addClass('collapse');
+                }
+            });
+        }
+
+    </script>
+
+    <script nonce="">
+
+        var myMeter = myMeter || {};
+        myMeter.master = (function (module, $) {
+
+            var applicationPath = '';
+            var impersonateText = 'Impersonate';
+            var createFeedbackModal = 'True';
+
+            ////Fail safe to remove blockUI if code fail else where.
+            //$(".blockUI").on("change", function () {
+            //    $.delay(3000).unblockUI();
+            //    $('.blockUI, .blockMsg, .blockOverlay, .blockPage').delay(3000).fadeOut("slow");
+            //});
+
+            var initializeSummernote = function () {
+                $(".summernote-editor").summernote({
+                    height: 350,
+                    defaultFontName: "Arial"
+                });
+
+                // Force summernote ADA compliance
+                $('.note-codable').attr('aria-label', 'Code View Text Area');
+                $('.note-image-input').attr('aria-label', 'Image Input Field');
+                $('.note-image-url').attr('aria-label', 'Image URL Field');
+                $('.note-link-text').attr('aria-label', 'Note Link Text');
+                $('.note-link-url').attr('aria-label', 'Note Link URL');
+                $('.note-video-url').attr('aria-label', 'Note Video URL');
+            }
+
+            var checkForCookieSupport = function () {
+                $("noscript").remove();
+                setCookie("testCookie", "success", 1);
+                var cookie = getCookie("testCookie");
+
+                if (cookie != null) {
+                    setCookie("testCookie", "", -1);
+                    processAjax({ url: "/Error" });
+                }
+                else {
+                    $("#co
+qTCiYRZB_zb2QYA"></iframe></div></div></body></html>

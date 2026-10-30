@@ -1,0 +1,249 @@
+<title>Why MidFirst | About Us</title>
+<h5 id="login-title" class="offcanvas-title fs-h1 mb-4 justify-content-center hstack has-icon icon-left">
+    <span aria-hidden="true" role="presentation" class="icon-wrapper ratio ratio-1x1">
+        <svg alt="Lock Icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+            <path d="M12.60249,6.07735V3.88297c.02258-2.11839-1.67374-3.85536-3.79205-3.88297h-1.66247c-2.11831,.02761-3.81463,1.76459-3.79205,3.88297v2.20212c-.72472,.12738-1.25612,.75262-1.265,1.48839v6.91198c.01219,.84418,.70314,1.52043,1.54739,1.5145H12.36169c.84425,.00593,1.5352-.67032,1.54739-1.5145V7.56961c-.01086-.75044-.56416-1.38235-1.30659-1.49226Zm-3.88201,5.1673v1.72631c-.00425,.28531-.23785,.51377-.5232,.51161h-.13057c-.28534,.00215-.51895-.2263-.5232-.51161v-1.70019c-.59928-.21901-.99923-.78751-1.00289-1.42553,.0214-.86128,.73694-1.54214,1.59819-1.52076,.8312,.02065,1.50014,.68957,1.52077,1.52076-.00413,.6137-.37571,1.16514-.94297,1.39939h.00387Zm2.61123-5.18566H4.61992V3.88297c-.01939-1.41517,1.11002-2.57917,2.52513-2.6025h1.66247c1.41511,.02333,2.54452,1.18734,2.52513,2.6025l-.00094,2.17601Z"></path>
+        </svg>
+    </span>Log In
+</h5>
+<form data-login="1" id="login-form-1" class="login-form needs-validation selected loaded" method="POST" data-cookie-id="MFBPOB" action="https://cibng.ibanking-services.com/EamWeb/Remote/RemoteLoginAPI.aspx?FIORG=731&amp;orgId=731_303087995&amp;FIFID=303087995&amp;brand=731_303087995&amp;appId=ceb" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="_textBoxUserId-wrapper">
+            <label for="_textBoxUserId" class="visually-hidden form-label">Personal Online Banking <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxUserId" type="Text" placeholder="User ID" data-remember-me="true" data-cookie="OLBFF" name="_textBoxUserId" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="MFBPOB-remember-me-wrapper">
+            <input id="MFBPOB-remember-me" type="checkbox" name="MFBPOB-remember-me" class="form-check-input">
+            <label for="MFBPOB-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+            <a href="https://online-enrollment.secure.midfirst.com/onlineEnrollment/?fiIdent=b731mfb#!/sb-enrollment" class="btn btn-secondary mt-1 mt-sm-auto ms-0 ms-sm-auto col-12 col-sm-auto mt-sm-0" target="_blank" aria-label="Enroll Now opens in a new window"><span class="btn-text">Enroll Now</span></a>
+        </div>
+        <ul class="list-inline util-links">
+            <li class="list-inline-item">
+                <a href="https://cibng.ibanking-services.com/EamWeb/Remote/RemoteLoginApi.aspx?orgId=731_303087995&amp;FIFID=303087995&amp;brand=731_303087995&amp;appId=CeB&amp;FIORG=731&amp;startPage=ForgotUserId" target="_blank" aria-label="Forgot User ID opens in a new window">Forgot User ID</a>
+            </li>
+        </ul>
+    </div>
+</form>
+<form data-login="2" id="login-form-2" class="login-form needs-validation loaded" method="POST" data-cookie-id="BOLB" action="https://imanage.ebanking-services.com/EamWeb/Remote/RemoteLoginApi.aspx?appID=beb&amp;brand=imanage" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="_textBoxCompanyId-wrapper">
+            <label for="_textBoxCompanyId" class="visually-hidden form-label">BusinessCompanyID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxCompanyId" type="Text" placeholder="Business Company ID" data-remember-me="true" data-cookie="OLBFF" name="_textBoxCompanyId" class="form-control required">
+        </div>
+        <div class="form-group" id="_textBoxUserId-wrapper">
+            <label for="_textBoxUserId" class="visually-hidden form-label">UserID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxUserId" type="Text" placeholder="User ID" data-remember-me="true" data-cookie="OLBSF" name="_textBoxUserId" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="BOLB-remember-me-wrapper">
+            <input id="BOLB-remember-me" type="checkbox" name="BOLB-remember-me" class="form-check-input">
+            <label for="BOLB-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="6" id="login-form-6" class="login-form needs-validation loaded" method="POST" data-cookie-id="WMA" action="https://midfirst.cconnect.com/" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="16" id="login-form-16" class="login-form needs-validation loaded" method="POST" data-cookie-id="MFPB-Per" action="https://cibng.ibanking-services.com/EamWeb/Remote/RemoteLoginAPI.aspx?FIORG=731&amp;orgId=731_303087995&amp;FIFID=303087995&amp;brand=731_303087995_806&amp;BRCHID=806&amp;appId=ceb" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="_textBoxUserId-wrapper">
+            <label for="_textBoxUserId" class="visually-hidden form-label">Banking ID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxUserId" type="Text" placeholder="Banking ID" data-remember-me="true" data-cookie="OLBFF" name="_textBoxUserId" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="MFPB-Per-remember-me-wrapper">
+            <input id="MFPB-Per-remember-me" type="checkbox" name="MFPB-Per-remember-me" class="form-check-input">
+            <label for="MFPB-Per-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+            <a href="https://cibng.ibanking-services.com/cib/themes/cib_enroll/enroll/enroll.jsp?FIORG=731&amp;FIFID=303087995&amp;BRCHID=806" class="btn btn-secondary mt-1 mt-sm-auto ms-0 ms-sm-auto col-12 col-sm-auto mt-sm-0" target="_blank" aria-label="Enroll Now opens in a new window"><span class="btn-text">Enroll Now</span></a>
+        </div>
+    </div>
+</form>
+<form data-login="3" id="login-form-3" class="login-form needs-validation loaded" method="POST" data-cookie-id="PRCE" action="https://idp.consumercardaccess.com/main/midfirstbank/Home?language=en" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="4" id="login-form-4" class="login-form needs-validation loaded" method="POST" data-cookie-id="BEOLB" action="https://imanage.ebanking-services.com/EamWeb/Remote/RemoteLoginApi.aspx?appID=beb&amp;brand=imanage" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="_textBoxCompanyId-wrapper">
+            <label for="_textBoxCompanyId" class="visually-hidden form-label">CompanyID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxCompanyId" type="Text" placeholder="Company ID" data-remember-me="true" data-cookie="OLBFF" name="_textBoxCompanyId" class="form-control required">
+        </div>
+        <div class="form-group" id="_textBoxUserId-wrapper">
+            <label for="_textBoxUserId" class="visually-hidden form-label">UserID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textBoxUserId" type="Text" placeholder="User ID" data-remember-me="true" data-cookie="OLBSF" name="_textBoxUserId" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="BEOLB-remember-me-wrapper">
+            <input id="BEOLB-remember-me" type="checkbox" name="BEOLB-remember-me" class="form-check-input">
+            <label for="BEOLB-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="7" id="login-form-7" class="login-form needs-validation loaded" method="POST" data-cookie-id="IS" action="https://myaccount.iconnect2invest.com/midfirst/" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="18" id="login-form-18" class="login-form needs-validation loaded" method="POST" data-cookie-id="PBBOLB" action="https://imanageprivatebank.ebanking-services.com/EamWeb/Remote/RemoteLoginApi.aspx?appID=beb&amp;brand=imanageprivatebank" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="BusinessCompanyID-wrapper">
+            <label for="BusinessCompanyID" class="visually-hidden form-label">BusinessCompanyID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="BusinessCompanyID" type="Text" placeholder="Business Company ID" data-remember-me="true" data-cookie="OLBFF" name="BusinessCompanyID" class="form-control required">
+        </div>
+        <div class="form-group" id="BankingID-wrapper">
+            <label for="BankingID" class="visually-hidden form-label">BankingID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="BankingID" type="Text" placeholder="Banking ID" data-remember-me="true" data-cookie="OLBSF" name="BankingID" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="PBBOLB-remember-me-wrapper">
+            <input id="PBBOLB-remember-me" type="checkbox" name="PBBOLB-remember-me" class="form-check-input">
+            <label for="PBBOLB-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+        </div>
+    </div>
+</form>
+<form data-login="5" id="login-form-5" class="login-form needs-validation loaded" method="POST" data-cookie-id="CC" action="https://cibng.ibanking-services.com/EamWeb/Remote/RemoteLoginAPI.aspx?FIORG=731&amp;orgId=731_303087995&amp;FIFID=303087995&amp;brand=731_303087995&amp;appId=ceb" autocapitalize="none" spellcheck="false" target="_blank" novalidate="novalidate">
+    <div class="vstack gap-3 align-items-center">
+        <div class="form-group" id="_textboxuserID-wrapper">
+            <label for="_textboxuserID" class="visually-hidden form-label">User ID <span class="required">*</span></label>
+            <input autocapitalize="none" autocomplete="off" spellcheck="false" id="_textboxuserID" type="Text" placeholder="User ID" data-remember-me="false" data-cookie="OLBFF" name="_textboxuserID" class="form-control required">
+        </div>
+        <div class="form-group form-check" id="CC-remember-me-wrapper">
+            <input id="CC-remember-me" type="checkbox" name="CC-remember-me" class="form-check-input">
+            <label for="CC-remember-me" class="form-check-label">Remember Me</label>
+        </div>
+        <div class="form-group">
+            <button type="submit" data-action="login" class="btn btn-secondary col-12 col-sm-auto" aria-label="Log In opens in a new window"><span class="btn-text">Log In</span></button>
+            <a href="https://cibng.ibanking-services.com/cib/themes/cib_enroll/enroll/enroll.jsp?FIORG=731&amp;FIFID=303087995" class="btn btn-secondary mt-1 mt-sm-auto ms-0 ms-sm-auto col-12 col-sm-auto mt-sm-0" target="_blank" aria-label="Enroll Now opens in a new window
+<button class="p-0 navbar-toggler d-print-none btn btn-toggle offcanvas-toggle btn-link" id="mobile-login-toggle" data-bs-toggle="offcanvas" data-bs-target="#login" aria-controls="login" aria-expanded="false">
+                    <span class="btn-text">Log In</span>
+                    <span class="btn-icon icon-right burger-icon burger2">
+                        <span class="burger-bar"></span>
+                    </span>
+                </button>
+<a id="header-oac-button" tabindex="0" class="cta-btn btn btn-primary ms-lg-2  offcanvas-item d-print-none nav-wrapper" role="button" href="/open-an-account"><span class="btn-text">Open an Account</span></a>
+<a class="menu-link nav-link" role="menuitem" onclick="return tt.launchWorkflow(this);" href="https://www04.timetrade.com/app/midfirst/workflows/midfirst001/schedule">
+                                <span class="menu-text">Schedule Appointment</span>
+                            </a>
+<a class="menu-link nav-link" role="menuitem" href="/spend"><span class="menu-text">Spend</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/spend/checking"><span class="menu-text">Checking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/spend/debit-cards"><span class="menu-text">Debit Cards</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/spend/credit-cards"><span class="menu-text">Credit Cards</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/spend/team-cards"><span class="menu-text">Team Cards</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/save"><span class="menu-text">Save</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/save/savings-and-money-market"><span class="menu-text">Savings and Money Market</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/save/cds-and-iras"><span class="menu-text">CDs and IRAs</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/save/investing"><span class="menu-text">Investment Services</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/borrow"><span class="menu-text">Borrow</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/borrow/equity-loans"><span class="menu-text">Equity Loans</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/borrow/personal-and-vehicle-loans"><span class="menu-text">Personal and Vehicle Loans</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/borrow/mortgage"><span class="menu-text">Mortgages</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank"><span class="menu-text">Ways To Bank</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/online-and-mobile-banking"><span class="menu-text">Online and Mobile Banking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/digital-wallet"><span class="menu-text">Digital Wallet</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/company-club"><span class="menu-text">Company Club</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/financial-resources"><span class="menu-text">Financial Resources</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/preventing-fraud"><span class="menu-text">Preventing Fraud</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial"><span class="menu-text">Business and Commercial</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/online-and-mobile-banking"><span class="menu-text">Business Online and Mobile Banking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/checking"><span class="menu-text">Business Checking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/savings"><span class="menu-text">Business Savings Products</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/investing"><span class="menu-text">Business Investing</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/card-solutions"><span class="menu-text">Business Card Solutions</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/merchant-services"><span class="menu-text">Merchant Services</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/treasury-management"><span class="menu-text">Treasury Management</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/lending"><span class="menu-text">Business Lending</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/specialty-banking"><span class="menu-text">Specialty Banking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/business-credit"><span class="menu-text">MidFirst Business Credit</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/business-and-commercial/paycheck-protection-program"><span class="menu-text">Paycheck Protection Program</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth"><span class="menu-text">Private Wealth</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth/private-banking"><span class="menu-text">Private Banking</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth/wealth-management"><span class="menu-text">Wealth Management</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth/trust-services"><span class="menu-text">Trust Services</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth/customized-solutions"><span class="menu-text">Customized Solutions</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/private-wealth/markets-and-bankers"><span class="menu-text">Markets and Bankers</span></a>
+<a class="menu-link nav-link" role="menuitem" href="/locations"><span class="menu-text">Locations</span></a>
+<div class="dropdown-menu">
+            <form class="loaded" method="post" autocapitalize="none" spellcheck="false" novalidate="" action="/geolocation/update">
+                <p class="fs-5 fw-bold mb-0">Change Location</p>
+                <hr class="mt-0">
+                <div class="" id="location-zip-mobile-wrapper">
+                    <label for="location-zip-mobile" class="form-label">Enter Zip Code</label>
+                    <input id="location-zip-mobile" type="text" placeholder="e.g. 80020" name="location-zip-mobile" class="form-control"></div>
+                <input id="return-url" name="return-url" type="hidden" value="/about-us/why-midfirst">
+                <div class="hstack mt-4"><button type="submit" class="btn btn-primary"><span class="btn-text">Save</span></button><button class="close-location-form btn btn-link" id="close-location-form-mobile"><span class="btn-text">Cancel</span></button></div>
+            <input name="__RequestVerificationToken" type="hidden" value="CfDJ8EiUCop8Ml5Koyn02UBil_J2fZ7N1SEK5yIYfTKV2ZiXcft8NJgqynPAzQ5yPzRftlM5VwcwcpJavrg24GL7nqjPqcH0kMiXWbMia6Ng5hoeC86mQfsVI5XlPLkaksZJ1MYqoGELVjAnlPZjYpWYxkQ"></form>
+        </div>
+<h1 class="text-cta-title">
+Why MidFirst?                        </h1>
+                                <h2 class="text-cta-subtitle">
+                                    True to you.
+                                </h2>
+<p>Your goals are our goals. That's why we work to provide you with an exceptional, personalized banking experience every day and help our more than half a million customers achieve their dreams.</p><p>We consistently rank as one of the best-performing banks in the United States. In 2018 and 2019, MidFirst Bank received the highest ranking in the southwest region in the J.D. Power U.S. Retail Banking Satisfaction Study, and the highest overall score (877) of any bank in the nation in 2018.</p>
+<div class="social-links hstack align-items-center align-content-center justify-content-center gap-3">
+            <a title="Follow us on Facebook" href="https://www.facebook.com/midfirst" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" class="social-link" aria-label=" opens in a new window">
+            </a>
+            <a title="Follow Us On Instagram" href="https://www.instagram.com/MidFirst" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" class="social-link" aria-label=" opens in a new window">
+            </a>
+            <a title="Follow Us On LinkedIn" href="https://www.linkedin.com/company/midfirst-bank/" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" class="social-link" aria-label=" opens in a new window">
+            </a>
+            <a title="Follow us on Threads" href="https://www.threads.net/@midfirst" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" class="social-link" aria-label=" opens in a new window">
+            </a>
+    </div>
+<ul class="nav-sm plain-link menu nav" role="menu" aria-orientation="horizontal" id="footer-nav">
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-contact-us">
+                <a class="menu-link nav-link" role="menuitem" href="/contact-us">
+                    <span class="menu-text">Contact Us</span>
+                </a>
+            </li>
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-career-center">
+                <a class="menu-link nav-link" role="menuitem" href="/career-center">
+                    <span class="menu-text">Career Center</span>
+                </a>
+            </li>
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-financial-resources">
+                <a class="menu-link nav-link" role="menuitem" href="/ways-to-bank/financial-resources">
+                    <span class="menu-text">Financial Resources</span>
+                </a>
+            </li>
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-privacy-and-security-practices">
+                <a class="menu-link nav-link" role="menuitem" href="/privacy-and-security-practices">
+                    <span class="menu-text">Privacy and Security Practices</span>
+                </a>
+            </li>
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-california-privacy-policy">
+                <a class="menu-link nav-link" role="menuitem" href="/california-privacy-policy">
+                    <span class="menu-text">California Privacy Policy</span>
+                </a>
+            </li>
+            <li class="menu-item nav-item level-1-menu-item" itemscope="" itemtype="https://www.schema.org/SiteNavigationElement" role="none" id="footer-nav-preventing-fraud">
+                <a class="menu-link nav-link" role="menuitem" href="/preventing-fraud">
+                    <span class="menu-text">Preventing Fraud</span>
+                </a>
+            </li>
+        </ul>
+<script src="https://consent.trustarc.com/asset/notice.js/v/v1.7-1576" async="async" crossorigin="" importance="high"></script>
+<p class="fs-sm text-muted mb-0 copyright">Copyright © 2025 MidFirst Bank. All rights reserved. <a href="https://www.fdic.gov/" target="_blank" aria-label="Member FDIC opens in a new window">Member FDIC</a>.</p>
+<iframe height="0" width="0" style="display: none; visibility: hidden;" src="https://14377163.fls.doubleclick.net/activityi;src=14377163;type=mid-k0;cat=gg-dc00e;ord=7674681509998;npa=0;auiddc=742826154.1749786516;pscdl=noapi;frm=0;_tu=KlA;gtm=45fe56c0h2v9189981145z89118227501za200zb9118227501;gcd=13l3l3l3l1l1;dma=0;dc_fmt=2;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104617979~104617981~104661466~104661468~104684204~104684207~104718208~104736445~104736447;epver=2;dc_random=1749786516950;_dc_test=1;~oref=https%3A%2F%2Fwww.midfirst.com%2Fabout-us%2Fwhy-midfirst?"></iframe>
+<iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe>
+<iframe height="0" width="0" style="display: none; visibility: hidden;"></iframe>
+<iframe style="display: none;" name="trustarc_notice" id="trustarcNoticeFrame" title="Trustarc Cross-Domain Consent Frame" src="https://consent.trustarc.com/get?name=crossdomain.html&amp;domain=midfirst.com"></iframe>

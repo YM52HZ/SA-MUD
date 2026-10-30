@@ -1,0 +1,22 @@
+<title>Welcome to Computershare - Login</title>
+<base href="https://login.computershare.com/identity/">
+<link id="favicon" href="//www-us.computershare.com/webcontent/Doc.aspx?docid={AA8B4354-8D6D-4EAB-A2AB-1384911400B6}" rel="SHORTCUT ICON">
+<a id="HeaderLogoLink" title="Header Logo" class="HeaderLink" href="http://www.computershare.com/"><img alt="" src="//www-us.computershare.com/webcontent/Doc.aspx?docid={b41eb93e-8027-45f0-8295-258949b8db2b}&amp;source=image" id="b41eb93e-8027-45f0-8295-258949b8db2b"></a>
+<h3><span>Login to Computershare</span></h3>
+<form role="form" class="form-horizontal" data-bind="validation: validation, form: form, submit: submit" autocomplete="off" novalidate="novalidate">
+    <input autocomplete="off" class="form-control" data-bind="value: userId, focusOnLoad: isDesktop " data-val="true" data-val-length="Invalid entry. Your User ID must be at least 6 characters." data-val-length-max="100" data-val-required="User ID required" id="UserIdTextBox" maxlength="100" name="Input.UserId" type="text" value="">
+    <button id="CancelButton" class="btn btn-action-link" type="reset" data-bind="click: cancelClick"><span>Cancel</span></button>
+    <button id="NextButton" class="btn btn-action pull-right" type="button" data-bind="click: nextClick"><span>Next</span></button>
+    <button id="ForgottenUserId" class="btn btn-action-link hidden-xs" type="button" data-bind="click: forgotUserIdClick"><span>FORGOT USER ID?</span></button>
+    <button id="ForgottenUserId" class="btn btn-action-link " type="button" data-bind="click: forgotUserIdClick"><span>FORGOT USER ID?</span></button>
+</form>
+<span>Copyright © 2025&nbsp;Computershare Limited. All rights reserved.</span>
+<img data-bind="event: { load: pageLoadEvents.bind($data, 'Welcome to Computershare - Login') }" class="loader-image" style="height: 16px; width: 16px;" src="/identity/UI/images/Page/loader.gif" alt="Loading">
+<script charset="UTF-8" src="https://lptag.liveperson.net/tag/tag.js?site=54722259"></script>
+<script charset="UTF-8" id="_lpTagScriptId_0" src="https://lptag.liveperson.net/lptag/api/account/54722259/configuration/applications/taglets/.jsonp?v=2.0&amp;df=0&amp;b=3"></script>
+<script async="" id="lp-ui-framework" src="https://lpcdn.lpsnmedia.net/le_unified_window/10.43.1-release_1855106683/ui-framework.js?version=10.43.1-release_1855106683" charset="utf-8"></script>
+<script async="" id="lp-survey-logic" src="https://lpcdn.lpsnmedia.net/le_unified_window/10.43.1-release_1855106683/surveylogicinstance.min.js?version=10.43.1-release_1855106683" charset="utf-8"></script>
+<script async="" id="lp-uw-embedded" src="https://lpcdn.lpsnmedia.net/le_unified_window/10.43.1-release_1855106683/desktopEmbedded.js?version=10.43.1-release_1855106683" charset="utf-8"></script>
+<script type="text/javascript" src="https://www.computershare.com/_layouts/ga.js"></script>
+<script id="lpSS_65168825954" src="https://lpcdn.lpsnmedia.net/le_secure_storage/3.33.1-release_1782569556/storage.secure.min.js?loc=https%3A%2F%2Flogin.computershare.com&amp;site=54722259&amp;env=prod&amp;accdn=accdn.lpsnmedia.net"></script>
+<iframe style="width: 0px; height: 0px; position: absolute; top: -1000px; left: -1000px; display: none;" tabindex="-1" aria-hidden="true" role="presentation" title="Intentionally blank" name="lpSS_79731191018" id="lpSS_79731191018" src="https://lpcdn.lpsnmedia.net/le_secure_storage/3.33.1-release_1782569556/storage.secure.min.html?loc=https%3A%2F%2Flogin.computershare.com&amp;site=54722259&amp;env=prod&amp;accdn=accdn.lpsnmedia.net"></iframe>

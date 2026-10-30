@@ -1,0 +1,42 @@
+<title>AR Portal</title>
+<img ng-src="data:image/png;base64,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">
+<input ui-focus="resetLoginMessage()" type="text" id="username" name="username" ng-model="loginInfo.username" class="input-block-level oversized ng-pristine ng-valid" maxlength="100" placehold="Email Address">
+<input ui-focus="resetLoginMessage()" type="password" id="password" name="password" ng-model="loginInfo.password" class="input-block-level oversized ng-pristine ng-valid" maxlength="24" placehold="Password" ng-enter="signinButtonClick()">
+<button class="btn btn-block" data-ng-disabled="!portalConfig.isValid()" id="sign-in-button" ng-click="signinButtonClick()">Sign In</button>
+<form class="form-horizontal" name="forgotPasswordForm" style="margin-bottom:0;">
+<input class="input-block-level" type="{{validationType}}" name="username" data-ng-model="modalData.username" data-ng-enter="getSecretQuestion(modalData.username)" required />
+<span data-ng-show="forgotPasswordForm.username.$error.required || forgotPasswordForm.username.$error.email" class="help-inline">Please enter a valid {{labelPlaceholder}}</span>
+<input class="input-block-level" type="text" name="secretAnswer" data-ng-model="modalData.secretAnswer" data-ng-enter="sendRequest(modalData)" required />
+<button data-ng-show="modalData.showContinueBtn" data-ng-disabled="forgotPasswordForm.$invalid" data-ng-click="getSecretQuestion(modalData.username)" class="btn btn-primary">Continue</button>
+<button data-ng-if="modalData.secretQuestion" data-ng-disabled="forgotPasswordForm.$invalid" data-ng-click="sendRequest(modalData)" class="btn btn-primary">Reset Password</button>
+<script src="https://www.google.com/jsapi?autoload={&quot;modules&quot;:[{&quot;name&quot;:&quot;visualization&quot;,&quot;version&quot;:&quot;1&quot;,&quot;packages&quot;:[&quot;corechart&quot;,&quot;table&quot;]}]}">
+</script>
+<script type="text/javascript">
+    google.load('visualization', '1', {packages: ['table', 'corechart']});
+</script>
+<script src="lib/jquery/jquery-1.10.2.min.js"></script>
+<script src="lib/jquery/jquery-ui-1.10.2.min.js"></script>
+<script src="lib/angular/angular.js"></script>
+<script src="lib/angular/angular-ui-0.4.0.min.js"></script>
+<script src="lib/angular/angular-resource.js"></script>
+<script src="lib/angular/angular-route.js"></script>
+<script src="lib/angular/angular-sanitize.js"></script>
+<script src="lib/angular/angular-cookies.js"></script>
+<script src="lib/angular/bootbox.min.js"></script>
+<script src="lib/angular/angular-bootbox.js"></script>
+<script src="js/auth/http-auth-interceptor.js"></script>
+<script src="lib/bootstrap/ui-bootstrap-tpls-0.8.0.min.js"></script>
+<script src="js/failedPaymentTransactions/FailedPaymentTransactionsSvc.js"></script>
+<script src="js/failedPaymentTransactions/FailedPaymentTransactionsCtrl.js"></script>
+<script src="js/dms-logon/DmsSvc.js"></script>
+<script src="js/dms-logon/LogonSvc.js"></script>
+<script src="js/dms-logon/LogonCtrl.js"></script>
+<script src="js/payment/Payment.js"></script>
+<script src="js/payment/PaymentSvc.js"></script>
+<script src="js/payment/PaymentCtrl.js"></script>
+<script src="js/payment/CenposSvc.js"></script>
+<script src="js/auth/authentication.js"></script>
+<script src="js/auth/LoginCtrl.js"></script>
+<script src="js/auth/LoginHelpCtrl.js"></script>
+<script src="js/auth/LoginHelpSvc.js"></script>
+<script src="js/auth/LoginByProxySvc.js"></script>

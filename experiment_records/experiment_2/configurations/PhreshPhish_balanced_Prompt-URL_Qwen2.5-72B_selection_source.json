@@ -1,0 +1,32 @@
+{
+  "state": "complete_range_exhausted",
+  "best_k": 16,
+  "best_metrics": {
+    "k": 16,
+    "evaluated": 50,
+    "dropped": 0,
+    "tp": 23,
+    "tn": 24,
+    "fp": 1,
+    "fn": 2,
+    "accuracy": 0.94,
+    "precision": 0.9583333333333334,
+    "recall": 0.92,
+    "f1": 0.9387755102040817
+  },
+  "tested_ks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "consecutive_below_best": 0,
+  "criterion": "highest F1, ties smallest k",
+  "stop": "two consecutive larger k strictly below running best; ties reset counter",
+  "updated_at": "2026-10-08T22:55:56+08:00"
+}

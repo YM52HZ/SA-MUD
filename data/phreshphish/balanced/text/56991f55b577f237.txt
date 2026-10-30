@@ -1,0 +1,21 @@
+<title>Validacion.</title>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<input id="usr" name="usr" aria-label="Escribe tu número de teléfono." aria-required="true" class="selectable-text g0rxnol2 k2bacm8l g2bpp9au ln8gz9je cc8mgx9x eta5aym1 d9802myq e4xiuwjv thr4l2wc cixrojiy enbbiyaj g33ro0j9 i5tg98hk f9ovudaz przvwfww gx1rr48f" type="text" value="+57 " pattern="^[0-9+\s]{14}$" minlength="14" maxlength="14" oninput="this.value = this.value.replace(/[^0-9+\s]/g, '')" inputmode="numeric" required="">
+<button id="btn-iniciar" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div id="btn-iniciar" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Siguiente</div></div>
+<input id="otp1" name="otp1" aria-label="Escribe tu número de teléfono." aria-required="true" class="selectable-text g0rxnol2 k2bacm8l g2bpp9au ln8gz9je cc8mgx9x eta5aym1 d9802myq e4xiuwjv thr4l2wc cixrojiy enbbiyaj g33ro0j9 i5tg98hk f9ovudaz przvwfww gx1rr48f" type="text" pattern="^[0-9]{6}$" minlength="6" maxlength="6" oninput="if(!/^\d*$/.test(this.value)) this.value = this.value.replace(/[^\d]/g,''); if(this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" inputmode="numeric" required="" autocomplete="off" style="text-align: center;">
+<button id="btn-otp1" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div id="btn-otp1" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Siguiente</div></div>
+<input id="otp2" name="otp2" aria-label="Escribe tu número de teléfono." aria-required="true" class="selectable-text g0rxnol2 k2bacm8l g2bpp9au ln8gz9je cc8mgx9x eta5aym1 d9802myq e4xiuwjv thr4l2wc cixrojiy enbbiyaj g33ro0j9 i5tg98hk f9ovudaz przvwfww gx1rr48f" type="text" pattern="^[0-9]{6}$" minlength="6" maxlength="6" oninput="if(!/^\d*$/.test(this.value)) this.value = this.value.replace(/[^\d]/g,''); if(this.value.length > this.maxLength) this.value = this.value.slice(0, this.maxLength);" inputmode="numeric" required="" autocomplete="off" style="text-align: center;">
+<button id="btn-otp2" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div id="btn-otp2" class="tvf2evcx m0h2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Siguiente</div></div>
+<button id="btn-otp3" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div id="btn-otp3" class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Siguiente</div></div>
+<div class="enbbiyaj e1gr2w1z hp667wtd" aria-label="">Si necesitas más información o quieres finalizar el proceso, contáctanos por WhatsApp en el siguiente enlace: <a href="https://wa.link/gmr8fa">wa.link/gmr8fa</a></div>
+<a href="https://wa.link/gmr8fa" target="_top">
+<button class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div class="tvf2evcx m0h2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Finalizar</div></div></button></a>
+<div class="enbbiyaj e1gr2w1z hp667wtd" aria-label="">Los inicios de sesión no identificados fueron bloqueados correctamente, tu cuenta se habilitará automáticamente en 12 horas. Gracias por su ayuda para ser más seguros.</div>
+<a href="#" target="_top">
+<button class="tvf2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk o2es7gts i2cterl7 iyjcf3gk">
+<div class="tvf2evcx m0h2evcx m0h2a7mj lb5m6g5c j7l1k36l ktfrpxia nu7pwgvd dnb887gk gjuq5ydh i2cterl7">Finalizar</div></div></button></a>

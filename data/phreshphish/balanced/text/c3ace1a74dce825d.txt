@@ -1,0 +1,187 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>How Do I Get My Money Out of Robinhood?[[RB~MegaSupport]] - oouihjhjhjh.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView" title="Show Thumbnails">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" title="Show Document Outline (double-click to expand/collapse all items)" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" title="Show Attachments" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" title="Show Layers (double-click to reset all layers to the default state)" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button" title="Find Current Outline Item">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 126px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer" title="Toggle Sidebar">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar" title="Find in Document">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false" title="Find" placeholder="Find in document…">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-previous-button" title="Find the previous occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" tabindex="0" data-l10n-id="pdfjs-find-next-button" title="Find the next occurrence of the phrase">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findEntireWord" tabindex="0">
+                        <label for="findEntireWord" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+                      </div>
+                    </div>
+
+                    <div id="findbarMessageContainer" class="toolbarHorizontalGroup" aria-live="polite">
+                      <span id="findResultsCount" class="toolbarLabel"></span>
+                      <span id="findMsg" class="toolbarLabel"></span>
+                    </div>
+                  </div>  <!-- findbar -->
+                </div>
+                <div class="toolbarHorizontalGroup hiddenSmallView">
+                  <button class="toolbarButton" type="button" id="previous" tabindex="0" data-l10n-id="pdfjs-previous-button" title="Previous Page" disabled="">
+                    <sp
+amily: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *251.36px); top: calc(var(--total-scale-factor) *181.70px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *274.10px); top: calc(var(--total-scale-factor) *181.52px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *285.35px); top: calc(var(--total-scale-factor) *181.70px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *305.01px); top: calc(var(--total-scale-factor) *181.52px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *316.26px); top: calc(var(--total-scale-factor) *181.70px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.24586);" role="presentation" dir="ltr">7070 If you’ve recently sold stocks or</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *195.80px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.28407);" role="presentation" dir="ltr">other investments, the proceeds from those trades typically take one business</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *209.91px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.25731);" role="presentation" dir="ltr">day to settle—known as the T+1 rule—before the funds are available for</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *224.01px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18059);" role="presentation" dir="ltr">withdrawal1</span><span style="left: calc(var(--total-scale-factor) *137.26px); top: calc(var(--total-scale-factor) *223.83px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *148.51px); top: calc(var(--total-scale-factor) *224.01px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *171.24px); top: calc(var(--total-scale-factor) *223.83px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *182.49px); top: calc(var(--total-scale-factor) *224.01px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *202.16px); top: calc(var(--total-scale-factor) *223.83px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *213.41px); top: calc(var(--total-scale-factor) *224.01px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.25796);" role="presentation" dir="ltr">7070 Similarly, if you recently deposited money into your</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *238.12px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.29473);" role="presentation" dir="ltr">Robinhood account, especially through Instant Deposit, those funds are not</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *252.22px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.22199);" role="presentation" dir="ltr">immediately withdrawable1</span><span style="left: calc(var(--total-scale-factor) *223.88px); top: calc(var(--total-scale-factor) *252.04px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *235.13px); top: calc(var(--total-scale-factor) *252.22px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *257.86px); top: calc(var(--total-scale-factor) *252.04px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *269.11px); top: calc(var(--total-scale-factor) *252.22px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *288.78px); top: calc(var(--total-scale-factor) *252.04px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *300.03px); top: calc(var(--total-scale-factor) *252.22px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.25608);" role="presentation" dir="ltr">7070 Instant Deposit allows you to trade</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *266.33px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.28765);" role="presentation" dir="ltr">right away, but the actual transfer from your bank still needs to clear, which can</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *280.43px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.28701);" role="presentation" dir="ltr">take several business days1</span><span style="left: calc(var(--total-scale-factor) *227.88px); top: calc(var(--total-scale-factor) *280.25px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *239.13px); top: calc(var(--total-scale-factor) *280.43px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *261.86px); top: calc(var(--total-scale-factor) *280.25px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *273.11px); top: calc(var(--total-scale-factor) *280.43px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *292.78px); top: calc(var
+ze: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *352.29px); top: calc(var(--total-scale-factor) *604.84px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *375.03px); top: calc(var(--total-scale-factor) *604.66px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *386.28px); top: calc(var(--total-scale-factor) *604.84px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *405.94px); top: calc(var(--total-scale-factor) *604.66px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *417.19px); top: calc(var(--total-scale-factor) *604.84px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.2515);" role="presentation" dir="ltr">7070 As long as your</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *618.95px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.30447);" role="presentation" dir="ltr">funds are settled, your account is in good standing, and your bank information is</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *633.05px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.28628);" role="presentation" dir="ltr">up to date, getting your money out of Robinhood should be quick and secure1</span><span style="left: calc(var(--total-scale-factor) *517.29px); top: calc(var(--total-scale-factor) *632.87px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><br role="presentation"><span style="left: calc(var(--total-scale-factor) *72.00px); top: calc(var(--total-scale-factor) *647.15px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(0.976124);" role="presentation" dir="ltr">(831)</span><span style="left: calc(var(--total-scale-factor) *94.73px); top: calc(var(--total-scale-factor) *646.98px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *105.98px); top: calc(var(--total-scale-factor) *647.15px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18135);" role="presentation" dir="ltr">400</span><span style="left: calc(var(--total-scale-factor) *125.65px); top: calc(var(--total-scale-factor) *646.98px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Lucida Console, monospace;" role="presentation" dir="ltr">ー</span><span style="left: calc(var(--total-scale-factor) *136.90px); top: calc(var(--total-scale-factor) *647.15px); font-size: calc(var(--total-scale-factor) *11.00px); font-family: Calibri, sans-serif; transform: scaleX(1.07859);" role="presentation" dir="ltr">7070</span></span><span class="markedContent" id="p2R_mc2"></span><span class="markedContent" id="p2R_mc3"></span><div class="endOfContent"></div></div><div class="annotationLayer" hidden=""></div><div class="annotationEditorLayer disabled" hidden="" dir="ltr" tabindex="0" style="width: round(down, var(--total-scale-factor) * 612px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 792px, var(--scale-round-y));" data-main-rotation="0"></div></div></div>
+        </div>
+      </div> <!-- mainContainer -->
+
+      <div id="dialogContainer">
+        <dialog id="passwordDialog">
+          <div class="row">
+            <label for="password" id="passwordText" data-l10n-id="pdfjs-password-label">Enter the password to open this PDF file.</label>
+          </div>
+          <div class="row">
+            <input type="password" id="password" class="toolbarField">
+          </div>
+          <div class="buttonRow">
+            <button id="passwordCancel" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-cancel-button">Cancel</span></button>
+            <button id="passwordSubmit" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-ok-button">OK</span></button>
+          </div>
+        </dialog>
+        <dialog id="documentPropertiesDialog">
+          <div class="row">
+            <span id="fileNameLabel" data-l10n-id="pdfjs-document-properties-file-name">File name:</span>
+            <p id="fileNameField" aria-labelledby="fileNameLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="fileSizeLabel" data-l10n-id="pdfjs-document-properties-file-size">File size:</span>
+            <p id="fileSizeField" aria-labelledby="fileSizeLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="titleLabel" data-l10n-id="pdfjs-document-properties-title">Title:</span>
+            <p id="titleField" aria-labelledby="titleLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="authorLabel" data-l10n-id="pdfjs-document-properties-author">Author:</span>
+            <p id="authorField" aria-labelledby="authorLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="subjectLabel" data-l10n-id="pdfjs-document-properties-subject">Subject:</span>
+            <p id="subjectField" aria-labelledby="subjectLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="keywordsLabel" data-l10n-id="pdfjs-document-properties-keywords">Keywords:</span>
+            <p id="keywordsField" aria-labelledby="keywordsLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="creationDateLabel" data-l10n-id="pdfjs-document-properties-creation-date">Creation Date:</span>
+            <p id="creationDateField" aria-labelledby="creationDateLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="modificationDateLabel" data-l10n-id="pdfjs-document-properties-modification-date">Modification Date:</span>
+            <p id="modificationDateField" aria-labelledby="modificationDateLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="creatorLabel" data-l10n-id="pdfjs-document-properties-creator">Creator:</span>
+            <p id="creatorField" aria-labelledby="creatorLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="producerLabel" data-l10n-id="pdfjs-document-properties-producer">PDF Producer:</span>
+            <p id="producerField" aria-labelledby="producerLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="versionLabel" data-l10n-id="pdfjs-document-properties-version">PDF Version:</span>
+            <p id="versionField" aria-labelledby="versionLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageCountLabel" data-l10n-id="pdfjs-document-properties-page-count">Page Count:</span>
+            <p id="pageCountField" aria-labelledby="pageCountLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageSizeLabel" data-l10n-id="pdfjs-document-properties-page-size">Page Size:</span>
+            <p id="pageSizeField" aria-labelledby="pageSizeLabel">-</p>
+          </div>

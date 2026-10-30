@@ -1,0 +1,30 @@
+<title>
+	Osprey Approach - Sign in
+</title>
+<script type="text/javascript">
+            let promoURL = 'https://ospreyapproach.com/wp-json/osprey/login-promo/'
+            $.ajax(promoURL, {
+                cache: false,
+                data: {
+                    customer: getSubdomain(window.location.hostname),
+                    useragent: navigator.userAgent
+                }
+            }).done(function(data) {
+                $('head').append('<style>' + data.css + '</style>')
+                $('#promo-content').html(data.html).attr('data-promo-loaded', data.promo.name)
+            })
+</script>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTk0NDQ5NjE0Ng9kFgICAQ9kFgZmDxYCHglpbm5lcmh0bWwFI0EgSiBIZW5uaW5nIFQvQSBIZW5uaW5ncyBTb2xpY2l0b3JzZAIGDw8WAh4EVGV4dGVkZAIHDw8WAh8BZWRkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYGBQtjdGwwMiRjdGwwMAUKcG9wdXBQYW5lbAUbcG9wdXBQYW5lbCRQYW5lbDEkYnRuQ2FuY2VsBRdwb3B1cFBhbmVsJFBhbmVsMSRidG5PSwURcG9wdXBDb25maXJtYXRpb24FKHBvcHVwQ29uZmlybWF0aW9uJEFTUHhQYW5lbDEkQVNQeEJ1dHRvbjLZHJ0CDVqLiMmR7QwTZSsdZQKwteGlj/7B3GZOLNY95g==">
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D491CA30">
+<img src="Images/UiRewrite/Login/osprey-approach-colour.png" style="padding-bottom:30px; width: 100%;" class="img-fluid">
+<div id="divFirmName" class="login-left-down-title text-center font-Roboto" style="padding-top:20px;color:#495057;">A J Henning T/A Hennings Solicitors</div>
+<input name="tbUserName" type="text" id="tbUserName" tabindex="1" class="txt" placeholder="User name">
+<input name="tbPassword" type="password" id="tbPassword" tabindex="2" class="txt" placeholder="Password">
+<input type="submit" name="btnLogin" value="Sign in" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;btnLogin&quot;, &quot;&quot;, true, &quot;CredentialsGroup&quot;, &quot;&quot;, false, false))" id="btnLogin" class="btn log-btn">
+<a id="btnRecoverPassword" style="cursor: pointer; color: #3498DB;">Forgotten password</a>
+<div class="align-center" style="font-family:roboto; width: 100%; color: #3498db; font-size: 9pt; padding-top: 100px;">
+                                By logging into this service I agree to be bound by the terms and conditions of the <a href="https://support.pracctice.com/agreement/eb5f8321adb96292f2d0e151c2b36078/" target="_blank" style="color:#3498DB;font-size:9pt;text-decoration:underline;">Osprey Approach Agreement</a>
+                            </div>
+<p style="margin-right: 420px; margin-top: 20px; margin-bottom: 130px;"><a href="https://ospreyapproach.com/blog/how-to-build-a-resilient-law-firm/" target="_blank">Listen now</a></p>

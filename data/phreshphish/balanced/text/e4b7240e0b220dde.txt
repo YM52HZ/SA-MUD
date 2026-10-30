@@ -1,0 +1,961 @@
+<html id="XF" lang="en-US" dir="LTR" data-xf="2.3" data-app="public" data-template="thread_view_type_question" data-container-key="node-10" data-content-key="thread-974248" data-logged-in="false" data-cookie-prefix="xf_" data-csrf="1751865068,027b0132a92f73eeca86b434e0bfd454" class="has-js template-thread_view_type_question has-no-touchevents has-passiveeventlisteners has-no-hiddenscroll has-overflowanchor has-no-displaymodestandalone has-flexgap has-os-windows has-browser-mozilla"><head><script async="" src="//cdn.confiant-integrations.net/prebid/202506301216/wrap.js"></script><script type="text/javascript" async="" src="https://script.4dex.io/localstore.js"></script>
+	
+	
+	
+
+	<meta charset="utf-8">
+	<title>MAX function not working | MrExcel Message Board</title>
+	<link rel="manifest" href="/board/webmanifest.php">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+	
+		<meta name="theme-color" content="#507455">
+	
+
+	<meta name="apple-mobile-web-app-title" content="MrExcel">
+	
+		<link rel="apple-touch-icon" href="/board/styles/mrexcel/mrexcel-logo-192x192.png">
+		
+
+	
+		
+		<meta name="description" content="I have different columns that produce a value based on an IF statement. I then want to give the max number in a seperate column. When I run a normal MAX...">
+		<meta property="og:description" content="I have different columns that produce a value based on an IF statement. I then want to give the max number in a seperate column. When I run a normal MAX function, it returns a value of 0 even though the columns I am pulling the data from have numerical values. So I thought it can't pull from the...">
+		<meta property="twitter:description" content="I have different columns that produce a value based on an IF statement. I then want to give the max number in a seperate column. When I run a normal MAX function, it returns a value of 0 even...">
+	
+	
+		<meta property="og:url" content="https://www.mrexcel.com/board/threads/max-function-not-working.974248/">
+	
+		<link rel="canonical" href="https://www.mrexcel.com/board/threads/max-function-not-working.974248/">
+	
+
+	
+		
+	
+	
+	<meta property="og:site_name" content="MrExcel Message Board">
+
+
+	
+	
+		
+	
+	
+	<meta property="og:type" content="website">
+
+
+	
+	
+		
+	
+	
+	
+		<meta property="og:title" content="MAX function not working">
+		<meta property="twitter:title" content="MAX function not working">
+	
+
+
+	
+	
+	
+	
+		
+	
+	
+	
+		<meta property="og:image" content="https://www.mrexcel.com/board/styles/mrexcel/mrexcel-logo-og.png">
+		<meta property="twitter:image" content="https://www.mrexcel.com/board/styles/mrexcel/mrexcel-logo-og.png">
+		<meta property="twitter:card" content="summary">
+	
+
+
+	
+
+	
+	
+	
+	
+
+	<link rel="stylesheet" href="/board/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=2&amp;l=1&amp;d=1748016329&amp;k=89d41709e0f2c0d739bf9e66e410eb13eb83b68e">
+
+	<link rel="stylesheet" href="/board/css.php?css=public%3Abb_code.less%2Cpublic%3Abc_powerads.less%2Cpublic%3Amessage.less%2Cpublic%3Anotices.less%2Cpublic%3Ashare_controls.less%2Cpublic%3Astructured_list.less%2Cpublic%3Axl2bb.less%2Cpublic%3Aextra.less&amp;s=2&amp;l=1&amp;d=1748016329&amp;k=af6d919810cc0caf2b888a40bda0f982eed74d26">
+
+
+	
+		<script type="text/javascript" src="https://cdn.confiant-integrations.net/3TBc8EezROIXrMQpr4XNd2QeM3M/prebid/config.js" async=""></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-9E3ZZMSDHF&amp;cx=c&amp;gtm=45He5710v78608319za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104908318~104908320"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WWT9Q4L"></script><script data-cfasync="false" src="/board/js/xf/preamble.min.js?_v=5ad0c283"></script>
+	
+
+	
+	<script data-cfasync="false" src="/board/js/vendor/vendor-compiled.js?_v=5ad0c283" defer=""></script>
+	<script data-cfasync="false" src="/board/js/xf/core-compiled.js?_v=5ad0c283" defer=""></script>
+
+	<script data-cfasync="false">
+		XF.ready(() =>
+		{
+			XF.extendObject(true, XF.config, {
+				// 
+				userId: 0,
+				enablePush: true,
+				pushAppServerKey: 'BJLg0ifB35LtnMdKRWFmiPUKyGK8tnMPylqYWglH3rtLkc4NCyibe0cvdL1MTHvR3-2eJExMoDJKc2PP66qxhdA',
+				url: {
+					fullBase: 'https://www.mrexcel.com/board/',
+					basePath: '/board/',
+					css: '/board/css.php?css=__SENTINEL__&s=2&l=1&d=1748016329',
+					js: '/board/js/__SENTINEL__?_v=5ad0c283',
+					icon: '/board/data/local/icons/__VARIANT__.svg?v=1750327983#__NAME__',
+					iconInline: '/board/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
+					keepAlive: '/board/login/keep-alive'
+				},
+				cookie: {
+					path: '/',
+					domain: '',
+					prefix: 'xf_',
+					secure: true,
+					consentMode: 'disabled',
+					consented: ["optional","_third_party"]
+				},
+				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
+				csrf: '1751865068,027b0132a92f73eeca86b434e0bfd454',
+				js: {"\/board\/js\/batcoder\/responders\/responders.min.js?_v=5ad0c283":true,"\/board\/js\/batcoder\/xl2bb\/xl2bb.min.js?_v=5ad0c283":true,"\/img\/sgw\/adLoader.min.js?_v=5ad0c283":true},
+				fullJs: false,
+				css: {"public:bb_code.less":true,"public:bc_powerads.less":true,"public:message.less":true,"public:notices.less":true,"public:share_controls.less":true,"public:structured_list.less":true,"public:xl2bb.less":true,"public:extra.less":true},
+				time: {
+					now: 1751865068,
+					today: 1751860800,
+					todayDow: 1,
+					tomorrow: 1751947200,
+					yesterday: 1751774400,
+					week: 1751342400,
+					month: 1751342400,
+					year: 1735707600
+				},
+				style: {
+					light: '',
+					dark: '',
+					defaultColorScheme: 'light'
+				},
+				borderSizeFeature: '3px',
+				fontAwesomeWeight: 'r',
+				enableRtnProtect: true,
+				
+				enableFormSubmitSticky: true,
+				imageOptimization: '0',
+				imageOptimizationQuality: 0.85,
+				uploadMaxFilesize: 20971520,
+				uploadMaxWidth: 0,
+				uploadMaxHeight: 0,
+				allowedVideoExtensions: ["m4v","mov","mp4","mp4v","mpeg","mpg","ogv","webm"],
+				allowedAudioExtensions: ["mp3","opus","ogg","wav"],
+				shortcodeToEmoji: true,
+				visitorCounts: {
+					conversations_unread: '0',
+					alerts_unviewed: '0',
+					total_unread: '0',
+					title_count: false,
+					icon_indicator: true
+				},
+				jsMt: {"xf\/action.js":"a79f9e04","xf\/embed.js":"d441fb20","xf\/form.js":"ee00cf40","xf\/structure.js":"a79f9e04","xf\/tooltip.js":"ee00cf40"},
+				jsState: {},
+				publicMetadataLogoUrl: 'https://www.mrexcel.com/board/styles/mrexcel/mrexcel-logo-og.png',
+				publicPushBadgeUrl: 'https://www.mrexcel.com/board/styles/default/xenforo/bell.png'
+			})
+
+			XF.extendObject(XF.phrases, {
+				// 
+				date_x_at_time_y:     "{date} at {time}",
+				day_x_at_time_y:      "{day} at {time}",
+				yesterday_at_x:       "Yesterday at {time}",
+				x_minutes_ago:        "{minutes} minutes ago",
+				one_minute_ago:       "1 minute ago",
+				a_moment_ago:         "A moment ago",
+				today_at_x:           "Today at {time}",
+				in_a_moment:          "In a moment",
+				in_a_minute:          "In a minute",
+				in_x_minutes:         "In {minutes} minutes",
+				later_today_at_x:     "Later today at {time}",
+				tomorrow_at_x:        "Tomorrow at {time}",
+				short_date_x_minutes: "{minutes}m",
+				short_date_x_hours:   "{hours}h",
+				short_date_x_days:    "{days}d",
+
+				day0: "Sunday",
+				day1: "Monday",
+				day2: "Tuesday",
+				day3: "Wednesday",
+				day4: "Thursday",
+				day5: "Friday",
+				day6: "Saturday",
+
+				dayShort0: "Sun",
+				dayShort1: "Mon",
+				dayShort2: "Tue",
+				dayShort3: "Wed",
+				dayShort4: "Thu",
+				dayShort5: "Fri",
+				dayShort6: "Sat",
+
+				month0: "January",
+				month1: "February",
+				month2: "March",
+				month3: "April",
+				month4: "May",
+				month5: "June",
+				month6: "July",
+				month7: "August",
+				month8: "September",
+				month9: "October",
+		
+="auto-complete" placeholder="Member" aria-labelledby="ctrl_search_menu_by_member" autocomplete="off">
+										</div>
+									</div>
+									<div class="menu-footer">
+									<span class="menu-footer-controls">
+										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf far fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#search"></use></svg></i><span class="button-text">Search</span></button>
+										<button type="submit" class="button " name="from_search_menu"><span class="button-text">Advanced search…</span></button>
+									</span>
+									</div>
+
+									<input type="hidden" name="_xfToken" value="1751865068,027b0132a92f73eeca86b434e0bfd454">
+								</form>
+							</div>
+						
+					</div>
+				</div>
+			</div>
+		</nav>
+	
+		</div>
+		
+		
+			<div class="p-sectionLinks">
+				<div class="p-sectionLinks-inner hScroller" data-xf-init="h-scroller">
+					<div class="hScroller-scroll is-calculated" style="margin-bottom: -47px;">
+						<ul class="p-sectionLinks-list">
+							
+								<li>
+									
+	<div class="p-navEl ">
+	
+
+		
+	
+	<a href="/board/whats-new/posts/" class="p-navEl-link " data-xf-key="alt+1" data-nav-id="newPosts">New posts</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl ">
+	
+
+		
+	
+	<a href="/board/search/?type=post" class="p-navEl-link " data-xf-key="alt+2" data-nav-id="searchForums">Search forums</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl ">
+	
+
+		
+	
+	<a href="/board/help/message-board-rules/" class="p-navEl-link " data-xf-key="alt+3" data-nav-id="helpRules">Board Rules</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+						</ul>
+					</div><i class="hScroller-action hScroller-action--end" aria-hidden="true"></i><i class="hScroller-action hScroller-action--start" aria-hidden="true"></i>
+				</div>
+			</div>
+			
+	
+		
+
+	<div class="offCanvasMenu offCanvasMenu--nav js-headerOffCanvasMenu" data-menu="menu" aria-hidden="true" data-ocm-builder="navigation">
+		<div class="offCanvasMenu-backdrop" data-menu-close="true"></div>
+		<div class="offCanvasMenu-content">
+			<div class="offCanvasMenu-header">
+				Menu
+				<a class="offCanvasMenu-closer" data-menu-close="true" role="button" tabindex="0" aria-label="Close"></a>
+			</div>
+			
+				<div class="p-offCanvasRegisterLink">
+					<div class="offCanvasMenu-linkHolder">
+						<a href="/board/login/" class="offCanvasMenu-link" data-xf-click="overlay" data-menu-close="true">
+							Log in
+						</a>
+					</div>
+					<hr class="offCanvasMenu-separator">
+					
+						<div class="offCanvasMenu-linkHolder">
+							<a href="/board/register/" class="offCanvasMenu-link" data-xf-click="overlay" data-menu-close="true">
+								Register
+							</a>
+						</div>
+						<hr class="offCanvasMenu-separator">
+					
+				</div>
+			
+			<div class="js-offCanvasNavTarget"></div>
+			<div class="offCanvasMenu-installBanner js-installPromptContainer" style="display: none;" data-xf-init="install-prompt">
+				<div class="offCanvasMenu-installBanner-header">Install the app</div>
+				<button type="button" class="button js-installPromptButton"><span class="button-text">Install</span></button>
+				<template class="js-installTemplateIOS">
+					<div class="js-installTemplateContent">
+						<div class="overlay-title">How to install the app on iOS</div>
+						<div class="block-body">
+							<div class="block-row">
+								<p>
+									Follow along with the video below to see how to install our site as a web app on your home screen.
+								</p>
+								<p style="text-align: center">
+									<video src="/board/styles/default/xenforo/add_to_home.mp4" width="280" height="480" autoplay="" loop="" muted="" playsinline=""></video>
+								</p>
+								<p>
+									<small><strong>Note:</strong> This feature may not be available in some browsers.</small>
+								</p>
+							</div>
+						</div>
+					</div>
+				</template>
+			</div>
+		</div>
+	</div>
+
+	<div class="p-body">
+		<div class="p-body-inner">
+			<!--XF:EXTRA_OUTPUT-->
+
+			
+				
+	
+		
+		
+
+		<ul class="notices notices--block js-notices" data-xf-init="notices" data-type="block" data-scroll-interval="6">
+
+			
+				
+	<li class="notice js-notice notice--accent notice--hidenarrow is-vis-processed" data-notice-id="23" data-delay-duration="0" data-display-duration="0" data-auto-dismiss="" data-visibility="narrow">
+
+		
+		<div class="notice-content">
+			
+				<a href="/board/account/dismiss-notice?notice_id=23" class="notice-dismiss js-noticeDismiss" data-xf-init="tooltip" data-original-title="Dismiss notice" aria-label="Dismiss notice" id="js-XFUniqueId2"></a>
+			
+			If you would like to post, please check out the <strong><a href="/board/help/mrexcel-message-board-faq/">MrExcel Message Board FAQ</a></strong> and <strong><a href="/board/register/" data-xf-click="overlay">register here</a></strong>. If you forgot your password, you can <strong><a href="/board/lost-password/">reset your password</a></strong>.
+		</div>
+	</li>
+
+			
+		</ul>
+	
+
+			
+
+			
+
+			
+			
+	
+		<ul class="p-breadcrumbs " itemscope="" itemtype="https://schema.org/BreadcrumbList">
+			
+				
+
+				
+				
+
+				
+
+				
+					
+					
+	<li itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
+		<a href="/board/" itemprop="item">
+			<span itemprop="name">Forums</span>
+		</a>
+		<meta itemprop="position" content="1">
+	</li>
+
+				
+				
+					
+					
+	<li itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
+		<a href="/board/categories/question-forums.3/" itemprop="item">
+			<span itemprop="name">Question Forums</span>
+		</a>
+		<meta itemprop="position" content="2">
+	</li>
+
+				
+					
+					
+	<li itemprop="itemListElement" itemscope="" itemtype="https://schema.org/ListItem">
+		<a href="/board/forums/excel-questions.10/" itemprop="item">
+			<span itemprop="name">Excel Questions</span>
+		</a>
+		<meta itemprop="position" content="3">
+	</li>
+
+				
+			
+		</ul>
+	
+
+			
+
+	
+
+	
+
+		
+		
+		<div id="bc-adngin-top-wrapper">
+			<div id="adngin-top_LB_HB-0" data-google-query-id="CMD39_r9qY4DFeTbGAIdQ_wSLQ"><div id="sn_ad_label_adngin-top_LB_HB-0" class="sn_ad_label" style="color:#000000;font-size:12px;margin:0;text-align:center;">ADVERTISEMENT</div><div id="google_ads_iframe_/22152718,266381810/sws-hb//mrexcel.com//mrexcel_top_LB_HB_0__container__" style="border: 0pt;"><iframe id="google_ads_iframe_/22152718,266381810/sws-hb//mrexcel.com//mrexcel_top_LB_HB_0" name="google_ads_iframe_/22152718,266381810/sws-hb//mrexcel.com//mrexcel_top_LB_HB_0" title="3rd party ad content" width="728" height="90" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" style="border: 0px; vertical-align: bottom;" aria-label="Advertisement" tabindex="0" data-google-container-id="8"></iframe></div></div>
+		</div>
+
+	
+
+
+
+			
+	
+
+			
+	
+
+
+			
+				<div class="p-body-header">
+					
+						
+							<div class="p-title ">
+								
+									
+										<h1 class="p-title-value">MAX function not working</h1>
+									
+									
+								
+							</div>
+						
+
+						
+							<div class="p-description">
+	<ul class="listInline listInline--bullet">
+		<li>
+			<i class="fa--xf far fa-user "><svg xmlns="http://www.w3.org/2000/svg" role="img"><title>Thread starter</title><use href="/board/data/local/icons/regular.svg?v=1750327983#user"></use></svg></i>
+			<span class="u-srOnly">Thread starter</span>
+
+			<a href="/board/members/mlamarre.280107/" class="username  u-concealed" dir="auto" data-user-id="280107" data-xf-init="member-tooltip" id="js-XFUniqueId3">mlamarre</a>
+		</li>
+		<li>
+			<i class="fa--xf far fa-clock "><svg xmlns="http://www.w3.org/2000/svg" role="img"><title>Start date</title><use href="/board/data/local/icons/regular.svg?v=1750327983#clock"></use></svg></i>
+			<span class="u-srOnly">Start date</span>
+
+			<a href="/board/threads/max-function-not-working.974248/" class="u-concealed"><time class="u-dt" dir
+ggleTarget" data-href="trigger-href"></div>
+	</footer>
+
+							
+						</div>
+
+					
+					</div>
+				
+
+		
+			<div class="message-cell message-cell--vote">
+				<div class="message-column">
+				
+					
+						
+
+	
+	
+	<div class="contentVote  js-contentVote " data-xf-init="content-vote" data-content-id="post-4674775">
+		
+			<meta itemprop="upvoteCount" content="0">
+		
+
+		<a href="javascript:" class="contentVote-vote is-disabled contentVote-vote--up " data-vote="up"><span class="u-srOnly">Upvote</span></a>
+
+		<span class="contentVote-score   js-voteCount" data-score="0">0</span>
+
+		
+	</div>
+
+
+					
+
+					
+				
+				</div>
+			</div>
+		
+	
+			</div>
+		
+	</article>
+
+	
+	
+
+	
+
+		
+		
+			
+				
+				<div class="message" id="adngin-incontent_leaderboard-0" data-google-query-id="CL339_r9qY4DFeTbGAIdQ_wSLQ"><div id="sn_ad_label_adngin-incontent_leaderboard-0" class="sn_ad_label" style="color:#000000;font-size:12px;margin:0;text-align:center;">ADVERTISEMENT</div><div id="google_ads_iframe_/22152718,266381810/mrexcel_incontent_leaderboard_0__container__" style="border: 0pt;"><iframe id="google_ads_iframe_/22152718,266381810/mrexcel_incontent_leaderboard_0" name="google_ads_iframe_/22152718,266381810/mrexcel_incontent_leaderboard_0" title="3rd party ad content" width="1" height="1" scrolling="no" marginwidth="0" marginheight="0" frameborder="0" style="border: 0px; vertical-align: bottom; width: 970px; height: 250px;" aria-label="Advertisement" tabindex="0" data-google-container-id="5"></iframe></div></div>
+			
+		
+
+	
+
+	
+
+		
+		
+			
+		
+
+	
+
+
+
+					
+
+					
+
+				
+
+					
+
+					
+						
+
+	
+	
+
+	
+
+	
+	<article class="message message--post  js-post js-inlineModContainer  " data-author="Joe4" data-content="post-4674778" id="js-post-4674778" itemscope="" itemtype="https://schema.org/Answer" itemid="https://www.mrexcel.com/board/posts/4674778/">
+
+		
+			<meta itemprop="parentItem" itemscope="" itemid="https://www.mrexcel.com/board/threads/max-function-not-working.974248/">
+		
+
+		<span class="u-anchorTarget" id="post-4674778"></span>
+
+		
+			<div class="message-inner">
+				
+					<div class="message-cell message-cell--user">
+						
+
+	<section class="message-user" itemprop="author" itemscope="" itemtype="https://schema.org/Person" itemid="https://www.mrexcel.com/board/members/joe4.6721/">
+
+		
+			<meta itemprop="url" content="https://www.mrexcel.com/board/members/joe4.6721/">
+		
+
+		<div class="message-avatar ">
+			<div class="message-avatar-wrapper">
+				
+				<a href="/board/members/joe4.6721/" class="avatar avatar--m" data-user-id="6721" data-xf-init="member-tooltip" id="js-XFUniqueId12">
+			<img src="/board/data/avatars/m/6/6721.jpg?1574703013" srcset="/board/data/avatars/l/6/6721.jpg?1574703013 2x" alt="Joe4" class="avatar-u6721-m" width="96" height="96" loading="lazy" itemprop="image"> 
+		</a>
+				
+			</div>
+		</div>
+		<div class="message-userDetails">
+			<h4 class="message-name"><a href="/board/members/joe4.6721/" class="username " dir="auto" data-user-id="6721" data-xf-init="member-tooltip" id="js-XFUniqueId13"><span class="username--style11 username--moderator username--admin" itemprop="name">Joe4</span></a></h4>
+			<h5 class="userTitle message-userTitle" dir="auto" itemprop="jobTitle">MrExcel MVP, Junior Admin</h5>
+			
+		</div>
+		
+			
+			
+				<div class="message-userExtras">
+				
+					
+						<dl class="pairs pairs--noColon pairs--rows pairs--rows--centered">
+							<dt>Joined</dt>
+							<dd>Aug 1, 2002</dd>
+						</dl>
+					
+					
+						<dl class="pairs pairs--noColon pairs--rows pairs--rows--centered">
+							<dt>Messages</dt>
+							<dd>75,288</dd>
+						</dl>
+					
+					
+					
+					
+					
+					
+					
+					
+						
+
+	
+		
+			
+
+			
+				<dl class="pairs pairs--noColon pairs--rows pairs--rows--centered" data-field="user_office_version">
+					<dt>Office Version</dt>
+					<dd><ol class="listInline listInline--customField" data-field="user_office_version"><li>365</li></ol></dd>
+				</dl>
+			
+		
+	
+		
+			
+
+			
+				<dl class="pairs pairs--noColon pairs--rows pairs--rows--centered" data-field="user_os">
+					<dt>Platform</dt>
+					<dd><ol class="listInline listInline--customField" data-field="user_os"><li>Windows</li></ol></dd>
+				</dl>
+			
+		
+	
+
+						
+					
+				
+				</div>
+			
+		
+		<span class="message-userArrow"></span>
+	</section>
+
+					</div>
+				
+
+				
+		
+					<div class="message-cell message-cell--main">
+					
+						<div class="message-main js-quickEditTarget">
+
+							
+								
+
+	
+
+	<header class="message-attribution message-attribution--split">
+		<ul class="message-attribution-main listInline ">
+			
+			
+			<li class="u-concealed">
+				<a href="/board/threads/max-function-not-working.974248/post-4674778" rel="nofollow" itemprop="url">
+					<time class="u-dt" dir="auto" datetime="2016-11-04T13:31:33-0400" data-timestamp="1478280693" data-date="Nov 4, 2016" data-time="1:31 PM" data-short="Nov '16" title="Nov 4, 2016 at 1:31 PM" itemprop="datePublished">Nov 4, 2016</time>
+				</a>
+			</li>
+			
+		</ul>
+
+		<ul class="message-attribution-opposite message-attribution-opposite--list ">
+			
+			<li>
+				<a href="/board/threads/max-function-not-working.974248/post-4674778" class="message-attribution-gadget" data-xf-init="share-tooltip" data-href="/board/posts/4674778/share" aria-label="Share" rel="nofollow" id="js-XFUniqueId58">
+					<i class="fa--xf far fa-share-alt "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#share-alt"></use></svg></i>
+				</a>
+			</li>
+			
+				<li class="u-hidden js-embedCopy">
+					
+	<a href="javascript:" data-xf-init="copy-to-clipboard" data-copy-text="<div class=&quot;js-xf-embed&quot; data-url=&quot;https://www.mrexcel.com/board&quot; data-content=&quot;post-4674778&quot;></div><script defer src=&quot;https://www.mrexcel.com/board/js/xf/external_embed.js?_v=5ad0c283&quot;></script>" data-success="Embed code HTML copied to clipboard." class="">
+		<i class="fa--xf far fa-code "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#code"></use></svg></i>
+	</a>
+
+				</li>
+			
+			
+			
+				<li>
+					<a href="/board/threads/max-function-not-working.974248/post-4674778" rel="nofollow">
+						#5
+					</a>
+				</li>
+			
+		</ul>
+	</header>
+
+							
+
+							<div class="message-content js-messageContent">
+							
+
+								
+									
+	
+	
+	
+
+								
+
+								
+									
+	
+
+	<div class="message-userContent lbContainer js-lbContainer " data-lb-id="post-4674778" data-lb-caption-desc="Joe4 · Nov 4, 2016 at 1:31 PM">
+
+		
+
+		<article class="message-body js-selectToQuote">
+			
+				
+
+	
+
+		
+		
+		
+
+	
+
+
+			
+
+			<div itemprop="text">
+				
+					<div class="bbWrapper"><blockquote data-attributes="" data-quote="" data-source="" class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<span style="color: #333333">I figured it out. I had "1" instead of just the number so it was returning it as text.</span>
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Click to expand...</a></div>
+	</div>
+</blockquote>Yep, I figured it was something like that.<br>
+Quick tip to remember: Anything enclosed in double-quotes is treated as text.  Numbers should not be surrounded in quotes.</div>
+				
+			</div>
+
+			<div class="js-selectToQuoteEnd">&nbsp;</div>
+			
+				
+			
+		</article>
+
+		
+
+		
+	</div>
+
+								
+
+								
+									
+	
+
+	
+
+								
+
+								
+									
+	
+
+								
+
+							
+							</div>
+
+							
+								
+	
+
+	<footer class="message-footer">
+		
+			<div class="message-microdata" itemprop="interactionStatistic" itemtype="https://schema.org/InteractionCounter" itemscope="">
+				<meta itemprop="userInteractionCount" content="0">
+				<meta itemprop="interactionType" content="https://schema.org/LikeAction">
+			</div>
+		
+
+		
+
+		<div class="reactionsBar js-reactionsList ">
+			
+		</div>
+
+		<div class
+se></svg></i>
+							<span>Facebook</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--twitter" href="#_xfUid-1-1751865068" data-href="https://twitter.com/intent/tweet?url={url}&amp;text={title}" id="js-XFUniqueId37">
+							<i class="fa--xf fab fa-x "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg></i>
+							<span>X</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--bluesky" href="#_xfUid-1-1751865068" data-href="https://bsky.app/intent/compose?text={url}" id="js-XFUniqueId38">
+							<i class="fa--xf fab fa-bluesky "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" role="img" aria-hidden="true"><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3C61.6-9.4 37.5-1.7 21.6 5.5C3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7c3.3-.5 6.6-.9 10-1.4c-3.3 .5-6.6 1-10 1.4C74.3 308.6-9.1 342.8 100.3 464.5C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4c102.4-103.4 28.1-156-65.8-169.9c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3c64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1z"></path></svg></i>
+							<span>Bluesky</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--linkedin" href="#_xfUid-1-1751865068" data-href="https://www.linkedin.com/sharing/share-offsite/?url={url}" id="js-XFUniqueId39">
+							<i class="fa--xf fab fa-linkedin "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#linkedin"></use></svg></i>
+							<span>LinkedIn</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--reddit" href="#_xfUid-1-1751865068" data-href="https://reddit.com/submit?url={url}&amp;title={title}" id="js-XFUniqueId40">
+							<i class="fa--xf fab fa-reddit-alien "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#reddit-alien"></use></svg></i>
+							<span>Reddit</span>
+						</a>
+					
+
+					
+
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--whatsApp" href="#_xfUid-1-1751865068" data-href="https://api.whatsapp.com/send?text={title}&nbsp;{url}" id="js-XFUniqueId41">
+							<i class="fa--xf fab fa-whatsapp "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#whatsapp"></use></svg></i>
+							<span>WhatsApp</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--email" href="#_xfUid-1-1751865068" data-href="mailto:?subject={title}&amp;body={url}" id="js-XFUniqueId42">
+							<i class="fa--xf far fa-envelope "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#envelope"></use></svg></i>
+							<span>Email</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--share is-hidden" href="#_xfUid-1-1751865068" data-xf-init="web-share" data-title="" data-text="" data-url="" data-hide=".shareButtons-button:not(.shareButtons-button--share)" id="js-XFUniqueId43">
+
+							<i class="fa--xf far fa-share-alt "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#share-alt"></use></svg></i>
+							<span>Share</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--link" href="#_xfUid-1-1751865068" data-clipboard="{url}" id="js-XFUniqueId44">
+							<i class="fa--xf far fa-link "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/regular.svg?v=1750327983#link"></use></svg></i>
+							<span>Link</span>
+						</a>
+					
+				
+			</div>
+		</div>
+	
+
+</div>
+
+
+
+
+
+
+
+</div>
+					
+				</div>
+
+				
+					<div class="p-body-sidebar">
+						
+						
+							<div class="block" data-widget-id="19" data-widget-key="bc_mrexcel_share_this_page" data-widget-definition="share_page">
+		<div class="block-container">
+			<h3 class="block-minorHeader">Share this page</h3>
+			<div class="block-body block-row">
+				
+					
+
+	
+
+	
+		
+
+		<div class="shareButtons shareButtons--iconic" data-xf-init="share-buttons" data-page-url="" data-page-title="" data-page-desc="" data-page-image="">
+			<span class="u-anchorTarget" id="_xfUid-2-1751865068"></span>
+
+			
+
+			<div class="shareButtons-buttons">
+				
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--facebook" href="#_xfUid-2-1751865068" data-href="https://www.facebook.com/sharer.php?u={url}" id="js-XFUniqueId45">
+							<i class="fa--xf fab fa-facebook-f "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#facebook-f"></use></svg></i>
+							<span>Facebook</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--twitter" href="#_xfUid-2-1751865068" data-href="https://twitter.com/intent/tweet?url={url}&amp;text={title}" id="js-XFUniqueId46">
+							<i class="fa--xf fab fa-x "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg></i>
+							<span>X</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--bluesky" href="#_xfUid-2-1751865068" data-href="https://bsky.app/intent/compose?text={url}" id="js-XFUniqueId47">
+							<i class="fa--xf fab fa-bluesky "><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" role="img" aria-hidden="true"><path d="M407.8 294.7c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3zM288 227.1C261.9 176.4 190.9 81.9 124.9 35.3C61.6-9.4 37.5-1.7 21.6 5.5C3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7c3.3-.5 6.6-.9 10-1.4c-3.3 .5-6.6 1-10 1.4C74.3 308.6-9.1 342.8 100.3 464.5C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4c102.4-103.4 28.1-156-65.8-169.9c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3c64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1z"></path></svg></i>
+							<span>Bluesky</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--linkedin" href="#_xfUid-2-1751865068" data-href="https://www.linkedin.com/sharing/share-offsite/?url={url}" id="js-XFUniqueId48">
+							<i class="fa--xf fab fa-linkedin "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#linkedin"></use></svg></i>
+							<span>LinkedIn</span>
+						</a>
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--reddit" href="#_xfUid-2-1751865068" data-href="https://reddit.com/submit?url={url}&amp;title={title}" id="js-XFUniqueId49">
+							<i class="fa--xf fab fa-reddit-alien "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/board/data/local/icons/brands.svg?v=1750327983#reddit-alien"></use></svg></i>
+							<span>Reddit</span>
+						</a>
+					
+
+					
+
+					
+
+					
+						<a class="shareButtons-button shareButtons-button--brand shareButtons-button--whatsApp" hr

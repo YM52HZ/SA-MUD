@@ -1,0 +1,25 @@
+<title>[株式会社Tixplus] Login | Backlog</title>
+<img class="header-icon-set__image" src="/SpaceImage.action" alt="株式会社Tixplus">
+<form action="/Login.action" method="POST" id="Login" name="Login">
+            <input type="hidden" name="clientTimezoneOffset" id="Login_clientTimezoneOffset" value="360">
+            <input type="hidden" name="url" value="/gantt/creative" id="Login_url">
+<input type="submit" value="Login" id="submit" class="button button--primary -w-full -h-large">
+</form>
+<form action="/NulabAccountAuthentication.action?url=%2Fgantt%2Fcreative&amp;originalUrl=%2FLoginDisplay.action%3Furl%3D%252Fgantt%252Fcreative" method="GET">
+              <input type="hidden" name="url" value="/gantt/creative" id="NulabAccountAuthentication_url">
+<input type="submit" value="Login" id="NulabAccountAuthentication_submit" class="button button--primary -w-full -h-large nulab-account-button">
+</form>
+<script type="text/javascript">
+            if (location.hash) {
+                var url = jQuery("#Login_url").val();
+                if (location.search.indexOf(encodeURIComponent(url)) >= 0 && url.indexOf("#") == -1) {
+                    jQuery("#Login_url").val(url + location.hash);
+                }
+                if (jQuery("#NulabAccountAuthentication_url")) {
+                    var url2 = jQuery("#NulabAccountAuthentication_url").val();
+                    if (location.search.indexOf(encodeURIComponent(url2)) >= 0 && url2.indexOf("#") == -1) {
+                        jQuery("#NulabAccountAuthentication_url").val(url + location.hash);
+                    }
+                }
+            }
+</script>

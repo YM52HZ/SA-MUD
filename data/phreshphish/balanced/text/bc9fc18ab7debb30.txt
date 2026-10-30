@@ -1,0 +1,204 @@
+<title>Best Practices for Securing Shortened Links | Ln.run</title>
+<img src="https://cdn.shortenworld.com/lnrun/static/img/logo/logo-white.png" srcset="https://cdn.shortenworld.com/lnrun/static/img/logo/logo-white.png 2x" alt="ln.run free url shortener logo">
+<img src="https://cdn.shortenworld.com/lnrun/static/img/logo/logo.png" srcset="https://cdn.shortenworld.com/lnrun/static/img/logo/logo.png 2x" alt="ln.run free url shortener logo">
+<a class="nav_btn" href="https://shortenworld.com/register">Create Account</a>
+<a href="https://shortenworld.com/register">Create Account</a>
+<form class="banner_search_form banner_search_form_two" action="/page/shorten-url" name="ln_shorten_link" method="post">
+                <input type="text" name="url" id="shorten-url" class="form-control" placeholder="Enter your long link">
+                <button id="createNewLink" type="button" onclick="confirmCreate()"><i class="fa-solid fa-link"></i> Shorten Link</button>
+                <button id="copyLink" type="button" onclick="copyShortLink()" class="d-none"><i class="fa-regular fa-clone"></i> Copy Link</button>
+            </div>
+<ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px" data-ad-client="ca-pub-4698156363970995" data-ad-slot="7264717628" data-adsbygoogle-status="done" data-ad-status="unfilled"><div id="aswift_1_host" style="border: medium; height: 90px; width: 728px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_1" name="aswift_1" style="left:0;position:absolute;top:0;border:0;width:728px;height:90px;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="728" height="90" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-4698156363970995&amp;output=html&amp;h=90&amp;slotname=7264717628&amp;adk=568168981&amp;adf=171681504&amp;pi=t.ma~as.7264717628&amp;w=728&amp;abgtt=6&amp;lmt=1752797424&amp;format=728x90&amp;url=https%3A%2F%2Fln.run%2Fblog%2Fbest-practices-for-securing-shortened-links%3Futm_source%3Dcenti.ai.%40j29n9%26utm_medium%3Dreferral%26utm_campaign%3Dlnnf&amp;wgl=1&amp;dt=1752800499711&amp;bpp=2&amp;bdt=1328&amp;idt=202&amp;shv=r20250716&amp;mjsv=m202507160101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;prev_fmts=0x0&amp;nras=1&amp;correlator=1833620660047&amp;frm=20&amp;pv=1&amp;u_tz=-360&amp;u_his=1&amp;u_h=768&amp;u_w=1366&amp;u_ah=768&amp;u_aw=1366&amp;u_cd=24&amp;u_sd=1&amp;adx=311&amp;ady=381&amp;biw=1349&amp;bih=683&amp;scr_x=0&amp;scr_y=0&amp;eid=31093039%2C31093425%2C95362656%2C95365881%2C95366346%2C31093503%2C95359266%2C95366365&amp;oid=2&amp;pvsid=5134722741808023&amp;tmod=538318229&amp;uas=0&amp;nvt=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1366%2C0%2C1366%2C768%2C1366%2C683&amp;vis=1&amp;rsz=o%7C%7CoeE%7C&amp;abl=CS&amp;pfx=0&amp;fu=0&amp;bc=31&amp;bz=1&amp;ifi=2&amp;uci=a!2&amp;fsb=1&amp;dtd=208" data-google-container-id="a!2" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins>
+<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4698156363970995" crossorigin="anonymous" data-checked-head="true"></script>
+<ins class="adsbygoogle" style="display: block; height: 0px;" data-ad-client="ca-pub-4698156363970995" data-ad-slot="6184928145" data-ad-format="auto" data-full-width-responsive="true" data-adsbygoogle-status="done" data-ad-status="unfilled"><div id="aswift_2_host" style="border: medium; height: 0px; width: 850px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block; overflow: hidden; opacity: 0;"><iframe id="aswift_2" name="aswift_2" style="left: 0px; position: absolute; top: 0px; border: 0px; width: 850px; height: 0px; min-height: auto; max-height: none; min-width: auto; max-width: none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="850" height="0" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-4698156363970995&amp;output=html&amp;h=280&amp;slotname=6184928145&amp;adk=2926524589&amp;adf=925050364&amp;pi=t.ma~as.6184928145&amp;w=850&amp;abgtt=6&amp;fwrn=4&amp;fwrnh=100&amp;lmt=1752797424&amp;rafmt=1&amp;format=850x280&amp;url=https%3A%2F%2Fln.run%2Fblog%2Fbest-practices-for-securing-shortened-links%3Futm_source%3Dcenti.ai.%40j29n9%26utm_medium%3Dreferral%26utm_campaign%3Dlnnf&amp;fwr=0&amp;fwrattr=true&amp;rpe=1&amp;resp_fmts=3&amp;wgl=1&amp;dt=1752800499713&amp;bpp=1&amp;bdt=1329&amp;idt=330&amp;shv=r20250716&amp;mjsv=m202507160101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;prev_fmts=0x0%2C728x90&amp;nras=1&amp;correlator=1833620660047&amp;frm=20&amp;pv=1&amp;u_tz=-360&amp;u_his=1&amp;u_h=768&amp;u_w=1366&amp;u_ah=768&amp;u_aw=1366&amp;u_cd=24&amp;u_sd=1&amp;adx=390&amp;ady=859&amp;biw=1349&amp;bih=683&amp;scr_x=0&amp;scr_y=0&amp;eid=31093039%2C31093425%2C95362656%2C95365881%2C95366346%2C31093503%2C95359266%2C95366365&amp;oid=2&amp;pvsid=5134722741808023&amp;tmod=538318229&amp;uas=0&amp;nvt=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1366%2C0%2C1366%2C768%2C1366%2C683&amp;vis=1&amp;rsz=%7C%7CopeEbr%7C&amp;abl=CS&amp;pfx=0&amp;fu=128&amp;bc=31&amp;bz=1&amp;ifi=3&amp;uci=a!3&amp;btvi=1&amp;fsb=1&amp;dtd=336" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true" data-google-query-id="CJ_3o9qaxY4DFeKrjggdCmsEUg"></iframe></div></ins>
+<h1>Best Practices for Securing Shortened Links</h1>
+<p>In today's digital age, shortened links have become a cornerstone of online communication. From social media posts and email marketing campaigns to customer service messages and influencer promotions, short URLs are everywhere. They simplify the sharing process, improve aesthetics, and even offer branding opportunities. However, shortened links also come with inherent risks. Without proper safeguards, they can become vehicles for phishing attacks, malware distribution, and other malicious activities.</p>
+<p>This article delves deep into the <strong>best practices for securing shortened links</strong>, exploring both user-side and platform-side precautions, real-world threats, and how businesses and individuals can build trust while still benefiting from URL shortening.</p>
+<h2 class="wp-block-heading">Why Securing Shortened Links Matters</h2>
+<p>Shortened links hide the destination URL, making it difficult for users to know where a link will lead before clicking. This obscurity creates a breeding ground for cybercriminals to distribute dangerous content. Whether it's ransomware, phishing pages, or counterfeit sites, the risks are real.</p>
+<p><strong>Key reasons to secure shortened links:</strong></p>
+<ul class="wp-block-list">
+<li><strong>User Trust:</strong> Secure links build credibility with your audience.</li>
+<li><strong>Reputation Management:</strong> If a malicious actor abuses your shortened links, it can damage your brand's image.</li>
+<li><strong>Compliance and Data Privacy:</strong> Many regions now require strict adherence to user privacy and data handling, and malicious links can put you at legal risk.</li>
+<li><strong>SEO Protection:</strong> Google may flag or blacklist unsafe links, damaging search engine rankings.</li>
+</ul>
+<h2 class="wp-block-heading">Understanding the Threat Landscape</h2>
+<p>Before diving into protection strategies, it’s essential to understand the potential dangers posed by unsecured short links.</p>
+<h3 class="wp-block-heading">1. <strong>Phishing Attacks</strong></h3>
+<p>Hackers may disguise phishing pages with short links to trick users into submitting credentials or personal data. Because the link's destination is hidden, victims often realize too late.</p>
+<h3 class="wp-block-heading">2. <strong>Malware Distribution</strong></h3>
+<p>Short URLs are often used to distribute malware, viruses, or ransomware. A user might unknowingly download a harmful file just by clicking.</p>
+<h3 class="wp-block-heading">3. <strong>Link Hijacking</strong></h3>
+<p>If you’re not monitoring or protecting your shortened links, bad actors might hijack them using redirects or impersonation to mislead users.</p>
+<h3 class="wp-block-heading">4. <strong>Analytics Abuse</strong></h3>
+<p>Attackers may try to exploit open analytics tools connected to short links to collect user data or flood systems with bot traffic.</p>
+<h2 class="wp-block-heading">Best Practices for Securing Shortened Links</h2>
+<h3 class="wp-block-heading">1. <strong>Use a Trusted URL Shortener</strong></h3>
+<p>Not all URL shortening services are created equal. Some offer better security, uptime, and compliance features than others.</p>
+<p><strong>Choose services that provide:</strong></p>
+<ul class="wp-block-list">
+<li>SSL (HTTPS) support</li>
+<li>Spam and abuse monitoring</li>
+<li>Expiration settings</li>
+<li>Branded link capabilities</li>
+<li>Real-time analytics</li>
+<li>API access with authentication</li>
+</ul>
+<p><strong>Popular secure services include:</strong></p>
+<ul class="wp-block-list">
+<li>ShortenWorld</li>
+<li>Bitly</li>
+<li>TinyURL Pro</li>
+<li>Rebrandly</li>
+<li>Short.io</li>
+<li>Your own custom URL shortener with security modules</li>
+</ul>
+<blockquote class="wp-block-quote">
+<p><em>Tip: Consider hosting your own shortening platform with full control over link management and security policies.</em></p>
+</blockquote>
+<h3 class="wp-block-heading">2. <strong>Enable HTTPS on All Short Links</strong></h3>
+<p>Security begins with <strong>HTTPS encryption</strong>. If a short link doesn’t use HTTPS, data transmitted between the user and the website is vulnerable to interception.</p>
+<p>HTTPS also boosts SEO and trust. Major browsers flag non-HTTPS pages as “Not Secure,” which can drive users away.</p>
+<p><strong>Ensure:</strong></p>
+<ul class="wp-block-list">
+<li>All links redirect to HTTPS destinations</li>
+<li>Your short domain has a valid SSL certificate</li>
+<li>Your shortening service enforces HTTPS automatically</li>
+</ul>
+<h3 class="wp-block-heading">3. <strong>Implement Link Expiry and Access Controls</strong></h3>
+<p>Sometimes, links are only needed for a short time. By setting expiration dates or limiting access to specific IP addresses or users, you reduce the window of exposure.</p>
+<p><strong>Options to consider:</strong></p>
+<ul class="wp-block-list">
+<li>Expire links after a set time</li>
+<li>Limit the number of clicks</li>
+<li>Restrict access based on location or device</li>
+<li>Use password-protected links</li>
+</ul>
+<p>These methods are especially useful for sensitive content like documents, promotions, or private events.</p>
+<h3 class="wp-block-heading">4. <strong>Monitor Link Activity and Analytics</strong></h3>
+<p>Monitoring the performance and usage of your shortened links helps detect suspicious behavior quickly.</p>
+<p>Look for:</p>
+<ul class="wp-block-list">
+<li>Unusual click spikes</li>
+<li>Traffic from unknown regions</li>
+<li>Clicks at odd hours</li>
+<li>Device fingerprint anomalies</li>
+</ul>
+<p>By integrating real-time monitoring and alert systems, you can automatically disable or reroute links when threats are detected.</p>
+<h3 class="wp-block-heading">5. <strong>Educate Your Users and Staff</strong></h3>
+<p>Even with the best security in place, human error can compromise your efforts. Educating your audience and employees on safe link practices is essential.</p>
+<p><strong>Training topics might include:</strong></p>
+<ul class="wp-block-list">
+<li>How to preview a short link before clicking</li>
+<li>Recognizing signs of phishing</li>
+<li>Reporting suspicious links</li>
+<li>Best practices for sharing links in emails or on social media</li>
+</ul>
+<p>Use internal policy documents or external FAQs to regularly communicate these guidelines.</p>
+<h3 class="wp-block-heading">6. <strong>Use Branded Short Domains</strong></h3>
+<p>Branded short links not only improve click-through rates but also instill trust. A user is more likely to trust <code>go.yourcompany.com/offer</code> than <code>ln.run/2x9wYz</code>.</p>
+<p><strong>Advantages of branded short links:</strong></p>
+<ul class="wp-block-list">
+<li>Improved brand visibility</li>
+<li>Higher trust and engagement</li>
+<li>Better control over link structure</li>
+<li>Easier detection of impersonation</li>
+</ul>
+<p>Branded links also make it easier to monitor abuse attempts and take down fraudulent versions.</p>
+<h3 class="wp-block-heading">7. <strong>Integrate URL Scanning and Reputation Checks</strong></h3>
+<p>Before redirecting users to a target URL, consider scanning the destination for known threats using security APIs like:</p>
+<ul class="wp-block-list">
+<li>Google Safe Browsing API</li>
+<li>VirusTotal API</li>
+<li>PhishTank</li>
+</ul>
+<p>Automatically flag or disable any link redirecting to unsafe destinations.</p>
+<p><strong>Some URL shorteners already integrate with these tools</strong>, but if you're using a custom solution, you can implement these APIs manually.</p>
+<h3 class="wp-block-heading">8. <strong>Blacklist Abusive Users or IPs</strong></h3>
+<p>If you notice repeated malicious activity coming from specific users or IP ranges, take proactive action.</p>
+<p>Use firewalls, rate limiting, and bot detection systems (like Cloudflare, Fail2Ban, or reCAPTCHA) to prevent abuse.</p>
+<p>You can also integrate your shortening tool with analytics systems (like Fluentd, Loki, or ELK Stack) to detect anomalies and block suspicious traffic in real-time.</p>
+<h3 class="wp-block-heading">9. <strong>Implement 2FA for Admin Panels</strong></h3>
+<p>If you manage your own URL shortener, protecting the backend is just as important as securing the links themselves.</p>
+<p><strong>Best admin security practices:</strong></p>
+<ul class="wp-block-list">
+<li>Use 2FA (Two-Factor Authentication)</li>
+<li>Limit access by IP or VPN</li>
+<li>Log all administrative actions</li>
+<li>Keep software up to date</li>
+<li>Use strong, rotating passwords</li>
+</ul>
+<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4698156363970995" crossorigin="anonymous" data-checked-head="true"></script>
+<ins class="adsbygoogle" style="display: block; height: 600px;" data-ad-client="ca-pub-4698156363970995" data-ad-slot="6861653360" data-ad-format="auto" data-full-width-responsive="true" data-adsbygoogle-status="done" data-ad-status="unfilled"><div id="aswift_5_host" style="border: medium; height: 600px; width: 300px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block; overflow: visible;"><iframe id="aswift_5" name="aswift_5" style="left:0;position:absolute;top:0;border:0;width:300px;height:600px;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="300" height="600" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-4698156363970995&amp;output=html&amp;h=600&amp;slotname=6861653360&amp;adk=2455626007&amp;adf=165606728&amp;pi=t.ma~as.6861653360&amp;w=300&amp;abgtt=6&amp;fwrn=4&amp;fwrnh=100&amp;lmt=1752797424&amp;rafmt=1&amp;format=300x600&amp;url=https%3A%2F%2Fln.run%2Fblog%2Fbest-practices-for-securing-shortened-links%3Futm_source%3Dcenti.ai.%40j29n9%26utm_medium%3Dreferral%26utm_campaign%3Dlnnf&amp;fwr=0&amp;fwrattr=true&amp;rpe=1&amp;resp_fmts=4&amp;wgl=1&amp;dt=1752800499717&amp;bpp=1&amp;bdt=1333&amp;idt=547&amp;shv=r20250716&amp;mjsv=m202507160101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;prev_fmts=0x0%2C728x90%2C850x280&amp;nras=1&amp;correlator=1833620660047&amp;frm=20&amp;pv=1&amp;u_tz=-360&amp;u_his=1&amp;u_h=768&amp;u_w=1366&amp;u_ah=768&amp;u_aw=1366&amp;u_cd=24&amp;u_sd=1&amp;adx=10&amp;ady=130&amp;biw=1349&amp;bih=683&amp;scr_x=0&amp;scr_y=0&amp;eid=31093039%2C31093425%2C95362656%2C95365881%2C95366346%2C31093503%2C95359266%2C95366365&amp;oid=2&amp;pvsid=5134722741808023&amp;tmod=538318229&amp;uas=0&amp;nvt=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1366%2C0%2C1366%2C768%2C1366%2C683&amp;vis=1&amp;rsz=%7C%7CfE%7C&amp;abl=CF&amp;pfx=0&amp;fu=128&amp;bc=31&amp;bz=1&amp;ifi=6&amp;uci=a!6&amp;fsb=1&amp;dtd=551" data-google-container-id="a!6" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins>
+<script>
+function confirmCreate() {
+	buttonUpdating($('#createNewLink'), '<i class="fas fa-sync fa-spin"></i> Shorten Link');
+	
+	var myForm = $('form[name=ln_shorten_link]');
+	$.post(myForm.attr('action'), myForm.serialize(), function(json) {
+		buttonUpdate($('#createNewLink'), '<i class="fa-solid fa-link"></i> Shorten Link');
+		
+		if (json.code == 0) {
+			iziToast['success']({
+				backgroundColor: '#5cc9a7',
+				messageColor: '#ffffff',
+				iconColor: '#ffffff',
+				icon: 'las la-check',
+	            message: json.message,
+	            position: "topRight"
+	        });
+			
+			$('form[name=ln_shorten_link] input[name=url]').val(json.data);
+			$('#copyLink').removeClass('d-none');
+			$('#createNewLink').addClass('d-none');
+			
+			if($("#my-short-link").length > 0) {
+				loadShortenLinks();
+			}
+		} else {
+			iziToast['error']({
+				backgroundColor: '#f25767',
+				messageColor: '#ffffff',
+				iconColor: '#ffffff',
+				icon: 'las la-exclamation',
+	            message: json.message,
+	            position: "topRight"
+	        });
+			
+		}
+	});
+}
+</script>
+<script>
+$(document).ready(function() {
+	  $('.r89-sticky-top-close-button').on('click', function() {
+	    $(this).parent().hide();
+	  });
+	  
+		// Target the adsbygoogle elements
+	    const adsElements = document.querySelectorAll('ins.adsbygoogle');
+
+	    // Create a MutationObserver instance
+	    const observer = new MutationObserver((mutationsList) => {
+	        mutationsList.forEach((mutation) => {
+	            if (mutation.type === 'attributes' && mutation.attributeName === 'data-ad-status') {
+	                const targetElement = mutation.target;
+
+	                // Check if the ad is unfilled
+	                if (targetElement.getAttribute('data-ad-status') === 'filled') {
+	                    // Find sibling and hide it
+	                    $(targetElement).siblings('.r89-sticky-top-close-button').css('display', 'block');
+	                }
+	            }
+	        });
+	    });
+
+	    // Attach the observer to each adsbygoogle element
+	    adsElements.forEach((adElement) => {
+	        observer.observe(adElement, { attributes: true });
+	    });
+	});
+</script>
+<div class="iziToast-wrapper iziToast-wrapper-topRight"><div class="iziToast-capsule" style="height: auto;"><div data-izitoast-ref="1752803163319" class="iziToast fadeInUp iziToast-theme-light iziToast-color-red iziToast-animateInside iziToast-opened" id="VVJMJTIwTm90JTIwRm91bmQuJTIwJTNDYnIlMkYlM0VVbmZvcnR1bmF0ZWx5JTJDJTIwdGhlJTIwc2hvcnQlMjBsaW5rJTIweW91JTIwaGF2ZSUyMGVudGVyZWQlMjBpcyUyMGElMjBiYWQlMjBsaW5rJTJDJTIwaGFzJTIwZXhwaXJlZCUyQyUyMG9yJTIwZG9lcyUyMG5vdCUyMGV4aXN0LiUyMCUzQ2JyJTJGJTNFUGxlYXNlJTIwZG91YmxlJTIwY2hlY2slMjB0aGUlMjBsaW5rJTIwZm9yJTIwYW55JTIwdHlwb3MlMjBvciUyMGVycm9ycyUyMGFuZCUyMHRyeSUyMGFnYWluIXJlZA" style="background: rgb(242, 87, 103);"><div class="iziToast-body" style="padding-left: 33px;"><i class="iziToast-icon las la-exclamation revealIn" style="color: rgb(255, 255, 255);"></i><div class="iziToast-texts"><p class="iziToast-message slideIn" style="color: rgb(255, 255, 255);">URL Not Found. <br>Unfortunately, the short link you have entered is a bad link, has expired, or does not exist. <br>Please double check the link for any typos or errors and try again!</p></div><div></div></div><button type="button" class="iziToast-close"></button><div class="iziToast-progressbar"><div style="transition: width 5000ms linear; width: 0%;"></div></div></div></div></div>
+<ins class="adsbygoogle adsbygoogle-noablate" style="display: none !important;" data-adsbygoogle-status="done" data-ad-status="unfilled"><div id="aswift_0_host" style="border: medium; height: 0px; width: 0px; margin: 0px; padding: 0px; position: relative; visibility: visible; background-color: transparent; display: inline-block;"><iframe id="aswift_0" name="aswift_0" style="left:0;position:absolute;top:0;border:0;width:undefinedpx;height:undefinedpx;min-height:auto;max-height:none;min-width:auto;max-width:none;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-4698156363970995&amp;output=html&amp;adk=1812271804&amp;adf=3025194257&amp;abgtt=6&amp;lmt=1752797424&amp;plaf=1%3A2%2C7%3A2&amp;plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&amp;format=0x0&amp;url=https%3A%2F%2Fln.run%2Fblog%2Fbest-practices-for-securing-shortened-links%3Futm_source%3Dcenti.ai.%40j29n9%26utm_medium%3Dreferral%26utm_campaign%3Dlnnf&amp;pra=5&amp;wgl=1&amp;aihb=0&amp;aiudt=1&amp;asro=0&amp;aifxl=29_18~30_19&amp;aiapm=0.1542&amp;aiapmd=0.1542&amp;aiapmi=0.16&amp;aiapmid=0.16&amp;aiact=0.5423&amp;aiactd=0.5423&amp;aicct=0.7&amp;aicctd=0.5799&amp;ailct=0.5849&amp;ailctd=0.65&amp;aimart=4&amp;aimartd=4&amp;dt=1752800499695&amp;bpp=16&amp;bdt=1312&amp;idt=180&amp;shv=r20250716&amp;mjsv=m202507160101&amp;ptt=9&amp;saldr=aa&amp;abxe=1&amp;cookie_enabled=1&amp;eoidce=1&amp;nras=1&amp;correlator=1833620660047&amp;frm=20&amp;pv=2&amp;u_tz=-360&amp;u_his=1&amp;u_h=768&amp;u_w=1366&amp;u_ah=768&amp;u_aw=1366&amp;u_cd=24&amp;u_sd=1&amp;adx=-12245933&amp;ady=-12245933&amp;biw=1349&amp;bih=683&amp;scr_x=0&amp;scr_y=0&amp;eid=31093039%2C31093425%2C95362656%2C95365881%2C95366346%2C31093503%2C95359266%2C95366365&amp;oid=2&amp;pvsid=5134722741808023&amp;tmod=538318229&amp;uas=0&amp;nvt=1&amp;fsapi=1&amp;fc=1920&amp;brdim=0%2C0%2C0%2C0%2C1366%2C0%2C1366%2C768%2C1366%2C683&amp;vis=1&amp;rsz=%7C%7Cs%7C&amp;abl=NS&amp;fu=32768&amp;bc=31&amp;bz=1&amp;ifi=1&amp;uci=a!1&amp;fsb=1&amp;dtd=197" data-google-container-id="a!1" tabindex="0" title="Advertisement" aria-label="Advertisement" data-load-complete="true"></iframe></div></ins>

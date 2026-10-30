@@ -1,0 +1,155 @@
+<title>Azizi Venice</title>
+<title>Azizi Veniece</title>
+<img src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/logo.png" alt="logo" width="200" height="96">
+<img src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/web-banner.png" width="1905" height="818" alt="banner-img" class="desktop">
+<img src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/mob-banner.png" alt="banner-img" width="320" height="547" class="mobile">
+<input type="hidden" name="FullPhone" id="fullPhone1">
+<button type="submit" name="submit" class="cmn-btn w-100">ENQUIRE NOW<i></i></button>
+<h2>Waterfront Crystal Lagoon Community in Dubai South</h2>
+<p>Welcome to <strong>Azizi Venice,</strong> Dubai’s forthcoming legacy—an iconic waterfront community centered around a crystal-clear lagoon. Nestled in Dubai South, this master-planned destination offers Studios to 3-Bedroom Apartments starting at AED 655K, with a <strong>4% DLD Waiver.</strong></p>
+<a href="#" target="_blank" class="cmn-btn">Download Brochure <i></i></a>
+<img src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/about-img1.webp" alt="about-img">
+<img class=" ls-is-cached lazyloaded" data-src="/sites/default/files/styles/webp/public/2024-08/210%20x%20283.jpg.webp?itok=9_bordkb" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/gallary-new-1.png" alt="gallary" width="412" height="608">
+<img class=" ls-is-cached lazyloaded" data-src="/sites/default/files/styles/webp/public/2024-08/210%20x%20283.jpg.webp?itok=9_bordkb" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/gallary-2.png" alt="gallary" width="412" height="608">
+<img class=" ls-is-cached lazyloaded" data-src="/sites/default/files/styles/webp/public/2024-08/210%20x%20283.jpg.webp?itok=9_bordkb" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/gallary-1.png" alt="gallary" width="412" height="608">
+<img class=" ls-is-cached lazyloaded" data-src="/sites/default/files/styles/webp/public/2024-08/asset-1.jpg.webp?itok=ExFukMk5" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/gallary-3.png" alt="gallary" width="412" height="608">
+<img class=" ls-is-cached lazyloaded" data-src="/sites/default/files/styles/webp/public/2024-08/337%20x%20497.jpg.webp?itok=pM5gKEPY" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/gallary-4.png" alt="gallary" width="412" height="608">
+<img class="img-100 radius" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/luxury-1.png" alt="Live">
+<img class="img-100 radius" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/luxury-2.webp?itok=wVE9rcKJ" alt="Dine">
+<img class="img-100 radius" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/entertanment.webp?itok=MfgEoPir" alt="Entertainment">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d28965.159327579553!2d55.1296587!3d24.841814!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f75c492e97e91%3A0x1f0769f95fb1b1a3!2sAzizi%20Venice!5e0!3m2!1sen!2sin!4v1754547757093!5m2!1sen!2sin" width="100%" height="650" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<button type="submit" name="submit_btn" class="cmn-btn popup-form-button">Request a call back <i></i></button>
+<button type="submit" name="submit_btn" class="cmn-btn popup-form-button">BOOK NOW <i></i></button>
+<input type="hidden" name="FullPhone" id="fullPhone">
+<form action="/" method="post" id="popup-enquire">
+    <div class="row">
+        <div class="col-sm-12">
+            <div class="input-group">
+                <input type="text" name="Name" class="form-control form-control-common" placeholder="Name" required="">
+            </div>
+        </div>
+        <div class="col-sm-12">
+            <div class="input-group">
+                <input type="email" name="Email" class="form-control form-control-common" placeholder="Email" required="">
+            </div>
+        </div>
+        <div class="col-sm-12">
+            <div class="input-group">
+                <div class="iti iti--allow-dropdown iti--separate-dial-code"><div class="iti__flag-container"><div class="iti__selected-flag" role="combobox" aria-controls="iti-0__country-listbox" aria-owns="iti-0__country-listbox" aria-expanded="false" tabindex="0" title="United States: +1" aria-activedescendant="iti-0__item-us-preferred"><div class="iti__flag iti__us"></div><div class="iti__selected-dial-code">+1</div><div class="iti__arrow"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+<button type="submit" name="submit_btn" class="cmn-btn">ENQUIRE NOW<i></i></button>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        function getCookie(name) {
+            const match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+            return match ? decodeURIComponent(match[2]) : null;
+        }
+
+        const form = document.getElementById('enquire-now1');
+        const localStore = getCookie('local_store');
+
+        if (localStore) {
+            form.removeAttribute('action');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault(); 
+                alert(
+                    "You have just submitted the form for your interest in property. Please wait a minute before submitting again.");
+                location.reload();
+            });
+        }
+    });
+</script>
+
+<iframe id="youtube-video" src="https://www.youtube.com/embed/QQeEY8Cqz7M?si=lk8UAuZrrSrxBdtF" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="">
+</iframe>
+
+<img id="modalImage" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/thumb-gallary-1.png" class="img-fluid">
+<img id="modalImage" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/thumb-gallary-2.jpg" class="img-fluid">
+<img id="modalImage" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/thumb-gallary-3.png" class="img-fluid">
+<img id="modalImage" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/thumb-gallary-4.png" class="img-fluid">
+<img id="modalImage" src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/images/thumb-gallary-5.png" class="img-fluid">
+ria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fj"></div></div><span class="iti__country-name">Fiji</span><span class="iti__dial-code">+679</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-fi" role="option" data-dial-code="358" data-country-code="fi" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fi"></div></div><span class="iti__country-name">Finland (Suomi)</span><span class="iti__dial-code">+358</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-fr" role="option" data-dial-code="33" data-country-code="fr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fr"></div></div><span class="iti__country-name">France</span><span class="iti__dial-code">+33</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gf" role="option" data-dial-code="594" data-country-code="gf" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gf"></div></div><span class="iti__country-name">French Guiana (Guyane française)</span><span class="iti__dial-code">+594</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-pf" role="option" data-dial-code="689" data-country-code="pf" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__pf"></div></div><span class="iti__country-name">French Polynesia (Polynésie française)</span><span class="iti__dial-code">+689</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-ga" role="option" data-dial-code="241" data-country-code="ga" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ga"></div></div><span class="iti__country-name">Gabon</span><span class="iti__dial-code">+241</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gm" role="option" data-dial-code="220" data-country-code="gm" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gm"></div></div><span class="iti__country-name">Gambia</span><span class="iti__dial-code">+220</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-ge" role="option" data-dial-code="995" data-country-code="ge" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ge"></div></div><span class="iti__country-name">Georgia (საქართველო)</span><span class="iti__dial-code">+995</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-de" role="option" data-dial-code="49" data-country-code="de" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__de"></div></div><span class="iti__country-name">Germany (Deutschland)</span><span class="iti__dial-code">+49</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gh" role="option" data-dial-code="233" data-country-code="gh" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gh"></div></div><span class="iti__country-name">Ghana (Gaana)</span><span class="iti__dial-code">+233</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gi" role="option" data-dial-code="350" data-country-code="gi" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gi"></div></div><span class="iti__country-name">Gibraltar</span><span class="iti__dial-code">+350</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gr" role="option" data-dial-code="30" data-country-code="gr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gr"></div></div><span class="iti__country-name">Greece (Ελλάδα)</span><span class="iti__dial-code">+30</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gl" role="option" data-dial-code="299" data-country-code="gl" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gl"></div></div><span class="iti__country-name">Greenland (Kalaallit Nunaat)</span><span class="iti__dial-code">+299</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gd" role="option" data-dial-code="1" data-country-code="gd" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gd"></div></div><span class="iti__country-name">Grenada</span><span class="iti__dial-code">+1</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gp" role="option" data-dial-code="590" data-country-code="gp" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gp"></div></div><span class="iti__country-name">Guadeloupe</span><span class="iti__dial-code">+590</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gu" role="option" data-dial-code="1" data-country-code="gu" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gu"></div></div><span class="iti__country-name">Guam</span><span class="iti__dial-code">+1</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gt" role="option" data-dial-code="502" data-country-code="gt" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gt"></div></div><span class="iti__country-name">Guatemala</span><span class="iti__dial-code">+502</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gg" role="option" data-dial-code="44" data-country-code="gg" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gg"></div></div><span class="iti__country-name">Guernsey</span><span class="iti__dial-code">+44</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gn" role="option" data-dial-code="224" data-country-code="gn" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gn"></div></div><span class="iti__country-name">Guinea (Guinée)</span><span class="iti__dial-code">+224</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gw" role="option" data-dial-code="245" data-country-code="gw" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gw"></div></div><span class="iti__country-name">Guinea-Bissau (Guiné Bissau)</span><span class="iti__dial-code">+245</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-gy" role="option" data-dial-code="592" data-country-code="gy" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gy"></div></div><span class="iti__country-name">Guyana</span><span class="iti__dial-code">+592</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-ht" role="option" data-dial-code="509" data-country-code="ht" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ht"></div></div><span class="iti__country-name">Haiti</span><span class="iti__dial-code">+509</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-hn" role="option" data-dial-code="504" data-country-code="hn" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__hn"></div></div><span class="iti__country-name">Honduras</span><span class="iti__dial-code">+504</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-hk" role="option" data-dial-code="852" data-country-code="hk" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__hk"></div></div><span class="iti__country-name">Hong Kong (香港)</span><span class="iti__dial-code">+852</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-hu" role="option" data-dial-code="36" data-country-code="hu" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__hu"></div></div><span class="iti__country-name">Hungary (Magyarország)</span><span class="iti__dial-code">+36</span></li><li class="iti__country iti__standard" tabindex="-1" id="iti-0__item-is" role="option" data-dial-code="354" data-country-code="
+<input type="hidden" name="FullPhone" id="fullPhone-popup">
+<button type="submit" name="submit_btn" class="cmn-btn">REQUEST A CALL BACK<i></i></button>
+<script src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/js/jquery.min.js"></script>
+<script src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/js/owl.carousel.min.js"></script>
+<script src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/js/aos.js"></script>
+<script src="https://azizi-venice.hogarproperties.com/wp-content/themes/siniya/assets/js/custom.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+<script>
+                const form1 = document.getElementById('popup-enquire');
+                const localStore1 = getCookie('local_store');
+
+                if (localStore1) {
+                    form1.removeAttribute('action');
+
+                    form1.addEventListener('submit', function(e) {
+                        e.preventDefault();
+                        alert(
+                            "You have just submitted the form for your interest in property. Please wait a minute before submitting again."
+                        );
+                        location.reload();
+                    });
+                }
+            </script>
+<script>
+    const phoneInput = document.querySelector("#mobiles-popup");
+    const fullPhoneInput = document.querySelector("#fullPhone-popup");
+    const form = document.querySelector("#popup-enquire");
+    const submitBtn = form.querySelector("button[type='submit']");
+    const phoneError = document.querySelector("#phoneError1"); // Error element
+
+    if (!phoneInput || !form) return;
+
+    const iti = window.intlTelInput(phoneInput, {
+        initialCountry: "auto",
+        geoIpLookup: function(success, failure) {
+            fetch("https://ipinfo.io?token=f2edb65a112958")
+                .then((resp) => resp.json())
+                .then((data) => success(data.country))
+                .catch(() => failure("US"));
+        },
+        nationalMode: false,
+        separateDialCode: true,
+        utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+    });
+
+    form.addEventListener("submit", function(e) {
+        e.preventDefault();
+        iti.setNumber(phoneInput.value);
+
+        if (!iti.isValidNumber()) {
+            phoneInput.classList.add("is-invalid");
+            if (phoneError) {
+                phoneError.textContent =
+                    "Please enter a valid phone number for your selected country.";
+                phoneError.style.display = "block";
+            }
+            return;
+        } else {
+            phoneInput.classList.remove("is-invalid");
+            if (phoneError) {
+                phoneError.textContent = "";
+                phoneError.style.display = "none";
+            }
+        }
+
+        // Set hidden values
+        fullPhoneInput.value = iti.getNumber();
+
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Submitting...";
+        }
+
+        form.submit();
+    });
+</script>

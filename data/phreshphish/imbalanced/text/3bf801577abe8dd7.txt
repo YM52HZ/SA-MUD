@@ -1,0 +1,380 @@
+<title>How to manually install WebView2 Runtime</title>
+n-gap) * (3 * var(--column-width-multiplier) / 100)
+    );
+  }
+    
+   .row-fluid .span10 
+   {
+    width: calc(8.333 * 1% * 10 - 2.13% * (2 * 8.333 / 100));
+    width: calc(
+      var(--column-width-multiplier) * 1% * 10 - var(--column-gap) * (2 * var(--column-width-multiplier) / 100)
+    );
+  }
+    
+   .row-fluid .span11 
+   {
+    width: calc(8.333 * 1% * 11 - 2.13% * (1 * 8.333 / 100));
+    width: calc(
+      var(--column-width-multiplier) * 1% * 11 - var(--column-gap) * (1 * var(--column-width-multiplier) / 100)
+    );
+  }
+    
+}
+
+/* Overall layout */
+
+.hs-kb-content-wrapper--responsive-spacing,
+.hs-kb-home-list {
+  box-sizing: content-box;
+  max-width: 1000px;
+  padding: 0 24px;
+  margin: 0 auto;
+}
+
+@media only screen and (max-width: 767px) {
+  .hs-kb-search-input-wrapper .hs-search-field__bar {
+    min-height: auto;
+  }
+
+  .hidden-phone {
+    display: none;
+  }
+}
+
+/* Content wrappers for blog post and system templates */
+
+.content-wrapper {
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+/* Drag and drop layout styles */
+
+.dnd-section > .row-fluid {
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .dnd-section .dnd-column {
+    padding: 0;
+  }
+}
+
+/* Elements */
+
+body {
+  word-wrap: break-word;
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--primary-body-font-family);
+  font-size: 1rem;
+  font-size: var(--primary-body-font-size);
+  font-weight: 400;
+  font-weight: var(--primary-body-font-weight);
+  line-height: 1.4;
+  line-height: var(--primary-body-line-height);
+  font-style: normal;
+  font-style: var(--primary-body-font-style);
+  color: #33475b;
+  color: var(--primary-body-font-color);
+}
+
+html[lang^='ja'] body,
+html[lang^='zh'] body,
+html[lang^='ko'] body {
+  line-break: strict;
+  word-wrap: normal;
+  word-break: break-all;
+}
+
+/* Paragraphs */
+
+p {
+  margin: 0 0 1.4rem;
+}
+
+/* Anchors */
+
+a {
+  cursor: pointer;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 1.4rem;
+}
+
+/* Lists */
+
+ul,
+ol {
+  padding-left: 1rem;
+  margin: 0 0 1.4rem;
+}
+
+ul li,
+ol li {
+  margin: 0.7rem;
+}
+
+ul ul,
+ol ul,
+ul ol,
+ol ol {
+  margin: 1.4rem 0;
+}
+
+.no-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.no-list li {
+  margin: 0;
+}
+
+/* Code blocks */
+
+pre {
+  overflow: auto;
+}
+
+code {
+  vertical-align: bottom;
+}
+
+/* Blockquotes */
+
+blockquote {
+  position: relative;
+  margin-bottom: 1.4rem;
+}
+
+blockquote:before {
+  content: '';
+  display: block;
+  width: 3px;
+  height: 100%;
+  background-color: #e2ebf4;
+  background-color: var(--secondary-color);
+  position: absolute;
+  left: -13px;
+}
+
+/* Horizontal rules */
+
+hr {
+  border: 0 none;
+  border-bottom: 1px solid;
+}
+
+/* Subscripts and superscripts */
+
+sup,
+sub {
+  position: relative;
+  font-size: 75%;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+/* Image alt text */
+
+img {
+  font-size: 1rem;
+  word-break: normal;
+}
+
+h1 {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h1-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h1-secondary-header-font-style);
+  font-weight: 700;
+  font-weight: var(--h1-secondary-header-font-weight);
+  font-size: 32px;
+  font-size: var(--h1-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h1-secondary-header-line-height);
+  color: #33475b;
+  color: var(--h1-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h1-secondary-header-text-decoration);
+  text-decoration: var(--h1-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  text-transform: var(--h1-secondary-header-text-transform);
+}
+
+h2 {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h2-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h2-secondary-header-font-style);
+  font-weight: 700;
+  font-weight: var(--h2-secondary-header-font-weight);
+  font-size: 24px;
+  font-size: var(--h2-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h2-secondary-header-line-height);
+  color: #33475b;
+  color: var(--h2-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h2-secondary-header-text-decoration);
+  text-decoration: var(--h2-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  text-transform: var(--h2-secondary-header-text-transform);
+}
+
+h3,
+h3 a:not(.unstyled),
+h3 a:not(.unstyled):hover {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h3-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h3-secondary-header-font-style);
+  font-weight: 700;
+  font-weight: var(--h3-secondary-header-font-weight);
+  font-size: 22px;
+  font-size: var(--h3-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h3-secondary-header-line-height);
+  color: #33475b;
+  color: var(--h3-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h3-secondary-header-text-decoration);
+  text-decoration: var(--h3-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  text-transform: var(--h3-secondary-header-text-transform);
+}
+
+h3 a:not(.unstyled):hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+h4 {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h4-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h4-secondary-header-font-style);
+  font-weight: 400;
+  font-weight: var(--h4-secondary-header-font-weight);
+  font-size: 18px;
+  font-size: var(--h4-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h4-secondary-header-line-height);
+  color: #33475b;
+  color: var(--h4-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h4-secondary-header-text-decoration);
+  text-decoration: var(--h4-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  text-transform: var(--h4-secondary-header-text-transform);
+}
+
+h5 {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h5-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h5-secondary-header-font-style);
+  font-weight: 700;
+  font-weight: var(--h5-secondary-header-font-weight);
+  font-size: 16px;
+  font-size: var(--h5-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h5-secondary-header-line-height);
+  color: #33475b;
+  color: var(--h5-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h5-secondary-header-text-decoration);
+  text-decoration: var(--h5-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  text-transform: var(--h5-secondary-header-text-transform);
+}
+
+h6 {
+  font-family: 'Rubik', sans-serif;
+  font-family: var(--h6-secondary-header-font-family);
+  font-style: normal;
+  font-style: var(--h6-secondary-header-font-style);
+  font-weight: 700;
+  font-weight: var(--h6-secondary-header-font-weight);
+  font-size: 16px;
+  font-size: var(--h6-secondary-header-font-size);
+  line-height: 1.5;
+  line-height: var(--h6-secondary-header-line-height);
+  color: #7c98b6;
+  color: var(--h6-secondary-header-font-color);
+  -webkit-text-decoration: var(--secondary-header-text-decoration);
+  text-decoration: var(--secondary-header-text-decoration);
+  -webkit-text-decoration: var(--h6-secondary-header-text-decoration);
+  text-decoration: var(--h6-secondary-header-text-decoration);
+  text-transform: var(--secondary-header-text-transform);
+  tex
+<link rel="stylesheet" href="//7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/template_assets/DEFAULT_ASSET/1752094437634/template_article.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-107255593217/1752094488096/module_website-header.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-153268142413/1752094489331/module_kb-search-input.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-112597758981/1752094462986/module_kb_breadcrumbs.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-112598395238/1752094461549/module_kb_feedback.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-112595965569/1752094460548/module_kb_related_articles.min.css">
+<script src="https://js.hs-banner.com/v2/39850433/banner.js" type="text/javascript" id="cookieBanner-39850433" data-cookieconsent="ignore" data-hs-ignore="true" data-loader="hs-scriptloader" data-hsjs-portal="39850433" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hs-analytics.net/analytics/1752305100000/39850433.js" type="text/javascript" id="hs-analytics"></script>
+<link rel="canonical" href="https://support.officetimeline.com/how-to-manually-install-webview2-runtime">
+<meta property="og:url" content="https://support.officetimeline.com/how-to-manually-install-webview2-runtime">
+<form data-hs-do-not-collect="true" class="hs-search-field__form" action="https://support.officetimeline.com/kb-search-results">
+<input type="hidden" name="type" value="KNOWLEDGE_ARTICLE">
+<input type="hidden" name="groupId" value="188399617825">
+<a class="header__logo-link" href="https://www.officetimeline.com/">
+<img class="header__logo-image" src="https://support.officetimeline.com/hubfs/OfficeTimeline-1.svg" loading="eager" alt="" height="27" width="180">
+<a data-depth="1" class="header__menu-link header__menu-link--toggle " href="" aria-haspopup="true" aria-expanded="false">Product</a>
+<a data-depth="2" class="header__menu-link  " href="https://www.officetimeline.com/office-timeline">Office Timeline Add-in</a>
+<a data-depth="2" class="header__menu-link  " href="https://www.officetimeline.com/online">Office Timeline Online</a>
+<a data-depth="1" class="header__menu-link  " href="https://www.officetimeline.com/buy">Pricing</a>
+<a data-depth="1" class="header__menu-link  " href="https://www.officetimeline.com/blog">Blog</a>
+<a data-depth="1" class="header__menu-link header__menu-link--toggle " href="" aria-haspopup="true" aria-expanded="false">Contact</a>
+<a data-depth="2" class="header__menu-link  " href="https://www.officetimeline.com/contact">General inquiries</a>
+<a data-depth="2" class="header__menu-link  " href="https://www.officetimeline.com/contact-sales">General sales</a>
+<a data-depth="1" class="header__menu-link  " href="https://online-support.officetimeline.com/">Office Timeline Online Support</a>
+<a href="https://www.officetimeline.com/office-timeline/download" class="header__button button   left">Try it free</a>
+<form data-hs-do-not-collect="true" class="hs-search-field__form" action="https://support.officetimeline.com/kb-search-results">
+<a href="https://support.officetimeline.com/?hsLang=en">Office Timeline Add-in Support</a>
+<a href="https://support.officetimeline.com/troubleshooting?hsLang=en" data-slug="/troubleshooting" data-anchor="troubleshooting">Troubleshooting</a>
+<a href="https://support.officetimeline.com/troubleshooting?hsLang=en#installation" data-slug="/troubleshooting/installation" data-anchor="troubleshooting#installation">
+<title>How to manually install WebView2 Runtime</title>
+<p>When installing <a href="https://www.officetimeline.com/" target="_blank" rel="noopener">Office Timeline</a>, the setup wizard will attempt to download &amp; install a required component,&nbsp;<strong>Microsoft Edge WebView2 Runtime</strong>, on computers that don’t already have it.</p>
+<p>If, for any reason, the add-in can’t connect to Microsoft to get the needed files, you may be prompted to manually install WebView2.</p>
+<p><br><img alt="could-not-install-webview2-runtime" class="hs-image-align-none" height="502" style="height: auto; width: 670px;" src="https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=670&amp;height=502&amp;name=could-not-install-webview2-runtime.png" width="670" loading="lazy" srcset="https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=335&amp;height=251&amp;name=could-not-install-webview2-runtime.png 335w, https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=670&amp;height=502&amp;name=could-not-install-webview2-runtime.png 670w, https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=1005&amp;height=753&amp;name=could-not-install-webview2-runtime.png 1005w, https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=1340&amp;height=1004&amp;name=could-not-install-webview2-runtime.png 1340w, https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=1675&amp;height=1255&amp;name=could-not-install-webview2-runtime.png 1675w, https://support.officetimeline.com/hs-fs/hubfs/could-not-install-webview2-runtime.png?width=2010&amp;height=1506&amp;name=could-not-install-webview2-runtime.png 2010w" sizes="(max-width: 670px) 100vw, 670px"></p>
+<p>Here’s how to do it:</p>
+<ol>
+<li>
+<p><strong>Close</strong> the Office Timeline setup wizard.</p>
+</li>
+<li>
+<p><strong>Download &amp; install</strong><span style="font-size: 1rem;">&nbsp;WebView2 Runtime directly from Microsoft’s website:</span></p>
+<p><strong><a href="https://go.microsoft.com/fwlink/p/?linkid=2124703">https://go.microsoft.com/fwlink/p/?linkid=2124703</a></strong></p>
+</li>
+<li>
+<p><strong>Restart</strong> the Office Timeline setup.</p>
+</li>
+</ol>
+<a rel="nofollow noopener" class="hs-kb-social_follow__link hs-kb-social_follow__link--facebook" target="_blank" aria-label="Follow us on Facebook" href="https://www.facebook.com/OfficeTimeline">
+<a rel="nofollow noopener" class="hs-kb-social_follow__link hs-kb-social_follow__link--hs-kb-social_follow__icon--custom" target="_blank" aria-label="Follow us on LinkedIn" href="https://www.linkedin.com/company/office-timeline">
+<a rel="nofollow noopener" class="hs-kb-social_follow__link hs-kb-social_follow__link--hs-kb-social_follow__icon--custom" target="_blank" aria-label="Follow us on Pinterest" href="https://www.pinterest.com/officetimeline/pins/">

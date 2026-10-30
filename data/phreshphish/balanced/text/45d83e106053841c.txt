@@ -1,0 +1,15 @@
+<title>Login | Four Percent</title>
+<img style="width: 180px" class="mr-md-6" src="https://fourpercent.com/wp-content/themes/fourpercent/img/4p-logo-latest-black.png" alt="Logo">
+<input type="hidden" value="https://fourpercent.com/referred-members-only/" name="redirect_url" id="redirect_url">
+<input type="email" class="form-control required" name="login" placeholder="Email address" aria-label="Email address" required="" aria-describedby="emailLoginLabel" data-msg="Enter Email Address" data-error-class="has-error" data-success-class="has-success">
+<input type="password" class="form-control required" name="pass" placeholder="Password" aria-label="Password" required="" aria-describedby="passwordLoginLabel" data-msg="Required" data-error-class="has-error" data-success-class="has-success">
+<button id="login-now" type="submit" class="btn btn-block btn-primary transition-3d-hover">Login <i class="fas fa-chevron-right font-size-xs ml-2"></i></button>
+<input type="email" class="form-control" name="login" placeholder="Email Address" aria-label="Email Address" required="" aria-describedby="emailResetLabel" data-msg="Enter Email Address" data-error-class="has-error" data-success-class="has-success">
+<button id="send-reset-email" type="submit" class="hide-on-password-reset btn btn-block btn-primary transition-3d-hover">Send Email <i class="fas fa-chevron-right font-size-xs ml-2"></i></button>
+<input type="text" class="form-control" name="name_f" placeholder="First Name" aria-label="First Name" required="" aria-describedby="firstNameLabel" data-msg="Required" data-error-class="has-error" data-success-class="has-success">
+<input type="text" class="form-control" name="name_l" placeholder="Last Name" aria-label="Last Name" required="" aria-describedby="lastNameLabel" data-msg="Required" data-error-class="has-error" data-success-class="has-success">
+<input type="email" class="form-control" name="email" placeholder="Email address" aria-label="Email address" required="" aria-describedby="emailSignupLabel" data-msg="Enter Email Address" data-error-class="has-error" data-success-class="has-success">
+<input type="password" class="form-control" name="password" placeholder="Password" aria-label="Password" required="" aria-describedby="passwordSignupLabel" data-msg="Required" data-error-class="has-error" data-success-class="has-success">
+<button id="create-free-acount" type="submit" class="btn btn-block btn-info transition-3d-hover">Create a new Account <i class="fas fa-chevron-right font-size-xs ml-2"></i></button>
+<a class="font-weight-semi-bold" href="https://fourpercent.com/terms-conditions/" target="_blank">Terms of Use</a>
+<a class="font-weight-semi-bold" href="https://fourpercent.com/privacy-policy/" target="_blank">Privacy Policy</a>

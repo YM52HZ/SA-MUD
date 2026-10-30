@@ -1,0 +1,768 @@
+<html lang="en"><head><style><!----> <!--?lit$105553169$-->.osano-cm-window{font-family:Helvetica,Arial,Hiragino Sans GB,STXihei,Microsoft YaHei,WenQuanYi Micro Hei,Hind,MS Gothic,Apple SD Gothic Neo,NanumBarunGothic,sans-serif;font-size:16px;font-smooth:always;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothingz:auto;display:block;left:0;line-height:1;position:absolute;top:0;width:100%;z-index:2147483638;--fade-transition-time:700ms;--slide-transition-time:400ms}.osano-cm-window--context_amp{height:100%}.osano-visually-hidden{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}.osano-cm-button{border-radius:.25em;border-style:solid;border-width:thin;cursor:pointer;flex:1 1 auto;font-size:1em;font-weight:700;line-height:1;margin:.125em;min-width:6em;padding:.5em .75em;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out}.osano-cm-button--type_icon{border-radius:50%;height:1em;line-height:0;min-width:1em;width:1em}.osano-cm-button:focus,.osano-cm-button:hover{outline:none}.osano-cm-close{border-radius:50%;border-style:solid;border-width:2px;box-sizing:content-box;cursor:pointer;height:20px;margin:.5em;min-height:20px;min-width:20px;order:0;outline:none;overflow:hidden;padding:0;width:20px;stroke-width:1px;justify-content:center;line-height:normal;text-decoration:none;transform:rotate(0deg);transition-duration:.2s;transition-property:transform,color,background-color,stroke,stroke-width;transition-timing-function:ease-out;z-index:2}.osano-cm-close:focus,.osano-cm-close:hover{transform:rotate(90deg);stroke-width:2px}.ccpa-opt-out-icon{display:flex;flex:1 1 auto}.ccpa-opt-out-icon svg{max-width:40px}.osano-cm-link{cursor:pointer;text-decoration:underline;transition-duration:.2s;transition-property:color;transition-timing-function:ease-out}.osano-cm-link:active,.osano-cm-link:hover{outline:none}.osano-cm-link:focus{font-weight:700;outline:none}.osano-cm-link--type_feature,.osano-cm-link--type_purpose,.osano-cm-link--type_specialFeature,.osano-cm-link--type_specialPurpose{cursor:help;display:block;-webkit-text-decoration:dashed;text-decoration:dashed}.osano-cm-link--type_denyAll{display:block;text-align:right}[dir=rtl] .osano-cm-link--type_denyAll{text-align:left}.osano-cm-link--type_vendor{display:block}.osano-cm-vendor-link{font-size:.75em}.osano-cm-list-item{margin:0}.osano-cm-list-item--type_term{border-top-style:solid;border-top-width:1px;font-size:.875rem;font-weight:400;margin-bottom:.25em;margin-top:.5em;padding:.5em .75rem 0;position:relative;top:-1px}.osano-cm-list-item--type_description{font-size:.75rem;font-weight:lighter;padding:0 .75rem}.osano-cm-list{list-style-position:outside;list-style-type:none;margin:0;padding:0}.osano-cm-list__list-item{text-indent:0}.osano-cm-list--type_description{margin:0 -1em}.osano-cm-list:first-of-type .osano-cm-list__list-item:first-of-type{border-top-width:0;margin-top:0;padding-top:0}.osano-cm-toggle{align-items:center;display:flex;flex-direction:row-reverse;justify-content:flex-start;margin:.25em 0;pointer-events:auto;position:relative}.osano-cm-toggle__label{margin:0 .5em 0 0}[dir=rtl] .osano-cm-toggle__label{margin:0 0 0 .5em}.osano-cm-toggle__switch{border-radius:14px;border-style:solid;border-width:2px;box-sizing:content-box;color:transparent;display:block;flex-shrink:0;height:18px;line-height:0;margin:0;position:relative;text-indent:-9999px;transition-duration:.2s;transition-property:background-color;transition-timing-function:ease-out;width:40px}.osano-cm-toggle__switch:hover{cursor:pointer}.osano-cm-toggle__switch:after{border-radius:9px;border-width:0;height:18px;left:0;top:0;width:18px}.osano-cm-toggle__switch:before{border-radius:16px;border-width:2px;bottom:-6px;box-sizing:border-box;left:-6px;right:-6px;top:-6px}.osano-cm-toggle__switch:after,.osano-cm-toggle__switch:before{border-style:solid;content:"";margin:0;position:absolute;transform:translateX(0);transition-duration:.3s;transition-property:transform,left,border-color;transition-timing-function:ease-out}.osano-cm-toggle__switch:after:active,.osano-cm-toggle__switch:before:active{transition-duration:.1s}.osano-cm-toggle__switch:after:active{width:26px}.osano-cm-toggle__switch:before:active{width:34px}[dir=rtl] .osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}.osano-cm-toggle__input{height:1px;left:-10000px;margin:-1px;opacity:0;overflow:hidden;position:absolute;width:1px}[dir=rtl] .osano-cm-toggle__input{left:0;right:-10000px}.osano-cm-toggle__input:disabled{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_checkbox .osano-cm-toggle__switch:after{background-color:transparent!important;border-bottom-width:2px;border-left-width:2px;border-radius:0;content:none;height:6px;left:3px;top:3px;transform:rotate(-45deg);transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch{border-radius:4px;border-style:solid;border-width:1px;height:22px;width:22px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{background-color:transparent!important;border-bottom-width:1px;border-radius:0;border-top-width:1px;content:none;height:0;left:-3px;top:7px;transition-property:color;transition-timing-function:ease-out;width:12px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:100%;transform:translateX(-100%)}[dir=rtl] .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{left:0;transform:translateX(0)}.osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{cursor:default}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{content:"";left:3px;top:3px;transform:rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{content:"";left:-1px;top:9px}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:after{transform:translate(50%,50%) rotate(-45deg)}.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:checked+.osano-cm-toggle__switch:before{transform:translate(50%,50%) rotate(45deg)}.osano-cm-toggle--type_checkbox .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch,.osano-cm-toggle--type_opt-out .osano-cm-toggle__input:disabled+.osano-cm-toggle__switch{opacity:.3}.osano-cm-widget{background:none;border:none;bottom:12px;cursor:pointer;height:40px;opacity:.9;outline:none;padding:0;position:fixed;transition:transform .1s linear 0s,opacity .2s linear 0ms,visibility 0ms linear 0ms;visibility:visible;width:40px;z-index:2147483636}.osano-cm-widget--position_right{right:12px}.osano-cm-widget--position_left{left:12px}.osano-cm-widget:focus{outline:solid;outline-offset:.2rem}.osano-cm-widget:focus,.osano-cm-widget:hover{opacity:1;transform:scale(1.1)}.osano-cm-widget--hidden{opacity:0;visibility:hidden}.osano-cm-widget--hidden:focus,.osano-cm-widget--hidden:hover{opacity:0;transform:scale(1)}.osano-cm-dialog{align-items:center;box-sizing:border-box;font-size:1em;line-height:1.25;max-height:100vh;overflow:auto;padding:1.5em;position:fixed;transition-delay:0ms,0ms;transition-duration:.7s,0ms;transition-property:opacity,visibility;visibility:visible;z-index:2147483637}.osano-cm-dialog--hidden{opacity:0;transition-delay:0ms,.7s;visibility:hidden}.osano-cm-dialog--type_bar{box-sizing:border-box;display:flex;flex-direction:column;left:0;right:0}.osano-cm-dialog--type_bar .osano-cm-button{flex:none;margin:.125em auto;width:80%}@media screen and (min-widt
+ef="/wps/build/images/kansascity/favicon-16.png">
+<link rel="shortcut icon" type="image/png" sizes="32x32" href="/wps/build/images/kansascity/favicon-32.png">
+<link rel="shortcut icon" type="image/png" sizes="96x96" href="/wps/build/images/kansascity/favicon-96.png">
+<link rel="shortcut icon" type="image/png" sizes="196x196" href="/wps/build/images/kansascity/favicon-196.png">
+
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "NewsArticle",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.kansascity.com/news/politics-government/article286359175.html"
+  },
+  "headline": "Jackson County’s assessor is unelected. Missouri lawmakers are voting to change that",
+  "image": "https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_1140/IMG_0770.jpg",
+  "datePublished": "2024-03-07T10:01:50-06:00",
+  "dateModified": "2024-03-07T10:04:39-06:00",
+  "url": "https://www.kansascity.com/news/politics-government/article286359175.html",
+  "isBasedOn": "https://www.kansascity.com/news/politics-government/article286359175.html",
+  "thumbnailUrl": "https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_1140/IMG_0770.jpg",
+  "articleSection": "Government &amp; Politics",
+  "creator": [],
+  "keywords": [],
+  "author": [{"@type": "Person","name": "Kacen Bayless"}],
+  "publisher": {
+     "name": "Kansas City Star",
+     "@type": "Organization",
+     "logo": {
+        "@type": "ImageObject",
+         "url": "https://www.kansascity.com/wps/build/images/kansascity/logo-lg.png"     }
+  },
+  "isPartOf": {
+    "@type": ["CreativeWork", "Product"],
+    "name": "kansascity",
+    "productID": "kansascity.com:AllKCM-5012"
+  },
+  "description": "The Missouri House passed a state constitutional amendment to elect Jackson County’s assessor amid outcry over property assessments.",
+
+  
+   "isAccessibleForFree": "False",
+   "hasPart":
+    {
+      "@type": "WebPageElement",
+      "isAccessibleForFree": "False",
+      "cssSelector" : ".paywalled"
+    }
+  
+ 
+}
+</script>
+
+<meta name="parsely-metadata" content="{&quot;article_id&quot;: &quot;286359175&quot;}">
+
+
+
+    <script>bazadebezolkohpepadr="865710542"</script><script type="text/javascript" src="https://www.kansascity.com/akam/13/3399b256" defer=""></script><script src="https://www.kansascity.com/lni-oszyob/domkut.prod1755784310781.js"></script><style></style><script src="https://www.kansascity.com/lni-oszyob/performance.prod1755784310781.js"></script><script src="https://www.kansascity.com/lni-oszyob/quarantine.prod1755784310781.js"></script><script src="https://www.kansascity.com/lni-oszyob/zones.prod1755784310781.js"></script><script src="https://www.kansascity.com/lni-oszyob/bolvritti.prod1755784310781.js"></script><script src="https://www.kansascity.com/lni-oszyob/hanealneh.prod1755784310781.js"></script><script charset="UTF-8" src="https://trinitymedia.ai/player/trinity/2900000552/?pageURL=https%3A%2F%2Fwww.kansascity.com%2Fnews%2Fpolitics-government%2Farticle286359175.html" data-player-id="6dec611792696fca3f9b217eaf6fe7bd"></script><script src="https://www.kansascity.com/lni-oszyob/naeliya.prod1755784310781.js"></script><style>.trinity-hide {
+    display: none;
+}
+
+.trinity-if-hidden {
+    visibility: hidden !important;
+}
+
+.trinity-iframe {
+    width: 100%;
+    border: none;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    display: none;
+    color-scheme: auto;
+}
+
+.trinity-iframe.display-show {
+    box-shadow: none !important; /* do not show box shadow when display ad is show */
+    border-radius: 0 !important;
+}
+
+.trinity-iframe.loaded {
+    display: block;
+    box-sizing: border-box;
+}
+
+.trinity-iframe:not(.loaded) + trinity-powered-by,
+.trinity-iframe.fab-view + trinity-powered-by {
+    display: none;
+}
+
+.trinity-iframe.fab-view {
+    position: fixed;
+    height: 70px !important;
+    width: 70px;
+}
+
+.trinity-iframe.fab-view.text-position-bottom,
+.trinity-iframe.fab-view.text-position-top {
+    box-shadow: none !important;
+    height: 105px !important;
+    width: 85px;
+}
+
+.trinity-iframe.fab-view.text-position-right,
+.trinity-iframe.fab-view.text-position-left {
+    height: 70px !important;
+    width: 130px; /* +5px both sides for shadow*/
+}
+
+.trinity-player-iframe-wrapper {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    clear: both;
+}
+
+.trinity-player-iframe-wrapper .trinity-player-loading-animation {
+    text-align: initial;
+    line-height: 70px;
+}
+
+.trinity-player-iframe-wrapper .trinity-player-loading-animation > span {
+    margin: 0 0 0 10px;
+    line-height: 70px;
+    vertical-align: middle;
+    font-weight: bold;
+    font-size: 18px;
+    color: #000033;
+}
+
+.trinity-player-loading-animation-container {
+    all: initial;
+    vertical-align: middle;
+}
+
+.trinity-player-iframe-wrapper .trinity-player-loading-animation .trinity-player-loading-animation-container {
+    display: inline-block;
+}
+
+.fab-only {
+    visibility: hidden;
+    width: 0;
+    height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.fab-only > .fab-view {
+    visibility: visible;
+}
+
+.trinity-fab-overlay {
+    background: transparent;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+    position: fixed;
+}
+
+.trinity-fab-overlay-close-button {
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    padding: 0;
+    background: #fff;
+    border: 2px solid;
+    border-radius: 50%;
+    text-align: center;
+    cursor: pointer;
+    z-index: 2;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+.trinity-fab-drop-to-close-area {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 30px;
+    background: #32323299;
+    border-radius: 120px 120px 0 0;
+    display: none;
+    padding-top: 4px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    font-family: Verdana, Arial, sans-serif;
+    color: #fff;
+    text-shadow: 0 1px 2px #00000099;
+    box-shadow: 0 -1px 6px #00000033;
+    pointer-events: none;
+    transition: background 0.2s ease;
+}
+</style><style id="trinity-debug-dev-mode">.trinity-debug-highlight-paragraphs {
+    background: #ff8d0036;
+    box-shadow: 0 0 7px #ff8d0036;
+    border-radius: 2px;
+}
+</style><script src="https://www.kansascity.com/lni-oszyob/pageLoad.prod1755784310781.js"></script><link media="all" rel="stylesheet" href="//01.cdn.mediatradecraft.com/kansascity/main/main.css" onload="this.media='all'"><script type="osano/blocked"></script><script src="//securepubads.g.doubleclick.net/tag/js/gpt.js"></script><script src="//01.cdn.mediatradecraft.com/kansascity/main/main.js?template=story"></script><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss
+index="-1"> <button aria-controls="menu-23" id="menubtn-23" class="summary expander" tabindex="0" aria-haspopup="true" onclick="this.classList.toggle('open')">Deals &amp; Offers</button><div id="menu-23" aria-labelledby="menubtn-23" role="menu" class="subsection-menu"><div role="none"><a href="https://www.kansascity.com/deals-offers/amazon-prime#navlink=subnav" role="menuitem" tabindex="0">Amazon Prime</a></div><div role="none"><a href="https://www.kansascity.com/deals-offers/daily-deals#navlink=subnav" role="menuitem" tabindex="0">Daily Deals</a></div></div><!--v-if--></div><a class="" href="https://www.kansascity.com/careers-education#navlink=subnav" role="menuitem" tabindex="0">Careers and Education <!--v-if--><!--v-if--><!--v-if--></a><a class="" href="https://www.kansascity.com/special-features#navlink=subnav" role="menuitem" tabindex="0">Special Features <!--v-if--><!--v-if--><!--v-if--></a><a class="" href="https://www.kansascity.com/press-releases#navlink=subnav" role="menuitem" tabindex="0">Press Releases <!--v-if--><!--v-if--><!--v-if--></a><hr class="nav-divider" role="separator" aria-hidden="true" tabindex="-1"><div class="subsection" tabindex="-1"> <button aria-controls="menu-28" id="menubtn-28" class="summary expander" tabindex="0" aria-haspopup="true" onclick="this.classList.toggle('open')">Sponsored Content</button><div id="menu-28" aria-labelledby="menubtn-28" role="menu" class="subsection-menu"><div role="none"><a href="https://www.kansascity.com/sponsored-content/brandpoint#navlink=subnav" role="menuitem" tabindex="0">Paid Content by BrandPoint</a></div><div role="none"><a href="https://www.kansascity.com/paid/sponsored-articles#navlink=subnav" role="menuitem" tabindex="0">Sponsored Articles</a></div><div role="none"><a href="https://www.kansascity.com/family-features#navlink=subnav" role="menuitem" tabindex="0">Family Features</a></div></div><!--v-if--></div><div class="subsection" tabindex="-1"> <button aria-controls="menu-29" id="menubtn-29" class="summary expander" tabindex="0" aria-haspopup="true" onclick="this.classList.toggle('open')">Classifieds</button><div id="menu-29" aria-labelledby="menubtn-29" role="menu" class="subsection-menu"><div role="none"><a href="https://placeclassifieds.mcclatchy.com/classifieds/kansascity/index.html#navlink=mi_footerfresno/index.html/#navlink=subnav" role="menuitem" tabindex="0">Place a Classified Ad</a></div><div role="none"><a href="https://placerecruitment.mcclatchy.com/recruitment/kansascity/index.html#navlink=subnav" role="menuitem" tabindex="0">Post a Job</a></div><div role="none"><a href="https://classifieds.mcclatchy.com/marketplace/kansascity/#navlink=subnav" role="menuitem" tabindex="0">Browse Classifieds</a></div></div><!--v-if--></div><a class="" href="https://placecelebration.mcclatchy.com/celebrations/kansascity/index.html#navlink=subnav" role="menuitem" tabindex="0">Place an Ad - Celebrations <!--v-if--><!--v-if--><!--v-if--></a><a class="" href="https://jobs.kansascity.com/#navlink=subnav" role="menuitem" tabindex="0">Search Jobs <!--v-if--><!--v-if--><!--v-if--></a><a class="" href="https://classifieds.mcclatchy.com/marketplace/kansascity#navlink=subnavlace/fresnollingham#navlink=subnav" role="menuitem" tabindex="0">Search Legal Notices <!--v-if--><!--v-if--><!--v-if--></a><div class="subsection" tabindex="-1"> <button aria-controls="menu-33" id="menubtn-33" class="summary expander" tabindex="0" aria-haspopup="true" onclick="this.classList.toggle('open')">Advertising</button><div id="menu-33" aria-labelledby="menubtn-33" role="menu" class="subsection-menu"><div role="none"><a href="https://www.winwithmcclatchy.com/advertising-options#navlink=subnav" role="menuitem" tabindex="0">Place an Ad</a></div><div role="none"><a href="https://hiring.mcclatchy.com/recruitmentproducts#navlink=subnav" role="menuitem" tabindex="0">Staffing Solutions</a></div><div role="none"><a href="https://www.winwithmcclatchy.com/political-advocacy#navlink=subnav" role="menuitem" tabindex="0">Political |  Advocacy Advertising</a></div></div><!--v-if--></div></nav></div></header><!-- FE-118 -- adding the promo-banner component to the new masthead design  --><div id="promo-banner"></div></div>
+    
+   
+    
+    <div id="zoneContainer" data-v-app=""><!-- New Masthead section --><!-- FE-78 -- re-positioned navigation menu for new masthead 
+        FE-87 -- changed the structure of the components and DOM --><div id="zone-el-1" class="zone-el hidden"></div><div id="zone-el-2" class="zone-el" data-zone="1"></div></div>
+    
+
+    <script type="text/javascript" src="/wps/build/webpack/mastheadPage.bundle-19cdbdfcc666f3788897.js"></script>
+    
+
+        
+    <div><!--[--><!----><!--]--><!----><div class="server-rendered"><article id="" class="paper story-body"><!----><header class="header"><!-- FE-435: Added zone --><div id="zone-el-7" class="zone-el"></div><a class="kicker h6" href="https://www.kansascity.com/news/politics-government">
+      Government &amp; Politics
+    </a>
+
+
+
+  
+    
+  
+
+  
+
+
+  
+  
+
+
+
+  <h1 class="h1" tabindex="0">
+    
+      
+      Jackson County’s assessor is unelected. Missouri lawmakers are voting to change that
+    
+  </h1>
+
+   
+
+
+  
+
+
+
+
+
+  
+  
+    
+    
+
+
+
+
+
+
+    
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+<div class="author-byline">
+    <div>
+    
+    
+        
+            
+                
+                
+                
+                    
+                 
+                
+                   
+                    
+                    
+                        
+                                      
+                    
+                    
+                     
+                     
+                    
+                    
+                        
+                        
+                        
+                    
+                    
+                    
+    
+    
+        
+            
+                    By <a class="author-name" href="/profile/259861120">Kacen Bayless</a> 
+                
+            
+            
+        
+    
+
+                
+            
+    </div>
+        <div class="article-details">
+            
+    
+        
+            <time datetime="2024-03-07T10:01:50-06:00">March 7, 2024 10:01 AM</time>
+        
+    
+
+        </div>
+    
+
+</div></header><!----><figure><div class="lead-item ">
+        
+                
+
+
+
+
+
+
+
+
+    
+        <div class="img-container picture ">
+            
+            <picture>
+                <!--[if IE 9]><video style="display: none;"><![endif]-->                
+                <source srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_1140/IMG_0770.jpg" media="(min-width: 992px)">
+                <source srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_960/IMG_0770.jpg" media="(min-width: 768px)">
+                <source srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_768/IMG_0770.jpg" media="(min-width: 601px)">
+                <source srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_640/IMG_0770.jpg" media="(min-width: 441px)">
+                <source srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_480/IMG_0770.jpg" media="(min-width: 320px)">
+                <!--[if IE 9]></video><![endif]-->
+                
+                <img class="responsive-image" width="1140" height="641" srcset="https://www.kansascity.com/public/latest-news/gq1ots/picture275078871/alternates/LANDSCAPE_1140/IMG_0770.jpg" alt="A sign marking the location of the Jackson County Assessment Office’s property valuation review process is seen outside the south entrance to 1300 Washington in downtown Kansas City on Wednesday, May 3, 2023." title="A sign marking the location of the Jackson County Assessment Office’s property valuation review process is seen outside the south entrance to 1300 Washington in downtown Kansas City on Wedn
+              
+                                    
+                                
+                            
+
+                            
+                            
+                                
+                            
+                                
+                                
+                                    
+                                        
+                                        
+                                            <div class="package"> <!-- Added extra div with class package -->
+                                        
+                                        
+                                    
+                                
+                                
+                                    
+
+
+  
+
+
+
+  
+
+
+
+  
+   <a class="kicker h6" href="https://www.kansascity.com/news/politics-government/election/">
+      Elections
+    </a>
+
+
+
+                                
+                            
+                        
+
+
+                        
+                            
+                                
+                            
+                        
+
+
+                        
+                            
+
+                                
+                                
+
+                            
+                                
+
+
+  
+  
+
+
+
+  <h3 class="h4">
+    
+      <a href="https://www.kansascity.com/news/politics-government/election/article311775944.html#storylink=moresection">
+        Gavin Newsom goes national, tells fellow Democrats to play ‘hardball’ with Trump
+      </a>
+    
+  </h3>
+
+   
+
+
+  
+    
+    
+      <div class="update-date time" data-originaldate="1755725785">Updated August 20, 2025 4:36 PM </div>
+    
+  
+
+
+
+
+                                                           
+                                
+                                    </div><!-- end no-img Story Card div -->
+                                
+
+                                
+                                
+                                    
+                                        </article>
+                                        
+                                        
+                                    
+                                    
+                                        
+                                        
+                                    
+                                
+                            
+                        
+                    
+                
+            
+        
+
+    
+    
+
+    
+
+    
+  
+    
+      
+
+      
+        
+      
+
+      
+
+      
+
+    
+
+    
+
+    
+        
+    
+     
+    
+    
+
+    
+        
+    
+    
+
+    
+        
+     
+
+    
+    
+        
+
+            
+                
+                    
+                    
+
+                    
+                        
+                            
+                        
+
+                        
+
+                        
+                            
+                        
+
+
+                        
+                        
+
+                            
+                            
+                                
+                                    
+                                
+
+                                
+
+                                
+                                    
+                                
+
+                                
+                                
+                                    <article id="secondary-story-6" class="card ">
+                                    
+                                    
+                                
+
+                                
+                                
+                                    
+
+
+    
+        <figure>
+            <a href="https://www.kansascity.com/news/local/article311763101.html#storylink=moresection" class="image-link-macro kfocusable" title="What happens if Jackson County voters decide to recall Frank White next month?">
+
+                <img src="https://www.kansascity.com/public/latest-news/vv34ds/picture283996678/alternates/LANDSCAPE_1140/KCM_StadiuMeeting_01082024_%20(7)" width="350" height="200" alt="What happens if Jackson County voters decide to recall Frank White next month?" loading="lazy">
+
+                
+                
+            </a>
+        </figure>
+    
+
+                                
+                            
+
+                            
+                                
+                                    
+                                
+                            
+
+                            
+                            
+                                
+                            
+                                
+                                
+                                    
+                                        
+                                        
+                                            <div class="package"> <!-- Added extra div with class package -->
+                                        
+                                        
+                                    
+                                
+                                
+                                    
+
+
+  
+
+
+
+  
+
+
+
+  
+   <a class="kicker h6" href="https://www.kansascity.com/news/local/">
+      Local
+    </a>
+
+
+
+                                
+                            
+                        
+
+
+                        
+                            
+                                
+                            
+                        
+
+
+                        
+                            
+
+                                
+                                
+
+                            
+                                
+
+
+  
+  
+
+
+
+  <h3 class="h4">
+    
+      <a href="https://www.kansascity.com/news/local/article311763101.html#storylink=moresection">
+        What happens if Jackson County voters decide to recall Frank White next month?
+      </a>
+    
+  </h3>
+
+   
+
+
+  
+    
+    
+      <div class="update-date time" data-originaldate="1755724942">Updated August 20, 2025 4:22 PM </div>
+    
+  
+
+
+
+
+                                                           
+                                
+                                    </div><!-- end no-img Story Card div -->
+                                
+
+                                
+                                
+                                    
+                                        </article>
+                                        
+                                        
+                                    
+                                    
+                                        
+                                        
+                                    
+                                
+                            
+                        
+                    
+                
+            
+        
+
+    
+    
+
+    
+
+    
+  
+    
+      
+
+      
+        
+      
+
+      
+
+      
+
+    
+
+    
+
+    
+        
+    
+     
+    
+    
+
+    
+        
+    
+    
+
+    
+        
+     
+
+    
+    
+        
+
+            
+                
+                    
+                    
+
+                    
+                        
+                            
+                        
+
+                        
+
+                        
+                            
+                        
+
+
+                        
+                        
+
+                            
+                            
+                                
+                                    
+                                
+
+                                
+
+                                
+                                    
+                                
+
+                                
+                                
+                                    <article id="secondary-story-7" class="card ">
+                                    
+                                    
+                                
+
+                                
+                                
+         
+script><script type="text/javascript" src="/igIeJnXAj/0/i/6H5fhxi57HJWVUZU/fJE9LciuOh/cFBpRmZ6JA/Ckdnd1B/kJgoK?v=ddc646ba-52a8-82ba-63ad-e68a1d1f17c8" defer=""></script>
+    
+
+<iframe style="display: none;" name="__gppLocator"></iframe><iframe style="display: none;" name="__tcfapiLocator"></iframe><iframe style="display: none;" name="__uspapiLocator"></iframe><iframe class="quarantine" style="display: none;" id="cspx" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="kwgt" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="ml" sandbox="allow-scripts allow-same-origin"></iframe><script type="text/javascript" crossorigin="anonymous" integrity="sha384-3h2Agfu5ufsdkvnkAsdnbXmBW4mjjsWwfVYSV/N8FOiXjquM7eVs4ZYUnOjaEeq4" fetchpriority="high" charset="UTF-8" src="https://vd.trinitymedia.ai/trinity-player/tts-player/20250806_0a5cc818db4a5e97910f842e941d2c543416f1d1/trinity-injector-script.js" id="trinity-tts-js"></script><iframe class="quarantine" style="display: none;" id="amzdsp" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="ggaw" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="fbp" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="kwpx" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="lcpx" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="sapx" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="nlspx" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="quant" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="taboola_q" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="mi_ga_q" sandbox="allow-scripts allow-same-origin"></iframe><iframe class="quarantine" style="display: none;" id="bmb" sandbox="allow-scripts allow-same-origin"></iframe></body></html>

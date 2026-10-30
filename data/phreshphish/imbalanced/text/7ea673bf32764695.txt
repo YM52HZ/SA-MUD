@@ -1,0 +1,216 @@
+<title>Sign In</title>
+
+<link rel="shortcut icon" href="https://cdn.leap.com.au/gui/images/leap/favicon.ico">
+
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_cn5mBoBXIA0_T7xBjxkUqUA/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-/ILBq7Rf7jA0CLWzfC5SIIkhImlHzZiEPgrCxq+PnZmvQGn/khw81itGKoHNsX5D"></script>
+
+<script src="https://www.google.com/recaptcha/enterprise.js"></script>
+
+<div class="auth_logo">
+  <svg alt="LEAP" xmlns="http://www.w3.org/2000/svg" width="194" height="60" viewBox="0 0 194 60">
+    <g fill="none" fill-rule="evenodd">
+      <polygon fill="#1E365E" points="2 50 41.998 50 41.998 10.016 2 10.016"></polygon>
+      <path fill="#F69139" d="M54.2084,10 L61.9632,10 L61.9632,41.9992 L79.7928,41.9992 L83.114,50 L54.2084,50 L54.2084,10 Z M179.8284,33.9964 L168.1948,33.9964 L168.0556,50 L160.3008,50 L160.3008,10 C166.7628,10 173.226,10 179.6892,10 C195.63,10 195.8272,33.9964 179.8284,33.9964 Z M115.5084,17.9988 L92.4192,17.9988 L92.4192,25.9936 L107.818,25.9936 L107.818,33.9964 L92.4192,33.9964 L92.4192,41.9992 L115.5084,41.9992 L115.5084,50 L84.7224,50 L84.7224,10 L115.5084,10 L115.5084,17.9988 Z M19.0624,27.182 L22.3464,17.9988 L36.0796,24.252 L34.1688,40.0784 L32.1132,29.1244 L19.0624,27.182 Z M19.0624,27.1824 L25.05,29.318 L22.282,34.5908 L6.2696,42.0224 L18.0664,29.9708 L19.0624,27.1824 Z M150.3224,50 L147.0084,41.9992 L128.8808,41.9992 L125.568,50 L117.1168,50 L133.6824,10 L142.208,10 L158.774,50 L150.3224,50 Z M132.1956,33.9964 L143.6944,33.9964 L137.9452,20.114 L132.1956,33.9964 Z M168.1948,26.028 L179.8284,25.9936 C185.5604,25.9936 185.3624,17.9988 179.6892,17.9988 L168.18,17.9988 L168.1948,26.028 Z"></path>
+    </g>
+  </svg>
+</div>
+
+<h1 class="auth_title">Sign In</h1>
+
+<form class="auth_form" name="loginForm" id="loginForm" role="form" novalidate="" action="/oauth/authenticate" method="post" onsubmit="document.getElementById('loader').className = document.getElementById('loader').className.replace('hidden', ''); validateLoginForm();">
+
+  <div class="form-group">
+    <label class="d-none form-label" for="username"> Username / Email </label>
+    <div class="input-group input-group-prepend">
+      <input id="username" name="username" class="form-control" type="email" placeholder="Username / Email" value="" required="" onblur="document.getElementById('username').value = document.getElementById('username').value.trim()">
+      <span class="input-group-text">
+          <div class="icon-container">
+              <svg class="icon">
+                  <use xlink:href="#user"></use>
+              </svg>
+          </div>
+      </span>
+    </div>
+  </div>
+  <div class="form-group">
+    <label class="d-none form-label" for="password">Password</label>
+    <div class="input-group input-group-prepend">
+      <input id="password" name="password" class="form-control" type="password" placeholder="Password" required="">
+      <span class="input-group-text">
+          <div class="icon-container">
+              <svg class="icon">
+                  <use xlink:href="#lock-grid-20"></use>
+              </svg>
+          </div>
+      </span>
+    </div>
+  </div>
+
+  <div class="form-check form-group">
+    <input class="form-check-input" type="checkbox" name="remember_me" id="keepSignIn">
+    <label class="form-check-label" for="keepSignIn">Keep me signed in</label>
+  </div>
+
+  <button class="auth_btn btn btn-block btn-primary" type="submit" id="btnSignIn" name="provider" value="leap-user" onclick="handleOnSubmitClick(event)">Sign in</button>
+
+  <div class="auth_or"><span>or</span></div>
+
+  <div class="auth_signin_methods">
+
+    <button class="auth_btn auth_btn_microsoft btn btn-block btn-default" type="submit" name="provider" value="azure-user" id="btnSignInMicrosoft" onclick="handleOnSubmitClick(event)">
+      <i class="auth_icon_microsoft"></i>
+      <span>Sign in with Microsoft</span>
+    </button>
+
+  </div>
+
+  <input id="client" type="hidden" name="client_id" value="NZPHVOPYFGUUST4D">
+
+  <input id="g_recaptcha_token" type="hidden" name="g_recaptcha_token">
+</form>
+
+<div class="auth_links d-flex">
+  <ul class="nav navbar-nav list-inline">
+
+    <li class="list-inline-item"><a href="https://community.leap.co.uk/s/" target="_blank" title="Client Space">Support</a></li>
+
+  </ul>
+
+  <ul class="nav navbar-nav list-inline">
+
+    <li class="list-inline-item"><a href="/oauth/resetpassword/email?view_target=default" target="_blank">Forgot password?</a></li>
+
+    <li class="list-inline-item"><a href="https://leap.co.uk/terms/" target="_blank">Terms</a></li>
+
+    <li class="list-inline-item"><a href="https://leap.co.uk/privacy/" target="_blank">Privacy</a></li>
+
+  </ul>
+</div>
+
+<script>
+  const focusElm = document.getElementById('username');
+  if (!!focusElm) {
+    focusElm.focus()
+  }
+</script>
+
+<script>
+  document.getElementById("keepSignIn").checked = false;
+
+
+  let submitting = false;
+  let clickedBtnId;
+
+  function validateLoginForm() {
+    submitting = true;
+    const submitter = event.submitter;
+    //* skip when provider is not "leap-user"
+    if (submitter && submitter.value && submitter.value !== 'leap-user') {
+      return true;
+    }
+    setInputStatus(true);
+    setSignInButtonsStatus(true);
+    const gRecaptchaValidation = '';
+    const userName = document.getElementById("username").value;
+    if (userName) {
+      localStorage.setItem("leap-auth-last-login", userName);
+    }
+
+    if (gRecaptchaValidation) {
+      const token = grecaptcha.enterprise.getResponse();
+      if (!!token) {
+        document.getElementById("g_recaptcha_token").value = token;
+        return true;
+      } else {
+        toastr.error('Please confirm you are not a robot.', 'Authentication Error');
+        event.preventDefault();
+        submitting = false;
+        setInputStatus(false);
+        setSignInButtonsStatus(false);
+        return false;
+      }
+    } else {
+      return true;
+    }
+  }
+
+
+  function handleOnSubmitClick(event) {
+    if (submitting) {
+      event.preventDefault();
+    }
+    clickedBtnId = event.srcElement.id;
+    return true;
+  }
+
+  function setInputStatus(status) {
+    const usernameInput = document.getElementById("username");
+    const passwordInput = document.getElementById("password");
+
+    if (usernameInput) {
+      usernameInput.readOnly = status;
+    }
+
+    if (passwordInput) {
+      passwordInput.readOnly = status;
+    }
+  }
+
+  function setSignInButtonsStatus(status) {
+    let elements = document.getElementsByName("provider");
+
+    if (status) {
+      for (const element of elements) {
+        element.disabled = true;
+        if (element.value === "leap-user" && element.id === clickedBtnId) {
+          const btnText = element.innerText;
+          element.innerText = btnText.replace('SIGN IN', 'SIGNING IN ...');
+        } else if (element.id === clickedBtnId) {
+          const btnText = element.lastElementChild.innerText;
+          let newText = btnText.replace('Sign in', 'Signing in');
+          newText = newText + ' ...';
+          element.lastElementChild.innerText = newText;
+        }
+      }
+    } else {
+      for (const element of elements) {
+        element.disabled = false;
+        if (element.value === "leap-user") {
+          const btnText = element.innerText;
+          element.innerText = btnText.replace('SIGNING IN ...', 'SIGN IN');
+        } else {
+          const btnText = element.lastElementChild.innerText;
+          let newText = btnText.replace('Signing in', 'Sign in');
+          newText = newText.replace(' ...', '')
+          element.lastElementChild.innerText = newText;
+        }
+      }
+    }
+
+    clickedBtnId = ''
+  }
+
+  function checkLastLogin() {
+    const userNameInSession = '';
+    if (userNameInSession) {
+      const passwordInput = document.getElementById('password');
+      if (!!passwordInput) {
+        passwordInput.focus()
+      }
+      return;
+    }
+    const lastLoginUser = localStorage.getItem("leap-auth-last-login");
+    if (!!lastLoginUser) {
+      const usernameInput = document.getElementById("username");
+      if (usernameInput) {
+        usernameInput.value = lastLoginUser;
+        const passwordInput = document.getElementById('password');
+        if (!!passwordInput) {
+          passwordInput.focus()
+        }
+      }
+    }
+  }
+
+  checkLastLogin();
+</script>

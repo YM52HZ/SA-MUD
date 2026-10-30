@@ -1,0 +1,201 @@
+<script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_mscDd1KHr60EWWbt2I_ULP0/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-LpPE17frK5ghpDNcL02QVoY7N6n375lMdZEBjkcA4rqimdzMm/XNiOx2MI2jTEkt"></script>
+<script async="" src="https://www.google.com/recaptcha/api.js?onload=globalOnRecaptchaOnLoadCallback&amp;render=explicit"></script>
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-KGR61R53KP&amp;cx=c&amp;gtm=4e58q0"></script>
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-N8SKZCT"></script>
+<script>
+    var BASE_URL = 'https://www.acejanitorial.co.uk/';
+    var require = {
+        'baseUrl': 'https://www.acejanitorial.co.uk/static/version1743932022/frontend/Jangro/AceJan/en_GB'
+    };</script>
+<title>Ace Janitorial Supplies Ltd | Cleaning &amp; Hygiene Supplies</title>
+<meta name="trustpilot-one-time-domain-verification-id" content="2f5e34b6-089f-47ae-a451-41c377bb909e">
+<script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_PageBuilder/js/utils/map" src="https://www.acejanitorial.co.uk/static/version1743932022/frontend/Jangro/AceJan/en_GB/Magento_PageBuilder/js/utils/map.js"></script>
+<script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Mirasvit_SearchAutocomplete/js/autocomplete" src="https://www.acejanitorial.co.uk/static/version1743932022/frontend/Jangro/AceJan/en_GB/Mirasvit_SearchAutocomplete/js/autocomplete.js"></script>
+<script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Mirasvit_SearchAutocomplete/js/typeahead" src="https://www.acejanitorial.co.uk/static/version1743932022/frontend/Jangro/AceJan/en_GB/Mirasvit_SearchAutocomplete/js/typeahead.js"></script>
+<div role="alertdialog" tabindex="-1" class="message global cookie" id="notice-cookie-block" style="">
+    <div role="document" class="content" tabindex="0">
+        <p>
+            <strong>We use cookies to make your experience better.</strong>
+            <span>To comply with the new e-Privacy directive, we need to ask for your consent to set the cookies.                </span>
+            <a href="/privacy-policy">Learn more</a>
+                        </p>
+        <div class="actions">
+            <button id="btn-cookie-allow" class="action allow primary">
+                <span>Allow Cookies</span>
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+    window.cookiesConfig = window.cookiesConfig || {};
+    window.cookiesConfig.secure = true;
+</script>
+<script>
+    require.config({
+        paths: {
+            googleMaps: 'https://maps.googleapis.com/maps/api/js?v=3&key='
+        }
+    });
+</script>
+<script>
+    require([
+            'jquery',
+            'Mirasvit_SearchAutocomplete/js/autocomplete',
+            'Mirasvit_SearchAutocomplete/js/typeahead',
+        ], function ($, autocomplete, typeahead) {
+            var selector = 'input#search, input#mobile_search, .minisearch input[type="text"]';
+
+            $(document).ready(function () {
+                $('#search_mini_form').prop("minSearchLength", 10000);
+
+                const $input = $(selector);
+
+                $input.each(function (index, searchInput) {
+                                            new autocomplete($(searchInput)).init({"query":"","priceFormat":{"pattern":"\u00a3%s","precision":2,"requiredPrecision":2,"decimalSymbol":".","groupSymbol":",","groupLength":3,"integerRequired":false},"minSearchLength":4,"url":"https://www.acejanitorial.co.uk/searchautocomplete/ajax/suggest/","storeId":"4","delay":500,"isAjaxCartButton":false,"isShowCartButton":false,"isShowImage":true,"isShowPrice":false,"isShowSku":true,"isShowRating":false,"isShowDescription":false,"isShowStockStatus":false,"layout":"1column","popularTitle":"Popular Suggestions","popularSearches":[],"isTypeaheadEnabled":false,"typeaheadUrl":"https://www.acejanitorial.co.uk/searchautocomplete/ajax/typeahead/","minSuggestLength":2,"currency":"GBP","limit":16});
+                });
+            });
+        }
+    );
+</script>
+<script id="searchAutocompleteWrapper" type="text/x-custom-template">
+    <div class="mst-searchautocomplete__wrapper">
+        <div class="mst-searchautocomplete__results" data-bind="{
+            visible: result().noResults == false,
+            css: {
+                __all: result().urlAll && result().totalItems > 0
+            }
+        }">
+            <div data-bind="foreach: { data: result().indexes, as: 'index' }">
+                <div data-bind="visible: index.totalItems, attr: {class: 'mst-searchautocomplete__index ' + index.identifier}">
+                    <div class="mst-searchautocomplete__index-title">
+                        <span data-bind="text: index.title"></span>
+                        <span data-bind="visible: index.isShowTotals">
+                            (<span data-bind="text: index.totalItems"></span>)
+                        </span>
+                    </div>
+
+                    <ul data-bind="foreach: { data: index.items, as: 'item' }">
+                        <li data-bind="
+                            template: { name: index.identifier, data: item },
+                            attr: {class: 'mst-searchautocomplete__item ' + index.identifier},
+                            event: { mouseover: $parents[1].onMouseOver, mouseout: $parents[1].onMouseOut, mousedown: $parents[1].onClick },
+                            css: {_active: $data.isActive}">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mst-searchautocomplete__show-all" data-bind="visible: result().urlAll && result().totalItems > 0">
+                <a data-bind="attr: { href: result().urlAll }">
+                    <span data-bind="text: result().textAll"></span>
+<a href="https://www.acejanitorial.co.uk/mwishlist/index/index/">MY WISH LISTS</a>
+<a href="/customer/account/create/">APPLY FOR AN ACCOUNT</a>
+<a href="/newsletter/">NEWSLETTER SIGN UP</a>
+<a href="/customer/account/login/">LOG IN</a>
+<a class="action showcart" style="" href="https://www.acejanitorial.co.uk/checkout/cart/" data-bind="scope: 'minicart_content'">
+    <span class="text">My Cart</span>
+</a>
+<form class="form minisearch" id="search_mini_form" action="https://www.acejanitorial.co.uk/catalogsearch/result/" method="get">
+    <input id="search" type="text" name="q" value="" placeholder="Search entire store here..." class="input-text" maxlength="128" role="combobox" aria-haspopup="false" aria-autocomplete="both" autocomplete="off" aria-expanded="false">
+    <button type="submit" title="Search" class="action search" aria-label="Search" disabled="">
+        <span>Search</span>
+    </button>
+</form>
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ">
+<script>window.authenticationPopup = {"autocomplete":"off","customerRegisterUrl":"https:\/\/www.acejanitorial.co.uk\/customer\/account\/create\/","customerForgotPasswordUrl":"https:\/\/www.acejanitorial.co.uk\/customer\/account\/forgotpassword\/","baseUrl":"https:\/\/www.acejanitorial.co.uk\/"}</script>
+<a href="https://www.acejanitorial.co.uk/catalogsearch/result/?q=vyna-plush" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_132_Floor_Matting_Banner_Vyna-Plush.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/numatic-quick-nq100-professional-cordless-vacuum-with-2-batteries-fa410" tabindex="0"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_103_Numatic_NQ100_Quick_Vac_Banner_v2.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/product-catalogue/cleaning-hygiene-supplies/cleaning-hygiene-supplies-floor-care/floor-care-machines/numatic-244nx-compact-scrubber-dryer-fb690" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_97_Numatic_NuClean_440nx_Banner.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/scott-control-toilet-tissue" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner__Scott_Control_Toilet_Rolls_Banner.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/catalogsearch/result/?q=vyna-plush" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_132_Floor_Matting_Banner_Vyna-Plush.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/numatic-quick-nq100-professional-cordless-vacuum-with-2-batteries-fa410" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_103_Numatic_NQ100_Quick_Vac_Banner_v2.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/product-catalogue/cleaning-hygiene-supplies/cleaning-hygiene-supplies-floor-care/floor-care-machines/numatic-244nx-compact-scrubber-dryer-fb690" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_97_Numatic_NuClean_440nx_Banner.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/scott-control-toilet-tissue" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner__Scott_Control_Toilet_Rolls_Banner.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/catalogsearch/result/index/?p=1&amp;q=ntrl" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner__Web_Banner_-_ntrl-03-01-01.png" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/product-catalogue/equipment-hardware/window-cleaning" tabindex="-1"><img src="https://www.acejanitorial.co.uk/media/amasty/ampromobanners/banner_58_Window_Cleaning_Supplies_Banner.jpg" alt=""></a>
+<a href="https://www.acejanitorial.co.uk/jangro-ntrl-daily-toilet-cleaner-1l-bf021-1" class="product-item-photo" tabindex="0">
+<a title="Jangro ntrl Probiotic Toilet Cleaner - 1L" href="https://www.acejanitorial.co.uk/jangro-ntrl-daily-toilet-cleaner-1l-bf021-1" class="product-item-link" tabindex="0">Jangro ntrl Probiotic Toilet Cleaner - 1L</a>
+<a href="https://www.acejanitorial.co.uk/jangro-ntrl-foaming-hand-wash-luxury-5l-bf002-5" class="product-item-photo" tabindex="0">
+<a title="Jangro ntrl Foaming Luxury Hand Wash - 5L" href="https://www.acejanitorial.co.uk/jangro-ntrl-foaming-hand-wash-luxury-5l-bf002-5" class="product-item-link" tabindex="0">Jangro ntrl Foaming Luxury Hand Wash - 5L</a>
+<a href="https://www.acejanitorial.co.uk/jangro-ntrl-foam-hand-sanitiser-500ml-bf012-50" class="product-item-photo" tabindex="0">
+<a title="Jangro ntrl Alcohol Free Foam Hand Sanitiser - 500ml" href="https://www.acejanitorial.co.uk/jangro-ntrl-foam-hand-sanitiser-500ml-bf012-50" class="product-item-link" tabindex="0">Jangro ntrl Alcohol Free Foam Hand Sanitiser - 500ml</a>
+<a href="https://www.acejanitorial.co.uk/jangro-ntrl-probiotic-multisurface-cleaner-1l-bf068-1" class="product-item-photo" tabindex="0">
+<a title="Jangro ntrl Probiotic Multisurface Cleaner - 1L" href="https://www.acejanitorial.co.uk/jangro-ntrl-probiotic-multisurface-cleaner-1l-bf068-1" class="product-item-link" tabindex="0">Jangro ntrl Probiotic Multisurface Cleaner - 1L</a>
+<a href="https://www.acejanitorial.co.uk/numatic-nuclean-220nx-ultra-compact-scrubber-dryer" class="product-item-photo" tabindex="0">
+<a title="Numatic NuClean 220NX Ultra Compact Scrubber Dryer" href="https://www.acejanitorial.co.uk/numatic-nuclean-220nx-ultra-compact-scrubber-dryer" class="product-item-link" tabindex="0">Numatic NuClean 220NX Ultra Compact Scrubber Dryer</a>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="BF021-1" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/27274/" method="post">
+<input type="hidden" name="product" value="27274" tabindex="0">
+<input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8yNzI3NC8," tabindex="0">
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+<input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+<button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+<span>ADD TO BASKET +</span>
+</button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="BF002-5" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/27270/" method="post">
+<input type="hidden" name="product" value="27270" tabindex="0">
+<input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8yNzI3MC8," tabindex="0">
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+<input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+<button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+<span>ADD TO BASKET +</span>
+</button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="BF012-50" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/27269/" method="post">
+<input type="hidden" name="product" value="27269" tabindex="0">
+<input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8yNzI2OS8," tabindex="0">
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+<input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+<button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+<span>ADD TO BASKET +</span>
+</button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="BF068-1" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/27267/" method="post">
+<input type="hidden" name="product" value="27267" tabindex="0">
+<input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8yNzI2Ny8," tabindex="0">
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+<input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+<button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+<span>ADD TO BASKET +</span>
+</button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="FB220NX" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/39940/" method="post">
+<input type="hidden" name="product" value="39940" tabindex="0">
+<input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8zOTk0MC8," tabindex="0">
+<input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+<input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+<button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+<span>ADD TO BASKET +</span>
+</button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="FA-TRM240" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/32902/" method="post">
+    <input type="hidden" name="product" value="32902" tabindex="0">
+    <input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8zMjkwMi8," tabindex="0">
+    <input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+    <input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+    <button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+        <span>ADD TO BASKET +</span>
+    </button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="FA410" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/30371/" method="post">
+    <input type="hidden" name="product" value="30371" tabindex="0">
+    <input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8zMDM3MS8," tabindex="0">
+    <input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+    <input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+    <button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+        <span>ADD TO BASKET +</span>
+    </button>
+</form>
+<form class="tocart-form" data-role="tocart-form" data-product-sku="HA-AMT-2" action="https://www.acejanitorial.co.uk/checkout/cart/add/uenc/aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay8%2C/product/27824/" method="post">
+    <input type="hidden" name="product" value="27824" tabindex="0">
+    <input type="hidden" name="uenc" value="aHR0cHM6Ly93d3cuYWNlamFuaXRvcmlhbC5jby51ay9jaGVja291dC9jYXJ0L2FkZC91ZW5jL2FIUjBjSE02THk5M2QzY3VZV05sYW1GdWFYUnZjbWxoYkM1amJ5NTFheTglMkMvcHJvZHVjdC8yNzgyNC8," tabindex="0">
+    <input name="form_key" type="hidden" value="EJQ3TmS9QL4XPCJQ" tabindex="0">
+    <input type="number" name="qty" id="qty" maxlength="12" value="1" title="Qty" class="input-text qty" tabindex="0">
+    <button type="submit" title="ADD TO BASKET" class="action tocart primary" tabindex="0">
+        <span>ADD TO BASKET +</span>
+    </button>
+</form>
+<a href="https://www.acejanitorial.co.uk/privacy-policy-cookie-restriction-mode/">Privacy and Cookie Policy</a>
+<a href="/terms-and-conditions/">WEBSITE TERMS AND CONDITIONS</a>
+<a href="/trading-terms-and-conditions/">TRADING TERMS AND CONDITIONS</a>
+<a href="/privacy-policy/">PRIVACY POLICY</a>

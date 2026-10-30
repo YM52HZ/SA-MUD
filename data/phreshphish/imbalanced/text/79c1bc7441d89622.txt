@@ -1,0 +1,157 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta content="IE=8" http-equiv="X-UA-Compatible"><meta content="text/html; charset=utf-8" http-equiv="Content-Type"><meta name="Generator" content="Drupal 7 (https://drupal.org)"><title>
+	
+        
+            DLCP | Department of Licensing and Consumer Protection 
+        
+</title><link rel="shortcut icon" href="https://dlcp.dc.gov/favicon.ico" type="image/vnd.microsoft.icon"><link rel="alternate" href="https://dlcp.dc.gov/rss.xml" type="application/rss+xml" title="DCRA RSS">
+
+    <script defer="" type="text/javascript" src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script defer="" type="text/javascript" src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+    <script type="text/javascript">
+        //<![CDATA[
+        document.addEventListener("DOMContentLoaded", ready);
+
+        function ready() {
+            $("#ValidateForm").validate();
+
+            $("[renderDocument]").click(function (event) {
+                event.preventDefault();
+                window.open("/DocumentDisplay.ashx?docId=" + $(this).attr("renderDocument"), "filed", "toolbar=0,menubar=0,resizable=1");
+            });
+            $("[renderExternalDocument]").click(function (event) {
+                event.preventDefault();
+                window.open("/ExternalDocumentDisplay.ashx?docId=" + $(this).attr("renderExternalDocument"), "filed", "toolbar=0,menubar=0,resizable=1");
+            });
+            $("[renderCopies]").click(function (event) {
+                event.preventDefault();
+                window.open("../DocumentDisplay.ashx?docId=0&eventId=" + $(this).attr("renderCopies"), "filed", "toolbar=0,menubar=0,resizable=1");
+            });
+            $("[renderFiling]").click(function (event) {
+                event.preventDefault();
+                var docAction = $(this).attr("docAction");
+                window.open("../FilingDocument.ashx?id=" + $(this).attr("renderFiling") + "&docAction=" + docAction, "filed", "toolbar=0,menubar=0,resizable=1");
+            });
+
+            $("[renderPublicationReport]").click(function (event) {
+                event.preventDefault();
+                window.open("../PublicationReportDisplay.ashx?publicationId=" + $(this).attr("renderPublicationReport") + "&reportRunDate=" + $(this).attr("renderPublicationReportRunDate") + "&reportFormat=" + $(this).attr("renderPublicationReportFormat"), "report", "toolbar=0,menubar=0,resizable=1,width=10,height=10");
+            });
+        }
+        //]]>
+    </script>
+
+    <div class="header" style="padding-bottom: 100px; margin-bottom: 30px; background-color: #fff; border-bottom: 3px solid #124f87 !important;">
+    <div class="content-wrapper">
+        <div class="float-left">
+            <p class="site-title">
+                <a href="/Home.aspx/index"><img src="/Content/Images/dcgov_logo.jpg"></a>
+            </p>
+            <p>Mayor Muriel Bowser</p>
+        </div>
+        <div class="float-right">
+            <nav>
+                <ul id="menu">
+                    <li><a href="https://311.dc.gov" target="_blank">311 Online</a></li>
+                    <li><a href="https://dc.gov/directory" target="_blank">Agency Directory</a></li>
+                    <li><a href="https://dc.gov/online-services" target="_blank">Online Services</a></li>
+                    <li><a href="https://dc.gov/page/dcgov-accessibility-policy" target="_blank">Accessibility</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+    <div class="page_content">
+            
+    <h2>Welcome to CorpOnline</h2>
+	<hr>
+    <p>
+       Using CorpOnline, you can register new domestic and foreign corporations, file your biennial report, and order documents like good standing certificates and certified copy requests.
+		 Need help with the full business setup process? Check out the <a href="https://business.dc.gov/en-US/" style="color: #428bca;">DC Business Portal</a> for comprehensive
+		guidance on starting your business in DC from start to finish.<br>
+		An Access DC account will be needed to log onto CorpOnline.
+		For more information on linking your CorpOnline account, please <a href="https://dlcp.dc.gov/service/accessing-corponline" style="color: #428bca;">click here.</a>
+</p>
+    <br>
+
+    <div id="page_content">
+        <div class="panel">
+            <br>
+            <a href="/Account.aspx/AccessDcLogOn?isAccessDc=true">
+                <img class="btnAccess" src="/Content/Images/sigindc.png" alt="">
+            </a>
+
+            <div>
+                <br>
+				Don’t have an Access DC Account? <a href="/Account.aspx/LogOff" style="color: #428bca;">Sign-up</a>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <div id="domMessage" style="display: none;">
+        <br>
+        <img alt="spin" src="/Content/Images/spin.gif">
+        <br>
+        <h3>Please wait...</h3>
+    </div>
+
+    <footer style="margin-top: 30px; display: none;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <h4>District News</h4>
+                <br>
+                <ul>
+                    <li><a href="https://mayor.dc.gov/newsroom">Mayor's Public Schedule</a></li>
+                    <li><a href="https://newsroom.dc.gov">Citywide News</a></li>
+                    <li><a href="https://calendar.dc.gov/events">Citywide Calendar</a></li>
+                    <li><a href="https://service.govdelivery.com/accounts/DCWASH/subscriber/new">Subscribe to Receive Emails</a></li>
+                    <li><a href="https://hsema.dc.gov/page/alertdc">Subscribe to Text Alerts</a></li>
+                    <li><a href="https://public.govdelivery.com/accounts/DCWASH/subscriber/new">Subscribe to Newsletters</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h4>District Initiatives</h4>
+                <br>
+                <ul>
+                    <li><a href="https://green.dc.gov">Green DC</a></li>
+                    <li><a href="https://grade.dc.gov">Grade DC</a></li>
+                    <li><a href="https://agefriendly.dc.gov">Age-Friendly DC</a></li>
+                    <li><a href="https://sustainable.dc.gov">Sustainable DC</a></li>
+                    <li><a href="https://connect.dc.gov">Connect DC</a></li>
+                    <li><a href="https://greatstreets.dc.gov">Great Streets</a></li>
+                    <li><a href="https://ready.dc.gov">Ready DC</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h4>About DC</h4>
+                <br>
+                <ul>
+                    <li><a href="https://open.dc.gov">Open DC</a></li>
+                    <li><a href="https://cfo.dc.gov/budget">Budget</a></li>
+                    <li><a href="https://emancipation.dc.gov">Emancipation</a></li>
+                    <li><a href="https://oag.dc.gov/consumer-protection">Consumer Protection</a></li>
+                    <li><a href="https://dc.gov/contracts">Contracts</a></li>
+                    <li><a href="https://propertyquest.dc.gov">Property Quest</a></li>
+                    <li><a href="https://track.dc.gov">Track DC</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h4>Contact Us</h4>
+                <br>
+                <ul>
+                    <li><a href="https://directory.dc.gov">Agency Director</a></li>
+                    <li><a href="https://311.dc.gov">Call 311</a></li>
+                    <li><a href="https://dcforms.dc.gov/webform/executive-office-mayor-ask-mayor">Contact the Mayor</a></li>
+                    <li><a href="https://dlcp.dc.gov/page/contact-agency-directors">Contact Agency Directors</a></li>
+                    <li><a href="https://foia.dc.gov">FOIA Requests</a></li>
+                    <li><a href="https://dcforms.dc.gov/webform/problems-dc-government-website">Report Website Problems</a></li>
+                    <li><a href="https://feedback.dc.gov">Send Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>

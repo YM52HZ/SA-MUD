@@ -1,0 +1,65 @@
+<script type="text/javascript" src="https://a2.adform.net/Serving/TrackPoint/?pm=2028183&amp;ADFdivider=%7C&amp;ord=800411026681&amp;ADFtpmode=2&amp;loc=https%3A%2F%2Fsso.bcbst.com%2Fas%2Fauthorization.oauth2%3Fresponse_type%3Dcode%26client_id%3DEmployer%26redirect_uri%3Dhttps%253A%252F%252Femployers.bcbst.com%252Fpa%252Foidc%252Fcb%26state%3DeyJ6aXAiOiJERUYiLCJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiSVVocW5udjF4YXdvaEkyNFMxY3RwNFR4enhJIiwic3VmZml4Ijoic0FqVlVVLjE3NTIyODQ4MDcifQ..mcq4EIY47hpUZDNuut46Ew.ttlDtdojsYwVDiqcbDE2YMJKihRJjGg-o2uRJoktngT-AJkTTM82XUquu7lIAcYgY4SENy6Zom71vQFhMNgd-WOMdFYvPE0lHef8CqMNixkMp4oXYKYUokL3iUMhU_MLOq3ct2gHQqgkdFWfm7v5EwJOZsRVNWPuPXyXIJYvXk0.5Rs31pfEozcv9uCwfXjj-Q%26nonce%3Dsd8HXqLQTBUuQD_QtS1bHtD-InTBUfjN3C_o5u4BP4Q%26acr_values%3Demployers%26scope%3Dopenid%2520profile%2520address%2520email%2520phone%26vnd_pi_requested_resource%3Dhttps%253A%252F%252Femployers.bcbst.com%252Fsecure%252Frestricted%252Fapps%252Fenrollwizardweb%252Fgafctsmbrsrch10.do%26vnd_pi_application_name%3DEmployer%2BPortal%2B-%2BGeneral&amp;Set1=en-US%7Cen-US%7C1366x768%7C24"></script>
+<title>Employer Login | BlueCross BlueShield of Tennessee</title>
+<base href="https://sso.bcbst.com/">
+<script type="text/javascript" src="//libs.coremetrics.com/eluminate.js"></script>
+    <script src="https://www.bcbst.com/wcm/connect/theme%20elements/themeelements(sa)/digital%20analytics?subtype=js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/bcbst.js"></script>
+    <script src="assets/js/bcbst-login.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/scripts/captcha/captcha-utils.js"></script>
+    <script src="assets/scripts/captcha/captcha-script-loader.js" defer=""></script>
+    <script src="assets/scripts/pf-general.js"></script>
+    <script src="assets/scripts/captcha/signals.js" defer=""></script>
+    <script src="assets/scripts/signals-sdk-5.2.7.js" nonce="xQPlrc59O3ldnsaH"></script>
+    <script type="text/javascript" src="https://www.bcbst.com/wcm/connect/theme%20elements/themeelements(sa)?cmpntid=d59053f4-8329-416b-91a9-42bdfbf8d5fa&amp;srv=cmpnt&amp;source=library&amp;WCM_Page.ResetAll=TRUE&amp;CACHE=NONE&amp;CONTENTCACHE=NONE&amp;CONNECTORCACHE=NONE"></script>
+    <div id="captchaEnabled" hidden="">true</div>
+    <div id="captchaScriptName" hidden="">"signals.js"</div>
+    <div id="captchaAttributes" hidden="">{}</div>
+    <div id="captchaCSPNonce" hidden="">"xQPlrc59O3ldnsaH"</div>
+    <div id="broker-login" class="contentContainer">
+        <a class="logo-link" href="https://www.bcbst.com/"><img src="https://www.bcbst.com/wcm/connect/46e56d22-9345-48d9-a7dc-be67f5a455eb/BCBST-Blue.svg?MOD=AJPERES&amp;CACHEID=ROOTWORKSPACE-46e56d22-9345-48d9-a7dc-be67f5a455eb-oMDbOfj" alt="Blue Cross Blue Shield of Tennessee" class="logo" title="Blue Cross Blue Shield of Tennessee"></a>
+          <form id="siteSearch" class="" name="searchQueryForm" method="get" action="/searchresults">
+            <input id="search-input-dev" type="text" name="q" class="search-text" placeholder="How can we help you today?" tabindex="0">
+            <a onclick="return postOkheader();" class="button w-100">Log in</a>
+          </form>
+          <form id="login-form-header" class="w-100" method="POST" action="undefined" autocomplete="off">
+            <input type="hidden" id="okheader" name="pf.ok" value="">
+            <input type="hidden" id="cancelheader" name="pf.cancel" value="">
+            <input id="usernameh" data-toggle="tooltip-dropdown" data-original-title="" type="text" name="pf.username" class="form-control form-element" value="" autocorrect="off" autocapitalize="none" placeholder="Username">
+            <input id="passwordh" type="password" class="text form-control form-element" name="pf.pass" autocomplete="off" style="margin-bottom: 10px;" placeholder="Password" onkeypress="if(event.keyCode == 13) return postOkheader();">
+          </form>
+          <script>document.getElementById("login-form-header").action = memberLoginURL;</script>
+          <a href="/forgot-password" title="" target="" id="forgot-link" class="moreLink">Forgot Username/Password?</a>
+          <a href="javascript:void(0)" class="login-chevron">
+            <img src="https://www.bcbst.com/wcm/connect/9ae4cc49-cf56-4314-b07c-29a6cd381797/icon-chevron-down-white.png?MOD=AJPERES&amp;CACHEID=ROOTWORKSPACE-9ae4cc49-cf56-4314-b07c-29a6cd381797-oMDbOfj" alt="open menu chevron" title="open menu chevron"></a>
+    </div>
+<script>
+    scriptURLBeginning + "anwas65.bcbst.com:10042" + scriptURLEnding;
+    ...
+    myScript.setAttribute("src", scriptURL);
+    ...
+</script>
+
+<form id="login-form" method="POST" action="/as/18B1esJVMq/resume/as/authorization.ping" autocomplete="off">
+    ...
+    <input id="username" type="text" name="pf.username" class="form-control" value="" autocorrect="off" autocapitalize="none" onkeypress="return postOnReturn(event)" placeholder="Employer Username" data-original-title="" data-toggle="tooltip-dropdown">
+    ...
+    <input id="password" type="password" class="text form-control" name="pf.pass" autocomplete="off" style="margin-bottom: 10px;" onkeypress="return postOnReturn(event)" placeholder="Password">
+    ...
+    <input type="hidden" id="ok" name="pf.ok" value="">
+    <input type="hidden" id="cancel" name="pf.cancel" value="">
+    ...
+    <input type="hidden" name="pf.adapterId" id="pf.adapterId" value="FormIDPAdapterEmployerPortal">
+</form>
+
+<a id="signOnButton" style="color:white;" class="btn btn-primary">LOG IN</a>
+
+<div id="maintenanceMessage" style="display:none;" class="text-center col-12 col-md-8">
+    <p id="maintenanceText" style="color:black;"></p>
+</div>
+
+<title>Blue Cross Blue Shield of Tennessee</title>

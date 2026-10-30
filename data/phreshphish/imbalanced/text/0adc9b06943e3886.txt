@@ -1,0 +1,157 @@
+<html xmlns="http://www.w3.org/1999/xhtml" translate="no"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0"><meta name="format-detection" content="telephone=no"><title>Spare Parts Catalogue - Authentication</title><link rel="shortcut icon" href="/0526_FT658S.ico"><link href="Content/bootstrap.min.css" rel="stylesheet"><link href="Styles/0526_FT658S/astcustom.css?v=20241120" rel="stylesheet" type="text/css"><link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet">
+
+    <script async="" src="//www.google-analytics.com/analytics.js"></script>
+    
+    <form method="post" action="./Login.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTEzNjAwNTc0MQ9kFgJmD2QWBGYPZBYEAgUPFgIeBFRleHQFNDxsaW5rIHJlbD0ic2hvcnRjdXQgaWNvbiIgaHJlZj0iLzA1MjZfRlQ2NThTLmljbyIgLz5kAggPFgIfAAVcPGxpbmsgaHJlZj0iU3R5bGVzLzA1MjZfRlQ2NThTL2FzdGN1c3RvbS5jc3M/dj0yMDI0MTEyMCIgcmVsPSJzdHlsZXNoZWV0IiB0eXBlPSJ0ZXh0L2NzcyIgLz5kAgEPZBYKAgMPDxYCHghJbWFnZVVybAUlfi9pbWFnZXMvMDUyNl9GVDY1OFNcaGVhZGluZy9sb2dvLnBuZ2RkAgUPZBYEAgEPDxYCHwEFIH4vaW1hZ2VzLzA1MjZfRlQ2NThTL2xhbmcvZW4ucG5nZGQCAw8WAh4LXyFJdGVtQ291bnQCBRYKAgEPZBYCAgEPDxYCHg9Db21tYW5kQXJndW1lbnQFAml0ZBYEZg8WAh4Dc3JjBSB+L2ltYWdlcy8wNTI2X0ZUNjU4Uy9sYW5nL2ZyLnBuZ2QCAQ8VAQhJdGFsaWFub2QCAg9kFgICAQ8PFgIfAwUCZW5kFgRmDxYCHwQFIH4vaW1hZ2VzLzA1MjZfRlQ2NThTL2xhbmcvZW4ucG5nZAIBDxUBB0VuZ2xpc2hkAgMPZBYCAgEPDxYCHwMFAmZyZBYEZg8WAh8EBSB+L2ltYWdlcy8wNTI2X0ZUNjU4Uy9zYW5nL2ZyLnBuZ2QCAQ8VAQlGcmFuw6dhaXNkAgQPZBYCAgEPDxYCHwMFAmRlZBYEZg8WAh8EBSB+L2ltYWdlcy8wNTI2X0ZUNjU4Uy9zYW5nL2RlLnBuZ2QCAQ8VAQdEZXV0c2NoZAIFD2QWAgIBDw8WAh8DBQJlc2QWBGYPFgIfBAUgfi9pbWFnZXMvMDUyNl9GVDY1OFMvbGFuZy9lcy5wbmdkAgEPFQEIRXNwYcOxb2xkAgcPZBYCZg9kFgICAg8PFgIeB1Zpc2libGVoZBYEAgMPZBYCZg9kFgJmD2QWAgIBD2QWBAIBDxYCHgRocmVmBRd+L29yZGVyL09yZGVyU3RlcDEuYXNweGQCAw8PFgQeC05hdmlnYXRlVXJsBRd+L29yZGVyL09yZGVyU3RlcDEuYXNweB8ABQhDYXJ0ICgwKWRkAgcPZBYCZg9kFgJmD2QWAgIBD2QWBAIBDxYCHwYFF34vb3JkZXIvT3JkZXJTdGVwMS5hc3B4ZAIDDw8WBB8HBRd+L29yZGVyL09yZGVyU3RlcDEuYXNweB8ABQhDYXJ0ICgwKWRkAgkPZBYEAgMPZBYCAg8PDxYCHwVoZGQCBw9kFgJmD2QWAmYPZBYCAgEPZBYGAgEPDxYCHwAFB1dBUk5JTkdkZAIDDw8WAh8ABfQBU3RhcnRpbmcgZnJvbSA8Yj4wNy8wNzwvYj4sIGFjY2VzcyB0byB0aGUgcG9ydGFsIHdpbGwgdGFrZSBwbGFjZSB1c2luZyB0aGUgPGI+ZW1haWw8L2I+IGFkZHJlc3MgdXNlZCBkdXJpbmcgcmVnaXN0cmF0aW9uIGFzIHRoZSA8Yj51c2VybmFtZTwvYj4uIERvIG5vdCBjcmVhdGUgYSBuZXcgYWNjb3VudCwgaXQgaXMgc3VmZmljaWVudCB0byB1c2UgdGhlIGVtYWlsIGFkZHJlc3MgaW5zdGVhZCBvZiB0aGUgb2xkIHVzZXJuYW1lLmRkAgcPDxYCHwBlFgIeBXN0eWxlBQ1kaXNwbGF5Om5vbmU7ZAILD2QWAmYPZBYEAgEPDxYCHwEFJX4vaW1hZ2VzLzA1MjZfRlQ2NThTXGhlYWRpbmcvbG9nby5wbmdkZAIDDxYCHwAFtwI8c3Bhbj48YSBocmVmPSJodHRwczovL3d3dy5zY290c21hbi1pY2UuaXQvIiBjbGFzcz0iYXN0LWxpbmsiPnd3dy5zY290c21hbi1pY2UuaXQ8L2E+IHwgPGEgaHJlZj0iaHRtbFBhZ2VzLzA1MjZfRlQ2NThTL2VuL3ByaXZhY3ktcG9saWN5Lmh0bSIgdGFyZ2V0PSJfYmxhbmsiIGNsYXNzPSJhc3QtbGluayI+V2ViIFByaXZhY3kgUG9saWN5PC9hPiB8IDxhIGhyZWY9Imh0bWxQYWdlcy8wNTI2X0ZUNjU4Uy9lbi9jb29raWUtcG9saWN5Lmh0bSIgdGFyZ2V0PSJfYmxhbmsiIGNsYXNzPSJhc3QtbGluayI+Q29va2llIFBvbGljeSA8L2E+PC9zcGFuPmRkh+QKLkYp1Z/GjWKs8H7bTQHQjzNzR0hSdi9weA9DgZ4=">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+<div class="container-fluid">
+            <nav class="navbar">
+                <div class="navbar-brand">
+                    <img id="ctl00_imgLogo" class="img-fluid" src="images/0526_FT658S/heading/logo.png">
+                </div>
+                <div class="ast-headerxs">
+                    
+
+<div class="dropdown d-inline" style="margin-left: 10px; vertical-align: 0.2rem;">
+    <a class="btn btn-secondary ast-btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <img id="ctl00_WUCLanguage2_imgLang" alt="" src="images/0526_FT658S/lang/en.png">
+        
+    </a>
+    
+            <div class="dropdown-menu ast-dropdown-menu" aria-labelledby="dropdownMenuButton">
+        
+            <a class="dropdown-item" href="javascript:__doPostBack('ctl00$WUCLanguage2$rpLanguages$ctl01$ctl00','')"><img src="images/0526_FT658S/lang/it.png" width="16" height="16" style="margin-right: 4px; vertical-align:middle;">Italiano</a>
+        
+            <a class="dropdown-item" href="javascript:__doPostBack('ctl00$WUCLanguage2$rpLanguages$ctl02$ctl00','')"><img src="images/0526_FT658S/lang/en.png" width="16" height="16" style="margin-right: 4px; vertical-align:middle;">English</a>
+        
+            <a class="dropdown-item" href="javascript:__doPostBack('ctl00$WUCLanguage2$rpLanguages$ctl03$ctl00','')"><img src="images/0526_FT658S/lang/fr.png" width="16" height="16" style="margin-right: 4px; vertical-align:middle;">Français</a>
+        
+            <a class="dropdown-item" href="javascript:__doPostBack('ctl00$WUCLanguage2$rpLanguages$ctl04$ctl00','')"><img src="images/0526_FT658S/lang/de.png" width="16" height="16" style="margin-right: 4px; vertical-align:middle;">Deutsch</a>
+        
+            <a class="dropdown-item" href="javascript:__doPostBack('ctl00$WUCLanguage2$rpLanguages$ctl05$ctl00','')"><img src="images/0526_FT658S/lang/es.png" width="16" height="16" style="margin-right: 4px; vertical-align:middle;">Español</a>
+        
+            </div>
+        
+</div>
+
+			    </div>
+            </nav>
+
+    <div class="container-fluid MainContent">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-6 col-lg-8 col-md-10 col-sm-12 col-xs-12 ">
+                    <div class="card ast-card">
+                        <div class="card-body ast-card-body">
+                            <h5 class="card-title">
+                                <span id="ctl00_MainContent_lblTitle">Fill the form to login to reserved area</span>
+                            </h5>
+                            <br>
+                            <div id="ctl00_MainContent_pnUser" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_MainContent_btnConferma')">
+	
+                                <div class="form-group">
+                                    <span id="ctl00_MainContent_Label3">Username</span>
+                                    <input name="ctl00$MainContent$txtUsername" type="text" maxlength="100" id="ctl00_MainContent_txtUsername" class="form-control" autocomplete="username">
+                                    <span id="ctl00_MainContent_RFVUser" style="color:Red;visibility:hidden;">*</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <span id="ctl00_MainContent_Label1">Password</span>
+                                    <input name="ctl00$MainContent$txtPassword" type="password" maxlength="64" id="ctl00_MainContent_txtPassword" class="form-control" autocomplete="current-password">
+                                    <span id="ctl00_MainContent_RFVPwd" style="color:Red;visibility:hidden;">*</span>
+                                </div>
+
+                                <div align="right">
+                                    <input type="submit" name="ctl00$MainContent$btnConferma" value="Sign in" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$MainContent$btnConferma&quot;, &quot;&quot;, true, &quot;check&quot;, &quot;&quot;, false, false))" id="ctl00_MainContent_btnConferma" class="btn ast-btn-primary">
+                                </div>
+
+                                <br>
+
+                                <a id="ctl00_MainContent_hlRegAuto" class="LinkButtonStandard" href="Account.aspx" target="_self">Please <b>REGISTER HERE</b> to access</a>
+                                <br>
+                                <a id="ctl00_MainContent_hlRequestPwd" class="card-link" href="PasswordRecover.aspx" target="_self">Forgot your password?</a>
+                                <br>
+                                <br>
+                                <div class="form-group">
+                                    <span id="ctl00_MainContent_lblMsg" style="color:red;"></span>
+                                </div>
+                            
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <div class="container-fluid">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-6 col-lg-8 col-md-10 col-sm-12 col-xs-12 ">
+                    <div id="ctl00_MainContent_pnSearchDoc" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'ctl00_MainContent_btnSearchDoc')">
+	
+                        <div class="card ast-card">
+                            <div class="card-body ast-card-body">
+
+                                <h5 class="card-title">
+                                    <span id="ctl00_MainContent_Label5" class="Title">Search Instruction manual</span>
+                                </h5>
+                                <div class="row">
+                                    <span id="ctl00_MainContent_lblMsgMastr" class="ast-page-title" style="display:none">Specify serial number or model</span>
+                                </div>
+                                <div class="row form-group" style="display:none">
+                                    <span id="ctl00_MainContent_lblTitMatr" class="col-sm-3 col-form-label">Serial No.</span>
+                                    <div class="col-sm-9">
+                                        <input name="ctl00$MainContent$txtMatr" type="text" maxlength="30" id="ctl00_MainContent_txtMatr" class="form-control" onchange="javascript:ClearModel()">
+                                        <span id="ctl00_MainContent_Label7" class="text-muted">same</span>
+                                        <span id="ctl00_MainContent_Label4" class="text-muted">(i.e. af80)</span>
+                                    </div>
+                                </div>
+
+                                <div class="row form-group">
+                                    <span id="ctl00_MainContent_lblTitMod" class="col-sm-3 col-form-label">Model</span>
+                                    <div class="col-sm-9">
+                                        <input name="ctl00$MainContent$txtMod" type="text" maxlength="30" id="ctl00_MainContent_txtMod" class="form-control" onchange="javascript:ClearSerial()">
+                                        <span id="ctl00_MainContent_lblContains" class="text-muted">Starts with</span>
+                                        <span id="ctl00_MainContent_Label6" class="text-muted">(i.e. af80)</span>
+                                    </div>
+                                </div>
+                                <span id="ctl00_MainContent_CVDoc" style="color:Red;visibility:hidden;">Please enter the serial number or model</span>
+                                <div align="right">
+                                    <input type="submit" name="ctl00$MainContent$btnSearchDoc" value="Download" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$MainContent$btnSearchDoc&quot;, &quot;&quot;, true, &quot;checkDoc&quot;, &quot;PublicSearchDoc.aspx&quot;, false, false))" id="ctl00_MainContent_btnSearchDoc" class="btn ast-btn-primary">
+                                </div>
+
+                            </div>
+                        </div>
+                    
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="ctl00_MainContent_WUCmsg1_upMsgResult">
+        <div class="modal fade" id="msgWModal" tabindex="-1" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false" style="padding-right: 17px;">
+            <div id="ctl00_MainContent_WUCmsg1

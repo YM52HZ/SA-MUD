@@ -1,0 +1,301 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="Head1">
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-5424B7W49M&amp;cx=c&amp;gtm=457e5710h1za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104718208~104839054~104839056~104885889~104885891~104908321~104908323"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-127168540-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-127168540-1');
+</script>
+
+
+
+    <title>
+	Source of Title Login Page
+</title><link rel="shortcut icon" href="http://sourceoftitle.com/favicon.ico" type="image/x-icon"><link rel="icon" href="http://sourceoftitle.com/favicon.ico" type="image/x-icon">
+		<script language="JavaScript" src="javascript/popup.js" type="text/javascript">
+		</script>
+    <link rel="stylesheet" type="text/css" href="sot.css"><link href="/css/sot_mobile.css" rel="stylesheet" type="text/css" media="handheld">
+    <style type="text/css">  
+    .FreezePaneOff
+   {
+      visibility: hidden;
+      display: none;
+      position: absolute;
+      top: -100px;
+      left: -100px;
+   }
+
+   .FreezePaneOn
+   {
+      position: absolute;
+      top: 0px;
+      left: 0px;
+      visibility: visible;
+      display: block;
+      width: 100%;
+      height: 100%;
+      background-color: #666;
+      z-index: 999;
+      filter:alpha(opacity=85);
+      -moz-opacity:0.85;
+      padding-top: 20%;
+   }
+
+   .InnerFreezePane
+   {
+      text-align: center;
+      width: 500px;
+      background-color: #e5e5ae;
+      color: #08285e;
+	font-weight:bold;
+	font-size:18pt;
+	font-variant:small-caps;
+	font-family:Times New Roman;
+      border:  solid 1px #08285e;
+      padding: 10px;
+   }
+</style>
+</head>
+<body style="BACKGROUND-IMAGE: url(img/gray_gradient.gif); background-repeat:repeat-x">
+    <div align="center" id="FreezePane" class="FreezePaneOff"><div id="InnerFreezePane" class="InnerFreezePane"></div></div>
+    <div id="container">
+    <form method="post" action="./login.aspx?ReturnUrl=%2fsubscribe_article.aspx%3funiq%3d0&amp;uniq=0" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJOTc0NDU0NjA4ZBgBBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAgU5Y3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMSRMb2dpbl9yZWRpcmVjdDEka2VlcF9wZXJzaXN0ZW50BTZjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIxJExvZ2luX3JlZGlyZWN0MSRJbWFnZUJ1dHRvbjGA5kZ0wcnfa+j3x18+gBBDg/rsVhek12QiBm2T1DP7IQ==">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAoLCtwDmxZU0wneltyF7q9pEEC3+VIlJcyI6LrmHzuayVOSKvwWQXYutXq5Dip1LTcb3qpxZEC3KBn8/E89pbhs4nHZmTrrSAhO6hqjDvPaRXLMiA/nsgH91Gq9a6Yn7QzK9FlpYv80PpahuJIEzWa9Au5X2Nd0FawdXoAU5kFovP+8OrTafojLBDIARpw8dyg2fBClGHdTLKokdI4SyKR/376qRwZFsquLO46EYSoUmPADBpOvrSouVkgcAa9q3Es=">
+</div>
+    
+	<table cellspacing="0" cellpadding="0" width="1000" align="center" border="0">
+        <tbody><tr style="height: 60px;">
+            <td align="center" valign="bottom" style=" width:595px"><a href="http://www.sourceoftitle.com"><img src="img/bw_header.png" border="0"></a>
+            </td>
+            <td rowspan="3" class="blue" align="left" valign="top" style="width:405px">
+            </td>
+        </tr>
+        <tr style="height:36px;background-color:white"><td valign="middle">
+            
+<script>
+// CREDITS:
+// Messagebox with fading Background
+// By Peter Gehrig
+// Copyright (c) 2004 Peter Gehrig. All rights reserved.
+// Permission given to use the script provided that this notice remains as is.
+// Additional scripts can be found at http://www.24fun.com & http://www.designerwiz.com
+// info@24fun.com
+// 1/08/2004
+
+// IMPORTANT:
+// If you add this script to a script-library or script-archive
+// you have to add a highly visible link to
+// http://www.24fun.com on the webpage
+// where this script will be featured
+
+// set your messages. Add as many as you like (you may add additional HTML-tags)
+var text=new Array()
+//text[0]="Visit NALTEA"
+//text[1]="It's a pleasure to show you some dirty JavaScript tricks."
+//text[2]="Also we invite you to test the speed of your Browser. <b>Just click here.</b>"
+
+// set the corresponding links 
+// If you don't want to link a message just add a "#" instead of an URL
+//var textlink=new Array()
+//text[0]="Thank you for visiting DesignerWiz.com"
+//text[1]="It's a pleasure to show you some dirty JavaScript tricks."
+//text[2]="Also we invite you to test the speed of your Browser. <b>Just click here.</b>"
+
+// set the corresponding links 
+// If you don't want to link a message just add a "#" instead of an URL
+var textlink=new Array()
+//textlink[0]="http://www.designerwiz.com"
+//textlink[1]="http://www.snapbuilder.com"
+//textlink[2]="http://www.designerwiz.com/test/link.htm"
+
+// set the corresponding targets 
+// Acceptable values are "_blank", "_self", "_top" or the name of any frame
+var texttarget=new Array()
+//texttarget[0]="_self"
+//texttarget[1]="_self"
+//texttarget[2]="_self"
+
+text[0]="Stay informed, keep up with the industry, with a SUBSCRIPTION to Source of Title!"
+textlink[0]="http://www.sourceoftitle.com/subscription.aspx"
+texttarget[0]="_self"
+text[1]="Click here... to find out what an ENHANCED LISTING can do for you!"
+textlink[1]="http://www.sourceoftitle.com/enhanced.aspx"
+texttarget[1]="_self"
+
+
+// set the font of the messages
+var textfont="Georgia"
+
+// set the font-color of the messages
+var textfontcolor="#000000"
+
+// set the rollover-fontcolor of the messages
+var textfontcolorrollover="#000088"
+
+// set the font-size of the messages (CSS-values)
+var textfontsize=10
+
+// set the font-size for Netscape 4x (HTML-values)
+var textfontsizeHTML=3
+
+// set the font backgroundcolor of the textbox
+var textbgcolor="#ffffff"
+
+// set the textweight (normal or bold)
+var textweight="bold"
+
+// set the fontstyle (normal or italic)
+var textitalic="normal"
+
+// set the width of the textbox (pixels)
+var textwidth=595
+
+// set the height of the textbox (pixels)
+var textheight=22
+
+// set the pause (seconds)
+var textpause=10
+
+// set the width of the border
+var textborder=0
+
+// set the color of the border
+var textbordercolor="#ffffff"
+
+// set the horizontal alignment of the messages (center, left, right)
+var textalign="center"
+
+// set the vertival alignment of the messages (middle, top, bottom)
+var textvalign="middle"
+
+// do not edit below this line
+var textdecoration="none"
+var textweightA="<b>"
+var textweightB="</b>"
+var textitalicA=""
+var textitalicB=""
+var transparency=100
+var transparencystep=5
+
+var x_pos=0
+var y_pos=0
+var i_text=0
+var textsplit=""
+var i_textsplit=0
+var i_mark=0
+var tickercontent
+var pausefade=30
+textpause*=1000
+
+var oneloopfinished=false
+
+var browserinfos=navigator.userAgent 
+var ie=document.all&&!browserinfos.match(/Opera/)
+var ns4=document.layers
+var ns6=document.getElementById&&!document.all&&!browserinfos.match(/Opera/)
+var opera=browserinfos.match(/Opera/)  
+var browserok=ie||ns4||ns6||opera
+
+function changecontent() {
+	getcontent()
+	i_text++
+	if (i_text>=text.length) {i_text=0}	
+	if (ie) {
+		ticker.innerHTM
+<div style="overflow:hidden;width:260px;">by <a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_2_author_2" class="aspNetDisabled forumnamelink">Kurt deVries</a></div></td>
+	</tr>
+</tbody></table>
+</td>
+	</tr><tr style="background-color:White;">
+		<td>
+<table cellspacing="0" cellpadding="0" width="260" border="0" class="halfseparate" style=" overflow:hidden">
+	<tbody><tr>
+		<td valign="top">
+			<div style="overflow:hidden;width:260px;"><a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_3_title_3" class="forumsubjectlink" href="post_list.aspx?topic=0&amp;uniq=66029&amp;unfold=65992&amp;unfolded=false&amp;start=0&amp;this#66029">Re: BEWARE OF VKM, AKA MARK GIBSON</a></div></td>
+	</tr>
+	<tr>
+	     <td valign="top">
+             <div style="overflow:hidden;width:260px;"><a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_3_message_3" class="normaltext blacklink" href="post_list.aspx?topic=0&amp;uniq=66029&amp;unfold=65992&amp;unfolded=false&amp;start=0&amp;this#66029">Welp, after all these years, I see george is still being george. lol.Nice to know some things never change.Regards,Scott Perr...</a></div></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div style="overflow:hidden;width:260px;">by <a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_3_author_3" class="aspNetDisabled forumnamelink">Scott Perry</a></div></td>
+	</tr>
+</tbody></table>
+</td>
+	</tr><tr style="background-color:White;">
+		<td>
+<table cellspacing="0" cellpadding="0" width="260" border="0" class="halfseparate" style=" overflow:hidden">
+	<tbody><tr>
+		<td valign="top">
+			<div style="overflow:hidden;width:260px;"><a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_4_title_4" class="forumsubjectlink" href="post_list.aspx?topic=3&amp;uniq=66028&amp;unfold=66028&amp;unfolded=false&amp;start=0&amp;this#66028">KS abstractors wanted </a></div></td>
+	</tr>
+	<tr>
+	     <td valign="top">
+             <div style="overflow:hidden;width:260px;"><a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_4_message_4" class="normaltext blacklink" href="post_list.aspx?topic=3&amp;uniq=66028&amp;unfold=66028&amp;unfolded=false&amp;start=0&amp;this#66028">Hello,We are looking for abstract vendors in the states of Kansas.    You must reside in the state and have boots on the grou...</a></div></td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<div style="overflow:hidden;width:260px;">by <a id="Fp_summaries1_Fp_forum_summary1_Recent_messages1_grid_ctl00_4_author_4" class="aspNetDisabled forumnamelink">Julia Marple Layton</a></div></td>
+	</tr>
+</tbody></table>
+</td>
+	</tr>
+</tbody></table><br>
+            </td></tr></tbody></table>
+
+<table class="noformat white marginbottom" style=" border:solid 1px black" width="100%"><tbody><tr><td style="height:94px; padding:2px 2px 2px 2px; " valign="top">
+    
+</td>
+<td valign="top" style="width:100%; ">
+    <strong><a href="classified.aspx" class="normal bluelink">Classifieds</a></strong>
+    <p class="normaltext">Buy, sell, or trade!  Browse the ads or post your own!</p></td></tr>
+        <tr><td colspan="2" style=" overflow:hidden">
+            <strong>
+            </strong>
+            <div width="260" style="overflow:hidden"></div>
+            </td></tr></tbody></table>
+
+            </td>
+		</tr>
+		<tr><td valign="top" colspan="3" style="border-top:solid 1px #555555; padding-top:12px"><div align="center">
+            
+© 2020, Source of Title.<script type="text/javascript" src="javascript/ieupdate.js"></script>
+
+        </div></td></tr>
+    </tbody></table>
+    
+    </form>
+    </div>
+
+
+</body></html>

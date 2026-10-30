@@ -1,0 +1,100 @@
+<title>YAML Syntax — Ansible Community Documentation</title>
+<form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <label class="sr-only" for="q">Search docs:</label>
+    <input type="text" class="st-default-search-input" id="q" name="q" placeholder="Search docs">
+    <input type="hidden" name="check_keywords" value="yes">
+    <input type="hidden" name="area" value="default">
+</form>
+<div id="latest_extra_banner_id" class="admonition important"><p style="padding-bottom: 1.2rem;text-align: center;">Slides for those who attended AnsibleFest at <a href="https://www.redhat.com/en/summit?sc_cid=RHCTG1250000442936">Red Hat Summit</a> will be available soon.</p></div>
+<div id="banner_id" class="admonition caution"><p>This is the <b>latest</b> (stable) Ansible community documentation. For Red Hat Ansible Automation Platform subscriptions, see <a href="https://access.redhat.com/support/policy/updates/ansible-automation-platform">Life Cycle</a> for version details.</p></div>
+<script>
+var _hsq = _hsq || [];
+_hsq.push(["setContentType", "standard-page"]);
+      (function(d,s,i,r) {
+      if (d.getElementById(i)){return;}
+      var n = d.createElement(s),e = document.getElementsByTagName(s)[0];
+      n.id=i;n.src = 'https://js.hs-analytics.net/analytics/'+(Math.ceil(new Date()/r)*r)+'/330046.js';
+      e.parentNode.insertBefore(n, e);
+      })(document, "script", "hs-analytics",300000);
+</script>
+<script>
+if (("undefined" !== typeof _satellite) && ("function" === typeof _satellite.pageBottom)) {
+  _satellite.pageBottom();
+}
+</script>
+<script>_satellite["_runScript1"](function(event, target, Promise) {
+if (_satellite.getVar("rhMarketingLoaded") != "yes") {
+  var campaignScript = document.createElement("script");
+  campaignScript.src = "https://static.redhat.com/libs/@redhat/marketing/latest/rh.mktg.js";
+  document.head.appendChild(campaignScript);
+  _satellite.setVar("rhMarketingLoaded","yes");
+}
+});</script>
+<script>_satellite["_runScript2"](function(event, target, Promise) {
+window._sdi = window._sdi || {};
+window._sdi.util = window._sdi.util || {};
+window._sdi.sanitizeUntrusted = window._sdi.util.sanitizeUntrusted = function(s) {
+var str = "";
+if (typeof s == "string") {
+  str = s.replace(/[;'<\/>=\)\(]/gm, '!');
+} else if (typeof s == "number" || typeof s == "boolean") {
+  str = s;
+}
+return str;
+};
+window._sdi.getHostname = window._sdi.util.getHostname = function(href) {
+  var l = document.createElement("a");
+  l.href = href;
+  return l.hostname;
+};
+});</script>
+<script>_satellite["_runScript3"](function(event, target, Promise) {
+var navigationData = window.performance.getEntriesByType('navigation')[0].responseStatus;
+function pageNameFromURL() {
+    var pathArr = window.location.pathname.split('/');
+    var pathComp = [];
+    for (var i = 1; i < pathArr.length; i++) {
+        if (pathArr[i] !== '') {
+            pathComp.push(pathArr[i]);
+        }
+    }
+    if (navigationData === 404) {
+        pathComp.unshift(404)
+    }
+    var pageName = pathComp.join('|');
+    if (pageName === '') {
+        pageName = 'homepage';
+    }
+    return _satellite.getVar("Page | siteNameFallBack") + '|' + pageName;
+}
+const params = new Proxy(new URLSearchParams(window.location.search), {
+    get: (searchParams, prop) => searchParams.get(prop),
+});
+window.appEventData = window.appEventData || [];
+appEventData.push({
+'event': 'Page Load Started',
+    "page": {
+        "destinationURL": window.location.href,
+        "offerID": params.offer_id
+        }
+});
+});</script>
+<script>_satellite["_runScript4"](function(event, target, Promise) {
+var navigationData = window.performance.getEntriesByType('navigation')[0].responseStatus;
+if (navigationData === 404) {
+  appEventData.push({
+    "event": "Error Message Presented",
+    "error": {
+        "errorCode": "404",
+        "errorType": "Page not found"
+     }
+});
+}
+});</script>
+<script>_satellite["_runScript5"](function(event, target, Promise) {
+if("yes"!==_satellite.getVar("scrollTrackingFired")&&0!==location.pathname.indexOf("/forms/")){var h=document.documentElement,b=document.body,st="scrollTop",sh="scrollHeight",percent=Math.floor((h[st]||b[st])/((h[sh]||b[sh])-h.clientHeight)*100);console.log("percent",percent),console.log("cookie exists:",_satellite.cookie.get("sat_ppv")),_satellite.cookie.set("sat_ppv",percent,{samesite:"lax",secure:!0,domain:_satellite.getVar("Page | cookieDomain | [Global-X]")}),document.addEventListener("scroll",(()=>{var e=document.documentElement,t=document.body,o="scrollTop",l="scrollHeight",s=Math.floor((e[o]||t[o])/((e[l]||t[l])-e.clientHeight)*100);return s>_satellite.cookie.get("sat_ppv")&&(_satellite.cookie.set("sat_ppv",s,{samesite:"lax",secure:!0,domain:_satellite.getVar("Page | cookieDomain | [Global-X]")}),_satellite.setVar("scrollTrackingFired","yes")),!0}))}
+});</script>
+<iframe name="Adobe Alloy" style="display: none; width: 0px; height: 0px;"></iframe>
+<script>_satellite["_runScript8"](function(event, target, Promise) {
+if("yes"!=_satellite.getVar("rhMarketingLoaded")){var campaignScript=document.createElement("script");campaignScript.src="https://static.redhat.com/libs/@redhat/marketing/latest/rh.mktg.js",document.head.appendChild(campaignScript),_satellite.setVar("rhMarketingLoaded","yes"),_satellite.logger.info(" Loaded marketingJS from Page Load Started")}
+});</script>

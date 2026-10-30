@@ -1,0 +1,21 @@
+<title>HealthCare</title>
+<form method="post" action="./Default.aspx?ref=1" id="loginForm" style="height: 100%; vertical-align: middle; width: auto; padding-top: 20px;">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="zubGqMwVRp0I8DVFzr9xfLX9IEdjW0RnEOoH/S8hpb9si5syc7HEgIoaiBddN+EDmYBYcGHCGKrOhmvU17pLgc7K/Wg=">
+</div>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="92820CD0">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="++RhClsNQU5SMu4rMmPshZEVuibfuSoutMSBSeOalm6p0G1Xee1oGHCBXKr67Usk3j8QreztJmsWs3cY6RgZetMX0+2JTBO0Qb8LWFw0KsiOz17HkbyvEBvaotHgBN9N4W3Fgjo1bcyd+ktT0ELS017CIb9CbSwMkgOj3uRZz+jw0vRp6NcXAFGA4lnLihQll0abSeVDVUytfUUSZUWZLc3Q+/4=">
+<input type="hidden" name="SSOLogin$HCALogin" id="HCALogin">
+<input type="hidden" name="SSOLogin$ClientTimeZoneDifference" id="ClientTimeZoneDifference" value="-6">
+<input type="hidden" name="SSOLogin$ChangePWD" id="ChangePWD">
+<input class="red-btn" onclick="window.open(&quot;https://emrrep20.synergyemr.net/bradbournehc    &quot;);" type="button" value="Reports" style="margin-right: 55px; margin-bottom: 5px; display: none">
+<img src="/bradbournehc/HealthcareAssistantPortal/Images/lock.png" class="lock" border="0" alt="Lock">
+<img src="/bradbournehc/HealthcareAssistantPortal/Images/HCS_Logo_Color_small.png" height="58" border="0" alt="Healthcare Assistant Logo">
+<input name="SSOLogin$txtUserName" type="text" id="txtUserName">
+<input name="SSOLogin$txtPassword" type="password" id="txtPassword" autocomplete="off" class="hideShowPassword-hidden" style="margin: 0px;">
+<input type="submit" name="SSOLogin$btnLogin" value="Login" id="btnLogin" class="btt btt--secondary login-btn red-btn" style="position: static">
+<input type="button" onclick="window.open('/bradbournehc/PatientPortal','_self')" class="btn--base btn--primary" value="I am a patient">
+<iframe src="" style="width: 100%; border: medium; height: 209px;" id="webMessagesFrame"></iframe>

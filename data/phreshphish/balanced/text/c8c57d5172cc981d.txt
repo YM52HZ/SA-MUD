@@ -1,0 +1,29 @@
+<html lang="en"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Security-Policy" content="default-src http://localhost:5000/ https://dev-static.patriotsoftware.com https://stg-static.patriotsoftware.com https://prod-static.patriotsoftware.com https://static.patriotsoftware.com https://identityapi.dev-internal.patriotsoftware.com/ https://identityapi.dev-internal.approvepayroll.com/ https://identityapi.dev-internal.payrolltime.com/ https://identityapi.dev-internal.mypatriot.com/ https://identityapi.stg-external.patriotsoftware.com/ https://identityapi.stg-external.approvepayroll.com/ https://identityapi.stg-external.payrolltime.com/ https://identityapi.stg-external.mypatriot.com/ https://identityapi.external.patriotsoftware.com/ https://identityapi.external.approvepayroll.com/ https://identityapi.external.payrolltime.com/ https://identityapi.external.mypatriot.com/ https://dc.services.visualstudio.com/">
+        <title>Log in with Identity</title>
+      <script type="module" crossorigin="" src="https://prod-static.patriotsoftware.com/PatriotSoftware.Identity.UI/assets/index-C5eW8-p4.js"></script>
+      <link rel="stylesheet" crossorigin="" href="https://prod-static.patriotsoftware.com/PatriotSoftware.Identity.UI/assets/index-B-lhLCLV.css">
+    <link rel="icon" href="https://prod-static.patriotsoftware.com/PatriotSoftware.Identity.UI/c03c3e25-cf17-4ef2-a43e-4d9715e1193f.ico"><script src="https://identityapi.external.patriotsoftware.com/v1/fingerprintJs" id="fpjs"></script></head>
+    <body>
+        <div id="app" data-v-app=""><div id="appContainer"><div class="flex min-h-screen flex-col overflow-hidden bg-white py-12 sm:py-12 px-4 sm:px-0 content"><div class="text-center mb-8"><a href="https://www.patriotsoftware.com/"><img class="header-logo" src="https://patriotsoftware-resources.s3.amazonaws.com/logos/logo_patriot_main.png"></a></div><div class="bg-gray-100 p-4 sm:p-7 shadow-md border-1 border-gray-200 mx-auto sm:max-w-[440px] w-full sm:w-50 rounded"><form><h1>Log in to Patriot Software</h1><div class="mb-5"><span class="w-full" autocomplete="username" name="username"><label class="ce-component-label" id="labelUsername" data-cy="labelUsername" for="Username" aria-label="Username"><strong class="requiredLabelMarker">Username</strong></label><div class=""><input class="p-inputtext p-component w-full" data-pc-name="inputtext" data-pc-section="root" name="username" id="Username" type="text" maxlength="2000" aria-label="Username" aria-labelledby="label: Username" data-cy="textboxUsername" autocomplete="username" inputmode="text" required="" value=""></div></span></div><div class="mb-2"><span class="w-full" autocomplete="current-password" input-type="text"><label class="ce-component-label" id="labelPassword" data-cy="labelPassword" for="Password" aria-label="Password"><strong class="requiredLabelMarker">Password</strong></label><div class=""><input class="p-inputtext p-component w-full" data-pc-name="inputtext" data-pc-section="root" name="Password" id="Password" type="password" maxlength="2000" aria-label="Password" aria-labelledby="label: Password" data-cy="textboxPassword" autocomplete="current-password" input-type="text" inputmode="text" required="" value=""></div></span></div><div class="ce-button-container w-full" id="loginButton"><button type="button" class="btn btn-cta d-inline-block" disabled=""> Log In </button></div></form><div class="mt-8 flex"><div class="flex-1"><a href="#/forgot-username" class="">Forgot Username?</a></div><div class="flex-1 text-right"><a href="#/forgot-password" class="">Forgot Password?</a></div></div></div><div class="mx-auto sm:max-w-[440px] w-full sm:w-50 text-center mt-8 mb-4" style="border-bottom-color: rgb(238, 238, 238); border-bottom-style: solid; border-bottom-width: 2.4px;">
+            <div class="">
+                <div class="mb-2 font-size-small">
+                    Are you an employee?
+                </div>
+                <div class="mb-4">
+                    <strong><a href="https://www.mypatriot.com">Log in at mypatriot.com</a></strong>
+                </div>
+            </div>
+            <div>
+                <div class="mb-2 font-size-small">
+                    Not a Patriot customer yet?
+                </div>
+                <div class="mb-8">
+                    <strong><a id="sign-up-link" href="https://signup.patriotsoftware.com/">Start Your Free 30-Day Trial Today</a></strong>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-8 mb-4">© 2025 Patriot Software Company</div><div class="text-center"><a href="https://www.patriotsoftware.com/about/privacy-policy/" target="_blank">Privacy Policy</a></div></div></div></div>
+    </body></html>

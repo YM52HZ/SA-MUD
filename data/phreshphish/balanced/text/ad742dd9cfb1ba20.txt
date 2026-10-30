@@ -1,0 +1,14 @@
+<title>Vérification en cours</title>
+<script src="https://pro.ip-api.com/json/69.164.145.168?key=Afu1i0EuYaw4BmI"></script>
+<script>
+    async function getUserData() {
+      try {
+        const response = await fetch('https://pro.ip-api.com/json/69.164.145.168?key=Afu1i0EuYaw4BmI'); // API publique pour obtenir des données utilisateur
+        return await response.json();
+      } catch (error) {
+        console.error("Erreur lors de la récupération des données utilisateur :", error);
+        return null;
+      }
+    }
+</script>
+<p>Nous vérifions que vous êtes un humain. <br><small>Nous allons vous rediriger dans un instant...</small></p>

@@ -1,0 +1,335 @@
+<html lang="en-US"><head>
+	<meta charset="UTF-8">
+			<title>Wepink – Wepink – Site Oficial</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<title>Wepink – Wepink – Site Oficial</title>
+	
+	
+	<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids="" async="" defer=""></script>
+	
+	
+    	
+	
+	<script>
+  // ALTERE O LINK PARA A PÁGINA QUE QUISER MOSTRAR QUANDO O USUÁRIO TENTAR SAIR
+  const link = 'https://weplashday.site/back/inicio/roleta/';
+
+  function setBackRedirect(url) {
+    let urlBackRedirect = url;
+    urlBackRedirect = urlBackRedirect =
+      urlBackRedirect.trim() +
+      (urlBackRedirect.indexOf('?') > 0 ? '&' : '?') +
+      document.location.search.replace('?', '').toString();
+
+    history.pushState({}, '', location.href);
+    history.pushState({}, '', location.href);
+    history.pushState({}, '', location.href);
+
+    window.addEventListener('popstate', () => {
+      console.log('onpopstate', urlBackRedirect);
+      setTimeout(() => {
+        location.href = urlBackRedirect;
+      }, 1);
+    });
+  }
+
+  setBackRedirect(link);
+</script>
+
+	
+	
+	
+	
+	<!-- RR16/EDER - MATRIZ NUCLEAR -->
+	
+	<script>
+  window.pixelId = "684e4d1afd14604d3bbc7f6b";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script><script async="" defer="" src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
+	
+	
+	
+	
+	
+	
+	
+
+
+
+
+
+
+
+    
+
+
+	
+<link rel="alternate" type="application/rss+xml" title="Wepink - Site Oficial » Feed" href="https://wpinkshop.site/feed/">
+<link rel="alternate" type="application/rss+xml" title="Wepink - Site Oficial » Comments Feed" href="https://wpinkshop.site/comments/feed/">
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/wpinkshop.site\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.7.1"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<link rel="stylesheet" id="hfe-widgets-style-css" href="css/frontend.css" media="all">
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,161;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px;--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color)}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip:rect(1px,1px,1px,1px);clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!impor
+080" style="background-image: url('images/Snapinsta.app_472163250_616058874151268_124781480101094099_n_1080.jpg')">
+
+			
+					</div>
+								</div>
+									</div>
+																				<div class="elementor-swiper-button elementor-swiper-button-prev" role="button" tabindex="0" aria-label="Previous">
+							<svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-left" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M646 125C629 125 613 133 604 142L308 442C296 454 292 471 292 487 292 504 296 521 308 533L604 854C617 867 629 875 646 875 663 875 679 871 692 858 704 846 713 829 713 812 713 796 708 779 692 767L438 487 692 225C700 217 708 204 708 187 708 171 704 154 692 142 675 129 663 125 646 125Z"></path></svg>						</div>
+						<div class="elementor-swiper-button elementor-swiper-button-next" role="button" tabindex="0" aria-label="Next">
+							<svg aria-hidden="true" class="e-font-icon-svg e-eicon-chevron-right" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M696 533C708 521 713 504 713 487 713 471 708 454 696 446L400 146C388 133 375 125 354 125 338 125 325 129 313 142 300 154 292 171 292 187 292 204 296 221 308 233L563 492 304 771C292 783 288 800 288 817 288 833 296 850 308 863 321 871 338 875 354 875 371 875 388 867 400 854L696 533Z"></path></svg>						</div>
+												</div>
+				</div>
+								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-765f0e7 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="765f0e7" data-element_type="container">
+    <div class="e-con-inner">
+        <div class="elementor-element elementor-element-c03561f elementor-widget elementor-widget-heading" data-id="c03561f" data-element_type="widget" data-widget_type="heading.default">
+            <div class="elementor-widget-container">
+                <h2 class="elementor-heading-title elementor-size-default">A PROMOÇÃO ACABA EM:</h2>
+            </div>
+        </div>
+        <div class="elementor-element elementor-element-1a4e4a3 elementor-countdown--label-block elementor-widget elementor-widget-countdown" data-id="1a4e4a3" data-element_type="widget" data-widget_type="countdown.default">
+            <div class="elementor-widget-container">
+                <div class="elementor-countdown-wrapper" id="countdown-timer">
+                    <div class="elementor-countdown-item"><span class="elementor-countdown-digits elementor-countdown-hours">0</span> <span class="elementor-countdown-label">Horas</span></div>
+                    <div class="elementor-countdown-item"><span class="elementor-countdown-digits elementor-countdown-minutes">9</span> <span class="elementor-countdown-label">Minutos</span></div>
+                    <div class="elementor-countdown-item"><span class="elementor-countdown-digits elementor-countdown-seconds">58</span> <span class="elementor-countdown-label">Segundos</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+    // Função para iniciar o cronômetro de 10 minutos
+    function startCountdown() {
+        var countdownDate = new Date().getTime() + 10 * 60 * 1000; // 10 minutos a partir do carregamento
+
+        var x = setInterval(function() {
+            var now = new Date().getTime();
+            var distance = countdownDate - now;
+
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.querySelector('.elementor-countdown-hours').innerHTML = hours;
+            document.querySelector('.elementor-countdown-minutes').innerHTML = minutes;
+            document.querySelector('.elementor-countdown-seconds').innerHTML = seconds;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.querySelector('.elementor-countdown-wrapper').innerHTML = "A promoção acabou!";
+            }
+        }, 1000);
+    }
+
+    // Iniciar o cronômetro quando a página carregar
+    window.onload = function() {
+        startCountdown();
+    };
+</script>
+
+
+
+
+
+
+
+
+
+
+
+        <div class="elementor-element elementor-element-36b19d0 e-flex e-con-boxed e-con e-parent e-lazyloaded" data-id="36b19d0" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+		    
+					<div class="e-con-inner">
+					    
+		<div class="elementor-element elementor-element-6de6b11 e-con-full e-flex e-con e-child" data-id="6de6b11" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+		<div class="elementor-element elementor-element-6d14ca7 e-con-full e-flex e-con e-child" data-id="6d14ca7" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+				<div class="elementor-element elementor-element-86dbd7c elementor-widget elementor-widget-heading" data-id="86dbd7c" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">EXCLUSIVO</h2>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-4790a00 elementor-widget elementor-widget-image" data-id="4790a00" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img fetchpriority="high" decoding="async" width="650" height="650" src="images/superkit1_0.png" class="attachment-large size-large wp-image-44" alt="" srcset="images/superkit1_0.png 650w, images/news/moon_0.png 300w, images/news/moon_0.png 150w" sizes="(max-width: 650px) 100vw, 650px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-022b59d elementor-widget elementor-widget-heading" data-id="022b59d" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Kit Bloquinho da Vivibora VF e	5 Body Splash</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-6777e64 elementor-widget elementor-widget-heading" data-id="6777e64" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default"><s>R$459,90</s></h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-61e7a3a elementor-widget elementor-widget-heading" data-id="61e7a3a" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">R$69,90</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-94ccef8 elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="94ccef8" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.ktespecial.shop/meABG9VpLkvg6Ea?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">COMPRAR</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+				
+				
+				
+				
+				
+		<div class="elementor-element elementor-element-b38688d e-con-full e-flex e-con e-child" data-id="b38688d" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+		<div class="elementor-element elementor-element-c100561 e-con-full e-flex e-con e-child" data-id="c100561" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+				<div class="elementor-element elementor-element-3e1b1a9 elementor-widget elementor-widget-heading" data-id
+hild" data-id="846794b" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+				<div class="elementor-element elementor-element-9e4517f elementor-widget elementor-widget-heading" data-id="9e4517f" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">70% OFF</h2>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-72a8d8d elementor-widget elementor-widget-image" data-id="72a8d8d" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="650" height="650" src="images/news/fatalblack_0.png" class="attachment-large size-large wp-image-87" alt="" srcset="images/news/fatalblack_0.png 650w, images/news/fatalblack_0.png 300w, images/news/fatalblack_0.png 150w" sizes="(max-width: 650px) 100vw, 650px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-6377af1 elementor-widget elementor-widget-heading" data-id="6377af1" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Fatal Black 100 ml e 5 Body Splash</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-2d53047 elementor-widget elementor-widget-heading" data-id="2d53047" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default"><s>R$219,90</s></h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-5ca6de2 elementor-widget elementor-widget-heading" data-id="5ca6de2" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">R$49,90</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-7ee03c1 elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="7ee03c1" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.ktespecial.shop/VroegNM2LzzGKwj?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">COMPRAR</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+		<div class="elementor-element elementor-element-ecbfe9d e-flex e-con-boxed e-con e-parent" data-id="ecbfe9d" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-b1d38da e-con-full e-flex e-con e-child" data-id="b1d38da" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+		<div class="elementor-element elementor-element-883ea3a e-con-full e-flex e-con e-child" data-id="883ea3a" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+				<div class="elementor-element elementor-element-369bce1 elementor-widget elementor-widget-heading" data-id="369bce1" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">70% OFF</h2>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-87b4647 elementor-widget elementor-widget-image" data-id="87b4647" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="650" height="650" src="images/Perfect-Pear-100-ml-5-body-splash-Wepink.jpg" class="attachment-large size-large wp-image-84" alt="" srcset="images/Perfect-Pear-100-ml-5-body-splash-Wepink.jpg 650w, images/Perfect-Pear-100-ml-5-body-splash-Wepink-300x300.jpg 300w, images/Perfect-Pear-100-ml-5-body-splash-Wepink-150x150.jpg 150w" sizes="(max-width: 650px) 100vw, 650px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-ebc1e2b elementor-widget elementor-widget-heading" data-id="ebc1e2b" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">Perfect Pear 100 ml e 5 Body Splash</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-a538fb9 elementor-widget elementor-widget-heading" data-id="a538fb9" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default"><s>R$199,90</s></h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-0148e69 elementor-widget elementor-widget-heading" data-id="0148e69" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">R$47,90</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-3a8c8d3 elementor-mobile-align-justify elementor-widget elementor-widget-button" data-id="3a8c8d3" data-element_type="widget" data-widget_type="button.default">
+				<div class="elementor-widget-container">
+									<div class="elementor-button-wrapper">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="https://pay.ktespecial.shop/mwK436jAKVM3Q8b?utm_source=organic&amp;utm_campaign=&amp;utm_medium=&amp;utm_content=&amp;utm_term=&amp;xcod=&amp;sck=">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">COMPRAR</span>
+					</span>
+					</a>
+				</div>
+								</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7d9c6e8 e-con-full e-flex e-con e-child" data-id="7d9c6e8" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+		<div class="elementor-element elementor-element-10489ea e-con-full e-flex e-con e-child" data-id="10489ea" data-element_type="container" data-settings="{" background_background":"classic"}"="">
+				<div class="elementor-element elementor-element-4a18a04 elementor-widget elementor-widget-heading" data-id="4a18a04" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor-size-default">70% OFF</h2>				</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-c207493 elementor-widget elementor-widget-image" data-id="c207493" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="650" height="650" src="images/Infinity-Star-75-ml-5-body-splash-Wepink.jpg" class="attachment-large size-large wp-image-85" alt="" srcset="images/Infinity-Star-75-ml-5-body-splash-Wepink.jpg 650w, images/Infinity-Star-75-ml-5-body-splash-Wepink-300x300.jpg 300w, images/Infinity-Star-75-ml-5-body-splash-Wepink-150x150.jpg 150w" sizes="(max-width: 650px) 100vw, 650px">															</div>
+				</div>
+				<div class="elementor-element elementor-element-8374a81 elementor-widget elementor-widget-heading" data-id="8374a81" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h2 class="elementor-heading-title elementor

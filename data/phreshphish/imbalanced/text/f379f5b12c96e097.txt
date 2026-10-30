@@ -1,0 +1,78 @@
+<title>Rischi per la Salute, Rischi per la Sicurezza e Rischi Trasversali: qual è la differenza?</title>
+<meta property="og:site_name" content="corsisicurezza.it">
+<meta property="og:image" content="https://www.corsisicurezza.it/foto/blog/rischi.jpg">
+<meta property="og:url" content="https://www.corsisicurezza.it/blog/rischi-salute-sicurezza-trasversali.htm">
+<a href="/" title="Corsisicurezza.it" id="logo">Corsisicurezza.it</a>
+<form id="searchform" itemprop="potentialAction" itemscope="" itemtype="http://schema.org/SearchAction" method="get" action="/cerca/">
+<meta itemprop="target" content="https://www.corsisicurezza.it/cerca/?q={q}">
+<input itemprop="query-input" type="search" name="q" id="searchcourse" autocomplete="off" placeholder="Cerca corsi" value="">
+<button type="submit">cerca</button>
+</form>
+<form id="formBlog" action="/blog/send.php" method="post">
+<input type="hidden" name="idCommentReply" id="idCommentReply" value="0">
+<input type="hidden" name="idArticle" id="idArticle" value="123">
+<label class="textArea">Commento
+<div id="errorText" class="errorComment hidden"></div>
+<textarea name="text" id="text" required=""></textarea>
+</label>
+<label>Inserisci il tuo nome
+<div id="errorName" class="errorComment hidden"></div>
+<input type="text" id="name" name="name" required="">
+</label>
+<label>Indirizzo email
+<div id="errorEmail" class="errorComment hidden"></div>
+<input type="email" id="email" name="email" required="">
+</label>
+<div class="privacyForm"><input id="privacy" type="checkbox" name="privacy" value="1" required="" oninvalid="this.setCustomValidity('Devi accettare i Termini e le Condizioni per continuare')" oninput="setCustomValidity('')"><label for="privacy">Accetto termini e condizioni e l'informativa sulla privacy<a href="/privacy.php" rel="nofollow" target="_blank">i</a></label><div id="errorPrivacy" class="errorComment hidden"></div></div>
+<p class="privacyForm"><input id="marketing" type="checkbox" name="marketing" value="1"><label for="marketing">Ok, potete inviarmi aggiornamenti e comunicazioni</label></p>
+<p class="privacyForm"><input id="notifications" type="checkbox" name="notifications" value="1"><label for="notifications">Desidero ricevere notifiche in caso di risposta</label></p>
+<button type="submit" onclick="sendCommenti(123,1);return false">Invia</button>
+</form>
+<div id="footer">
+<div class="info">
+<span class="piva">P.IVA: 02619520816</span>
+<span class="tel"><a href="tel:+390924076880" title="Chiamaci al numero 0924076880">+39 0924076880</a></span>
+<span class="mail"><a href="mailto:info@corsisicurezza.it" title="Inviaci un'email">info@corsisicurezza.it</a></span>
+<a href="/privacy.htm" rel="nofollow" title="Privacy Policy">Privacy Policy</a>
+<a href="/termini-condizioni.htm" rel="nofollow" title="Termini e condizioni">Termini e condizioni</a>
+</div>
+<script type="text/javascript">
+var suggestCity=setSuggestInput({
+idInput:"searchcourse",
+idSuggest:"suggestheader",
+url:"/ajax/suggest-course.php?q=",
+insertResult:function(v,a,l){
+window.location.replace(a.url);
+}
+});
+function sendCommenti(id,aj){
+if(aj==1){
+if(document.getElementById("privacy").checked)var valuePrivacy=1;
+else var valuePrivacy=0;
+if(marketing.checked)var valueMarketing=1;
+else var valueMarketing=0;
+if(notifications.checked)var valueNotifications=1;
+else var valueNotifications=0;
+ajaxEasy({
+url:"/blog/send.php",
+data: "aj="+aj+"&idArticle="+id+"&idCommentReply="+idCommentReply.value+"&name="+document.getElementById("name").value+"&email="+email.value+"&text="+text.value+"&privacy="+valuePrivacy+"&marketing="+valueMarketing+"&notifications="+valueNotifications,
+success:function(v){
+var obj = JSON.parse(v);
+if(obj.response==2){
+if(obj.msgName){var div=document.getElementById("errorName");div.setAttribute("class","errorComment");div.innerHTML=obj.msgName;setTimeout(function(){document.getElementById("errorName").setAttribute("class","hidden error");},3000);}
+if(obj.msgEmail){var div=document.getElementById("errorEmail");div.setAttribute("class","errorComment");div.innerHTML=obj.msgEmail;setTimeout(function(){document.getElementById("errorEmail").setAttribute("class","hidden error");},3000);}
+if(obj.msgText){var div=document.getElementById("errorText");div.setAttribute("class","errorComment");div.innerHTML=obj.msgText;setTimeout(function(){document.getElementById("errorText").setAttribute("class","hidden error");},3000);}
+if(obj.msgTextSpam){var div=document.getElementById("errorText");div.setAttribute("class","errorComment");div.innerHTML=obj.msgTextSpam;setTimeout(function(){document.getElementById("errorText").setAttribute("class","hidden error");},3000);}
+if(obj.msgErrorPrivacy){var div=document.getElementById("errorPrivacy");div.setAttribute("class","errorComment");div.innerHTML=obj.msgErrorPrivacy;setTimeout(function(){document.getElementById("errorPrivacy").setAttribute("class","hidden error");},3000);}
+}else{
+var div=document.getElementById("boxMsg");div.setAttribute("class","ok");
+div.innerHTML=obj.msg;
+setTimeout(function(){window.location.reload();},5000);
+}
+}
+});
+}else{
+document.getElementById("formBlog").submit();
+}
+}
+</script>

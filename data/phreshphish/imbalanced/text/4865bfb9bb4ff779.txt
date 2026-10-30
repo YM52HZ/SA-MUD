@@ -1,0 +1,74 @@
+<html><head><title>
+	RepLink System Login
+</title>
+<script language="javascript" type="text/javascript">
+    function CookieTest() 
+        {
+            var msg;
+
+            if ( navigator.cookiesAreEnabled() ) 
+            {
+                msg = "Cookies are enabled on this browser! ";
+            } 
+            else 
+            {
+                msg = "Cookies are not enabled on this browser! ";
+                msg += "Please enable cookies in your browser in order to login to Replink Systems. You will not be able to access systems requiring authentication if your cookies are disabled.";
+                window.alert(msg);
+            }            
+        }   
+        function stopEnterFromPosting(e) 
+        {
+            if(!e)
+                e = window.event;
+            if (e.keyCode == 13) {
+                if(window.location.href.indexOf("/login.aspx") == -1)
+                    return;
+               e.returnValue=false;
+               e.cancel = true;
+               if(e.cancelable)
+                e.preventDefault();
+                }
+        }
+</script>
+<body onkeydown="stopEnterFromPosting(event)" onload="CookieTest(),InitializeTimer(),hideDiv()">
+<form method="post" action="./Login.aspx?ReturnUrl=%2fdefault.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJMzcxNzgyNjQ0D2QWAmYPZBYCAgMPZBYEAgEPDxYCHgdWaXNpYmxlaGRkAgMPZBYEAgcPEA9kFgIeB29uY2xpY2sFGGphdmFzY3JpcHQ6Q29va2llVGVzdCgpO2RkZAILDxAPFgIfAGhkZGRkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYDBRpjdGwwMCRXb3JrQXJlYSRjaGtyZW1lbWJlcgUaY3RsMDAkV29ya0FyZWEkY2hrU2hvd0Nhc2UFF2N0bDAwJFdvcmtBcmVhJGJ0bkxvZ2luMPa8lXrJqpr26Ld1x9DNiHps8Po=">
+</div>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+	<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAi2goW0Ew/S2UVR7HEzlERIRLN6bjMq03b1EbeSBA9K59RGUz1jb0fZz3jc+oBVB3txAwrjEwocT3CFAqDnGLZk1U1YlFCeH+Ws051CrdZwunTUAtR9hZOEeOwcATqvbXEoRgEMudj42UTECXcUm0cn4R7+hmiNTQ9Kax+TYrqlSPM1WgIR3+VImerTT5kfc7xomOGl">
+</div>
+<div class="login_login_area">
+    <div class="login_login_area_login">
+        <div class="content_left_name">Member:</div>    
+        <div class="content_left_namebox">
+            <input name="ctl00$WorkArea$txtMemberID" id="WorkArea_txtMemberID" type="text">
+        </div><br>
+        <div class="content_left_name">User:</div>    
+        <div class="content_left_namebox">
+            <input name="ctl00$WorkArea$txtUserName" id="WorkArea_txtUserName" type="text" style="width:148px;">
+        </div><br>
+        <div class="content_left_name">Password:</div>    
+        <div class="content_left_namebox">
+            <input name="ctl00$WorkArea$txtPassword" type="password" id="WorkArea_txtPassword" style="text-decoration:none;">
+        </div><br>
+        <div class="remember" style="margin-top:5%; margin-left:23%;float:left;">
+            <a href="#">                
+                <input type="image" name="ctl00$WorkArea$btnLogin" id="WorkArea_btnLogin" class="copy" text="Connect" src="../images/masterImages/connect.png">
+            </a>
+          <a id="WorkArea_HyperLink1" class="hlb_Forgot" href="https://eprop.replink.net/maint_passwordmaintenance_recover.aspx">I forgot my password</a>
+        </div>
+    </div>
+    <div class="login_login_area_logo"><img src="../images/masterImages/logo.png"></div>
+</div>
+<div class="login_footer">
+    <p>Forgot your ID or Password? Please contact Replink Support: <a class="copy" href="mailto:help@replink.com?subject=Passwords">help@replink.com</a></p>
+    <p>To learn more about the system, contact: Sales: <a class="copy" href="mailto:mary@replink.com?subject=Info">info@replink.com</a></p>
+</div>
+</form>
+</body></html>

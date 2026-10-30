@@ -1,0 +1,9 @@
+dataset,subset,scheme,llm,k,n_target,evaluated,dropped,accuracy_pct,precision_pct,recall_pct,f1_pct,tp,tn,fp,fn,source
+PhreshPhish,balanced,SA-MUD,GPT-5,12.0,400,400,0,91.25,97.69,84.5,90.62,169,196,4,31,data/phreshphish/balanced/samud_gpt5_test_k12/metrics_test_k12.json
+PhreshPhish,balanced,Prompt-URL,GPT-5,4.0,400,400,0,86.5,93.45,78.5,85.33,157,189,11,43,data/phreshphish/balanced/baseline_li_gong_gpt5/metrics_test_k4.json
+PhreshPhish,balanced,deepBF,URL-CNN,,400,400,0,74.25,77.4,68.5,72.68,137,160,40,63,output/baseline_model_only_20261004/balanced_deepbf/metrics.json
+PhreshPhish,balanced,Texception,URL-CNN,,400,400,0,90.5,94.02,86.5,90.1,173,189,11,27,output/baseline_model_only_20261004/balanced_texception/metrics.json
+PhreshPhish,imbalanced,SA-MUD,GPT-5,12.0,400,400,0,96.75,89.23,90.63,89.92,58,329,7,6,output/remaining_drop_retry_20261010/gpt5_imbalanced_revised.json（10-10 补跑修订；原 398/2）
+PhreshPhish,imbalanced,Prompt-URL,GPT-5,12.0,400,400,0,94.5,83.87,81.25,82.54,52,326,10,12,data/phreshphish/imbalanced/baseline_li_gong_gpt5/metrics_test_k12.json
+PhreshPhish,imbalanced,deepBF,URL-CNN,,400,400,0,84.0,0.0,0.0,0.0,0,336,0,64,output/baseline_model_only_20261004/imbalanced_deepbf/metrics.json
+PhreshPhish,imbalanced,Texception,URL-CNN,,400,400,0,87.25,57.65,76.56,65.77,49,300,36,15,output/baseline_model_only_20261004/imbalanced_texception/metrics.json

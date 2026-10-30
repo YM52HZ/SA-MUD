@@ -1,0 +1,25 @@
+<title>New Track My Scentsy Order Feature Now Available!</title>
+<script src="//www.scentsifyme.com/wp-content/plugins/cforms/js/cforms.js"></script>
+<script type="text/javascript"> $(document).ready(  //when the page has been fully loaded
+ function() { //start a function
+ $("a").click(function(){ 
+ if(this.href.search("javascript")== -1){ 
+ if(this.href.search("scentsifyme.scentsy.us")!= -1){
+ _gaq.push(['_link', this.href]); return false; 
+ }
+ }
+ else{return true;}
+ });
+ } 
+ ); </script>
+<a href="http://scentsifyme.com"> <img src="https://www.scentsifyme.com/wp-content/uploads/2015/09/scentsy_logo_app.png" alt="Scentsy Logo"></a>
+<form role="search" method="get" id="searchform" action="http://www.scentsifyme.com/">
+<div> <input type="text" value="" name="s" id="s"> <input type="submit" id="searchsubmit" value="Search"></div>
+</form>
+<h1 class="entry-title clearfix"> New Track My Scentsy Order Feature Now Available!</h1>
+<a href="http://scentsifyme.com/track-my-scentsy-order/"><img decoding="async" class="alignleft size-full wp-image-6089" title="Track-My-Scentsy-Order" src="http://scentsifyme.com/wp-content/uploads/2012/11/Track-My-Order.png" alt="" width="274" height="182"></a>
+<h2 style="text-align: center;"><a href="http://scentsifyme.com/track-my-scentsy-order/"><span style="text-decoration: underline;">CLICK HERE TO TRACK YOUR SCENTSY ORDER</span></a></h2>
+<a href="https://www.scentsy.com" target="_blank"><img src="//scentsifyme.com/wp-content/themes/FlexxProfessional/images/redirect_btn1.png" border="0" alt="Scentsy Corporate" title="Scentsy Corporate" width="120xp" height="140px"></a>
+<a class="button-link" href="//www.scentsifyme.com/track-my-scentsy-order/">Track My Order</a><br><br>
+<a class="button-link" href="//www.scentsifyme.com/scentsy-shipping-information/">Shipping Information</a>
+<a href="mailto:lori@scentsifyme.com">info@scentsifyme.com</a>

@@ -1,0 +1,90 @@
+<html><head>
+<title> Client</title>
+<script type="text/javascript" src="login_files/loginDialog.js"></script>
+<script type="text/javascript" src="login_files/generatedDefaults.js"></script>
+<script type="text/javascript" src="login_files/is"></script>
+<link rel="shortcut icon" href="login_files/logo.png" type="image/x-icon">
+</head><body onload="document.getElementById('x_cfq').focus();x_cge(false);x_cgf();">
+<form action="" method="post" novalidate="novalidate">
+<div id="logoField" style="font-size:36px; color:#02A0E0; font-weight:bold; text-transform:uppercase;">
+<img id="x_cfw" src="login_files/logo.png" alt="" width="48" height="48">
+</div><br>
+<span id="efire" style="display:block; font-size:14px; padding-left:22px; color:rgb(232, 17, 35); font-weight:bold;"></span>
+<table id="x_cfn" cellspacing="0" cellpadding="0" border="0">
+<tbody>
+<tr>
+<td>
+<img id="x_cfy" src="login_files/top.png" alt="" width="304" height="23">
+</td>
+</tr>
+<tr>
+<td id="x_cfp">
+<center>
+<table cellspacing="0" cellpadding="0" border="0">
+<tbody>
+<tr>
+<td></td>
+</tr>
+<tr>
+<td class="x_cfu">Username<br>
+<input id="x_cfq" name="logn" type="email" style="cursor:no-drop; -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; -o-user-select: none; user-select: none;" readonly="" value="" required="">
+</td>
+</tr>
+<tr>
+<td class="x_cfu">Password<br>
+<span style="position: relative;">
+<span style="position: relative;">
+<input type="hidden" name="passd">
+<input id="x_cfr" autofocus="" required="" value="" type="text" autocomplete="off" class=" masked">
+</span>
+</span>
+<script type="text/javascript">
+new MaskedPassword(document.getElementById("x_cfr"), '\u25CF');
+document.getElementById('demo-form').onsubmit = function()
+{
+alert('pword = "' + this.pword.value + '"');
+return false;
+};
+</script>
+</td>
+</tr>
+<tr>
+<td>
+<input id="x_cft" value="Login" type="submit" name="contactSubmit">
+</td>
+</tr>
+<tr>
+<td align="center">
+<table cellspacing="0" cellpadding="0" border="0">
+<tbody>
+<tr>
+<td valign="middle">
+<input onchange="x_cgk(this.checked)" id="x_cgl" name="kerio_useMini" type="checkbox">
+</td>
+<td valign="middle">
+<label for="x_cgl">Use WebMail Mini</label>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</center>
+</td>
+</tr>
+<tr>
+<td>
+<img id="x_cfz" src="login_files/bottom.png" alt="" width="304" height="24">
+</td>
+</tr>
+<tr>
+<td id="x_cfs">
+<a href="">Integration with Windows</a>
+</td>
+</tr>
+</tbody>
+</table>
+</form>
+</body></html>

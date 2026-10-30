@@ -1,0 +1,35 @@
+<html><head id="Head1"><title>
+	Login | Management System
+</title>
+	<form name="form1" method="post" action="./Login.aspx?ReturnUrl=%2fsalesmodule%2fmyjobs%2fwipsalesqueue.aspx" onkeypress="javascript:return WebForm_FireDefaultButton(event, 'btnLogin')" id="form1">
+<div>
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="SrfFbScvv33Y8Feb/IjlawvRZWh7iRd+NtoevlyjXzBRw8IxShsqhsnBvF0Nqy3BmoO+jbXisXXEK0CeCBw4D2N/H+Hvlsr7wPCX3Z7EgkVbCl5Kn0wqbwtf3SLeEsnPEv3IkB+mZ1lFxEBRyh7isc7ttOgSD3eMyy6gYFpKr9VML8mgNZIbz9Hie43kLi4x43SJ9TNuNO/hPgsdlhRk4SNTyP7bYgrOOYPY4m8yOSCbXK8k4rr7qyJEWKmozIhFO2SSTXZPILUTpTPrs9cjVm0dj2YCGRfd1xjoOfQjfrqovo3oztksBK6Pzm5twJMlqHoYsy/bAzVxDWcpHkvY+oKGqQrxKFx6K9V/S19kFDJ6rquqAERHj6nif5Y4mHnFVRudbxxpq/0LzIA2qSyRKJkOmOXxWmTgQEIPk+++3YCZ4NxIIR/E7QqF6aMQUi+cM5JKCcDpHLaPUM6mm6oPP5mF+bSwwmQYa0z4HR19EIu238N6aQ8Fukt6KZ1Q117YaCU654RGA3vP1UOjUEJFTg==">
+</div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C2EE9ABB">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="o8g9RQGKREeovt2zCb6n+YNMRo2HjU4/N6e0q4XvQNvfAXDm6hwwjVA0t2m+KEljxg+ZiGpczk6x3ZZn6cFwHydWnumReMCqVGUjFFg/sNimniRjG9JUFjKMfquJmTK3sTrccloF5idTV24nANZcOi5bnnaKVy+oUZW7kSwnedA=">
+                    <div id="loginTextField" class="inputs" autocomplete="username">
+	
+                        <div> 
+                            <input name="txtUsername" type="text" id="txtUsername" class="loginTxtBox" placeholder="username" onkeypress="javascript:if (event.keyCode == 13) __doPostBack('btnLogin','')">
+                        </div>
+                        <div style="height:100px;"> 
+                            <input name="txtPassword" type="password" maxlength="20" id="txtPassword" class="loginTxtBox" placeholder="password" onkeypress="javascript:if (event.keyCode == 13) __doPostBack('btnLogin','')">
+                            <br>
+                               <a id="btnLogin" title="Login" class="btnLogin" href="javascript:__doPostBack('btnLogin','')">SIGN IN</a>
+                  
+                        </div>
+                    </div>
+                    <div id="footer">
+                <div>
+                    <a id="hlCustomUrl2" href="https://signaramaconnect.com/" target="_blank">Signarama Connect</a>
+                </div>
+                <div>
+                    <a id="hlCustomUrl1" target="_blank"></a>
+                </div>
+            </div>
+        </div>
+</form>
+</body></html>

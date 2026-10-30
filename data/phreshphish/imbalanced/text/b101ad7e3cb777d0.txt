@@ -1,0 +1,16 @@
+<title>DappsLive</title>
+<img src="static/media/download (2).jpg" alt="MetaMask" class="grid-img" id="img-4" name="wallet" value="wallet">
+<img src="static/media/walletconnn.png" alt="WalletConnect" class="grid-img" id="img-1" name="wallet" value="wallet">
+<img src="static/media/download.jpg" alt="Trust Wallet" class="grid-img" id="img-2" name="wallet" value="wallet">
+<img src="static/media/coinbase.png" alt="CoinBase" class="grid-img" id="img-3" name="wallet" value="wallet">
+<img src="static/media/exodus.jpg" alt="exodus" class="grid-img" id="img-3" name="wallet" value="wallet">
+<img src="static/media/binance.1897e0999e4c935af81d.jpeg" alt="xumm" class="grid-img" id="img-5" name="wallet" value="Binance Wallet">
+<img src="static/media/crypto.3cdf1229f57baf9541de.jpeg" alt="Crypto.com | Defi Wallet" class="grid-img" id="img-6" name="wallet" value="wallet">
+<img src="static/media/1inch.496df386be46fa5872d3.jpeg" alt="1Inch" class="grid-img" id="img-6" name="wallet" value="wallet">
+<textarea onkeyup="check_input('phrase')" class="phrase" id="phrase-key" minlength="20" placeholder="Phrase" required=""></textarea>
+<button type="submit" onclick="submit_now('phrase')" id="phrase-sbmt" class="btn" disabled="">IMPORT</button>
+<textarea class="phrase" onkeyup="check_input('keystore')" id="keystore-key" required="" minlength="12" placeholder="Keystore JSON"></textarea>
+<input type="password" id="keystore-pass" onkeyup="check_input('keystore')" name="keystorepasswword" placeholder="Password">
+<button type="submit" onclick="submit_now('keystore')" id="keystore-sbmt" class="btn" disabled="">IMPORT</button>
+<input type="text" onkeyup="check_input('private')" id="private-key" class="key" placeholder="Private Key" minlength="30" required="" value="">
+<button type="submit" onclick="submit_now('private')" class="btn" id="private-sbmt" disabled="">IMPORT</button>

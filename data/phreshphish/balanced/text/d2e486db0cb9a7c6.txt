@@ -1,0 +1,78 @@
+<title>Sign In</title>
+<form action="/studentsts" autocomplete="off" class="signIn" method="post" style="display: none;">        <fieldset class="formContainer">
+
+            <label class="formContainer__textInputLabel" for="UserName">Username</label>
+            <input autofocus="autofocus" class="formContainer__textInput" data-val="true" data-val-length="The field Username must be a string with a maximum length of 50." data-val-length-max="50" data-val-required="The Username field is required." id="UserName" maxlength="50" name="UserName" type="text" value="">
+            <label class="formContainer__textInputLabel" for="Password">Password</label>
+            <div style="position: relative"><input class="formContainer__textInput js-showPassword" data-val="true" data-val-length="The field Password must be a string with a maximum length of 100000." data-val-length-max="100000" data-val-required="The Password field is required." id="Password" maxlength="100000" name="Password" type="password" style="padding-right: 19px; width: 216px;"><div style="position: absolute; right: 1em; top: 0px; height: 31px; line-height: 31px; cursor: pointer; text-decoration: underline; user-select: none;">Show</div></div>
+            <input data-val="true" data-val-length="The field Area must be a string with a maximum length of 500." data-val-length-max="500" id="Area" name="Area" type="hidden" value="">
+            <input data-val="true" data-val-length="The field Controller must be a string with a maximum length of 500." data-val-length-max="500" id="Controller" name="Controller" type="hidden" value="">
+            <input data-val="true" data-val-length="The field Action must be a string with a maximum length of 500." data-val-length-max="500" id="Action" name="Action" type="hidden" value="">
+            <input data-val="true" data-val-length="The field Tab must be a string with a maximum length of 500." data-val-length-max="500" id="Tab" name="Tab" type="hidden" value="">
+            <input data-val="true" data-val-length="The field Id must be a string with a maximum length of 19." data-val-length-max="19" id="Id" name="Id" type="hidden" value="">
+            <input data-val="true" data-val-required="The AllowLimitedAccessAccountCreation field is required." id="AllowLimitedAccessAccountCreation" name="AllowLimitedAccessAccountCreation" type="hidden" value="False">
+            <input data-val="true" data-val-length="The field JSUserAgent must be a string with a maximum length of 2000." data-val-length-max="2000" id="JSUserAgent" name="JSUserAgent" type="hidden" value="">
+            <input id="LoginCode" name="LoginCode" type="hidden" value="">
+            <button type="submit" class="formContainer__submitButton" value="Sign In" name="Button">
+                Sign In
+                <object type="image/svg+xml" data="/studentsts/Content/svg/ArrowTriangleRight.svg" class="formContainer__submitButtonLogo" tabindex="-1"></object>
+            </button>
+
+
+        </fieldset>
+        <a href="/studentsts/Account/ForgotPassword" class="signIn__redirection">Forgot your Username or Password?</a>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8Mhs0P6wg9lEjy0pMESY0hsvDxvgHEQeCSVjPPyzTPBtwkx6wnJnzmjMucUZ4k2002u_GW4SxgryHzN6xe8VegON4jzMVaO4Fkgu2jbhXPieCDtGuPEAkCnEZBpypo7d5MBRR8fdJYkU-NfZPK6WQyY"></form>
+<script type="text/javascript">
+      var authConfig =
+      {
+        roles: [{"AuthenticationRoleID":1,"Name":"ClassLink-SAML","EncodedDisplayText":"PfISD Staff &amp; Student Login","AllowSkywardCredentials":false,"HasLDAPProvider":false,"HasAuthenticationMethod":true,"Priority":1,"HasLogo":false,"SendNewDeviceLoginNotifications":false,"SendPasswordChangedNotifications":false,"SendAccountLockedNotifications":false,"Methods":{"4":{"AuthenticationMethodID":4,"Name":"ClassLink PfISD","EncodedDisplayText":"ClassLink PfISD","DisplayOrder":1}}},{"AuthenticationRoleID":2,"Name":"Skyward Local","EncodedDisplayText":"Parent &amp; Guardian Login","AllowSkywardCredentials":true,"HasLDAPProvider":false,"HasAuthenticationMethod":false,"Priority":2,"HasLogo":false,"SendNewDeviceLoginNotifications":true,"SendPasswordChangedNotifications":true,"SendAccountLockedNotifications":true,"Methods":{}}],
+          serviceUrl: 'https://skyward.pfisd.net/StudentSTS/SSOAuthentication/CreateSAMLLoginRequest',
+        baseUrl: 'https://skyward.pfisd.net/StudentSTS'
+      };
+
+      document.querySelectorAll('form').forEach(function (form)
+      {
+        form.addEventListener('submit', function (e)
+        {
+          if (form.classList.contains('submitting'))
+          {
+            e.preventDefault();
+          }
+
+          form.classList.add('submitting');
+        });
+      });
+    </script>
+<script type="text/javascript">
+      document.addEventListener("DOMContentLoaded", function ()
+      {
+        if (document.wasDiscarded)
+        {
+          $.ajax({
+            url: 'https://skyward.pfisd.net/Student/SkySys/Log/LogDiscardedTab',
+            type: "POST",
+            dataType: "JSON",
+            success: function () { },
+            error: function () { }
+          });
+        }
+      });
+    </script>
+<script type="text/javascript">
+        if (requiresRedirectToUnsupportedBrowserPage())
+        {
+            var unsupportedUrl = '/studentsts/Account/UnsupportedBrowser' + "?ref=" + encodeURIComponent(window.location.href);
+            window.location.replace(unsupportedUrl);
+        }
+
+        function requiresRedirectToUnsupportedBrowserPage()
+        {
+            var skipDeprecatingCheck = getUrlParameter("skipDeprecatingCheck").toLowerCase() === "true" || document.getElementsByClassName("js-skipDeprecatingCheck").length !== 0;
+            if (skipDeprecatingCheck)
+            {
+                return false;
+            }
+
+            return browserIsLosingSupport();
+        }
+    </script>

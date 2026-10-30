@@ -1,0 +1,35 @@
+<html><head>
+        <title>Netflix</title>
+    </head>
+
+    <body dir="ltr">
+        <div class="error-page nfse">
+            <div class="header">
+                <div class="logo">
+                    <a href="/">Netflix</a>
+                </div>
+            </div>
+            <div class="content">
+                <h1>Something went wrong</h1>
+                <div class="body">
+                    <p>Sorry, we're having trouble with your request. You'll find lots to explore on the home page.</p>
+                    <div class="buttons">
+                        <a class="cta primary" href="/">Netflix Home</a>
+                        <a class="cta secondary" href="//help.netflix.com/">
+                            Learn More
+                        </a>
+                    </div>
+                    <div class="errorCode">
+                        <span>NSEZ-503</span>
+                    </div>
+                </div>
+                <div class="imageSource">FROM <strong>NAILED IT!</strong></div>
+            </div>
+        </div>
+
+        <script>
+            var NFLXJS_URL = 'http://nflxjs/nrdp';
+            var NFLXJS_SSL_URL = '//nflxjs/nrdp';
+        </script>
+    
+</body></html>

@@ -1,0 +1,13 @@
+<title>PC Surveys | Login</title>
+<script>
+            var BaseUrl = 'https://pcsurveys.losscontrol360.com/';
+</script>
+<form action="/Login/Login" method="post"><input name="__RequestVerificationToken" type="hidden" value="G__54gOO9fER4nKow_JtTFa_jUoRORC88-hdlf5oHdXeZRp29YgiBxWV76HtHdjfkw08Ty7OEoD2Sfp0amkkejklYqw1"><input id="ReturnUrl" name="ReturnUrl" type="hidden" value="/">
+                            <input id="UserName" name="UserName" type="text" value="">
+                            <input id="Password" name="Password" type="password">
+                            <input type="image" alt="submit" src="/images/common/loginButton.png">
+</form>
+<a href="/forgot.aspx" style="font-weight: bold;">
+                <img src="/images/common/forgotpassword.png" style="border: none; vertical-align: middle">Forgotten
+                your password? Request a new one here.
+            </a>

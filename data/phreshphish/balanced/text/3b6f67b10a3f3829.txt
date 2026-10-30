@@ -1,0 +1,208 @@
+<html lang="en-US" data-resin-client="web"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="robots" content="noindex"> <title>Box | Login</title>    <link rel="stylesheet" href="https://cdn01.boxcdn.net/webapp_assets/login/css/login-dd7e0b66a0.css">   <link rel="apple-touch-icon" sizes="57x57" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-57x57-fLlEpj.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-60x60-Uv0qzu.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-72x72-7aVqne.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-76x76-ZVGnRV.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-114x114-busq-D.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-120x120-K-u4U5.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-144x144-va9pYs.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-152x152-r5tWgh.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://cdn01.boxcdn.net/_assets/img/favicons/apple-touch-icon-180x180-tV001c.png">
+<link rel="icon" type="image/png" href="https://cdn01.boxcdn.net/_assets/img/favicons/favicon-32x32-VwW37b.png" sizes="32x32">
+<link rel="icon" type="image/png" href="https://cdn01.boxcdn.net/_assets/img/favicons/android-chrome-192x192-96i97M.png" sizes="192x192">
+<link rel="icon" type="image/png" href="https://cdn01.boxcdn.net/_assets/img/favicons/favicon-96x96-XU7UE1.png" sizes="96x96">
+<link rel="icon" type="image/png" href="https://cdn01.boxcdn.net/_assets/img/favicons/favicon-16x16-_kQSW4.png" sizes="16x16">
+<link rel="manifest" href="https://cdn01.boxcdn.net/_assets/img/favicons/manifest-rw1AEP.json">
+<link rel="mask-icon" href="https://cdn01.boxcdn.net/_assets/img/favicons/safari-pinned-tab-jyt2W4.svg">
+<link rel="shortcut icon" href="https://cdn01.boxcdn.net/_assets/img/favicons/favicon-yz-tj-.ico">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="msapplication-TileImage" content="https://cdn01.boxcdn.net/_assets/img/favicons/mstile-144x144-pllCM8.png">
+<meta name="msapplication-config" content="https://cdn01.boxcdn.net/_assets/img/favicons/browserconfig-fdBReK.xml">
+<meta name="theme-color" content="#ffffff">
+   <script src="https://assets.adobedtm.com/6055abd7bbba/d65e1bde628e/launch-7ccf3e9424fa.min.js" async=""></script><script src="https://assets.adobedtm.com/extensions/EPc7341b33570d4c988798fc9f0093d4b2/AppMeasurement.min.js" async=""></script><script src="https://assets.adobedtm.com/extensions/EPc7341b33570d4c988798fc9f0093d4b2/AppMeasurement_Module_ActivityMap.min.js" async=""></script><script src="https://assets.adobedtm.com/extensions/EPc7341b33570d4c988798fc9f0093d4b2/AppMeasurement_Module_AudienceManagement.min.js" async=""></script><script src="https://assets.adobedtm.com/6055abd7bbba/d65e1bde628e/3d81593db0a2/RC2ab112b3c82440788a4334faf483c3f6-source.min.js" async=""></script></head><body data-resin-application="login"><div class="login-wrapper" data-resin-page="login">  <div class="main-header" data-module="login-header" id="mod-login-header-1">
+    <div class="header-inner">
+        
+        <a href="https://www.box.com/home" class="header-logo" aria-label="Visit the Box homepage" rel="noopener noreferrer">
+            
+                 <svg class="logo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="49px" height="27px" viewBox="0 0 49 27" version="1.1" role="img"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g fill="#0061D5"><path d="M48.2 23.6 C48.8 24.4 48.7 25.5 47.9 26.1 C47 26.7 45.9 26.6 45.3 25.8 L45.3 25.8 L41.1 20.4 L37 25.8 L37 25.8 C36.4 26.6 35.2 26.7 34.4 26.1 C33.6 25.5 33.4 24.4 34 23.6 L34 23.6 L38.8 17.3 L34 11.1 L34 11.1 C33.4 10.3 33.6 9.1 34.4 8.5 C35.2 7.9 36.4 8.1 37 8.9 L37 8.9 L41.1 14.3 L45.3 8.9 L45.3 8.9 C45.9 8.1 47 7.9 47.9 8.5 C48.7 9.1 48.8 10.3 48.2 11.1 L48.2 11.1 L43.5 17.3 L48.2 23.6 L48.2 23.6 L48.2 23.6 ZM26.3 22.8 C23.2 22.8 20.7 20.4 20.7 17.3 C20.7 14.3 23.2 11.8 26.3 11.8 C29.4 11.8 31.9 14.3 31.9 17.3 C31.9 20.4 29.4 22.8 26.3 22.8 L26.3 22.8 ZM9.8 22.8 C6.7 22.8 4.2 20.4 4.2 17.3 C4.2 14.3 6.7 11.8 9.8 11.8 C12.9 11.8 15.4 14.3 15.4 17.3 C15.4 20.4 12.9 22.8 9.8 22.8 L9.8 22.8 ZM26.3 8.2 C22.8 8.2 19.7 10.1 18.1 13 C16.5 10.1 13.4 8.2 9.8 8.2 C7.7 8.2 5.8 8.9 4.2 10 L4.2 2.3 L4.2 2.3 C4.2 1.3 3.4 0.5 2.4 0.5 C1.3 0.5 0.5 1.3 0.5 2.3 L0.5 2.3 L0.5 17.5 L0.5 17.5 C0.6 22.5 4.7 26.5 9.8 26.5 C13.4 26.5 16.5 24.5 18.1 21.6 C19.7 24.5 22.8 26.5 26.3 26.5 C31.5 26.5 35.7 22.4 35.7 17.3 C35.7 12.3 31.5 8.2 26.3 8.2 L26.3 8.2 Z"></path></g></g></svg>
+            
+        </a>
+
+        <div class="header-right">
+            
+                
+<span class="header-language-selector menu-wrapper " tabindex="0">
+    <a class="lnk" data-type="menu-toggle-button">
+         <svg class="footer-icon-globe" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M8 0C3.57 0 0 3.57 0 8s3.57 8 8 8 8-3.57 8-8-3.57-8-8-8zm-.862 14.4C4.062 13.908 1.6 11.323 1.6 8c0-.492.123-.985.123-1.477l3.815 3.815v.862c0 .862.74 1.6 1.6 1.6v1.6zm5.54-2.092c-.247-.616-.863-1.108-1.478-1.108h-.862V8.738c0-.37-.246-.738-.738-.738H4.8V6.4h1.6c.492 0 .862-.37.862-.862V4.062h1.6c.86 0 1.6-.74 1.6-1.6v-.37C12.8 3.077 14.4 5.292 14.4 8c0 1.723-.615 3.2-1.723 4.308z" fill="#666" fill-rule="evenodd"></path></svg>
+        <span class="header-language-selector-text">English (US)</span>
+        <span class="header-language-selector-arrow-down"></span>
+    </a>
+
+    <ul class="menu is-right-aligned header-language-selector-menu">
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=da-DK" class="menu-option">
+                    Dansk
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=de-DE" class="menu-option">
+                    Deutsch
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=en-AU" class="menu-option">
+                    English (Australia)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=en-CA" class="menu-option">
+                    English (Canada)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=en-GB" class="menu-option">
+                    English (UK)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=en-US" class="menu-option">
+                    English (US)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=es-ES" class="menu-option">
+                    Español
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=es-419" class="menu-option">
+                    Español (Latinoamérica)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=fr-FR" class="menu-option">
+                    Français
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=fr-CA" class="menu-option">
+                    Français (Canada)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=it-IT" class="menu-option">
+                    Italiano
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=nl-NL" class="menu-option">
+                    Nederlands
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=nb-NO" class="menu-option">
+                    Norsk (Bokmål)
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=pl-PL" class="menu-option">
+                    Polski
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=pt-BR" class="menu-option">
+                    Português
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=fi-FI" class="menu-option">
+                    Suomi
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=sv-SE" class="menu-option">
+                    Svenska
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=tr-TR" class="menu-option">
+                    Türkçe
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=ru-RU" class="menu-option">
+                    Русский
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=hi-IN" class="menu-option">
+                    हिन्दी
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=bn-IN" class="menu-option">
+                    বাংলা
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=ja-JP" class="menu-option">
+                    日本語
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=zh-CN" class="menu-option">
+                    简体中文
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=zh-TW" class="menu-option">
+                    繁體中文
+                </a>
+            </li>
+        
+            <li class="header-language-selector-menu-item">
+                <a href="/login/lang?lang=ko-KR" class="menu-option">
+                    한국어
+                </a>
+            </li>
+        
+    </ul>
+</span>
+
+            
+                <a href="https://www.box.com/blog" class="header-marketing-link" target="_blank" rel="noopener noreferrer">Box Blog</a>
+            
+
+            
+                <a id="webapp-signup-button" class="btn header-sign-up" href="https://www.box.com/pricing" rel="noopener noreferrer">
+                    
+                    Sign Up
+                </a>
+            
+        </div>
+    </div>
+</div>
+  <div class="main-body is-narrow">   <form id="login-form" name="login-form" method="POST" action="/login?redirect_url=%2Ffile%2F945593529496"><input type="hidden" name="g-recaptcha-response" value=""> <div class="login-container" data-resin-component="promptLogin"><script type="text/x-config">{"googlePlusClientID":null}</script>  <h1>Sign In to Your Account</h1>   <label class="form-field"> <span>Email Address</span><input id="login-email" type="text" name="login" class="inp-full-width" pattern="^([^@]+@.+\.\w+|[\w_]+)$" value="" required="" placeholder="Enter Your Email" title="Enter Your Email" autocomplete="username" autofocus=""></label>  <div class="form-buttons"> <button id="login-submit" type="submit" class="btn btn-primary btn-full-width"> Next</button></div> <input type="text" style="display: none" name="_pw_sql"><input type="password" class="hidden" name="dummy-password"><input type="hidden" name="request_token" value="6eafea620d18418572ca48cad37722cc202628fa18e4ccd88dbd6cb808b536f3"> <input type="hidden" name="redirect_url" value="/file

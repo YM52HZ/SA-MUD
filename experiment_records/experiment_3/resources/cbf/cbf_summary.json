@@ -1,0 +1,91 @@
+{
+  "purpose": "CBF 操作开销实测（R2-3 本地补测），复用 cache_experiments.py 的 CBF 类",
+  "no_api_calls": true,
+  "config": {
+    "counter_size_per_filter": 30000,
+    "hashes": 6,
+    "counter_type": "uint32",
+    "counter_bytes": 120000,
+    "note": "dual 主配置 total_counter_budget=60000 的单过滤器规模（60000/2）",
+    "ops_per_class_per_round": 10000,
+    "block": 1000,
+    "rounds": 3,
+    "key_source": "冻结 train URL（baseline_train.csv），固定种子随机索引 10,000 次操作",
+    "miss_keys": "合成未注册键 https://miss-XXXXXXX.example.invalid/p",
+    "seed": 20261010,
+    "clock": "time.perf_counter_ns"
+  },
+  "subsets": {
+    "balanced": {
+      "n_train_urls": 1200,
+      "rounds": [
+        {
+          "round": 0,
+          "insert_seconds": 0.373166,
+          "query_hit_seconds": 0.241397,
+          "query_miss_seconds": 0.096236,
+          "remove_seconds": 0.527738,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 1,
+          "counters_nonzero_after_removal": 0
+        },
+        {
+          "round": 1,
+          "insert_seconds": 0.695903,
+          "query_hit_seconds": 0.245113,
+          "query_miss_seconds": 0.094118,
+          "remove_seconds": 0.469675,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 1,
+          "counters_nonzero_after_removal": 0
+        },
+        {
+          "round": 2,
+          "insert_seconds": 0.579311,
+          "query_hit_seconds": 0.229729,
+          "query_miss_seconds": 0.092404,
+          "remove_seconds": 0.446887,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 1,
+          "counters_nonzero_after_removal": 0
+        }
+      ]
+    },
+    "imbalanced": {
+      "n_train_urls": 1200,
+      "rounds": [
+        {
+          "round": 0,
+          "insert_seconds": 0.631051,
+          "query_hit_seconds": 0.2685,
+          "query_miss_seconds": 0.101943,
+          "remove_seconds": 0.475307,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 0,
+          "counters_nonzero_after_removal": 0
+        },
+        {
+          "round": 1,
+          "insert_seconds": 0.621172,
+          "query_hit_seconds": 0.249723,
+          "query_miss_seconds": 0.096314,
+          "remove_seconds": 0.474205,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 0,
+          "counters_nonzero_after_removal": 0
+        },
+        {
+          "round": 2,
+          "insert_seconds": 0.630959,
+          "query_hit_seconds": 0.255873,
+          "query_miss_seconds": 0.093668,
+          "remove_seconds": 0.459598,
+          "query_hit_true": 10000,
+          "query_miss_false_positive": 0,
+          "counters_nonzero_after_removal": 0
+        }
+      ]
+    }
+  },
+  "done_at": "2026-10-10T00:43:06+0800"
+}

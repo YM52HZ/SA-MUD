@@ -1,0 +1,89 @@
+<html><head>
+    <title>Transact Payments</title>
+    <script language="javascript">
+    function signoutparent() {
+            if (window !== top) {
+                parent.toggleOverlay('');
+                parent.window.location.reload(true);}
+        }
+    </script>
+</head>
+<body onload="setFocus();signoutparent();">
+    <form name="Form1" method="post" action="./cnlogin.aspx?ReturnUrl=%2fcashneti%2ftransactionentry%2ftransentry.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="Form1" autocomplete="off">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwULLTIwNTE4OTk3MzMPZBYCAgIPZBYEAgMPZBYCAhcPDxYEHgtOYXZpZ2F0ZVVybGUeB1Zpc2libGVoZGQCBw9kFgYCAQ8PFgIeBFRleHQFB8KpIDIwMjVkZAIDDxYCHgdvbmNsaWNrBXdqYXZhc2NyaXB0OiB2aWV3X3dpbmRvdz13aW5kb3cub3BlbignaHR0cHM6Ly9jb21tZXJjZS5jYXNobmV0LmNvbS9jYXNobmV0aS9zZWxmc2VydmUvdXBpLmh0bWwnLCAnX2JsYW5rJyk7cmV0dXJuIGZhbHNlO2QCBQ8PFgIfAgUKd2ViY2UtMDAwTmRkZItNXaPXXRFD7ukasARpmaK/Osfb">
+</div>
+<script src="/cashneti/WebResource.axd?d=5vQxav02xRRN0GTuRaVW0Wwl3axnQXQ_DHwYYTMDlGGJmQQehDcpzxbfgcF4cajd7nel2PiknXpbOTm4XeFTJpp6OmQ1&amp;t=638563128220000000" type="text/javascript"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-J5C6NB30L1"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-J5C6NB30L1');</script>
+<div>
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="C0EC4558">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAdpwy04/ZzLzADge0tLGcinjBZTC/Oe9LtyHr1zdRGwGYWDpeI41dtZo7urN/YwNwDcJJDbomu4NAc076EVZwbT3SK/We08oPpmXSSWdaXTWKKeKEbp39eHc9mbdvkCgxAkD4WZApu25qOzaeB1Ezo150/1tcEKCJXiFAiN//e5kEGQWNU=">
+</div>
+            <div id="loginbody">
+                <div id="content">
+                    <div id="loginboxcontainer">
+                        <div id="DIV1" class="loginbox">
+                            <div id="Loginsubgrid">
+                                <table class="Logingrid" width="100%" cellpadding="0" cellspacing="0">
+                                    <tbody><tr>
+                                        <td class="data" width="30%">Operator ID
+                                        </td>
+                                        <td class="dataodd" width="30%">
+                                            <input name="txtLoginUser" maxlength="50" size="12" id="txtLoginUser" tabindex="1" class="formtextbox" type="text" style="width:112px;">
+                                            <span id="vLoginUser" class="Errormsg" style="color:Red;display:none;"></span><span id="vValidOperator" style="color:Red;visibility:hidden;">*</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="data" width="30%">Password
+                                        </td>
+                                        <td class="dataodd" width="30%">
+                                            <input name="txtLoginPwd" type="password" maxlength="20" size="12" id="txtLoginPwd" tabindex="2" class="formtextbox" style="width:111px;">
+                                            <span id="vLoginPwd" class="" style="color:Red;display:none;"></span>&nbsp;&nbsp;
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="data" width="30%">Station
+                                        </td>
+                                        <td class="dataodd" width="30%">
+                                            <input name="txtLoginStn" maxlength="10" size="12" id="txtLoginStn" tabindex="3" class="formtextbox" type="text" style="width:112px;">
+                                            <span id="vLoginStn" class="Errormsg" style="color:Red;display:none;"></span><span id="vValidStation" style="color:Red;visibility:hidden;">*</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="data" width="30%">Client Code
+                                        </td>
+                                        <td class="dataodd" width="30%">
+                                            <input name="txtDatabase" type="text" maxlength="20" size="12" readonly="readonly" id="txtDatabase" disabled="disabled" tabindex="4" class="formtextbox" style="width:112px;"><span id="vDatabase" class="Errormsg" style="color:Red;display:none;"></span><span id="vValidDatabase" style="color:Red;visibility:hidden;">*</span>&nbsp;
+                                        </td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            <div id="Subgrid">
+                                <table border="0" class="grid" width="96%" cellpadding="0" cellspacing="0">
+                                    <tbody><tr>
+                                        <td class="btndata" width="50%">
+                                            <input type="submit" name="btnLogin" value="LOGIN" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;btnLogin&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, false))" id="btnLogin" tabindex="5" class="Button">
+                                        </td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            <div id="formrow">
+                                <div class="forgetpasswordrow">
+                                    <a id="lbtnChangePassword" tabindex="6" href="javascript:__doPostBack('lbtnChangePassword','')" style="font-size:11px;">Forgot Password</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ErrorMessagerow">
+                            <div id="ValidationSummary1" class="errmsg" style="color:Red;display:none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="footer">
+                <div class="tmtextLogin">
+                    <span id="CNTrailer1_lblCurrentYear">© 2025</span> Transact Campus Payments, Inc., a Transact company.  All other names and logos are owned by their respective owners.&nbsp;<a href="#" id="CNTrailer1_lnkUpi" onclick="javascript: view_window=window.open('https://commerce.cashnet.com/cashneti/selfserve/upi.html', '_blank');return false;">Use of Personal Information</a>&nbsp;(<span id="CNTrailer1_lblServerName">webce-000N</span>)
+                </div>            
+            </div>
+</body></html>

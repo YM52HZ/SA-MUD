@@ -1,0 +1,13 @@
+<title>Braintrust Tutors | Certified, verified, highly qualified</title>
+<script src="https://www.google-analytics.com/analytics.js"></script>
+<script src="//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js"></script>
+<script src="https://connect.facebook.net/signals/config/430018514881739?v=2.9.226&amp;r=stable&amp;domain=app.braintrusttutors.com&amp;hme=825b619bbc176436932a2e4145098d1010345eea23437a3ceb8bb05f4da8ba89&amp;ex_m=85%2C146%2C127%2C18%2C120%2C59%2C40%2C121%2C66%2C58%2C134%2C74%2C13%2C84%2C26%2C115%2C106%2C64%2C67%2C114%2C131%2C93%2C136%2C7%2C3%2C4%2C6%2C5%2C2%2C75%2C83%2C137%2C211%2C158%2C53%2C216%2C213%2C214%2C46%2C173%2C25%2C63%2C220%2C219%2C161%2C28%2C52%2C8%2C55%2C79%2C80%2C81%2C86%2C110%2C27%2C24%2C113%2C109%2C108%2C128%2C65%2C130%2C129%2C42%2C111%2C51%2C103%2C12%2C133%2C37%2C202%2C204%2C168%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C70%2C76%2C78%2C91%2C119%2C122%2C38%2C92%2C19%2C17%2C97%2C60%2C31%2C124%2C123%2C125%2C116%2C20%2C30%2C50%2C90%2C132%2C61%2C29%2C183%2C154%2C260%2C200%2C144%2C186%2C179%2C88%2C112%2C69%2C101%2C45%2C39%2C99%2C100%2C105%2C49%2C14%2C107%2C98%2C56%2C41%2C94%2C44%2C47%2C0%2C82%2C135%2C1%2C104%2C11%2C102%2C9%2C48%2C77%2C54%2C126%2C57%2C96%2C73%2C72%2C43%2C117%2C71%2C68%2C62%2C95%2C87%2C35%2C118%2C32%2C89%2C10%2C138" async=""></script>
+<form class="simple_form sign" id="new_user" novalidate="novalidate" action="/users/sign_in" accept-charset="UTF-8" method="post">
+<input type="hidden" name="authenticity_token" value="rTqBwSjs1F__Ppz3rwlDeuhde4iiJ9a33w1NYSwAPFIm6AOiGTCGpgs2mOBu1vxmY7OX9EZRLjRyCzZEDJ9IHQ" autocomplete="off">
+<h2 class="sign_title">Sign In</h2>
+<div class="form-inputs">
+<div class="form-group email optional user_email"><input class="form-control string email optional form-control-lg sign_input" autocomplete="email" placeholder="Email" autofocus="autofocus" type="email" name="user[email]" id="user_email"></div>
+<div class="form-group password optional user_password"><input class="form-control password optional form-control-lg sign_input" autocomplete="current-password" placeholder="Password" type="password" name="user[password]" id="user_password"></div>
+</div>
+<div class="form-actions sign_buttons"><input type="submit" name="commit" value="Sign in" class="btn sign_submit" data-test="sign-in" data-disable-with="Sign in"></div>
+</form>

@@ -1,0 +1,224 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <title>Mathsbox | Quality time saving resources</title>
+    <script language="javascript" type="text/javascript"></script>
+  <body onload="checkst()"><div id="acmodal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-body">
+	  <h4>Pay an Invoice</h4>
+	  <form id="pay" action="/index.php" method="post">
+	   <label for="nme">Enter the name of the school/college</label>
+				  <input type="text" placeholder="Name of school/college" id="nme" name="nme" maxlength="100" required="">
+<label for="inv">Enter the invoice number</label>
+				  <input type="text" placeholder="e.g. 123456" id="inv" name="inv" maxlength="6" required="">
+	<label for="val">Select the invoice amount</label>
+		  <div class="row">
+			  <div id="cbut">
+				  		   <label class="ucontainer"> £84.00
+  <input type="radio" name="chargetotal" value="8400" checked="checked" id="val">
+  <span class="ucheckmark"></span>
+</label><label class="ucontainer"> £70.00
+  <input type="radio" name="chargetotal" value="7000">
+  <span class="ucheckmark"></span>
+				  </label></div></div>
+		  <button type="button" id="pbut" onclick="this.form.submit()" value="Pay Now">Pay Now</button>
+		   <h5>Your payment will be securely processed by</h5><img src="homeimages/tplogo.png" id="tp"></form>
+		  <br></div>
+		 <div class="row"> 
+		  <h4>Check account status</h4>
+       <form id="modinfo" action="admin/pdbase/userinfo.php" method="post">
+    <label for="uname">Username</label>
+    <input type="text" id="uname" placeholder="Username" name="username" required="">
+    <label for="psw">Password</label>
+    <input type="password" id="psw" placeholder="password" name="password" required="">
+	 <button type="button" id="inbut" onclick="openNav()">Get account information</button>
+    
+</form>
+  </div>
+		</div></div></div>
+		<div id="paymodal" class="modal fade" role="dialog">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-body">
+	    <div id="hd2">Unfortunately, we have no record of payment for your invoice which is now overdue. It may be that your
+finance department has made a payment but has not used your school name or invoice number in the reference, so we have been unable to identify the payment in our account<br><br>
+If you believe this payment has been made, please contact <a href="mailto:payments@mathsbox.org.uk">payments@mathsbox.org.uk</a>
+stating the date and reference used when the payment was made</div>
+<div id="hd1">Please note, payments by BACS may take up to 5 days to clear</div>
+    <button type="button" id="paybut" onclick="pnow()">Pay Now</button>
+    </div>
+  </div>
+</div>
+		<div id="lscreen">
+		<div class="row"><div class="col-md-7"><div id="bgind">
+		  <nav class="navbar navbar-expand-md navbar-dark bg-lignt "> <div class="navbar-brand"><img src="homeimages/wlog.png" width="40" height="40" alt="Mathsbox"><h1>MATHSBOX</h1></div>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+        <ul class="navbar-nav mr-auto">        <li class="nav-item active"> <a class="nav-link" href="main.php">Home</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="freeresources.php">Free Resources</a> </li>
+			<li class="nav-item"> <a class="nav-link" href="subscribe.php">Subscribe</a> </li>
+            </ul></div>
+	</nav>
+	<div id="top">	  
+
+<div class="row">
+	
+<div id="tleft">
+    <img src="homeimages/hheadi.png" alt="homepage">
+    <div class="row">
+    <h2>An ever increasing collection of ready to use resources</h2>
+	<br><br><br>
+		<h2>Resources for Key Stages 2, 3, 4 and 5</h2>
+ </div>
+		</div>
+			</div>
+			</div></div></div>
+	<div class="col-md-5">
+	<div class="hbuts">
+	   <div class="login-container">   <div class="login"><a href="fcontactus.php"><img src="homeimages/clogo.png" alt="Login"></a><h5>Contact us</h5>        
+      </div></div>  
+    <div class="login-container">
+      <div class="login"><a href="javascript:lin()"><img src="homeimages/loginlogo.png" alt="login"></a><h5>Admin</h5>         
+      </div></div> </div>
+<div id="tright">
+<div class="newres"><a href="documents/newres.pdf" target="_blank"><img src="homeimages/newres.png" alt="new resources"></a></div>
+<div class="newres1"><a href="https://twitter.com/mathsbox1" target="_blank"><img src="homeimages/ximg.png" alt="twitter"></a></div>
+<div class="newresb">
+<span class="share-bluesky">
+    <a target="_blank" title="Share on Bluesky" href="https://bsky.app/profile/mathsbox.bsky.social">
+        <svg width="1em" height="1em" fill="#fff" viewBox="0 0 600 530" xmlns="http://www.w3.org/2000/svg">
+        <path d="m135.72 44.03c66.496 49.921 138.02 151.14 164.28 205.46 26.262-54.316 97.782-155.54 164.28-205.46 47.98-36.021 125.72-63.892 125.72 24.795 0 17.712-10.155 148.79-16.111 170.07-20.703 73.984-96.144 92.854-163.25 81.433 117.3 19.964 147.14 86.092 82.697 152.22-122.39 125.59-175.91-31.511-189.63-71.766-2.514-7.3797-3.6904-10.832-3.7077-7.8964-0.0174-2.9357-1.1937 0.51669-3.7077 7.8964-13.714 40.255-67.233 197.36-189.63 71.766-64.444-66.128-34.605-132.26 82.697-152.22-67.108 11.421-142.55-7.4491-163.25-81.433-5.9562-21.282-16.111-152.36-16.111-170.07 0-88.687 77.742-60.816 125.72-24.795z"></path>
+        </svg>
+    </a>
+</span></div>
+	<div class="mod">
+	<h5>Welcome to Mathsbox</h5>
+				<form action="admin/pdbase/loguserin.php" method="post">
+    <label for="user2">Username</label>
+    <input type="text" id="user2" autocomplete="on" placeholder="username" name="username" required="">
+    <label for="pass2">Password</label>
+    <input type="password" id="pass2" autocomplete="on" placeholder="password" name="password" required="">
+<div id="errorl">
+			</div>
+			    			     <button id="login" type="submit">Login</button>
+ </form>
+</div>
+</div>
+	</div>
+	</div>
+	<div id="sscreen">	
+<header>	
+  <nav class="navbar navbar-expand-custom navbar-light bg-lignt "> <div class="navbar-brand"><img src="homeimages/Logoblack.png" width="50" height="50" alt="Mathsbox"><h1>MATHSBOX</h1></div>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+        <ul class="navbar-nav mr-auto">        <li class="nav-item active"> <a class="nav-link" href="main.php">Home</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="freeresources.php">Free resources</a> </li>
+			<li class="nav-item"> <a class="nav-link" href="subscribe.php">Subscribe</a> </li>
+            </ul></div>
+	</nav>	
+<div class="hbuts">
+	   <div class="login-container">   <div class="login"><a href="contactus.php"><img src="homeimages/clogo.png" alt="contact us"></a>        
+      </div></div>  
+    <div class="login-container">
+      <div class="login"><a href="javascript:lin()"><img src="homeimages/loginlogo.png" alt="login"></a>         
+      </div></div> </div>
+</header>
+<div class="newres"><a href="documents/newres.pdf" target="_blank"><img src="homeimages/newres.png" alt="new resources"></a></div>
+	<div class="newres1"><a href="https://twitter.com/mathsbox1" target="_blank"><img src="homeimages/ximg.png" alt="twitter"></a></div>	
+<div class="row">
+<div class="col-sm-6">
+<div id="stright">
+    <img src="homeimages/box1.png" alt="Mathsbox">
+    <div class="row">
+    <h2>An ever increasing collection of ready to use resources</h2>
+	<br><br>
+		<h2>Resources for Key Stages 2, 3, 4 and 5</h2>
+		</div></div></div>
+<div class="col-sm-6">
+<div id="stleft">
+	<div class="mod">
+				<form action="admin/pdbase/loguserin.php" method="post">
+    <label for="user1">Username</label>
+    <input type="text" id="user1" autocomplete="on" placeholder="username" name="username" required="">
+    <label for="pass1">Password</label>
+    <input type="password" id="pass1" autocomplete="on" placeholder="password" name="password" required="">
+<div id="errorl">
+			</div>
+			    			     <button id="logina" type="submit">Login</button>
+ </form>
+</div>
+</div>
+</div>
+		</div>
+	</div>
+	<div class="hspace1"></div>
+	<main>
+	<div id="wwi"><img src="homeimages/wwo5.png" alt="dots"></div>
+	<div id="wwt"><h2>In Mathsbox you will find...</h2></div>
+				<div id="wwo">
+		<div class="row">
+		<div class="col-md-4"><div class="bwicons"><img src="homeimages/qg.png" alt="question generators"></div><h4>Question Generators</h4><h3>1500+ question structures available to generate <strong>customised resources</strong> including worksheets, exit tickets and bingo games</h3></div>
+		<div class="col-md-4"><div class="bwicons"><img src="homeimages/pages.png" alt="resources"></div><h4>7000+ Ready made resources</h4><h3><strong>New resources</strong> are added on a regular basis to keep the ever increasing collection relevant and current.</h3></div>
+		<div class="col-md-4"><div class="bwicons"><img src="homeimages/prin.png" alt="types of resources"></div><h4>Variety of Resources</h4><h3>Different types of resources available for specific topics to support <strong>differentiation, challenge and engagement</strong></h3></div>
+		</div></div>
+		</main>
+	<div class="hspace"></div>
+	 <div id="bbot">
+		     <main>
+			 	<div class="stle">
+	<div class="row"><img src="homeimages/sub1.png" width="90" alt="About"></div>
+	<h1 id="subs">About us</h1></div>
+			 <br>
+				 <div class="row" id="abus">
+		<div class="col-md-6"><img src="homeimages/expim.png" id="exp" alt="About"></div>
+		   
+		   <div class="col-md-6" id="exptext">
+		 <h4>20+ years in the classroom and 30+ years of resource creation</h4>
+			    <h2>We appreciate how precious time is in teaching and the materials are all created with the aim of reducing the 'workload' by providing a variety of types of resources to support engagement, progress, and challenge. <br><br>The more recent development and addition of our <strong>Question Generators</strong> supplement the 7000+ ready to use resources.</h2>
+			   
+			<div class="cu"><ul><li><a href="fcontactus.php">Contact us</a></li></ul></div>
+			  </div></div>
+		   <br>
+		   </main>
+	</div>
+	<div class="wbg"></div>
+	<div id="free">
+	<main>
+		<div class="row">
+		<div class="col-md-6">
+		<div class="row">
+			<img src="homeimages/hpfree.png" id="fleft" alt="Free resources">
+			<h3>A big selection of resources to try without a subscription being needed. A selection of topics from Key stages 2 to 5.<br><br>
+			The free samples include examples of many of the different types of resources available on Mathsbox<br></h3></div>
+		<div class="row">	
+		<div class="modbut"><ul><li><a href="freeresources.php">Free Resources</a></li></ul>
+		</div></div></div>
+		<div class="col-md-6">
+		<div id="fright"><img src="homeimages/hp4.webp" alt="Free resources"></div>
+		</div>
+		</div>
+		</main></div>
+	<div class="wbg1"></div>
+	<main><div class="stle">
+	<div class="row"><img src="homeimages/sub1.png" width="90" alt="subscription plans"></div>
+	<h1 id="subs">Subscription Plans</h1></div>
+		<div id="splans">
+			<div class="row">
+			<div class="col-sm-6"><div id="sl">
+				<a href="admin/subscribe/orderform.php?tp=s"><img src="homeimages/lsubsn.png" alt="order form"></a>
+			</div></div>
+	  <div class="col-sm-6"><div id="sr">
+		  <a href="admin/subscribe/orderform.php?tp=i"><img src="homeimages/rsubsn.png" alt="order form"></a>
+		  </div>
+		</div>	</div>	
+	</div>
+	<div class="stle1">
+	<div class="row"><img src="homeimages/sub1.png" width="90" alt="subscribe"></div></div>
+	<div id="reviewtitle">What do our subscribers say about us?</div>
+	<div class="row">
+	<div class="col-md-6"><div class="revt"><div class="revtile"><img src="homeimages/contact/orange.png" alt="review"><div class="tlrev"><h1>“super value for money”</h1><h2>@maridavies82</h2></div></div><div class="retext"><div id="space"> </div>I absolutely love Mathsbox. A day doesn't go by that I don’t use it. Be it a bingo game for a treat at the end of the lesson, a retrieval starter or the differentiated tasks. It’s just so easy to use and pop on the board at any time in the lesson. Super value for money!
+	</div></div></div>
+		<div class="col-md-6"><div class="revt"><div class="revtile"><img src="homeimages/contact/green.png" alt="review"><div class="tlrev"><h1>“essential companion for any maths department”</h1><h2>@RJS2212</h2></div></div><div class="retext">An invaluable resource for teachers. Mathsbox provides an extensive collection of resources and well-structured content covering the curriculum. This is an indispensable tool for teachers, lightening the workload whilst enriching the learning experience of students - an essential companion for any Maths Department!!
+		</div></div></div>
+	</div>
+	<div class="row">
+		<div class="col-md-4"><div class="revt"><div class="revtile"><img src="homeimages/contact/blue.png" alt="review"><div class="tlrev"><h1>“skills checks are fab”</h1><h2>@Mrs_Aylett</h2></div

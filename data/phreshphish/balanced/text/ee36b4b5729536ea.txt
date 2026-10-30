@@ -1,0 +1,97 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>2016_kensho.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="1">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="splitToolbarButton toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="2" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="3" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="4" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="5" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="6" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=3" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:3}" title="Page 3"><div class="thumbnail" data-page-number="3" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=4" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:4}" title="Page 4"><div class="thumbnail" data-page-number="4" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=5" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:5}" title="Page 5"><div class="thumbnail" data-page-number="5" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="findbar hidden doorHanger" id="findbar">
+          <div id="findbarInputContainer">
+            <span class="loadingInput end">
+              <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="91" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+            </span>
+            <div class="splitToolbarButton">
+              <button id="findPrevious" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="92" data-l10n-id="pdfjs-find-previous-button">
+                <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+              </button>
+              <div class="splitToolbarButtonSeparator"></div>
+              <button id="findNext" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="93" data-l10n-id="pdfjs-find-next-button">
+                <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="findbarOptionsOneContainer">
+            <input type="checkbox" id="findHighlightAll" class="toolbarField" tabindex="94">
+            <label for="findHighlightAll" class="toolbarLabel" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+            <input type="checkbox" id="findMatchCase" class="toolbarField" tabindex="95">
+            <label for="findMatchCase" class="toolbarLabel" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+          </div>
+          <div id="findbarOptionsTwoContainer">
+            <input type="checkbox" id="findMatchDiacritics" class="toolbarField" tabindex="96">
+            <label for="findMatchDiacritics" class="toolbarLabel" data-l10n-id="pdfjs-find-match-diacritics-checkbox-label">Match Diacritics</label>
+            <input type="checkbox" id="findEntireWord" class="toolbarField" tabindex="97">
+            <label for="findEntireWord" class="toolbarLabel" data-l10n-id="pdfjs-find-entire-word-checkbox-label">Whole Words</label>
+          </div>
+
+          <div id="findbarMessageContainer" aria-live="polite">
+            <span id="findResultsCount" class="toolbarLabel"></span>
+            <span id="findMsg" class="toolbarLabel"></span>
+          </div>
+        </div>  <!-- findbar -->
+
+        <div class="editorParamsToolbar hidden doorHangerRight" id="editorHighlightParamsToolbar">
+          <div id="highlightParamsToolbarContainer" class="editorParamsToolbarContainer">
+            <div id="editorHighlightColorPicker" class="colorPicker">
+              <span id="highlightColorPickerLabel" class="editorParamsLabel" data-l10n-id="pdfjs-editor-highlight-colorpicker-label">Highlight color</span>
+            <div class="dropdown" role="listbox" aria-multiselectable="false" aria-orientation="horizontal" data-l10n-id="pdfjs-editor-colorpicker-dropdown" aria-labelledby="highlightColorPickerLabel" aria-label="Color choices"><button tabindex="0" role="option" data-color="#FFFF98" title="Yellow" data-l10n-id="pdfjs-editor-colorpicker-yellow" aria-selected="true"><span class="swatch" style="background-color: rgb(255, 255, 152);"></span></button><button tabindex="0" role="option" data-color="#53FFBC" title="Green" data-l10n-id="pdfjs-editor-colorpicker-green" aria-selected="false"><span class="swatch" style="background-color: rgb(83, 255, 188);"></span></button><button tabindex="0" 
+; transform: scaleX(1.05429);" role="presentation" dir="ltr">２．誓約書と会社案内について</span><br role="presentation"><span style="left: 14.21%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06484);" role="presentation" dir="ltr">当協会は「暴力団等排除宣言」を平成</span><span style="left: 53.44%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 54.13%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.00465);" role="presentation" dir="ltr">22</span><span style="left: 56.3%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 56.91%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.04806);" role="presentation" dir="ltr">年８月</span><span style="left: 63.72%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 64.41%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.00465);" role="presentation" dir="ltr">30</span><span style="left: 66.58%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 67.19%; top: 12.51%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06047);" role="presentation" dir="ltr">日に行いました。</span><br role="presentation"><span style="left: 14.21%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06404);" role="presentation" dir="ltr">また、東京都においても平成</span><span style="left: 44.19%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 44.91%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.00465);" role="presentation" dir="ltr">23</span><span style="left: 47.09%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 47.76%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr">年</span><span style="left: 49.93%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 50.66%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.00465);" role="presentation" dir="ltr">10</span><span style="left: 52.84%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 53.48%; top: 14.55%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06445);" role="presentation" dir="ltr">月１日に暴力団排除条例が施行</span><br role="presentation"><span style="left: 14.21%; top: 16.59%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06589);" role="presentation" dir="ltr">され、全自治体で暴力団排除条例が施行されました。</span><br role="presentation"><span style="left: 14.21%; top: 18.61%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06656);" role="presentation" dir="ltr">このような反社会的勢力の排除に向けた取組に伴い、誓約書及び</span><br role="presentation"><span style="left: 14.21%; top: 20.65%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06667);" role="presentation" dir="ltr">会社案内を、全ての提供者様から差し入れていただいております。</span><br role="presentation"><span style="left: 14.21%; top: 22.69%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06667);" role="presentation" dir="ltr">以下の二点を次の宛先へ差し入れて下さいますよう、大変恐縮では</span><br role="presentation"><span style="left: 14.21%; top: 24.71%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06578);" role="presentation" dir="ltr">ございますが、よろしくお願い申し上げます。</span><br role="presentation"><span style="left: 11.91%; top: 28.79%; font-size: calc(var(--scale-factor)*15.00px); font-family: serif; transform: scaleX(1.08149);" role="presentation" dir="ltr">①誓約書</span><br role="presentation"><span style="left: 11.91%; top: 31.05%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06624);" role="presentation" dir="ltr">※代表者様記名と、代表者印、会社印のいずれか押印されたもの</span><br role="presentation"><span style="left: 11.91%; top: 33.09%; font-size: calc(var(--scale-factor)*15.00px); font-family: serif; transform: scaleX(1.07625);" role="presentation" dir="ltr">②会社案内</span><br role="presentation"><span style="left: 11.91%; top: 35.36%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06419);" role="presentation" dir="ltr">※会社概要が記載されているもの</span><br role="presentation"><span style="left: 11.91%; top: 39.12%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(1.02889);" role="presentation" dir="ltr">&lt;&lt;誓約書・会社案内送付先&gt;&gt;</span><br role="presentation"><span style="left: 14.39%; top: 43.01%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr">〒</span><span style="left: 16.75%; top: 43.01%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 17.48%; top: 43.01%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(0.993525);" role="presentation" dir="ltr">130-0015</span><br role="presentation"><span style="left: 16.89%; top: 45.16%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(1.04802);" role="presentation" dir="ltr">東京都墨田区横網１－３－２８</span><br role="presentation"><span style="left: 19.37%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(1.04255);" role="presentation" dir="ltr">公益財団法人</span><span style="left: 34.19%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 36.83%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(1.04255);" role="presentation" dir="ltr">日本相撲協会</span><span style="left: 51.65%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 54.27%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif; transform: scaleX(1.03262);" role="presentation" dir="ltr">懸賞係</span><span style="left: 61.61%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr"> </span><span style="left: 64.23%; top: 47.31%; font-size: calc(var(--scale-factor)*14.04px); font-family: serif;" role="presentation" dir="ltr">宛</span><br role="presentation"><span style="left: 11.91%; top: 51.2%; font-size: calc(var(--scale-factor)*15.00px); font-family: serif; transform: scaleX(1.0528);" role="presentation" dir="ltr">３．旗の制作について</span><br role="presentation"><span style="left: 14.21%; top: 55.18%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06656);" role="presentation" dir="ltr">誓約書と会社案内のご提出後、旗の制作にお進みいただきます。</span><br role="presentation"><span style="left: 14.21%; top: 57.22%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06605);" role="presentation" dir="ltr">旗制作に関しましては次のような注意点がございます。</span><br role="presentation"><span style="left: 11.91%; top: 59.26%; font-size: calc(var(--scale-factor)*12.96px); font-family: serif; transform: scaleX(1.06636);" role="presentation" dir="ltr">１．旗の制作会社に指定はございません。寸法等をきちんとお守り</span><br role="presentation"><span style="left: 16.53%; top: 61.29%; f

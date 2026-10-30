@@ -1,0 +1,169 @@
+<html lang="en.US"><head>
+      <title>Log in to your SweetProcess account</title>
+      <script type="text/javascript">
+    function reloadResourceFromOrigin(node) {
+        var newNode = document.createElement(node.nodeName);
+
+        function useSiteDomain(url) {
+            if (url == null) {
+                return url;
+            }
+            try {
+                var link = document.createElement('a');
+                link.href = url;
+
+                if (link.pathname.indexOf("/") === 0) {
+                    url = "https://www.sweetprocess.com" + link.pathname;
+                } else {
+                    url = "https://www.sweetprocess.com/" + link.pathname;
+                }
+            }
+            catch (e) {
+            }
+
+            url = url.replace(
+                "https://d1kejwy1bsvw2.cloudfront.net/", "https://www.sweetprocess.com/"
+            ).replace(
+                "https://sweetprocess-static.s3-us-west-1.amazonaws.com/", "https://www.sweetprocess.com/"
+            ).replace(
+                "sweetprocess-static.s3.amazonaws.com", "www.sweetprocess.com"
+            );
+
+            if (url.indexOf("https") !== 0) {
+                if (url.indexOf("/") === 0) {
+                    url = "https://www.sweetprocess.com" + url;
+                } else {
+                    url = "https://www.sweetprocess.com" + url;
+                }
+            }
+
+            return url;
+        }
+
+        newNode.href = useSiteDomain(node.href);
+        newNode.src = useSiteDomain(node.src);
+        newNode.rel = node.rel;
+        newNode.crossorigin = node.crossorigin;
+        newNode.type = node.type;
+
+        node.parentNode.replaceChild(newNode, node);
+    }
+</script>
+      <link rel="shortcut icon" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/images/favicon.ico">
+      <link rel="apple-touch-fa fa-precomposed" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/images/apple-touch-fa fa-57x57-precomposed.png">
+      <link rel="apple-touch-fa fa-precomposed" sizes="72x72" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/images/apple-touch-fa fa-72x72-precomposed.png">
+      <link rel="apple-touch-fa fa-precomposed" sizes="114x114" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/images/apple-touch-fa fa-114x114-precomposed.png">
+      <link rel="stylesheet" media="print" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/css/page-print.css">
+      <link rel="stylesheet" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/CACHE/css/main_theme_css.0263c4ef90de.css" type="text/css">
+      <link rel="stylesheet" href="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/CACHE/css/new_login_page.62d081714628.css" type="text/css">
+  </head>
+  <body class="" id="login-screen" style="">
+    <div class="login-box-container">
+      <div class="login-box bg-white">
+        <div>
+          <div class="px-5 pt-5 pb-0 text-center">
+          <img class="logo-img w-100 img-fluid px-2 pb-1" src="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/images/process-logo.png" alt="SweetProcess">
+            <h4 class="heading">Welcome</h4>
+            <p>
+                Log In Here.
+            </p>
+          </div>
+          <div class="px-5 pb-3">
+          <form action="" method="POST">
+            <input type="hidden" name="csrfmiddlewaretoken" value="MKsb9oePnrNinnOALaTm1z89riZG70EwH3X5TT5Oc1HiK0RUO3pOENsj4QoGHLiE">
+            <input type="hidden" name="login_view-current_step" value="auth" id="id_login_view-current_step">
+            <div class="form-group ">
+                <label class="col-form-label " for="id_auth-username">Email Address</label>
+                <div class="">
+                    <input type="email" name="auth-username" maxlength="320" class="form-control" required="" id="id_auth-username">
+                </div>
+            </div>
+            <div class="form-group ">
+                <label class="col-form-label " for="id_auth-password">Password</label>
+                <div class="">
+                    <input type="password" name="auth-password" autocomplete="current-password" class="form-control" required="" id="id_auth-password">
+                </div>
+            </div>
+            <button type="submit" class="off-screen" hidden=""></button>
+            <a class="small-link pt-0" href="/accounts/password_reset/">forgot password?</a>
+            <div class="field clearfix" id="sign-in">
+              <button type="submit" class="py-2 btn-block btn btn-primary">
+                Continue
+              </button>
+            </div>
+            <input type="hidden" name="csrfmiddlewaretoken" value="MKsb9oePnrNinnOALaTm1z89riZG70EwH3X5TT5Oc1HiK0RUO3pOENsj4QoGHLiE"></form>
+            <form action="/accounts/logout/" method="POST">
+              <input type="hidden" name="csrfmiddlewaretoken" value="MKsb9oePnrNinnOALaTm1z89riZG70EwH3X5TT5Oc1HiK0RUO3pOENsj4QoGHLiE"></form>
+            <div class="vertical-separator mb-3">
+              <span>Or</span>
+            </div>
+            <ul class="list-unstyled">
+                <li class="mb-3">
+                  <a id="sso_login_button" class="btn btn-outline-secondary py-2 d-flex align-items-center justify-content-center" href="/accounts/sso/login/" data-original-title="" title="">
+                    Log in with Single Sign On
+                  </a>
+                </li>
+                <li class="mb-3">
+                <a href="/accounts/login/google-oauth2/?next=/tasks/all/" class="btn btn-outline-secondary py-2 d-flex align-items-center justify-content-center">
+                  <span class="google-icon mr-2"></span>
+                  Continue with Google
+                </a>
+              </li>
+            </ul>
+          </div>
+          <footer class="border-top m-0 px-5 py-0">
+            <a class="small-link pb-2" href="/accounts/signup/?next=/tasks/all/">
+              <span class="text-muted mb-2">Don't have an account?</span> Sign up here
+            </a>
+          </footer>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript">
+      document.onreadystatechange = function () {
+        if(location.search.match(/is_owner=1/) !== null) {
+          $('.modal').modal('show');
+        }
+        if (document.readyState === 'interactive') {
+            $('#sso_login_button').tooltip({
+                html: true,
+                title: 'Login via: <div>Google SSO | Okta | OneLogin | Microsoft ' +
+                    'Azure and more ...</div>'
+            })
+        }
+      }
+    </script>
+    <script type="text/javascript">
+    function loadSentry() {
+        if (typeof Sentry !== 'undefined') {
+            Sentry.init({
+                allowUrls: [/https:\/\/.*/],
+                dsn: 'https://a9a0d4fbc1954a4ab26b6cc297db528e@o4504165743656960.ingest.sentry.io/4504165757485056'
+                , release: '022379543eeef5008e33051bb59080f6b26fca8d0d029f640b3b6eb19383118c17f18668a0e3ca5e182fbe188bc70eb3408918e27172d1989e7e3ac81ecff4f5ab6150855844283a71bdf09f87885aaf366db24756a4a96cf84b3e6a8aed2ee1e45060873eaa4cc1e12ee5875492409d11cbe7d55c0d2fc142727dc89c2132b91f884b68682a18ef5a7db3da4ecfc976ff8c6dd8511a5276f01631a90ee346866169d03f0a6f6266cf2c62d6bff4622168b73c2e65e9f5c3d2b5bfca4ca76b1fc0f3764954b9b2b46b983f199dc1df9a89196f7cff80631934427f217794eb9741f49e4f771c77d1113f402d7dcf6a3579820b3ccf5a1c3d4f047c62606aad66a7201e78826a3bdaafb578a5cb6a831d840330403a0f03808370cdf85db0d006ec7c8460ca9f27973bd019708a001a2f34162f4f307d8b3ed9c62e08900e08768bc485dc47a4518274a48eab3a2d0ac46f75ad45939e010ef6ab3ef01f5193d43f7b9edf7642aa7f9572357acbd873d7e126963ec073f82f7c2b6cbb99a2d0958dd8d3bfa8d8a3ed34bcc2d9fb2a90a5b08f95f865d7b5f63083b77ebbf21035948993cccb64f008a88963153c22d1ed52460dbf0c7617bdd31457adf7a92760842ad9f22c7049bb58ffff43dc18b64e715ddc8bc49fdc1c4f48398cf6c2448ede61d489ee9077b8d701e51d3d1d419e4d1d5e7de96fd929c9e24fc16154ed1fd66f38a6dab3c526f2ca53b4ad4314fb6658f6f02950f37c7cee4cddfa252547fc7e14e6deaffe654726b35068b3fba1fe895d898bc403e53e44'
+                , ignoreErrors: [
+                    'TypeError: Failed to fetch',
+                    'TypeError: NetworkError when attempting to fetch resource.',
+                    'You may only upload image files here',
+                    /^Error 40[0-4] loading /
+                ],
+            });
+        }
+    }
+
+    if (window.addEventListener) {
+        window.addEventListener('load', loadSentry, false);
+    } else if (window.attachEvent) {
+        window.attachEvent('onload', loadSentry);
+    } else {
+        window.onload = loadSentry;
+    }
+</script>
+<script type="text/javascript" src="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/js/vendor/sentry.min.js?v=7.19.0" onerror="reloadResourceFromOrigin(this)" crossorigin="anonymous"></script>
+<script src="https://d1kejwy1bsvw2.cloudfront.net/site_media/static/CACHE/js/output.8a8b2a028814.js" crossorigin="anonymous" onerror="reloadResourceFromOrigin(this)"></script>
+    <script type="text/javascript">
+      $(function() {
+          var real_csrf_token = "<input type='hidden' name='csrfmiddlewaretoken' value='MKsb9oePnrNinnOALaTm1z89riZG70EwH3X5TT5Oc1HiK0RUO3pOENsj4QoGHLiE' />";
+          $('form').append(real_csrf_token);
+      });
+    </script>
+  </body></html>

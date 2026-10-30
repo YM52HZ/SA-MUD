@@ -1,0 +1,80 @@
+<title>(0) Your Turn - AWBW  
+</title>
+<script type="text/javascript">
+let mtDiffStart = "65037";let mtDiffEnd = "-64677";   function move_check(query, url) {
+      var reply = confirm(query);
+      if (reply) {
+         this.location.href = url;
+      }
+   }
+
+</script>
+<li id="login-button" style="padding-left: 15px; padding-right: 15px;">
+                <label id="login-box-button" for="login-box-toggle">Login</label>
+                <input id="login-box-toggle" type="checkbox">
+
+                <div id="login-box">
+                    <div id="login-tab">
+                        <span id="login-err"></span>
+                                                <form class="login-form">
+                            Username <input class="login-input" type="text"><br>
+                            Password <input class="login-input" type="password" maxlength="100">
+                            
+                            <span class="small_text underline pointer login-forgot-password">
+                                Forgot Password?
+                            </span>
+    
+                            <input id="login" type="submit" value="LOG IN">
+                            <hr>
+                        </form>
+    
+                        <p>Don't have an account?</p>
+                        <div id="register"><a href="register.php" style="display: block; width: 100%; height: 100%;"><span style="display:block; text-align: center; padding-top: 4px;">REGISTER</span></a></div>
+    
+                        <div class="login-box-arrow up-arrow"></div>
+
+                    </div>
+
+                    <div id="forgot-password-tab" style="display: none">
+                        <i class="forgot-password-back fas fa-long-arrow-alt-left"></i>
+                        <div class="forgot-password-form login-form">
+                            <span class="forgot-password-desc small_text">Please enter your account name and email address. Instructions on how to reset your password will be sent.</span>
+
+                            Username
+                            <input type="text" class="forgot-password-username login-input">
+
+                            Email
+                            <input type="text" class="forgot-password-email login-input">
+                            <button class="forgot-password-submit">SEND</button>
+                        </div>
+                        <div class="forgot-password-res small_text" style="display: none"></div>
+                    </div>
+                </div>
+            </li>
+<script type="text/javascript">
+
+    var followGameButtons = [].slice.call(document.getElementsByClassName("follow_game")),
+        followGameSymbol = [].slice.call(document.getElementsByClassName("follow_span"));
+
+
+        nFollows = [].slice.call(document.getElementsByClassName("n_follows")),
+        url = "check_following.php"; //This is the page where the data from the AJAX request is retrieved
+    
+    function checkFollows(url, gameId) {
+        const post = $.post(url, {games_id: gameId});
+        return post;
+    }
+
+    function addClick() {
+        for(var i = 0; i < followGameButtons.length; i++) {
+
+            followGameButtons[i].onclick = function() {
+                checkFollows(url, this.id)
+                .done(function(jsonData) { //JSON data is retrieved from the PHP page
+                    const data = JSON.parse(jsonData);
+                });
+            }
+        }
+    }
+
+</script>

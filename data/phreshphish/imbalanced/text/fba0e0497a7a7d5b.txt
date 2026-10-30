@@ -1,0 +1,162 @@
+<title>Time-in-Transit Maps - Quick Delivery with GLS</title>
+<meta property="og:site_name" content="Gls-us.com">
+<meta property="og:url" content="https://www.gls-us.com/parcel/transitmaps">
+<meta property="og:image" content="https://www.gls-us.com/media/images/gls-og-image.jpg">
+<script type="text/javascript" charset="UTF-8" id="tdwebchatscript" src="https://talkdeskchatsdk.talkdeskapp.com/talkdeskchatsdk.js" async=""></script>
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-PJF5DMF"></script>
+<script src="https://unpkg.com/vue@3.2.37/dist/vue.global.prod.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vue-demi@0.13.1/lib/index.iife.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@vuelidate/core@2.0.0-alpha.41/dist/index.iife.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@vuelidate/validators@2.0.0-alpha.29/dist/index.iife.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@vuepic/vue-datepicker@3.2.1/dist/vue-datepicker.iife.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@vuepic/vue-datepicker@3.2.2/dist/main.css">
+<script type="module">
+        const { createApp } = Vue;
+        import sharedApp from '/Content/assets/apps/entrySharedApp.js?v=215';
+        const app = createApp(sharedApp);
+        app.mount('#shared-app');
+    </script>
+<script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PJF5DMF');
+    </script>
+<noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PJF5DMF"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+<script type="text/javascript" src="https://service.force.com/embeddedservice/5.0/esw.min.js"></script>
+<script>
+      var webchat;
+      ((window, document, node, props, configs) => {
+        if (window.TalkdeskChatSDK) {
+          console.error("TalkdeskChatSDK already included");
+          return;
+        }
+        var divContainer = document.createElement("div");
+        divContainer.id = node;
+        document.body.appendChild(divContainer);
+        var src = `https://talkdeskchatsdk.talkdeskapp.com/talkdeskchatsdk.js`;
+        var script = document.createElement("script");
+        var firstScriptTag = document.getElementsByTagName("script")[0];
+        script.type = "text/javascript";
+        script.charset = "UTF-8";
+        script.id = "tdwebchatscript";
+        script.src = src;
+        script.async = true;
+        firstScriptTag.parentNode.insertBefore(script, firstScriptTag);
+        script.onload = () => {
+          webchat = TalkdeskChatSDK(node, props);
+          webchat.init(configs);
+        };
+      })(
+        window,
+        document,
+        "tdWebchat",
+        { touchpointId: "74a9403732d548a6b919734b92fb0f9b", accountId: "", region: "td-us-1" },
+        { enableEmoji: true, enableUserInput: true, styles: {
+                    'avatarBackgroundColor': '#cbe7f2',
+                    'avatarForegroundColor': '#ffffff',
+                    'avatarBorderColor': '#cacaca',
+                    'botBackgroundColor': '#f2f4f5',
+                    'botTextColor': '#000000',
+                    'botBackgroundColor': '#cbe7f2',
+                    'buttonBackgroundColor': '#cacaca',
+                    'buttonHoverBackgroundColor': '#cacaca',
+                    'buttonTextColor': '#005cde',
+                    'carouselTextColor': '#475059',
+                    'chatIcon': 'https://www.gls-us.com/getmedia/fcd9dcf2-03f0-4f77-a881-d1eff5fb82b4/WebChatTriggerIcon.png',
+                    'chatThemeColor': '#061ab1',
+                    'chatHoverThemeColor': '#051698',
+                    'chatPlaceholder': 'Type a message...',
+                    'chatTitle': 'GLS Chat',
+                    'chatTitleTextColor': '#ffffff',
+                    'chatTitleIcon': 'https://www.gls-us.com/getmedia/0b6d2769-84ce-4507-8e8a-e24fa8dc5031/GLSdotTinyForChat.png',
+                    'chatSubtitle': 'Customer Support',
+                    'chatSubtitleTextColor': '#ffffff',
+                    'userBackgroundColor': '#f3c8d4',
+                    'userTextColor': '#000000',
+                    'welcomeMessageTitleColor': '#000000',
+                    'welcomeMessageContentColor': '#000000',
+
+                    'welcomeMessageBackgroundColor': '#ffd10d',
+                    'welcomeMessageContentFontFamily': 'Arial',
+                    'welcomeMessageTitleFontFamily': 'Arial',
+                    'chatThemeMainFont': 'Arial',
+                    'chatDialogBoxIconColor': '#061ab1',
+                    'chatDialogBoxFontFamily': 'Arial',
+                    'chatDialogBoxFontColor': '#ffffff',
+                    'chatConfirmButtonFontFamily': 'Arial',
+                    'chatConfirmButtonFontColor': '#ffffff',
+                    'chatConfirmButtonBackgroundColor': '#061ab1',
+                    'chatCancelButtonFontFamily': 'Arial',
+                    'chatCancelButtonFontColor': '#000000',
+                    'chatCancelButtonBackgroundColor': '#ffffff',
+                    'startChatButtonBackgroundColor': '#061ab1',
+                    'startChatButtonHoverBackgroundColor': '#051698',
+                    'chatThemeMainFont': 'Arial',
+                    'customMessageNoBubbleFontFamily': 'Arial',
+                    'customMessageFontFamily': 'Arial',
+                    'customFieldLabelFontFamily': 'Arial',
+                    'customFieldInputFontFamily': 'Arial',
+                    'customDropdownLabelFontFamily': 'Arial',
+                    'customDropdownInputFontFamily': 'Arial',
+                    'customButtonFontFamily': 'Arial',
+                    'chatDialogBoxFontFamily': 'Arial',
+                    'chatConfirmButtonFontFamily': 'Arial',
+                    'chatCancelButtonFontFamily': 'Arial',
+                    'chatTitleIconHeight': '29',
+                    'chatTitleIconWidth': '64',
+                    'triggerButtonHeight': '150',
+                    'triggerButtonWidth': '150',
+                    'triggerButtonPositionRight': '300',
+          }
+		}
+      );
+    </script><div id="tdWebchat"></div>
+<a href="https://tracking.carrierlogistics.com/scripts/dcha.pol/facts">MVE Portal</a>
+<a href="/create-account" class="button margin-bottom-0">Open an account</a>
+<a href="/register-user" class="button">Register</a>
+<a href="/login">Parcel</a>
+<a href="https://tracking.carrierlogistics.com/scripts/dcha.pol/facts" target="_blank" rel="noopener noreferrer">Legacy LTL (MVE)</a>
+<a href="/parcel/calculate-rates-times">Calculate Rates and Times</a>
+<a href="/parcel/transitmaps">Time-in-transit Maps</a>
+<a href="/parcel/locate-a-drop-box">Find a Drop-Box Near You!</a>
+<a href="/parcel/international-shipping">International Parcel Shipping</a>
+<a href="/parcel/parcel-shop-landing-page">Parcel Shop</a>
+<a href="/parcel/pickup-options">Flexible Pickup Options</a>
+<a href="/integrations/desktopshipper">ShipWise</a>
+<a href="/integrations/technology">Integration Partners</a>
+<a href="/track-and-trace">Tracking</a>
+<a href="/careers">Careers</a>
+<a href="/about-us/compliance">Compliance</a>
+<a href="/about-us/the-green-initiative">Environmental Sustainability</a>
+<a href="/about-us/embrace-diversity-building-equity-and-inclusion-together">Our Commitment to Diversity and Inclusion</a>
+<a href="/about-us/business-opportunities">Business Opportunities</a>
+<a href="/about-us/news">News</a>
+<a href="/about-us/security-advice">Security Advice</a>
+<a href="/about-us/upcoming-events">Upcoming Events</a>
+<a href="/support/billing">Billing</a>
+<a href="/support/contact-us">Contact us</a>
+<a href="/support/days-of-service">Days of Service</a>
+<a href="/support/expresspay">Express Pay</a>
+<a href="/support/knowledge-center">Knowledge Center</a>
+<a href="/login">Parcel/Freight</a>
+<a href="https://tracking.carrierlogistics.com/scripts/dcha.pol/facts" target="_blank">LTL</a>
+<input type="hidden" id="ipAddress" value="192.168.250.8">
+<form id="timeInTransitForm"><div class="widget__tracking-rail__form"><p class="h3 margin-bottom-2">Discover how quickly we deliver</p><div class="widget-tracker__field-wrapper large-padding-left-2 large-padding-right-2 padding-bottom-1"><div class="widget-tracker__field-group"><label for="drop-box-to-zip-code"><input placeholder="Zip Code" type="text" id="drop-box-to-zip-code" class="widget-tracker__field" maxlength="5"></label><input type="submit" class="widget-tracker__button" value="Submit"></div></div></div></form>
+<img src="https://www.gls-us.com/getmedia/fcd9dcf2-03f0-4f77-a881-d1eff5fb82b4/WebChatTriggerIcon.png" alt="chatIcon">
+<img src="https://www.gls-us.com/getmedia/0b6d2769-84ce-4507-8e8a-e24fa8dc5031/GLSdotTinyForChat.png" alt="chatTitleIcon">
+<img src="/content/assets/images/logo-primary.svg" alt="General Logistics Systems US, Inc. (GLS)">
+<img src="/content/assets/images/logo-primary.svg" alt="General Logistics Systems US, Inc. (GLS)">
+<img src="/content/assets/images/logo.svg" alt="General Logistics Systems US, Inc. (GLS)">
+<img src="/content/assets/images/icon-user-login.svg" alt="User icon" height="30" width="30">
+<a href="/getmedia/59f15ca9-3d74-4471-8bc7-fa8b355d17ff/Parcel-Tariff.pdf" target="_self">GLS Parcel Tariff</a>
+<a href="/privacy-policy" target="_self"> Privacy Policy</a>
+<a href="/terms-of-use" target="_self">Terms of Use</a>
+<a href="https://optout.aboutads.info/?c=2&amp;lang=EN" target="_target" rel="noopener noreferrer">Do Not Sell My Personal Info</a>

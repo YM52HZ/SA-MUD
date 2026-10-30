@@ -1,0 +1,112 @@
+<title>RSM Intime Login</title>
+<img alt="Logo" class="img-responsive" src="/local/loginLogo">
+<form method="post" label="signon" id="signon" name="signon" action="/login/authenticate" role="form" style="display: block;" autocomplete="off">
+    <input type="text" id="j_username" name="username" tabindex="1" class="form-control" placeholder="Username" value="" autocomplete="off">
+    <input type="password" id="j_password" name="password" value="" tabindex="2" class="form-control" placeholder="Password" autocomplete="off" style="display: none;">
+    <input type="text" id="mfaCode" name="mfaCode" value="" tabindex="3" class="form-control" placeholder="Authentication Code" autocomplete="new-password" style="display:none">
+    <button class="btn btn-success btn-block " type="button" name="submit_username" id="submit_username" tabindex="2">
+        <span>Next</span>
+    </button>
+    <button type="submit" name="login-submit" id="login-submit" tabindex="5" class="btn btn-success btn-block " onclick="showSpinner()" style="display:none"><span id="loginValue">Log In</span>
+        <div id="loginSpinner" class="spinner2" style="display: none;">
+            <div class="bounce1"></div>
+            <div class="bounce2"></div>
+            <div class="bounce3"></div>
+        </div>
+    </button>
+    <input type="hidden" id="timeZone" name="timeZone" value="America/Denver">
+</form>
+<a id="sendSMS-link" href="#" onclick="sendSMS()">Send Authentication SMS</a>
+<p class="pull-right" style="margin-top: 2%;">Forgotten <a href="/authentication/forgot">Password?</a></p>
+<script type="text/javascript">
+    var currentPage = "username";
+    var username = jQuery("#j_username");
+    var tz = jstz.determine() || 'UTC';
+    document.getElementById('timeZone').value=tz.name();
+    $('#signon').on('keypress', function(event) {
+        if (event.keyCode === 13) {
+            if (currentPage === "username") {
+                event.preventDefault();
+                onUsernameChange();
+                return false;
+            }
+        }
+    });
+    jQuery("#notMeLink").click(function() {
+        backToUsername();
+    });
+    function showSpinner() {
+        jQuery("#loginValue").hide();
+        jQuery("#loginSpinner").show();
+    }
+    jQuery('#mfaCode').on("input", function() {
+        this.value = this.value.replace(/\D/g, '');
+    });
+    jQuery(function() {
+        jQuery("#submit_username").click(function () {
+            onUsernameChange();
+        });
+    });
+    function onUsernameChange(){
+        if (username.val()) {
+            currentPage="auth";
+            jQuery("#theUser").text("Welcome " +username.val());
+            jQuery("#notMe").show('slow', 'swing')
+            checkLoginFlow();
+        }
+    }
+    function backToUsername() {
+        currentPage="username";
+        jQuery("#notMe").hide('fast', 'swing')
+        jQuery("#password-group").hide('fast', 'swing')
+        jQuery("#jpassword").hide()
+        jQuery("#login-submit").hide('fast', 'swing');
+        jQuery("#sendSMS-panel").hide('fast', 'swing');
+        jQuery("#mfaCode").hide('fast', 'swing');
+        jQuery("#theUser").text("Log in to InTime");
+        username.val("");
+        jQuery("#username-group").show('slow', 'swing');
+        jQuery("#submit_username").show('slow', 'swing')
+    }
+    function checkLoginFlow(){
+        jQuery("#username-group").hide();
+        jQuery.get( "/authentication/checkLoginFlow", { username: username.val() } )
+            .done(function( data ) {
+                console.log(data);
+                if (data.redirecturl) {
+                    jQuery("#j_password").prop('disabled', true).prop("readonly", true);
+                    jQuery("#submit_username").prop('disabled', true).text("Signing In With Your Provider");
+                    window.location.assign(data.redirecturl);
+                } else {
+                    jQuery("#submit_username").hide();
+                    jQuery("#login-submit").show();
+                    jQuery("#password-group").show('fast', 'swing');
+                    jQuery("#j_password").show().focus();
+                    if (data.usesMFA) {
+                        jQuery("#mfaCode").show('fast', 'swing');
+                    } else {
+                        jQuery("#mfaCode").hide('fast', 'swing');
+                    }
+                    if (data.usesSMS) {
+                        jQuery("#sendSMS-panel").show('fast', 'swing');
+                    } else {
+                        jQuery("#sendSMS-panel").hide('fast', 'swing');
+                    }
+                }
+            });
+    }
+    function sendSMS(){
+        var sendSMSLink = $('#sendSMS-link');
+        if(sendSMSLink.hasClass("disabled")) {
+            return;
+        }
+        sendSMSLink.addClass("disabled");
+        jQuery.get( "/authentication/sendSms", { username: username.val() } )
+            .done(function( data ) {
+                $('#sendSMS-status').empty().prepend('<span style="font-style: italic; color: dimgrey; font-size: 9pt">Please check your phone for a text message.</span>').slideDown();
+                setTimeout(() => {
+                    sendSMSLink.removeClass("disabled");
+                }, 1000 * 30);
+            });
+    }
+</script>

@@ -1,0 +1,174 @@
+<title>
+	
+    EEOC Portal - Forgot Password
+
+</title>
+<form method="post" action="./forgotpassword.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="uxRadScriptManager_TSM" id="uxRadScriptManager_TSM" value=";;System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35:en-US:d20f15a2-81e5-4f24-80b9-9fe501a4ce09:ea597d4b:b25378d2;Telerik.Web.UI, Version=2020.3.915.45, Culture=neutral, PublicKeyToken=121fae78165ba3d4:en-US:b87b3d5b-f055-4852-bdaf-fef1991116e3:16e4e7cd:33715776:f7645509:24ee1bba:c128760b:874f8ea2:4877f69a:19620875:b2e06756:92fe8ea0:fa31b949:f46195d3:490a9d4e:bd8f85e4">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTExMTc4NDcyNQ8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgJmD2QWAgIBD2QWCgIBDzwrAAQBAA8WCB4XRW5hYmxlQWpheFNraW5SZW5kZXJpbmdoHhxFbmFibGVFbWJlZGRlZEJhc2VTdHlsZXNoZWV0Zx4SUmVzb2x2ZWRSZW5kZXJNb2RlCylyVGVsZXJpay5XZWIuVUkuUmVuZGVyTW9kZSwgVGVsZXJpay5XZWIuVUksIFZlcnNpb249MjAyMC4zLjkxNS40NSwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj0xMjFmYWU3ODE2NWJhM2Q0AR4VRW5hYmxlRW1iZWRkZWRTY3JpcHRzZ2RkAgIPPCsABAEADxYIHwFoHwJnHwMLKwQBHwRnZGQCAw8UKwACPCsABAEADxYIHwMLKwQBHwRnHwJnHwFoZGRkAgQPPCsABAEADxYIHwFoHwJnHwMLKwQBHwRnZGQCDw9kFgZmD2QWCAIDDw9kFgIeCm9uS2V5UHJlc3MFHHJldHVybiBmbl9DaGtFbWFpbCgnZGV0YWlsJylkAgcPD2QWAh8FBRxyZXR1cm4gZm5fQ2hrRW1haWwoJ2RldGFpbCcpZAILDw9kFgIfBQUccmV0dXJuIGZuX0Noa0VtYWlsKCdkZXRhaWwnKWQCFQ8PZBYCHwUFG3JldHVybiBmbl9DaGtFbWFpbCgnZW1haWwnKWQCAQ8WAh4HVmlzaWJsZWhkAgIPFgIfBmhkGAEFHl9fQ29udHJvbHNSZXF1aXJlUG9zdEJhY2tLZXlfXxYFBRhjdGwwMCR1eFJhZFdpbmRvd01hbmFnZXIFFmN0bDAwJHV4UmFkTWVzc2FnZUJveDEFF2N0bDAwJFJhZFdpbmRvd01hbmFnZXIxBRljdGwwMCR1eFJhZFdpbmRvd01hbmFnZXIxBSdjdGwwMCRQbGFjZUhvbGRlclBhZ2VNYWluJGNoa1VzaW5nRW1haWwF66iQJPdvvmeaeO1wrmr7wYcABoQvAdyrYqorG92k7w==">
+</div>
+<input name="ctl00$PlaceHolderPageMain$txtFname" type="text" id="PlaceHolderPageMain_txtFname" onkeypress="return fn_ChkEmail('detail')" style="height:30px;width:190px;">
+<input name="ctl00$PlaceHolderPageMain$txtLastName" type="text" id="PlaceHolderPageMain_txtLastName" onkeypress="return fn_ChkEmail('detail')" style="height:30px;width:190px;">
+<input name="ctl00$PlaceHolderPageMain$txtZip" type="text" id="PlaceHolderPageMain_txtZip" onkeypress="return fn_ChkEmail('detail')" style="height:30px;width:190px;">
+<input name="ctl00$PlaceHolderPageMain$txtEmail" type="text" id="PlaceHolderPageMain_txtEmail" onkeypress="return fn_ChkEmail('email')" style="height:30px;width:190px;">
+<input type="submit" name="ctl00$PlaceHolderPageMain$btnSubmit" value="Next" onclick="return fn_ValidateInput();" id="PlaceHolderPageMain_btnSubmit" class="next" style="height:30px;width:80px;">
+<input type="submit" name="ctl00$PlaceHolderPageMain$btnReset" value="Clear" onclick="return fn_Reset();" id="PlaceHolderPageMain_btnReset" class="but" align="" style="height:30px;width:80px;">
+<input type="submit" name="ctl00$PlaceHolderPageMain$btnCancel" value="Cancel" onclick="return fn_CancelDetails();" id="PlaceHolderPageMain_btnCancel" class="but" align="" style="height:30px;width:80px;">
+<script>
+            var curr_view = '';
+            var prev_view = '';
+            var partNum = '';
+            var formName = '';
+            var addParts = false;
+            var removeParts;
+            var defaultFormParts = $('#form-parts').html();
+
+            function renderParts() {
+                var iFrameDOM = null;
+                try { iFrameDOM = $('iframe').contents(); } catch(ex) {  }
+
+                if ($('#Iframe1').length) {
+                    addParts = true;
+                    getFormName();
+                    curr_view = iFrameDOM.find('.view.resp-view')[0].id;
+                    removeParts = { 'Federal Online Inquiry': '', 'Federal Charge Details': '' };
+                    if (removeParts[formName] == curr_view || curr_view == 'Question_1' || curr_view == 'CancelViewFederal' || removeParts[formName] == '' || (formName == 'EEOC Screening Res' && /Federal/.test(curr_view))) {
+                        addParts = false;
+                    } 
+                }
+
+                if (addParts && $(window).width() >= 768) {
+                    $('#form-parts').html(defaultFormParts);
+                    if (curr_view == 'Schedule' && formName == 'Online Inquiry Res') {
+                        partNum = '3';
+                    } 
+                    $('#form-parts').css('display', 'flex');
+                    $('.form-part.form-part-' + partNum).css('background-color', '#407AE5');
+                    if (partNum == '1') {
+                        $('#form-parts-start').css({ 'border-top-color': '#407AE5', 'border-left-color': '#407AE5', 'border-bottom-color': '#407AE5' });
+                    }
+                    $('.arrow-left.form-part-' + partNum).css('border-left-color', '#407AE5');
+                    $('.arrow-right.form-part-' + partNum).css({ 'border-top-color': '#407AE5', 'border-bottom-color': '#407AE5' });
+                } else {
+                    $('#form-parts').css('display', 'none');
+                }
+            }
+
+            function adjust_frame() {
+                var height = 0;
+                var iFrameDOM = $('iframe').contents();
+
+                $("#footer > div").each(function () {
+                    height += parseInt($(this).css('height'));
+                });
+
+                $('body').css('margin-bottom', height);
+                $('#footer').css('height', height);
+                $('footer').css('height', height);
+                
+                renderParts();
+
+                if (/NewEditForm.aspx.*templateId/.test(window.location.href)) {
+                    var prog_width = parseInt(iFrameDOM.find('.progress-bar').css('width'));
+                    var screen_width = window.innerWidth || document.documentElement.clientWidth || document.body.clientWidth;
+                    if (screen_width < 767) {
+                        iFrameDOM.find('.progress-bar').css('height', prog_width * .1);
+                    } else {
+                        iFrameDOM.find('.progress-bar').css('height', prog_width * .07);
+                    }
+                    iFrameDOM.find('.progress-container').css('max-width', iFrameDOM.find('.progress-bar').css('max-width'));
+
+                    iFrameDOM.find('.form-indent').removeClass('col col-1');
+
+                    var form_height = iFrameDOM.find('body form').css('height');
+                    $('.iframe-container').css('height', form_height);
+                    $('iframe').css('height', form_height);
+                    iFrameDOM.find('body').css('height', form_height);
+                    iFrameDOM.find('html').css('height', form_height);
+
+                    if (curr_view != prev_view) {
+                        window.scrollTo(0, 0);
+                        prev_view = curr_view;
+                        addParts = true;
+                    }
+
+                    if (iFrameDOM.find('.view.resp-view')[0].id == 'Question_3') {
+                        iFrameDOM.find('.col.col-11.col-md-11.col-xl-11 a').each(function () {
+                            if ($(this).html() == '(i)') {
+                                $(this).html(' <img src="Images/info_icon.png" style="height: 1em;">')
+                            }
+                        });
+                    }
+
+                    var buttonRow = iFrameDOM.find('.button-row');
+                    var backButton = false;
+                    if (buttonRow.length) {
+                        var temp = 6
+                        iFrameDOM.find(".button-row > div").each(function () {
+                            if ($(this).children('button').length == 0) {
+                                $(this).css('display', 'none');
+                            } else {
+                                temp--;
+                                if ($(this).children('button').text() == "Next") {
+                                    if (backButton) {
+                                        $(this).addClass("order-first order-second");
+                                    } else {
+                                        $(this).addClass("order-first order-md-2");
+                                    }
+                                }
+                                if ($(this).children('button').text() == "Back") {
+                                    $(this).addClass("order-last");
+                                    backButton = true;
+                                }
+                            }
+                        });
+
+                        for (var i = 0; i < temp; i++) {
+                            buttonRow.prepend('<div class="none-lg col-xl-1 order-lg-space-first"></div>');
+                            buttonRow.append('<div class="none-lg col-xl-1 order-lg-space-last"></div>');
+                        }
+                    }
+                }
+            }
+            if (/NewEditForm.aspx.*templateId/.test(window.location.href)) {
+                $(window).bind("load", function () {
+                    var iFrameDOM = $('iframe').contents();
+
+                    $('.iframe-container').css('height', iFrameDOM.find('html').css('height'));
+                    $('iframe').css('height', iFrameDOM.find('html').css('height'));
+                    $('iframe').attr('scrolling', 'no');
+                });
+
+                $(window).resize(adjust_frame);
+            }
+
+            function onLoad() {
+                var height = $('#footer').css('height')
+                $('body').css('margin-bottom', height);
+                $('footer').css('height', height);
+            }
+
+            $(window).bind("load", function () {
+                onLoad();
+                renderParts();
+            });
+        </script>
+<script type="text/javascript">
+//<![CDATA[
+window.__TsmHiddenField = $get('uxRadScriptManager_TSM');Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"_dockMode":false,"behaviors":36,"clientStateFieldID":"ctl00_uxRadWindowManager_ClientState","formID":"form1","iconUrl":"","minimizeIconUrl":"","modal":true,"name":"uxRadWindowManager","reloadOnShow":true,"showContentDuringLoad":false,"skin":"Default","visibleStatusbar":false}, null, null, $get("ctl00_uxRadWindowManager"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"_dockMode":false,"behaviors":32,"clientStateFieldID":"ctl00_uxRadMessageBox1_ClientState","formID":"form1","iconUrl":"","minimizeIconUrl":"","modal":true,"name":"uxRadMessageBox1","showContentDuringLoad":false,"skin":"Default","title":"Privacy Act Statement","visibleStatusbar":false}, null, null, $get("ctl00_uxRadMessageBox1"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindowManager, {"clientStateFieldID":"ctl00_RadWindowManager1_ClientState","formID":"form1","iconUrl":"","minimizeIconUrl":"","name":"RadWindowManager1","skin":"Default","windowControls":"[]"}, null, null, $get("ctl00_RadWindowManager1"));
+});
+Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadWindow, {"_dockMode":false,"behaviors":36,"clientStateFieldID":"ctl00_uxRadWindowManager1_ClientState","formID":"form1","iconUrl":"","minimizeIconUrl":"","modal":true,"name":"uxRadWindowManager1","reloadOnShow":true,"showContentDuringLoad":false,"skin":"Default","visibleStatusbar":false}, null, null, $get("ctl00_RadWindowManager1"));
+});
+//]]>
+</script>

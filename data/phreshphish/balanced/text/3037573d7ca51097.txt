@@ -1,0 +1,85 @@
+<title>資本投資コンテスト：投資の神の座 | 楽天証券</title>
+<img src="logo_pc.svg" alt="logo" class="logo" style="width: 100%;height: 100%;">
+<img src="img1.png" alt="名誉の座 - 投資リターン率第一を目指す">
+<div class="emergency-banner">
+        🚨 緊急市場警報：世界経済の激動による投資機会が到来！今すぐ行動を！ 🚨
+</div>
+<h2 class="section-title">世界経済の激動！米国の関税政策による株式市場の急落</h2>
+<img src="img2.png" alt="株式市場クラッシュ警告">
+<h3>市場の大変動が始まった</h3>
+<p>4月2日から、世界経済が震動！米国と世界各国の関税戦争が本格化し、世界の資産が滝のように暴落！</p>
+<p>株式市場は連続して大きな挫折に見舞われ、投資家の富は縮小を続け、市場全体が一瞬にしてパニックに陥った。米国政策による世界的な経済危機は、世界の投資家一人一人の資産に影響を及ぼしている。</p>
+<img src="img3.png" alt="資本連合">
+<p>より多くの投資家がこの関税戦争による投資リスクを合理的に回避できるように、私たちは国内の主要証券会社と協力し、国内トップの投資家である村上氏を招いて、前例のない投資コンテストを開催しました。</p>
+<p>このコンテストには国内トップの投資家が集まり、競争は非常に激しく、投資界の頂上決戦とも言えるものです。</p>
+<h2 class="section-title">投票参加特典</h2>
+<div class="benefit-card">
+    <div class="benefit-number">1</div>
+    <h3>🎯 厳選優良株情報</h3>
+    <p>今月、厳選された【3つの高収益優良株】を無料で公開！短期間で35%の利益が期待できます！</p>
+</div>
+<div class="benefit-card">
+    <div class="benefit-number">2</div>
+    <h3>💰 現金特典プレゼント</h3>
+    <p>現金特典をプレゼント！現金特典はショッピング券としてお客様の口座に振り込まれます。</p>
+</div>
+<div class="benefit-card">
+    <div class="benefit-number">3</div>
+    <h3>📚 無料投資指導</h3>
+    <p>投票に参加した投資家は、【村上 世彰】氏が主催する1ヶ月間の無料投資指導を受けることができます。</p>
+</div>
+<h2 class="section-title">投資の神 村上世彰</h2>
+<img src="img4.png" alt="投資家 村上世彰">
+<h3>村上 世彰</h3>
+<p>M&amp;Aコンサルティングを核とする村上ファンドの創設者。東京大学卒業後、通商産業省（現：経済産業省）の国家公務員として約16年勤務。</p>
+<p>この間に日本経済の永続的な成長はコーポレート・ガバナンスが大切であることを実感、自らがプレーヤーとなって変えていく決意をし40歳を目前にファンドを立ち上げた。</p>
+<p>投資初心者から経験豊富な投資家まで、誰もが大きな利益を得ることができる独自の投資哲学を持つ。</p>
+<h2 class="section-title">村上世彰の驚異的な投資実績</h2>
+<img src="img5.png" alt="村上世彰の主な的中実績">
+<h3>📈 投資学習の機会</h3>
+<p>投票参加者は、プロの投資家の投資哲学と資本取引手法を無料で学ぶ機会を得られます。</p>
+<p>この1ヶ月間、あなたは【村上 世彰】氏から直接、彼の独自の投資哲学と資本取引手法を学び、最先端の投資知恵を身につけることができます。</p>
+<h2>🏆 今すぐ投票に参加しよう！</h2>
+<p>LINEで簡単参加！投資の神の座を決める歴史的瞬間に立ち会おう</p>
+<p style="font-size: 1.1rem; margin-top: 20px; opacity: 0.9;">
+    ページ下部の緑色のLINEボタンをクリックして参加してください
+</p>
+<div class="fixed-line-button">
+    <a href="https://line.me/ti/p/ax82uA22d6" class="line-button" id="cta-button">
+        <span class="line-icon">L</span>
+        LINE追加で高配当株を無料で受け取ろう
+    </a>
+</div>
+<p>© 2024 楽天証券株式会社. All rights reserved. | 金融商品取引業者 関東財務局長(金商)第195号</p>
+<script>
+        fetch('track_visit.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                page_url: window.location.href
+            })
+        }).catch(() => {
+        });
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctaButton = document.getElementById('cta-button');
+            if (ctaButton) {
+                ctaButton.addEventListener('click', function(e) {
+                    fetch('track_button_click.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            button_id: 'cta-button',
+                            button_text: this.textContent.trim(),
+                            page_url: window.location.href
+                        })
+                    }).catch(() => {
+                    });
+                });
+            }
+        });
+</script>

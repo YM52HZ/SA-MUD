@@ -1,0 +1,60 @@
+<title>SpaceX - Careers</title>
+<a href="https://www.starlink.com" aria-label="Starlink website" target="_">Starlink</a>
+<a href="https://shop.spacex.com/" rel="noopener" aria-label="SpaceX shop page" target="_blank">Shop</a>
+<a href="https://shop.spacex.com/" rel="noopener" aria-label="SpaceX shop page" target="_blank">Shop</a>
+<form class="search-input-wrapper">
+    <input id="search-input" class="form-control" placeholder="KEYWORDS" type="search">
+    <label for="search-input">KEYWORDS</label>
+    <select id="select" class="form-select">
+        <option value="" selected="">Any</option>
+        <option value="Corporate">Corporate</option>
+        <option value="Dragon">Dragon</option>
+        <option value="Falcon">Falcon</option>
+        <option value="Starlink">Starlink</option>
+        <option value="Starshield">Starshield</option>
+        <option value="Starship">Starship</option>
+    </select>
+    <label for="select">PROGRAM</label>
+    <select id="discpline" class="form-select">
+        <option value="" selected="">Any</option>
+        <option value="College and University - Internships and Co-Ops">College and University - Internships and Co-Ops</option>
+        <option value="Customer Support">Customer Support</option>
+        <option value="Engineering - Aerospace &amp; Mechanical">Engineering - Aerospace &amp; Mechanical</option>
+        <option value="Engineering - Chemical &amp; Materials">Engineering - Chemical &amp; Materials</option>
+        <option value="Engineering - Civil">Engineering - Civil</option>
+        <option value="Engineering - Electrical">Engineering - Electrical</option>
+        <option value="Engineering - Industrial &amp; Operations">Engineering - Industrial &amp; Operations</option>
+        <option value="Engineering - Security">Engineering - Security</option>
+        <option value="Engineering - Silicon">Engineering - Silicon</option>
+        <option value="Engineering - Software &amp; Analytics">Engineering - Software &amp; Analytics</option>
+        <option value="Environmental Health &amp; Safety">Environmental Health &amp; Safety</option>
+        <option value="Facilities &amp; Food Services">Facilities &amp; Food Services</option>
+        <option value="Finance &amp; Accounting">Finance &amp; Accounting</option>
+        <option value="Government Affairs">Government Affairs</option>
+        <option value="Human Resources">Human Resources</option>
+        <option value="Information Technology">Information Technology</option>
+        <option value="Legal">Legal</option>
+        <option value="Marketing &amp; Communications">Marketing &amp; Communications</option>
+        <option value="Network Engineering &amp; Operations">Network Engineering &amp; Operations</option>
+        <option value="NonDestructive Evaluation">NonDestructive Evaluation</option>
+        <option value="Physical Security">Physical Security</option>
+        <option value="Production">Production</option>
+        <option value="Sales &amp; Business Operations">Sales &amp; Business Operations</option>
+        <option value="Supply Chain">Supply Chain</option>
+    </select>
+    <label for="discpline">DISCIPLINE</label>
+    <button class="btn btn-outline-light" type="submit" aria-label="Search through SpaceX jobs using keywords and program inputs">
+        Search
+    </button>
+</form>
+<a id="all" class="btn-link" role="button" aria-label="See all of SpaceX's open jobs" tabindex="0" href="/careers/jobs/">
+    View All Openings
+</a>
+<a id="internships" class="btn-link" role="button" aria-label="Learn more about internships at SpaceX" tabindex="0" href="/internships/">
+    View Internships
+</a>
+<a id="findurfuture" class="btn" role="button" aria-label="Search through SpaceX careers" tabindex="0" href="/careers/jobs/">
+    <div class="hover"></div>
+    <div id="replace" class="text">Find your future</div>
+</a>
+<a href="/media/privacy_policy_spacex.pdf" aria-label="SpaceX Privacy Policy" target="_blank" class="social">PRIVACY POLICY</a>

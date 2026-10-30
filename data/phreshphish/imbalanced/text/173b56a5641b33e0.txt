@@ -1,0 +1,12 @@
+<title>VanillaSoft</title>
+<button onclick="notification.hide(); notifyCloseButtonFunction()" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide('errorTemplate'); #=notifyCloseButtonFunction;" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide(); #=notifyYesButtonFunction#" class="notificationButton notificationButtonBlue notifyButton">#=notifyYesButtonName#</button>
+<button onclick="notification.hide(); #=notifyNoButtonFunction#" class="notificationButton notificationButtonGray notifyButton">#=notifyNoButtonName#</button>
+<button onclick="notification.hide(); notifyCloseButtonFunction()" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide(); #=notifyCloseButtonFunction#" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide(); notifyCloseButtonFunction()" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide(); #=notifyCloseButtonFunction#" class="notificationButton notificationButtonGray notifyButton">Close</button>
+<button onclick="notification.hide(); #=notifyYesButtonFunction#" class="notificationButton notificationButtonGray notifyButton">#=notifyYesButtonName#</button>
+<img src="/web/images/notification/success-icon.png" alt="" role="presentation"/> 
+<img src="/web/images/notification/close-button.svg" alt="" role="presentation" style="padding-top: 10px; padding-right:10px;" width="15" height="15"/>

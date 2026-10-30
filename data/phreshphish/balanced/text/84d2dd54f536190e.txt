@@ -1,0 +1,118 @@
+<title>PROFILO 24.08.1</title>
+<script type="text/javascript">
+			var browser_title = 'PROFILO 24.08.1';
+		</script>
+<form action="index.php" method="post" name="DetailView" id="form"> 			
+	<input type="hidden" name="__csrf_token" value="sid:029b233aa3ab2813060c1af1634cc50c9b788823,1754203856;ip:8c9840e4fbdb1bc91ff9cd6d150aa1d0c5b5dccb,1754203856"> 			
+	<input type="hidden" name="module" value="Users">
+	<input type="hidden" name="action" value="Authenticate">
+	<input type="hidden" name="return_module" value="Users">
+	<input type="hidden" name="return_action" value="Login">
+	<input type="hidden" name="free_params" value=""> 			
+	<input type="hidden" name="redirect_url" id="redirect_url" value="https://profilocrm.buffetti.it/501805/index.php">             
+	<div class="row logoContainer">
+		<div class="col-xs-12 text-center">
+			<img src="themes/logos/custom/login.jpg">
+		</div>
+	</div>
+
+	<div class="row">
+		<div class="col-xs-10 col-xs-offset-1">
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="form-group inputContainer">
+						<input id="login_user_name" class="form-control" type="text" name="user_name" value="" autofocus="" required="true">
+						<label for="login_user_name">Nome Utente</label>
+						<i class="vteicon nohover">person</i>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="form-group inputContainer">
+						<input id="login_password" class="form-control" type="password" name="user_password" value="" required="true" autocomplete="new-password">
+						<label for="login_password">Password</label>
+						<i class="vteicon nohover">lock</i>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="form-group inputContainer">
+						<input type="submit" class="btn btn-lg btn-raised btn-primary" name="Login" value="Login">
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-xs-12">
+					<div class="form-group text-center recoverContainer">
+						<a href="hub/rpwd.php">Hai dimenticato la password?</a> 							
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</form>
+<script type="text/javascript">
+         
+	jQuery(document).ready(function () {
+		
+		// crmv@285987
+		// propagate the initial url, so after login the user can be redirected
+		jQuery("#redirect_url").val(document.URL); // crmv@287110
+		
+		// if the user logs in in other tabs, reload this one automatically
+		VTELocalStorage.enablePropagation("userlogged", function(event) {
+			if (event.newValue == '1') {
+				location.reload();
+			}
+		});
+		// crmv@285987e
+		
+		if (jQuery('#mask_login').length > 0) {
+			jQuery('#mask_login input').keypress(function (e) {
+				if (e.keyCode == 13) {
+					SessionValidator.doLogin();
+				}
+			});
+		}
+
+		setTimeout(function () {
+			jQuery('.loginBox').removeClass('boxHidden');
+			if (jQuery('#mask_login').length > 0) {
+				jQuery('#mask_login input').first().focus();
+			}
+		}, 700);
+
+		if (jQuery('#loginBackground').length > 0) {
+			jQuery('html, body').addClass('main-login');
+			Theme.checkLoginPageBackgroundImage();
+		}
+	});
+    
+</script>
+<div id="vte_footer"><table border="0" cellspacing="0" width="100%" style="padding:0px 5px 0px 5px; clear:both; font-size:75%;"><tbody><tr><td align="left" width="33%"><span style="color: #fe0000;">PROFILO 24.08.1</span></td><td align="right" width="33%"><span style="color: #fe0000;">© 2008-2025  <a href="http://www.dylog.it" target="_blank" rel="noopener noreferrer">dylog.it</a></span><span style="color: #255a9b;"> | <a href="javascript:openCopyrightPopup()">Licenza</a></span></td></tr></tbody></table></div> 
+<script language="javascript">
+		function LogOut(e)
+		{
+			var nav4 = window.Event ? true : false;
+			var iX,iY;
+			if (nav4)
+			{
+				iX = e.pageX;
+				iY = e.pageY;
+			}
+			else
+			{
+				iX = event.clientX + document.body.scrollLeft;
+				iY = event.clientY + document.body.scrollTop;
+
+			}
+			if (iX <= 30 && iY < 0 )
+			{
+				w=window.open("index.php?action=Logout&module=Users");
+				w.close();
+			}
+		}
+	//window.onunload=LogOut
+	</script>

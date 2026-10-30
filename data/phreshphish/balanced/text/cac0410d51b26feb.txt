@@ -1,0 +1,57 @@
+<html dir="ltr" lang="en"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=1">
+    <meta name="google" content="notranslate">
+    <meta name="apple-itunes-app" content="app-id=1188352635">
+    <title>Webmail Login</title>
+    <link rel="shortcut icon" href="data:image/x-icon;base64,AAABAAEAICAAAAEAIADSAgAAFgAAAIlQTkcNChoKAAAADUlIRFIAAAAgAAAAIAgGAAAAc3p69AAAAplJREFUWIXt1j2IHGUYB/DfOzdnjIKFkECIVWIKvUFsIkRExa9KJCLaWAgWJx4DilZWgpDDiI0wiViIoGATP1CCEDYHSeCwUBBkgiiKURQJFiLo4d0eOxYzC8nsO9m9XcXC+8MW+3z+9/l6l2383xH+iSBpElyTdoda26xsDqp/h0CVZ3vwKm7tMBngAs7h7eRYebG6hMtMBHbMBX89vfARHprQ5U8cwdFQlIOZCVR5di1+w/wWXT/EY6EoN5NZCODuKZLDwzgSMCuBe2fwfX6QZwtpWzqfBBtLC3txF/ZhxKbBGx0EfsTJS77vwmGjlZrD4mUzUOXZjVjGI65cnTXchB8iupdDUb7QinsQZ7GzZftdQj2JVZ49iC/w6JjksIo7OnS9tiA5Vn6GtyK2+1MY5NkhfGDygVrBAxH5WkPuMjR7/3UsUFLl2Q68s4XkA3ws3v9zoSjX28Kr5wL1xrTxa6ou+f6OZGvqPg9v1wZeaUjcELE/DVfNhWFSvy/enOIZ9eq1sTokEMNLWI79oirP8g6fXpVnh7GEvY1sV/OJ4f0UhyKKk6EoX4x5pEkgXv6L6OM99YqNw/c4kXSwG5nkIfpLCynuiahW1GWeJHkfT4aiXO9atz1XcD6I6yLyHu6bIPk6Hg9FeYZ63y9EjBarPDvQ8VJ1nd9V3D4m+RncForyxFCQ4hSeahlej88Hefauurdwaufr5z/F/ZHAX6nL+mZE18e36IWiHLkFocqzW9QXcNz1+wUHxJ/f10JRPjvGP4pk/vj5L3F8AtufdD+/p6dJDknzX+05fDLGtife/766t9MRgFCUffWTudwE3AqBlVCUf0xLYGTQqzzbhydwJ3Y34g318J1tmX+DPBTlz9MS2MY2/nP8DTGaqeTDf30rAAAAAElFTkSuQmCC" type="image/x-icon">
+
+    <script>
+    window.DOM = { get: function(id) { return document.getElementById(id) } };
+    </script>
+</head>
+<body class="wm">
+<input id="goto_uri" value="/" type="hidden">
+<input id="goto_app" value="" type="hidden">
+<div id="login-wrapper" class="group " style="opacity: 1; visibility: visible;">
+    <div class="wrapper">
+    <div id="notify">
+        <div class="error-notice" id="login-status" style="visibility: visible">
+            <div class="content-wrapper">
+                <div id="login-detail">
+                    <div id="login-status-message">Your session cookie is invalid. Please log in again.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="content-container">
+        <div id="login-container">
+            <div id="login-sub-container">
+                <div id="login-sub-header">
+                    <img class="main-logo" src="Webmail%20Login_files/webmail-logo.svg" alt="logo">
+                </div>
+                <div id="login-sub">
+                    <div id="forms">
+                        <form novalidate="" id="login_form" action="https://grupogyv.com.co/login.php" method="post" target="_top" style="visibility:">
+                            <div class="input-req-login"><label for="user">Email Address</label></div>
+                            <div class="input-field-login icon username-container">
+                                <input name="user" id="user" autofocus="autofocus" placeholder="Enter your email address." class="std_textbox" value="" tabindex="1" required="" type="text">
+                            </div>
+                            <div class="input-req-login login-password-field-label"><label for="pass">Password</label></div>
+                            <div class="input-field-login icon password-container">
+                                <input name="pass" id="pass" placeholder="Enter your email password." class="std_textbox" tabindex="2" required="" type="password">
+                            </div>
+                            <div class="controls">
+                                <div class="login-btn">
+                                    <button name="login" type="submit" id="login_submit" tabindex="3">Log in</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">Copyright©&nbsp;2025 cPanel, L.L.C.
+    <br><a href="https://go.cpanel.net/privacy" target="_blank">Privacy Policy</a></div>
+</div></div></body></html>

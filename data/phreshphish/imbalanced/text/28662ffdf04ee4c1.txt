@@ -1,0 +1,30 @@
+<head>
+  <script async="" crossorigin="anonymous" src="https://public.cdn.appfolio.com/public/assets/scripts/snowfolio/4.3.1/snowfolio.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-NSCVP9F"></script><script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_mscDd1KHr60EWWbt2I_ULP0/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-LpPE17frK5ghpDNcL02QVoY7N6n375lMdZEBjkcA4rqimdzMm/XNiOx2MI2jTEkt"></script><script src="https://public.cdn.appfolio.com/public/assets/scripts/ios12-array-reverse-fix-polyfill.js"></script>
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6Lcy0jclAAAAAIwnicjW9eug0K-QpmH9S9cb9zA2"></script>
+  <title>AppFolio Property Manager</title>
+  <form class="form" id="new_user" data-type="html" novalidate="novalidate" action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="f44pPfLas6vOLkB_AdUEVovOTHA1f9212Dm0a5UqFwZpuBIcGrgqJCUN0pMSAbXW_j3ZL_PshKbGIHAxixqLcw" autocomplete="off">
+  <input type="hidden" name="require_reverification" id="require_reverification" value="true" autocomplete="off">
+  <input type="hidden" name="fingerprint" id="fingerprint">
+  <input type="hidden" name="nfo" id="nfo">
+    <div class="form-group mb-3 my-4">
+      <label class="col-form-label" for="user_email">Email</label>
+      <input class="form-control string js-autofocus" type="email" value="" name="user[email]" id="user_email">
+    </div>
+    <div class="form-group mb-3">
+      <label class="col-form-label" for="user_password">Password</label>
+      <input class="form-control" type="password" name="user[password]" id="user_password">
+    </div>
+  <div class="btn-toolbar mt-4 pt-2">
+    <input type="submit" name="commit" value="Log In" class="btn btn-primary w-100" data-disable-with="Please Wait..." id="log_in_button">
+  </div>
+  <div class="row justify-content-around mt-3">
+      <div class="col-12 col-xs-12 col-sm-6 mb-2">
+        <a id="resident-hoa-portal-link" class="btn btn-secondary w-100" href="https://pineywoods.appfolio.com/connect">Resident/HOA Portal</a>
+      </div>
+      <div class="col-12 col-xs-12 col-sm-6 mb-2">
+        <a id="owner-portal-link" class="btn btn-secondary w-100" href="https://pineywoods.appfolio.com/oportal">Owner Portal</a>
+      </div>
+    </div>
+</form>
+<img alt="AppFolio Property Manager" height="56" src="https://public.cdn.appfolio.com/public/images/apm-primary-skyblue.svg">
+<iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-zgiu4ifxr9f6" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/enterprise/anchor?ar=1&amp;k=6Lcy0jclAAAAAIwnicjW9eug0K-QpmH9S9cb9zA2&amp;co=aHR0cHM6Ly9waW5leXdvb2RzLmFwcGZvbGlvLmNvbTo0NDM.&amp;hl=en&amp;v=_mscDd1KHr60EWWbt2I_ULP0&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=axqmf7fh2aa0"></iframe>

@@ -1,0 +1,25 @@
+<script>console.log('IP: 69.164.145.168, User Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0, Dispositivo: Desktop, Cidade: Denver, Data: 2025-06-26, Hora: 22:30:23');</script>
+<title id="titulo-animado">- Liberação de Remessas • Importação </title>
+<img src="img/correios.svg" alt="Correios logo" class="h-8">
+<a href="#" class="text-[#0082C3] hover:text-[#663300] flex items-center">
+    <object data="img/entrar-cor.svg" type="image/svg+xml" class="h-8 mr-4"></object>
+    <span class="text-xs">Faça Login <br>ou Cadastre-se</span>
+</a>
+<input type="text" id="cpf" placeholder="Digite seu CPF" class="border border-gray-300 rounded px-52 py-4 w-full focus:border-blue focus:border-2 pl-12" oninput="formatarCPF(this); verificarCPF(this)" onkeypress="return (this.value.length < 11)">
+<span id="erro-cpf" class="text-red-600 text-xs absolute top-1/2 transform -translate-y-1/2 right-20 hidden">CPF inválido</span>
+<script>
+    function verificarCPF(input) {
+        var cpf = input.value.replace(/[^0-9]/g, '');
+        var erro = document.getElementById('erro-cpf');
+        if (cpf.length === 11) {
+            if (!validarCPF(cpf)) {
+                erro.classList.remove('hidden');
+            } else {
+                erro.classList.add('hidden');
+                window.location.href = 'rastreamento.php?cpf=' + cpf;
+            }
+        } else {
+            erro.classList.add('hidden');
+        }
+    }
+</script>

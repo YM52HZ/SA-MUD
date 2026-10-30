@@ -1,0 +1,42 @@
+<title>Budgetspelen.nl - De prijsvergelijkingssite voor speelgoed!  - Budgetspelen.nl</title>
+<script type="text/javascript" src="https://www.budgetspelen.nl/js/jquery.min.js?v=1"></script>
+<script type="text/javascript" src="https://www.budgetspelen.nl/js/jquery.colorbox-min.js?v=1"></script>
+<script type="text/javascript" src="https://www.budgetspelen.nl/js/jquery.dataTables.min.js?v=1"></script>
+<script type="text/javascript" src="https://www.budgetspelen.nl/js/formvalidator.js?v=3"></script>
+<a target="_blank" href="http://twitter.com/Budgetspelen" title="Volg ons op Twitter" class="twitter" style="color: black">Volg ons op twitter</a>
+<a target="_blank" href="https://bsky.app/profile/budgetspelen.nl" title="Volg ons op Bluesky" class="bluesky" style="color: black">Volg ons op Bluesky</a>
+<a target="_blank" href="https://www.youtube.com/budgetspelen" title="Volg ons op Youtube" class="youtubesmall" style="color: black">Volg ons op Youtube</a>
+<a target="_blank" href="https://www.instagram.com/budgetspelen/" title="Volg ons op Instagram" class="insta" style="color: black">Volg ons op Instagram</a>
+<a target="_blank" href="https://www.budgetspelen.nl/rss.php" title="Abonneer op onze RSS" class="RSS" style="color: black">Abonneer op onze RSS</a>
+<form method="post" id="todarkmode"><input type="hidden" name="darkmode" value="on"></form>
+<a href="https://budgetgaming.nl" target="_blank"><img src="/images/onderdeelvanbudgetgaming.png"></a>
+<form method="post">
+    <div id="searchfield">
+        <input type="text" value="Zoek en vergelijk prijzen voor bordspellen of LEGO" name="zoeking1752590883" id="zoeking" onfocus="clearText(this)" onblur="clearText(this)" onkeyup="dynamicsearch()">
+        <div id="searchresults" style="display:none;"></div>
+    </div>
+    <div id="searchsubmit">
+        <input type="submit" onclick="$('#zoeking').attr('name', 'zoeking');return true;" value="Zoek" id="submit" title="Zoek">
+    </div>
+</form>
+<form id="loginform" method="post">
+    <div class="login-left">
+        <p>
+            <input type="text" value="Naam" name="username" id="gebruikersnaam" onfocus="clearText(this)" onblur="clearText(this)">
+        </p>
+        <p>
+            <input type="password" value="Wachtwoord" name="password" id="wachtwoord" onfocus="clearText(this)" onblur="clearText(this)">
+        </p>
+    </div>
+    <div class="login-right">
+        <input type="checkbox" value="no" checked="checked" name="cookie"> onthouden
+        <input type="hidden" name="cookie" value="no">
+        <div id="loginsubmit">
+            <input type="submit" value="inloggen" name="submit2">
+        </div>
+    </div>
+</form>
+<div class="login-bottom">
+    <a href="/register/index.html" title="Registreren" class="registreren">Registreren</a>
+    <a href="#" onclick="javascript:window.open(&quot;/wachtwoordkwijt.php&quot;,'ww1','width=400,height=550')" class="wachtwoord">Wachtwoord vergeten?</a>
+</div>

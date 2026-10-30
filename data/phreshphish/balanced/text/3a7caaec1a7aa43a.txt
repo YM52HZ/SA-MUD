@@ -1,0 +1,37 @@
+<title>ログインページ</title>
+<img src="https://cdn.rehaplan.jp/logo/logoRehabCloud_rubi.png" alt="Description of the image">
+<form onsubmit="return false;" method="post">
+  <div class="form-group">
+    <input type="email" class="form-control" id="email" placeholder="メールアドレス" required="">
+  </div>
+  <div class="form-group">
+    <div class="input-group password-group">
+      <input placeholder="パスワード" class="password form-control password-input" type="password" id="password">
+      <span id="buttonEye" class="add-on input-group-addon password-toggle-button fa fa-eye" style="cursor: pointer; color: #737373;" onclick="pushHideButton()"></span>
+    </div>
+  </div>
+  <div class="login-btn-section">
+    <input type="submit" id="btn-login" value="ログイン" class="btn btn-primary btn-block">
+  </div>
+</form>
+<div class="chrome-download">
+  <a href="https://app.rehaplan.jp/users/reset_password">パスワードをお忘れの方</a>
+</div>
+<div class="chrome-download chrome">
+  リハプラン推奨ブラウザ Google Chromeのダウンロードは<a class="sub-link" target="_blank" href="https://www.google.com/chrome/">こちら
+    <span>
+      <img src="https://cdn.rehaplan.jp/logo/link_blank.png" alt="Description of the image">
+    </span>
+  </a>
+</div>
+<span class="mail">
+  <img src="https://cdn.rehaplan.jp/logo/mail.png" alt="mail">
+  <a href="mailto:d.support@rehabforjapan.com">
+    d.support@rehabforjapan.com</a>　
+</span>
+<span class="tel">
+  <img src="https://cdn.rehaplan.jp/logo/tel.png" alt="tel">
+  0120-317-310
+</span>
+<script src="https://cdn.auth0.com/js/auth0/9.18/auth0.min.js"></script>
+<script src="https://cdn.auth0.com/js/polyfills/1.0/object-assign.min.js"></script>

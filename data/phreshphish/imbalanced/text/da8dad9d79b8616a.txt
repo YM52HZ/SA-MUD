@@ -1,0 +1,26 @@
+<title></title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/element-ui/2.15.7/index.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.19.0-beta.1/axios.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vuex/3.1.1/vuex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue-i18n/8.12.0/vue-i18n.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue-router/3.0.7/vue-router.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.3.0/sockjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vant/2.12.44/vant.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.3.1/swiper-bundle.min.js"></script>
+<form>
+    <input type="hidden" name="order_id" value="">
+</form>
+<div class="el-loading-mask is-fullscreen" style="background-color: rgb(0, 0, 0); z-index: 2000;">
+    <div class="el-loading-spinner">
+        <svg viewBox="25 25 50 50" class="circular">
+            <circle cx="50" cy="50" r="20" fill="none" class="path"></circle>
+        </svg>
+        <p class="el-loading-text">Loading...</p>
+    </div>
+</div>
+<div role="alert" class="el-message el-message--error is-closable" style="top: 20px; z-index: 2001;">
+    <i class="el-message__icon el-icon-error"></i>
+    <p class="el-message__content"></p>
+    <i class="el-message__closeBtn el-icon-close"></i>
+</div>

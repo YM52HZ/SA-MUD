@@ -1,0 +1,76 @@
+<title>Log In</title>
+<script>kendo.culture().calendar.twoDigitYearMax = 2099;</script>
+<script type="text/javascript">
+        var locale = "en";
+        $.when(
+            $.get("/lib/cldr-data/supplemental/likelySubtags.json"),
+            $.get("/lib/cldr-data/main/" + locale + "/numbers.json"),
+            $.get("/lib/cldr-data/supplemental/numberingSystems.json"),
+            $.get("/lib/cldr-data/main/" + locale + "/ca-gregorian.json"),
+            $.get("/lib/cldr-data/main/" + locale +"/timeZoneNames.json"),
+            $.get("/lib/cldr-data/supplemental/timeData.json"),
+            $.get("/lib/cldr-data/supplemental/weekData.json")
+        ).then(function () {
+            // Normalize $.get results, we only need the JSON, not the request statuses.
+            return [].slice.apply(arguments, [0]).map(function (result) {
+                return result[0];
+            });
+        }).then(Globalize.load).then(function () {
+            Globalize.locale(locale);
+        });
+        pageHelper.initializePage();
+    </script>
+<script>
+        $(document).ready(function () {
+            $("#login").floatLabels();
+
+            $("#login .toggle-pwd").on("click", function () {
+                var pwd = $(" #login .pwd");
+                if (pwd.attr('type') === "password") {
+                    pwd.attr('type', 'text');
+                    $(this).removeClass("fa-eye-slash text-muted").addClass("fa-eye")
+                } else {
+                    pwd.attr('type', 'password');
+                    $(this).removeClass("fa-eye").addClass("fa-eye-slash text-muted")
+                }
+                pwd.focus();
+            })
+        })
+    </script>
+<div class="site-status alert alert-danger alert-dismissible boxy collapse" role="alert">
+    <span class="message"></span>
+</div>
+<form id="login" method="post" action="/Login" novalidate="novalidate">
+                    <input type="hidden" data-val="true" data-val-required="The SystemStatusType field is required." id="SystemStatusType" name="SystemStatusType" value="Active">
+                    <div class="form-group float-label inactive">
+                        <label for="Email" class="required">User Id</label>
+                        <input class="form-control form-control-sm" type="text" data-val="true" data-val-required="The User Id field is required." id="Email" name="Email" value="" autofocus="autofocus" required="">
+                        <span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+                        <i class="fal fa-user"></i>
+                    </div>
+                    <div class="form-group float-label inactive">
+                        <label for="Password" class="required">Password</label>
+                        <input class="form-control form-control-sm pwd" type="password" data-val="true" data-val-required="The Password field is required." id="Password" name="Password" required="">
+                        <span class="toggle-pwd far fa-eye-slash text-muted"></span>
+                        <span class="text-danger field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true"></span>
+                        <i class="fal fa-lock"></i>
+                    </div>
+                        <div class="form-group pt-4">
+                        <button type="submit" class="btn btn-primary btn-block-xs">Log in</button>
+                    </div>
+                        <div class="form-group pt-2">
+                            <a href="/ForgotPassword">Forgot your password?</a>
+                        </div>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8OMH62wJ3mhHtQvzHhN82970N9fP58Yv7g7Qui__kDB8Nf_6UzHKaRfx5bj9xrLfTh4Yv-_ljc1C_Hr7HLyRU1oS_ZR6Hncei8fcAf1Ys94XCNsdpxBV-S3cG6avETFuBiRPG43BWtQJLN5nuII0qVM"><input name="SaveEmail" type="hidden" value="false"><input name="StaySignedIn" type="hidden" value="false"></form>
+<footer class="site-footer">
+                <div class="row footer-copyright">
+                    <div class="col text-center">
+                        <span>© 2025 <a href="https://www.computerpackages.com" target="_blank" rel="noopener">Computer Packages Inc.</a> All rights reserved.</span>
+                        <span class="d-block d-sm-inline ml-0 ml-sm-2">
+                            <a class="copyright-link" title="Terms of Service" href="/Terms">
+                                Terms of Service</a>
+                            <a class="copyright-link" title="Privacy Policy" href="/Privacy">Privacy Policy</a>
+                        </span>
+                    </div>
+                </div>
+            </footer>

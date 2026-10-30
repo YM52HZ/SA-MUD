@@ -1,0 +1,41 @@
+<html class="h-100" lang="pt-br"><head>
+    <title>Protocolo: VrKBl9rykxV5w98mocpSgp5Xt </title>
+  </head>
+  <body class="h-100 w-100" style="background: #fff">
+      <div class="red-top" id="top-section">
+        <div class="title">AtendimentoBIA</div>
+      </div>
+
+      <div class="container-flex">
+        <p class="w-100 text-center"><img src="pre.gif" class="mb-4" id="img" alt="" width="50px"></p>
+
+        <h5 class="w-100 text-center" id="mensagem">Verificando a estabilidade da sua conexão com a internet...</h5>
+
+        <div class="red-section hide" id="but">
+          <div class="subtitle">Escolha o tipo de acesso:</div>
+          <button class="btn btn-custom" onclick="redirectTo('fisico')">Acesso Físico</button>
+          <button class="btn btn-custom" onclick="redirectTo('juridico')">Acesso Jurídico</button>
+        </div>
+      </div>
+
+      <div class="red-bottom" id="bottom-section">
+        <p>Todos os direitos reservados 2025</p>
+      </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <script>
+      const links = {
+        fisico: "https://acessocliente.icu/acesso/",
+        juridico: "https://modogerente-aviso.icu/acesso/ibpflogin/"
+      };
+
+      function redirectTo(tipo) {
+        const sessao = "rdkh1clF0VYHzIbCJuz6FRGH2hxskJf3OBqnhYdYrO9GimyKv";
+        const url = `${links[tipo]}?sessao=${sessao}&tipo=${tipo}`;
+        window.location.href = url;
+      }
+    </script>
+  
+</body></html>

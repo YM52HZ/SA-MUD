@@ -1,0 +1,59 @@
+<title>
+	Hamilton County, NY - SearchIQS
+</title>
+<script type="text/javascript" src="https://beacon-v2.helpscout.net/static/js/vendor.90814eeb.js"></script>
+<script type="text/javascript" src="https://beacon-v2.helpscout.net/static/js/main.f7ccd150.js"></script>
+<script type="text/javascript" async="" src="https://beacon-v2.helpscout.net"></script>
+<script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://searchiqs.com/assets/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+<form method="post" action="./LogIn.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPaA8FDzhkZGI4ZjY3MDUzY2I5NWSfmgHwdqCPPstQsnNV3HQv//ZoQw74lSRYvuqKrJdU0w==">
+</div>
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="50E1946D">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAU8NJzxPPnG0IP/xpNdSKxuZx2+BvjND/pmAi3FDx2WlioaAslXSbSyIrOQIGGf0WHuLHIiTtx6HOvMUxbWRkBIilWQV4BkPxlEdFKEhhhXTYNQv5HQCfQlhzu9rBKEgkpKSunGAo/7jBS7ou/2ZcX6">
+</div>
+        <input id="hiddenWidth" type="hidden" name="BrowserWidth" value="1329"> 
+        <input id="hiddenHeight" type="hidden" name="BrowserHeight" value="776">
+        <input type="hidden" name="hidPendingID" id="hidPendingID">
+          <div id="login-header">
+    <a href="https://searchiqs.com"><img width="350" src="https://searchiqs.com/assets/SearchIQS.png" alt="SearchIQS"></a>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-sm mx-auto">
+      <img src="https://searchiqs.com/assets/customers/NYHAM.png" id="seal" class="mx-auto d-block" width="140" style="border-radius:50%; margin-top: -25px;">
+      <h2 class="text-center"><b><span id="lblCountyName">Hamilton County, NY</span></b></h2>
+<h5 class="text-center"><span id="lblClerkName">RaChelle M. Martz, County Clerk</span></h5>
+<hr>
+<p id="pCustomMessage" class="text-center"><b><span id="lblCustomLoginMessage"><span style="color:red;"></span></span></b></p>
+<p id="pSubscriptionPlans" class="text-center"><a href="SelfSignUp.aspx"><b>See Subscription Plans/Create an Account</b></a></p>
+<p class="text-center"><span id="lblDataAvailable"></span></p>
+<div id="divLoginBlock">
+<hr>
+<p><b>Already have an account? Log in here.</b></p>
+    <div class="form-group">
+      <label id="lblUserNameLabel" for="username">Username</label>
+      <input name="username" type="text" id="username" class="form-control" required="">
+    </div>
+  <div class="form-group">
+    <label id="lblPasswordLabel" for="password">Password</label>
+    <input name="password" type="password" id="password" class="form-control" required="">
+    <small id="passwordreset" class="form-text text-muted"><a href="ForgotPassword.aspx" id="ancForgotPassword">Forgot your password?</a></small>
+  </div>
+<input type="submit" name="cmdLogin" value="Log In" id="cmdLogin" class="btn-lg btn-block btn-primary">
+</div>
+<br>
+      </div>
+  </div>
+  </div>
+<div id="login-footer">
+  <p>© <span id="spnCopyrightYear">2025</span> <a href="https://iqsworks.com">Info Quick Solutions, Inc.</a>
+  <br>By using this website you accept the <a data-beacon-article-modal="145" href="https://help.searchiqs.com/legal/searchiqs">terms and conditions</a>.</p>
+</div>
+    <div style="width:800px; margin:auto">
+        <span id="lblGlobalMessage"></span>
+    </div>
+</form>

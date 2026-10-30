@@ -1,0 +1,50 @@
+<head>
+		<title>Login - Saint Cloud Technical and Community College</title>
+		<link rel="preconnect" href="https://s.brightspace.com/lib/bsi/2025.8.272/" crossorigin="">
+		<link rel="dns-prefetch" href="https://s.brightspace.com/lib/bsi/2025.8.272/">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.8.272/unbundled/bsi-unbundled.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.8.272/unbundled/navigation.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.8.272/unbundled/navigation-main-header.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.8.272/unbundled/navigation-link-image.js" as="script" crossorigin="anonymous">
+		<link rel="modulepreload" href="https://s.brightspace.com/lib/bsi/2025.8.272/unbundled/html-block.js" as="script" crossorigin="anonymous">
+		<script src="https://s.brightspace.com/lib/jqueryui/1.13.2/jquery-ui.min.js"></script>
+		<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WNMWL3S"></script>
+		<script>
+		(function(){if('PerformanceLongTaskTiming' in window) {var g = window.__tti = {e:[]};g.o = new PerformanceObserver( function( l ){ g.e = g.e.concat( l.getEntries() ) });g.o.observe({ entryTypes:['longtask']})}})();
+		(function(){var client;var errors = [];window.addEventListener('d2l-logging-loaded', function(e) {client = e.detail.createClient('uncaught-errors', { shouldThrottle: true });if (errors.length > 0) {client.legacyErrorBatch(errors);}});var handleError = function(data) {if (!data.message) return;if (data.error && data.error.stack && (data.error.stack.includes('/content/') || data.error.stack.includes('/shared/'))) return;if (client) {client.legacyError(data.message, data.source, data.lineno, data.colno, data.error);} else {errors.push(data);}};window.addEventListener('error', function(e) {handleError({ message: e.message, source: e.source, lineno: e.lineno, colno: e.colno, error: e.error });});window.addEventListener('unhandledrejection', function(e) {handleError({message: e.reason ? (e.reason.message ? e.reason.message : e.reason) : '',error: e.reason});});})();
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WNMWL3S');
+		</script>
+		<meta name="robots" content="noindex">
+		<link rel="icon" href="/d2l/lp/web/faviconView?variant=0&amp;version=1">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/lib/bsi/2025.8.272/bsi.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/lib/reset-css/1.1.0/reset.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/apps/brightspace/20.25.8.21254/web-packages/D2L.LP.Web.Desktop.css">
+		<link rel="stylesheet" type="text/css" href="https://s.brightspace.com/apps/brightspace/20.25.8.21254/web-packages/D2L.LP.Auth.Web.Desktop.css">
+		<div class="d2l-labs-navigation-header-left" slot="left"><d2l-labs-navigation-link-image class="d2l-navigation-s-logo" src="/d2l/lp/navbars/1719/theme/viewimage/63326444/view?v=20.25.8.21254" text="Saint Cloud Technical and Community College" tooltip-offset="0"></d2l-labs-navigation-link-image></div>
+		<h1 class="d2l-login-portal-heading d2l-page-title d2l-heading vui-heading-2" style="color: #565A5C;">Welcome</h1>
+		<div class="d2l-htmlblock-untrusted d2l_1_0_938"><d2l-html-block html="&lt;p&gt;Please login to Minnesota State&amp;#39;s D2L Brightspace to access your courses.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://sctcc.learn.minnstate.edu/d2l/systemCheck&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Please click here for a System Check before you login&lt;/a&gt;.&lt;/p&gt;
+&lt;p style=&quot;text-align: center;&quot;&gt;&lt;a style=&quot;color: white; text-decoration: none; background-color: #0056b3; cursor: pointer; display: inline-block; text-align: center; vertical-align: middle; padding: .375rem .75rem; font-size: 1rem; line-height: 1.5; border-radius: .25rem;&quot; href=&quot;/d2l/lp/auth/saml/initiate-login?entityId=https%3A%2F%2Fsts.windows.net%2F5011c7c6-0ab4-46ab-9ef4-fae74a921a7f%2F&amp;amp;target=%2fd2l%2fle%2fcontent%2f6939532%2fauthorhtml%2fnewfile&quot; class=&quot;btn btn-primary&quot; role=&quot;button&quot; title=&quot;Sign on with StarID Single Sign-On&quot;&gt;Sign on with StarID&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;text-align: center;&quot;&gt;&lt;a href=&quot;https://starid.minnstate.edu/&quot; class=&quot;forgotPassword&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Forgot your password?&lt;/a&gt;&lt;/p&gt;"></d2l-html-block></div>
+		<div class="d2l-htmlblock-untrusted d2l_1_0_938"><d2l-html-block html="&lt;h3&gt;Need Help?&lt;/h3&gt;
+&lt;p&gt;For help with your StarID: &lt;a rel=&quot;noopener&quot; href=&quot;https://starid.minnstate.edu/&quot; target=&quot;_blank&quot;&gt;StarID Self Service&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Additional support is available from the &lt;a rel=&quot;noopener&quot; href=&quot;https://servicedesk.minnstate.edu/&quot; target=&quot;_blank&quot;&gt;Minnesota State Service Desk&lt;/a&gt;.&lt;/p&gt;
+&lt;p style=&quot;text-align: center;&quot;&gt;&lt;a rel=&quot;noopener&quot; href=&quot;/d2l/login?noRedirect=1&amp;amp;target=%2fd2l%2fle%2fcontent%2f6939532%2fauthorhtml%2fnewfile&quot;&gt;Non-StarID Login&lt;/a&gt;&lt;/p&gt;"></d2l-html-block></div>
+		<script src="https://s.brightspace.com/lib/jquery/3.7.1/jquery.min.js"></script>
+		<script src="https://s.brightspace.com/lib/jqueryui/1.13.2/jquery-ui.min.js"></script>
+		<script src="https://s.brightspace.com/lib/bsi/2025.8.272/bsi.js"></script>
+		<script>
+			window.__elasticRumOnload = function() {if (!window['elasticApm']) return;var apm = elasticApm.init({serviceName: 'LMS',serverUrl: 'https://d2l-elasticrum.apm.us-east-1.aws.cloud.es.io/',transactionSampleRate: 0.1,disableInstrumentations: ['xmlhttprequest','fetch','eventtarget','history']});apm.addLabels({ "orgName": "sctc"});apm.addLabels({ "instanceName": "minnstate"});};
+		</script>
+		<script async="async" onload="window.__elasticRumOnload()" src="https://s.brightspace.com/lib/elastic-apm-rum/5.14.0/elastic-apm-rum.umd.min.js"></script>
+		<script>
+			window.__ttiOnload = function() {ttiPolyfill.getFirstConsistentlyInteractive().then(function(tti) {if (tti) {document.dispatchEvent(new CustomEvent('d2l-performance-measure', {bubbles: true,detail: { name: 'd2l.page.tti', value: {name: 'd2l.page.tti', entryType: 'tti-polyfill', duration: tti, startTime: 0} }}));}});};
+		</script>
+		<script async="async" onload="window.__ttiOnload()" src="https://s.brightspace.com/lib/tti-polyfill/0.2.2/tti-polyfill-global.js"></script>
+		<script src="https://s.brightspace.com/apps/brightspace/20.25.8.21254/web-packages/D2L.LP.Web.Desktop.js"></script>
+		<footer class="d2l-footer d2l-footer-background-color d2l-footer-top-spacing d2l-footer-top-inner-view"><div class="d2l-footer-default-content"><p>Powered by <span class="vui-offscreen">D2L Brightspace</span></p></div></footer>
+		<script>D2L.LP.Web.UI.Html.Bsi.Init('prod', 'https://s.brightspace.com/lib/bsi/2025.8.272/', ['unbundled/navigation.js','unbundled/navigation-main-header.js','unbundled/navigation-link-image.js','unbundled/html-block.js']);</script>

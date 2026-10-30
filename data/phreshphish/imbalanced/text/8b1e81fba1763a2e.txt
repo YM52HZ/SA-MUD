@@ -1,0 +1,206 @@
+<title></title>
+
+<base href="https://04154124121858.au.deputy.com">
+
+<script type="text/javascript" async="" src="https://cdn.segment.com/analytics.js/v1/4sgl1JOZT0jHSrWqSBF6jyNFsy7ayDWL/analytics.min.js"></script>
+<script>
+            window.__APP__ = window.__APP__ || {};
+            window.__APP__.ANALYTICS = window.__APP__.ANALYTICS || {};
+            window.__APP__.ANALYTICS.segmentKey = "4sgl1JOZT0jHSrWqSBF6jyNFsy7ayDWL";
+            window.__APP__.ANALYTICS.context = {"application":"WEB","installation":{"ID":"6e53b83d-d72b-408a-8486-ebf68f73d4eb","alternateHostname":"04154124121858.au.deputy.com","country":"AU","edition":{"ID":1,"edition":"PAID_PRO_PREMIUM"},"hostname":"04154124121858.au.deputy.com","paying":true,"region":"APSE2","deputyFlag":false,"timezone":{"name":"Australia\/Hobart","utcOffset":"+1000"},"installationId":"6e53b83d-d72b-408a-8486-ebf68f73d4eb"},"user":{"deputyEmailFlag":false,"deputyUUID":"","installationUserID":"0"}};
+            window.__APP__.ANALYTICS.instance = undefined;
+            window.__APP__.ANALYTICS.dataLayer = [];
+            window.__APP__.ANALYTICS.track = ()=> true;
+
+            window.__APP__.CHANNEL = 'DIRECT';
+            window.__APP__.EMBED = window.__APP__.EMBED || {};
+            window.__APP__.EMBED.canEmbed = false;
+            window.__APP__.EMBED.PERMISSIONS = {"modules":{"legacy":{"deny":["myweek","myweek-left-panel","add-location","archive-location","message","duplicate-location","edit-location-name","duplicate-location","global-customize-tab","teams-panel","edit-location-title","dashboard-collapse","change-plan-popup"]},"people":{"deny":["add-people","onboard-member","manage-login-issues","help-banner","hr-side-navigation","sync-to-payroll-banner","remove-from-scheduling","area-based-pay-banner","pay-rate-banner"]},"help-center":{"deny":["support-bubble"]},"business-insights":{"deny":["integration-settings"]},"global-settings":{"deny":["upcoming-features-tab","general-login"]},"header":{"deny":["navigation","notifications"]},"schedule":{"deny":["insights-give-feedback","options-add-shifts-from-file","add-employee","shift-popover-give-feedback"]},"me":{"deny":["me-welcome-section","nps-referral-feedback","home-onboarding-dashboard"]},"location":{"deny":["locations-help-banner-embed"]},"leave":{"deny":["leave-balances-banner","leave-info-banner"]},"pay-rate-builder":{"deny":["pay-rate-builder-back-button"]}}};
+            const instanceChannel = 'DIRECT';
+            const xeroEmbedChannels = [
+                'EMBED_XERO',
+                'EMBED_ARCHER'
+            ];
+            const isDeputyXeroEmbed = xeroEmbedChannels.includes(instanceChannel);
+            const isEmbedUserBlocked = false;
+            if (isEmbedUserBlocked) {
+                const loggedUser = false;
+                const isLoggedViaPortal = true;
+                if (isDeputyXeroEmbed && window.self === window.top && loggedUser && !isLoggedViaPortal) {
+                    const embedAccessDeniedPage = '/apps/static-pages/#/access-denied';
+                    if (!window.location.href.includes(embedAccessDeniedPage)) {
+                        window.location.href = embedAccessDeniedPage;
+                    }
+                }
+            }
+
+            if (isDeputyXeroEmbed) {
+                const enableRedirectingToErrorPageWhen3rdPartyCookieDisabled = false;
+                if (enableRedirectingToErrorPageWhen3rdPartyCookieDisabled) {
+                    document.cookie = "test_cookie=1; SameSite=None; Secure";
+                    const thirdPartyCookieEnabled = '3rd-cookie-enabled';
+                    if (document.cookie.indexOf("test_cookie") === -1) {
+                        const embedCookieDisabledPage = '/error';
+                        if (!window.location.href.includes(embedCookieDisabledPage)) {
+                            window.location.href = embedCookieDisabledPage + '?' + thirdPartyCookieEnabled + '=0';
+                        }
+                    } else {
+                        document.cookie = "test_cookie=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; SameSite=None; Secure";
+                    }
+                }
+            }
+
+            const isEmbedOnboardingCompleted = false;
+            if (isDeputyXeroEmbed && isEmbedOnboardingCompleted) {
+                const message = {
+                    type: 'display-navigation-bar',
+                    value: isEmbedOnboardingCompleted,
+                };
+                console.log('Sending message to parent', message);
+                window.parent.postMessage(message, '*');
+            }
+
+            window.__APP__.IS_LOGIN_VIA_PORTAL = false;
+            window.__APP__.analyticsContext = {"application":"WEB","installation":{"ID":"6e53b83d-d72b-408a-8486-ebf68f73d4eb","alternateHostname":"04154124121858.au.deputy.com","country":"AU","edition":{"ID":1,"edition":"PAID_PRO_PREMIUM"},"hostname":"04154124121858.au.deputy.com","paying":true,"region":"APSE2","deputyFlag":false,"timezone":{"name":"Australia\/Hobart","utcOffset":"+1000"},"installationId":"6e53b83d-d72b-408a-8486-ebf68f73d4eb"},"user":{"deputyEmailFlag":false,"deputyUUID":"","installationUserID":"0"}};
+            window.__APP__.analyticsIdentify = {"deputyUUID":"","installationUserID":"0","email":"","deputyEmailFlag":false,"firstName":"","lastName":"","phone":""};
+
+            window.__APP__.INTEGRATIONS = window.__APP__.INTEGRATIONS || {};
+            window.__APP__.INTEGRATIONS.isDeputyXeroEmbed = isDeputyXeroEmbed;
+            window.__APP__.INTEGRATIONS.FlatFile = window.__APP__.INTEGRATIONS.FlatFile || {};
+            window.__APP__.INTEGRATIONS.FlatFile.environmentId = "us_env_qYfmhLII";
+            window.__APP__.INTEGRATIONS.FlatFile.publishableKey = "pk_a9feb230b98440aa89041c6d38492c82";
+            window.__APP__.INTEGRATIONS.FlatFile.apiUrl = "platform.au.flatfile.com";
+            window.__APP__.INTEGRATIONS.FlatFile.environmentId = "au_env_XfB9BxeU";
+            window.__APP__.INTEGRATIONS.FlatFile.publishableKey = "pk_3dfa18aa456b45b5b774757945c503d4";
+            window.__APP__.INTEGRATIONS.getHelpLinks = function() {
+                return {"channel":"base","tabs":{"me":[],"newsfeed":{"about-newsfeed":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4689257989903-News-Feed-and-posts"},"tasks":[],"locations":{"schedule":{"manange-areas-via-file-more-info":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/6752592885263-Bulk-import-or-update-of-locations-and-areas-Beta-","learn-more-about-geofencing":"https:\/\/deputy.zendesk.com\/hc\/en-au\/articles\/4657686206095-Enable-Geofence-in-Deputy","learn-more-about-shift-notifications":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4692803698063-FAQs-for-manager-notifications#h_01G6M2YX2TJHWMF6TTMRAA3AJ6"}},"people":{"preferred-name":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/5036863244431-Displaying-team-members-preferred-names-in-Deputy","general":{"invite-yourself":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4657777625871-Add-your-team-by-sharing-a-link"},"employment":{"about-access-level":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658199944847-Deputy-access-levels","about-access-level-enterprise":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4755122284303","about-training":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4657753960463-Managing-training-requirements-Premium-plan","about-pay-rates":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658201155215-Set-up-a-team-member-s-pay-rates","about-regular-working-hours":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658212593423-Set-a-team-member-s-regular-working-hours","about-hours-per-work-period":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658212593423-Set-a-team-member-s-regular-working-hours","about-stress-profile":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658226793999-Set-up-stress-profiles-and-fatigue-management"},"leave":{"learn-more-about-leave-management":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658269439247\/"},"bulk-actions":{"create-your-own-stress-profile":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658226793999-Set-up-stress-profiles-and-fatigue-management","about-pay-rates":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658201155215-Set-up-a-team-member-s-pay-rates"}},"schedule":{"auto":{"auto-schedule-regular-working-hours":{"learn-more":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4658245005711-Set-up-a-team-member-s-agreed-working-hours"}},"start-auto-scheduling":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4688892429839-Using-Auto-scheduling"},"timesheets":[],"reports":{"business-insights-guide":{"read-our-guide-to-business-insights":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4764581499919\/","read-the-guide":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4764581499919\/","read-our-guide-to-labor-modelling":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4764637691279\/"},"required-staff-settings":{"learn-more":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4764637691279\/"},"pay-comparison-report":{"learn-more":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/5337848247567\/","about-outer-limits":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/5337848247567\/"}},"settings":{"people":{"preferred-name":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/5036863244431-Displaying-team-members-preferred-names-in-Deputy","permission-info":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4688947197455-Smart-Scheduling-101#h_01GRSW5JJ2B1VSKZBCB60KSCME"},"timesheets":{"recalculate-approved-timesheets":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4689592946063-Recalculating-approved-timesheets","about-shift-pulse-report":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/4755461642511-Shift-Pulse-Report-reporting-on-employee-engagement"},"custom-terms":{"about-custom-terms":"https:\/\/help.deputy.com\/hc\/en-au\/articles\/9276365231759-Customise-the-terms-you-use-in-Deputy"}}},"default":"https:\/\/help.deputy.com"};
+            }
+        </script>
+
+<script src="https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/js/_app/mixed_third_party/workato-embedding-client.js " type="text/javascript"></script>
+
+<script src="https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/js/_app/mixed_third_party/datadog-logs-us.js " type="text/javascript"></script>
+<script>
+    if (window.DD_LOGS) {
+        DD_LOGS.init({
+            clientToken: 'pube9eb63d10746fc0bf74f39d960140631',
+            forwardErrorsToLogs: false,
+        });
+
+        DD_VIEWPORT_HEIGHT = Math.max(document?.documentElement?.clientWidth || 0, window?.innerWidth || 0);
+        DD_VIEWPORT_WIDTH = Math.max(document?.documentElement?.clientHeight || 0, window?.innerHeight || 0);
+        DD_USER_CONTEXT = {
+            "user_id": window?.__APP__?.analyticsContext?.user?.installationUserID,
+            "deputy_uuid": window?.__APP__?.analyticsContext?.user?.deputyUUID,
+            "browser_dimensions": `${DD_VIEWPORT_HEIGHT}x${DD_VIEWPORT_WIDTH}`
+        };
+
+        DD_LOGS.addLoggerGlobalContext('service', 'deputy-webapp-browser');
+        DD_LOGS.addLoggerGlobalContext('app.subdomain', document.location.host);
+        DD_LOGS.addLoggerGlobalContext('service_context.user', DD_USER_CONTEXT);
+        DD_LOGS.addLoggerGlobalContext('env', 'prod');
+        DD_LOGS.addLoggerGlobalContext('region', 'ap-southeast-2');
+        DD_LOGS.addLoggerGlobalContext('version', '9af3d887f8d6bafbdf5a016144dbd51d81c25fea');
+        DD_LOGS.addLoggerGlobalContext('tenantId', '6e53b83d-d72b-408a-8486-ebf68f73d4eb');
+        DD_LOGS.logger.info('Initialised');
+    }
+</script>
+
+<script type="text/javascript">
+            AWARD_BASE_URL = 'https://api.apse2.deputy.com/sys/award/v1';
+            DP_SERVER_INSTANCE = 'prod';
+            DP_ENVIRONMENT = 'prod';
+            DP_ASSETS = 'https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/';
+            DP_DESKTOP_AUTO_UPDATE = 120000;
+            DP_OFFLINE = false;
+            DP_LOCALE_INFO = {"decimal_point":".","thousands_sep":"","int_curr_symbol":"AUD ","currency_symbol":"$","mon_decimal_point":".","mon_thousands_sep":",","positive_sign":"","negative_sign":"-","int_frac_digits":2,"frac_digits":2,"p_cs_precedes":1,"p_sep_by_space":0,"n_cs_precedes":1,"n_sep_by_space":0,"p_sign_posn":1,"n_sign_posn":1,"grouping":[],"mon_grouping":[3,3]};
+            DP_LOCALE_INFO.locale = "en_AU";
+            DP_SUBSCRIPTION_PAUSED = ""
+            DP_SUBSCRIPTION = 1;
+            DP_JS_LIB_MAP = {"core_index":["js\/concat-libs\/dp.lib.core_index.js"],"core":["js\/concat-libs\/dp.lib.core.js"],"dtcontrol":["js\/concat-libs\/dp.lib.dt.js"],"microapp":["js\/concat-libs\/dp.app.microapp.js"],"empapp":["js\/concat-libs\/dp.app.emp-edit-controls.js"],"my.desktop":["js\/concat-libs\/dp.my.desktop.js"],"desktop":["js\/concat-libs\/dp.app.desktop.js"],"price":["js\/concat-libs\/dp.app.price.js"],"onboarding":["js\/concat-libs\/dp.app.onboarding.js"],"rosterapp":["js\/concat-libs\/dp.app.rostering.js"],"corev2":["js\/concat-libs\/dp.lib.corev2.js"],"jquery-ui":["js\/concat-libs\/dp.jquery.ui.js"],"dpform":["js\/concat-libs\/dp.lib.form.js"],"fileupload":["js\/concat-libs\/dp.lib.fu.js"],"fileuploadv3":["js\/concat-libs\/dropzone.js"],"advcontrol":["js\/concat-libs\/dp.lib.adv.js"],"flot":["js\/concat-libs\/dp.app.flot.js"]};
+            DP_IS_ENTERPRISE = false;
+
+            __APP__.SERVER_INSTANCE = 'prod';
+            __APP__.ENVIRONMENT = 'prod';
+            __APP__.LAUNCHDARKLY_CLIENT_ID = '5b4e9011c4ea4f2d74b18968';
+            __APP__.REGION = 'ap-southeast-2';
+            __APP__.SHORT_REGION = 'apse2';
+            __APP__.API_REGION_HOSTNAME = 'api.apse2.deputy.com';
+            __APP__.GRAPHQL_REGION_ENDPOINT = 'https://graph.apse2.deputy.com/graphql';
+            __APP__.API_MARKETPLACE_HOSTNAME = 'https://marketplace.deputy.com';
+            __APP__.API_COMPLIANCE_BASE_URL = 'https://api.apse2.deputy.com/compliance';
+            __APP__.ONCE_URL = 'https://once.deputy.com';
+            __APP__.DEFAULT_EMPLOYEE_LABEL = "Employee";
+            __APP__.DEFAULT_SHIFT_LABEL = "shift";
+            __APP__.DEFAULT_EMPLOYEE_LABEL_PLURAL = "Employees";
+            __APP__.DEFAULT_SHIFT_LABEL_PLURAL = "shifts";
+
+            window.__APP__.FF = {};
+            
+            __APP__.DEFAULT_MEAL_BREAK_UNPAID_LABEL = 'Meal Break';
+            __APP__.DEFAULT_REST_BREAK_PAID_LABEL = 'Rest Break';
+        </script>
+
+<form method="post" id="deputec_login" action="/login?noredirectonce=1" class="dLoginPanel">
+    <div class="instLogin">
+        <div class="instLogin_leftPanel instLogin_leftPanel_tenant">
+            <div class="instLogin_deputyLogo"><a href="https://www.deputy.com"><img class=" lazyloaded" data-src="assets/images/logos/logo-spark-colour.svg" width="48" src
+<div class="margin-compact text-center">
+									Login with a <a href="#tModal" role="button" data-toggle="modal">third party service</a>
+								</div>
+							
+							<div id="tModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+								<div class="modal-dialog third-party-login-modal">
+									<div class="modal-content">
+										<div class="modal-header" style="border: none">
+											<button type="button" class="btn btn-close" data-dismiss="modal" aria-label="Close" style="border:none">
+												<span class="di-cross" aria-hidden="true" style="font-size:16px"></span>
+											</button>
+											<h3 id="myModalLabel" class="text-center" style="padding-top: 15px;">Third Party Login</h3>
+										</div>
+										<div class="modal-body" style="height:350px">
+
+											<div class="row" style="margin:0">
+												<div class="col-xs-12 text-center" style="padding: 15px">
+													<p>Select a third party service you would like to login with</p>
+												</div>
+												<div class="col-xs-12 text-center" style="padding: 15px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+													<a href="/my/qbo_openid_connect?formDeputy=1" class="btn"><img src="https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/img/login/intuit-blue-logo.png" style="width:355px"></a>
+													<a href="/my/adp_openid_connect.php" class="btn"><img src="https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/img/login/adp-run-logo.png" alt="Sign in with ADP RUN" style="width:355px"></a>
+													<a href="/my/adp_wfn_openid_connect.php" class="btn"><img src="https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/img/login/adp-wfn-logo.png" alt="Sign in with ADP WFN" style="width:355px"></a>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+					<div class="password-form" style="display:none;">
+						<fieldset class="DSLInput DSLInput_lg DSLInput_wide">
+							<label for="forgot" class="DSLInput_label">
+								<span id="c5_ctl"><span id="c5" class="deputecLoginLabel">Email / Username</span></span>							</label>
+							<div class="DSLInput_container">
+								<span id="forgot_ctl"><input type="text" name="forgot" id="forgot" value="" class="DSLInput_inputField" onkeydown="if (event.keyCode == 13) {if ($(this).prop('disabled')) return false;} if (event.keyCode == 13) {qc.getW('forgot').blur();} if (event.keyCode == 13) {qc.pB('deputec_login', 'forgot', 'QEnterKeyEvent', '');} if (event.keyCode == 13) {$('#btnSendPassword').addClass('disabled');}"></span>								<div class="DSLInput_icon"><i class="fal fa-user"></i></div>
+							</div>
+						</fieldset>
+						<fieldset class="margin-compact">
+							<span id="btnSendPassword_ctl"><input type="button" name="btnSendPassword" id="btnSendPassword" value="Retrieve" class="btn btn-primary btn-wide btn-xl" onclick="if ($(this).hasClass('disabled')) return false; qc.pB('deputec_login', 'btnSendPassword', 'QClickEvent', ''); $(this).addClass('disabled'); return false;"></span>						</fieldset>
+						<div class="margin-compact">
+							<a class="cancel-password btn btn-default btn-xl btn-wide btn-light"><i class="fal fa-long-arrow-left mr10"></i>Back</a>
+						</div>
+					</div>
+	<span id="hdnScreenRes_ctl"><input type="hidden" name="hdnScreenRes" id="hdnScreenRes" value="1366x768" class=""></span>	<input type="hidden" id="Qform__FormControl" name="Qform__FormControl" value="">
+	<input type="hidden" id="Qform__FormEvent" name="Qform__FormEvent" value="">
+	<input type="hidden" id="Qform__FormParameter" name="Qform__FormParameter" value="">
+	<input type="hidden" id="Qform__FormCallType" name="Qform__FormCallType" value="Server">
+	<input type="hidden" id="Qform__FormUpdates" name="Qform__FormUpdates" value="">
+	<input type="hidden" id="Qform__FormCheckableControls" name="Qform__FormCheckableControls" value="">
+	
+<div style="display: none;">
+	<input type="hidden" name="Qform__FormState" id="Qform__FormState" value="1">
+	<input type="hidden" name="Qform__FormId" id="Qform__FormId" value="deputec_login"><input type="hidden" name="Qform__CsrfToken" id="Qform__CsrfToken" value="eyJ0eXAiOiJDU1JGIiwiYWxnIjoiSFM1MTIifQ.eyJub25jZSI6ImExMmZhMzc5ZGQzM2JmM2RkYjM5Mjk4YWQyZjczYjgzNDQzOGEyNjJlNjExYTFiYWMwYjQ5MjdhNjYyMWM3ZmUyNmYxNDJhMDgwZTg5NmVmMzI1YmZjNjYyNjY1Y2VjNWJiNWQxZGE2M2MxMDlkZWZmMzlhMWMyNGZjYjUwZjY1Iiwic2VzcyI6IjkwODAxMjFlMTYzNzMwMWY3MmRlZGIwNGYzNmRhMjc0IiwidHRpIjoiMzFmZXZEajVsdWFvd1AzbG1EWEJ6cUFXcUJzIiwiY3QiOjE3NTU5MTk3ODJ9.TyBJFpm_zxueogZO2kzrIQZcVPLoWafkCNq2Kc-qiGYCrml16tG2BuQ73ueqAeDnpJfbThcfmrW-R2gMWv2XMA">
+	<input type="hidden" name="Qform__FormCreated" id="Qform__FormCreated" value="1755919782.1961">
+</div>
+
+<script type="text/javascript">qc.registerForm(); if((typeof DP) == 'undefined'){ document.location.href = document.location.protocol+ '/' + document.location.host + '/login?noredirectonce=1'; }; qc.imageAssets = "https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/images"; qc.cssAssets = "https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/css"; qc.phpAssets = "/assets/php"; qc.jsAssets = "https://d2sebmzxyyulvv.cloudfront.net/9af3d887f8d6bafbdf5a016144dbd51d81c25fea/js"; ; DP.mushodo.intLastCommTimestamp = 1755919782;
+DP.objLangStrings={"ROSTER":"Shift","EMPLOYEE":"Person","EMPLOYEES":"People","S_TO_S":"%s a %s","EXP_OPTIMISTIC_LOCK":"Server is busy applying your previous changes. Please try a little bit later.","TAG_LINE":"Improve Your Work World","SYSTEM_WINDOW_TITLE":"%s - Powered By Deputy.com","DISABLE":"Disable","FORM_BTN_CANCEL":"Cancel","FORM_BTN_SAVE":"Save","FORM_BTN_SEND":"Send","GLOBAL_DT_TODAY":"Today","GLOBAL_DT_YESTERDAY":"Yesterday","GLOBAL_DT_TODAY":"Tomorrow","Company":"Location","EDIT":"Edit","Rostering":"Scheduling","Rostered":"Scheduled","NAME_ROSTERED_TO_START":"%s scheduled to start %s","FORTNIGHT":"Fortnight"}
+qc.regCA(new Array("loginErrorPanel","c2","btnLogin","login","c3","password","btnLoginWithFacebook","btnLoginWithApple","btnLoginWithXero","btnNewLoginWithGoogle","c5","btnSendPassword","forgot","hdnScreenRes")); ; $(document).ready(function(){ $('#loginErrorPanel_ctl').hide(); $('#btnCancel_ctl').hide(); ; $(document).trigger("qcloaded"); });</script>

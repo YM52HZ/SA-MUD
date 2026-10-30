@@ -1,0 +1,87 @@
+{
+  "model": "deepbf",
+  "subset": "imbalanced",
+  "device": "cpu",
+  "torch_threads": 12,
+  "n_test": 400,
+  "rounds": 3,
+  "warmup": 50,
+  "timing_seed_per_round": 20261010,
+  "weights_path": "output\\deepbf_weight_recovery_20261007\\imbalanced\\model.pt",
+  "weights_sha256": "89463ecb6a8c53513370032b548c60f51aeed091968305ea00ee65f7fe25c0ba",
+  "weights_bytes": 269757,
+  "params": 66754,
+  "vocab_sizes": null,
+  "cold_start": {
+    "build_seconds": 0.0026727999793365598,
+    "load_state_dict_seconds": 0.0005661000031977892,
+    "first_inference_ms": 1.5403
+  },
+  "encode_ms": {
+    "n": 1200,
+    "mean_ms": 0.13440325,
+    "p50_ms": 0.1174,
+    "p95_ms": 0.2658,
+    "min_ms": 0.0464,
+    "max_ms": 0.6214
+  },
+  "forward_ms": {
+    "n": 1200,
+    "mean_ms": 0.9156704166666666,
+    "p50_ms": 0.6709499999999999,
+    "p95_ms": 1.4576699999999998,
+    "min_ms": 0.2353,
+    "max_ms": 59.8965
+  },
+  "total_ms": {
+    "n": 1200,
+    "mean_ms": 1.0500736666666666,
+    "p50_ms": 0.7963,
+    "p95_ms": 1.7014799999999983,
+    "min_ms": 0.2859,
+    "max_ms": 60.0271
+  },
+  "throughput": {
+    "batch32": {
+      "seconds_per_pass": [
+        0.0339,
+        0.033882,
+        0.035984
+      ],
+      "samples_per_sec_mean": 11564.56,
+      "samples_per_sec_best": 11805.748
+    },
+    "batch128": {
+      "seconds_per_pass": [
+        0.024974,
+        0.018724,
+        0.023532
+      ],
+      "samples_per_sec_mean": 17849.068,
+      "samples_per_sec_best": 21362.5
+    }
+  },
+  "rss_before_model_bytes": 330264576,
+  "rss_peak_bytes": 338079744,
+  "check_vs_saved_predictions": {
+    "url_order_matches_baseline_test": true,
+    "n": 400,
+    "n_prob_within_tol": 400,
+    "max_abs_prob_diff": 5.960464483090178e-08,
+    "mean_abs_prob_diff": 9.611248988072862e-09,
+    "n_pred_diff": 0,
+    "pred_diff_urls": [],
+    "tolerance": 1e-06,
+    "old_source": "output\\deepbf_weight_recovery_20261007\\imbalanced\\predictions.csv",
+    "saved_model_weights_used": "deepbf_weight_recovery_20261007/model.pt（独立恢复批次权重，非原训练权重）",
+    "n_diff_vs_original_predictions": 1,
+    "note_vs_original": "恢复权重自身预测 vs 原基线预测差异计数（应与 recovery_summary.csv 一致）",
+    "model_weights_bytes": 269757,
+    "params": 66754
+  },
+  "timing_rounds_pred_check": {
+    "n_rows": 1200,
+    "n_pred_mismatch_vs_saved": 0
+  },
+  "done_at": "2026-10-10T00:41:58+0800"
+}

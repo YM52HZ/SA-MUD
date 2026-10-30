@@ -1,0 +1,13 @@
+<title>Admin Login</title>
+<img src="/auth/resources/th6u6/login/custom/img/ActiveWorks_ActiveNet_logo.svg" alt="ActiveNet Logo">
+<form onsubmit="login.disabled = true; return true;" action="https://anprodlogin.active.com/auth/realms/activenet/login-actions/authenticate?session_code=0fXrEPav4wlIaGEUdrNJI6pcKorPxbCjS9Bsw1ZS9x8&amp;execution=f967487e-3dc3-4ecf-854b-503a0d7f7422&amp;client_id=activenet&amp;tab_id=J0yN_qu81yU&amp;client_data=eyJydSI6Imh0dHBzOi8vYW5wcm9kLmFjdGl2ZS5jb20vbmNhY2Mvc2VydmxldC9wcm9jZXNzS2V5Y2xvYWtBZG1pbkxvZ2luLnNkaSIsInJ0IjoiY29kZSJ9" method="post" name="login" id="loginForm" target="_top">
+<button id="signInBtn" class="sign-in-btn" type="button" onmousedown="signIn();">Sign in</button>
+<a href="http://www.activenetwork.com/" target="_blank" aria-label="activenetwork official website">
+<img src="/auth/resources/th6u6/login/custom/img/ActiveNetwork_footer_logo.png" alt="Active Logo">
+</a>
+<a class="page-footer__link" href="http://www.activenetwork.com/information/terms-of-use.htm" target="_blank">Terms and Conditions</a>
+<a class="page-footer__link" href="http://www.activenetwork.com/information/copyright-policy" target="_blank">Copyright Policy</a>
+<a class="page-footer__link" href="https://www.activenetwork.com/information/processor-privacy-policy" target="_blank">Privacy</a>
+<a class="page-footer__link" href="http://www.activenetwork.com" target="_blank">ACTIVE Network</a>
+<a class="page-footer__link" href="http://www.activenetwork.com" target="_blank">© 2025 Active Network, LLC</a>&nbsp;and/or its affiliates and licensors. All rights reserved.
+<body marginheight="0" marginwidth="0" onload="verifyCookie();">

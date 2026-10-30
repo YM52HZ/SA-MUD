@@ -1,0 +1,195 @@
+<html prefix="og: http://ogp.me/ns# fb: http://www.facebook.com/2008/fbml" lang="ja"><head>
+<meta charset="UTF-8">
+<meta name="author" content="楽天証券株式会社">
+<meta name="copyright" content="Rakuten Securities, Inc. All Rights Reserved.">
+<title>総合口座ログイン | 楽天証券</title>
+<link rel="shortcut icon" type="image/x-icon" href="https://www.rakuten-sec.co.jp/web/shared/images/fixed/favicon.ico">
+<link rel="stylesheet" href="/web/shared/css/style-bottom.css?20220214">
+<link rel="stylesheet" href="/web/shared/css/style-vact-login_renew.css">
+<link rel="canonical" href="https://www.rakuten-sec.co.jp/ITS/V_ACT_Login.html">
+<link rel="alternate" media="only screen and (max-width: 640px)" href="https://www.rakuten-sec.co.jp/smartphone/login.html">
+<!--[if lte IE 8]>
+<script type="text/javascript" src="/web/shared/js/html5.js"></script>
+<script type="text/javascript" src="/web/shared/js/selectivizr.js"></script>
+<![endif]-->
+</head>
+
+<body id="LOGIN-NO-CHAT">
+<!-- Standard RakutenCommonHeader v0.1.4 HTML starts-->
+<div class="s3-rc-h-standard" id="grpheader">
+  <noscript>
+    <div class="rc-h-noscript-bar">
+      <div class="rc-h-inner">
+        <p>JavaScriptが無効の為、一部のコンテンツをご利用いただけません。JavaScriptの設定を有効にしてからご利用いただきますようお願いいたします。（<a href="https://ichiba.faq.rakuten.net/detail/000006432">設定方法</a>）</p>
+      </div>
+    </div>
+  </noscript>
+
+  <header class="p-rf-h" role="banner">
+    <div class="p-rf-h__main">
+      <div class="p-rf-h_main">
+        <div class="l-rf-container">
+          <div class="p-rf-h_main__wrap -left">
+            <p class="p-rf-h_main__logo"><a href="https://www.rakuten-sec.co.jp/" data-ratid="vtop-header_logo" data-ratevent="click" data-ratparam="all"><img decoding="async" src="/web/shared/img/logo_pc.svg" alt="楽天証券"></a></p>
+          </div>
+          <div class="p-rf-h_main__wrap -right">
+            <ul>
+              <li>
+                <a class="c-rf-button" href="https://faq.rakuten-sec.co.jp/" data-ratid="vtop-header_faq" data-ratevent="click" data-ratparam="all" data-type="icon"><span><i class="rex-icon-help-outline" aria-hidden="true"></i><span class="c-rf-button__text">よくあるご質問</span></span></a>
+              </li>
+              <li>
+                <a class="c-rf-button" href="/web/support/" data-ratid="global-nav-support" data-ratevent="click" data-ratparam="all" data-type="icon"><span><i class="sure-icon-faq-outline" aria-hidden="true"></i><span class="c-rf-button__text">お客様サポート</span></span></a>
+              </li>
+              <li class="">
+                <button type="button" class="c-rf-button js-rsearch" data-ratid="" data-ratevent="click" data-ratparam="all" data-type="icon" aria-label="検索パネルを開く" data-v1-rsearch-mdl-open="modalRSearch"><span><i class="rex-icon-search-outline" aria-hidden="true"></i><span class="c-rf-button__text">検索</span></span></button>
+                <div class="js-rsearch__close"></div>
+              </li>
+              <li><a class="c-rf-button" href="/web/account/rsec.html" data-ratid="global-nav-header_s3-rc-h-btn_account-open" data-ratevent="click" data-ratparam="all" data-type="fill"><span><i class="rex-icon-edit-filled" aria-hidden="true"></i><span class="c-rf-button__text">口座開設</span></span></a></li>
+              <li><a class="c-rf-button" href="/ITS/V_ACT_Login.html" data-ratid="global-nav-header_s3-rc-h-btn_login" data-ratevent="click" data-ratparam="all" data-type="basic"><span><i class="rex-icon-login-outline" aria-hidden="true"></i><span class="c-rf-button__text">ログイン</span></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="p-rf-h__gnav">
+      <div class="p-rf-h_gnav" data-role="main-menu" id="main-menu">
+        <div class="l-rf-container">
+          <nav class="p-rf-gnav" role="navigation" aria-label="メインメニュー">
+            <ul class="p-rf-gnav__list col-greater-3">
+              <li data-level="1">
+                <button class="c-rf-button js-trigger" type="button" data-type="mega-down" aria-expanded="false" aria-controls="h-menu1" data-ratid="global-nav-open-first" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-button__text">はじめての方へ</span></span></button>
+                <div class="p-rf-gnav__wrap" id="h-menu1" aria-hidden="true">
+                  <div class="p-rf-gnav__promotion">
+                    <div class="c-rf-promotion">
+                      <dl class="c-rf-promotion__dtl">
+                        <dt>はじめての方へ</dt>
+                        <dd>はじめてでも使いやすい商品・サービスで、満足度の高い投資と資産形成をお届けします。</dd>
+                      </dl>
+                      <a class="s3-rc-h-section-main__visual" href="/web/lp/standard/" data-ratid="global-nav-first-pickup" data-ratevent="click" data-ratparam="all">
+                        <img decoding="async" src="/web/images/banners/lp_standard/384x176.png" alt="はじめての方へ">
+                        <div class="s3-rc-h-section-main__caption">
+                          <p class="s3-rc-h-section-main__label">
+                            <span class="s3-rc-h-section-main__label--picup">ピックアップ</span>
+                          </p>
+                          <p class="s3-rc-h-section-main__text">楽天証券のサービスやキャンペーンをまとめてチェック！</p>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="p-rf-gnav__menu -col-3 -hasIcon">
+                    <div class="p-rf-gnav__menuWrap">
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="rex-icon-newuser-filled" aria-hidden="true"></i><span class="u-rf-font-bold">はじめての投資</span></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu1-1">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/learn/" data-ratid="global-nav-first_learn" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">投資はじめてガイド＆セミナー</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/special/howto-guide/" data-ratid="global-nav-first_sp-howto-guide" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">最初の1本、選び方ガイド</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/lp/tsumitate_start/" data-ratid="global-nav-first_tsumitate_start" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">はじめようNISAで投信積立</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/reason/" data-ratid="global-nav-first_reason" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">楽天証券が選ばれる理由</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/anshin/" data-ratid="global-nav-first_anshin" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">楽天証券のあんしん</span></span></a></li>
+                          </ul>
+                        </dd>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="rex-icon-search-outline" aria-hidden="true"></i><span class="u-rf-font-bold">投資スタイルを探す</span></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu1-2">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/style/point-investment.html" data-ratid="global-nav-first_point-investment" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">ポイント投資</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/style/nisa.html" data-ratid="global-nav-first_nisa" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">NISA</span></span></a></li>
+          
+     </dd>
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="rex-icon-ticket-outline" aria-hidden="true"></i><a href="/web/service/coupon/" data-ratid="global-nav-service_coupon" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">クーポンサービス<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                        <dt class="p-rf-gnav__menuBoxHead -multi"><span class="c-rf-text ls-004"><i class="sure-icon-birthday-outline" aria-hidden="true"></i><a href="/web/service/birthday_program/" data-ratid="global-nav-service_birthday-program" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">バースデープログラム<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox -multi -multi-m">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text" style="display:inline;"><i class="sure-icon-paidservice-outline" aria-hidden="true"></i><span class="u-rf-font-bold" style="top:auto;">有料サービス</span></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu3-3">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" style="padding-right:4px;" href="/web/service/paidservice/gltd_insurance/" data-ratid="global-nav-service_paidservice_gltd-insurance" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">NISAらくらくおまもり保険</span></span></a></li>
+                          </ul>
+                        </dd>
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-bank-outline" aria-hidden="true"></i><a href="/web/bank/" data-ratid="global-nav-service_bank" data-ratevent="click" data-ratparam="all"><span class="u-rf-font-13px u-rf-font-bold">銀行連携</span><br><span class="u-rf-font-bold">マネーブリッジ<i class="rex-icon-chevron-right" aria-hidden="true"></i></span></a></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu3-4">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/auto-sweep.html" data-ratid="global-nav-service_bank-auto-sweep" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">自動入出金（スイープ）</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/rakuraku-in.html" data-ratid="global-nav-service_bank-rakuraku-in" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">らくらく入金</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/rakuraku-out.html" data-ratid="global-nav-service_bank-rakuraku-out" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">らくらく出金</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/balance.html" data-ratid="global-nav-service_bank-balance" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">残高表示サービス</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/anshin.html" data-ratid="global-nav-service_bank-anshin" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">投資あんしんサービス</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/bank/happyprogram.html" data-ratid="global-nav-service_bank-happyprogram" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">ハッピープログラム</span></span></a></li>
+                          </ul>
+                        </dd>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-news-outline" aria-hidden="true"></i><a href="/web/service/investment/" data-ratid="global-nav-service_investment" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">投資情報サービス<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu3-5">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/" target="_blank" data-ratid="global-nav-service_toshiru" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">投資情報メディア<br>「トウシル」</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/investment/nikkei.html" data-ratid="global-nav-service_invest-nikkei" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">日経テレコン</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/investment/quarterly.html" data-ratid="global-nav-service_invest-quarterly" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">四季報情報</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/mailservice/marketarrow/" data-ratid="global-nav-mailservice_marketarrow" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">投資情報メールサービス</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/mailservice/indices_alert.html" data-ratid="global-nav-mailservice_indices_alert" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">経済指標アラートメール</span></span></a></li>
+                          </ul>
+                        </dd>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="rex-icon-edit-outline" aria-hidden="true"></i><a href="/web/support/job.html" data-ratid="global-nav-support_job" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">各種手続き<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu3-6">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/pay/" data-ratid="global-nav-service_pay" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">入出金</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/session/" data-ratid="global-nav-service_session" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">取引時間</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/mailservice/" data-ratid="global-nav-service_mailservice" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">メールサービス</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/under_age/" data-ratid="global-nav-service_under_age" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">未成年口座</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/products/account.html" data-ratid="global-nav-service_account" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">各種口座の開設方法</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/service/mynumber/" data-ratid="global-nav-service_mynumber" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">マイナンバー</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/support/tax/" data-ratid="global-nav-support_tax" data-ratev
+den="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/movie-lab" target="_blank" data-ratid="global-nav-toshiru_movie-lab" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">動画でわかる投資と<br>マーケット</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="/web/market/video/stockvoice.html" data-ratid="global-nav-learn_market-news" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">楽天証券マーケットNEWS</span></span></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://www.youtube.com/playlist?list=PLiUUw-5SMcZvNnZhCviswLgmaKBZ34VBa" target="_blank" data-ratid="global-nav-learn_market-live-youtube" data-ratevent="click" data-ratparam="all"><span><span class="c-rf-link__text">FXマーケットライブYouTube</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                          </ul>
+                        </dd>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-tousiru" aria-hidden="true"></i><a href="https://media.rakuten-sec.net/" target="_blank" data-ratid="global-nav-toshiru" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">トウシルで学ぶ<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                        <dd class="p-rf-gnav__menuBoxBody" id="h-menu6-5">
+                          <ul>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/category/3minutes" target="_blank" data-ratid="global-nav-toshiru_3minutes-news" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">投資と経済の<br>最新ニュース</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/toushi-beginner" target="_blank" data-ratid="global-nav-toshiru_toushi-beginner" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">やさしい投資超入門</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/kabuyutai" target="_blank" data-ratid="global-nav-toshiru_kabuyutai" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">株主優待で銘柄探し</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/haitou" target="_blank" data-ratid="global-nav-toshiru_haitou" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">高配当で銘柄探し</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/point" target="_blank" data-ratid="global-nav-toshiru_point" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">ポイントでお試し投資</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/ud/theme_simple/theme_code/blogger" target="_blank" data-ratid="global-nav-toshiru_blogger-interview" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">人気投資家の成功・失敗</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                            <li data-level="2"><a class="c-rf-link -basic" href="https://media.rakuten-sec.net/list/votes" target="_blank" data-ratid="global-nav-toshiru_votes" data-ratevent="click" data-ratparam="all" rel="noopener noreferrer"><span><span class="c-rf-link__text">お金と投資の<br>アンケート調査</span></span><i class="rex-icon-newwindow-outline" aria-hidden="true"></i></a></li>
+                          </ul>
+                        </dd>
+                      </dl>
+                    </div>
+
+                    <div class="p-rf-gnav__menuWrap">
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-general-outline" aria-hidden="true"></i><a href="/web/learn/toushiru/" data-ratid="global-nav-learn_ToushiruAcademy" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">トウシルアカデミー<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-general-outline" aria-hidden="true"></i><a href="/web/learn/seminar/asset_college/" data-ratid="global-nav-learn_asset_college" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">資産づくりカレッジ<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-general-outline" aria-hidden="true"></i><a href="/web/lp/investment_academy/2024/" data-ratid="gglobal-nav-learn_investment_academy" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">株式投資アカデミー<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                      </dl>
+                      <dl class="p-rf-gnav__menuBox">
+                        <dt class="p-rf-gnav__menuBoxHead"><span class="c-rf-text"><i class="sure-icon-general-outline" aria-hidden="true"></i><a href="/web/lp/fx-cfd_academy/2024/" data-ratid="global-nav-learn_fx-cfd_academy" data-ratevent="click" data-ratparam="all" class="u-rf-font-bold">FX・CFDアカデミー<i class="rex-icon-chevron-right" aria-hidden="true"></i></a></span></dt>
+                      </dl>
+                    </div>
+
+                  </div>
+                  <button class="c-rf-close-button js-megaClose" type="button" aria-label="閉じる" data-type="close"><i class="rex-icon-close" aria-hidden="true"></i></button>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-rf-h__sub">
+<script src="//jp.rakuten-static.com/1/grp/banner/js/create_fintech.js"></script></div></header></div></body></html>

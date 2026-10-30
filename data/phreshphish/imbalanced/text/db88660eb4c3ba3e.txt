@@ -1,0 +1,14 @@
+<title>Paycom® - Client Services Login</title>
+<form method="POST" action="cl-loginproc.php" name="frmClLogin" target="_top" class="row">
+    <input type="text" data-parsley-errors-container="#error-64463" id="clientcode" name="clientcode" size="25" maxlength="5" class="clientcodeText">
+    <input type="text" data-parsley-errors-container="#error-76600" id="username" name="username" size="25" maxlength="12" class="usernameText">
+    <input type="password" data-parsley-errors-container="#error-38875" id="password" name="password" maxlength="128" autocomplete="off" size="25" class="passwordText checkForCapslock">
+    <input type="submit" value="Log In" id="btnSubmit" name="login" class="buttonPrimary">
+</form>
+<input type="hidden" value="https://www.paycomonline.net/v4/cl/">
+<a id="ssoBtnLink" class="ssoBtn" href="https://www.paycomonline.net/v4/cl/cl-login.php?sso=1">Use Single Sign-On</a>
+<a href="http://www.paycom.com/" target="_top" style="text-decoration: underline" class="fbLink">&lt;&lt; Back to http://www.paycom.com/</a>
+<a class="loginFooterText loginTerms" target="_blank" href="https://www.paycom.com/terms-of-use.php">
+            TERMS OF USE        </a>
+<a class="loginFooterText loginPrivacyPolicy" target="_blank" href="https://www.paycom.com/privacy.php">
+            PRIVACY POLICY        </a>

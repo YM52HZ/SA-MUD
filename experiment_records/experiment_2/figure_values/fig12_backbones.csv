@@ -1,0 +1,13 @@
+dataset,subset,scheme,llm,k,n_target,evaluated,dropped,accuracy_pct,precision_pct,recall_pct,f1_pct,tp,tn,fp,fn,source
+PhreshPhish,balanced,SA-MUD,GPT-5,12.0,400,400,0,91.25,97.69,84.5,90.62,169,196,4,31,data/phreshphish/balanced/samud_gpt5_test_k12/metrics_test_k12.json
+PhreshPhish,balanced,SA-MUD,GPT-4o,8.0,400,400,0,89.75,94.41,84.5,89.18,169,190,10,31,output/gpt4o_droprescue_20261009/balanced/samud/metrics_revised_k8.json（10-09 补跑修订；原 390/10）
+PhreshPhish,balanced,SA-MUD,Qwen2.5-72B,12.0,400,400,0,87.5,97.47,77.0,86.03,154,196,4,46,output/spark3_samud_selected_test400_20261008/balanced/metrics.json
+PhreshPhish,balanced,Prompt-URL,GPT-5,4.0,400,400,0,86.5,93.45,78.5,85.33,157,189,11,43,data/phreshphish/balanced/baseline_li_gong_gpt5/metrics_test_k4.json
+PhreshPhish,balanced,Prompt-URL,GPT-4o,6.0,400,400,0,87.75,93.14,81.5,86.93,163,188,12,37,output/additional_backbone_gpt4o_20261006/balanced/li_gong/metrics_test.csv
+PhreshPhish,balanced,Prompt-URL,Qwen2.5-72B,16.0,400,400,0,86.0,93.37,77.5,84.7,155,189,11,45,output/spark3_li_selected_test400_20261008/balanced/metrics.json
+PhreshPhish,imbalanced,SA-MUD,GPT-5,12.0,400,400,0,96.75,89.23,90.63,89.92,58,329,7,6,output/remaining_drop_retry_20261010/gpt5_imbalanced_revised.json（10-10 补跑修订；原 398/2）
+PhreshPhish,imbalanced,SA-MUD,GPT-4o,4.0,400,400,0,94.25,78.08,89.06,83.21,57,320,16,7,output/gpt4o_droprescue_20261009/imbalanced/samud/metrics_revised_k4.json（10-09 补跑修订；原 385/15）
+PhreshPhish,imbalanced,SA-MUD,Qwen2.5-72B,4.0,400,399,1,95.49,87.1,84.38,85.71,54,327,8,10,output/spark3_samud_selected_test400_20261008/imbalanced/metrics.json；dropped 1 条为输入超长（34.5k tokens > 部署上限 32k），非网络原因
+PhreshPhish,imbalanced,Prompt-URL,GPT-5,12.0,400,400,0,94.5,83.87,81.25,82.54,52,326,10,12,data/phreshphish/imbalanced/baseline_li_gong_gpt5/metrics_test_k12.json
+PhreshPhish,imbalanced,Prompt-URL,GPT-4o,6.0,400,400,0,94.75,86.44,79.69,82.93,51,328,8,13,output/gpt4o_droprescue_20261009/imbalanced/li_gong/metrics_revised_k6.json（10-09 补跑修订；原 395/5）
+PhreshPhish,imbalanced,Prompt-URL,Qwen2.5-72B,14.0,400,400,0,89.5,63.41,81.25,71.23,52,306,30,12,output/spark3_li_selected_test400_20261008/imbalanced/metrics.json

@@ -1,0 +1,35 @@
+<title>AmWINS Group, Inc. - New Mountain Capital</title>
+<img src="https://www.newmountaincapital.com/wp-content/uploads/2019/06/nmc_logo_main_color.svg" alt="nmc_logo">
+<a target="_blank" class="visit_www margin_b ms ar_link cursor vert_al blue" href="https://www.amwins.com/">
+    <span class="link_title">Visit website</span>
+    <span class="arrow"></span>
+</a>
+<script>
+    $.ajax({
+        url: "https://www.newmountaincapital.com/wp-admin/admin-ajax.php",
+        type:'POST',
+        data: "action=ajaxnmcportfolio&portfolioid="+ previd,
+        success: function(data){$('.prev_link').attr('href',data).removeClass('prev_def');}
+    });
+    $.ajax({
+        url: "https://www.newmountaincapital.com/wp-admin/admin-ajax.php",
+        type:'POST',
+        data: "action=ajaxnmcportfolio&portfolioid="+ nextid,
+        success: function(data){$('.next_link').attr('href',data).removeClass('prev_def');}
+    });
+</script>
+<title>AmWINS Group, Inc.</title>
+<a class="go_back margin_b ms ar_link cursor vert_al blue" href="https://www.newmountaincapital.com/our-strategies/private-equity/portfolio/">
+<a href="https://www.newmountaincapital.com"><img src="https://www.newmountaincapital.com/wp-content/uploads/2019/06/nmc_logo_main_white.svg" alt="nmc_logo"></a>
+<a href="mailto:NMC-GeneralInquiry@newmountaincapital.com">NMC-GeneralInquiry@newmountaincapital.com</a>
+<a href="https://www.newmountaincapital.com/about-us/">About Us</a>
+<a href="https://www.newmountaincapital.com/our-strategies/private-equity/">Private Equity</a>
+<a href="https://www.newmountaincapital.com/our-strategies/private-equity/portfolio/">Portfolio</a>
+<a href="https://www.newmountaincapital.com/our-strategies/credit/">Credit</a>
+<a href="https://www.newmountaincapital.com/our-strategies/net-lease/">Net Lease</a>
+<a href="https://www.newmountaincapital.com/our-team/">Team</a>
+<a href="https://www.newmountaincapital.com/social-responsibility/">Social Responsibility</a>
+<a href="https://www.newmountaincapital.com/news/">News</a>
+<a href="https://www.newmountaincapital.com/contact/">Contact</a>
+<a rel="privacy-policy" href="https://www.newmountaincapital.com/privacy-notice/">Privacy Notice</a>
+<a href="https://www.newmountaincapital.com/disclosures/">Disclosures</a>

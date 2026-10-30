@@ -1,0 +1,37 @@
+<title>e JALポイント特典：必要なマイル数・有効期限 - JALマイレージバンク</title>
+<form onsubmit="return checkInsiteSearchInput(this);" action="/jp/ja/insite-search/" name="insiteSearchFrm" method="get" class="custom">
+<input type="text" id="keyword01" name="keyword" size="21" class="search-input" autocomplete="off" value="" placeholder="キーワードを入力" aria-label="キーワードを入力">
+<input type="hidden" value="jalcojp" name="collection">
+<input type="hidden" value="utf-8" name="charset">
+<button type="button" class="search-open-btn" id="JS_hdrSearchOpen" aria-hidden="false">サイト検索</button>
+<button type="submit" data-search="false" class="search-execute-btn dis-hide" id="JS_hdrSearchSubmit"><img src="/jp/ja/commonY20/rn23/img_sites/icon_search_wt.svg" alt="サイト検索"></button>
+</form>
+<form id="JS_spLogin" name="memLogin" action="https://sp5971.jal.co.jp/JmbSp/JR/LogIn_ja.do" method="post">
+<input type="hidden" name="TopCategory" value="JAL">
+</form>
+<form name="gnaviMemRoomLoginFrm" action="https://www121.jal.co.jp/JmbWeb/JR/Dispatcher_ja.do" target="otherwindow" method="post">
+<input type="hidden" value="https://www121.jal.co.jp/JmbWeb/JR/JALCardGuidance_ja.do" name="memberBackUrl">
+<input type="hidden" value="5,13" name="memberPattern">
+<input type="hidden" value="https://jalcard.jal.co.jp/cgi-bin/myjalcard/login.cgi" name="guestBackUrl">
+</form>
+<form name="gnaviReserve" action="https://sp5971.jal.co.jp/JmbSp/JR/Dispatcher_ja.do" method="post">
+<input type="hidden" name="memberBackUrl" value="https://sp5971.jal.co.jp/sp/CfmMemberLoginPage.do">
+<input type="hidden" name="guestBackUrl" value="https://sp5971.jal.co.jp/sp/CfmMemberLoginPage.do">
+<input type="hidden" name="memberPattern" value="13,22">
+</form>
+<form name="gnaviIntMyBookingsFrm" action="https://book-i.jal.co.jp/JLInt/dyn/air/postBooking/myBookings" method="post">
+<input type="hidden" name="SITE" value="J019J019">
+<input type="hidden" name="LANGUAGE" value="JP">
+<input type="hidden" name="COUNTRY_SITE" value="JAL_JR_JP">
+<input type="hidden" name="ENC" value="">
+<input type="hidden" name="ENCT" value="2">
+<input type="hidden" name="DEVICE_TYPE" value="DESKTOP">
+</form>
+<form name="gnaviIntMyBookingsFrmSP" action="https://book-i.jal.co.jp/JLInt/dyn/air/postBooking/myBookings" method="post">
+<input type="hidden" name="SITE" value="J019J019">
+<input type="hidden" name="LANGUAGE" value="JP">
+<input type="hidden" name="COUNTRY_SITE" value="JAL_JR_JP">
+<input type="hidden" name="ENC" value="">
+<input type="hidden" name="ENCT" value="2">
+<input type="hidden" name="DEVICE_TYPE" value="MOBILE">
+</form>

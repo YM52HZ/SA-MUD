@@ -1,0 +1,46 @@
+<html lang="en" dir="ltr" class="win firefox firefox1 gecko gecko1"><head>
+  <link rel="icon" href="https://static.wixstatic.com/media/d70ae7_f49dc3b11c62487da81a52d43a92c7d3~mv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/d70ae7_f49dc3b11c62487da81a52d43a92c7d3~mv2.png">
+  <title data-i18n="klinedoc.pagetitle">Doctor portal</title>
+  <script async="" src="//cdn.matomo.cloud/klineeurope.matomo.cloud/matomo.js"></script>
+  <script src="https://polyfill.io/v3/polyfill.min.js"></script>
+  <script src="https://browser.sentry-cdn.com/5.9.1/bundle.min.js" integrity="sha384-/x1aHz0nKRd6zVUazsV6CbQvjJvr6zQL2CHbQZf3yoLkezyEtZUpqUNnOLW9Nt3v" crossorigin="anonymous"></script>
+  <img src="https://clearalignerportal.com/img/ClearalignerLogo.png">
+  <img src="https://clearalignerportal.com/img/ClearalignerLogo.png">
+  <form id="loginForm">
+            <div class="form-group">
+              <label for="email" data-i18n="klinedoc.email">E-Mail</label>
+              <input type="email" class="form-control" id="email" placeholder="E-Mail" data-i18n="[placeholder]klinedoc.email">
+            </div>
+            <div class="form-group">
+              <label for="pass" data-i18n="klinedoc.password">Passwort</label>
+              <input type="password" class="form-control" id="pass" placeholder="Passwort" data-i18n="[placeholder]klinedoc.password"><i id="showPwd" class="fa fa-eye-slash" aria-hidden="true"></i>
+            </div>
+          <div class="card-footer">
+            <button id="loginBTN" type="submit" class="btn btn-dark" data-i18n="klinedoc.logIn">Einloggen</button>
+          </div>
+        </form>
+  <footer>
+    <div class="footer-panel" style="width: 100%;text-align:center">
+      <a target="_blank" href="https://www.kline-europe.com/agb" class="small" data-i18n="klinedoc.terms_n_conditions">Allgemeine Geschäftsbedingungen</a> |
+      <a target="_blank" href="https://www.kline-europe.com/impress" class="small" data-i18n="klinedoc.privacy_policy">Datenschutzbestimmungen</a>
+    </div>
+  </footer>
+  <script>
+// var popupMsg = document.getElementById("myPopup");
+//     var popupClose = document.getElementsByClassName("close")[0];
+
+//     popupClose.onclick = function() {
+//       popupMsg.style.display = "none";
+//     }
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+   var u="https://klineeurope.matomo.cloud/";
+   _paq.push(['setTrackerUrl', u+'matomo.php']);
+   _paq.push(['setSiteId', '4']);
+   var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+   g.async=true; g.src='//cdn.matomo.cloud/klineeurope.matomo.cloud/matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+ </script>
+</body></html>

@@ -1,0 +1,18 @@
+<title>Hellebrand Tech</title>
+<h1 class="text-lg font-bold animate-pulse transition-colors" style="color: var(--color-primary);">HELLEBRAND TECH</h1>
+<img src="/agent1.png" alt="ALEX" class="w-full h-full object-cover">
+<form class="h-full flex items-center p-2 lg:p-4 gap-2 lg:gap-3">
+  <div class="flex-1 relative">
+    <div class="absolute left-2 lg:left-3 top-1/2 -translate-y-1/2 text-sm font-mono transition-colors text-terminal-text">$&gt;</div>
+    <input type="text" placeholder="Type your message..." class="w-full h-10 lg:h-12 pl-8 lg:pl-10 pr-20 lg:pr-4 border border-terminal-border 
+                     rounded text-terminal-text placeholder-terminal-text/30 
+                     focus:outline-none focus:transition-colors focus:shadow-[0_0_10px_var(--glow-color)]
+                     transition-all duration-200 font-mono text-sm lg:text-base" value="">
+    <div class="absolute right-2 lg:right-3 top-1/2 -translate-y-1/2 hidden lg:block"><span class="text-xs text-terminal-text/30 font-mono transition-colors">Press Enter to send</span></div>
+  </div>
+  <button type="submit" disabled="" class="h-10 lg:h-12 px-3 lg:px-6 rounded flex items-center gap-1 lg:gap-2 font-mono text-xs lg:text-sm
+                    transition-all duration-200 border touch-manipulation
+                    bg-terminal-gray border-terminal-border text-terminal-text/30 cursor-not-allowed" tabindex="0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send w-4 h-4"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg><span class="hidden lg:inline">Send</span>
+  </button>
+</form>

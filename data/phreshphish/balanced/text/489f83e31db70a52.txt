@@ -1,0 +1,489 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pax Gold - The safest way to own investment-grade gold</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+    --ck-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --ck-primary-color: #667eea;
+    --ck-primary-hover: #5a67d8;
+    --ck-success-color: #48bb78;
+    --ck-error-color: #f56565;
+    --ck-text-primary: #2d3748;
+    --ck-text-secondary: #718096;
+    --ck-bg-primary: #ffffff;
+    --ck-bg-secondary: #f7fafc;
+    --ck-border-color: #e2e8f0;
+    --ck-shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    --ck-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --ck-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --ck-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Enhanced animations and transitions */
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        backdrop-filter: blur(0px);
+    }
+    to {
+        opacity: 1;
+        backdrop-filter: blur(8px);
+    }
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.9) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1) translateY(0);
+    }
+}
+
+@keyframes buttonPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(102, 126, 234, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(102, 126, 234, 0);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200px 0;
+    }
+    100% {
+        background-position: calc(200px + 100%) 0;
+    }
+}
+
+body.modal-open {
+    overflow: hidden !important;
+    height: 100% !important;
+    position: relative !important;
+}
+
+html.modal-open {
+    overflow: hidden !important;
+}
+
+.modal-connect-container {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.modal-connect-container h1 {
+    margin: 0 0 30px 0;
+    color: #1a1a1a;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.modal-connect-button {
+    background: #007AFF;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    user-select: none;
+    font-family: var(--ck-font-family);
+}
+
+.modal-connect-button:hover {
+    background: #0056CC;
+}
+
+.modal-connect-button:active {
+    transform: scale(0.98);
+    transition: transform 0.1s;
+}
+
+.modal-connect-button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(0px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: var(--ck-font-family) !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+    backdrop-filter: blur(8px);
+}
+
+.modal-container {
+    background: var(--ck-bg-primary);
+    color: var(--ck-text-primary);
+    padding: 32px;
+    border-radius: 24px;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: var(--ck-shadow-xl), 0 0 0 1px rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    transform: scale(0.9) translateY(20px);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    font-family: var(--ck-font-family) !important;
+    box-sizing: border-box;
+    outline: none;
+    overflow: hidden;
+}
+
+.modal-overlay.active .modal-container {
+    transform: scale(1) translateY(0);
+}
+
+/* Add subtle background pattern to modal container */
+.modal-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.3), transparent);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.modal-header .icon-placeholder {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666666;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666666;
+    transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.2s ease;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-button:hover {
+    color: #ff4444;
+    text-shadow: 0 0 12px rgba(255, 68, 68, 0.6);
+    transform: rotate(90deg) scale(1.1);
+}
+
+.close-button:active {
+    transform: rotate(90deg) scale(0.95);
+}
+
+.wallet-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.wallet-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+    background: var(--ck-bg-primary);
+    border: 1px solid var(--ck-border-color) !important;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    box-shadow: var(--ck-shadow-sm);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    overflow: hidden;
+}
+
+.wallet-option:hover {
+    background: var(--ck-bg-secondary);
+    border-color: var(--ck-primary-color);
+    transform: translateY(-2px);
+    box-shadow: var(--ck-shadow-lg), 0 0 0 1px rgba(102, 126, 234, 0.1);
+}
+
+.wallet-option::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.wallet-option:hover::before {
+    left: 100%;
+}
+
+.wallet-option:active {
+    transform: translateY(0);
+}
+
+.wallet-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    color: #1a1a1a;
+    flex: 1;
+}
+
+.wallet-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.wallet-icon svg {
+    width: 32px;
+    height: 32px;
+    transition: transform 0.2s ease;
+}
+
+.wallet-option:hover .wallet-icon svg {
+    transform: scale(1.05);
+}
+
+.popular-label {
+    background: #3B82F6;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.1px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.modal-footer {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    font-weight: 400;
+}
+
+.modal-footer:hover {
+  
+e-icon">
+                        <h3 class="feature-title">Cost-efficient</h3>
+                        <p class="feature-text">
+                            Paxos offers PAXG at a lower cost structure than that of other gold tokens, gold ETFs and 
+                            LBMA 400 t oz bars, with a low minimum purchase amount and zero storage fees.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <img src="2.png" alt="Secure and regulated" class="feature-icon">
+                        <h3 class="feature-title">Secure and regulated</h3>
+                        <p class="feature-text">
+                            The allocated gold that backs PAXG is custodied in LBMA vaults and audited monthly. Paxos is a trust company and 
+                            custodian regulated by the New York State Department of Financial Services.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <img src="3.png" alt="No settlement risk" class="feature-icon">
+                        <h3 class="feature-title">No settlement risk</h3>
+                        <p class="feature-text">
+                            Purchasing PAXG is free from settlement and credit risk, with near instantaneous 
+                            settlement in addition to T+2 (versus only T+2 for Gold ETFs and LBMA bars).
+                        </p>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <img src="4.png" alt="Redeemable" class="feature-icon">
+                        <h3 class="feature-title">Redeemable</h3>
+                        <p class="feature-text">
+                            PAXG is the only gold token you can redeem for LBMA-accredited Good Delivery gold 
+                            bullion bars. Institutional customers can also redeem for unallocated Loco London Gold. 
+                            Redeem for USD at current gold market prices at any time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lookup-section">
+        <div class="container">
+            <div class="lookup-content">
+                <div class="lookup-left">
+                    <h2 class="lookup-title">Airdrop Eligibility Check</h2>
+                    <p class="lookup-description">
+                        Check if your wallet is eligible for the Pax Gold airdrop. Enter your Ethereum address 
+                        to verify your qualification status and see how many PAXG tokens you can claim.
+                    </p>
+                    
+                    <form class="lookup-form" id="eligibilityForm">
+                        <div class="input-group">
+                            <input type="text" placeholder="Enter your Ethereum Address" class="lookup-input" id="ethereumAddress" required="">
+                            <button type="submit" class="lookup-button" id="checkButton">Check Eligibility</button>
+                        </div>
+                    </form>
+                    
+                    <div class="eligibility-result" id="eligibilityResult" style="display: none;">
+                        <div class="success-message">
+                            <h3>🎉 Great news! You're eligible for the PAXG airdrop!</h3>
+                            <p>Your wallet qualifies for free PAXG tokens. Click below to claim your rewards now.</p>
+                            <button class="hero-btn primary-btn claim-btn connectWallet">Claim Rewards</button>
+                        </div>
+                    </div>
+                    
+                    <p class="lookup-disclaimer">
+                        Eligibility is based on wallet activity and PAXG holdings. Only self-custody wallets are eligible (not exchange wallets).
+                    </p>
+                </div>
+                
+                <div class="lookup-right">
+                    <img src="lookup.png" alt="Airdrop Eligibility Check" class="lookup-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="comparison-section">
+        <div class="container">
+            <h2 class="comparison-title">Why Pax Gold?</h2>
+            
+            <div class="table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th class="criteria-header"></th>
+                            <th class="pax-gold-header">Pax Gold</th>
+                            <th class="comparison-header">Major Gold ETFs</th>
+                            <th class="comparison-header">Gold Futures (Comex)</th>
+                            <th class="comparison-header">LBMA 400t oz Gold Bar</th>
+                            <th class="comparison-header">Unallocated Gold</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="criteria-cell">Custody Fees</td>
+                            <td class="pax-gold-cell">No Fee</td>
+                            <td class="comparison-cell">19-40 bps per annum</td>
+                            <td class="comparison-cell">N/A</td>
+                            <td class="comparison-cell">5-25 bps per annum</td>
+                            <td class="comparison-cell">0-10 bps per annum</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-cell">Minimum Purchase</td>
+                            <td class="pax-gold-cell">0.01 t oz ~$20</td>
+                            <td class="comparison-cell">1 share (currently $200)</td>
+                            <td class="comparison-cell">1 contract<br>(100 t oz = ~$200K)</td>
+                            <td class="comparison-cell">Typically ~$800K<br>minimum per bar</td>
+                            <td class="comparison-cell">Variable</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-cell">Time to Settle</td>
+                            <td class="pax-gold-cell">Instant*</td>
+                            <td class="comparison-cell">T+2 days</td>
+                            <td class="comparison-cell">Expiration date</td>
+                            <td class="comparison-cell">T+2 days</td>
+                            <td class="comparison-cell">T+2 days</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-cell">Allocated</td>
+                            <td class="pax-gold-cell">
+                                <span class="checkmark">✓</span>
+                            </td>
+                            <td class="comparison-cell">Variable</td>
+                            <td class="comparison-cell">
+                                <span class="cross">✗</span>
+                            </td>
+                            <td class="comparison-cell">
+                                <span class="checkmark">✓</span>
+                            </td>
+                            <td class="comparison-cell">
+                                <span class="cross">✗</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-cell">Instantly Redeemable for Physical</td>
+                            <td class="pax-gold-cell">
+                                <span class="checkmark">✓</span>
+                            </td>
+                            <td class="comparison-cell">$4.00</td>
+                            <td class="comparison-cell">
+                                <span class="cross">✗</span>
+                            </td>
+                            <td clas

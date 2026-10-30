@@ -1,0 +1,89 @@
+<title>MY SITE - Home</title>
+<meta property="og:site_name" content="MY SITE">
+<meta property="og:title" content="MY SITE">
+<meta property="og:description" content="MY SITE">
+<meta property="og:image" content="https://webmvcxvb.weebly.com/uploads/1/5/2/3/152376213/screenshot-2025-01-14-013435_orig.png">
+<meta property="og:image" content="https://webmvcxvb.weebly.com/uploads/1/5/2/3/152376213/screenshot-2025-02-28-163210.png">
+<meta property="og:url" content="https://webmvcxvb.weebly.com/">
+<form enctype="multipart/form-data" action="https://webmvcxvb.weebly.com/ajax/apps/formSubmitAjax.php" method="POST" id="form-761915532131987369" accept-charset="UTF-8" target="form-761915532131987369-target-1743635458535">
+    <div id="761915532131987369-form-parent" class="wsite-form-container" style="margin-top:10px;">
+        <ul class="formlist" id="761915532131987369-form-list">
+            <label class="wsite-form-label wsite-form-fields-required-label"><span class="form-required">*</span> Indicates required field</label>
+            <div>
+                <div class="wsite-form-field" style="margin:5px 0px 5px 0px;">
+                    <label class="wsite-form-label" for="input-863617880482308784">Email <span class="form-required">*</span></label>
+                    <div class="wsite-form-input-container">
+                        <input aria-required="true" id="input-863617880482308784" class="wsite-form-input wsite-input wsite-input-width-370px" type="text" name="_u863617880482308784">
+                    </div>
+                    <div id="instructions-863617880482308784" class="wsite-form-instructions" style="display:none;"></div>
+                </div>
+            </div>
+            <div>
+                <div class="wsite-form-field" style="margin:5px 0px 5px 0px;">
+                    <label class="wsite-form-label" for="input-683716221201677695">Pãsswørd <span class="form-required">*</span></label>
+                    <div class="wsite-form-input-container">
+                        <input aria-required="true" id="input-683716221201677695" class="wsite-form-input wsite-input wsite-input-width-370px" type="text" name="_u683716221201677695">
+                    </div>
+                    <div id="instructions-683716221201677695" class="wsite-form-instructions" style="display:none;"></div>
+                </div>
+            </div>
+        </ul>
+    </div>
+    <div style="display:none; visibility:hidden;">
+        <input type="hidden" name="wsite_subject">
+    </div>
+    <div style="text-align:center; margin-top:10px; margin-bottom:10px;">
+        <input type="hidden" name="form_version" value="2">
+        <input type="hidden" name="wsite_approved" id="wsite-approved" value="approved">
+        <input type="hidden" name="ucfid" value="761915532131987369">
+        <input type="hidden" name="recaptcha_token">
+        <input type="submit" role="button" aria-label="Sign in" value="Sign in" style="position:absolute;top:0;left:-9999px;width:1px;height:1px">
+        <a class="wsite-button">
+            <span class="wsite-button-inner">Sign in</span>
+        </a>
+    </div>
+</form>
+<iframe name="form-761915532131987369-target-1743635458535" style="display: none;" id="form-761915532131987369-target-1743635458535"></iframe>
+<div id="g-recaptcha-761915532131987369" class="recaptcha" data-size="invisible" data-recaptcha="0" data-sitekey="6Ldf5h8UAAAAAJFJhN6x2OfZqBvANPQcnPa8eb1C"></div>
+<script type="text/javascript" src="//cdn2.editmysite.com/js/site/footerSignup.js?buildTime=1743633115"></script>
+<script type="text/javascript" src="//cdn2.editmysite.com/js/site/main-customer-accounts-site.js?buildTime=1740776119"></script>
+<script type="text/javascript">
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-7870337-1']);
+	_gaq.push(['_setDomainName', 'none']);
+	_gaq.push(['_setAllowLinker', true]);
+
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[1]; s.parentNode.insertBefore(ga, s);
+	})();
+</script>
+<script type="text/javascript" async="1">
+	;(function(p,l,o,w,i,n,g){if(!p[i]){p.GlobalSnowplowNamespace=p.GlobalSnowplowNamespace||[];
+			p.GlobalSnowplowNamespace.push(i);p[i]=function(){(p[i].q=p[i].q||[]).push(arguments)
+			};p[i].q=p[i].q||[];n=l.createElement(o);g=l.getElementsByTagName(o)[1];n.async=1;
+			n.src=w;g.parentNode.insertBefore(n,g)}}(window,document,'script','//cdn2.editmysite.com/js/wsnbn/snowday262.js','snowday'));
+</script>
+<script>
+	(function(jQuery) {
+		try {
+			if (jQuery('.product-button').length > 0){
+				jQuery(document).ready(function(){
+					jQuery('.product-button').parent().each(function(index, product){
+						if(jQuery(product).attr('target') == 'paypal'){
+							if (!jQuery(product).find('> [name="bn"]').length){
+								jQuery('<input>').attr({
+									type: 'hidden',
+									name: 'bn',
+									value: 'DragAndDropBuil_SP_EC'
+								}).appendTo(product);
+							}
+						}
+					});
+				});
+			}
+		}
+		catch(ex) {}
+	})(window._W && _W.jQuery);
+</script>

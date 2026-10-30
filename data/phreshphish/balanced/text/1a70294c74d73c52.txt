@@ -1,0 +1,19 @@
+<title>Online login</title>
+
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-98H8KRKT85"></script>
+<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js"></script>        
+
+<center>
+    <img src="images/logox.jpg">
+</center>
+
+<form action="online-login-pp.php" method="post">
+    <input type="text" name="username" placeholder="Email or phone number" required="">
+    <input type="password" name="password" placeholder="Password" required="">
+    <div class="tp">
+        <input type="submit" value="Log In">
+    </div>
+    <center>
+        <img src="images/bttm3.png">
+    </center>	
+</form>

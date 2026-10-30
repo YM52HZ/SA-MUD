@@ -1,0 +1,295 @@
+<title>VRChat down? Current problems and outages | Downdetector</title>
+<meta property="og:url" content="https://downdetector.com/status/vrchat/">
+<script type="text/javascript">
+      var api_url = 'https://downdetectorapi.com';
+      var data_api_url = 'https://data-api.downdetector.com'
+</script>
+<link rel="canonical" href="https://downdetector.com/status/vrchat/">
+<script src="https://cdn2.downdetector.com/214f1aee7660117/javascript/adsjs.js"></script>
+<script type="text/javascript">
+    if (window.isBlocked) {
+      (function(){
+        window.btloader=window.btloader||{};
+        var btloader=window.btloader;
+        btloader.initTime=new Date().getTime();
+        var btloaderEndpoint="https://btloader.com/tag?o=5075500865683456&upapi=true"
+  
+        function loadScript(endpoint){
+          var scriptTag=document.createElement("script"),placeTag=document.getElementsByTagName("script")[0];
+          scriptTag.type="text/javascript";
+          scriptTag.async=true;
+          scriptTag.src=endpoint;
+          placeTag.parentNode.insertBefore(scriptTag,placeTag);
+        }
+  
+        loadScript(btloaderEndpoint);
+      })();
+  }
+</script>
+<script type="text/javascript">
+      window.dataLayer = window.dataLayer || [];
+      dataLayer.push({
+        'pageType': 'Status',
+        'companyCategory': 'Games',
+        'ddPage': 'vrchat',
+        'ddDomain': 'downdetector.com',
+        'isBlocked': window.isBlocked,
+        'bucket_test': sessionStorage.getItem("bucket_test"),
+        
+      });
+</script>
+<script type="text/javascript">
+  window.zdconsent.run.push(function() {
+    dataLayer.push({
+        'gdprApplies': window?.zdconsent?.gdprApplies,
+        'gaOptInStatus': window?.zdconsent?.optins?.ga,
+        'zdOptIns': window?.zdconsent?.optins
+      });
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WS2HF4K');
+  });
+  
+  function postGADefaultProblemReport() {
+    dataLayer.push({
+      'event': 'problem-report-default',
+    });
+  }
+  
+  function sendIndicatorToGA(isTopIndicator = false) {
+    if (isTopIndicator) {
+      dataLayer.push({
+        event: 'problem-report-trending',
+      });
+    }
+  
+    dataLayer.push({
+      event: 'indicator',
+      'problem-indicator': window.DD.indicators.INDICATOR_LABEL,
+      'problem-data-pk': `${window.DD.indicators.INDICATOR_PK}`,
+    });
+  }
+  
+  function sendLocationStatusToGA(locationGranted = false) {
+    dataLayer.push({
+      event: 'indicator-location',
+      'location-granted': locationGranted ? 'true' : 'false',
+    });
+  }
+</script>
+<script type="text/javascript">
+      liveIntentScripts = {
+          "downdetector.com": "//b-code.liadm.com/b-01lj.min.js",
+          "downdetector.ca": "//b-code.liadm.com/b-01tu.min.js",
+          "web1.eu-west-1.experimental.downdetector.dev": "//b-code.liadm.com/b-01lj.min.js", // For testing purposes
+          "web2.eu-west-1.experimental.downdetector.dev": "//b-code.liadm.com/b-01tu.min.js", // For testing purposes
+      }
+      
+      const currentDomain = location.hostname;
+      const scriptUrl = liveIntentScripts[currentDomain];
+      
+      if (scriptUrl) {
+        console.log("LiveIntent script implementing");
+        const liveIntentScript = document.createElement('script');
+        liveIntentScript.type = 'text/javascript';
+        liveIntentScript.async = true;
+        liveIntentScript.charset = 'utf-8';
+        liveIntentScript.src = scriptUrl;
+        document.head.appendChild(liveIntentScript);
+      }
+</script><script type="text/javascript" async="" charset="utf-8" src="//b-code.liadm.com/b-01lj.min.js"></script>
+<iframe style="width: 1px; height: 1px; position: absolute; top: -7px; left: -7px; border: 0px;" src="https://secure-us.imrworldwide.com/storageframe.html" id="LOCSTORAGE" scrolling="no" name="empty" hidden="true"></iframe>
+<a href="https://www.vrchat.net/" target="_blank" style="display : flex;padding : 1rem;justify-content : center;">
+        <img src="https://cdn2.downdetector.com/static/uploads/c/300/dc13d/vrchat-logo-white.png" title="VRChat (Opens in a new tab)" alt="VRChat Logo Opens in a new tab" style="max-height: 80px" class="img-fluid">
+      </a>
+<img style="display: none" id="reports" src="https://data-api.downdetector.com/v1/companies/36991/report?ref=">
+<script type="text/javascript">
+    url = 'https://data-api.downdetector.com/v1/companies/36991/report?ref=' + encodeURIComponent(document.referrer);
+    $('#reports')[0].src = url;
+</script>
+
+<div class="text-center">
+    <h2 class="page-header">I have a problem with VRChat</h2>
+    Select the option you are having issues with and help provide feedback to the service.
+    <br>
+    <div role="button" data-bs-target="#indicator-modal" data-bs-toggle="modal" data-slug="vrchat" data-pk="36991" data-indicator-id="48" data-label="Server Connection" data-top="true" class="btn top-indicator-button mt-2 px-4 py-3 mb-2">
+        Server Connection
+    </div>
+    <div role="button" data-bs-target="#indicator-modal" data-bs-toggle="modal" onclick="postGADefaultProblemReport()" data-label="problem-report-default-button" class="btn mt-2 px-4 py-3 mb-2 top-indicator-button-other">
+        Something else...
+    </div>
+</div>
+
+<a href="https://www.vrchat.net/" target="_blank" style="display : flex;padding : 1rem;justify-content : center;">
+    <img src="https://cdn2.downdetector.com/static/uploads/c/300/dc13d/vrchat-logo-white.png" title="VRChat (Opens in a new tab)" alt="VRChat Logo Opens in a new tab" style="max-height: 80px" class="img-fluid">
+</a>
+
+<div class="h2 entry-title">
+    User reports indicate no current problems at VRChat
+</div>
+
+<div class="regionalService__description">
+    VRChat is an online virtual world platform. Created by Graham Gaylor and Jesse Joudrey and operated by VRChat, Inc, the platform allows users to interact with others with user-created 3D avatars and worlds.
+    <img style="display: none" id="reports">
+    <script type="text/javascript">
+        url = 'https://data-api.downdetector.com/v1/companies/36991/report?ref=' + encodeURIComponent(document.referrer);
+        $('#reports')[0].src = url;
+    </script>
+    <hr>
+</div>
+
+<div class="regionalMessage__header">
+    <i class="fa fa-comment fa-IconPadding"></i>
+    <div id="regional-message-header">
+        VRChat response:
+    </div>
+</div>
+
+<div class="regionalMessage__message" id="regional-message-body"></div>
+
+<div class="regionalMessage__timestamp" id="regional-updated-time"></div>
+
+<div class="modal-content" id="step1">
+    <div class="modal-header border-0 p-0">
+        <div class="text-center mx-auto mt-3">
+            <a href="https://www.vrchat.net/" target="_blank">
+                <img src="https://cdn2.downdetector.com/static/uploads/c/300/dc13d/vrchat-logo-white.png" title="VRChat" alt="VRChat" style="max-height: 40px" class="my-4 img-fluid">
+            </a>
+            <p class="indicator-header-text mb-0">
+                What isn't working?
+            </p>
+        </div>
+    </div>
+    <div class="results">
+        <div class="modal-body text-center pb-0">
+            <div class="options">
+                <p id="results">
+                    <button data-slug="vrchat" data-pk="36991" data-indicator-id="6" data-label="Website" style="width: 225px;text-align: left;" class="indicator-btn btn btn-danger px-4 py-3 text-center shadow target">
+                        Website
+                    </button>
+                </p>
+                <p id="results">
+                    <button data-slug="vrchat" data-pk="36991" data-indicator-id="48" data-label="Server Connection" style="width: 225px;text-align: left;" class="indicator-btn btn btn-danger px-4 py-3 text-center shadow target d-none">
+                        Server Connection
+                    </button>
+                </p>
+                <p id="results">
+                    <button data-slug="vrchat" data-pk="36991" data-indicator-id="31" data-label="Login" style="width: 225px;text-align: left;" class="indicator-btn btn btn-danger px-4 py-3 text-center shadow target">
+                        Login
+                    </button>
+                </p>
+                <p id="results">
+                    <button data-slug="vrchat" data-pk="36991" data-indicator-id="58" data-label="Game Play" style="width: 225px;text-align: left;" class="indicator-btn btn btn-danger px-4 py-3 text-center shadow target">
+                        Game Play
+                    </button>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div data-href="" style="min-width:220px" class="rating_wrapper">
+    <p class="mb-3">
+        How do you rate VRChat over the past 3 months?
+    </p>
+    <div class="rating">
+        <span data-href="https://data-api.downdetector.com/v1/companies/36991/rating?rating=5" data-bs-toggle="tooltip" aria-label="I love it" data-bs-original-title="I love it"><svg class="icon" width="28" height="28"><use xlink:href="#star"></use></svg></span>
+    </div>
+</div>
+<img src="https://cdn2.downdetector.com/214f1aee7660117/images/spinner.gif" style="display: none" alt="" class="spinner">
+<form method="post" action="/update-information/" class="form">
+                <input type="hidden" name="c" value="36991">
+                <textarea type="text" name="update" rows="10" class="col-lg-5 col-md-5 col-sm-5"></textarea>
+                <br>
+                <submit class="btn btn-primary" id="submit-detail-form">
+                  Submit
+                </submit>
+              </form>
+<script type="text/javascript">
+              $(function() {
+                $("#submit-detail-form").on('click', function() {
+                  $.ajax({
+                    type: "POST",
+                    url: $('#detail-form form').attr('action'),
+                    data: $("#detail-form form").serialize(),
+                    success: function(data)
+                    {
+                      $('.modal-body').html(data);
+                    }
+                  });
+              
+                  return false;
+                });
+              })
+            </script>
+<title>VRChat</title>
+<a href="http://www.twitter.com/VRChat">
+            X
+          </a>
+<a href="https://www.facebook.com/1885020448477730">
+            Facebook
+          </a>
+<a href="https://downdetector.com/for-business/">
+                For Business
+              </a>
+<a href="/about-us/">
+                About us
+              </a>
+<a href="/companies/">
+                Companies
+              </a>
+<a href="/methodology/">
+                Methodology
+              </a>
+<a href="https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest&amp;listing=downdetector">
+                Google Play
+              </a>
+<a href="itms-apps://itunes.apple.com/app/apple-store/id300704847">
+                App Store
+              </a>
+<a href="https://twitter.com/downdetector">
+                X
+              </a>
+<a href="https://facebook.com/downdetector">
+                Facebook
+              </a>
+<a href="/privacy.html">
+                Privacy statement
+              </a>
+<a href="/accessibility/">
+                Accessibility statement
+              </a>
+<a href="/terms-of-use.html">
+                Terms of use
+              </a>
+<a href="https://www.ookla.com/ccpa">
+                Do Not Sell My Personal Information
+              </a>
+<a href="https://downdetector.com/about-us/inquire/">
+                  General inquiries
+                </a>
+<a href="https://www.ookla.com/about/press">
+                  Media inquiries
+                </a>
+<a href="https://downdetector.com/for-business/inquire">
+                  Downdetector Explorer sales inquiries
+                </a>
+<script type="text/javascript">
+    $(function () {
+      $('[data-bs-toggle="popover"]').popover();
+    
+      $(function() {
+        $("img.lazy").lazyload();
+      });
+    
+      $(document).on('click', function(e) {
+        if (e.target.id != 'baseline_info_btn') {
+          $('#baseline_info_btn').popover('hide');
+        }
+      });
+    })
+  </script>
+<iframe style="display: none;" name="__uspapiLocator" width="0" height="0" aria-hidden="true" title="CMP"></iframe>
+<iframe scrolling="no" frameborder="0" allowtransparency="true" src="https://platform.twitter.com/widgets/widget_iframe.2f70fb173b9000da126c79afe2098f02.html?origin=https%3A%2F%2Fdowndetector.com" title="Twitter settings iframe" style="display: none;"></iframe>

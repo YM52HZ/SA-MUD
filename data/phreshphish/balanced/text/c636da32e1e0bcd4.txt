@@ -1,0 +1,131 @@
+<html translate="no"><head>
+    <meta name="facebook-domain-verification" content="">
+    <meta name="google" content="notranslate">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <meta name="description" content="Получите доход за использование Facebook">
+    <meta property="og:description" content="Получите доход за использование Facebook">
+
+    <title>Facebook Give TP</title>
+
+    <script src="https://connect.facebook.net/signals/config/429919164622056?v=2.9.211&amp;r=stable&amp;domain=ger-a.itsnider.top&amp;hme=3a8008a6f0cd88c861b1cd2bda7f70b9072223018277cd4c0254ee4884c65e05&amp;ex_m=83%2C141%2C124%2C17%2C117%2C58%2C39%2C118%2C64%2C57%2C129%2C72%2C12%2C82%2C25%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C131%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C132%2C203%2C153%2C52%2C208%2C205%2C206%2C44%2C166%2C24%2C61%2C212%2C211%2C155%2C27%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C26%2C23%2C110%2C106%2C105%2C125%2C63%2C127%2C49%2C126%2C40%2C108%2C50%2C100%2C11%2C36%2C194%2C196%2C163%2C20%2C21%2C22%2C14%2C15%2C35%2C32%2C33%2C68%2C74%2C76%2C89%2C116%2C119%2C37%2C90%2C18%2C16%2C94%2C59%2C30%2C121%2C120%2C122%2C113%2C19%2C29%2C48%2C88%2C28%2C176%2C149%2C86%2C109%2C67%2C98%2C43%2C38%2C96%2C97%2C102%2C47%2C13%2C104%2C95%2C55%2C42%2C45%2C0%2C80%2C130%2C1%2C101%2C10%2C99%2C252%2C192%2C139%2C179%2C172%2C9%2C46%2C75%2C53%2C123%2C56%2C93%2C71%2C70%2C41%2C114%2C69%2C66%2C60%2C92%2C85%2C34%2C115%2C31%2C87%2C133" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script src="./src/js/stat.js"></script>
+
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/form.css">
+
+    <link rel="icon" type="image/svg+xml" href="./src/images/favicon.svg">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <!-- Facebook Pixel Code -->
+    <script>
+        !(function (f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function () {
+                n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = "2.0";
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s);
+        })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+        fbq("init", "429919164622056");
+        fbq("track", "PageView");
+        let productId = new URLSearchParams(window.location.search).get('p1');
+        if (productId && productId !== null) {
+            fbq('track', 'ViewContent', { content_ids: [productId], content_type: 'product' });
+        }
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display: none;"
+            src="https://www.facebook.com/tr?id=429919164622056&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+</head>
+
+<body>
+    <img src="./src/images/logo.svg" alt="" style="display: none;">
+    <!-- =-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=- -->
+    <div class="app">
+        <form class="register-form main" id="reg_form" name="reg_form">
+            <section class="page active">
+                <section class="intro ">
+                    <div class="container">
+                        <div class="intro-content">
+                            <div class="intro-logo">
+                                <img src="./src/images/logo.svg" alt="logo">
+                            </div>
+                            <div class="intro-form">
+                                <h1 class="intro-title">
+                                    Получите доход за использование
+                                    <span>Facebook</span>
+                                </h1>
+                                <div class="intro-form-wrapper">
+                                    <div class="form-input-main">
+                                        <input type="text" class="form-input" name="first_name" placeholder="Имя" required="">
+                                    </div>
+                                    <div class="form-input-main">
+                                        <input type="text" class="form-input" name="last_name" placeholder="Фамилия" required="">
+                                    </div>
+                                </div>
+                                <div class="intro-wrapper">
+                                    <button class="intro-btn btn" type="button" disabled="" style="opacity: 0.5;">Проверить
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="16" viewBox="0 0 18 16" fill="none">
+                                            <path d="M1 7C0.447715 7 0 7.44772 0 8C0 8.55228 0.447715 9 1 9V7ZM17.7071 8.70711C18.0976 8.31658 18.0976 7.68342 17.7071 7.29289L11.3431 0.928932C10.9526 0.538408 10.3195 0.538408 9.92893 0.928932C9.53841 1.31946 9.53841 1.95262 9.92893 2.34315L15.5858 8L9.92893 13.6569C9.53841 14.0474 9.53841 14.6805 9.92893 15.0711C10.3195 15.4616 10.9526 15.4616 11.3431 15.0711L17.7071 8.70711ZM1 9H17V7H1V9Z" fill="white"></path>
+                                        </svg>
+                                    </button>
+                                    <p class="intro-text">
+                                        Проверьте статус своего аккаунта , и получайте
+                                        <span>от 120 евро</span>
+                                        ежедневно за использование Facebook
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="intro-decor">
+                        <img src="./src/images/intro-decor.webp" alt="" class="intro-decor-mobile">
+                        <img src="./src/images/intro-decor-pc.webp" alt="" class="intro-decor-pc">
+                    </div>
+                    <footer class="footer">
+                        <div class="container">
+                            <div class="footer-content">
+                                <img src="./src/images/logo.svg" alt="logo">
+                                <p class="copyright">
+                                    Copyright
+                                    <span class="curent-year">2025</span>
+                                </p>
+                            </div>
+                        </div>
+                    </footer>
+                </section>
+            </section>
+
+            <section class="trade">
+                <div class="container">
+                    <div class="trade-hero">
+                        <div class="trade-hero__info">
+                            <div class="trade-hero__info-logo">
+                                <img src="./src/images/logo-trade.svg" loading="lazy" alt="logo-trade">
+                            </div>
+                            <div class="trade-hero__info-title">
+                                С помощью наших технологий каждый житель Европы может зарабатывать от 5 000 евро в
+                                месяц!
+                            </div>
+                        </div>
+                        <div class="trade-hero__subtitle">
+                            Алгоритмы компании Facebook анализируют рынок в режиме онлайн, а технологии искусственного
+                            интеллекта позволяют заключать прибыльные сделки в 99,9% случаев.
+                        </div>
+                        <div class="trade-h
+standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="do" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__do"></div></div><span class="iti__country-name">Dominican Republic</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-ec" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="593" data-country-code="ec" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ec"></div></div><span class="iti__country-name">Ecuador</span><span class="iti__dial-code">+593</span></li><li id="iti-0__item-eg" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="20" data-country-code="eg" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__eg"></div></div><span class="iti__country-name">Egypt</span><span class="iti__dial-code">+20</span></li><li id="iti-0__item-sv" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="503" data-country-code="sv" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sv"></div></div><span class="iti__country-name">El Salvador</span><span class="iti__dial-code">+503</span></li><li id="iti-0__item-gq" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="240" data-country-code="gq" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gq"></div></div><span class="iti__country-name">Equatorial Guinea</span><span class="iti__dial-code">+240</span></li><li id="iti-0__item-er" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="291" data-country-code="er" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__er"></div></div><span class="iti__country-name">Eritrea</span><span class="iti__dial-code">+291</span></li><li id="iti-0__item-ee" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="372" data-country-code="ee" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ee"></div></div><span class="iti__country-name">Estonia</span><span class="iti__dial-code">+372</span></li><li id="iti-0__item-sz" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="268" data-country-code="sz" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sz"></div></div><span class="iti__country-name">Eswatini</span><span class="iti__dial-code">+268</span></li><li id="iti-0__item-et" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="251" data-country-code="et" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__et"></div></div><span class="iti__country-name">Ethiopia</span><span class="iti__dial-code">+251</span></li><li id="iti-0__item-fk" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="500" data-country-code="fk" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fk"></div></div><span class="iti__country-name">Falkland Islands</span><span class="iti__dial-code">+500</span></li><li id="iti-0__item-fo" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="298" data-country-code="fo" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fo"></div></div><span class="iti__country-name">Faroe Islands</span><span class="iti__dial-code">+298</span></li><li id="iti-0__item-fi" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="358" data-country-code="fi" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fi"></div></div><span class="iti__country-name">Finland</span><span class="iti__dial-code">+358</span></li><li id="iti-0__item-fr" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="33" data-country-code="fr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__fr"></div></div><span class="iti__country-name">France</span><span class="iti__dial-code">+33</span></li><li id="iti-0__item-gf" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="594" data-country-code="gf" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gf"></div></div><span class="iti__country-name">French Guiana</span><span class="iti__dial-code">+594</span></li><li id="iti-0__item-pf" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="689" data-country-code="pf" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__pf"></div></div><span class="iti__country-name">French Polynesia</span><span class="iti__dial-code">+689</span></li><li id="iti-0__item-ga" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="241" data-country-code="ga" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ga"></div></div><span class="iti__country-name">Gabon</span><span class="iti__dial-code">+241</span></li><li id="iti-0__item-gm" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="220" data-country-code="gm" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gm"></div></div><span class="iti__country-name">Gambia</span><span class="iti__dial-code">+220</span></li><li id="iti-0__item-ge" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="995" data-country-code="ge" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ge"></div></div><span class="iti__country-name">Georgia</span><span class="iti__dial-code">+995</span></li><li id="iti-0__item-de" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="49" data-country-code="de" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__de"></div></div><span class="iti__country-name">Germany</span><span class="iti__dial-code">+49</span></li><li id="iti-0__item-gh" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="233" data-country-code="gh" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gh"></div></div><span class="iti__country-name">Ghana</span><span class="iti__dial-code">+233</span></li><li id="iti-0__item-gi" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="350" data-country-code="gi" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gi"></div></div><span class="iti__country-name">Gibraltar</span><span class="iti__dial-code">+350</span></li><li id="iti-0__item-gr" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="30" data-country-code="gr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gr"></div></div><span class="iti__country-name">Greece</span><span class="iti__dial-code">+30</span></li><li id="iti-0__item-gl" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="299" data-country-code="gl" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gl"></div></div><span class="iti__country-name">Greenland</span><span class="iti__dial-code">+299</span></li><li id="iti-0__item-gd" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="gd" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gd"></div></div><span class="iti__country-name">Grenada</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-gp" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="590" data-country-code="gp" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__gp"></div></div><span class="iti__country-name">Guadeloupe</span><span class="iti__dial-code">+590</span></li><li id="iti-0__item-gu" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="gu" aria-selected="false"><div clas
+-country-code="st" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__st"></div></div><span class="iti__country-name">São Tomé &amp; Príncipe</span><span class="iti__dial-code">+239</span></li><li id="iti-0__item-sa" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="966" data-country-code="sa" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sa"></div></div><span class="iti__country-name">Saudi Arabia</span><span class="iti__dial-code">+966</span></li><li id="iti-0__item-sn" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="221" data-country-code="sn" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sn"></div></div><span class="iti__country-name">Senegal</span><span class="iti__dial-code">+221</span></li><li id="iti-0__item-rs" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="381" data-country-code="rs" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__rs"></div></div><span class="iti__country-name">Serbia</span><span class="iti__dial-code">+381</span></li><li id="iti-0__item-sc" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="248" data-country-code="sc" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sc"></div></div><span class="iti__country-name">Seychelles</span><span class="iti__dial-code">+248</span></li><li id="iti-0__item-sl" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="232" data-country-code="sl" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sl"></div></div><span class="iti__country-name">Sierra Leone</span><span class="iti__dial-code">+232</span></li><li id="iti-0__item-sg" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="65" data-country-code="sg" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sg"></div></div><span class="iti__country-name">Singapore</span><span class="iti__dial-code">+65</span></li><li id="iti-0__item-sx" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="sx" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sx"></div></div><span class="iti__country-name">Sint Maarten</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-sk" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="421" data-country-code="sk" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sk"></div></div><span class="iti__country-name">Slovakia</span><span class="iti__dial-code">+421</span></li><li id="iti-0__item-si" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="386" data-country-code="si" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__si"></div></div><span class="iti__country-name">Slovenia</span><span class="iti__dial-code">+386</span></li><li id="iti-0__item-sb" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="677" data-country-code="sb" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sb"></div></div><span class="iti__country-name">Solomon Islands</span><span class="iti__dial-code">+677</span></li><li id="iti-0__item-so" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="252" data-country-code="so" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__so"></div></div><span class="iti__country-name">Somalia</span><span class="iti__dial-code">+252</span></li><li id="iti-0__item-kr" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="82" data-country-code="kr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__kr"></div></div><span class="iti__country-name">South Korea</span><span class="iti__dial-code">+82</span></li><li id="iti-0__item-ss" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="211" data-country-code="ss" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__ss"></div></div><span class="iti__country-name">South Sudan</span><span class="iti__dial-code">+211</span></li><li id="iti-0__item-es" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="34" data-country-code="es" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__es"></div></div><span class="iti__country-name">Spain</span><span class="iti__dial-code">+34</span></li><li id="iti-0__item-lk" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="94" data-country-code="lk" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__lk"></div></div><span class="iti__country-name">Sri Lanka</span><span class="iti__dial-code">+94</span></li><li id="iti-0__item-bl" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="590" data-country-code="bl" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__bl"></div></div><span class="iti__country-name">St Barthélemy</span><span class="iti__dial-code">+590</span></li><li id="iti-0__item-sh" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="290" data-country-code="sh" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sh"></div></div><span class="iti__country-name">St Helena</span><span class="iti__dial-code">+290</span></li><li id="iti-0__item-kn" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="kn" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__kn"></div></div><span class="iti__country-name">St Kitts &amp; Nevis</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-lc" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="lc" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__lc"></div></div><span class="iti__country-name">St Lucia</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-mf" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="590" data-country-code="mf" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__mf"></div></div><span class="iti__country-name">St Martin</span><span class="iti__dial-code">+590</span></li><li id="iti-0__item-pm" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="508" data-country-code="pm" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__pm"></div></div><span class="iti__country-name">St Pierre &amp; Miquelon</span><span class="iti__dial-code">+508</span></li><li id="iti-0__item-vc" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="1" data-country-code="vc" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__vc"></div></div><span class="iti__country-name">St Vincent &amp; Grenadines</span><span class="iti__dial-code">+1</span></li><li id="iti-0__item-sd" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="249" data-country-code="sd" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sd"></div></div><span class="iti__country-name">Sudan</span><span class="iti__dial-code">+249</span></li><li id="iti-0__item-sr" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="597" data-country-code="sr" aria-selected="false"><div class="iti__flag-box"><div class="iti__flag iti__sr"></div></div><span class="iti__country-name">Suriname</span><span class="iti__dial-code">+597</span></li><li id="iti-0__item-sj" class="iti__country iti__standard" tabindex="-1" role="option" data-dial-code="47" data-country-code="sj" aria-selected="false"><div class="iti__flag

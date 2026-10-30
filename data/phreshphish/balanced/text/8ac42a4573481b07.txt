@@ -1,0 +1,12 @@
+<title data-title="login">LIN | Login</title>
+<form id="loginForm" class="form" method="post" action="/lin/faces/LinLogin.jsp" enctype="application/x-www-form-urlencoded" autocomplete="off">
+<img src="ThemeResourceServlet?file=login-logo.png" alt="LIN Login Header Logo">
+<input id="loginForm:numOfDaysButton" type="submit" name="loginForm:numOfDaysButton" value="Continue" class="btn btn-primary">
+<input id="loginForm:username" type="text" name="loginForm:username" class="form-control username-field" maxlength="20" size="20">
+<input id="loginForm:password" type="password" name="loginForm:password" value="" maxlength="20" size="20" class="form-control password-field">
+<input id="loginForm:loginButton" type="submit" name="loginForm:loginButton" value="Login" class="login-submit">
+<input id="loginForm_hidden" name="loginForm_hidden" value="loginForm_hidden" type="hidden">
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="j_id20592:j_id20593">
+<p class="privacy-policy-text">
+  <a href="https://www.ebix.com/privacy" target="_blank">Privacy Policy</a>
+</p>

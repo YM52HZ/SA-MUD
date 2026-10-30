@@ -1,0 +1,632 @@
+<html><head lang="en">
+                        <link rel="alternate" type="application/rss+xml" href="https://tvtropes.org/pmwiki/rss-feed.php?filter=newest_pages">
+            <link rel="alternate" type="application/rss+xml" href="https://tvtropes.org/pmwiki/rss-feed.php?filter=most_popular">
+            <link rel="alternate" type="application/rss+xml" href="https://tvtropes.org/pmwiki/rss-feed.php?filter=updated_content">
+
+                        <link rel="preload" href="/images/loading-graphic.png" as="image">
+
+            <!-- Google tag (gtag.js) -->
+            <script async="" src="https://sb.scorecardresearch.com/cs/38282685/beacon.js"></script><script src="https://secure.quantserve.com/quant.js" async="" type="text/javascript"></script><script src="https://www.redditstatic.com/ads/pixel.js" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script async="" src="//www.google-analytics.com/analytics.js"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XPPLXMRF6Z"></script>
+            <script>
+                var pbjs = pbjs || {};
+
+                // Used for Video players on Tropes
+                var tropes_videos_commands = tropes_videos_commands || [];
+
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', 'G-XPPLXMRF6Z');
+
+                window.googletag = window.googletag || {cmd: []};
+            </script>
+
+                        <script>
+                function object(objectId) {
+                    if (document.getElementById && document.getElementById(objectId)) {
+                        return document.getElementById(objectId);
+                    } else if (document.all && document.all(objectId)) {
+                        return document.all(objectId);
+                    } else if (document.layers && document.layers[objectId]) {
+                        return document.layers[objectId];
+                    } else {
+                        return false;
+                    }
+                }
+
+                // JAVASCRIPT COOKIES CODE: for getting and setting user viewing preferences
+                var cookies = {
+                    create: function (name, value, days2expire, path) {
+                        var date = new Date();
+                        date.setTime(date.getTime() + (days2expire * 24 * 60 * 60 * 1000));
+                        var expires = date.toUTCString();
+                        document.cookie = name + '=' + value + ';' + 'expires=' + expires + ';domain=.tvtropes.org;' + 'path=' + path + ';';
+                    },
+										createWithExpire: function(name, value, expires, path) {
+												document.cookie = name + '=' + value + ';' + 'expires=' + expires + ';domain=.tvtropes.org;' + 'path=' + path + ';';
+										},
+                    read: function (name) {
+                        var cookie_value = "",
+                            current_cookie = "",
+                            name_expr = name + "=",
+                            all_cookies = document.cookie.split(';'),
+                            n = all_cookies.length;
+
+                        for (var i = 0; i < n; i++) {
+                            current_cookie = all_cookies[i].trim();
+                            if (current_cookie.indexOf(name_expr) === 0) {
+                                cookie_value = current_cookie.substring(name_expr.length, current_cookie.length);
+                                break;
+                            }
+                        }
+                        return cookie_value;
+                    },
+                    update: function (name, val) {
+                        this.create(name, val, 300, "/");
+                    },
+                    remove: function (name) {
+                        //delete cookie with and without domain setting
+                        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; domain=.tvtropes.org; path=/;";
+                        document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/;";
+                    }
+                };
+
+                // show app promo banner
+                function show_promo(){
+                    var logged_in = false;
+
+                    // Check for the different possible cookies set by closeBanner()
+                    var banner_cookie_logged_in = cookies.read('app-announcement-banner-logged-in');
+                    var banner_cookie_guest = cookies.read('app-announcement-banner-guest');
+
+                    if(logged_in){
+                        document.body.classList.remove('app-promo');
+                        if(banner_cookie_logged_in){
+                            document.body.classList.add('footer-app-promo');
+                        }else{
+                            document.body.classList.remove('footer-app-promo');
+                        }
+                    }else{
+                        document.body.classList.remove('footer-app-promo');
+                        if(banner_cookie_guest){
+                            document.body.classList.remove('app-promo');
+                        }else{
+                            document.body.classList.add('app-promo');
+                        }
+                    }
+                }
+
+                function updateUserPrefs() {
+                    //GENERAL: detect and set browser, if not cookied (will be treated like a user-preference and added to the #user-pref element)
+                    if( !cookies.read('user-browser') ){
+                        var broswer = '';
+
+                        if(navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPod/i) ){
+                            browser = 'iOS';
+                        } else if (/Opera[\/\s](\d+\.\d+)/.test(navigator.userAgent)) {
+                            browser = 'opera';
+                        } else if (/MSIE (\d+\.\d+);/.test(navigator.userAgent)) {
+                            browser = 'MSIE';
+                        } else if (/Navigator[\/\s](\d+\.\d+)/.test(navigator.userAgent)) {
+                            browser = 'netscape';
+                        } else if (/Chrome[\/\s](\d+\.\d+)/.test(navigator.userAgent)) {
+                            browser = 'chrome';
+                        } else if (/Safari[\/\s](\d+\.\d+)/.test(navigator.userAgent)) {
+                            browser = 'safari';
+                            /Version[\/\s](\d+\.\d+)/.test(navigator.userAgent);
+                            browserVersion = new Number(RegExp.$1);
+                        } else if (/Firefox[\/\s](\d+\.\d+)/.test(navigator.userAgent)) {
+                            browser = 'firefox';
+                        } else {
+                            browser = 'internet_explorer';
+                        }
+                        cookies.create('user-browser',browser,1,'/');
+                        document.getElementById('user-prefs').classList.add('browser-' + browser);
+                    } else {
+                        document.getElementById('user-prefs').classList.add('browser-' + cookies.read('user-browser'));
+                    }
+                    //update user preference settings
+                    if (cookies.read('wide-load') !== '') document.getElementById('user-prefs').classList.add('wide-load');
+                    if (cookies.read('mono-font') !== '') document.getElementById('user-prefs').classList.add('mono-font');
+                    if (cookies.read('night-vision') !== '') document.getElementById('user-prefs').classList.add('night-vision');
+                    if (cookies.read('sticky-header') !== '') document.getElementById('user-prefs').classList.add('sticky-header');
+                    if (cookies.read('show-spoilers') !== '') document.getElementById('user-prefs').classList.add('show-spoilers');
+                    if (cookies.r
+max-height:1000px}.bigcrunch-unit.bigcrunch-outstream-wrapper{position:relative;display:block;z-index:100000;width:300px;aspect-ratio:16/9;margin-bottom:10px;background:#000}.bigcrunch-unit.bigcrunch-outstream-wrapper.expandable{-webkit-transition:max-height .75s ease-in-out;transition:max-height .75s ease-in-out;overflow:hidden;max-height:1000px}.bigcrunch-unit.bigcrunch-outstream-wrapper #ad-container>div{width:100%;height:100%}.bigcrunch-unit.bigcrunch-outstream-wrapper video{position:absolute}.bigcrunch-unit.bigcrunch-outstream-wrapper:hover #control_bar{opacity:1}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar{height:43px;background-image:linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.56));bottom:-1px;opacity:0;position:absolute;-webkit-transition:opacity .5s ease-in-out;transition:opacity .3s ease-in-out;width:100%;z-index:4;right:0;left:0}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .top-progress-bar{left:15px;position:absolute;top:0px;width:calc(100% - 30px);z-index:9}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .top-progress-bar #progress_bar{-webkit-appearance:none;background:none;background-color:rgba(222,222,222,.7019607843);background-image:-webkit-gradient(linear, 50% 0, 50% 100%, color-stop(0, #ef2b1d), color-stop(100%, #ef2b1d));background-repeat:no-repeat;background-size:0% 100%;cursor:pointer;display:block;height:4px;margin:0;padding:0;width:100%;transition:height .3s ease-in-out}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .top-progress-bar #progress_bar:hover::-webkit-slider-thumb{opacity:1;visibility:visible}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .top-progress-bar #progress_bar::-webkit-slider-thumb{-webkit-appearance:none;visibility:hidden;opacity:0;width:14px;height:14px;border-radius:50px;background:#ef2b1d;margin-left:-2px;transition:opacity .3s ease-in-out}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls{bottom:2px;display:flex;height:36px;justify-content:space-between;position:absolute;width:100%}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls .left-group{align-items:center;display:flex;height:100%}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls button{align-items:center;background:rgba(0,0,0,0);border:none;color:#fff;cursor:pointer;display:flex;font-size:16px;height:30px;justify-content:center;opacity:.8;padding:0;width:30px}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls button#play_button{margin:0 8px 0 14px}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls button:hover{opacity:1}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar .bottom-controls button svg{width:15px;height:15px}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar #right-group{align-items:center;display:flex;margin-right:14px;padding-right:30px}.bigcrunch-unit.bigcrunch-outstream-wrapper #control_bar #time span{color:#fff;opacity:.8;font-size:13px}.bigcrunch-unit.bigcrunch-outstream-wrapper #time_progress_finish_top{color:#fff;opacity:.8;font-size:15px;top:0px;padding:8px;position:absolute;background:rgba(0,0,0,.5)}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group{bottom:11px;line-height:normal;position:absolute;right:18px;z-index:5;display:flex;align-items:center}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group button{background:rgba(0,0,0,0);border:none;color:#fff;cursor:pointer;padding:0;width:20px;height:18px}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group button svg{height:18px;width:18px}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group button.mute_icon{height:14px;margin-right:2px;margin-top:2px}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group input{-webkit-appearance:none;background:#fff;bottom:70px;cursor:pointer;height:3px;opacity:0;padding:0;position:absolute;right:-29px;transform:rotate(-90deg);transition:visibility .5s,opacity .5s linear;vertical-align:middle;visibility:hidden;width:75px}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group input::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50px;background:#ef2b1d;margin-right:-3px}.bigcrunch-unit.bigcrunch-outstream-wrapper #volume-group:hover input{opacity:1;visibility:visible}.bigcrunch-unit.bigcrunch-outstream-wrapper #overlay_container{width:100%;background-image:linear-gradient(180deg, rgba(255, 255, 255, 0), #000);position:absolute;top:0;bottom:0;left:0;right:0;display:flex;align-items:center;z-index:4;justify-content:center;cursor:pointer;-webkit-transition:opacity .5s ease-in-out;transition:opacity .3s ease-in-out;opacity:0}.bigcrunch-unit.bigcrunch-outstream-wrapper #overlay_container svg{width:50px;height:50px;color:#fff}.bigcrunch-unit.bigcrunch-outstream-wrapper:hover{opacity:1}.bigcrunch-unit.bigcrunch-outstream-wrapper:hover #title_container{opacity:1}@media(min-width: 941px){.bigcrunch-unit .close-btn-group{display:none}}@media(max-width: 940px){.bigcrunch-unit.bigcrunch-outstream-wrapper{display:flex;justify-content:center;align-items:center;position:fixed !important;bottom:0px !important;right:0 !important;width:100%;left:0;margin-bottom:0px;background-color:hsla(0,0%,100%,.8705882353);background-image:url(https://snopes.com/favicon-32x32.png),linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));background-blend-mode:overlay;background-repeat:repeat,repeat;border-top:5px solid #fbd458;border-left:5px solid #fbd458;border-right:5px solid #fbd458;border-radius:25px 25px 0px 0px;aspect-ratio:unset}.bigcrunch-unit.bigcrunch-outstream-wrapper .bigcrunch-video-wrapper{width:200px;aspect-ratio:16/9;position:relative;left:0;right:0}.bigcrunch-unit.bigcrunch-outstream-wrapper .bigcrunch-video-meta{width:50%;min-width:200px;position:relative;padding:0px 10px;display:none}.bigcrunch-unit.bigcrunch-outstream-wrapper .bigcrunch-video-title{font-weight:bold;margin:.2rem 0px;display:none}.bigcrunch-unit.bigcrunch-outstream-wrapper .bigcrunch-video-description{color:gray;font-size:small;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:.1rem;display:none}.bigcrunch-unit.bigcrunch-outstream-wrapper .bigcrunch-video-wrapper #volume-group:hover input{display:none}.bigcrunch-unit.bigcrunch-outstream-wrapper .close-btn-group{display:none;align-items:center;cursor:pointer;justify-content:center;position:fixed;right:15px;bottom:85px;width:20px;height:20px}.bigcrunch-unit.bigcrunch-outstream-wrapper .close-btn-group svg{color:#000;height:90%;width:90%}}.bigcrunch-unit.bigcrunch-outer-sticky{position:fixed;bottom:0px;display:block;z-index:100000;width:100% !important;height:90px}.bigcrunch-unit.bigcrunch-outer-sticky:before{background:rgba(163,163,163,.431372549);bottom:0;content:"";display:block;height:90px;position:absolute;width:100%;z-index:1}@media(max-width: 550px){.bigcrunch-unit.bigcrunch-outer-sticky:before{height:100%}}.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-close-sticky{align-items:center;background:#88837f;border-radius:5px 0 0;bottom:90px;cursor:pointer;display:flex;height:25px;justify-content:center;position:absolute;right:0;width:40px;z-index:9999999}.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-close-sticky svg{margin-right:1px;color:#fff;width:13px;height:13px}@media(max-width: 550px){.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-close-sticky{right:0;width:20px;height:20px;top:-20px}.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-close-sticky svg{width:10px;height:10px;padding-left:1px}}.bigcrunch-unit.bigcrunch-outer-sticky div[id*=google_ads_iframe_]{width:100% !important}@media(max-width: 550px){.bigcrunch-unit.bigcrunch-outer-sticky{height:auto}}.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-sticky-ad-container{position:relative;z-index:2}@media(max-width: 550px){.bigcrunch-unit.bigcrunch-outer-sticky .bigcrunch-sticky-ad-container #sticky_ad_container{position:fixed;bottom:0px;display:block;z-index:100000;width:100%}}
+button');
+    const loggedInElement = document.getElementById('logged_in');
+    const loggedIn = loggedInElement ? loggedInElement.value : null;
+
+    //special code for the desktop-on-mobile-toggle cookie link
+    if (e.target.closest('#desktop-on-mobile-toggle > a')) {
+        e.preventDefault();
+        var body_class = "desktop-on-mobile";
+        var userPrefs = document.getElementById('user-prefs');
+
+        if (userPrefs.classList.contains(body_class)) {
+            cookies.remove(body_class);
+        } else {
+            cookies.create(body_class, 'true', 300, '/');
+        }
+
+        location.reload();
+    }
+
+    // Display toggle buttons for user preferences
+    if (e.target.closest('.display-toggles > li')) {
+        var toggle = e.target;
+        if(toggle.tagName.toLowerCase() === 'li') toggle = toggle.children[0];
+
+        var body_class = '';
+        var pref = '';
+        var val = 0;
+
+        // SIDEBAR AND MOBILE MENU OPTIONS
+        if (toggle.classList.contains('wide-load')) {
+            body_class = "wide-load";
+        } else if (toggle.classList.contains('sticky-header')) {
+            body_class = "sticky-header";
+        } else if (toggle.classList.contains('night-vision')) {
+            body_class = "night-vision";
+        } else if (toggle.classList.contains('show-spoilers')) {
+            body_class = "show-spoilers";
+        } else if (toggle.classList.contains('tvtropes-editor-on')) {
+            body_class = "tvtropes-editor-on";
+        }
+
+        // PROFILE PAGE OPTIONS
+        else if (toggle.classList.contains('folders-open')) {
+            body_class = "folders-open";
+        } else if (toggle.classList.contains('wysiwyg-toggle')) {
+            body_class = "wysiwyg-toggle";
+        } else if (toggle.classList.contains('mono-font')) {
+            body_class = "mono-font";
+        } else if (toggle.classList.contains('lefthand-sidebar')) {
+            body_class = "lefthand-sidebar";
+        } else if (toggle.classList.contains('highlight-links')) {
+            body_class = "highlight-links";
+        } else if (toggle.classList.contains('forum-gingerbread')) {
+            body_class = "forum-gingerbread";
+        } else if (toggle.classList.contains('shared-avatars')) {
+            body_class = "shared-avatars";
+            pref = 'accept_share';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        } else if (toggle.classList.contains('new-search')) {
+            body_class = "new-search";
+            pref = 'new_search';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        } else if (toggle.classList.contains('stop-auto-play-video')) {
+            body_class = "stop-auto-play-video";
+            pref = 'stop_auto_play_video';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        } else if (toggle.classList.contains('notification-pm')) {
+            body_class = 'notification-pm';
+            pref = 'toggle_notification_pm';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        } else if (toggle.classList.contains('notification-video')) {
+            body_class = 'notification-video';
+            pref = 'toggle_notification_video';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        } else if (toggle.classList.contains('notification-query')) {
+            body_class = 'notification-query';
+            pref = 'toggle_notification_query';
+            val = toggle.classList.contains('active') ? 0 : 1;
+        }
+
+        if (pref === 'accept_share' || pref === 'new_search' || pref === 'stop_auto_play_video' || pref === 'toggle_notification_query' || pref === 'toggle_notification_pm' || pref === 'toggle_notification_video') {
+            if (pref === 'new_search' && document.querySelector('#new-search-toggle')) show_loader();
+        
+            fetch('/ajax/toggle_user_prefs.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: 'pref=' + encodeURIComponent(pref) + '&value=' + encodeURIComponent(val)
+            })
+            .then(response => response.json())
+            .then(json => {
+                if (pref === 'new_search') {
+                    const newSearchToggle = document.querySelector('#new-search-toggle');
+                    const searchInput = document.getElementById('srch-term').value;
+                    const pageType = document.getElementsByName('page_type')[0].value;
+                    if (newSearchToggle && newSearchToggle.classList.contains('active')) {
+                        kill_modal();
+                        window.location.href = '/pmwiki/elastic_search_result.php?new_search=true&q=' + encodeURIComponent(searchInput) + '&page_type=' + encodeURIComponent(pageType);
+                    } else if (newSearchToggle) {
+                        kill_modal();
+                        window.location.href = '/pmwiki/search_result.php?new_search=false&q=' + encodeURIComponent(searchInput);
+                    }
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+            });
+        
+        }
+
+        // Toggle 'active' class based on body_class. Skipping wysiwyg-toggle because it's handled in wysiwyg_source_editor_mod.js
+        if (body_class != 'wysiwyg-toggle') {
+            var displayToggles = document.querySelectorAll('.display-toggle.' + body_class);
+            displayToggles.forEach(item_to_toggle => {
+                item_to_toggle.classList.toggle('active');
+            });
+        }
+        
+        var userPrefs = document.getElementById('user-prefs');
+        userPrefs.classList.toggle(body_class);
+
+        console.log('BODY CLASS:',body_class);
+
+        if (userPrefs.classList.contains(body_class)) {
+            cookies.create(body_class, 'true', 300, '/');
+        } else {
+            cookies.remove(body_class);
+    
+            // Specific logic for 'show-spoilers' class
+            if (body_class === "show-spoilers") {
+                document.querySelectorAll('.spoiler').forEach(spoiler => {
+                    spoiler.classList.remove('off');
+                });
+            }
+        }
+    }
+
+    if (target && loggedIn !== null) {
+        e.preventDefault();
+
+        if (loggedIn === 'true') {
+            target.classList.add('processing');
+        }
+
+        // Article
+        if (target.getAttribute('data-watch-info')) {
+            var data = target.dataset.watchInfo.split(',');
+
+            if (!data.length) return;
+
+            var addOrDrop = target.classList.contains('watching') || target.parentElement.classList.contains('watching') ? 'drop' : 'add';
+
+            handleWatchItem(addOrDrop, data[0], data[1], target);
+
+        // Discussion page
+        } else if (target.getAttribute('data-watch-discussion-info')) {
+            var data = target.dataset.watchDiscussionInfo.split(',');
+
+            if (!data.length) return;
+
+            var addOrDrop = target.classList.contains('watching') || target.parentElement.classList.contains('watching') ? 'drop' : 'add';
+            var pageType = 'Discussion';
+
+            handleWatchItem(addOrDrop, data[0], data[1], target, pageType);
+
+        // Forum thread
+        } else if (target.getAttribute('data-watch-thread-id')) {
+            var threadId = target.getAttribute('data-watch-thread-id');
+            var url = target.classList.contains('watching') || target.parentElement.classList.contains('watching') ? '/pmwiki/thread_watch_drop.php?thread=' : '/pmwiki/setthreadwatch.php?d_id=';
+            url += threadId;
+
+            handleWatchThread(url, target);
+        }
+    }
+    // Check for kill modal button click
+    if (e.target.classList.contains('kill-modal-button')) {
+        e.preventDefault();
+        kill_modal();
+    }
+
+    // Check for data-click-toggle without data-click-toggle-target
+    const targetWithoutToggleTarget = e.target.closest('*[data-
+div>
+
+
+    <div class="links">
+                    
+                <ul>
+                    <li>
+                                                    <a href="/pmwiki/pmwiki.php/Recap/TheBearS2E09Omelette">The Bear S 2 E 09 Omelette</a>
+                                            </li>
+                    <li>
+                        <a href="/pmwiki/pmwiki.php/Recap/TheBear2022">Recap/The Bear (2022)</a>
+                    </li>
+                    <li>
+                         
+                            <a href="/pmwiki/pmwiki.php/Recap/TheBearS3E01Tomorrow">The Bear S 3 E 01 Tomorrow</a> 
+                                            </li>
+                </ul>
+
+                    
+        
+            </div>
+</div>
+
+
+
+
+<script>
+    if( document.getElementById('user-prefs').classList.contains('folders-open') ){
+        console.log('open all folders');
+        var elements = document.querySelectorAll('.folderlabel, .toggle-all-folders-button');
+        elements.forEach((element) => {
+          element.classList.add('is-open');
+        });
+    }
+</script>
+
+
+<script>
+// correct incorrect URL capitalization on article pages
+if(tvtropes_config.universal_page_type == 'Article'){
+    // Extract the groupname and title from the URL
+    var url = window.location.href;
+    var url_parts = url.split('/');
+    var title = url_parts[url_parts.length - 1];
+    var groupname = url_parts[url_parts.length - 2];
+
+    // Correct groupname and title from PHP (also works on new/non-existing pages)
+    var correct_groupname = 'Recap';
+    var correct_title = 'TheBearS2E10TheBear';
+
+    // Check if they are different (case-sensitive comparison)
+    if (groupname !== correct_groupname || title !== correct_title) {
+        // Construct the corrected URL
+        var correctedUrl = url_parts.slice(0, -2).join('/') + '/' + correct_groupname + '/' + correct_title;
+
+        // Update the browser URL without reloading the page
+        window.history.replaceState(null, '', correctedUrl);
+    }
+}
+
+function insert_ad(adCount, paragraph, adName, folder = 0){
+
+        var ad_count = adCount < 10 ? "0"+adCount : adCount;
+        var inside_folder = folder ? "1" : "0";
+
+        // Create element for ad unit
+        var adUnit = document.createElement('div');
+        adUnit.setAttribute("class", `htlad-${adName}`);
+        adUnit.setAttribute("id", `${adName}_${adCount}`);
+        adUnit.setAttribute("data-targeting", `{"slot_number": "${ad_count}", "in_folder": "${inside_folder}"}`);
+
+        // Add Advertisement label
+        var adLabel = document.createElement("span");
+        adLabel.innerHTML = "Advertisement:"
+        adLabel.setAttribute("class","ad-caption");
+
+        var adWrapper = document.createElement("div");
+        adWrapper.setAttribute("class","tvtropes-ad-unit mobile-fad square_fad mobile_unit_scroll");
+        adWrapper.setAttribute("id","mobile_"+adCount);
+
+        // Merge all pieces
+        adWrapper.appendChild(adLabel);
+        adWrapper.appendChild(adUnit);
+
+        // Insert into DOM
+        paragraph.parentNode.insertBefore(adWrapper, paragraph.nextSibling);
+
+        // for getting correct ad count even when ones are deleted
+        globalAdInsertionCount++;
+}
+
+function insert_ads_in_content(folder = 0, totalAdsCount = 0, pHeight = 0) {
+
+    if(folder) var node = folder.firstElementChild; // Get the first traversable element of the folder
+    else var node = document.getElementById("main-article").firstElementChild;
+
+    var pCount = 0;
+    var adCount = totalAdsCount + 1;
+    var nodeCount = 0;
+    var nodeLevel = 0;
+    var x = 0;
+
+    //loop through elements of content
+    while(x<300) {
+        x++; nodeCount++;
+
+        //traverse to the next element (if exists)
+        if(nodeCount>1) {
+            if(!node.nextElementSibling) {
+                console.log('adparser: no next element');
+
+                if(nodeLevel>0) {
+                    nodeLevel--;
+                    node = node.parentElement;
+                    console.log('adparser: we were down a level, go back up ('+nodeLevel+')');
+                    continue;
+                }
+                else {
+                    break; 
+                }
+            }
+
+            node = node.nextElementSibling;
+        }
+
+
+        //skip inserted ads or empty nodes
+        if(!node || node==="null" || typeof node !== "object") continue;
+        if(!node.offsetHeight || node.offsetHeight==0) continue;
+        if(node.className && node.className.includes('tvtropes-ad-unit')) continue;
+
+        //skip if image block that has a caption after it (NEW: ALWAYS SKIP THE IMAGE BLOCK)
+        if(node.className && node.className.includes('quoteright')) {
+            // if(node.nextElementSibling && node.nextElementSibling.className && node.nextElementSibling.className.includes('acaptionright')) {
+                pHeight += node.offsetHeight;
+                continue;
+            // }
+        } 
+
+        //if very large element, loop through elements inside
+        if(node.offsetHeight>700 && node.firstElementChild) {
+            nodeLevel++;
+            console.log('adparser: traverse through large element='+node.nodeName+', height='+node.offsetHeight+' level='+nodeLevel);
+            node = node.firstElementChild;
+            nodeCount = 0;
+            continue;
+        }
+
+        // Skip if after a folder label or if the current node is a folder label itself
+        if ((node.previousElementSibling && node.previousElementSibling.className && node.previousElementSibling.className.includes("folderlabel")) || (node.className && node.className.includes("folderlabel"))) {
+            console.log('adparser: skipping ad insertion related to folder label');
+            if (!node.className || !node.className.includes("folderlabel")) { // If it's not the folder label itself, skip the insertion
+                continue;
+            } else {
+                pHeight += node.offsetHeight; // If it is the folder label, just add its height to pHeight and continue
+                continue;
+            }
+        }
+
+        //paragraph counter
+        if(node.nodeName=="P") pCount++;
+
+        //add height of node to counter
+        pHeight += node.offsetHeight;
+
+        //add margin of node to counter if available
+        try {
+            var nodeStyle = getComputedStyle(node);
+            if(nodeStyle.marginTop && parseInt(nodeStyle.marginTop)>0) pHeight+=parseInt(nodeStyle.marginTop);
+            if(nodeStyle.marginBottom && parseInt(nodeStyle.marginBottom)>0) pHeight+=parseInt(nodeStyle.marginBottom);
+            //console.log(nodeStyle.marginTop+','+nodeStyle.marginBottom);
+        } catch(e) { }
+
+        //debug logging
+        console.log('adparser: name='+node.nodeName+', height='+node.offsetHeight+' =>'+pHeight);
+        //console.log(node.className);
+
+        // check if user is logged in
+        var logged_in = 0;
+
+        // Calculate the required height based on the user's logged-in status or ad count
+        var requiredHeight           = globalAdInsertionCount > 15 ? 1500 : 750;
+        if(logged_in) requiredHeight = 2250;
+
+        // only inserts an ad if the total height and paragraph count conditions are met
+        if ((adCount === 1 && pCount >= 1 && pHeight >= 400) || pHeight >= requiredHeight) {
+            // Check existing ad positions and compare with the item about to be inserted after
+            var ads = document.querySelectorAll('.tvtropes-ad-unit');
+            var nodeBottomPosition = node.getBoundingClientRect().bottom + window.scrollY; // Get bottom position of current node
+            var canInsertAd = true; // Flag to track if we can insert an ad
+
+            ads.forEach(function (ad) {
+                var adTop = ad.getBoundingClientRect().top + window.scrollY;
+                var adBottom = ad.getBoundingClientRect().bottom + window.scrollY;
+
+                // Ensure the new ad is at least requiredHeight away from any existing ads
+                if (Math.abs(nodeBottomPosition - adTo
+-eye"></i> 11,241-->
+
+
+			    <a href="#video-feedback" class="float-right" data-modal-target="login">Report</a>
+
+	</p>
+    
+</div>
+
+
+    </div>
+
+  </div>
+
+  
+</div>
+
+        
+    
+        <script type="text/javascript">
+
+        var cleanCreativeEnabled = "";
+        var donation = "";
+        var live_ads = "1";
+        var img_domain = "https://static.tvtropes.org";
+        var snoozed = cookies.read('snoozedabm');
+        var elem = document.createElement('script');
+        elem.async = true;
+
+
+        // if page type is article or homepage load bundle_nojquery. otherwise load regular bundle.js
+        if(tvtropes_config.universal_page_type == "Article" || tvtropes_config.universal_page_type == "HomePage") {
+            elem.src = 'https://assets.tvtropes.org/design/assets/bundle_nojquery.js?rev=3d775f30f0af416866f84c9731481b155d7467c6';
+        } else {
+            elem.src = 'https://assets.tvtropes.org/design/assets/bundle.js?rev=3d775f30f0af416866f84c9731481b155d7467c6';
+        }
+
+        elem.onload = function() {
+                                 }
+        document.getElementsByTagName('head')[0].appendChild(elem);
+    </script>
+
+
+    
+    
+
+    
+    
+  <script type="text/javascript">
+      function send_analytics_event(user_type, donation){
+          // if(user_type == 'uncached' || user_type == 'cached'){
+          //   ga('send', 'event', 'caching', 'load', user_type, {'nonInteraction': 1});
+          //   return;
+          // }
+          var event_name = user_type;
+
+          if(donation == 'true'){
+              event_name += "_donation"
+          }else if(typeof(valid_user) == 'undefined'){
+              event_name += "_blocked"
+          }else if(valid_user == true){
+              event_name += "_unblocked";
+          }else{
+              event_name = "_unknown"
+          }
+          ga('send', 'event', 'ads', 'load', event_name, {'nonInteraction': 1});
+      }
+
+    
+    send_analytics_event("guest", "false");
+      </script>
+
+
+
+<!-- Quantcast Tag -->
+<script type="text/javascript">
+  window._qevents = window._qevents || [];
+
+  (function() {
+    var elem = document.createElement('script');
+    elem.src = (document.location.protocol == "https:" ? "https://secure" : "http://edge") + ".quantserve.com/quant.js";
+    elem.async = true;
+    elem.type = "text/javascript";
+    var scpt = document.getElementsByTagName('script')[0];
+    scpt.parentNode.insertBefore(elem, scpt);
+  })();
+
+  window._qevents.push({
+      qacct:"p-mEzuYq24VEJ-3"
+  });
+</script>
+
+<noscript>
+  <div style="display:none;">
+    <img src="//pixel.quantserve.com/pixel/p-mEzuYq24VEJ-3.gif" border="0" height="1" width="1" alt="Quantcast"/>
+  </div>
+</noscript>
+<!-- End Quantcast tag -->
+
+
+<!-- Begin comScore Tag -->
+<script>
+  var _comscore = _comscore || [];
+  _comscore.push({ c1: "2", c2: "38282685" });
+  (function() {
+    var s = document.createElement("script"), el = document.getElementsByTagName("script")[0]; s.async = true;
+    s.src = "https://sb.scorecardresearch.com/cs/38282685/beacon.js";
+    el.parentNode.insertBefore(s, el);
+  })();
+</script>
+<noscript>
+  <img src="https://sb.scorecardresearch.com/p?c1=2&amp;c2=38282685&amp;cv=3.6.0&amp;cj=1">
+</noscript>
+<!-- End comScore Tag -->
+
+
+<iframe name="__tcfapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="__uspapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="__gppLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="about:blank" style="display: none; width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="about:blank" style="display: none; width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe style="width: 0px; height: 0px; border: medium; z-index: -1000; left: -1000px; top: -1000px; display: none;" name="googlefcPresent"></iframe><div class="adBlock_2 affiliation728x90 advn_zone calendarAd newsletter_ad" style="width: 1px; height: 1px; position: absolute; left: -10000px; top: -9991px;"></div></body></html>

@@ -1,0 +1,19 @@
+<html><head>
+	<title>Neopets - Hi!</title>
+	<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+	<script src="//images.neopets.com/js/jquery-ui-1.8.17.min.js" type="text/javascript"></script>
+	<script type="text/javascript" src="//images.neopets.com/themes/h5/common/js/header.js?d=20240320"></script>
+	<script type="text/javascript" src="//images.neopets.com/themes/h5/common/js/np-popups.js?d=20240320"></script>
+	<input id="mfaCheck" form="login" type="hidden" name="mfa-check">
+	<input id="dobCheck" form="login" type="hidden" name="dob-check">
+	<input id="loginDestination" type="hidden" name="destination" value="%2Fpound%2Fabandon.phtml">
+	<input type="hidden" name="return_format" value="json">
+	<input type="hidden" name="_ref_ck" value="055e1e1422040dfe6c824f5bfe408e9d">
+	<button id="loginButton" class="method-button signin-btn1" type="submit" tabindex="3">Log In</button>
+	<a href="https://account.neopets.com/classic/select">Register with NeoPass!</a>
+	<a href="https://classic.support.neopets.com/hc/en-us/requests/new">Contact Customer Support</a>
+	<a href="//www.neopets.com/terms.phtml">Terms of Use</a>
+	<a href="//www.neopets.com/privacy.phtml">Privacy Policy</a>
+	<a href="https://support.neopets.com/">Support</a>
+	<div class="footer-copyright__2020">NEOPETS and all related indicia are trademarks of Neopets, Inc., © 1999-2025. ® denotes Reg. USPTO. All rights reserved.</div>
+</body></html>

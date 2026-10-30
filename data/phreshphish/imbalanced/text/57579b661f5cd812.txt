@@ -1,0 +1,84 @@
+<title>
+        
+    Configurateur de produits Bandalux
+
+    </title>
+<img src="../../assets/img/logo_eba.150x89.png?v=1" alt="eBa">
+<form id="frm-login" action="/Home/Login" method="POST">
+                        <h5 class="text-center full-width">
+                            Données d´accès
+                        </h5>
+                        <div class="form-group">
+                            <label for="cliente" class="form-label" style="display:none">Identifiant client</label>
+                            <input name="cliente" autofocus="" id="lcliente" type="text" class="form-control" value="" placeholder="Identifiant client">
+                        </div>
+                        <div class="form-group">
+                            <label for="UserName" class="form-label" style="display:none">Utilisateur</label>
+                            <input name="UserName" type="text" class="form-control" placeholder="Utilisateur" required="" value="">
+                        </div>
+                        <div class="form-group">
+                            <label for="password" class="form-label" style="display:none">Mot de passe</label>
+                            <input name="Password" type="password" class="form-control" placeholder="Mot de passe" required="" value="">
+                        </div>
+                        <button type="submit" style="min-width: 200px" class="btn btn-primary block m-b">                            
+                            Entrer
+                            <i class="fa fa-sign-in" aria-hidden="true"></i>
+                        </button>
+                        <div class="text-xs-center form-group">
+                            <div class="checkbox">
+                                <input type="hidden" name="RememberMe" value="false">
+                                <input type="checkbox" id="RememberMe">
+                                <label for="RememberMe">Se souvenir du mot de passe</label>
+                            </div>
+                        </div>
+                        <div class="text-xs-center form-group">
+                            <a href="#" class="noLoader" onclick="showRecovery();">Récupérer le mot de passe</a>
+                        </div>
+                    </form>
+<form style="display:none" action="/home/Recover?Length=4" data-ajax="true" data-ajax-method="Post" data-ajax-success="onSuccess" id="frm-recuperar" method="post">
+                    <h5 class="text-center full-width">
+                        Rétablir le mot de passe
+                    </h5>
+                    <h6 class="text-center">Por favor, introduce tu id de cliente, el nombre de usuario y el email o cif.  <br>Recibirás un email con las instrucciones para recuperar los datos de acceso.</h6>
+                    <div class="form-group">
+                        <input name="cliente" id="rcliente" type="text" class="form-control" placeholder="Identifiant client">
+                    </div>
+                    <div class="form-group">
+                        <input name="username" type="text" class="form-control" placeholder="Utilisateur" required="">
+                    </div>
+                    <div class="form-group">
+                        <input name="email" type="email" class="form-control" placeholder="Email">
+                    </div>
+                    <div class="form-group text-center">
+                        <span> ó </span>
+                    </div>
+                    <div class="form-group">
+                        <input name="CIF" type="text" class="form-control" placeholder="Nº TVA intracommunautaire">
+                    </div>
+                    <div class="form-group">
+                        <div class="col-xs-6">
+                            <button type="submit" class="btn btn-primary block full-width m-b">
+                                Accepter
+                            </button>
+                        </div>
+                        <div class="col-xs-6">
+                            <button type="reset" class="btn btn-danger block full-width m-b noLoader" onclick="showLogin()">
+                                Annuler
+                            </button>
+                        </div>
+                    </div>
+                    </form>
+<a href="http://bandalux.com" target="_Blank" rel="noopener">
+                            <img src="../../assets/img/logo_bandalux_peque.jpg" alt="Bandalux"></a>
+<script type="text/javascript">
+        var onSuccess = function (data) {
+            swal({
+                title: data,
+                confirmButtonText: "Accepter",
+                confirmButtonClass: "btn-primary"
+            }, function () {
+                if (data === "Votre mot de passe a été envoyé à votre e-mail")
+                        showLogin();
+                });
+        };
+    </script>

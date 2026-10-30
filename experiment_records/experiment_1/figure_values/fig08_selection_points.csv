@@ -1,0 +1,13 @@
+subset,seed,method,evaluated,source,accuracy,recall,precision,f1
+balanced,0,SA-MUD,398,data\phreshphish\balanced\preds_val_k12.csv,94.2211055276382,90.5,97.83783783783784,94.02597402597402
+balanced,42,Random,397,data\phreshphish\balanced\ablation_random_seed42\preds_val_k12.csv,93.70277078085644,90.0,97.2972972972973,93.5064935064935
+balanced,7,Random,398,output\random_multiseed_gpt5_20261006\balanced\seed_7\preds_val_k12.csv,91.95979899497488,86.0,97.72727272727272,91.48936170212764
+balanced,21,Random,399,output\random_multiseed_gpt5_20261006\balanced\seed_21\preds_val_k12.csv,92.23057644110276,87.5,96.68508287292818,91.86351706036746
+balanced,2024,Random,400,output\random_multiseed_gpt5_20261006\balanced\seed_2024\preds_val_k12.csv,93.5,89.5,97.28260869565216,93.22916666666666
+balanced,2025,Random,400,output\random_multiseed_gpt5_20261006\balanced\seed_2025\preds_val_k12.csv,91.75,85.5,97.71428571428572,91.2
+imbalanced,0,SA-MUD,392,data\phreshphish\imbalanced\preds_val_k12.csv,97.44897959183672,89.0625,95.0,91.93548387096774
+imbalanced,42,Random,397,data\phreshphish\imbalanced\ablation_random_seed42\preds_val_k12.csv,96.4735516372796,90.625,87.87878787878788,89.23076923076924
+imbalanced,7,Random,399,output\random_multiseed_gpt5_20261006\imbalanced\seed_7\preds_val_k12.csv,96.49122807017544,90.625,87.87878787878788,89.23076923076924
+imbalanced,21,Random,398,output\random_multiseed_gpt5_20261006\imbalanced\seed_21\preds_val_k12.csv,96.4824120603015,89.0625,89.0625,89.0625
+imbalanced,2024,Random,398,output\random_multiseed_gpt5_20261006\imbalanced\seed_2024\preds_val_k12.csv,96.73366834170857,87.5,91.8032786885246,89.60000000000001
+imbalanced,2025,Random,400,output\random_multiseed_gpt5_20261006\imbalanced\seed_2025\preds_val_k12.csv,96.25,84.375,91.52542372881356,87.8048780487805

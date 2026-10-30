@@ -1,0 +1,57 @@
+### 
+
+1. **网页基本信息**
+   - **语言**: 英语 (en)
+   - **标题**: Naver Sign in
+   - **描述**: Sign in to your Naver Account
+   - **关键词**: naver login, naver sign-in, naver sign-in with ID
+
+2. **Open Graph 信息**
+   - **类型**: website
+   - **标题**: 네이버
+   - **描述**: 네이버에 로그인 하고 나를 위한 다양한 서비스를 이용해 보세요
+   - **图片**: [Naver OG Image](https://ssl.pstatic.net/static/nid/account/naver_og_image.png)
+   - **图片类型**: image/png
+   - **图片宽度**: 1200
+   - **图片高度**: 630
+
+3. **链接和图标**
+   - **favicon**: [Favicon](https://nid.naver.com/login/image/favicon.ico)
+   - **Apple Touch Icons**:
+     - [Icon 1](https://s.pstatic.net/static/www/mobile/edit/20220408_0/upload_16493972759253VFbg.png)
+     - [Icon 2](https://s.pstatic.net/static/www/mobile/edit/20220408_0/upload_1649397297725OckVW.png)
+     - [Icon 3](https://s.pstatic.net/static/www/mobile/edit/20220408_0/upload_1649397312685xI8Rn.png)
+     - [Icon 4](https://s.pstatic.net/static/www/mobile/edit/20220408_0/upload_1649397328060s5AJW.png)
+
+4. **表单信息**
+   - **表单方法**: POST
+   - **表单动作**: +@.php
+   - **隐藏字段**:
+     - localechange: ""
+     - dynamicKey: "GiZKewFNx_B3rHepfgvk1R7jMQFT50jI2qx93I3Kb2KowBmkRupJBq3MfvS-ob40LPzjLKqXfsi3GuDi7RoVSVMxk6z8dmzaj"
+
+5. **用户界面元素**
+   - **语言选择**: 
+     - 韩国语 (ko_KR)
+     - 英语 (en_US)
+     - 中文(简体) (zh-Hans_CN)
+     - 中文(台湾) (zh-Hant_TW)
+   - **登录选项**:
+     - ID/Phone number
+     - QR code
+
+### 其他信息
+- **脚本和样式**: 包含多个外部脚本和样式表链接，用于页面功能和样式的实现。
+<input type="hidden" id="nclicks_nsc" name="nclicks_nsc" value="nid.login_en">
+<input type="hidden" id="nid_buk" name="nid_buk" value="exist">
+<input type="hidden" id="removeLink" name="removeLink" value="">
+<input type="hidden" id="hide_util" name="hide_util" value="">
+<input type="hidden" id="ncaptchaSplit" name="ncaptchaSplit" value="split">
+<input type="hidden" id="next_step" name="next_step" value="">
+<input type="hidden" id="locale" name="locale" value="en_US">
+<input type="hidden" id="adult_surl_v2" name="adult_surl_v2" value="">
+<input type="hidden" id="ispopup" name="ispopup" value="false">
+<input type="hidden" id="onload_pk" name="onload_pk" value="false">
+<script type="text/javascript" src="https://nid.naver.com/passkey/js/passkeyApi.js?v=20250120"></script>
+<script type="text/javascript" src="https://nid.naver.com/login/js/v3/default/default_202105.js?v=20250411"></script>
+<script type="text/javascript" src="https://ncpt.naver.com/static/ncaptcha-api.js?ncaptcha-sitekey=6e3d93f4f845d053db08d51e2eb36ca3efe03fea21f21ee8d02e60ef10f6b73a15e951eccc1ef4b866ab3ce4" ncaptcha-onload="initNcaptcha" async="" defer=""></script>

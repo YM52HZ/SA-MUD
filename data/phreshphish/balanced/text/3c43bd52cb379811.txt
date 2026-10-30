@@ -1,0 +1,103 @@
+<title>Copilot</title>
+<script nonce="">try {
+                            (function () {
+                                if ('performance' in window) {
+                                    window.performance.mark('bizchat-metaOS-app.html-first-inline-script');
+                                }
+                            })();
+                        } catch (e) { }
+                        setTimeout(() => {
+                            try {
+                                (function () {
+                                    if ('performance' in window) {
+                                        window.performance.mark('bizchat-metaOS-app.html-second-inline-script');
+                                    }
+                                })();
+                            } catch (e) { }
+                        }, 0);
+
+                        try {
+                            const bizChatBootstrapperLoggingKey = 'BizChatBootstrapperLoggingKey';
+                            const maxLength = 100000;
+                            let logs = window.sessionStorage.getItem(bizChatBootstrapperLoggingKey) ?? '';
+                            if (logs.length < maxLength) {
+                                const urlParams = new URLSearchParams(window.location.search);
+                                const sessionId = urlParams.get('sessionId') ?? '';
+                                const performanceUtcTime = Math.round(new Date().getTime() - performance.now());
+                                const isPrewarm = urlParams.get('prewarm') ?? '';
+
+                                // get HTML download latency
+                                let latencyMessage = '';
+                                const latencyEntries = performance.getEntries();
+                                const navigationEntries = latencyEntries.filter(
+                                    e =>
+                                        e?.entryType === 'navigation' &&
+                                        (e?.name ?? '').indexOf('semanticoverview') >= 0
+                                );
+
+                                if (navigationEntries.length >= 1) {
+                                    const navigationEntry = navigationEntries[0];
+                                    latencyMessage += `startTime:${navigationEntry?.startTime},`;
+                                    latencyMessage += `workerStart:${navigationEntry?.workerStart},`;
+                                    latencyMessage += `fetchStart:${navigationEntry?.fetchStart},`;
+                                    latencyMessage += `requestStart:${navigationEntry?.requestStart},`;
+                                    latencyMessage += `responseStart:${navigationEntry?.responseStart},`;
+                                    latencyMessage += `responseEnd:${navigationEntry?.responseEnd}||`;
+                                }
+
+                                logs += `<==start:${sessionId}:${performanceUtcTime}:isPrewarm-${isPrewarm}:HTMLDownloadComplete. HTMLDownloadLatency-:${latencyMessage}==>`;
+
+                                let isSignalLS = false;
+                                try {
+                                    const tags = Array.from(window.document.getElementsByTagName('meta'));
+                                    const result = {};
+                                    for (const tag of tags) {
+                                        result[tag.name] = tag.content;
+                                    }
+                                    const ecsFlights = result['bootFlights'];
+                                    isSignalLS = ecsFlights && ecsFlights.indexOf('immersive-bizchat-recovery') >= 0;
+                                } catch { }
+
+                                let shouldReload = false;
+                                const appLoadStartSignalKey = 'BizChatAppLoadStartSignal';
+                                const poisonedVersionSignalKey = "BizChatPoisonedVersionSignal";
+                                const poisonedVersionSignal = window.sessionStorage.getItem(poisonedVersionSignalKey);
+                                const prevAppLoadSignal = isSignalLS ? window.localStorage.getItem(appLoadStartSignalKey) : window.sessionStorage.getItem(appLoadStartSignalKey);
+                                if (prevAppLoadSignal) {
+                                    const urlParams = new URLSearchParams(window.location.search);
+                                    if (!urlParams.get('bO') && !urlParams.get('prewarm')) {
+                                        shouldReload = true;
+                                        window.sessionStorage.removeItem(appLoadStartSignalKey);
+                                        window.localStorage.removeItem(appLoadStartSignalKey);
+                                        logs +=
+                                            ' ||| reload with bO=1 because detected uncompleted prev session';
+                                    } else if (isSignalLS) {
+                                        window.sessionStorage.removeItem(appLoadStartSignalKey);
+                                        window.localStorage.removeItem(appLoadStartSignalKey);
+                                    }
+                                } else if (!urlParams.get('prewarm')) {
+                                    if (isSignalLS) {
+                                        window.localStorage.setItem(appLoadStartSignalKey, 'true');
+                                    } else {
+                                        window.sessionStorage.setItem(appLoadStartSignalKey, 'true');
+                                    }
+                                }
+
+                                if (poisonedVersionSignal) {
+                                    logs += ' ||| reload with bO=1 because detected poisoned version';
+                                    shouldReload = true;
+                                    window.sessionStorage.removeItem(poisonedVersionSignalKey);
+                                }
+
+                                window.sessionStorage.setItem(bizChatBootstrapperLoggingKey, logs);
+
+                                if (shouldReload) {
+                                    const urlParams = new URLSearchParams(window.location.search);
+                                    urlParams.set('bO', '1');
+                                    window.location.search = urlParams.toString();
+                                }
+                            }
+                        } catch { }</script>
+<script nonce="" src="//res.public.onecdn.static.microsoft/midgard/versionless/m365-chat-prod.ea964cbae721622144ce.js" crossorigin="anonymous"></script>
+<script src="https://res.public.onecdn.static.microsoft/midgard/1.20250819.5.0/dty-274d7ae9-e5e0-48eb-80db-f8daf26a8d1b-default-prod.js" crossorigin="anonymous" async="" charset="utf-8"></script>
+<img src="//res.public.onecdn.static.microsoft/assets/framework/microsoft.svg" id="MSLogo" alt="Microsoft">

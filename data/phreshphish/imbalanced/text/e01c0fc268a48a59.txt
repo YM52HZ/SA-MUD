@@ -1,0 +1,145 @@
+<html lang="en" data-grid-columns="3" data-color-scheme="light" data-view-type="grid" data-theme="fp"><head>
+  <meta charset="utf-8">
+  <base href="https://form-publisher.com/blog">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <title>Google Forms RSVP: How to Create an Online RSVP Invitation</title>
+
+  <meta name="HandheldFriendly" content="True">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-DQ68ZT6MG7&amp;cx=c&amp;gtm=45He57p1v844808379za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105134979~105134981"></script><script type="text/javascript" async="" src="https://cdn-cookieyes.com/client_data/2fbf044a9f6ba25bebb643fe/script.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KW3TBM5"></script><script>
+  // Basic Config
+  let config = {
+    /* Replace it with your domain: ghost_host: 'https://yoursite.domain' */
+    ghost_url: 'https://yamm.com/blog/',
+
+    /* Settings > Integrations > New Custom Integration. Copy Key. Replace ghost_key below. */
+    ghost_key: '6ebd89bc9bcc50ec642fceec46',
+
+    /* Ghost version v4 or v3 */
+    ghost_version: 'v4',
+
+    /* Default Color Scheme. Values: preference(detects user setting), light, dark. */
+    color_scheme: 'preference',
+
+    /* Default view of posts: list/grid. */
+    view_type: 'grid',
+
+    /* Nr of columns for post cards: 2/3. */
+    grid_columns: 3,
+
+    /* Enable lightbox for post images */
+    image_lightbox: true,
+
+    /* Enable Scroll Top Button */
+    scroll_to_top: true,
+
+    /* Enable hyphens */
+    enable_hyphens: false,
+
+    /* Enable PWA - Progressive Web App */
+    enable_pwa: false,
+
+    /* Header position: initial/sticky/fixed */
+    header_position: 'initial',
+
+    /* Replace 'biron-demo' with your disqus account shortname */
+    disqus_shortname: 'biron-demo',
+
+    /* To use Cove, replace the below id with your cove publication id*/
+    cove_id: '9a56f94608ec8169ab6bb801d004f591',
+
+    /* Open external links in posts in a new tab */
+    open_links_in_new_tab: false
+  }
+</script>
+
+  <link rel="preload" href="https://form-publisher.com/blog/assets/dist/app.min.js?v=35b5630d3e" as="script">
+  <link rel="preload" href="https://form-publisher.com/blog/assets/dist/app.min.css?v=35b5630d3e" as="style">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lexend+Deca:wght@300;400;500;600;700;800|Inter:wght@300;400;500;600;700;800|Merriweather:wght@300;400;500;600;700;800&amp;display=swap" as="font" onload="this.onload=null;this.rel='stylesheet'">
+
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css?family=Lexend+Deca:wght@300;400;500;600;700;800|Inter:wght@300;400;500;600;700;800|Merriweather:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet">
+  </noscript>
+
+  <script async="" src="https://form-publisher.com/blog/assets/dist/app.min.js?v=35b5630d3e"></script>
+
+  <link rel="stylesheet" href="https://form-publisher.com/blog/assets/dist/app.min.css?v=35b5630d3e">
+  <!--cssential-->
+  <style></style>
+  <!--/cssential-->
+
+  <meta name="description" content="Are you organizing an event? Keep track of guests with Google Forms RSVPs. This guide will teach you how to create an RSVP form and track responses.">
+    <link rel="icon" href="https://form-publisher.com/blog/content/images/size/w256h256/2021/05/favicon-60.png" type="image/png">
+    <link rel="canonical" href="https://form-publisher.com/blog/organizing-rsvps-using-google-forms/">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    
+    <meta property="og:site_name" content="Form Publisher Blog">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Google Forms RSVP: How to Create an Online RSVP Invitation">
+    <meta property="og:description" content="Are you organizing an event? Keep track of guests with Google Forms RSVPs. This guide will teach you how to create an RSVP form and track responses.">
+    <meta property="og:url" content="https://form-publisher.com/blog/organizing-rsvps-using-google-forms/">
+    <meta property="og:image" content="https://form-publisher.com/blog/content/images/size/w1200/2022/09/-OG--Organizing-RSVPs-Using-Google-Forms-1.png">
+    <meta property="article:published_time" content="2022-09-06T13:50:22.000Z">
+    <meta property="article:modified_time" content="2024-10-17T21:17:25.000Z">
+    <meta property="article:publisher" content="https://www.facebook.com/formpublisher">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Google Forms RSVP: How to Create an Online RSVP Invitation">
+    <meta name="twitter:description" content="Are you organizing an event? Keep track of guests with Google Forms RSVPs. This guide will teach you how to create an RSVP form and track responses.">
+    <meta name="twitter:url" content="https://form-publisher.com/blog/organizing-rsvps-using-google-forms/">
+    <meta name="twitter:image" content="https://form-publisher.com/blog/content/images/size/w1200/2022/09/-OG--Organizing-RSVPs-Using-Google-Forms.png">
+    <meta name="twitter:label1" content="Written by">
+    <meta name="twitter:data1" content="Form Publisher">
+    <meta name="twitter:site" content="@form_publisher">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="626">
+    
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Form Publisher Blog",
+        "url": "https://form-publisher.com/blog/",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://form-publisher.com/blog/content/images/2022/11/Light-1.png"
+        }
+    },
+    "author": {
+        "@type": "Person",
+        "name": "Form Publisher",
+        "url": "https://form-publisher.com/blog/author/form-publisher/",
+        "sameAs": []
+    },
+    "headline": "Google Forms RSVP: How to Create an Online RSVP Invitation",
+    "url": "https://form-publisher.com/blog/organizing-rsvps-using-google-forms/",
+    "datePublished": "2022-09-06T13:50:22.000Z",
+    "dateModified": "2024-10-17T21:17:25.000Z",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://form-publisher.com/blog/content/images/size/w1200/2022/09/Organizing-RSVPs-Using-Google-Forms-2.png",
+        "width": 1200,
+        "height": 627
+    },
+    "description": "If you&#x27;re in charge of organizing an event, chances are you&#x27;ve had to deal with the headache of trying to keep track of RSVPs. Whether it&#x27;s a birthday party, a baby shower, or even a wedding, trying to collect and keep track of RSVPs can be a daunting task.\n\nBut what if there was an easier way to send and receive RSVPs to an event? With Google Forms, you can easily create a form that people can fill out to RSVP for your event.\n\nIn this article, we’ll show you how to use Google Forms as an RSVP p",
+    "mainEntityOfPage": "https://form-publisher.com/blog/organizing-rsvps-using-google-forms/"
+}
+    </script>
+
+    <meta name="generator" content="Ghost 5.130">
+    <link rel="alternate" type="application/rss+xml" title="Form Publisher Blog" href="https://form-publisher.com/blog/rss/">
+    
+    <script defer="" src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/sodo-search.min.js" data-key="3502059e57f2fdf488e9e2c484" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.8/umd/main.css" data-sodo-search="https://form-publisher-blog.ghost.io/blog/" data-locale="en" crossorigin="anonymous"></script>
+    
+    <link href="https://form-publisher.com/blog/webmentions/receive/" rel="webmention">
+    <script defer="" src="/blog/public/cards.min.js?v=35b5630d3e"></script><style>:root {--ghost-accent
+:center;border:1px solid;border-radius:2px;cursor:pointer}.cky-rtl{direction:rtl;text-align:right}.cky-rtl .cky-banner-btn-close{left:9px;right:auto}.cky-rtl .cky-notice-btn-wrapper .cky-btn:last-child{margin-right:8px}.cky-rtl .cky-notice-btn-wrapper .cky-btn:first-child{margin-right:0}.cky-rtl .cky-notice-btn-wrapper{margin-left:0;margin-right:15px}.cky-rtl .cky-prefrence-btn-wrapper .cky-btn{margin-right:8px}.cky-rtl .cky-prefrence-btn-wrapper .cky-btn:first-child{margin-right:0}.cky-rtl .cky-accordion .cky-accordion-chevron i::before{border:none;border-left:1.4px solid;border-top:1.4px solid;left:12px}.cky-rtl .cky-accordion.cky-accordion-active .cky-accordion-chevron i::before{-webkit-transform:rotate(-135deg);-moz-transform:rotate(-135deg);-ms-transform:rotate(-135deg);-o-transform:rotate(-135deg);transform:rotate(-135deg)}@media (max-width:768px){.cky-rtl .cky-notice-btn-wrapper{margin-right:0}}@media (max-width:576px){.cky-rtl .cky-notice-btn-wrapper .cky-btn:last-child{margin-right:0}.cky-rtl .cky-prefrence-btn-wrapper .cky-btn{margin-right:0}.cky-rtl .cky-accordion.cky-accordion-active .cky-accordion-body{padding:0 22px 0 0}}@media (max-width:425px){.cky-rtl .cky-accordion.cky-accordion-active .cky-accordion-body{padding:0 15px 0 0}}.cky-rtl .cky-opt-out-btn-wrapper .cky-btn{margin-right:12px}.cky-rtl .cky-opt-out-btn-wrapper .cky-btn:first-child{margin-right:0}.cky-rtl .cky-opt-out-checkbox-wrapper .cky-opt-out-checkbox-label{margin:0 12px 0 0}@supports not (gap:10px){.cky-btn{margin:0 8px 0 0}@media (max-width:440px){.cky-notice-btn-wrapper{margin-top:0}.cky-btn{margin:10px 0 0 0}.cky-notice-btn-wrapper .cky-btn-accept{margin-top:16px}}@media (max-width:576px){.cky-prefrence-btn-wrapper .cky-btn{margin:10px 0 0 0}}@media (max-width:425px){.cky-notice-btn-wrapper{margin-top:0}}} </style></head>
+
+<body class="post-template"><div class="cky-hide cky-overlay"></div><div class="cky-consent-container cky-box-bottom-left" aria-label="Use of Cookies" role="region" tabindex="0"><div class="cky-consent-bar" data-cky-tag="notice" style="border-color: #f4f4f4; background-color: #FFFFFF;"><div class="cky-notice"><p class="cky-title" aria-level="1" data-cky-tag="title" role="heading" style="color: #212121;">Use of Cookies</p><div class="cky-notice-group"><div class="cky-notice-des" data-cky-tag="description" style="color: #212121;"><p>This site uses cookies to improve your browsing experience, perform analytics and research, and conduct advertising. To change your preferences, click Settings. Otherwise, clicking Accept indicates you agree to our use of cookies on your device.</p></div><div class="cky-notice-btn-wrapper" data-cky-tag="notice-buttons"><button class="cky-btn cky-btn-customize" aria-label="Settings" data-cky-tag="settings-button" style="color: #6246E4; border-color: #6246E4; background-color: transparent;">Settings</button> <button class="cky-btn cky-btn-reject" aria-label="Reject All" data-cky-tag="reject-button" style="color: #6246E4; border-color: #6246E4; background-color: transparent;">Reject All</button> <button class="cky-btn cky-btn-accept" aria-label="Accept All" data-cky-tag="accept-button" style="color: #FFFFFF; border-color: #6246E4; background-color: #6246E4;">Accept All</button> </div></div></div></div></div><div class="cky-modal" tabindex="0"><div class="cky-preference-center" data-cky-tag="detail" aria-label="Our site uses cookies." aria-modal="true" role="dialog" style="color: #212121; border-color: #F4F4F4; background-color: #FFFFFF;"><div class="cky-preference-header"><span class="cky-preference-title" aria-level="1" data-cky-tag="detail-title" role="heading" style="color: #212121;">Our site uses cookies.</span> <button aria-label="Close" class="cky-btn-close" data-cky-tag="detail-close"><img alt="Close" src="https://cdn-cookieyes.com/assets/images/close.svg"></button></div><div class="cky-preference-body-wrapper"><div class="cky-preference-content-wrapper" data-cky-tag="detail-description" style="color: #212121;"><p>Some of these cookies are essential, while others help us to improve your experience by providing insights into how the site is being used.</p>
+<p>When you visit any website or application, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalised web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Review the different categories to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.</p></div><div class="cky-horizontal-separator"></div><div class="cky-accordion-wrapper" data-cky-tag="detail-categories"><div class="cky-accordion" id="ckyDetailCategorynecessary"><div class="cky-accordion-item"><div class="cky-accordion-chevron"><i class="cky-chevron-right"></i></div><div class="cky-accordion-header-wrapper"><div class="cky-accordion-header"><button class="cky-accordion-btn" aria-expanded="false" aria-controls="ckyDetailCategorynecessaryBody" aria-label="Necessary" data-cky-tag="detail-category-title" style="color: #212121;">Necessary</button><span class="cky-always-active">Always Active</span></div><div class="cky-accordion-header-des" data-cky-tag="detail-category-description" style="color: #212121;"><p>Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data.</p></div></div></div><div class="cky-accordion-body" id="ckyDetailCategorynecessaryBody"><div class="cky-audit-table" data-cky-tag="audit-table" style="color: #212121; border-color: #ebebeb; background-color: #f4f4f4;"><ul class="cky-cookie-des-table"><li><div>Cookie</div><div>CookieControl</div></li><li><div>Duration</div><div>3 months</div></li><li><div>Description</div><div>This cookie is set by the Civic UK Cookie Control and is used to remember a user’s choice of cookies on the website.</div></li></ul><ul class="cky-cookie-des-table"><li><div>Cookie</div><div>__stripe_mid</div></li><li><div>Duration</div><div>1 year</div></li><li><div>Description</div><div>Stripe sets this cookie cookie to process payments.</div></li></ul><ul class="cky-cookie-des-table"><li><div>Cookie</div><div>__stripe_sid</div></li><li><div>Duration</div><div>30 minutes</div></li><li><div>Description</div><div>Stripe sets this cookie cookie to process payments.</div></li></ul><ul class="cky-cookie-des-table"><li><div>Cookie</div><div>__cfruid</div></li><li><div>Duration</div><div>session</div></li><li><div>Description</div><div>Cloudflare sets this cookie to identify trusted web traffic.</div></li></ul><ul class="cky-cookie-des-table"><li><div>Cookie</div><div>_help_center_session</div></li><li><div>Duration</div><div>session</div></li><li><div>Description</div><div>Zdassests sets this cookie to hold preferences and session settings for customer support management, and it will be deleted when we leave the web browser.</div></li></ul></div></div></div><div class="cky-accordion" id="ckyDetailCategoryfunctional"><div class="cky-accordion-item"><div class="cky-accordion-chevron"><i class="cky-chevron-right"></i></div><div class="cky-accordion-header-wrapper"><div class="cky-accordion-header"><button class="cky-accordion-btn" aria-expanded="false" aria-controls="ckyDetailCategoryfunctionalBody" aria-label="Functional" data-cky-tag="detail-category-title" style="color: #212121;">Functional</button><div class="cky-switch" data-cky-tag="detail-category-toggle"><input type="checkbox" id="ckySwitchfunctional" aria-label="Enable Functional" autocomplete="off" style="background-color: rgb(208, 213, 210);"></div></div><div clas
+X48C8WlrCJx83ofSfTZyeZzwbUfJ5DHwhQ" class="lazyload lazy" alt="" loading="lazy" width="635" height="505"></a></figure><p>You can ask in your RSVP form certain questions like:</p><ul><li>Whether or not they can attend</li><li>Name of guest</li><li>Name(s) of additional guest(s)</li><li>Meal preference</li><li>Dietary restrictions</li><li>Song requests</li></ul><p>Be sure to add an "Other" option for each question so that guests can enter their responses.</p><p>For answers, you can choose from a list of options, such as “Short Answer" or "Multiple Choice." You can also select the "Date" or "Time" option for questions that require this.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh3.googleusercontent.com/grxDZSOdQGpaL_65N3i5UhkpNVxPIWTLxVloY817NY4xrHYKAjym9Dwx163B3blC9jZr8-s764-Uz7xCXn0eIUqwec1AS33IqAl2JkEXSRZflPV4OxCPXs06ilQSGL6PZrF71236Xw_Ho_5x4IhfcCEAYvXINGNgWEo9t3KCkndSVwB2QdXPbKZo2g" aria-label="Click for Lightbox"><img src="https://lh3.googleusercontent.com/grxDZSOdQGpaL_65N3i5UhkpNVxPIWTLxVloY817NY4xrHYKAjym9Dwx163B3blC9jZr8-s764-Uz7xCXn0eIUqwec1AS33IqAl2JkEXSRZflPV4OxCPXs06ilQSGL6PZrF71236Xw_Ho_5x4IhfcCEAYvXINGNgWEo9t3KCkndSVwB2QdXPbKZo2g" class="lazyload lazy" alt="" loading="lazy" width="754" height="605"></a></figure><h3 id="step-4-customize-the-rsvp-form-to-your-liking">Step 4: Customize the RSVP form to your liking</h3><p>Once you have added all the questions and answers to your RSVP form, it's time to customize it to your liking. You can do this <a href="https://support.boldbrush.com/faso-content-events/event-rsvp-using-google-forms?ref=form-publisher.com">by changing the theme</a> and adding images or videos.</p><p>To change the theme, click on the "Customize Theme" button in the top-right corner of the page. This will take you to the Theme Customizer where you can change the text style, color scheme, font, and background images.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh5.googleusercontent.com/_-Vjo2ksmsDnwKNKFu1gKL_2uOrR6a_tkKMhT-j1RMEaw9oEb9Dh2Pt7VDwg730Yq6x_I7iRuhmnwT6e25W64OkM2D47_Y-tr0Q-UPhlB39hzrSdi814KD9YGi2KoB52w9HtuKKFZKNtOrDQTREKmY0kNCBzN9MF3AgJlfO6YyuqLCjoTTeOlDyEDw" aria-label="Click for Lightbox"><img src="https://lh5.googleusercontent.com/_-Vjo2ksmsDnwKNKFu1gKL_2uOrR6a_tkKMhT-j1RMEaw9oEb9Dh2Pt7VDwg730Yq6x_I7iRuhmnwT6e25W64OkM2D47_Y-tr0Q-UPhlB39hzrSdi814KD9YGi2KoB52w9HtuKKFZKNtOrDQTREKmY0kNCBzN9MF3AgJlfO6YyuqLCjoTTeOlDyEDw" class="lazyload lazy" alt="" loading="lazy" width="763" height="534"></a></figure><p>To add images, click on the "Image" button in the top-right corner of the page. This will open a window where you can upload an image from your computer or select one from the web.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh6.googleusercontent.com/-OimpmCjZBcqGv74_lbt_a8VwCWGFKuJpf_2TzXNxJBgsN-l0HFiSiR7SY-Hvctr8b76Ubq9PTmIdELirddMvG31rtPSMkQl7NvtNu4gksj_yKNLYYunfSUgmRAWSldcrsZfPqVIV3sGF3GKKFIAuyAony4adhUG9iDssXfqeJLVi_-Z7GkLG08-ow" aria-label="Click for Lightbox"><img src="https://lh6.googleusercontent.com/-OimpmCjZBcqGv74_lbt_a8VwCWGFKuJpf_2TzXNxJBgsN-l0HFiSiR7SY-Hvctr8b76Ubq9PTmIdELirddMvG31rtPSMkQl7NvtNu4gksj_yKNLYYunfSUgmRAWSldcrsZfPqVIV3sGF3GKKFIAuyAony4adhUG9iDssXfqeJLVi_-Z7GkLG08-ow" class="lazyload lazy" alt="" loading="lazy" width="810" height="465"></a></figure><p>To add a video, click on the "Video" button in the top-right corner of the page. This will open a window where you can paste the video URL or upload a video from your computer.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh3.googleusercontent.com/PAwIabFRijGQQ2wknJvW0La7Oh7DiAmgsG3h0YI1kX38TP25hMr-Fzw2blqxD0W6W3Uf52ul0Exi3JQvs2bxS5-9opAgPBnZEckK24Nm_hzbgn2Mu3owWh-stcAEFH7fcJsWDpKutcHQJRGyCeyeS_618svWLpG2qUd8vQ5ZR1nJYQvV6PmSDEFWJw" aria-label="Click for Lightbox"><img src="https://lh3.googleusercontent.com/PAwIabFRijGQQ2wknJvW0La7Oh7DiAmgsG3h0YI1kX38TP25hMr-Fzw2blqxD0W6W3Uf52ul0Exi3JQvs2bxS5-9opAgPBnZEckK24Nm_hzbgn2Mu3owWh-stcAEFH7fcJsWDpKutcHQJRGyCeyeS_618svWLpG2qUd8vQ5ZR1nJYQvV6PmSDEFWJw" class="lazyload lazy" alt="" loading="lazy" width="816" height="252"></a></figure><p><br><a href="https://form-publisher.com/blog/google-forms-header-image-size/">Click here to learn how to add an image header for your Google Forms</a></p><h3 id="step-5-configure-the-settings-of-your-rsvp-form">Step 5: Configure the settings of your RSVP form</h3><p>After you have customized the form to your liking, it's time to <a href="https://form-publisher.com/blog/revamped-settings-in-google-forms/">configure the form settings</a>. To do this, click on the "Settings" button in the top-right corner of the page.</p><p>In the "Settings" window, you can manage "Responses," "Presentation," "Form defaults," and "Question defaults."</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh3.googleusercontent.com/2dG3kPrX-sfrpgMc22S5bdVKT2gMJKCxmCIj_YVlZU3pjt5Nt5tGOBMTf9IZKw_RUIPmVEOPVHNAJP8P-8povjpY_asZ6afj8wJYhfaWvwtM4DjbHn-IC5s4uS6kQk5lawvx9n9hbCP1ijX7HepevO4kIi2nroij_3C6OAatAl12fmjfArGZ6iF9Tw" aria-label="Click for Lightbox"><img src="https://lh3.googleusercontent.com/2dG3kPrX-sfrpgMc22S5bdVKT2gMJKCxmCIj_YVlZU3pjt5Nt5tGOBMTf9IZKw_RUIPmVEOPVHNAJP8P-8povjpY_asZ6afj8wJYhfaWvwtM4DjbHn-IC5s4uS6kQk5lawvx9n9hbCP1ijX7HepevO4kIi2nroij_3C6OAatAl12fmjfArGZ6iF9Tw" class="lazyload lazy" alt="" loading="lazy" width="699" height="561"></a></figure><p>In the "Responses" tab, you can choose how you want to receive the responses to your RSVP form and how you want to allow response editing. Would you like to send respondents a copy of their responses? You can also <a href="https://form-publisher.com/blog/limit-responses-in-google-forms-using-google-apps-script/">limit the number of responses that you will accept</a>.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh3.googleusercontent.com/UNB31nbbdpnSLMfKuwdYd-8evW8igtya0pxCHIoIuE0feFfU7iWHkhDh9L8kbNlwCLPt2rL8au1vYI7FlsllmefqcfKEHS8AthA-toNkzHgQIPujWa41AvkN_wdGnW7hXK7vuhbK3mybnIKTlJ1RAwGFZ2goqFH2m-PPwgINjbcS1u5_KNjI8rMFPA" aria-label="Click for Lightbox"><img src="https://lh3.googleusercontent.com/UNB31nbbdpnSLMfKuwdYd-8evW8igtya0pxCHIoIuE0feFfU7iWHkhDh9L8kbNlwCLPt2rL8au1vYI7FlsllmefqcfKEHS8AthA-toNkzHgQIPujWa41AvkN_wdGnW7hXK7vuhbK3mybnIKTlJ1RAwGFZ2goqFH2m-PPwgINjbcS1u5_KNjI8rMFPA" class="lazyload lazy" alt="" loading="lazy" width="686" height="386"></a></figure><p>In the "Presentation" tab, you can choose how you want the form to be displayed. For example, you can choose to show a progress bar that indicates how many questions have been answered.  Here, you can add a progress bar to the form.</p><p>There’s also a "Confirmation message" option in this tab where you can thank respondents for their responses and provide a link to submit another response.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh5.googleusercontent.com/RUL-fPZH3Ff2wQ9ybaI3C5q5KzVErPbt618gslMO0DYiW7WYNPt68WFN9nDR7TbKhKhkuqFoeTJlx09MHWdBi2PHyAcqIJyY04EiaClGC2KUgmVd05mze5sfJST_ZmlIj83bH7FQK0y1UrVjg3l4cErC-QQ9RCFSzb4oWd5P9hbql45tlkvuambdDg" aria-label="Click for Lightbox"><img src="https://lh5.googleusercontent.com/RUL-fPZH3Ff2wQ9ybaI3C5q5KzVErPbt618gslMO0DYiW7WYNPt68WFN9nDR7TbKhKhkuqFoeTJlx09MHWdBi2PHyAcqIJyY04EiaClGC2KUgmVd05mze5sfJST_ZmlIj83bH7FQK0y1UrVjg3l4cErC-QQ9RCFSzb4oWd5P9hbql45tlkvuambdDg" class="lazyload lazy" alt="" loading="lazy" width="751" height="461"></a></figure><p>In the "Form defaults" tab, you can set to collect email addresses by default.</p><figure class="kg-card kg-image-card"><a data-no-swup="" data-fslightbox="" href="https://lh3.googleusercontent.com/aCtXmh4TfZRwaWJgFhi5yLyi1ZHLmuWA6FGRI3MEERG7Yrgt-m6D87ykxd_dwZenCp9tTohDJrH87Za1SnhJlqVHueXPcJ5oeMqslJ2pfDmRkZYA5a9dadjbmAZAgv9IpETcSKfigBW8CUiP5H25T9DAMonaXGGdJpxu30iLFXFVhrcDEKF9

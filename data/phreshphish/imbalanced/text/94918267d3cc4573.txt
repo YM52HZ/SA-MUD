@@ -1,0 +1,294 @@
+<title>Assistance Listings Summary Report | HHS TAGGS</title>
+<form action="/SearchSite/IndexRedirect" method="post" name="SuperHeaderSiteSearch" role="search">
+<input aria-label="Site Search: Type and press enter to submit search" class="searchbox-inputtext" data-val="true" data-val-length="Only 300 characters allowed" data-val-length-max="300" id="superHeader-searchbox-inputtext" name="s_AllWords" type="text" value="">
+<input id="superHeaderSearchSubmit" type="submit" class="searchbox-submit hidden" value="Search">
+<input type="hidden" name="DXScript" value="1_0,1_1,1_2,1_3,1_9,1_62,1_10,1_253,1_11,1_12,1_13,1_14,1_18,1_181,1_182,17_0,1_21,1_180,17_24,1_17,1_211,1_224,1_225,1_226,1_210,1_218,1_214,1_219,1_19,1_20,1_220,1_215,1_221,1_216,1_217,1_212,1_222,1_223,1_209,1_228,1_237,1_239,1_240,1_227,1_232,1_233,1_234,1_213,1_229,1_230,1_231,1_235,1_236,1_238,1_241,17_49,17_50,17_2,1_15,1_22,1_31,1_32,1_37,1_39,17_12,17_9,1_188,1_251,17_1,1_183,1_203,17_25,1_192,17_18,1_201,17_20,1_186,1_196,1_197,1_198,1_202,1_184,1_191,17_17,17_22,1_190,17_19,1_59,1_193,1_187,17_16,1_195,1_38,1_189,17_43,1_200,1_194,17_21,1_64,1_46,1_7,17_8,1_25,1_29,17_36,1_53,17_35,1_52,1_51,17_34,1_44,1_45,1_50,17_6,1_49,17_15,1_57,1_55,17_39,1_54,17_40,1_56,17_41,17_42,1_58,17_3,1_47,17_10,1_33,17_11,1_61,1_60,1_48,1_36,17_44,1_41,17_13,17_14,1_65,1_250,1_249,1_248,17_47">
+<input type="hidden" name="DXCss" value="1_208,100_139,100_140,1_66,1_67,1_68,1_207,100_143,100_151,100_0,100_292,100_293,100_155,100_296,1_82,1_83,1_72,1_73,1_71,100_83,100_84,100_88">
+<h1 class="h1-page-title">Assistance Listings Summary Report</h1>
+<form id="CFDAForm" method="post" action="/ReportsCFDA/ReportsCFDA_DetailReport">
+<select id="cbo_DataFY" name="UserSelection.FiscalYear" onchange="PerformCallbackOPDIVcomboBoxPartial()" title="Fiscal Year Selector">
+<option value="ALL">ALL</option>
+<option selected="selected" value="2025">2025</option>
+<option value="2024">2024</option>
+<option value="2023">2023</option>
+<option value="2022">2022</option>
+<option value="2021">2021</option>
+<option value="2020">2020</option>
+<option value="2019">2019</option>
+<option value="2018">2018</option>
+<option value="2017">2017</option>
+<option value="2016">2016</option>
+<option value="2015">2015</option>
+<option value="2014">2014</option>
+<option value="2013">2013</option>
+</select>
+<select id="cbo_OPDIV" name="UserSelection.OPDIV" onchange="PerformCallbackCFDAListBoxPartial()" title="OPDIV Selector">
+<option selected="selected" value="ALL">ALL</option>
+<option value="ACF">ACF</option>
+<option value="ACL">ACL</option>
+<option value="AHRQ">AHRQ</option>
+<option value="ASPR">ASPR</option>
+<option value="CDC">CDC</option>
+<option value="CMS">CMS</option>
+<option value="DHHS/OS">DHHS/OS</option>
+<option value="FDA">FDA</option>
+<option value="HRSA">HRSA</option>
+<option value="IHS">IHS</option>
+<option value="NIH">NIH</option>
+<option value="SAMHSA">SAMHSA</option>
+</select>
+<script id="dxss_1395184875" data-executed="true">
+<!--
+ASPx.FillDocumentElementDXThemeCssClassName("newTAGGSTheme");
+ASPx.createControl(MVCxClientListBox,'ListBox_CFDA','',{'callBack':function(arg) { ; },'accessibilityCompliant':true,'scStates':6,'scPostfix':'newTAGGSTheme','stateObject':{'CustomCallback':''},'isSyncEnabled':false,'width':'100%','height':'400px','hasSampleItem':true,'columnFieldNames':['DATA_FY','CFDA_NUM','CFDA_PROG_NAME'],'textFormatString':'{0}; {1}; {2}','selectionMode':2,'initSelectedIndices':[],'itemTotalCount':379,'hoverClasses':['dxeListBoxItemHover_newTAGGSTheme'],'selectedClasses':['dxeListBoxItemSelected_newTAGGSTheme'],'disabledClasses':['dxeDisabled_newTAGGSTheme'],'itemsInfo':[{'value':'93008','texts':['2025','93008','Medical Reserve Corps Small Grant Program']},{'value':'93011','texts':['2025','93011','National Organizations for State and Local Officials']},{'value':'93019','texts':['2025','93019','Technical Assistance and Provision for Foreign Hospitals and Health Organizations']},{'value':'93041','texts':['2025','93041','Special Programs for the Aging, Title VII, Chapter 3, Programs for Prevention of Elder Abuse, Neglect, and Exploitation']},{'value':'93042','texts':['2025','93042','Special Programs for the Aging, Title VII, Chapter 2, Long Term Care Ombudsman Services for Older Individuals']},{'value':'93043','texts':['2025','93043','Special Programs for the Aging, Title III, Part D, Disease Prevention and Health Promotion Services']},{'value':'93044','texts':['2025','93044','Special Programs for the Aging, Title III, Part B, Grants for Supportive Services and Senior Centers']},{'value':'93045','texts':['2025','93045','Special Programs for the Aging, Title III, Part C, Nutrition Services']},{'value':'93047','texts':['2025','93047','Special Programs for the Aging, Title VI, Part A, Grants to Indian Tribes, Part B, Grants to Native Hawaiians']},{'value':'93048','texts':['2025','93048','Special Programs for the Aging, Title IV, and Title II, Discretionary Projects']},{'value':'93052','texts':['2025','93052','National Family Caregiver Support, Title III, Part E']},{'value':'93053','texts':['2025','93053','Nutrition Services Incentive Program ']},{'value':'93054','texts':['2025','93054','National Family Caregiver Support, Title VI, Part C, Grants To Indian Tribes And Native Hawaiians']},{'value':'93060','texts':['2025','93060','Sexual Risk Avoidance Education ']},{'value':'93061','texts':['2025','93061','Innovations in Applied Public Health Research']},{'value':'93065','texts':['2025','93065','Laboratory Leadership, Workforce Training and Management Development, Improving Public Health Laboratory Infrastructure']},{'value':'93066','texts':['2025','93066','State Vital Statistics Improvement Program']},{'value':'93067','texts':['2025','93067','Global AIDS']},{'value':'93068','texts':['2025','93068','Chronic Diseases:  Research, Control, and Prevention  ']},{'value':'93069','texts':['2025','93069','Public Health Emergency Preparedness']},{'value':'93070','texts':['2025','93070','Environmental Public Health and Emergency Response']},{'value':'93071','texts':['2025','93071','Medicare Enrollment Assistance Program']},{'value':'93072','texts':['2025','93072','Lifespan Respite Care Program']},{'value':'93073','texts':['2025','93073','Birth Defects and Developmental Disabilities - Prevention and Surveillance']},{'value':'93077','texts':['2025','93077','Family Smoking Prevention and Tobacco Control Act Regulatory Research']},{'value':'93078','texts':['2025','93078','Strengthening Emergency Care Delivery in the United States Healthcare System through Health Information and Promotion ']},{'value':'93079','texts':['2025','93079','Cooperative Agreements to Promote Adolescent Health through School-Based HIV/STD Prevention and School-Based Surveillance']},{'value':'93080','texts':['2025','93080','Blood Disorder Program: Prevention, Surveillance, and Research ']},{'value':'93083','texts':['2025','93083','Prevention of Disease, Disability, and Death through Immunization and Control of Respiratory and Related Diseases']},{'value':'93084','texts':['2025','93084','Prevention of Disease, Disability, and Death by Infectious Diseases  ']},{'value':'93085','texts':['2025','93085','Research on Research Integrity']},{'value':'93086','texts':['2025','93086','Healthy Marriage Promotion and Responsible Fatherhood Grants']},{'value':'93087','texts':['2025','93087','Enhance Safety of Children Affected by Substance Abuse']},{'value':'93088','texts':['2025','93088','Advancing System Improvements for Key Issues in Women\'s Health']},{'value':'93090','texts':['2025','93090','Guardianship Assistance']},{'value':'93092','texts':['2025','93092','Affordable Care Act (ACA) Personal Responsibility Education Program']},{'value':'93097','texts':['2025','93097','Strengthening the Nation\'s Public Health System through a National Voluntary Accreditation Program for State, Tribal, Local and Territorial Health Departments']},{'value':'93099','texts':['2025','93099','Collaboration With the World Health Organization and its Regional Offices for Global Health Security and the International Health Regulations (IHR 2005)']},{'value':'93103','texts':['2025','93103','Food and Drug Administration Research']},{'value':'93104','texts':['2025','93104','Comprehensive Community Mental Health Services for Children with Serious Emotional Disturbances (SED)']},{'value':'93107','texts':['2025','93107','Area Health Education Centers']},{'value':'93110','texts':['2025','93110','Maternal and Child Health Federal Consolidated Programs']},{'value':'93113','texts':['2025','93113','Environmental Health']},{'value':'93116','texts':['2025','93116','Project Grants and Cooperative Agreements for Tuberculosis Control Programs']},{'value':'93117','texts':['2025','93117','Preventive Medicine Residency']},{'value':'93118','texts':['2025','93118','Acquired Immunodeficiency Syndrome (AIDS) Activity']},{'value':'93121','texts':['2025','93121','Oral Diseases and Disorders Research']},{'value':'93124','texts':['2025','93124','Nurse Anesthetist Traineeship']},{'value':'93127','texts':['2025','93127','Emergency Medical Services for Children']},{'value':'93129','texts':['2025','93129','Technical and Non-Financial Assistance to Health Centers']},{'value':'93130','texts':['2025','93130','Cooperative Agreements to States/Territories for the Coordination and Development of Primary Care Offices']},{'value':'93134','texts':['2025','93134','Grants to Increase Organ Donation']},{'value':'93135','texts':['2025','93135','Centers for Research and Demonstration for Health Promotion and Disease Prevention']},{'value':'93136','texts':['2025','93136','Injury Prevention and Control Research and State and Community Based Programs']},{'value':'93137','texts':['2025','93137','Community Programs to Improve Minority Health']},{'value':'93138','texts':['2025','93138','Protection and Advocacy for Individuals with Mental Illness']},{'value':'93142','texts':['2025','93142','NIEHS Hazardous Waste Worker Health and Safety Training']},{'value':'93143','texts':['2025','93143','NIEHS Superfund Hazardous Substances_Basic Research and Education']},{'value':'93145','texts':['2025','93145','HIV-Related Training and Technical Assistance']},{'value':'93150','texts':['2025','93150','Projects for Assistance in Transition from Homelessness (PATH)']},{'value':'93153','texts':['2025','93153','Coordinated Services and Access to Research for Women, Infants, Children, and Youth']},{'value':'93155','texts':['2025','93155','Rural Health Research Centers']},{'value':'93157','texts':['2025','93157','Centers of Excellence']},{'value':'93161','texts':['2025','93161','Health Program for Toxic Substances and Disease Registry']},{'value':'93165','texts':['2025','93165','Grants to States for Loan Repayment']},{'value':'93172','texts':['2025','93172','Human Genome Research']},{'value':'93173','texts':['2025','93173','Research Related to Deafness and Communication Disorders']},{'value':'93178','texts':['2025','93178','Nursing Workforce Diversity']},{'value':'93184','texts':['2025','93184','Disabilities Prevention']},{'value':'93185','texts':['2025','93185','Immunization Research, Demonstration, Public Information and Education Training and Clinical Skills Improvement Projects']},{'value':'93186','texts':['2025','93186','National Research Service Award in Primary Care Medicine']},{'value':'93191','texts':['2025','93191','Graduate Psychology Education']},{'value':'93193','texts':['2025','93193','Urban Indian Health Services']},{'value':'93197','texts':['2025','93197','Childhood Lead Poisoning Prevention Projects, State and Local Childhood Lead Poisoning Prevention and Surveillance of Blood Lead Levels in Children']},{'value':'93210','texts':['2025','93210','Tribal Self-Governance Program: IHS Compacts/Funding Agreements ']},{'value':'93211','texts':['2025','93211','Telehealth Programs']},{'value':'93213','texts':['2025','93213','Research and Training in Complementary and Integrative Health']},{'value':'93217','texts':['2025','93217','Family Planning Services']},{'value':'93223','texts':['2025','93223','Development and Coordination of Rural Health Services']},{'value':'93224','texts':['2025','93224','Health Center Program (Community Health Centers, Migrant Health Centers, Health Care for the Homeless, and Public Housing Primary Care)']},{'value':'93225','texts':['2025','93225','National Research Service Awards Health Services Research Training']},{'value':'93226','texts':['2025','93226','Research on Healthcare Costs, Quality and Outcomes']},{'value':'93228','texts':['2025','93228','Indian Health Service, Health Management Development Program']},{'value':'93231','texts':['2025','93231','Epidemiology Program']},{'value':'93233','texts':['2025','93233','National Center on Sleep Disorders Research']},{'value':'93234','texts':['2025','93234','Traumatic Brain Injury State Demonstration Grant Program']},{'value':'93235','texts':['2025','93235','Title V State Sexual Risk Avoidance Education (Title V State SRAE) Program']},{'value':'93236','texts':['2025','93236','Grants to States to Support Oral Health Workforce Activities']},{'value':'93237','texts':['2025','93237','Special Diabetes Program for Indians Diabetes Prevention and Treatment  Projects']},{'value':'93239','texts':['2025','93239','Policy Research and Evaluation Grants']},{'value':'93240','texts':['2025','93240','State Capacity Building']},{'value':'93241','texts':['2025','93241','State Rural Hospital Flexibility Program']},{'value':'93242','texts':['2025','93242','Mental Health Research Grants']},{'value':'93243','texts':['2025','93243','Substance Abuse and Mental Health Services Projects of Regional and National Significance']},{'value':'93247','texts':['2025','93247','Advanced Nursing Education Workforce Grant Program']},{'value':'93250','texts':['2025','93250','Geriatric Academic Career Awards Department of Health and Human Services']},{'value':'93251','texts':['2025','93251','Early Hearing Detection and Intervention']},{'value':'93253','texts':['2025','93253','Poison Center Support and Enhancement Grant']},{'value':'93255','texts':['2025','93255','Children\'s Hospitals Graduate Medical Education Payment Program']},{'value':'93257','texts':['2025','93257','Grants for Education, Prevention, and Early Detection of Radiogenic Cancers and Diseases']},{'value':'93262','texts':['2025','93262','Occupational Safety and Health Program']},{'value':'93264','texts':['2025','93264','Nurse Faculty Loan Program (NFLP)']},{'value':'93266','texts':['2025','93266','Health Systems Strengthening and HIV/AIDS Prevention, Care and Treatment under the President\'s Emergency Plan for AIDS Relief']},{'value':'93268','texts':['2025','93268','Immunization Cooperative Agreements']},{'value':'93269','texts':['2025','93269','Complex Humanitarian Emergency and War-Related Injury Public Health Activities']},{'value':'93270','texts':['2025','93270','Viral Hepatitis Prevention and Control']},{'value':'93273','texts':['2025','93273','Alcohol Research Programs']},{'value':'93276','texts':['2025','93276','Drug-Free Communities Support Program Grants']},{'value':'93279','texts':['2025','93279','Drug Use and Addiction Research Programs']},{'value':'93283','texts':['2025','93283','Centers for Disease Control and Prevention Investigations and Technical Assistance ']},{'value':'93284','texts':['2025','93284','Injury Prevention Program for American Indians and Alaskan Natives Cooperative Agreements']},{'value':'93286','texts':['2025','93286','Discovery and Applied Research for Technological Innovations to Improve Human Health']},{'value':'93297','texts':['2025','93297','Teenage Pregnancy Prevention Program']},{'value':'93300','texts':['2025','93300','National Health Center for Health Workforce Analysis']},{'value':'93301','texts':['2025','93301','Small Rural Hospital Improvement Grant Program']},{'value':'93304','texts':['2025','93304','Racial and Ethnic Approaches to Community Health ']},{'value':'93307','texts':['2025','93307','Minority Health and Health Disparities Research ']},{'value':'93310','texts':['2025','93310','Trans-NIH Research Support']},{'value':'93314','texts':['2025','93314','Early Hearing Detection and Intervention Information System (EHDI-IS) Surveillance Program']},{'value':'93315','texts':['2025','93315','Rare Disorders: Research, Surveillance, Health Promotion, and Education ']},{'value':'93316','texts':['2025','93316','Public Health Preparedness and Response Science, Research, and Practice']},{'value':'93317','texts':['2025','93317','Emerging Infections Programs']},{'value':'93318','texts':['2025','93318','Protecting and Improving Health Globally: Building and Strengthening Public Health Impact, Systems, Capacity and Security']},{'value':'93319','texts':['2025','93319','Outreach Programs to Reduce the Prevalence of Obesity in High Risk Rural Areas']},{'value':'93321','texts':['2025','93321','Dietary Supplement Research Program']},{'value':'93322','texts':['2025','93322','CDC Partnership: Strengthening Public Health Laboratories']},{'value':'93323','texts':['2025','93323','Epidemiology and Laboratory Capacity for Infectious Diseases (ELC)']},{'value':'93324','texts':['2025','93324','State Health Insurance Assistance Program ']},{'value':'93325','texts':['2025','93325','Paralysis Resource Center']},{'value':'93326','texts':['2025','93326','Strengthening Public Health through Surveillance, Epidemiologic Research, Disease Detection and Prevention']},{'value':'93327','texts':['2025','93327','Demonstration Grants for Domestic Victims of Human Trafficking ']},{'value':'93332','texts':['2025','93332','Cooperative Agreement to Support Navigators in Federally-facilitated Exchanges']},{'value':'93334','texts':['2025','93334','The Healthy Brain Initiative: Technical Assistance to Implement Public Health Actions related to Cognitive Health, Cognitive Impairment, and Caregiving at the State and Local Levels']},{'value':'93336','texts':['2025','93336','Behavioral Risk Factor Surveillance System']},{'value':'93340','texts':['2025','93340','Native American Community Research, Demonstration, and Pilot Projects']},{'value':'93341','texts':['2025','93341','Analyses, Research and Studies to Address the Impact of CMS’ Programs on American Indian/Alaska Native (AI/AN) Beneficiaries and the Health Care System Serving these Beneficiaries\t']},{'value':'93342','texts':['2025','93342','Health Professions Student Loans, Including Primary Care Loans and Loans for Disadvantaged Students']},{'value':'93343','texts':['2025','93343','Public Health Service Evaluation Funds']},{'value':'93345','texts':['2025','93345','Leading Edge Acceleration Projects (LEAP) in Health Information Technology']},{'value':'93346','texts':['2025','93346','Enhancing the Logical Observation Identifiers Names and Codes (LOINC®) Standard to meet U.S. Interoperability Needs']},{'value':'93347','texts':['2025','93347','Trusted Exchange Framework and Common Agreement (TEFCA) Recognized Coordinating Entity (RCE) Cooperative Agreement']},{'value':'93348','texts':['2025','93348','Technical Assistance to Increase Tobacco Cessation']},{
+<div class="col-xs-12">
+                        <div style="display: inline-block; float: right; margin: 15px 5px;">
+                            <label class="dxeBase_newTAGGSTheme hidden dx-acc-r" id="lblSubmit" for="btnSubmit_I">Submit</label><script id="dxss_552379287" data-executed="true">
+<!--
+ASPx.createControl(MVCxClientLabel,'lblSubmit','',{'accessibilityCompliant':true,'associatedControlName':'btnSubmit'});
+
+//-->
+</script>
+                            <div class="dxbButton_newTAGGSTheme dx-acc-r dxbButtonSys dxbTSys" id="btnSubmit" style="-moz-user-select:none;">
+	<div class="dxb" id="btnSubmit_CD">
+		<input id="btnSubmit_I" class="dxAIFE" value="Submit" type="submit" name="btnSubmit"><span id="btnSubmit_BTC" class="dx-vam">Submit</span>
+	</div>
+</div><script id="dxss_1555043570" data-executed="true">
+<!--
+ASPx.AddHoverItems('btnSubmit',[[['dxbButtonHover_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddPressedItems('btnSubmit',[[['dxbButtonPressed_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddSelectedItems('btnSubmit',[[['dxbf'],[''],['CD']]]);
+ASPx.InitializeSVGSprite();
+ASPx.createControl(MVCxClientButton,'btnSubmit','',{'autoPostBack':true,'accessibilityCompliant':true});
+
+//-->
+</script>
+                        </div>
+                        <div style="display: inline-block; float: right; margin: 15px 5px;">
+                            <div class="dxbButton_newTAGGSTheme dx-acc-r dxbButtonSys dxbTSys" id="btnCheckAll" style="-moz-user-select:none;">
+	<div class="dxb" id="btnCheckAll_CD">
+		<input id="btnCheckAll_I" class="dxAIFE" value="Check All" type="button" name="btnCheckAll"><span id="btnCheckAll_BTC" class="dx-vam">Check All</span>
+	</div>
+</div><script id="dxss_192738023" data-executed="true">
+<!--
+ASPx.AddHoverItems('btnCheckAll',[[['dxbButtonHover_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddPressedItems('btnCheckAll',[[['dxbButtonPressed_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddDisabledItems('btnCheckAll',[[['dxbDisabled_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddSelectedItems('btnCheckAll',[[['dxbf'],[''],['CD']]]);
+ASPx.createControl(MVCxClientButton,'btnCheckAll','',{'accessibilityCompliant':true,'useSubmitBehavior':false},{'Click':function(s, e) { checkAll();}});
+
+//-->
+</script>
+                        </div>
+                        <div style="display: inline-block; float: right; margin: 15px 5px;">
+                            <div class="dxbButton_newTAGGSTheme dx-acc-r dxbButtonSys dxbTSys" id="btnClearAll" style="-moz-user-select:none;">
+	<div class="dxb" id="btnClearAll_CD">
+		<input id="btnClearAll_I" class="dxAIFE" value="Clear All" type="button" name="btnClearAll"><span id="btnClearAll_BTC" class="dx-vam">Clear All</span>
+	</div>
+</div><script id="dxss_648720373" data-executed="true">
+<!--
+ASPx.AddHoverItems('btnClearAll',[[['dxbButtonHover_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddPressedItems('btnClearAll',[[['dxbButtonPressed_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddDisabledItems('btnClearAll',[[['dxbDisabled_newTAGGSTheme'],[''],[''],['','TC']]]);
+ASPx.AddSelectedItems('btnClearAll',[[['dxbf'],[''],['CD']]]);
+ASPx.createControl(MVCxClientButton,'btnClearAll','',{'accessibilityCompliant':true,'useSubmitBehavior':false},{'Click':function(s, e) { uncheckAll();}});
+
+//-->
+</script>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+<input type="hidden" name="DXScript" value="1_0,1_1,1_2,1_3,1_9,1_62,1_10,1_253,1_11,1_12,1_13,1_14,1_18,1_181,1_182,17_0,1_21,1_180,17_24,1_17,1_211,1_224,1_225,1_226,1_210,1_218,1_214,1_219,1_19,1_20,1_220,1_215,1_221,1_216,1_217,1_212,1_222,1_223,1_209,1_228,1_237,1_239,1_240,1_227,1_232,1_233,1_234,1_213,1_229,1_230,1_231,1_235,1_236,1_238,1_241,17_49,17_50,17_2,1_15,1_22,1_31,1_32,1_37,1_39,17_12,17_9,1_188,1_251,17_1,1_183,1_203,17_25,1_192,17_18,1_201,17_20,1_186,1_196,1_197,1_198,1_202,1_184,1_191,17_17,17_22,1_190,17_19,1_59,1_193,1_187,17_16,1_195,1_38,1_189,17_43,1_200,1_194,17_21,1_64,1_46,1_7,17_8,1_25,1_29,17_36,1_53,17_35,1_52,1_51,17_34,1_44,1_45,1_50,17_6,1_49,17_15,1_57,1_55,17_39,1_54,17_40,1_56,17_41,17_42,1_58,17_3,1_47,17_10,1_33,17_11,1_61,1_60,1_48,1_36,17_44,1_41,17_13,17_14,1_65,1_250,1_249,1_248,17_47"><input type="hidden" name="DXCss" value="1_208,100_139,100_140,1_66,1_67,1_68,1_207,100_143,100_151,100_0,100_292,100_293,100_155,100_296,1_82,1_83,1_72,1_73,1_71,100_83,100_84,100_88"><input type="hidden" name="DXMVCEditorsValues" value="{&quot;ListBox_CFDA&quot;:[]}"></form>
+
+                <div id="footer">
+    <div class="footer-top-section">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="footer-rows-container">
+                        <div class="footer-rows-left">
+                            <div class="footer-row">
+                                <div class="footer-row-inner footer-logo">
+                                    <img src="/Content/images/logo2.png" alt="TAGGS Logo">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="footer-rows-right">
+                            <div class="footer-row">
+                                <div class="footer-row-inner">
+                                    <p>
+                                        HHS’ Tracking Accountability in Government Grants System (TAGGS) website provides access to detailed descriptions
+                                        of grants, loans, aggregated direct payments and other types of financial assistance awarded by the HHS Operating
+                                        Divisions (OPDIVs) and the Office of the Secretary Staff Divisions (STAFFDIVs).
+                                    </p>
+                                    <div class="clearfix"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-middle-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer-links">
+                            <h3>Federal Websites</h3>
+                            <ul>
+                                <li>
+                                    <a href="http://www.data.gov/" title="external link to the Data.gov home page">Data.gov</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.grants.gov/" title="external link to the Grants.gov home page">Grants.gov</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.healthcare.gov/" title="external link to the HealthCare.gov home page">HealthCare.gov</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.sam.gov" title="external link to the System for Award Management (SAM) home page and Assistance Listings (was CFDA.gov)">System for Award Management (SAM)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.whitehouse.gov/" title="external link to the The White House home page">The White House</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.access-board.gov/" title="external link to the U.S. Access Board website">U.S. Access Board</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.usa.gov/" title="external link to the USA.gov home page">USA.gov</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.usaspending.gov/" title="external link to the USASpending.gov home page">USASpending.gov</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer-links">
+                            <h3>Department of Health &amp; Human Services</h3>
+                            <ul>
+                                <li>
+                                    <a href="http://www.hhs.gov/about/" title="external link to the DHHS About US page">About HHS</a>
+                                </li>
+                                <li>
+                                    <a href="/About/AccessibilityStatement" title="Accessibility Statement page">Accessibility Statement</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.hhs.gov/grants/grants/index.html " title="external link to the DHHS Grants page">Grants &amp; Funding</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.health.gov/" title="external link to the Health.gov home page">Health.gov</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.hhs.gov/" title="external link to the DHHS Home page">HHS</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.hhs.gov/about/agencies/hhs-agencies-and-offices/index.html" title="external link to the DHHS Agencies page">HHS Agencies</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.hhs.gov/about/agencies/orgchart/index.html" title="external link to the DHHS Org Chart page">HHS Organization Chart</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.hhs.gov/web/policies-and-standards/hhs-web-policies/privacy/index.html" title="external link to HHS Privacy Policy Notice page">Privacy Policy</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.hhs.gov/programs/index.html" title="external link to the DHHS Programs and Services page">Programs &amp; Services</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" title="external link to HHS Vulnerability Disclosure Policy page">Vulnerability Disclosure Policy</a>
+                                </li>
+                            </ul>
+                            <br>
+                            <br>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer-links">
+                            <h3>HHS Operating Divisions</h3>
+                            <ul>
+                                <li>
+                                    <a href="http://www.acf.hhs.gov/grants" title="external link to the ACF Grants page">Administration for Children &amp; Families (ACF)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.acl.gov/Funding_Opportunities/Index.aspx" title="external link to the ACL Grants page">Administration for Community Living (ACL)</a>
+                                </li>
+                                <li>
+                                    <a href="https://aspr.hhs.gov/Pages/Home.aspx" title="external link to the ASPR Grants page">Administration for Strategic Preparedness and Response (ASPR)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ahrq.gov/funding/index.html" title="external link to the AHRQ Grants page">Agency for Healthcare Research &amp; Quality (AHRQ)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.atsdr.cdc.gov" title="external link to the ATSDR Grants page">Agency for Toxic Substances &amp; Disease Registry (ATSDR)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.cdc.gov/grants/index.html" title="external link to the CDC Grants page">Centers for Disease Control &amp; Prevention (CDC)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.cms.gov/cciio/resources/funding-opportunities/index.html" title="external link to the CMS Grants page">Centers for Medicare &amp; Medicaid Services (CMS)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.fda.gov/" title="external link to the FDA home page">Food &amp; Drug Administration (FDA)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.hrsa.gov/grants/index.html" title="external link to the HRSA Grants page">Health Resources &amp; Services Administration (HRSA)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.ihs.gov/dgm/" title="external link to the IHS home page">Indian Health Service (IHS)</a>
+                                </li>
+                                <li>
+                                    <a href="http://grants.nih.gov/grants/oer.htm" title="external link to the NIH Grants page">National Institutes of Health (NIH)</a>
+                                </li>
+                                <li>
+                                    <a href="http://www.samhsa.gov/grants" title="external link to the SAMHSA Grants page">Substance Abuse &amp; Mental Health Services Administration (SAMHSA)</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 col-xs-12">
+                        <div class="footer-links">
+                            <h3>HHS Staff Divisions</h3>
+                            <ul>
+                                <li>
+                                    <a href="http://www.hhs.gov/ash/index.html" title="external link to the ASH home page">Office of the Assistant Secretary for Health (OASH)</a>
+                                </li>
+                                <li>
+                                    <a href="http://aspe.hhs.gov/" title="external link to the ASPE home page">Office of the Assistant Secretary for Planning &amp; Evaluation (ASPE)</a>
+                                </li>
+                                <li>
+                                    <a href="https://www.healthit.gov/" title="external link to the ONC Grants page">Office of the National Coordinator for Health Information Technology (ONC)</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-links mt40">
+                            <h3>Download A Document Viewer</h3>
+                            <ul>
+                                <li>
+                                    <a href="http://get.adobe.com/reader/">Download PDF Viewer</a>
+                                </li>
+                                
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom-section">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-xl-12">
+                        <strong>U.S. Department of Health &amp; Human Services</strong> | 200 Independence Avenue, S.W. Washington, D.C. 20201
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

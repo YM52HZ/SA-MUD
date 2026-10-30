@@ -1,0 +1,107 @@
+<html lang="en"><head>
+        <meta charset="utf-8">
+        <title>Rev Login</title>
+        <link rel="shortcut icon" type="image/png" href="https://cdn-frontend.rev.com/@rev-security/identity-rev/release/7faa45c1535ffe7efa5f90282b29be05d38785c6/assets/images/favicon-32x32.png">
+        <link rel="preconnect" href="https://www.google.com" crossorigin="">
+        <link rel="preconnect" href="https://www.gstatic.com" crossorigin="">
+        <link rel="preconnect" href="https://www.cdn-frontend.rev.com" crossorigin="">
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="">
+    </head>
+    <body>
+        <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/DBIsSQ0s2djD_akThoRUDeHa/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-1WKYge3dK2/UTDzhSp5yz67wCBmi0z81tX6M3swiQAxIbgepbnchtTZFPr6x5sGi"></script>
+        <script>
+            try { _ = window.opener?.origin; }
+            catch { window.stop(); }
+        </script>
+        <script type="systemjs-importmap">
+{
+  "imports": {
+    "local": "https://cdn-frontend.rev.com/@rev-security/identity-rev/release/7faa45c1535ffe7efa5f90282b29be05d38785c6/local.bundle.js"
+  },
+  "integrity": {
+    "https://cdn-frontend.rev.com/@rev-security/identity-rev/release/7faa45c1535ffe7efa5f90282b29be05d38785c6/local.bundle.js": "sha256-83npK01h/SRHeGM8iqRTZo48DFg/HcJJP0ETwM1AJcQ="
+  }
+}
+</script>
+        <div id="root">
+            <div data-overlay-container="true">
+                <main class="css-7grwnn">
+                    <div class="css-jbqyn3">
+                        <div class="css-16n55ye">
+                            <svg id="rev-logo" viewBox="0 0 996 250" preserveAspectRatio="xMinYMin slice" class="css-2jm4no">
+                                <title>Rev.com</title>
+                            </svg>
+                        </div>
+                        <div class="css-1grcur7">
+                            <h4 class="css-wzfros">Sign in</h4>
+                            <form class="css-z4i7h1">
+                                <div class="css-l5xv05">
+                                    <div class="css-cn44k" data-testid="textinput-container">
+                                        <label class="css-t65wcs" id="react-aria7140123307-:r1:" for="email-input">Email address</label>
+                                        <input id="email-input" type="email" autocomplete="userName" name="userName" inputmode="email" aria-labelledby="react-aria7140123307-:r1:" class="css-ok2vb" value="">
+                                    </div>
+                                </div>
+                                <div class="css-7rqlkz">
+                                    <div class="css-cn44k" data-testid="textinput-container">
+                                        <label class="css-t65wcs" id="react-aria7140123307-:r7:" for="password-input">Password</label>
+                                        <input id="password-input" type="password" autocomplete="current-password" name="password" aria-labelledby="react-aria7140123307-:r7:" class="css-ok2vb" value="">
+                                    </div>
+                                    <button type="button" id="show-password-button" class="css-1c2rkgb">Show</button>
+                                </div>
+                                <div>
+                                    <button type="submit" id="submit-button" class="css-12uwv3t">Next</button>
+                                    <div class="css-12jfj0z">
+                                        <hr class="css-hfczr1">
+                                        <span class="css-upbz7c">OR</span>
+                                    </div>
+                                    <div class="css-1os7d32">
+                                        <a role="button" href="/login/external/start/google?returnUrl=%2Fconnect%2Fauthorize%2Fcallback%3FauthzId%3D5B2549CE3C6E2B500FEC57B8B790D0AF716AA5A77B9F38585F1DEE18E86FD833" class="css-7egda4">
+                                            <div class="css-1vyba8i">
+                                                <div class="css-1n77jgw">
+                                                    <svg id="google-logo" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" class="css-8oysku"></svg>
+                                                </div>
+                                                <div>Sign in with Google</div>
+                                            </div>
+                                        </a>
+                                        <a role="button" href="/login/external/start/apple?returnUrl=%2Fconnect%2Fauthorize%2Fcallback%3FauthzId%3D5B2549CE3C6E2B500FEC57B8B790D0AF716AA5A77B9F38585F1DEE18E86FD833" class="css-7egda4">
+                                            <div class="css-1vyba8i">
+                                                <div class="css-14a087q">
+                                                    <svg id="apple-logo" viewBox="0 0 20 44" preserveAspectRatio="xMinYMin slice" width="20px" height="44px" x="0px" y="0px"></svg>
+                                                </div>
+                                                <div>Sign in with Apple</div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </form>
+                            <label class="css-9n95nq">
+                                <div style="border: 0px; clip: rect(0px, 0px, 0px, 0px); clip-path: inset(50%); height: 1px; margin: 0px -1px -1px 0px; overflow: hidden; padding: 0px; position: absolute; width: 1px; white-space: nowrap;">
+                                    <input id="persist-checkbox" name="persistent" type="checkbox" class="css-1imcoz8">
+                                </div>
+                                <svg width="14" height="14" aria-hidden="true" style="margin-right: 0.5rem; border-radius: 3px; overflow: visible;" data-testid="internal-checkbox">
+                                    <rect width="14" height="14" rx="3px" ry="3px" data-testid="internal-checkbox-background" class="css-11gakqd"></rect>
+                                </svg>Remember this device for 30 days
+                            </label>
+                            <a role="button" href="/login/signup?returnUrl=%2Fconnect%2Fauthorize%2Fcallback%3FauthzId%3D5B2549CE3C6E2B500FEC57B8B790D0AF716AA5A77B9F38585F1DEE18E86FD833" id="signup-button" class="css-1yqc5dq">Don't have an account? Select a plan.</a>
+                        </div>
+                        <div class="css-1rvvz9q">
+                            <a href="https://www.rev.com/legal/terms" class="css-1dpqhdr">Terms</a>
+                            <a href="https://www.rev.com/legal/privacy" class="css-1dpqhdr">Privacy</a>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+        <script type="text/javascript" src="https://www.google.com/recaptcha/enterprise.js?render=6LdHczcpAAAAAC7_VraAIbEDUvLqT_EFjrg_33-J" id="reCAPTCHA" async=""></script>
+        <div>
+            <div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;">
+                <div class="grecaptcha-logo">
+                    <iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-7abmy24d8g0y" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/enterprise/anchor?ar=1&amp;k=6LdHczcpAAAAAC7_VraAIbEDUvLqT_EFjrg_33-J&amp;co=aHR0cHM6Ly9hdXRoLnJldi5jb206NDQz&amp;hl=en&amp;v=DBIsSQ0s2djD_akThoRUDeHa&amp;size=invisible&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=i8kyafdvqcam"></iframe>
+                </div>
+                <div class="grecaptcha-error"></div>
+                <textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea>
+            </div>
+            <iframe style="display: none;"></iframe>
+        </div>
+    </body>
+</html>

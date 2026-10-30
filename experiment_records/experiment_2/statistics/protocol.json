@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-10-07T15:51:30.383298+00:00",
+  "seed": 20261007,
+  "permutations": 50000,
+  "bootstraps": 20000,
+  "accuracy_test": "two-sided exact McNemar/binomial",
+  "other_tests": "two-sided within-URL prediction-swap permutation",
+  "resampling": "paired, stratified by true label; fixed class counts",
+  "count_compression": "8 true/A/B binary categories; mathematically equivalent to URL resampling/swapping",
+  "multiplicity": "Holm across all 48 predeclared pair/metric tests",
+  "alpha": 0.05,
+  "ci": "pointwise percentile 95%, not multiplicity-adjusted",
+  "primary_effect": "F1",
+  "scope": "12 comparisons: 2 backbones x 2 subsets x 3 baselines; original predictions only",
+  "common_set_sensitivity": "Within backbone/subset four-method common set; descriptive only, no additional p-values",
+  "environment": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

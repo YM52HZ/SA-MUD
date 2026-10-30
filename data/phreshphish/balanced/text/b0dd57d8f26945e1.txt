@@ -1,0 +1,417 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+
+    <style>
+        #navbar{
+            height:350px;
+            /* border:solid red; */
+            background-color: rgb(5, 55, 120);
+            color: white;
+        }
+        #navbar>#top{
+            width:80%;
+            height:80px;
+            display: flex;
+            justify-content: space-between;
+            /* border:solid blue; */
+            margin: auto;
+            align-items: center;
+        }
+        #navbar>#top>div{
+            /* border:solid red; */
+            width:50%;
+            height:35px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        #navbar>#top>div>a:nth-child(1){
+            /* border:0; */
+            background-color: rgb(5, 55, 120);
+            color: white;
+            margin-right: -10px;
+            text-decoration: none;
+        }
+        #navbar>#top>div>a:nth-child(2){
+            /* border-radius: 100px; */
+            border:0;
+            background-color: rgb(5, 55, 120);
+            margin-right: -40px;
+        }
+        #navbar>#top>div>a:nth-child(2)>img{
+            width:23px;
+            border-radius: 50px;
+            background-color: rgb(5, 55, 120);
+            margin-top: 5px;
+        }
+        .qmark{
+            color:white;
+            border:solid white;
+            border-radius: 50px;
+            padding: 3px;
+        }
+        .liner{
+            color:white;
+            border:solid rgb(190, 190, 190);
+            padding:8px;
+            text-decoration: none;
+            /* margin-right: -10px; */
+        }
+        
+        
+        
+          #top>div>button{
+           background-color: white;
+           color:rgb(46, 46, 163);
+           padding: 10px 20px;
+           font-size: 14px;
+           border-color: rgb(115, 183, 211);
+           margin-left: -15px;
+          }
+       
+        #stay img{
+           width:20px;
+           height:20px;
+           margin-top: 15px;
+           margin-right: 5px;
+           
+        }
+        #stay>a{
+            display:flex;
+            color:white;
+            text-decoration: none;
+           
+            
+            cursor:pointer
+        }
+        #stay>a:hover{
+            border-radius: 25px;
+            padding: 0px 10px;
+            border:solid rgb(244, 243, 243);
+        }
+
+        #stay{
+            width:50%;
+            /* border:solid blue; */
+            margin-left: 150px;
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #findtxt{
+            /* border:solid blue; */
+            width:50%;
+            height:120px;
+            margin-left: 150px;
+            margin-top: 35px;
+        }
+        #findtxt>h1{
+            font-size: 50px;
+            margin-top: -10px ;
+        }
+        #findtxt>h4{
+         font-size: 30px;
+         margin-top: -30px ;
+        }
+        .date::before{
+            color:#000000;
+            content: attr(placeholder);
+            font-weight: bold;
+            font-size: 15px;
+        }
+        .date{
+            color:#ffffff;
+            width:100px;
+            padding: 10px;
+            border:0px;
+            
+        }
+        
+        .available{
+            width:70px;
+            padding: 10px;
+            border:0px;
+            font-size: 15px;
+        }
+       .available::placeholder{
+        font-weight: bold;
+        color:black
+       }
+       .Place::placeholder{
+          font-weight: bold;
+          
+       }
+       .Place{
+        padding: 5px 50px 5px 5px;
+        border:0px;
+        font-size: 15px;
+        
+       }
+       .search{
+        
+        border:0px;
+        background-color: rgb(42, 134, 254);
+        color:white;
+        font-size: 20px;
+       }
+        
+       table{
+        font-family: Arial, Helvetica, sans-serif;
+        border-collapse: collapse;
+        width:78%;
+        margin-top:-35px;
+        margin-left: 150px;
+        
+        text-align: center;
+       }
+       table td{
+        border: 5px solid rgb(255, 198, 27);
+        background-color: white;
+        
+       }
+       table td:nth-child(5){
+        background-color: rgb(42, 134, 254);
+       }
+       
+       
+       
+    
+    </style>
+    <style>
+        #trwork{
+            display: flex;
+            margin-left: 150px;
+            
+        }
+        #trwork>input{
+            width: 20px;
+            
+        }
+        #covid{
+            display: flex;
+            margin-left: 150px;
+            /* border:solid red; */
+            width:76%;
+            padding:15px;
+            height:60px;
+            align-items: center;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        }
+        #covid>img{
+            width:50px;
+            height:30px;
+            margin-top: 10px;
+            margin-right: 20px;
+        }
+        #covid>p>a{
+            text-decoration: none ;
+            color:blue
+        }
+        #discount{
+            /* border:solid red; */
+            width:78%;
+            margin-left: 150px;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+            display: flex;
+          margin-top: 20px;
+        }
+        #discount>img{
+            width:150px;
+            margin:20px ;
+        }
+        #discount>div{
+            margin-top: 30px;
+        }
+        #discount>div>button{
+            padding: 10px;
+            color:white;
+            background-color: rgb(42, 134, 254);
+           border:0px;
+        }
+    </style>
+    <style>
+      #exploreindia{
+        width:78%;
+        /* border:solid red; */
+        height:320px;
+        margin-left: 150px;
+        line-height: 10px;
+        margin-top: 30px;
+      }
+      #exploreindia>div{
+        display: grid;
+        grid-template-columns: repeat(6,200px);
+        grid-template-rows: repeat(1,300px);
+        
+      }
+      /* #exploreindia{
+
+      } */
+      #exploreindia>div>div>img{
+        width:175px
+      }
+      #img{
+        width:300px;
+        height:200px;
+        background:url("https://cf.bstatic.com/xdata/images/region/square250/49646.webp?k=b7f38878b9164ee38e0b99c4d4646dbea76b7bf4add8464b1aa75e4c9d0efc6e&o=");
+        background-blend-mode: screen;
+        
+    }
+    #largeimg{
+        width: 78%;
+        height:300px;
+        /* border:solid red; */
+        display: grid;
+        grid-template-columns: repeat(2,580px);
+        gap:12px;
+        margin-left: 150px;
+        margin-top: 20px;
+    }
+    #largeimg>div:nth-child(1){
+        height:300px;
+        line-height: 10px;
+        color:rgb(255, 255, 255);
+        padding: 10px;
+        
+        background-image: url("https://th.bing.com/th/id/OIP.ja2jEUw8VbJkvGcZ4L8I5gHaE6?w=304&h=202&c=7&r=0&o=5&dpr=1.25&pid=1.7");
+        background-repeat: no-repeat;
+        background-size:cover;
+        background-position: center;
+        position: relative;
+        font-weight: bold;
+        /* border:solid blue; */
+        /* width:40%; */
+    }
+    #largeimg>div:nth-child(2){
+        height:300px;
+        line-height: 10px;
+        color:rgb(255, 255, 255);
+        box-shadow: inset 0px 30px 90px -10px rgb(7, 46, 96);
+
+background-image: url("https://3.bp.blogspot.com/-OdaYI2PVP60/WIW24cpdOOI/AAAAAAAAMDM/rOgDt-J5l1cy1ABo7zAGEYvuUKBAc-d_QCLcB/s1600/4923.jpg");
+background-repeat: no-repeat;
+background-size:cover;
+background-position:center ;
+padding: 10px;
+font-weight: bold;
+/* position: relative; */
+/* border:solid blue; */
+/* width:40%; */
+    }
+    #largeimg2{
+        width: 78%;
+        height:300px;
+        /* border:solid red; */
+        display: grid;
+        grid-template-columns: repeat(3,382px);
+        gap:12px;
+        margin-left: 150px;
+        margin-top: 30px;
+    }
+    #largeimg2>div:nth-child(1){
+        height:280px;
+        line-height: 10px;
+        color:rgb(255, 255, 25
+n12=document.createElement("a");
+        an12.innerText="Isle of Wight"
+        an12.href="https://www.booking.com/region/gb/isle-of-wight-county.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an13=document.createElement("a");
+        an13.innerText="Texel"
+        an13.href="https://www.booking.com/region/nl/texel.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an14=document.createElement("a");
+        an14.innerText="Guernsey"
+        an14.href="https://www.booking.com/region/gb/guernsey.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an15=document.createElement("a");
+        an15.innerText="Mykonos"
+        an15.href="https://www.booking.com/region/gr/mykonos.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an16=document.createElement("a");
+        an16.innerText="Bali"
+        an16.href="https://www.booking.com/region/id/bali.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an17=document.createElement("a");
+        an17.innerText="Jersey"
+        an17.href="https://www.booking.com/region/gb/jersey.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an18=document.createElement("a");
+        an18.innerText="Lake District"
+        an18.href="https://www.booking.com/region/gb/lake-district.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an19=document.createElement("a");
+        an19.innerText="Hawaii"
+        an19.href="https://www.booking.com/region/us/hawaii.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+        
+        document.querySelector("#hoders").append(an1,an2,an3,an4,an5,an6,an7,an8,an9,an10,an11,an12,an13,an14,an15,an16,an17,an18,an19)
+
+    }
+
+        document.querySelector("#Cities").addEventListener("click",Citiesfun);
+
+    function Citiesfun(){
+        document.querySelector("#hoders").innerHTML=""
+        event.preventDefault();
+        let an1=document.createElement("a");
+        
+        an1.href="https://www.booking.com/city/in/gurgaon.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&amp;sid=dc02850dd16304b52881d9fba314dd2b&amp;lp_index2sr=1&amp;ilp=1";
+
+        an1.innerText="Gurgaon, India";
+        let an2=document.createElement("a");
+        an2.innerText="Varanasi, India"
+        an2.href="https://www.booking.com/city/in/benares.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&amp;sid=dc02850dd16304b52881d9fba314dd2b&amp;lp_index2sr=1&amp;ilp=1"
+        let an3=document.createElement("a");
+        an3.href="https://www.booking.com/city/th/bangkok.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+        an3.innerText="Bangkok"
+
+        let an4=document.createElement("a");
+        an4.innerText="London"
+        an4.href="https://www.booking.com/city/gb/london.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+ 
+        let an5=document.createElement("a");
+        an5.innerText="Ahmedabad, India"
+        an5.href="https://www.booking.com/city/in/ahmedabad.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&amp;sid=dc02850dd16304b52881d9fba314dd2b&amp;lp_index2sr=1&amp;ilp=1"
+
+        let an6=document.createElement("a");
+        an6.innerText="Dubai, United Arab Emirates"
+        an6.href="https://www.booking.com/city/ae/dubai.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&amp;sid=dc02850dd16304b52881d9fba314dd2b&amp;lp_index2sr=1&amp;ilp=1"
+
+        let an7=document.createElement("a");
+        an7.innerText="York"
+        an7.href="https://www.booking.com/region/es/ibiza.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an8=document.createElement("a");
+        an8.innerText="Liverpool"
+        an8.href="https://www.booking.com/region/pf/bora-bora.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an9=document.createElement("a");
+        an9.innerText="Chinchiwad, India"
+        an9.href="https://www.booking.com/region/gb/cornwall-county.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an10=document.createElement("a");
+        an10.innerText="Indore, India"
+        an10.href="https://www.booking.com/region/in/bihar-east.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an11=document.createElement("a");
+        an11.innerText="Newcastle upon Tyne"
+        an11.href="https://www.booking.com/region/tz/zanzibar.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an12=document.createElement("a");
+        an12.innerText="Leeds"
+        an12.href="https://www.booking.com/region/gb/isle-of-wight-county.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an13=document.createElement("a");
+        an13.innerText="Manchester"
+        an13.href="https://www.booking.com/region/nl/texel.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        let an14=document.createElement("a");
+        an14.innerText="Glasgow"
+        an14.href="https://www.booking.com/region/gb/guernsey.en-gb.html?label=gen173nr-1FCAEoggI46AdIM1gEaGyIAQGYAQm4ARfIAQzYAQHoAQH4AQuIAgGoAgO4Aqmi45YGwAIB0gIkNTQ3YTEzNDgtOTEwNy00Mjk2LWE3ZTItMTZlZjcwMmM1YWY32AIG4AIB&sid=dc02850dd16304b52881d9fba314dd2b"
+
+        
+        
+        document.querySelector("#hoders").app

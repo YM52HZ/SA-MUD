@@ -1,0 +1,13 @@
+pair_id,model,subset,baseline,n_common,n_excluded,sa_dropped,baseline_dropped
+GPT5_balanced_Li_Gong,GPT-5,balanced,Prompt-URL,400,0,0,0
+GPT5_balanced_deepBF,GPT-5,balanced,deepBF,400,0,0,0
+GPT5_balanced_Texception,GPT-5,balanced,Texception,400,0,0,0
+GPT5_imbalanced_Li_Gong,GPT-5,imbalanced,Prompt-URL,398,2,2,0
+GPT5_imbalanced_deepBF,GPT-5,imbalanced,deepBF,398,2,2,0
+GPT5_imbalanced_Texception,GPT-5,imbalanced,Texception,398,2,2,0
+GPT4o_balanced_Li_Gong,GPT-4o,balanced,Prompt-URL,390,10,10,0
+GPT4o_balanced_deepBF,GPT-4o,balanced,deepBF,390,10,10,0
+GPT4o_balanced_Texception,GPT-4o,balanced,Texception,390,10,10,0
+GPT4o_imbalanced_Li_Gong,GPT-4o,imbalanced,Prompt-URL,383,17,15,5
+GPT4o_imbalanced_deepBF,GPT-4o,imbalanced,deepBF,385,15,15,0
+GPT4o_imbalanced_Texception,GPT-4o,imbalanced,Texception,385,15,15,0

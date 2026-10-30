@@ -1,0 +1,53 @@
+<title>Distance calculator - Calculate the distance online!</title>
+<meta property="og:url" content="https://www.distance.to/">
+<meta property="og:image" content="https://www.distance.to/public/logo.png">
+<script src="https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js" async=""></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.7/jquery.min.js" type="text/javascript"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery.devbridge-autocomplete/1.4.5/jquery.autocomplete.min.js" type="text/javascript"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js" type="text/javascript"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js" type="text/javascript"></script>
+<script src="//unpkg.com/leaflet@1.9.3/dist/leaflet.js" type="text/javascript"></script>
+<script src="//unpkg.com/maplibre-gl@2.4.0/dist/maplibre-gl.js" type="text/javascript"></script>
+<script src="//unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.19/leaflet-maplibre-gl.js" type="text/javascript"></script>
+<script src="//unpkg.com/leaflet.geodesic@2.7.1/dist/leaflet.geodesic.umd.min.js" type="text/javascript"></script>
+<script src="https://cdns.symplr.de/distance.to/distance.js" defer="" type="text/javascript"></script>
+<input id="calcDistance" class="bt" type="button" value="Calculate distance!">
+<a class="waves-effect btn" onclick="if (!window.__cfRLUnblockHandlers) return false; addWaypoint(this, 'Destination ...')">+</a>
+<a class="waves-effect btn" onclick="if (!window.__cfRLUnblockHandlers) return false; addWaypoint(this, 'Destination ...')">+</a>
+<h1>Distance calculator</h1>
+<div class="information-block">
+  <p>
+    With the distance calculator distance.to you can easily determine distances between world-wide locations. Simply enter any desired location into the search function and you will get the shortest distance (air line) between the points, the route (route planner) as well as all important information. Of course, you can also determine distances between coordinates (latitude / longitude).   </p>
+</div>
+<h2>Flight time and flight distance</h2>
+<div class="information-block flights">
+  <p>
+    If you want to know the exact flight distance or flight time between two cities or airports, simply enter the airport code (IATA) and you will get the appropriate data. If you do not have the appropriate code (IATA), simply search for the desired destination, the nearest airports will be displayed.  </p>
+</div>
+<h3>Time difference and time zones</h3>
+<div class="information-block">
+  <p>
+    Would you like to know how late it is now at your destination or how many time zones you will cross? Here you will find the answer. This distance calculator shows you the time zones and local time and calculates the time difference between start and destination.  </p>
+</div>
+<h3>Find midpoint between places</h3>
+<div class="information-block">
+  <p>
+    You want to know where the centre is between two cities or places, or where you can meet in the middle? Distance.to calculates the geographic midpoint between locations and shows the centre of your travel route.  </p>
+</div>
+<h4>Popular routes</h4>
+<div class="information-block">
+  <h5>Cities in <a href="/USA" title="" class="deeplink samecountry">USA</a></h5>
+  <p><a href="/New-York-City" title="" class="deeplink city">New York City</a>, <a href="/Los-Angeles" title="" class="deeplink city">Los Angeles</a>, <a href="/Chicago" title="" class="deeplink city">Chicago</a>, <a href="/Brooklyn" title="" class="deeplink city">Brooklyn</a>, <a href="/Houston" title="" class="deeplink city">Houston</a>, <a href="/Queens" title="" class="deeplink city">Queens</a>, <a href="/Philadelphia" title="" class="deeplink city">Philadelphia</a>, <a href="/Phoenix" title="" class="deeplink city">Phoenix</a>, <a href="/Manhattan" title="" class="deeplink city">Manhattan</a>, <a href="/San-Antonio" title="" class="deeplink city">San Antonio</a>, <a href="/San-Diego" title="" class="deeplink city">San Diego</a>, <a href="/The-Bronx" title="" class="deeplink city">The Bronx</a>, <a href="/Dallas" title="" class="deeplink city">Dallas</a>, <a href="/San-Jose" title="" class="deeplink city">San Jose</a>, <a href="/Austin" title="" class="deeplink city">Austin</a>, <a href="/Jacksonville" title="" class="deeplink city">Jacksonville</a>, <a href="/San-Francisco" title="" class="deeplink city">San Francisco</a>, <a href="/Columbus" title="" class="deeplink city">Columbus</a>, <a href="/Fort-Worth" title="" class="deeplink city">Fort Worth</a>, <a href="/Indianapolis" title="" class="deeplink city">Indianapolis</a>, <a href="/Charlotte" title="" class="deeplink city">Charlotte</a>, <a href="/Seattle" title="" class="deeplink city">Seattle</a>, <a href="/Denver" title="" class="deeplink city">Denver</a>, <a href="/El-Paso" title="" class="deeplink city">El Paso</a>, <a href="/Detroit" title="" class="deeplink city">Detroit</a>, <a href="/Boston" title="" class="deeplink city">Boston</a>, <a href="/Memphis" title="" class="deeplink city">Memphis</a>, <a href="/Portland" title="" class="deeplink city">Portland</a>, <a href="/Oklahoma-City" title="" class="deeplink city">Oklahoma City</a>, <a href="/Las-Vegas" title="" class="deeplink city">Las Vegas</a>, <a href="/Baltimore" title="" class="deeplink city">Baltimore</a>, <a href="/Washington-D.C." title="" class="deeplink city">Washington D.C.</a>, <a href="/Milwaukee" title="" class="deeplink city">Milwaukee</a>, <a href="/Albuquerque" title="" class="deeplink city">Albuquerque</a>, <a href="/Tucson" title="" class="deeplink city">Tucson</a>, <a href="/Nashville" title="" class="deeplink city">Nashville</a>, <a href="/Fresno" title="" class="deeplink city">Fresno</a>, <a href="/Sacramento" title="" class="deeplink city">Sacramento</a>, <a href="/Kansas-City" title="" class="deeplink city">Kansas City</a>, <a href="/Long-Beach" title="" class="deeplink city">Long Beach</a>, <a href="/Mesa" title="" class="deeplink city">Mesa</a>, <a href="/Staten-Island" title="" class="deeplink city">Staten Island</a>, <a href="/Atlanta" title="" class="deeplink city">Atlanta</a>, <a href="/Colorado-Springs" title="" class="deeplink city">Colorado Springs</a>, <a href="/Virginia-Beach" title="" class="deeplink city">Virginia Beach</a>, <a href="/Raleigh" title="" class="deeplink city">Raleigh</a>, <a href="/Oakland" title="" class="deeplink city">Oakland</a>, <a href="/Minneapolis" title="" class="deeplink city">Minneapolis</a>, <a href="/Tulsa" title="" class="deeplink city">Tulsa</a>, <a href="/Wichita" title="" class="deeplink city">Wichita</a>, <a href="/New-Orleans" title="" class="deeplink city">New Orleans</a>, <a href="/Arlington" title="" class="deeplink city">Arlington</a>, <a href="/Cleveland" title="" class="deeplink city">Cleveland</a>, <a href="/Bakersfield" title="" class="deeplink city">Bakersfield</a>, <a href="/Honolulu" title="" class="deeplink city">Honolulu</a>, <a href="/Tampa" title="" class="deeplink city">Tampa</a></p>
+</div>
+<h4>Languages</h4>
+<div class="information-block languages">
+  <p class="contribute">
+    Help make this service available to everyone in the world and translate distance.to into other languages. <a href="https://github.com/StephanGeorg/distance.to-i18n"> Translate now! </a>  </p>
+</div>
+<div id="Footer" class="footer">
+  <a href="https://docs.distance.tools/legal/terms-of-service" target="_blank">Terms of Service</a> -
+  <a href="https://docs.distance.tools/legal/privacy-policy" target="_blank">Privacy</a> -
+</div>
+<script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;ff6a6c42b1534b8787e19c3a76d23cfb&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'973a97d17aa5f50d',t:'MTc1NTk1MTkzMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;"></iframe>
+<iframe src="https://cdn.privacy-mgmt.com/index.html?hasCsp=true&amp;message_id=890755&amp;consentUUID=null&amp;consent_origin=https%3A%2F%2Fcdn.privacy-mgmt.com%2Fconsent%2Ftcfv2&amp;preload_message=true&amp;version=v1" id="sp_message_iframe_890755"></iframe>

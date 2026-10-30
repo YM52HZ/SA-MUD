@@ -1,0 +1,274 @@
+<title>Oops! We ran into some problems. | SpyderLovers</title>
+
+<meta property="og:site_name" content="SpyderLovers">
+
+<meta property="og:url" content="https://www.spyderlovers.com/forums/forum.php">
+
+<script data-cfasync="false">
+		XF.ready(() =>
+		{
+			XF.extendObject(true, XF.config, {
+				// 
+				userId: 0,
+				enablePush: false,
+				pushAppServerKey: '',
+				url: {
+					fullBase: 'https://www.spyderlovers.com/',
+					basePath: '/',
+					css: '/css.php?css=__SENTINEL__&s=1&l=1&d=1745086483',
+					js: '/js/__SENTINEL__?_v=348fb9ab',
+					icon: '/data/local/icons/__VARIANT__.svg?v=1745086484#__NAME__',
+					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
+					keepAlive: '/login/keep-alive'
+				},
+				cookie: {
+					path: '/',
+					domain: '',
+					prefix: 'xf_',
+					secure: true,
+					consentMode: 'disabled',
+					consented: ["optional","_third_party"]
+				},
+				cacheKey: 'f3ed7234243583f554e27d349fe769c5',
+				csrf: '1751328295,a3a58f3e90e62cd84957a3752ec91060',
+				js: {},
+				fullJs: false,
+				css: {"public:notices.less":true,"public:extra.less":true},
+				time: {
+					now: 1751328295,
+					today: 1751256000,
+					todayDow: 1,
+					tomorrow: 1751342400,
+					yesterday: 1751169600,
+					week: 1750737600,
+					month: 1748750400,
+					year: 1735707600
+				},
+				style: {
+					light: '',
+					dark: '',
+					defaultColorScheme: 'light'
+				},
+				borderSizeFeature: '3px',
+				fontAwesomeWeight: 'r',
+				enableRtnProtect: true,
+				
+				enableFormSubmitSticky: true,
+				imageOptimization: '0',
+				imageOptimizationQuality: 0.85,
+				uploadMaxFilesize: 1073741824,
+				uploadMaxWidth: 0,
+				uploadMaxHeight: 0,
+				allowedVideoExtensions: ["m4v","mov","mp4","mp4v","mpeg","mpg","ogv","webm"],
+				allowedAudioExtensions: ["mp3","opus","ogg","wav"],
+				shortcodeToEmoji: true,
+				visitorCounts: {
+					conversations_unread: '0',
+					alerts_unviewed: '0',
+					total_unread: '0',
+					title_count: true,
+					icon_indicator: true
+				},
+				jsMt: {"xf\/action.js":"2a28b123","xf\/embed.js":"2a28b123","xf\/form.js":"2a28b123","xf\/structure.js":"69d1d2b2","xf\/tooltip.js":"69d1d2b2"},
+				jsState: {},
+				publicMetadataLogoUrl: '',
+				publicPushBadgeUrl: 'https://www.spyderlovers.com/styles/default/xenforo/bell.png'
+			})
+
+			XF.extendObject(XF.phrases, {
+				// 
+				date_x_at_time_y:     "{date} at {time}",
+				day_x_at_time_y:      "{day} at {time}",
+				yesterday_at_x:       "Yesterday at {time}",
+				x_minutes_ago:        "{minutes} minutes ago",
+				one_minute_ago:       "1 minute ago",
+				a_moment_ago:         "A moment ago",
+				today_at_x:           "Today at {time}",
+				in_a_moment:          "In a moment",
+				in_a_minute:          "In a minute",
+				in_x_minutes:         "In {minutes} minutes",
+				later_today_at_x:     "Later today at {time}",
+				tomorrow_at_x:        "Tomorrow at {time}",
+				short_date_x_minutes: "{minutes}m",
+				short_date_x_hours:   "{hours}h",
+				short_date_x_days:    "{days}d",
+
+				day0: "Sunday",
+				day1: "Monday",
+				day2: "Tuesday",
+				day3: "Wednesday",
+				day4: "Thursday",
+				day5: "Friday",
+				day6: "Saturday",
+
+				dayShort0: "Sun",
+				dayShort1: "Mon",
+				dayShort2: "Tue",
+				dayShort3: "Wed",
+				dayShort4: "Thu",
+				dayShort5: "Fri",
+				dayShort6: "Sat",
+
+				month0: "January",
+				month1: "February",
+				month2: "March",
+				month3: "April",
+				month4: "May",
+				month5: "June",
+				month6: "July",
+				month7: "August",
+				month8: "September",
+				month9: "October",
+				month10: "November",
+				month11: "December",
+
+				active_user_changed_reload_page: "The active user has changed. Reload the page for the latest version.",
+				server_did_not_respond_in_time_try_again: "The server did not respond in time. Please try again.",
+				oops_we_ran_into_some_problems: "Oops! We ran into some problems.",
+				oops_we_ran_into_some_problems_more_details_console: "Oops! We ran into some problems. Please try again later. More error details may be in the browser console.",
+				file_too_large_to_upload: "The file is too large to be uploaded.",
+				uploaded_file_is_too_large_for_server_to_process: "The uploaded file is too large for the server to process.",
+				files_being_uploaded_are_you_sure: "Files are still being uploaded. Are you sure you want to submit this form?",
+				attach: "Attach files",
+				rich_text_box: "Rich text box",
+				close: "Close",
+				link_copied_to_clipboard: "Link copied to clipboard.",
+				text_copied_to_clipboard: "Text copied to clipboard.",
+				loading: "Loading…",
+				you_have_exceeded_maximum_number_of_selectable_items: "You have exceeded the maximum number of selectable items.",
+
+				processing: "Processing",
+				'processing...': "Processing…",
+
+				showing_x_of_y_items: "Showing {count} of {total} items",
+				showing_all_items: "Showing all items",
+				no_items_to_display: "No items to display",
+
+				number_button_up: "Increase",
+				number_button_down: "Decrease",
+
+				push_enable_notification_title: "Push notifications enabled successfully at SpyderLovers",
+				push_enable_notification_body: "Thank you for enabling push notifications!",
+
+				pull_down_to_refresh: "Pull down to refresh",
+				release_to_refresh: "Release to refresh",
+				refreshing: "Refreshing…"
+			})
+		})
+	</script>
+
+<header class="p-header" id="header">
+		<div class="p-header-inner">
+			<div class="p-header-content">
+				<div class="p-header-logo p-header-logo--image">
+					<a href="/">
+	<picture data-variations="{&quot;default&quot;:{&quot;1&quot;:&quot;\/styles\/logo\/sl_logo.png&quot;,&quot;2&quot;:null}}">
+		<img src="/styles/logo/sl_logo.png" width="400" height="36" alt="SpyderLovers">
+	</picture>
+					</a>
+				</div>
+			</div>
+		</div>
+	</header>
+
+<a href="/login/" class="p-navgroup-link p-navgroup-link--textual p-navgroup-link--logIn" data-xf-click="overlay" data-follow-redirects="on">
+	<span class="p-navgroup-linkText">Log in</span>
+</a>
+
+<a href="/register/" class="p-navgroup-link p-navgroup-link--textual p-navgroup-link--register" data-xf-click="overlay" data-follow-redirects="on">
+	<span class="p-navgroup-linkText">Register</span>
+</a>
+
+<form action="/search/search" method="post" class="menu-content" data-xf-init="quick-search">
+
+	<h3 class="menu-header">Search</h3>
+	
+	<div class="menu-row">
+		
+			<input type="text" class="input" name="keywords" data-acurl="/search/auto-complete" placeholder="Search…" aria-label="Search" data-menu-autofocus="true">
+		
+	</div>
+
+	
+	<div class="menu-row">
+		<label class="iconic"><input type="checkbox" name="c[title_only]" value="1"><i aria-hidden="true"></i><span class="iconic-label">Search titles only</span></label>
+
+	</div>
+	
+	<div class="menu-row">
+		<div class="inputGroup">
+			<span class="inputGroup-text" id="ctrl_search_menu_by_member">By:</span>
+			<input type="text" class="input" name="c[users]" data-xf-init="auto-complete" placeholder="Member" aria-labelledby="ctrl_search_menu_by_member" autocomplete="off">
+		</div>
+	</div>
+	<div class="menu-footer">
+	<span class="menu-footer-controls">
+		<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf far fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/data/local/icons/regular.svg?v=1745086484#search"></use></svg></i><span class="button-text">Search</span></button>
+		<button type="submit" class="button " name="from_search_menu"><span class="button-text">Advanced search…</span></button>
+	</span>
+	</div>
+
+	<input type="hidden" name="_xfToken" value="1751328295,a3a58f3e90e62cd84957a3752ec91060">
+</form>
+
+<h1 class="p-title-value">Oops! We ran into some problems.</h1>
+
+<footer class="p-footer" id="footer">
+		<div class="p-footer-inner">
+
+			<div class="p-footer-row">
+				
+					<div class="p-footer-row-main">
+						<ul class="p-footer-linkList">
+							
+									<li>
+										
+											
+												<a href="/misc/style" data-xf-click="overlay" data-xf-init="tooltip" rel="nofollow" data-original-title="Style chooser" id="js-XFUniqueId2">
+													<i class="fa--xf far fa-paint-brush "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/data/local/icons/regular.svg?v=1745086484#paint-brush"></use></svg></i> Default style
+												</a>
+											
+											
+										
+									</li>
+							
+						</ul>
+					</div>
+				
+				<div class="p-footer-row-opposite">
+					<ul class="p-footer-linkList">
+						
+							
+								<li><a href="/misc/contact" data-xf-click="overlay">Contact us</a></li>
+							
+						
+
+						
+							<li><a href="/help/terms/">Terms and rules</a></li>
+						
+
+						
+							<li><a href="/help/privacy-policy/">Privacy policy</a></li>
+						
+
+						
+							<li><a href="/help/">Help</a></li>
+						
+
+						<li><a href="/forums/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf far fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><use href="/data/local/icons/regular.svg?v=1745086484#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a></li>
+					</ul>
+				</div>
+			</div>
+
+			
+				<div class="p-footer-copyright">
+					
+						<a href="https://xenforo.com" class="u-concealed" dir="ltr" target="_blank" rel="sponsored noopener">Community platform by XenForo<sup>®</sup> <span class="copyright">© 2010-2025 XenForo Ltd.</span></a>
+						
+					
+				</div>
+			
+
+			
+		</div>
+	</footer>

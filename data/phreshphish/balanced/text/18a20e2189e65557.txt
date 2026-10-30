@@ -1,0 +1,9 @@
+<title>bclub: bclub.tk - Login </title>
+<form method="POST" action="https://bclub.tr/authentication" accept-charset="UTF-8" class="form form-signin" role="form" data-parsley-validate="" autocomplete="off" id="form-sing-in"><input name="_token" type="hidden" value="yxbtjy1hGece4GzseWjxFTHCr4dHWqRsGKuSwoDY">
+<input required="" type="text" id="id_username" name="username" placeholder="Username" maxlength="32" class="form__input" value="">
+<input type="password" id="password" name="password" maxlength="64" placeholder="Password" required="required" class="form__input">
+<img src="https://bclub.tr/captcha/custom_math?JJ8OU33h" alt="captcha" class="captcha">
+<input autocomplete="off" id="id_captcha_1" name="captcha_1" type="text" class="form__input" required="required" placeholder="Equals?" style="width: auto;">
+<button class="button form__button form__button--gradient" type="submit">Login</button>
+<a href="https://bclub.tr/register" class="button form__button ">Register</a>
+<a href="#modalReset" class="form-links__item" data-toggle="modal">Forgot Password?</a>

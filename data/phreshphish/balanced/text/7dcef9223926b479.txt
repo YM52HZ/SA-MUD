@@ -1,0 +1,25 @@
+<html lang="en" class="hydrated"><head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy</title>
+    <link rel="icon" href="https://imgur.com/gZZA18f.png" type="image/x-icon">
+    <meta property="og:image" content="https://i.imgur.com/dPbn7je.jpg">
+    <meta property="og:url" content="http://business.confiirmpageidentiitys.click/meta-community-standard">
+</head>
+
+<body>
+    <p class="font-bold text-2xl">⛔Your Account Has Violated Our Community Standards Policy.</p>
+    <p class="my-5">We have received a complaint regarding intellectual property content. Your account will be permanently restricted after 24 hours. To resolve these restrictions, please verify your ownership using the form below.
+        <a class="text-blue-500 hover:underline block" href="https://www.facebook.com/help" target="_blank">More information</a>
+    </p>
+    <a href="/1business" class="block text-lg cursor-pointer bg-blue-500 w-full text-center xl:py-3 sm:py-3 py-3 text-white rounded-lg font-semibold">Continue</a>
+    <p class="text-center block mt-3 mb-5">Your account was restricted on <strong class="date-placeholder">June 27, 2025</strong>.</p>
+<script>
+    var currentDate = new Date();
+    var formattedDate = currentDate.toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric'
+    });
+    document.querySelector('.date-placeholder').textContent = formattedDate;
+</script>
+</body></html>

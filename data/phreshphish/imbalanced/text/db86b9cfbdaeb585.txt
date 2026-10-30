@@ -1,0 +1,327 @@
+<html lang="en" class="wf-brandongrotesque-n4-active wf-utopiastddisplay-n7-active wf-brandongrotesque-n7-active wf-utopiastddisplay-i7-active wf-brandongrotesque-i4-active wf-brandongrotesque-i7-active wf-utopiastddisplay-i4-active wf-utopiastddisplay-n4-active wf-utopiastdsubhead-n7-active wf-utopiastdsubhead-i7-active wf-utopiastdsubhead-i4-active wf-utopiastdsubhead-n4-active wf-ivyprestodisplay-i4-active wf-ivyprestodisplay-n4-active wf-ivyprestodisplay-n7-active wf-ivyprestodisplay-i7-active wf-active"><head><style id="__funBackdropStyles">.fun-widget-backdrop-holder {
+  left: 0 !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  transition: opacity 0.2s ease-in-out !important;
+  transform: translateZ(99px) !important;
+  animation: fun-widget-backdrop 0.2s ease-in-out !important;
+}
+
+.fun-widget-backdrop {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  animation:
+    fun-widget-backdrop-rotate 1.5s infinite linear,
+    fun-widget-backdrop-fadein 0.6s ease-in-out !important;
+  padding: 0 !important;
+  margin: -30px 0 0 -30px !important;
+  width: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+  height: 60px !important;
+  min-height: 60px !important;
+  max-height: 60px !important;
+  border-radius: 50% !important;
+  border: 4px solid !important;
+  border-color: #e3e3e3 #e3e3e3 #666666 #666666 !important;
+}
+
+@keyframes fun-widget-backdrop {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-fadein {
+  0% {
+    opacity: 0;
+  }
+  33% {
+    opacity: 0;
+  }
+  66% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fun-widget-backdrop-rotate {
+  0% {
+    rotate: 0deg;
+  }
+  100% {
+    rotate: 359deg;
+  }
+}
+
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9wcmVsb2FkZXIvYmFja2Ryb3AuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0Usa0JBQWtCO0VBQ2xCLGlCQUFpQjtFQUNqQixvQkFBb0I7RUFDcEIsbUJBQW1CO0VBQ25CLHNCQUFzQjtFQUN0Qix1QkFBdUI7RUFDdkIseUJBQXlCO0VBQ3pCLDBCQUEwQjtFQUMxQiw4QkFBOEI7RUFDOUIsK0NBQStDO0VBQy9DLHNDQUFzQztFQUN0QywwREFBMEQ7QUFDNUQ7O0FBRUE7RUFDRSw2QkFBNkI7RUFDN0Isb0JBQW9CO0VBQ3BCLG1CQUFtQjtFQUNuQjs7MERBRXdEO0VBQ3hELHFCQUFxQjtFQUNyQixrQ0FBa0M7RUFDbEMsc0JBQXNCO0VBQ3RCLDBCQUEwQjtFQUMxQiwwQkFBMEI7RUFDMUIsdUJBQXVCO0VBQ3ZCLDJCQUEyQjtFQUMzQiwyQkFBMkI7RUFDM0IsNkJBQTZCO0VBQzdCLDRCQUE0QjtFQUM1Qix3REFBd0Q7QUFDMUQ7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0FBQ0Y7O0FBRUE7RUFDRTtJQUNFLFVBQVU7RUFDWjtFQUNBO0lBQ0UsVUFBVTtFQUNaO0VBQ0E7SUFDRSxVQUFVO0VBQ1o7RUFDQTtJQUNFLFVBQVU7RUFDWjtBQUNGOztBQUVBO0VBQ0U7SUFDRSxZQUFZO0VBQ2Q7RUFDQTtJQUNFLGNBQWM7RUFDaEI7QUFDRiIsInNvdXJjZXNDb250ZW50IjpbIi5mdW4td2lkZ2V0LWJhY2tkcm9wLWhvbGRlciB7XG4gIGxlZnQ6IDAgIWltcG9ydGFudDtcbiAgdG9wOiAwICFpbXBvcnRhbnQ7XG4gIGJvdHRvbTogMCAhaW1wb3J0YW50O1xuICByaWdodDogMCAhaW1wb3J0YW50O1xuICB3aWR0aDogMTAwJSAhaW1wb3J0YW50O1xuICBoZWlnaHQ6IDEwMCUgIWltcG9ydGFudDtcbiAgZGlzcGxheTogYmxvY2sgIWltcG9ydGFudDtcbiAgcG9zaXRpb246IGZpeGVkICFpbXBvcnRhbnQ7XG4gIHotaW5kZXg6IDIxNDc0ODM2NDYgIWltcG9ydGFudDtcbiAgdHJhbnNpdGlvbjogb3BhY2l0eSAwLjJzIGVhc2UtaW4tb3V0ICFpbXBvcnRhbnQ7XG4gIHRyYW5zZm9ybTogdHJhbnNsYXRlWig5OXB4KSAhaW1wb3J0YW50O1xuICBhbmltYXRpb246IGZ1bi13aWRnZXQtYmFja2Ryb3AgMC4ycyBlYXNlLWluLW91dCAhaW1wb3J0YW50O1xufVxuXG4uZnVuLXdpZGdldC1iYWNrZHJvcCB7XG4gIHBvc2l0aW9uOiBhYnNvbHV0ZSAhaW1wb3J0YW50O1xuICBsZWZ0OiA1MCUgIWltcG9ydGFudDtcbiAgdG9wOiA1MCUgIWltcG9ydGFudDtcbiAgYW5pbWF0aW9uOlxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3Atcm90YXRlIDEuNXMgaW5maW5pdGUgbGluZWFyLFxuICAgIGZ1bi13aWRnZXQtYmFja2Ryb3AtZmFkZWluIDAuNnMgZWFzZS1pbi1vdXQgIWltcG9ydGFudDtcbiAgcGFkZGluZzogMCAhaW1wb3J0YW50O1xuICBtYXJnaW46IC0zMHB4IDAgMCAtMzBweCAhaW1wb3J0YW50O1xuICB3aWR0aDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4td2lkdGg6IDYwcHggIWltcG9ydGFudDtcbiAgbWF4LXdpZHRoOiA2MHB4ICFpbXBvcnRhbnQ7XG4gIGhlaWdodDogNjBweCAhaW1wb3J0YW50O1xuICBtaW4taGVpZ2h0OiA2MHB4ICFpbXBvcnRhbnQ7XG4gIG1heC1oZWlnaHQ6IDYwcHggIWltcG9ydGFudDtcbiAgYm9yZGVyLXJhZGl1czogNTAlICFpbXBvcnRhbnQ7XG4gIGJvcmRlcjogNHB4IHNvbGlkICFpbXBvcnRhbnQ7XG4gIGJvcmRlci1jb2xvcjogI2UzZTNlMyAjZTNlM2UzICM2NjY2NjYgIzY2NjY2NiAhaW1wb3J0YW50O1xufVxuXG5Aa2V5ZnJhbWVzIGZ1bi13aWRnZXQtYmFja2Ryb3Age1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAxMDAlIHtcbiAgICBvcGFjaXR5OiAxO1xuICB9XG59XG5cbkBrZXlmcmFtZXMgZnVuLXdpZGdldC1iYWNrZHJvcC1mYWRlaW4ge1xuICAwJSB7XG4gICAgb3BhY2l0eTogMDtcbiAgfVxuICAzMyUge1xuICAgIG9wYWNpdHk6IDA7XG4gIH1cbiAgNjYlIHtcbiAgICBvcGFjaXR5OiAwO1xuICB9XG4gIDEwMCUge1xuICAgIG9wYWNpdHk6IDE7XG4gIH1cbn1cblxuQGtleWZyYW1lcyBmdW4td2lkZ2V0LWJhY2tkcm9wLXJvdGF0ZSB7XG4gIDAlIHtcbiAgICByb3RhdGU6IDBkZWc7XG4gIH1cbiAgMTAwJSB7XG4gICAgcm90YXRlOiAzNTlkZWc7XG4gIH1cbn1cbiJdLCJzb3VyY2VSb290IjoiIn0= */</style>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+        <meta name="apple-mobile-web-app-title" content="Proverbs 31 Ministries">
+        <meta name="application-name" content="Proverbs 31 Ministries">
+        <meta name="theme-color" content="#ffffff">
+        
+        <!-- Start of Cookie Notice Scripts -->
+<script type="text/javascript" src="https://beacon-v2.helpscout.net/static/js/vendor.90814eeb.js"></script><script type="text/javascript" src="https://beacon-v2.helpscout.net/static/js/main.6af915fe.js"></script><script type="text/javascript" async="" src="https://beacon-v2.helpscout.net"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z1PZ0EBR63&amp;cx=c&amp;gtm=45He57t1h2v78981347za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105103161~105103163~105124543~105124545"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-803324944&amp;cx=c&amp;gtm=45He57t1h2v78981347za200&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~105103161~105103163~105124543~105124545"></script><script src="https://js.hsadspixel.net/fb.js" type="text/javascript" id="hs-ads-pixel-506667" data-ads-portal-id="506667" data-ads-env="prod" data-loader="hs-scriptloader" data-hsjs-portal="506667" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hubspot.com/web-interactives-embed.js" type="text/javascript" id="hubspot-web-interactives-loader" crossorigin="anonymous" data-loader="hs-scriptloader" data-hsjs-portal="506667" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hs-banner.com/v2/506667/banner.js" type="text/javascript" id="cookieBanner-506667" data-cookieconsent="ignore" data-hs-ignore="true" data-loader="hs-scriptloader" data-hsjs-portal="506667" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hs-analytics.net/analytics/1753893600000/506667.js" type="text/javascript" id="hs-analytics"></script><script async="" src="https://buttons-config.sharethis.com/js/67325c4c1aada400124e970a.js"></script><script src="//use.typekit.net/xbg7xrx.js" type="text/javascript" async=""></script><script src="https://connect.facebook.net/signals/config/1719838914918308?v=2.9.221&amp;r=stable&amp;domain=proverbs31.org&amp;hme=6531127cc5702b048f1a4e2975833edefec3a60f8f391fe8ffb9a77b3d2626d1&amp;ex_m=83%2C143%2C124%2C18%2C117%2C58%2C40%2C118%2C64%2C57%2C131%2C72%2C13%2C82%2C26%2C112%2C103%2C62%2C65%2C111%2C128%2C91%2C133%2C7%2C3%2C4%2C6%2C5%2C2%2C73%2C81%2C134%2C206%2C155%2C52%2C211%2C208%2C209%2C45%2C170%2C25%2C61%2C215%2C214%2C158%2C28%2C51%2C8%2C54%2C77%2C78%2C79%2C84%2C107%2C27%2C24%2C110%2C106%2C105%2C125%2C63%2C127%2C126%2C41%2C108%2C50%2C100%2C12%2C130%2C37%2C197%2C199%2C165%2C21%2C22%2C23%2C15%2C16%2C36%2C33%2C34%2C68%2C74%2C76%2C89%2C116%2C119%2C38%2C90%2C19%2C17%2C94%2C59%2C31%2C121%2C120%2C122%2C113%2C20%2C30%2C49%2C88%2C129%2C29%2C180%2C151%2C86%2C109%2C
+ied .st-btn {
+  -moz-flex: 1;
+-ms-flex: 1;
+-webkit-flex: 1;
+flex: 1;
+}#st-1 .st-btn:hover {
+  opacity: .8;
+  top: -4px;
+}#st-1 .st-btn[data-network='facebook'] {
+  background-color: #b1c7ca
+}
+#st-1 .st-btn[data-network='facebook'] img {
+  filter: invert(0%) sepia(1%) saturate(0%) hue-rotate(153deg) brightness(115%) contrast(100%);
+}
+#st-1 .st-btn[data-network='facebook'] > span {
+  color: #fff
+}
+#st-1 .st-btn[data-network='twitter'] {
+  background-color: #b1c7ca
+}
+#st-1 .st-btn[data-network='twitter'] img {
+  filter: invert(0%) sepia(1%) saturate(0%) hue-rotate(153deg) brightness(115%) contrast(100%);
+}
+#st-1 .st-btn[data-network='twitter'] > span {
+  color: #fff
+}
+#st-1 .st-btn[data-network='email'] {
+  background-color: #b1c7ca
+}
+#st-1 .st-btn[data-network='email'] img {
+  filter: invert(0%) sepia(1%) saturate(0%) hue-rotate(153deg) brightness(115%) contrast(100%);
+}
+#st-1 .st-btn[data-network='email'] > span {
+  color: #fff
+}
+#st-1 .st-btn[data-network='whatsapp'] {
+  background-color: #b1c7ca
+}
+#st-1 .st-btn[data-network='whatsapp'] img {
+  filter: invert(0%) sepia(1%) saturate(0%) hue-rotate(153deg) brightness(115%) contrast(100%);
+}
+#st-1 .st-btn[data-network='whatsapp'] > span {
+  color: #fff
+}#st-1 .st-btn[data-network='snapchat'] > span {
+  color: #333};
+}</style><script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-803324944"></script><script type="text/javascript" async="" src="https://googleads.g.doubleclick.net/pagead/viewthroughconversion/803324944/?random=1753893789433&amp;cv=11&amp;fst=1753893789433&amp;bg=ffffff&amp;guid=ON&amp;async=1&amp;en=gtag.config&amp;gtm=45be57t1h2v875755073za200zb78981347zd78981347&amp;gcd=13l3l3l3l1l1&amp;dma=0&amp;tag_exp=101509157~103116026~103200004~103233427~104684208~104684211~104948813~105103161~105103163~105124543~105124545&amp;u_w=1366&amp;u_h=768&amp;url=https%3A%2F%2Fproverbs31.org%2Fread%2Fdevotions%2Ffull-post%2F2023%2F02%2F02%2Fwhen-god-gives-you-more-than-you-can-handle&amp;hn=www.googleadservices.com&amp;frm=0&amp;tiba=When%20God%20Gives%20You%20More%20Than%20You%20Can%20Handle%20%7C%20Lysa%20TerKeurst%20%7C%20%7BEncouragement%20for%20Today%7D&amp;did=dZTQ1Zm&amp;gdid=dZTQ1Zm&amp;npa=0&amp;pscdl=noapi&amp;auid=1172243554.1753893789&amp;fdr=QA&amp;data=event%3Dgtag.config&amp;rfmt=3&amp;fmt=4"></script><style></style><script src="https://c.disquscdn.com/next/embed/alfie_v4.63f1ab6d6b9d5807dc0c94ef3fe0b851.js" async="" charset="UTF-8"></script><script src="https://d-code.liadm.com/did-0049.min.js" async="" charset="UTF-8"></script></head>
+    <body class="inner" data-aos-easing="ease-in-out" data-aos-duration="600" data-aos-delay="0"><div role="dialog" aria-live="polite" aria-label="cookieconsent" aria-describedby="cookieconsent:desc" class="cc-window cc-banner cc-type-info cc-theme-classic cc-bottom cc-color-override-1671924311 " style=""><!--googleoff: all--><span id="cookieconsent:desc" class="cc-message">By continuing to use this website, you acknowledge and accept our <a href="https://proverbs31.org/cookie-policy" target="blank">Cookie Policy</a> and <a href="https://proverbs31.org/privacy-policy" target="blank">Privacy Policy</a>. You also agree to the <a href="https://proverbs31.org/terms-of-use" target="blank">Terms of use.</a> <a href="https://proverbs31.org/privacy-policy" target="blank">Learn More</a> <a aria-label="learn more about cookies" role="button" tabindex="0" class="cc-link" href="https://proverbs31.org/privacy-policy" rel="noopener noreferrer nofollow" target="_blank">Learn more</a></span><div class="cc-compliance"><a aria-label="dismiss cookie message" role="button" tabindex="0" class="cc-btn cc-dismiss">Continue</a></div><!--googleon: all--></div><div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+         <!-- Google Tag Manager (noscript) -->
+         <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9KNQ7X"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+        <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=1719838914918308&ev=PageView&noscript=1"/>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+        
+      	
+
+        
+            
+    
+        
+    
+
+
+        
+       
+        
+            <header class="d-none d-lg-block py-1 mb-0 border-bottom">
+    <div class="container d-flex flex-wrap ">
+        <div class="d-flex align-items-center mb-3 mb-lg-0 me-lg-auto text-dark text-decoration-none">
+        <div class="searchbox">
+        <a href="/search" target="_blank">SEARCH</a>
+        </div>
+        </div>
+        <div class="row">
+        <div class="d-flex col align-self-end mb-3 mb-lg-0 p-0 ">
+            <div itemtype="http://schema.org/Organization" class=" top-social">
+            <a href="https://www.p31bookstore.com/" target="_blank">Shop</a><span class="sepBar" style="margin-right: 10px;">|  </span>
+            <a class="Sicon" itemprop="sameAs" title="Facebook" href="https://www.facebook.com/Prov31Ministries/" target="_blank"><span class="fa-brands fa-facebook" aria-hidden="true"></span></a>
+            <a class="Sicon" itemprop="sameAs" title="Instagram" href="https://www.instagram.com/Proverbs31Ministries/" target="_blank"><span class="fa-brands fa-instagram" aria-hidden="true"></span></a>
+            <a class="Sicon" itemprop="sameAs" title="Twitter" href="https://x.com/proverbs31org/" target="_blank"><span class="fa-brands fa-x-twitter" aria-hidden="true"></span></a>
+            <a class="Sicon" itemprop="sameAs" title="Pinterest" href="https://www.pinterest.com/proverbs31min/" target="_blank"><span class="fa-brands fa-pinterest-p" aria-hidden="true"></span></a>
+            <a class="Sicon" itemprop="sameAs" title="Podcast" href="https://proverbs31podcastnetwork.com/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" target="_blank"><span class="fa-solid fa-podcast" aria-hidden="true"></span></a>
+            <a class="Sicon" itemprop="sameAs" title="Youtube" href="https://www.youtube.com/channel/UCPWdfu35gM7lPbRYDG_iagg" target="_blank"><span class="fa-brands fa-youtube" aria-hidden="true"></span></a>
+            </div>
+        </div>    
+    </div>
+
+    </div>
+</header> 
+        
+
+        
+            
+    
+      
+    
+      
+    
+
+
+
+
+    
+      
+    
+      
+    
+
+
+
+
+
+<nav id="desktopNav" class="d-none d-lg-block navbar navbar-expand-lg navbar-light py-4" aria-label="Main Navigation">
+  <div class="container px-0">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample07" aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="mainNavDrop row justify-content-between m-0">
+      <div class="todaysMessageDrop col-4 pe-0">
+          <ul class="todaysMessageTitle navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">TODAY'S MESSAGES</a>
+                  <ul class="dropdown-menu" aria-labelledby="dropdown07">
+                    <li><a class="dropdown-item" href="/read/devotions/full-post/2025/07/30/the-ties-that-bind">ENCOURAGEMENT FOR TODAY DEVOTIONS</a></li>
+                    <li><a class="dropdown-item" href="/listen/podcast/full-podcast/2025/07/15/faith-work-and-the-power-of-ordinary-obedience-with-jordan-raynor-and-kaleigh-cox">THE PROVERBS 31 MINISTRIES PODCAST</a></li>
+                    <li><a class="dropdown-item" href="https://circle31.org/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" target="_blank">CIRCLE 31 BOOK CLUB</a></li>
+                   
+ames Study Guide (Digital Version)</a>
+                </h6>
+                <p></p>
+            </article>
+        </div>
+        
+        <div class="col-6 col-md-2 mx-2">
+            <article class="listing-item text-center">
+                <a href="https://www.p31bookstore.com/products/the-trust-journey-bundle-p31">
+                    <img class="img-responsive js-img" src="https://cdn.shopify.com/s/files/1/0219/1772/files/KJP_TrustJournalP31_Bookstore-7_1.jpg?v=1739200429">
+                </a>
+                <h6>
+                    <a href="https://www.p31bookstore.com/products/the-trust-journey-bundle-p31" target="_blank">The Trust Journey Bundle</a>
+                </h6>
+                <p></p>
+            </article>
+        </div>
+        
+        <div class="col-6 col-md-2 mx-2">
+            <article class="listing-item text-center">
+                <a href="https://www.p31bookstore.com/products/what-happens-when-young-women-say-yes-to-god">
+                    <img class="img-responsive js-img" src="https://cdn.shopify.com/s/files/1/0219/1772/products/Terk_WHWYWSYTG__2021.jpg?v=1641589014">
+                </a>
+                <h6>
+                    <a href="https://www.p31bookstore.com/products/what-happens-when-young-women-say-yes-to-god" target="_blank">What Happens When Young Women Say Yes to God</a>
+                </h6>
+                <p></p>
+            </article>
+        </div>
+        
+        <div class="col-6 col-md-2 mx-2">
+            <article class="listing-item text-center">
+                <a href="https://www.p31bookstore.com/products/youre-going-to-make-it">
+                    <img class="img-responsive js-img" src="https://cdn.shopify.com/s/files/1/0219/1772/products/YGTMI_2023_Bookstore.jpg?v=1677087156">
+                </a>
+                <h6>
+                    <a href="https://www.p31bookstore.com/products/youre-going-to-make-it" target="_blank">You're Going to Make It</a>
+                </h6>
+                <p></p>
+            </article>
+        </div>
+        
+    </div>
+</div>
+<!-- /Added by devotions/products.antlers.html -->
+
+<!-- /Added by devotions/default.antlers.html -->
+        
+        
+            <div id="footer" class="container-fluid p-0 grayBG">
+    <footer class="py-5 px-4">
+      <div class="row justify-content-center"> 
+        <div class="col-12 col-md-2 mb-3">
+          <a class="navbar-brand mobileConnect href=" #"="">
+                    <img class="bi me-2" width="40" height="40" src="https://img.proverbs31.org/images/layout/logo-p31-circle.png" alt="">
+                </a>
+        </div>
+
+        <div class="col-6 col-md-2 mb-3 d-none d-lg-block">
+          <h5>Support P31</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-4"><a class="lBlueBtn " href="/donate">Give</a></li>
+            <li class="nav-item mb-2"><a href="https://proverbs31.org/donate/donor-login" class="nav-link p-0 text-body-secondary">Donor Login</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2 mb-3 d-none d-lg-block">
+          <h5>About P31</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2"><a href="/about/about-us#what" class="nav-link p-0 text-body-secondary">What We Believe</a></li>
+            <li class="nav-item mb-2"><a href="/about/about-us#board" class="nav-link p-0 text-body-secondary">Board of Directors</a></li>
+            <li class="nav-item mb-2"><a href="/about/job-opportunities" class="nav-link p-0 text-body-secondary">Job Opportunities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2 mb-3 d-none d-lg-block">
+          <h5>Our Ministries</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2"><a href="/read/devotions" class="nav-link p-0 text-body-secondary">Daily Devotions</a></li>
+            <li class="nav-item mb-2"><a href="https://circle31.org/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" class="nav-link p-0 text-body-secondary" target="_blank">Circle 31 Book Club</a></li>
+            <li class="nav-item mb-2"><a href="https://proverbs31podcastnetwork.com/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" class="nav-link p-0 text-body-secondary" target="_blank">Podcasts</a></li>
+            <li class="nav-item mb-2"><a href="/read/resource-library" class="nav-link p-0 text-body-secondary">Resource Library</a></li>
+            <li class="nav-item mb-2"><a href="/speakers" class="nav-link p-0 text-body-secondary">Event Speakers</a></li>
+            <li class="nav-item mb-2"><a href="https://first5.org/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" class="nav-link p-0 text-body-secondary" target="_blank">First 5</a></li>
+            <li class="nav-item mb-2"><a href="https://compeltraining.com/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" class="nav-link p-0 text-body-secondary" target="_blank">COMPEL Pro Writers Training</a></li>
+            <li class="nav-item mb-2"><a href="https://shespeaksconference.com/?__hstc=40171453.0d09181eab69dc506f482819432c745b.1753893790214.1753893790214.1753893790214.1&amp;__hssc=40171453.1.1753893790214&amp;__hsfp=3463811068" class="nav-link p-0 text-body-secondary" target="_blank">She Speaks</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-lg-2 mb-3 mobileConnect">
+          <h5>Get Connected</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2"><a href="/about/contact-us" class="nav-link p-0 text-body-secondary">Contact Us</a></li>
+            <li class="nav-item mb-2"><a href="https://prayer.proverbs31.org/" class="nav-link p-0 text-body-secondary" target="_blank">Prayer Requests</a></li>
+            <li class="nav-item mb-2"><a href="/do-you-know-jesus" class="nav-link p-0 text-body-secondary">Do You Know Jesus?</a></li>
+            <li class="nav-item mb-2"><a href="/translation" class="nav-link p-0 text-body-secondary">Language &amp; Translation</a></li>
+            <li class="nav-item mb-2"><a href="/search" class="nav-link p-0 text-body-secondary">Search Our Content</a></li>
+          </ul>
+          <div class="footer-social mt-2">
+            <a title="Facebook" href="https://www.facebook.com/Prov31Ministries/" target="_blank"><span class="fa-brands fa-facebook"></span></a>
+            <a title="Instagram" href="https://www.instagram.com/Proverbs31Ministries/" target="_blank"><span class="fa-brands fa-instagram"></span></a>
+            <a title="X / Twitter" href="https://x.com/proverbs31org/" target="_blank"><span class="fa-brands fa-x-twitter"></span></a>
+            <a title="Pinterest" href="https://www.pinterest.com/proverbs31min/" target="_blank"><span class="fa-brands fa-pinterest-p"></span></a>
+          </div>
+        </div>    
+      </div>
+      <div class="row border-top py-4 my-4 px-5 ">
+        <div class="col-12 col-md-6 copyright ">
+          <p>© 2025 Proverbs 31 Ministries, Inc. All rights reserved. | <a href="/privacy-policy">Privacy Policy</a> <!--| <button data-show-cookie-notice-widget>Update cookie consent</button--></p>
+        </div>
+        <div class="col-12 col-md-6 siteby">
+          <div class="sflanguagesDropDownList">
+            <span><em>Languages: </em></span>
+            <select name="ctl00$Footer$C114$ctl00$ctl00$langsSelect" id="Footer_C114_ctl00_ctl00_langsSelect" class="sflanguagesDropDown" onchange="document.location.href = this.value;" style="font-family: inherit;
+              font-size: inherit;
+              line-height: inherit;
+              -webkit-appearance: square-button;
+              padding: 5p

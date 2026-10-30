@@ -1,0 +1,20 @@
+<title>
+	Timekeeping Login
+</title>
+<img src="/pg/images/warning.png">
+<a href="https://twpsupport.payrollservers.us/customer/en/portal/articles/2810710-browser-issues-and-tls-1-2-compliance?b_id=10065" target="_blank" class="button outline">More Details</a>
+<a class="button" onclick="modalClose()">Continue</a>
+<form method="post" action="https://ebcpayrollsolutions.payrollservers.us/pg/Login.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="b6BSIMNu7iKpJkUNVDrlnft7fZyPwuInM94GWPRIo2YWTLi0ieobyagLISqVge8OA0xom9x1QC/fwrlaWeWmf7Ag+cI=">
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="7B26B802">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="3sgb75EMCMAaYGqydmVgthc0cv4GYnPFaKcJUoRKUsFQfC4OIsaxMhWuoncUxv5+1P7sMV8sEG1iRxxjsp0VzM0VLtNdHbJ29g4DN3g1UJkqLCp2UL4niCa/3ErMrRwhjK3ckzA9bly2Zg/Bf4oDAXOLikU5w+Wtxy2bwEAWZflQ9gCDa5o3a+9ovhsJgD+5QVo3Sg==">
+<input name="txtUserName" type="text" id="txtUserName" tabindex="1" class="textbox" placeholder="Login ID">
+<input name="txtGoogleChallenge" type="text" id="txtGoogleChallenge" tabindex="1" class="textbox" placeholder="Code from Google Authenticator" style="display: none;">
+<input name="txtPassword" type="password" id="txtPassword" class="textbox" placeholder="Password">
+<input type="submit" name="btnSubmit" value="LOGIN" id="btnSubmit">
+<a href="https://clock.payrollservers.us/?wl=ebcpayrollsolutions.payrollservers.us" id="essLink">Employee Login</a>
+<a id="forgotPasswordLink" href="Client/PasswordReset.aspx">Forgot your password?</a><br>
+<a href="javascript:void(0);" id="aShowAuth">Log in with Google Authenticator</a><br>
+<input type="hidden" name="hidMachineName" id="hidMachineName" value="I-0948F0CC9204E-204">

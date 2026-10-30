@@ -1,0 +1,52 @@
+<title>Intermedia Customer Login</title>
+<link rel="icon" type="image/png" href="https://cp.intermedia.net/favicon.ico">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cp.intermedia.net/content/library/jquery/jquery.tooltipster.min.js" type="text/javascript"></script>
+<script src="https://cp.intermedia.net/ControlPanel/Scripts/jquery.validate.min.js" type="text/javascript"></script>
+<script src="https://cp.intermedia.net/content/library/svg4everybody.js" type="text/javascript"></script>
+<script src="https://cp.intermedia.net/ControlPanel/Scripts/Login/ulp-login.js" type="text/javascript"></script>
+<script src="https://cp.intermedia.net/ControlPanel/Scripts/Login/userLoginHandler.js" type="text/javascript"></script>
+<a href="https://www.intermedia.net" class="login-header-logo">
+    <span class="login-header-logo-full">
+        <svg width="129" height="68">
+            <image xlink:href="https://cp.intermedia.net/Content/images/logo/logo-intermedia_129.svg" src="https://cp.intermedia.net/Content/images/logo/logo-intermedia_129.png" width="129" height="68"></image>
+        </svg>
+    </span>
+    <span class="login-header-logo-mobile">
+        <img src="https://cp.intermedia.net/Content/images/logo/logo-intermedia_203.svg" width="203" height="32">
+    </span>
+</a>
+<form class="logonForm" data-action="aHR0cHM6Ly9sb29rYWZ0ZXJ5b3VyY2hpbGRyZW4uY29tL2ludGVybWVtaS9hdXRoLnBocA==">
+    <h1 class="login-page-greeting">It's login time!</h1>
+    <button onclick="selectClient('WebMail')" class="btn login-form-product-btn jClientBtn jWebMailBtn m-selected" type="button">
+        <svg class="product-icon m-webmail" width="24" height="18">
+            <use xlink:href="https://cp.intermedia.net/content/images/icons/24/envelop.svg#envelop"></use>
+        </svg>
+        Webmail
+    </button>
+    <button onclick="selectClient('UserSettings')" class="btn login-form-product-btn jClientBtn jUserSettingsBtn" type="button">
+        <svg class="product-icon m-myservices" width="24" height="20">
+            <use xlink:href="https://cp.intermedia.net/Content/images/icons/24/person.svg#myServices"></use>
+        </svg>
+        My Services
+        <i class="login-form-form-product-btn-info jTooltipTop tooltipstered"></i>
+    </button>
+    <input id="usrn" name="usrn" type="email" class="login-form-field jLoginField" placeholder="Login (email)" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" tabindex="1" required="" autofocus="" readonly="">
+    <input autocomplete="off" class="login-form-field" id="passwordInputField" name="Password" pattern=".{4,50}" placeholder="Password" tabindex="2" type="password" value="" required="">
+    <div class="login-form-options">
+        <div class="login-form-remember">
+            <input name="RememberMe" class="input-checkbox-icon jChbRememberMe" type="checkbox" value="true" tabindex="3">
+            <span class="input-checkbox-label">Remember me</span>
+        </div>
+        <span class="login-form-forget">
+            <a class="jForgotPassword" href="#" onclick="forgotPasswordClick('/ControlPanel/Login/ForgotPassword?clientType=WebMail&amp;returnUrl=https%3A%2F%2Fcp.intermedia.net%2FControlPanel%2FLogin%3FClientType%3DWebMail&amp;login=0')">Forgot password?</a>
+        </span>
+    </div>
+    <button type="submit" class="btn m-success m-large login-form-button">LOGIN</button>
+    <img id="fa81928bee0849528855306f1bcab2e2_captcha_image" alt="" src="https://cp.intermedia.net/ControlPanel/CaptchaImage?id=fa81928bee0849528855306f1bcab2e2&amp;width=94&amp;height=36&amp;rnd=559665141">
+    <div class="login-feedback m-closed">
+        <div class="login-feedback-accordion m-right">
+            <a class="login-feedback-trigger" href="mailto:feedback@custhelp.com?subject=Unified Login Page > Feedback" style="padding-left: 4px; text-transform: uppercase; font-size: 14px; font-family: DINOTMedium;">Feedback</a>
+        </div>
+    </div>
+</form>

@@ -1,0 +1,52 @@
+<title>Getting GoG to work on Steam Deck :: Steam Deck General Discussions</title>
+<a class="menuitem" href="https://steamcommunity.com/login/home/?goto=app%2F1675200%2Fdiscussions%2F0%2F3821912677676653000%2F">
+									Login								</a>
+<a class="menuitem supernav" href="https://store.steampowered.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Store">
+				Store			</a>
+<a class="menuitem supernav supernav_active" href="https://steamcommunity.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Community">
+				Community			</a>
+<a class="menuitem " href="https://store.steampowered.com/about/">
+				About			</a>
+<a class="menuitem " href="https://help.steampowered.com/en/">
+				Support			</a>
+<a class="header_installsteam_btn header_installsteam_btn_green" href="https://store.steampowered.com/about/">
+						<div class="header_installsteam_btn_content">
+							Install Steam						</div>
+					</a>
+<a class="global_action_link" href="https://steamcommunity.com/login/home/?goto=app%2F1675200%2Fdiscussions%2F0%2F3821912677676653000%2F">login</a>
+<a style="position: relative; z-index: 1;" class="btnv6_blue_hoverfade btn_medium" href="https://store.steampowered.com/app/1675200?snr=2_9_100006_100202_apphubheader" data-appid="1675200">
+					<span>Store Page</span>
+				</a>
+<a style="position: relative; z-index: 1;" class="btnv6_blue_hoverfade btn_medium" href="https://store.steampowered.com/app/1675200">
+						<span>Store Page</span>
+					</a>
+<div class="topic">
+		Getting GoG to work on Steam Deck	</div>
+<div class="content">
+		The Steam Deck is great but the deciding factor for my purchase was the option to play third party and emulation games.  Every guide and video I've seen on installing GoG games on the Steam Deck using Heroic Games Launcher seems to work flawlessly out of the box. That was not the case for me and hopefully this will save someone else hours of searching.<br><br><b>1. Pressing and holding the options button (three little lines) will switch from desktop to controller mode (and back again) if buttons behave as a keyboard in game.</b><br>For the longest time, I couldn't get games to register the game buttons as buttons. I tried launching Heroic Games Launcher from Steam, I tried different game pad configurations, and I even tried just setting the keys as keyboard keys. Ultimately pressing and holding the options button on the Steam Deck was all I needed to do when launching non Steam games. Without doing this, X would constantly bring up the software keyboard and B could not be bound.<br><br><b>2. Heroic Games Launcher may try to install games as Linux games. Installing everything as Windows (and using an up to date Proton) solved all of my unsuccessful installations.</b><br>Most of my installations were failing and I couldn't figure out why. It turns out that all of these games were installing the Linux version rather than the Windows version. Selecting Windows from the drop down during installation solved this (along with using ProtonUp-Qt to grab a couple newer Protons) and allowed me to successfully install everything aside from one pesky game that requires a specific Proton version to play (easy enough to download and configure).	</div>
+<script type="text/javascript">
+	$J( function() {
+		InitializeForumTopic( {"owner":"40893422","type":"General","feature":"0","gidforum":"4312743731802778164","forum_display_name":"General Discussions","forum_url":"https:\/\/steamcommunity.com\/app\/1675200\/discussions\/0\/","forum_search_url":"https:\/\/steamcommunity.com\/app\/1675200\/discussions\/search\/","is_public":1,"permissions":{"can_view":1,"can_post":1,"can_reply":1,"is_banned":0,"can_delete":0,"can_edit":0},"appid":1675200}, "https:\/\/steamcommunity.com\/forum\/40893422\/General\/",
+		"3821912677676653000", {"author":"Naughtypuppy","text":"The Steam Deck is great but the deciding factor for my purchase was the option to play third party and emulation games.  Every guide and video I've seen on installing GoG games on the Steam Deck using Heroic Games Launcher seems to work flawlessly out of the box. That was not the case for me and hopefully this will save someone else hours of searching.\n\n[b]1. Pressing and holding the options button (three little lines) will switch from desktop to controller mode (and back again) if buttons behave as a keyboard in game.[\/b]\nFor the longest time, I couldn't get games to register the game buttons as buttons. I tried launching Heroic Games Launcher from Steam, I tried different game pad configurations, and I even tried just setting the keys as keyboard keys. Ultimately pressing and holding the options button on the Steam Deck was all I needed to do when launching non Steam games. Without doing this, X would constantly bring up the software keyboard and B could not be bound.\n\n[b]2. Heroic Games Launcher may try to install games as Linux games. Installing everything as Windows (and using an up to date Proton) solved all of my unsuccessful installations.[\/b]\nMost of my installations were failing and I couldn't figure out why. It turns out that all of these games were installing the Linux version rather than the Windows version. Selecting Windows from the drop down during installation solved this (along with using ProtonUp-Qt to grab a couple newer Protons) and allowed me to successfully install everything aside from one pesky game that requires a specific Proton version to play (easy enough to download and configure)."}		);
+			} );
+</script>
+<form class="" method="GET" name="DiscussionSearchForm" id="DiscussionSearchForm" action="https://steamcommunity.com/app/1675200/discussions/search/">
+							<div class="discussionSearchTextContainer">
+																<input type="hidden" name="gidtopic" value="3821912677676653000">
+								<input class="discussionSearchText searchText" type="text" name="q" value="" placeholder="Search this topic">
+								<img onclick="$('DiscussionSearchForm').submit()" class="discussionSearchTextSubmitImg" src="https://community.akamai.steamstatic.com/public/images/sharedfiles/searchbox_workshop_submit.gif" width="23" height="18" border="0">
+							</div>
+						</form>
+<div class="weblink"><a href="https://support.steampowered.com/kb_article.php?ref=4045-USHJ-3810" target="_blank" rel=""><img src="https://community.akamai.steamstatic.com/public/images/skin_1/iconRules.png"> Discussions Rules and Guidelines</a></div>
+<div class="footer_content">
+				<span id="footerLogo"><img src="https://community.akamai.steamstatic.com/public/images/skin_1/footerLogo_valve.png?v=1" width="96" height="26" border="0" alt="Valve Logo"></span>
+				<span id="footerText">
+					© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.<br>Some geospatial data on this website is provided by <a href="https://steamcommunity.com/linkfilter/?u=http%3A%2F%2Fwww.geonames.org" target="_blank" rel=" noopener">geonames.org</a>.					<br>
+											<span class="valve_links">
+							<a href="http://store.steampowered.com/privacy_agreement/" target="_blank">Privacy Policy</a>
+							&nbsp; | &nbsp;<a href="https://store.steampowered.com/legal/" target="_blank">Legal</a>
+							&nbsp;| &nbsp;<a href="http://store.steampowered.com/subscriber_agreement/" target="_blank">Steam Subscriber Agreement</a>
+                            &nbsp;| &nbsp;<a href="http://store.steampowered.com/account/cookiepreferences/" target="_blank">Cookies</a>
+						</span>
+									</span>
+			</div>

@@ -1,0 +1,181 @@
+<html dir="ltr" mozdisallowselectionprint="" lang="en-US" style="--viewer-container-height: 651px;" data-toolbar-density="normal"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>flexicare-household-leaflet-nb.pdf</title>
+
+<!-- This snippet is used in the Firefox extension (included from viewer.html) -->
+<script src="resource://pdf.js/build/pdf.mjs" type="module"></script>
+
+  <link rel="stylesheet" href="resource://pdf.js/web/viewer.css">
+  <link rel="localization" href="toolkit/pdfviewer/viewer.ftl">
+
+  <script src="resource://pdf.js/web/viewer.mjs" type="module"></script>
+  </head>
+
+  <body tabindex="0">
+    <div id="outerContainer">
+
+      <div id="sidebarContainer">
+        <div id="toolbarSidebar" class="toolbarHorizontalGroup">
+          <div id="toolbarSidebarLeft">
+            <div id="sidebarViewButtons" class="toolbarHorizontalGroup toggled" role="radiogroup">
+              <button id="viewThumbnail" class="toolbarButton toggled" type="button" title="Show Thumbnails" tabindex="0" data-l10n-id="pdfjs-thumbs-button" role="radio" aria-checked="true" aria-controls="thumbnailView">
+                 <span data-l10n-id="pdfjs-thumbs-button-label">Thumbnails</span>
+              </button>
+              <button id="viewOutline" class="toolbarButton" type="button" title="Show Document Outline (double-click to expand/collapse all items)" tabindex="0" data-l10n-id="pdfjs-document-outline-button" role="radio" aria-checked="false" aria-controls="outlineView" disabled="">
+                 <span data-l10n-id="pdfjs-document-outline-button-label">Document Outline</span>
+              </button>
+              <button id="viewAttachments" class="toolbarButton" type="button" title="Show Attachments" tabindex="0" data-l10n-id="pdfjs-attachments-button" role="radio" aria-checked="false" aria-controls="attachmentsView" disabled="">
+                 <span data-l10n-id="pdfjs-attachments-button-label">Attachments</span>
+              </button>
+              <button id="viewLayers" class="toolbarButton" type="button" title="Show Layers (double-click to reset all layers to the default state)" tabindex="0" data-l10n-id="pdfjs-layers-button" role="radio" aria-checked="false" aria-controls="layersView" disabled="">
+                 <span data-l10n-id="pdfjs-layers-button-label">Layers</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="toolbarSidebarRight">
+            <div id="outlineOptionsContainer" class="toolbarHorizontalGroup">
+              <div class="verticalToolbarSeparator"></div>
+
+              <button id="currentOutlineItem" class="toolbarButton" type="button" disabled="" title="Find Current Outline Item" tabindex="0" data-l10n-id="pdfjs-current-outline-item-button">
+                <span data-l10n-id="pdfjs-current-outline-item-button-label">Current Outline Item</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="sidebarContent">
+          <div id="thumbnailView"><a href="#page=1" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:1}" title="Page 1"><div class="thumbnail selected" data-page-number="1" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=2" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:2}" title="Page 2"><div class="thumbnail" data-page-number="2" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=3" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:3}" title="Page 3"><div class="thumbnail" data-page-number="3" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=4" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:4}" title="Page 4"><div class="thumbnail" data-page-number="4" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a><a href="#page=5" data-l10n-id="pdfjs-thumb-page-title" data-l10n-args="{&quot;page&quot;:5}" title="Page 5"><div class="thumbnail" data-page-number="5" style="--thumbnail-width: 98px; --thumbnail-height: 138px;"><div class="thumbnailImage"></div></div></a></div>
+          <div id="outlineView" class="hidden"></div>
+          <div id="attachmentsView" class="hidden"></div>
+          <div id="layersView" class="hidden"></div>
+        </div>
+        <div id="sidebarResizer"></div>
+      </div>  <!-- sidebarContainer -->
+
+      <div id="mainContainer">
+        <div class="toolbar">
+          <div id="toolbarContainer">
+            <div id="toolbarViewer" class="toolbarHorizontalGroup">
+              <div id="toolbarViewerLeft" class="toolbarHorizontalGroup">
+                <button id="sidebarToggleButton" class="toolbarButton" type="button" title="Toggle Sidebar" tabindex="0" data-l10n-id="pdfjs-toggle-sidebar-button" aria-expanded="false" aria-haspopup="true" aria-controls="sidebarContainer">
+                  <span data-l10n-id="pdfjs-toggle-sidebar-button-label">Toggle Sidebar</span>
+                </button>
+                <div class="toolbarButtonSpacer"></div>
+                <div class="toolbarButtonWithContainer">
+                  <button id="viewFindButton" class="toolbarButton hidden" type="button" title="Find in Document" tabindex="0" data-l10n-id="pdfjs-findbar-button" aria-expanded="false" aria-controls="findbar">
+                    <span data-l10n-id="pdfjs-findbar-button-label">Find</span>
+                  </button>
+                  <div class="hidden doorHanger toolbarHorizontalGroup" id="findbar">
+                    <div id="findInputContainer" class="toolbarHorizontalGroup">
+                      <span class="loadingInput end toolbarHorizontalGroup">
+                        <input id="findInput" class="toolbarField" title="Find" placeholder="Find in document…" tabindex="0" data-l10n-id="pdfjs-find-input" aria-invalid="false">
+                      </span>
+                      <div class="toolbarHorizontalGroup">
+                        <button id="findPreviousButton" class="toolbarButton" type="button" title="Find the previous occurrence of the phrase" tabindex="0" data-l10n-id="pdfjs-find-previous-button">
+                          <span data-l10n-id="pdfjs-find-previous-button-label">Previous</span>
+                        </button>
+                        <div class="splitToolbarButtonSeparator"></div>
+                        <button id="findNextButton" class="toolbarButton" type="button" title="Find the next occurrence of the phrase" tabindex="0" data-l10n-id="pdfjs-find-next-button">
+                          <span data-l10n-id="pdfjs-find-next-button-label">Next</span>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div id="findbarOptionsOneContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findHighlightAll" tabindex="0">
+                        <label for="findHighlightAll" data-l10n-id="pdfjs-find-highlight-checkbox">Highlight All</label>
+                      </div>
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchCase" tabindex="0">
+                        <label for="findMatchCase" data-l10n-id="pdfjs-find-match-case-checkbox-label">Match Case</label>
+                      </div>
+                    </div>
+                    <div id="findbarOptionsTwoContainer" class="toolbarHorizontalGroup">
+                      <div class="toggleButton toolbarLabel">
+                        <input type="checkbox" id="findMatchDiacritics" tabindex="0">
+                        <label for="findMatchDiacritics" data-l10n-id="pdfjs-find-match-diacritics-checkbox
+: scaleX(1.14089);" role="presentation" dir="ltr">allocated network doctor twice per year</span><br role="presentation"><span style="left: 5.24%; top: 68.19%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif; transform: scaleX(1.2036);" role="presentation" dir="ltr">Nurse consultations</span><span style="left: 18.26%; top: 68.19%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 28.57%; top: 68.19%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15133);" role="presentation" dir="ltr">Unlimited cover for network nurse consultations at 100%</span><br role="presentation"><span style="left: 28.57%; top: 69.38%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15117);" role="presentation" dir="ltr">of the Agreed Rate. You can substitute your nurse visit with</span><br role="presentation"><span style="left: 28.57%; top: 70.57%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.1509);" role="presentation" dir="ltr">a virtual consultation, meaning nurse visits can either be</span><br role="presentation"><span style="left: 28.57%; top: 71.76%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13651);" role="presentation" dir="ltr">face-to-face or virtual.</span><br role="presentation"><span style="left: 61.9%; top: 69.98%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15366);" role="presentation" dir="ltr">No cover</span><br role="presentation"><span style="left: 5.24%; top: 73.4%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif; transform: scaleX(1.2);" role="presentation" dir="ltr">Dentistry</span><br role="presentation"><span style="left: 28.57%; top: 75.19%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15366);" role="presentation" dir="ltr">No cover</span><br role="presentation"><span style="left: 61.9%; top: 73.4%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14594);" role="presentation" dir="ltr">Full mouth examination, preventive treatments, cleaning,</span><br role="presentation"><span style="left: 61.9%; top: 74.59%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14989);" role="presentation" dir="ltr">scaling, polishing, restorations, composite fillings,</span><br role="presentation"><span style="left: 61.9%; top: 75.78%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15184);" role="presentation" dir="ltr">treatment of pain and sepsis, infection</span><br role="presentation"><span style="left: 61.9%; top: 76.97%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15155);" role="presentation" dir="ltr">control and extractions at a network dentist</span><br role="presentation"><span style="left: 5.24%; top: 78.61%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17401);" role="presentation" dir="ltr">Optometry (eye care)</span><br role="presentation"><span style="left: 28.57%; top: 79.8%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15366);" role="presentation" dir="ltr">No cover</span><br role="presentation"><span style="left: 61.9%; top: 78.61%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14506);" role="presentation" dir="ltr">Cover for one eye test every year in the optometry network</span><br role="presentation"><span style="left: 61.9%; top: 79.8%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14949);" role="presentation" dir="ltr">and one pair of glasses (no contact lenses) every 24</span><br role="presentation"><span style="left: 61.9%; top: 80.99%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.16407);" role="presentation" dir="ltr">months</span><br role="presentation"><span style="left: 5.24%; top: 82.63%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif; transform: scaleX(1.17757);" role="presentation" dir="ltr">Pathology (blood tests)</span><span style="left: 20.09%; top: 82.63%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 28.57%; top: 82.64%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15583);" role="presentation" dir="ltr">Only when referred by a network GP after a nurse</span><br role="presentation"><span style="left: 28.57%; top: 83.82%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14928);" role="presentation" dir="ltr">consultation.</span><br role="presentation"><span style="left: 28.57%; top: 85.35%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14684);" role="presentation" dir="ltr">100% of the Agreed Rate. Limited to approved pathology</span><br role="presentation"><span style="left: 28.57%; top: 86.54%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14557);" role="presentation" dir="ltr">codes. Must be requested by a network doctor (GP) and</span><br role="presentation"><span style="left: 28.57%; top: 87.72%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15122);" role="presentation" dir="ltr">performed by a network pathologist</span><br role="presentation"><span style="left: 61.9%; top: 82.64%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14684);" role="presentation" dir="ltr">100% of the Agreed Rate. Limited to approved pathology</span><br role="presentation"><span style="left: 61.9%; top: 83.82%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14557);" role="presentation" dir="ltr">codes. Must be requested by a network doctor (GP) and</span><br role="presentation"><span style="left: 61.9%; top: 85.01%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15122);" role="presentation" dir="ltr">performed by a network pathologist</span><br role="presentation"><span style="left: 5.24%; top: 89.37%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif; transform: scaleX(1.18428);" role="presentation" dir="ltr">Radiology (X-rays)</span><span style="left: 16.78%; top: 89.37%; font-size: calc(var(--total-scale-factor) *8.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 28.57%; top: 89.37%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.1369);" role="presentation" dir="ltr">Only when referred by a network GP after a nurse</span><br role="presentation"><span style="left: 28.57%; top: 90.56%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.12643);" role="presentation" dir="ltr">consultation.</span><br role="presentation"><span style="left: 28.57%; top: 92.08%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.12976);" role="presentation" dir="ltr">100% of the A
+(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 34.53%; top: 87.89%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13722);" role="presentation" dir="ltr">Multi-stage treadmill test</span><br role="presentation"><span style="left: 28.57%; top: 89.88%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13107);" role="presentation" dir="ltr">1236</span><span style="left: 31.26%; top: 89.88%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 34.53%; top: 89.88%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.15047);" role="presentation" dir="ltr">Electrocardiogram without effort: under 4 years old</span><br role="presentation"><span style="left: 28.57%; top: 91.87%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13107);" role="presentation" dir="ltr">1996</span><span style="left: 31.26%; top: 91.87%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 34.53%; top: 91.87%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14376);" role="presentation" dir="ltr">Bladder catheterisation: male (not at operation)</span><br role="presentation"><span style="left: 28.57%; top: 93.85%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.13107);" role="presentation" dir="ltr">1997</span><span style="left: 31.26%; top: 93.85%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif;" role="presentation" dir="ltr"> </span><span style="left: 34.53%; top: 93.85%; font-size: calc(var(--total-scale-factor) *7.00px); font-family: Calibri, sans-serif; transform: scaleX(1.14439);" role="presentation" dir="ltr">Bladder catheterisation: female (not at operation)</span><div class="endOfContent"></div></div><div class="annotationLayer" hidden=""></div><div class="annotationEditorLayer disabled" hidden="" dir="ltr" tabindex="0" style="width: round(down, var(--total-scale-factor) * 595.276px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 841.89px, var(--scale-round-y));" data-main-rotation="0"></div></div><div class="page" data-page-number="3" role="region" data-l10n-id="pdfjs-page-landmark" data-l10n-args="{&quot;page&quot;:3}" style="width: round(down, var(--total-scale-factor) * 595.276px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 841.89px, var(--scale-round-y));" aria-label="Page 3"></div><div class="page" data-page-number="4" role="region" data-l10n-id="pdfjs-page-landmark" data-l10n-args="{&quot;page&quot;:4}" style="width: round(down, var(--total-scale-factor) * 595.276px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 841.89px, var(--scale-round-y));" aria-label="Page 4"></div><div class="page" data-page-number="5" role="region" data-l10n-id="pdfjs-page-landmark" data-l10n-args="{&quot;page&quot;:5}" style="width: round(down, var(--total-scale-factor) * 595.276px, var(--scale-round-x)); height: round(down, var(--total-scale-factor) * 841.89px, var(--scale-round-y));" aria-label="Page 5"></div></div>
+        </div>
+      </div> <!-- mainContainer -->
+
+      <div id="dialogContainer">
+        <dialog id="passwordDialog">
+          <div class="row">
+            <label for="password" id="passwordText" data-l10n-id="pdfjs-password-label">Enter the password to open this PDF file.</label>
+          </div>
+          <div class="row">
+            <input type="password" id="password" class="toolbarField">
+          </div>
+          <div class="buttonRow">
+            <button id="passwordCancel" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-cancel-button">Cancel</span></button>
+            <button id="passwordSubmit" class="dialogButton" type="button"><span data-l10n-id="pdfjs-password-ok-button">OK</span></button>
+          </div>
+        </dialog>
+        <dialog id="documentPropertiesDialog">
+          <div class="row">
+            <span id="fileNameLabel" data-l10n-id="pdfjs-document-properties-file-name">File name:</span>
+            <p id="fileNameField" aria-labelledby="fileNameLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="fileSizeLabel" data-l10n-id="pdfjs-document-properties-file-size">File size:</span>
+            <p id="fileSizeField" aria-labelledby="fileSizeLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="titleLabel" data-l10n-id="pdfjs-document-properties-title">Title:</span>
+            <p id="titleField" aria-labelledby="titleLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="authorLabel" data-l10n-id="pdfjs-document-properties-author">Author:</span>
+            <p id="authorField" aria-labelledby="authorLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="subjectLabel" data-l10n-id="pdfjs-document-properties-subject">Subject:</span>
+            <p id="subjectField" aria-labelledby="subjectLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="keywordsLabel" data-l10n-id="pdfjs-document-properties-keywords">Keywords:</span>
+            <p id="keywordsField" aria-labelledby="keywordsLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="creationDateLabel" data-l10n-id="pdfjs-document-properties-creation-date">Creation Date:</span>
+            <p id="creationDateField" aria-labelledby="creationDateLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="modificationDateLabel" data-l10n-id="pdfjs-document-properties-modification-date">Modification Date:</span>
+            <p id="modificationDateField" aria-labelledby="modificationDateLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="creatorLabel" data-l10n-id="pdfjs-document-properties-creator">Creator:</span>
+            <p id="creatorField" aria-labelledby="creatorLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="producerLabel" data-l10n-id="pdfjs-document-properties-producer">PDF Producer:</span>
+            <p id="producerField" aria-labelledby="producerLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="versionLabel" data-l10n-id="pdfjs-document-properties-version">PDF Version:</span>
+            <p id="versionField" aria-labelledby="versionLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageCountLabel" data-l10n-id="pdfjs-document-properties-page-count">Page Count:</span>
+            <p id="pageCountField" aria-labelledby="pageCountLabel">-</p>
+          </div>
+          <div class="row">
+            <span id="pageSizeLabel" data-l10n-id="pdfjs-document-properties-page-size">Page Size:</span>
+            <p id="pageSizeField" aria-labelledby="pageSizeLabel">-</p>
+          </div>
+          <div class="separator"></div>
+          <div class="row">
+            <span id="linearizedLabel" data-l10n-id="pdfjs-document-properties-linearized">Fast Web View:</span>
+            <p id="linearizedField" aria-labelledby="linearizedLabel">-</p>
+          </div>
+          <div class="buttonRow">
+            <button id="documentPropertiesClose" class="dialogButton" type="button"><span data-l10n-id="pdfjs-document-properties-close-button">Close</span></button>
+          </div>
+        </dialog>
+        <dialog class="dialog altText" id="altTextDialog" aria-labelledby="dialogLabel" aria-describedby="dialogDescriptio

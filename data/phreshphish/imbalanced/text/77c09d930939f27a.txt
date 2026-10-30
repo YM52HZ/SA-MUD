@@ -1,0 +1,389 @@
+<html lang="ja"><head>
+    <meta name="robots" content="noindex,nofollow,noarchive">
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="RoZOOpN9DssDGUQDt4vXcFeKVrZdG3AWvwv3Nv3d">
+    
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://app4.shachihata.com/app/css/libs/bootstrap.min.css">
+    <link href="https://app4.shachihata.com/app/assets/css/libs/font-awesome/5.6.1/css/all.min.css" rel="stylesheet">
+            <link href="https://app4.shachihata.com/app/js/vue.global.prod.js" as="script" rel="preload">
+        <link href="https://app4.shachihata.com/app/js/vue-demi/index.iife.js" as="script" rel="preload">
+        <link href="https://app4.shachihata.com/app/js/vue-router.global.prod.js" as="script" rel="preload">
+        <link href="https://app4.shachihata.com/app/js/vuex.global.prod.js" as="script" rel="preload">
+        <link href="https://app4.shachihata.com/app/js/element-plus/index.full.min.js" as="script" rel="preload">
+                    <link href="https://app4.shachihata.com/app/build/assets/app-7b4bf8f2.js" as="script" rel="prefetch">
+                <!-- jQuery library  -->
+    <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-QS4C4N7RLL&amp;cx=c&amp;gtm=4e5931"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-QYSQ55R91K&amp;cx=c&amp;gtm=4e5931"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W44ZTJ3"></script><script src="https://app4.shachihata.com/app/js/libs/jquery/3.4.1/jquery-3.4.1.min.js"></script>
+    <script src="https://app4.shachihata.com/app/js/libs/bootstrap/4.0.0/bootstrap.min.js"></script>
+
+    <title>Shachihata Cloud</title>
+    <!-- Styles -->
+    <style type="text/css">
+        :root {
+            --space-image: 20px;
+            --login-button-height: 60px;
+            --backdrop-img: #567189;
+            --image-login-height: 200px;
+            --loading-btn-line: rgba(9, 86, 227, .45);
+            --max-heigh-card: 430px;
+            --max-height-card-image: 300px;
+            --max-width-grid-images: 1200px
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        p {
+            margin-bottom: 0;
+        }
+        .height-img-login {
+            height: var(--image-login-height) !important;
+            padding: 10px;
+            width: 100%;
+            min-width: 1px;
+        }
+        .logo-img {
+            max-width: 230px;
+            width: 100%;
+        }
+        .logo-img-2 {
+            display: none;
+        }
+        .grid-images-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            /*grid-template-rows: 1fr 1fr;*/
+            gap: var(--space-image);
+            padding: 0 var(--space-image);
+            height: 100%;
+            width: 100%;
+            margin: 0 auto;
+        }
+        .notice-mobile {
+            display: none;
+            max-height: 10%;
+        }
+        .have-notice {
+            --space-image: 10px;
+        }
+        .have-notice .notice {
+            background: white;
+        }
+        .grid-images-container .login-image-card:nth-child(-n + 3) {
+            margin-top: auto;
+        }
+        .image-card-wrapper img {
+            height: 100%;
+            width: 100%;
+            /*object-fit: fill;*/
+            object-fit: contain;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+        .login-image-card {
+            display: flex;
+            min-width: 1px;
+            flex-direction: column;
+            overflow: hidden;
+            border-radius: 8px;
+            /*height: 100%;*/
+            height: max-content;
+            width: 100%;
+            background: white;
+            font-size: 0.8rem;
+            /*max-height: var(--max-heigh-card);*/
+            box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+        }
+        .login-image-card-content {
+            padding: 10px;
+            border-top: 1px solid #e8e8e8;
+            text-align: left;
+            white-space: nowrap;
+        }
+        .grid-images-container .login-image-card-img {
+            /*background: var(--backdrop-img);*/
+            /*flex: 1;*/
+            /*min-height: 1px;*/
+            padding-top: 66%;
+            position: relative;
+        }
+        .login-image-card-img > * {
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 10px;
+            background-color: #2196F3;
+            padding: 10px;
+            transition: .3s;
+        }
+        .grid-container img {
+            width: 100%;
+            min-width: 1px;
+            height: 195px;
+            padding: 10px;
+        }
+        .page{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .content{
+            display: grid;
+            flex: 1;
+            min-height: 1px;
+            grid-template-columns: 25% 1fr;
+        }
+        .content-layout-2 {
+            grid-template-columns: 1fr 1fr;
+        }
+        .content-layout-2 .notice {
+            display: none;
+        }
+        .content-layout-2 .notice-mobile {
+            display: block;
+            background: #f2f2f2;
+        }
+        .content-left{
+            height:100%;
+            width: 100%;
+            text-align: center;
+            margin: 0 auto;
+            overflow: hidden;
+            /*PAC_5-2572 追加*/
+            background-image: url("images/login/login-form-bg.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            /*PAC_5-2572 end*/
+        }
+        .content-left a {
+            color: #fff;
+        }
+        .login-label {
+            text-align: left;
+            margin-top: 30px;
+            margin-bottom:10px;
+        }
+        .remember-label {
+            cursor: pointer;
+        }
+        .content-right-wrapper {
+            display: flex;
+            flex-direction: column;
+            min-height: 1px;
+            justify-content: center;
+            /*background-image: url('images/login_banner.png');*/
+            background-image: url("images/login/login-image-bg.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .content-right{
+            text-align: center;
+            position: relative;
+            height:100%;
+            flex: 1;
+            min-width: 1px;
+            /*padding: var(--space-image) 0;*/
+            overflow: auto;
+            display: flex;
+            align-items: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            flex-direction: column;
+        }
+        .footer{
+            width:100%;
+            /*height:40px;*/
+            background-color:#1441E6;
+            color:#fff;
+            line-height:40px;
+        }
+        .footer-bg-default {
+            background-color: #0984e3;
+        }
+        .footer a{
+            text-decoration:none;
+            color:#fff;
+        }
+        .row-panel{
+            display: inline-block;
+        }
+        .footer-right{
+            float:right;
+            padding-right:30px;
+        }
+        .notice{
+            background-color: transparent;
+            color:#000;
+            text-align: left;
+            padding:0 0.5em;
+            max-height: 10%;
+            overflow: auto;
+            width: 100%;
+        }
+        .noti
+textArrays[i][j]);
+                    }
+                }
+            }else{
+                $('#login_r-text1').html('');
+                $('#login_r-text2').html('');
+            }
+
+            function setContentFile(key, html) {
+                const [image, tag, title, desc] = html.split("\n")
+                const contentCardID = `login-r-${key}`
+                const imageCardID = `login-image-${key}`
+                const elContentCard = document.getElementById(contentCardID);
+                const elImageCard = document.getElementById(imageCardID);
+                if (elContentCard && (tag || title || desc )) {
+                    elContentCard.innerHTML = tag + title + (desc || '<p style="visibility: hidden ">-</p>');
+                }
+                if (elImageCard && image) {
+                    elImageCard.innerHTML = image
+                }
+            }
+            if (login_rTxt) {
+                setContentFile(1, login_rTxt)
+                if (login_rTxt2) {
+                    setContentFile(2, login_rTxt2)
+                }
+                if (login_rTxt3) {
+                    setContentFile(3, login_rTxt3)
+                }
+                if (login_rTxt4) {
+                    setContentFile(4, login_rTxt4)
+                }
+                if (login_rTxt5) {
+                    setContentFile(5, login_rTxt5)
+                }
+                if (login_rTxt6) {
+                    setContentFile(6, login_rTxt6)
+                }
+            }
+            // top_link get　2021/08追加topリンク部分PAC_5-1775
+            var iExists;
+            var top_linkTxt = "";
+                            top_linkTxt = "<a style=\"text-decoration:none;\" href=\"https:\/\/dstmp.shachihata.co.jp\/case\/katch_part2\/\" target=\"_blank\"><b>\u8a73\u7d30\u306f\u3053\u3061\u3089<\/b><\/a>\n        ";
+            iExists = 1;
+                        // title comment
+            if(iExists == 1){
+                if(top_linkTxt.search("\r\n") > 0){
+                    // windows
+                    var top_link = top_linkTxt.substr(0,top_linkTxt.search("\r\n"));
+                }else{
+                    // linuxgit
+                    var top_link = top_linkTxt.substr(0,top_linkTxt.search("\n"));
+                }
+                $('#top_link').html(top_link);
+            }else{
+                $('#top_link').html('');
+            }
+            let panelLogin = document.getElementsByClassName('panel-login')[0];
+            if ($('#notice-title').html()) {
+                let notice = document.getElementsByClassName('notice')[0];
+                let noticeHeight = window.getComputedStyle(notice, null).getPropertyValue('height').replace('px', '');
+                let contentLeft = document.getElementsByClassName('content-left')[0];
+                let contentLeftHeight = window.getComputedStyle(contentLeft, null).getPropertyValue('height').replace('px', '');
+                let heightPercen = Math.round(noticeHeight / contentLeftHeight * 100);
+                panelLogin.style.height = 100 - heightPercen + '%';
+            } else {
+                panelLogin.style.height = 100 + '%';
+            }
+        };
+
+        function appendArrayText(textAppend, dataText) {
+            $(`#login_r-${textAppend}`).html(dataText);
+        }
+        // ログイン event
+        function loginSubmit() {
+            if(!enterFlg){
+                return;
+            }
+            enterFlg = false;
+            $('#loginbtn').addClass('progress-btn').val('ログイン処理中');
+            $('#loginbtn').addClass('progress-btn').val('ログイン処理中').attr('disabled',true);
+            // remove local storage
+            let temp=[];
+            for(let i=localStorage.length - 1 ; i >=0; i--){
+                if(localStorage.key(i).indexOf('swk_token_info')!==-1){
+                    let locl={key:localStorage.key(i),value:JSON.parse(localStorage.getItem(localStorage.key(i)))}
+                    temp.push(locl)
+                }
+            }
+            const isSideBarExpand = localStorage.getItem('isSideBarExpand') || 'reduced';
+            const finishedDate = localStorage.getItem('finishedDate');
+            // Exclude shachibase
+            let shachibaseStorageList = [];
+            let contributionStorageList = localStorage.getItem('shachibase-storage-list') || '';
+            let commentStorageList = localStorage.getItem('shachibase-comment-storage-list') || '';
+
+            try {
+                if(contributionStorageList !== '') {
+                    shachibaseStorageList = shachibaseStorageList.concat(JSON.parse(contributionStorageList))
+                }
+                if(commentStorageList !== '') {
+                    shachibaseStorageList = shachibaseStorageList.concat(JSON.parse(commentStorageList))
+                }
+            } catch(e) {}
+            let keys = ['shachibase-storage-list', 'shachibase-comment-storage-list'];
+            if (shachibaseStorageList && shachibaseStorageList.length) {
+                for (let i in shachibaseStorageList) {
+                    if (shachibaseStorageList[i] && shachibaseStorageList[i].key){
+                        keys.push(shachibaseStorageList[i].key);
+                    }
+                }
+                for (let i = localStorage.length - 1; i >= 0; i--) {
+                    const key = localStorage.key(i);
+                    if (!keys.find(item => item === key)) {
+                        localStorage.removeItem(key);
+                    }
+                }
+            } else {
+                localStorage.clear();
+            }
+            localStorage.setItem('isSideBarExpand', isSideBarExpand);
+            localStorage.setItem('finishedDate', finishedDate);
+            var username = $("#username").val();
+            var password = $("#password").val();
+            var remember = $("#remember").prop('checked') ? '1' : '0';
+            var return_url = window.location.search.search('redirectUrl=') ? window.location.search.substr(window.location.search.search('redirectUrl=')+12) : 'https://app4.shachihata.com/app/';
+            let needDecode = return_url && return_url.endsWith('&needUrlDecode=true');
+            let redirectUrl = getUrlVars()["redirectUrl"] || '';
+            if (needDecode) {
+                return_url = decodeURIComponent(return_url.replace('&needUrlDecode=true', '')) || 'https://app4.shachihata.com/app/';
+                redirectUrl = decodeURIComponent(redirectUrl.replace('&needUrlDecode=true', '')) || 'https://app4.shachihata.com/app/';
+            }
+            $.ajax({
+                type: 'POST',
+                url: 'https://app4.shachihata.com/app/login',
+                dataType: "json",
+                data: {username: username, password: password, remember:remember, return_url:return_url},
+                headers: {'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')},
+                success: function(data, textStatus, jqXHR){
+                    enterFlg = true;
+                    $('#loginbtn').removeClass('progress-btn').val('ログイン').removeAttr('disabled');
+                    let message = '予期せぬエラーが発生しました。 時間をおいてお試しください。';
+                    if (data && data.message) {
+                        message = data.message;
+                    }
+                    // ログイン成功
+                    if(jqXHR.status === 200) {
+                        if (redirectUrl && redirectUrl.indexOf('?') > -1
+                            && !(redirectUrl.split('?')[0].indexOf('apply/again') > -1 && redirectUrl.split('?')[1].indexOf('code=') === 0)
+                            && redirectUrl.split('?')[0].indexOf('groupware/file_mail') === -1
+                            && redirectUrl.split('?')[0].indexOf('groupware/questionnaire/detail') === -1
+                            && redirectUrl.split('?')[0].indexOf('groupware/question_mail/loginRequired/questionnaire') === -1
+                        ) {
+                            redirectUrl = redirectUrl.split('?')[0];
+                        }

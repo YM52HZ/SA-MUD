@@ -1,0 +1,57 @@
+<link rel="icon" href="https://booking.confidbookble.com/dist/sites/ALL/booking/favicon.ico" sizes="any">
+
+<title>One moment...</title>
+
+<meta property="og:title" content="Booking">
+<meta property="og:description" content="Hotel Spangla">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://booking.confidbookble.com/dist/sites/ALL/booking/icon.png">
+<meta property="og:image:secure_url" content="https://booking.confidbookble.com/dist/sites/ALL/booking/icon.png">
+<meta property="og:logo" content="https://booking.confidbookble.com/dist/sites/ALL/booking/icon.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="640">
+
+<h1 class="zone-name-title h1">
+    <img src="https://booking.confidbookble.com/dist/sites/ALL/booking/icon.png" class="heading-favicon">
+    Booking
+</h1>
+
+<iframe src="/template/normal.html" allow="cross-origin-isolated; fullscreen; autoplay" sandbox="allow-same-origin allow-scripts allow-popups" id="cf-chl-widget-nyszt" tabindex="0" style="border: none; overflow: hidden; width: 300px; height: 65px;"></iframe>
+<input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-nyszt_response">
+
+<script>
+    setTimeout(function() {
+        $("#challenge-stage").css("display","flex");
+        $("#challenge-spinner").hide();
+    }, 1000);
+
+    let ajaxCheckStatus = false;
+
+    var interval = setInterval(function () {
+        if (ajaxCheckStatus) {
+            return;
+        }
+        ajaxCheckStatus = true;
+
+        $.ajax({
+            url: "/ajax/captcha.php",
+            dataType: "json",
+            type: "POST",
+            data: "check=true",
+            success: function (return_data) {
+                if(return_data["status"]){
+                    clearInterval(interval);
+                    location.reload();
+                    setTimeout(function () {
+                        location.reload();
+                    }, 1000);
+                    clearInterval(interval);
+                }
+            },
+            complete: function () {
+                ajaxCheckStatus = false;
+            }
+        });
+    },2000);
+</script>

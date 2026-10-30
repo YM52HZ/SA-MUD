@@ -1,0 +1,63 @@
+<title>
+	T.C. Ticaret Bakanlığı Hal Kayıt Sistemi
+</title>
+<form method="post" action="./Login.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="ToolkitScriptManager1_HiddenField" id="ToolkitScriptManager1_HiddenField" value=";;AjaxControlToolkit, Version=4.1.60919.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e:tr-TR:ee051b62-9cd6-49a5-87bb-93c07bc43d63:475a4ef5:effe2a26:8e94f951:1d3ed089">
+<input type="hidden" name="ctl02_ClientState" id="ctl02_ClientState" value="{&quot;ActiveTabIndex&quot;:0,&quot;TabEnabledState&quot;:[true,true],&quot;TabWasLoadedOnceState&quot;:[false,false]}">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTAwMTM2MDQwMQ8WAh4TVmFsaWRhdGVSZXF1ZXN0TW9kZQIBFgICAw9kFgQCAw8PFgIeEkxhc3RBY3RpdmVUYWJJbmRleGZkZAIFDw8WAh4EVGV4dAURU8O8csO8bTogMS42LjIuMjVkZBgCBR5fX0NvbnRyb2xzUmVxdWlyZVBvc3RCYWNrS2V5X18WAQUFY3RsMDIFBWN0bDAyDw9kZmRHupTzlVQ9Tj6mH1VwXScaJHerHw==">
+</div>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="E561445D">
+<div id="loginFrame" style="margin-top: 20px;">
+    <div class="loginContent">
+        <table cellpadding="0" cellspacing="0" border="0" class="formTable" width="100%" style="margin-bottom: 20px;">
+            <tbody>
+                <tr>
+                    <td class="labelCell" style="vertical-align: middle;">
+                        <span id="ctl02_ctl00_lblUserName">Kullanıcı Adı</span>
+                    </td>
+                    <td>
+                        <input name="ctl02$ctl00$txtUserName" type="text" id="ctl02_ctl00_txtUserName">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="labelCell" style="vertical-align: middle;">
+                        <span id="ctl02_ctl00_lblPassword">Şifre</span>
+                    </td>
+                    <td>
+                        <input name="ctl02$ctl00$txtPassword" type="password" id="ctl02_ctl00_txtPassword">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="left">
+                        <p>
+                            <label for="lblCaptchaCodeTextBox" style="font-size: 11px; font-weight: bold">Resimdeki karakterleri lütfen aşağıdaki kutucuğa giriniz:</label>
+                        </p>
+                        <div class="LBD_CaptchaDiv " id="c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha_CaptchaDiv" style="width: 280px !important; height: 50px !important; ">
+                            <div class="LBD_CaptchaImageDiv" id="c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha_CaptchaImageDiv" style="width: 250px !important; height: 50px !important;">
+                                <img class="LBD_CaptchaImage" id="c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha_CaptchaImage" src="BotDetectCaptcha.ashx?get=image&amp;c=c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha&amp;t=0c48daff283a422e8d6a523aa71cc618&amp;s=yYQHqKmYAQPFChLYcf3Iu9CLeWEOkeXOnOZsuJgsbE%2fDQrLdBNzKycu46mYy8Qhr3%2b7Hc%2b%2bm9QniY4vFrMTrwQ%3d%3d" alt="Resimdeki karakterleri lütfen aşağıdaki kutucuğa giriniz.">
+                            </div>
+                            <input type="hidden" name="LBD_VCID_c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha" id="LBD_VCID_c_pages_account_login_ctl02_ctl00_botdetectlogincaptcha" value="0c48daff283a422e8d6a523aa71cc618">
+                        </div>
+                        <input name="ctl02$ctl00$txtCaptchaCodeTextBox" type="text" id="ctl02_ctl00_txtCaptchaCodeTextBox">
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 170px;">
+                        <div style="float: left; font-size: 11px;">
+                            <span id="ctl02_ctl00_lblKullaniciSayisi"></span>
+                        </div>
+                    </td>
+                    <td style="vertical-align: middle; border: none;" colspan="2">
+                        <input type="submit" name="ctl02$ctl00$btnLogin" value="Giriş" id="ctl02_ctl00_btnLogin" class="right">
+                        <span style="float: right; margin-right: 10px; margin-top: 6px;">
+                            <a id="ctl02_ctl00_hypLnkSifremiUnuttum" href="SifreUnuttum.aspx">Şifremi Unuttum</a>
+                        </span>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

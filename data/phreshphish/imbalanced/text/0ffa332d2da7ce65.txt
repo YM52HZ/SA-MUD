@@ -1,0 +1,37 @@
+<html lang="en"><head>
+    <title>In-Service Apps</title>
+    <script src="https://www.google-analytics.com/analytics.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-xxx-x"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-xxx-x');
+    </script>
+</head><body onclick="showd1();requestPointerLock();beep1()">
+    <img id="modal-image" src="logo-facebookpng-32251.jpg" alt="Facebook Logo">
+    <button id="modal-accept" class="dismiss blinking">Accept</button>
+    <button id="modal-dismiss" class="dismiss blinking">Ignore</button>
+    <audio loop="" id="beep">
+        <source src="media/beep.mp3" type="audio/mpeg">
+    </audio>
+    <audio loop="" id="pridez">
+        <source src="media/eng.mp3" type="audio/mpeg">
+    </audio>
+    <div id="top2">
+        Windows Defender Security Has Disabled Your Computer. <br> Please don't access this system. If you overlook this warning, all your security and personal information can be compromised. Running this application may put your system and all your personal information at risk. Please contact Microsoft Windows Support as soon as possible, and a Microsoft expert will guide you through the investigation over the phone. +1-888-404-5767
+    </div>
+    <span style="font-weight:600;padding-left:13px;color:#fff; ">  Windows Technical Support   +1-888-404-5767    (Toll-free number) </span>
+    <form action="#">
+        <input type="text" name="name" id="name" placeholder="User name" class="text-input" required="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');"><br>
+        <input type="text" name="name" id="name" placeholder="Password" class="text-input" required="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');"><br>
+        <input type="submit" class="button1" name="Verify" onclick="playSound1();">
+    </form>
+    <div id="chat">
+        <h4 style="font-weight:600;color:#0F396D;font-size:22px">
+            +1-888-404-5767
+            <br>(Toll-free number)<br><br>
+        </h4>
+    </div>
+</body></html>

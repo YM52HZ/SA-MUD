@@ -1,0 +1,40 @@
+<title>C.H. Robinson Factoring by Triumph</title>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-4M3D188YE6&amp;cx=c&amp;_slc=1"></script><script async="" crossorigin="anonymous" src="https://edge.fullstory.com/s/fs.js"></script><script async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://cdn.pendo.io/agent/static/4642c3e8-ce28-4ecb-a767-d0a369cd7ff2/pendo.js"></script>
+<script>
+            (function (apiKey, env) {
+                const hostname = window.location.hostname;
+                const isTriumph = hostname.includes('mytriumph');
+                const isQaOrProd = ['qa', 'prod'].includes(env);
+                if (!isTriumph || !isQaOrProd) return;
+
+                (function (m, a, z, e) {
+                    var s, t;
+                    try {
+                        t = m.sessionStorage.getItem('maze-us');
+                    } catch (err) {}
+                    if (!t) {
+                        t = new Date().getTime();
+                        try {
+                            m.sessionStorage.setItem('maze-us', t);
+                        } catch (err) {}
+                    }
+                    s = a.createElement('script');
+                    s.src = z + '?apiKey=' + e;
+                    s.async = true;
+                    a.getElementsByTagName('head')[0].appendChild(s);
+                    m.mazeUniversalSnippetApiKey = e;
+                })(
+                    window,
+                    document,
+                    'https://snippet.maze.co/maze-universal-loader.js',
+                    apiKey
+                );
+            })('da41589c-08c1-4611-802c-56ce2468e718', 'uat');
+        </script>
+<form>
+<div class="css-714nxq ee3hnsp1"><div class="css-1fe9ubr"><div class="css-rj5z59" data-type="default" data-focused="false" data-testid="textfieldWrapper"><div data-type="default" data-focused="false" class="css-wk700v"><input autocomplete="off" aria-labelledby="default-label" id="default" class="not-sensitive css-1yv1iwr" data-testid="email" data-type="default" type="text" placeholder="example@email.com" role="textbox" spellcheck="false" value=""></div></div><div data-focused="false" data-type="default" class="css-guscq4"><label data-testid="label" for="default" data-focused="false" id="default-label" data-type="default" class="css-3674pp">Email</label></div></div></div>
+<div class="css-714nxq ee3hnsp1"><div class="css-1fe9ubr"><div class="css-rj5z59" data-type="default" data-focused="false" data-testid="textfieldWrapper"><div data-type="default" data-focused="false" class="css-wk700v"><input autocomplete="off" aria-labelledby="password-label" id="password" class="not-sensitive css-1yv1iwr" data-testid="password" data-type="default" type="password" placeholder="Password" role="textbox" spellcheck="false" value=""></div></div><div data-focused="false" data-type="default" class="css-guscq4"><label data-testid="label" for="password" data-focused="false" id="password-label" data-type="default" class="css-3674pp">Password</label><button width="68px" data-testid="input-VisibilityButton" type="button" class="css-w99fqt"><span data-testid="input-VisibilityIconWrapper" class="css-1ob32tw"><svg width="24" height="24" aria-labelledby="password_showIconTitle" data-testid="icon" pointer-events="none" color="#0071C7" id="password_showIcon" viewBox="0 0 48 48" class="css-1nuprq1"><title id="password_showIconTitle">Visibility Show</title><path fill-rule="evenodd" d="M37.865 21.639c-3.287-3.393-8.123-6.405-13.136-6.625C24.487 15 24.25 15 24 15c-5.316.04-10.155 2.895-13.677 6.445a28.68 28.68 0 00-.188.192c-1.512 1.549-1.512 3.924 0 5.472 1.506 1.557 6.954 6.641 13.705 6.641h.32c6.75 0 12.2-5.084 13.708-6.641 1.512-1.549 1.51-3.923-.002-5.47zm-1.848 3.893c-2.712 2.798-6.65 5.455-10.803 5.822-.403.039-.809.056-1.215.052-4.537-.1-8.55-2.472-11.607-5.458-.14-.136-.277-.274-.412-.414a1.653 1.653 0 010-2.32c2.96-3.058 7.434-5.97 12.02-5.87a12.434 12.434 0 014.683.907 19.402 19.402 0 014.25 2.317 22.141 22.141 0 013.088 2.643c.633.66.632 1.662-.004 2.32zM24 17.93c-3.797 0-6.875 2.885-6.875 6.445 0 3.56 3.078 6.445 6.875 6.445 3.798 0 6.876-2.885 6.876-6.445-.005-3.558-3.08-6.441-6.876-6.445z" clip-rule="evenodd"></path></svg></span><p class="css-1xlt966">Show</p></button></div></div></div>
+<div class="css-19paw6d ee3hnsp4"><button type="submit" data-testid="login" class="css-5o5ze6"><div data-testid="button-txt" class="css-1nqj954">Sign In</div></button><a class="css-1i7k1qn e55cer71" href="/login/forgot-password?email=">Forgot Password</a></div></div>
+</form>
+<a href="https://triumph.io/privacy-policy/" target="_blank" class="css-bewpau er1cgo5">Privacy Policy</a>
+<a href="/terms" target="_blank" class="css-bewpau er1cgo5">Terms of Use</a>

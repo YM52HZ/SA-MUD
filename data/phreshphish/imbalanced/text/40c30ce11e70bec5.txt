@@ -1,0 +1,8 @@
+<title>Log in - MAEM Client Panel</title>
+<img class="maem-logo" src="/images/maem_logo_produkcja.png" alt="MAEM logo">
+<a class="nav-link px-0" href="/Account/Login" id="loginLink">LOG IN</a>
+<form action="/Account/Login?ReturnUrl=%2Finquiryheaders%2Fcreate" class="form-horizontal" method="post" role="form" novalidate="novalidate">
+<input name="__RequestVerificationToken" type="hidden" value="P793HuW1dB0Ra9ylQ7iSdITqgCeqkRaVKbuAkOCL5P7MSODd5UkHnpgKY_bG3ffsz5m9-uKgyJ5RTfS2m4QvSn6Ic6RqOsF0jWiVt0CeVpA1">
+<input class="form-control" data-val="true" data-val-length="Login must be at least 6 characters long" data-val-length-max="100" data-val-length-min="6" data-val-required="Login required" id="UserName" name="UserName" type="text" value="">
+<input class="form-control" data-val="true" data-val-required="Password required" id="Password" name="Password" type="password">
+<input type="submit" value="Log in" class="btn btn-block btn-outline-success">

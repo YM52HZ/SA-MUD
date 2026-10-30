@@ -1,0 +1,22 @@
+<title>Learn English Online with USA Learns | Student Sign In</title>
+<img class="img-fluid" src="/Content/Images/USALlogo.png" alt="USA Learns">
+<a class="btn btn-primary lastNav signInNav" href="/student-sign-in">Sign in</a>
+<form action="/student-sign-in" method="post" role="form">
+<input name="__RequestVerificationToken" type="hidden" value="io89nGrVrZTn7EOKrNgWU3iLuw6t9y-PclBkwFLpHYnJSJTlEWM1TH8g2AKb0VYvA4m60OKUJlC9kkVnXw1BhPUGl9b3sOST0d6JBQCA4fE1">
+<div class="form-group">
+<label for="EmailAddress">Email Address</label> <span class="SCOE-required">*</span>
+<input class="form-control" data-val="true" data-val-required="The Email Address field is required." id="EmailAddress" name="EmailAddress" type="email" value="">
+</div>
+<div class="form-group">
+<label for="Password">Password</label> <span class="SCOE-required">*</span>
+<input class="form-control" data-val="true" data-val-required="The Password field is required." id="Password" name="Password" type="password">
+</div>
+<input type="hidden" id="RememberMe" name="RememberMe" value="true">
+<div class="form-group">
+<input type="submit" name="submit" value="Sign In" class="submit-button">
+</div>
+</form>
+<a href="/forgotten-password">Forgot your password?</a>
+<a style="margin-left:20px;" href="https://www.youtube.com/watch?v=LLzhgV32Q9Y" target="_blank"><img src="/Content/Images/activity-video.png"></a>
+<a href="https://www.youtube.com/watch?v=LLzhgV32Q9Y" target="_blank">Video help</a>
+<p class="vert-margin-sm">Need an account? &nbsp;<a href="/student-registration">Register Now!</a></p>

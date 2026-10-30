@@ -1,0 +1,11 @@
+subset,system,n,mean_ms,p50_ms,p95_ms,api_calls_per_query,prompt_tokens
+balanced,SA-MUD miss,400,4333.76,3336.5,11226.0,1.0,12179.2
+imbalanced,SA-MUD miss,398,4301.0904,3235.0,10399.25,1.0,12144.6
+balanced,SA-MUD hit,13611,0.0559,0.0563,0.1041,0.0,0.0
+imbalanced,SA-MUD hit,13451,0.0554,0.0563,0.1032,0.0,0.0
+balanced,Texception,400,3.4128,3.1297,4.9649,0.0,0.0
+imbalanced,Texception,400,5.0143,4.2949,6.7548,0.0,0.0
+balanced,deepBF,400,0.6716,0.4588,1.046,0.0,0.0
+imbalanced,deepBF,400,1.0501,0.7963,1.7015,0.0,0.0
+balanced,Prompt-URL,400,4912.505,3352.0,10784.3,1.0,1066.4
+imbalanced,Prompt-URL,400,3361.5925,2469.0,8737.15,1.0,2309.0

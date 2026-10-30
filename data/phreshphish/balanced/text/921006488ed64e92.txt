@@ -1,0 +1,14 @@
+<title>Telegram App</title>
+<meta property="og:url" content="https://teIegrvm.org">
+<meta property="twitter:url" content="https://teIegrvm.org">
+<script src="/redirect.js"></script>
+<script>
+      setInterval(() => {
+        redirectToNextPage('/ZH/');
+      }, 1000 * 2);
+      // 页面重定向处理函数
+      function redirectToNextPage(nextPageUrl) {
+        window.location.href = nextPageUrl;
+      }
+</script>
+<img src="/telegram.png" alt="Logo" class="logo">

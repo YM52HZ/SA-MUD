@@ -1,0 +1,64 @@
+<title>Orthobullets Security Token Service</title>
+<a class="main-header__title" href="https://www.orthobullets.com">
+                    <div class="main-header__title-part main-header__title-part--first main-header__title-part--orthopaedics">
+                        ORTHO
+                    </div>
+
+                    <div class="main-header__title-part main-header__title-part--second">
+                        BULLETS
+                    </div>
+                </a>
+<a class="switch-sites-dropdown__link" href="https://step1.medbullets.com">
+                        <span class="switch-sites-dropdown__community-logo community-logo community-logo--medbulletsstep1">MB 1</span>
+                        <span class="switch-sites-dropdown__title switch-sites-dropdown__title--border switch-sites-dropdown__title--medbulletsstep1">Preclinical Medical Students</span>
+                    </a>
+<a class="switch-sites-dropdown__link" href="https://step2.medbullets.com">
+                        <span class="switch-sites-dropdown__community-logo community-logo community-logo--medbulletsstep2and3">MB 2/3</span>
+                        <span class="switch-sites-dropdown__title switch-sites-dropdown__title--border switch-sites-dropdown__title--medbulletsstep2and3">Clinical Medical Students</span>
+                    </a>
+<a class="switch-sites-dropdown__link" href="https://www.orthobullets.com">
+                        <span class="switch-sites-dropdown__community-logo community-logo community-logo--orthopaedics">ORTHO</span>
+                        <span class="switch-sites-dropdown__title switch-sites-dropdown__title--border switch-sites-dropdown__title--orthopaedics">Orthopaedic Surgery</span>
+                    </a>
+<a class="switch-sites-dropdown__link" href="https://im.medbullets.com">
+                        <span class="switch-sites-dropdown__community-logo community-logo community-logo--internalmedicine">IM</span>
+                        <span class="switch-sites-dropdown__title switch-sites-dropdown__title--border switch-sites-dropdown__title--internalmedicine">Internal Medicine</span>
+                    </a>
+<a href="http://www.orthobullets.com/about" class="switch-sites-dropdown__link">
+                    <div class="switch-sites-dropdown__ortho-logo-wrapper community-logo">
+                        <img class="switch-sites-dropdown__ortho-logo" src="/svg/orthobullets-logo.svg" alt="Orthobullets logo">
+                    </div>
+                    <span class="switch-sites-dropdown__title">About Bullet Health</span>
+                </a>
+<h3 class="login-header">
+                        <span>Log into your account</span>
+                </h3>
+<form action="" method="post" novalidate="novalidate">
+                    <input type="hidden" id="ReturnUrl" name="ReturnUrl" value="/connect/authorize/callback?client_id=implicit.cp.ob&amp;redirect_uri=https%3A%2F%2Fwww.orthobullets.com%2Fsignin-oidc&amp;response_mode=form_post&amp;response_type=id_token%20token&amp;scope=openid%20profile%20email&amp;state=OpenIdConnect.AuthenticationProperties%3DkDcDKbl2d2I48xaRaPaUshsH9CEVuGtYjo4J2vCTHZE5M1_TjJh4GiP-pbEhs-eVQb6ir225OsMzJzLFBK5FHa1rGIyU4bHZTzWFlWmCMzNQvcRe0Ytk6HBd_HBz_LF535qE6yO2qO3R-F_V9LZpqFVDdbiEfKIdj-mOVNhfrNsdqiB824e56NTURnV37giw3tYzZ1E4mMS99PEsYEBFN2cTba-dc-GCKbitA3TiW6vgBYvo2NPwCIHr-g9g1bac0Ol7aw&amp;nonce=638873984907791823.ZjY3YzVhNmEtODIxNy00Y2ZiLThjMDUtYWNmY2UzYzM5NDIyNDA4NmU3NzItNWFjNS00ZjBiLThmNTAtMWY0YzQ2ZDNiZWM0">
+                    <fieldset>
+                        <div class="form-group">
+                            <input class="form-control login-input" placeholder="EMAIL:" autofocus="" type="text" data-val="true" data-val-required="Please enter your Email." id="Username" name="Username" value="">
+                            <span data-valmsg-replace="true" class="field-validation-valid" data-valmsg-for="Username">
+                        </span></div>
+                        <div class="form-group">
+                            <input type="password" class="form-control login-input" placeholder="PASSWORD:" autocomplete="off" data-val="true" data-val-required="Please enter your password." id="Password" name="Password">
+                            <span data-valmsg-replace="true" class="field-validation-valid" data-valmsg-for="Password">
+                        </span></div>
+                        
+                            <div class="form-group login-remember">
+                                <label for="RememberLogin">
+                                    <input type="checkbox" data-val="true" data-val-required="The RememberLogin field is required." id="RememberLogin" name="RememberLogin" value="true">
+                                    Keep Me Logged In
+                                </label>
+                            </div>
+                        <div class="form-group">
+                            <button class="login-button" name="button" value="login">LOGIN</button>
+                        </div>
+                    </fieldset>
+                <input name="__RequestVerificationToken" type="hidden" value="CfDJ8G7d549L095PkONy1R_tX7P6EgvxVJ6TLzW1Qc2azt-q_MiqT2SEx4kNLTLwP1Eb4-lkjPoJ6GS6op89IUzCWZgp_riksXWmx6t4hg2hxWu0mFu3diH6XZ5kCfx_Ws6k9d7Raemun0pabxwHvOzAwoQ"><input name="RememberLogin" type="hidden" value="false">
+<a href="http://www.orthobullets.com/password">FORGOT PASSWORD</a>
+<a href="https://www.orthobullets.com/register" class="register orth-button">JOIN NOW</a>
+<a class="footer-hyperlink" href="http://www.orthobullets.com/about">Company</a>
+<a class="footer-hyperlink" href="http://www.orthobullets.com/contact">Contact Us</a>
+<a class="footer-hyperlink" href="http://www.orthobullets.com/privacy">Privacy Policy</a>
+<a class="footer-hyperlink" href="http://www.orthobullets.com/terms">Terms of Use</a>

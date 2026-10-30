@@ -1,0 +1,72 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head>
+    <title>AMS360 Login</title>
+    <script type="text/javascript" src="https://communication.ams360.com:27864/AMS360/AMSWindowsService/signalr/hubs"></script>
+    <script type="text/javascript" src="https://communication.vertafore.com:27864/AMS360/AMSWindowsService/signalr/hubs"></script>
+</head>
+<body>    
+    <form method="post" action="./default.aspx?ReturnUrl=https%3a%2f%2fwww.ams360.com%2fv2414571%2fnextgen%2fcustomer%2fdetail%2f0843a64c-e7d8-4e18-9c63-d44f38c2fe0b" id="Login">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="h2eh1AszwABWx6Sk/msY8GWTNUzVxDa7kfhjZpYu4ET1r9iVILB3jr+PoPVaUP1axyCX5K03G3YrLoF/TkECvZ7kaTDzZjAzZEVow+YUXrcQVVrdYelz954/ot2RMEh2jMe/WXsPCsG0H6nGyUXx93ky3Tx/iE96udpHQp+Ke1FXPWpYTZ3kPWW/3Rg66IrJa/1MEbpF+1Lks8rdfrnSIVnpEw5pXbUZnrWkpc33sZWlxlL8ALWtey2Bz6Ch5n11AncQ9khZSYkmBDB3ZJXdtE5fWryP/WZzKykvs67vz+tNJxh3UnDoB9FiKPFvAo0zcnZLob3C28BlnyVXUutrhAAeU+TV66kBhZxmrCtmpT+IyBfy4O41kPjJWP6Kpyfa2jDlqnjQ8rmzSwC1uHNtx7mvLMO3edSxMEmoT38oASOu5ckhg86UiCz+lQDk3rlrOsiLgw==">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['Login'];
+if (!theForm) {
+    theForm = document.Login;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="P+eHdTfVVgE4/56g0U4MDe7upfydsk7ZJ7lYgCdHp8o9bSTkxvcvNHGuSM2Jht6Bav0EXOWiBtylGEvYgykOK06DmZyvKCFYcZ6TLbLSa6vfouWYAi8UunwnsR8KNs+VQKV19YwguQXq3pyYLTvKPYEmzWlykme2Fj6MsgyUbMxaKEMezQJoRq2tUb7JNq4T7jcV67SPyI2/YoYYyWFIeg358u8=">
+</div>
+                <div id="divLoginForm">
+                    <div id="div1" class="nextGen_mainLoginContainer">
+                        <div class="nextGen_loginheader">
+                            <div class="nextGen_hlogo">
+                                <img src="nextGen/360LoginLogo.png" alt="AMS360">
+                            </div>
+                        </div>
+
+                        <div class="nextGen_logincontent">
+                            <div class="nextGen_loginfields">
+                                <div class="nextGen_fieldlabel">Agency:</div>
+                                <input name="txtAgencyNo" type="text" id="txtAgencyNo" style="width:200px;"><br>
+                                <div class="nextGen_fieldlabel">User ID:</div>
+                                <input name="txtUserId" type="text" id="txtUserId" style="width:200px;"><br>
+                                <div class="nextGen_fieldlabel">Password:</div>
+                                <input name="txtPassword" type="password" id="txtPassword" autocomplete="off" style="width:200px;"><br>
+                                <div class="nextGen_btnlogin">
+                                    <input type="image" name="btnLogin" id="btnLogin" onmouseover="this.src = 'nextGen/login_over.png';" onmouseout="this.src = 'nextGen/login.png';" src="nextGen/login.png" style="border-width:0px;">
+                                </div>
+                            </div>
+
+                            <div id="nextGen_vimLink" class="signOnSection">
+                                <p>Single Sign-On is here!&nbsp;<a href="http://www.vertafore.com/singlesignon" target="_blank">Learn more</a></p>
+                                <p>
+                                    Sign in with
+                                    <a id="linkVIMLogin" href="/sso/default.aspx?ReturnUrl=https%3a%2f%2fwww.ams360.com%2fv2414571%2fnextgen%2fcustomer%2fdetail%2f0843a64c-e7d8-4e18-9c63-d44f38c2fe0b">Vertafore Single Sign-On</a>
+                                </p>
+                                <a id="stsserver" href="https://sso.identity.vertafore.com" style="display: none"></a>
+                                <a id="ssoDetection" ssodet="True" style="display: none"></a>
+                            </div>
+                            <div class="nextGen_copyright">© 2025 Vertafore, Inc. All Rights Reserved.<a href="https://www.vertafore.com/product-privacy-statement" target="_blank" class="privacyLink">Product Privacy Statement</a></div>
+                        </div>
+                    </div>
+                </div>
+
+        <input type="hidden" name="WSID" id="WSID">
+        <input type="hidden" name="WSName" id="WSName">
+    </form><iframe style="display: none;" id="proxy_notifications" src="https://sso.identity.vertafore.com/adfs/ls/?wa=wsignin1.0&amp;wtrealm=https://www.ams360.com/sso/&amp;whr=urn:saml2:eam:vertafore"></iframe>
+</body></html>

@@ -1,0 +1,287 @@
+<html ng-app="appAca" xmlns="http://www.w3.org/1999/xhtml" lang="en-US" xml:lang="en-US" xmlns:og="http://ogp.me/ns#" xmlns:fb="http://www.facebook.com/2008/fbml" dir=""><head id="ctl00_Head1"><link href="App_Themes/Default/form.css" type="text/css" rel="stylesheet"><link href="App_Themes/Default/style.css" type="text/css" rel="stylesheet"><title>
+	
+        Accela Citizen Access
+    
+</title><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style type="text/css">
+        body, html {
+        overflow-y: visible!important;
+        }
+        .page-overlay-blocker {
+          position: fixed;
+          z-index: 999;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          width: 100%;
+          height: 100%;
+          background-color: #ffffff;
+          opacity: 0.1;
+          display:none;
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" href="css/main.css"><link rel="stylesheet" type="text/css" href="css/acaresponsive.min.css"><link href="App_Themes/en-US/style.css" type="text/css" rel="stylesheet"><link id="ctl00_CustomerCssStyle" style="text/css" rel="stylesheet" href="/TABC/Handlers/CustomizedCssStyle.ashx?agencyCode=TABC"><script async="" src="https://www.datadoghq-browser-agent.com/datadog-rum-v4.js"></script><script type="text/javascript" async="" src="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/walkme_01c65c34a5d141bbac172b11d8b9fcbf_https.js"></script><script type="text/javascript">
+    var firstErrorMsgId;
+
+    function isSafari(){
+        var ua = window.navigator.userAgent;
+        return ua.indexOf("Safari")>-1;
+    }
+
+    var original=0;
+    function iframeAutoFit()
+    {
+        try
+        {
+            if(window!=parent)
+            {
+                var ifrm = getParentDocument().getElementById("ACAFrame");
+                if(ifrm != null && ifrm.contentWindow==window)
+                {
+                    var h1 = 0, h2 = 0;
+
+                    if(document.documentElement&&document.documentElement.scrollHeight)
+                    {
+                        h1=ifrm.contentWindow.document.documentElement.scrollHeight;
+                    }
+                    if (isSafari()) {
+                        h1=ifrm.contentWindow.document.body.scrollHeight;
+                    }
+                
+                    var h=$(ifrm.contentWindow.document.body).innerHeight();
+                
+                    var temp = h1-60 - h;
+                    var chk = true;
+                    if (temp> 0 && temp<200) {
+                        chk = false;
+                    }
+
+                    var popupHeight = 0;
+                    var popupDialog = $("#dvACADialogLayer");
+                    if ($.exists(popupDialog)) {
+                        popupHeight = popupDialog[0].clientHeight;
+                        if (h < popupHeight) {
+                            h = popupHeight;
+                        }
+                    }
+
+                    if(original != h || !chk){ 
+                        if(isFireFox() == false)
+                        {
+                            if (chk) {
+                                h1 = parseInt(h)+60;
+                            }
+                        
+                            ifrm.style.height = ifrm.parentNode.style.height = h1 +"px";
+                        }
+                        else
+                        {
+                            if (chk) {
+                                if ($.exists(popupDialog)) {
+                                    h1 = parseInt(h) + 60;
+                                } else {
+                                    h1 = ifrm.contentDocument.body.scrollHeight;
+                                    h1 = parseInt(h1) + 60;
+                                }
+                            }
+                            
+                            ifrm.height = h1;
+                        }
+
+                        original = h;
+                    } 
+                }
+            }
+        }
+        catch (ex){}
+    }
+
+</script><script id="mt_script_387880547" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/settings.txt"></script><script id="mt_script_3879434204" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/player/resources/wmjQuery1715.js"></script><link href="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/scripts/prelib-plugin-2de4613c-dc1c-3f4b-a40e-46ad3d9ca805.js" rel="preload" as="script" id="wm_link0"><link href="https://cdn.walkme.com/player/lib/walkme_lib_20250207-143039-879d1614.br.js" rel="preload" as="script" id="wm_link1"><link href="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/walkme_config_1069b4a875c4426e8d0baaea518b23be.js" rel="preload" as="script" id="wm_link2"><link href="https://papi.walkme.com" rel="preconnect" id="wm_link3"><script id="mt_script_3884349885" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/scripts/prelib-plugin-2de4613c-dc1c-3f4b-a40e-46ad3d9ca805.js"></script><script id="mt_script_3885005554" async="true" class="walkme-to-remove" src="https://cdn.walkme.com/player/lib/walkme_lib_20250207-143039-879d1614.br.js"></script><script async="" src="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/walkme_config_1069b4a875c4426e8d0baaea518b23be.js" id="mt_script_3889024692" class="walkme-to-remove"></script><link id="walkme-custom-css" rel="stylesheet" type="text/css" media="all" class="walkme-to-remove" crossorigin="anonymous" href="https://cdn.walkme.com/users/01c65c34a5d141bbac172b11d8b9fcbf/custom_css_1069b4a875c4426e8d0baaea518b23be.css"><script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250207-143039-879d1614.br/29.7fb4f975.walkme_lib.js" class="walkme-to-remove"></script><script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250207-143039-879d1614.br/23.8dfa9f11.walkme_lib.js" class="walkme-to-remove"></script><script charset="utf-8" src="https://cdn.walkme.com/player/lib/20250207-143039-879d1614.br/45.4b9376a6.walkme_lib.js" class="walkme-to-remove"></script><script async="" src="https://cdn.walkme.com/player/resources/fonts/notosans.js" id="mt_script_389285504" class="walkme-to-remove"></script><style type="text/css" class="walkme-to-remove" id="walkme-player-css">/* ********** BasePlayer BEGIN ********** */
+/* ********** BaseWidget BEGIN ********** */
+/********************************************************** Begin general ********************************************************/
+/******** General *********/
+@media print {
+  .walkme-player {
+    display: none !important;
+  }
+}
+@media print {
+  .walkme-menu {
+    display: none !important;
+  }
+}
+@media print {
+  #walkme-attengrab {
+    display: none !important;
+  }
+}
+.walkme-direction-ltr {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+.walkme-direction-rtl {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+/* CSS Reset */
+.walkme-css-reset {
+  padding: 0 !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+  border-collapse: inherit !important;
+  border-spacing: 1px 1px !important;
+  line-height: normal !important;
+  border-top: none !important;
+  border-right: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  text-shadow: none !important;
+  overflow: visible !important;
+  table-layout: auto !important;
+  position: static !important;
+  -webkit-box-sizing: content-box;
+  -moz-box-sizing: content-box;
+  box-sizing: content-box;
+  color: #eb15e2 !important; /* We put here pink to discover if any component is without color */
+  width: auto;
+  height: auto;
+  background: none;
+  float: none !important;
+  transition: none !important;
+}
+
+.walkme-css-reset-v2,
+.walkme-css-reset-v2 *:not(svg, svg *, .walkme-launcher-container, .walkme-launcher-container *) {
+
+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
+                                   <td class="ACA_TabRow_Line">
+                                            &nbsp;&nbsp;
+                                        </td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            <!--Login link-->
+                            
+                            <!--Report-->
+                            <div class="ACA_FRight">
+                                <div>
+                                    <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                                        <tbody><tr id="reportLink" style="display: none;">
+                                            <td class="ACA_TabRow_Line">
+                                                <a href="javascript:void(0);" onclick="showReports();" class="nav_more_arro ACA_Report_Arrow NotShowLoading" title="Report List">
+                                                    <span id="ctl00_HeaderNavigation_lblReports"></span>
+                                                    <span id="ctl00_HeaderNavigation_lblAdminReports" class="ACA_Body_Text ACA_Body_Text_FontSize" style="display:none;"></span>
+                                                    <img alt="Report List" src="/TABC/app_themes/Default/assets/caret_expanded.gif" style="border-width: 0px;">
+                                                </a>
+                                            </td>
+                                            <td class="ACA_TabRow_Line">
+                                                
+                                            </td>
+                                        </tr>
+                                    </tbody></table>
+                                </div>
+                                <div style="display: none; position: absolute; z-index: 10;">
+                                    <div id="reportList" class="ACA_Report_Menu ActionMenu_Link" onmouseover="onMouseOver();" onmouseout="onMouseOut();">
+                                    </div>
+                                </div>
+                            </div>
+                            <!--Report-->
+                            <!--Register link-->
+                            <div class="ACA_FRight">
+                                <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+                                    <tbody><tr>
+                                        <td class="ACA_TabRow_Line">
+                                            <a href="/TABC/CommunityView/account/new" id="ctl00_HeaderNavigation_btnRegister" onclick="validateSSOLogin(this);">
+                                                <span id="ctl00_HeaderNavigation_lblRegister" class="ACA_Body_Text ACA_Body_Text_FontSize">Register for an Account</span>
+                                            </a>
+                                        </td>
+                                        <td class="ACA_TabRow_Line">
+                                            <span id="ctl00_HeaderNavigation_lblSplit2">&nbsp; | &nbsp;</span>
+                                        </td>
+                                    </tr>
+                                </tbody></table>
+                            </div>
+                            <!--Register link-->
+                            <!--Announcement-->
+                            
+<div class="ACA_FRight">
+    <div>
+        <table role="presentation" border="0" cellspacing="0" cellpadding="0">
+            <tbody><tr>
+                <td class="ACA_TabRow_Line">
+                    <span class="ACA_FLeft"><a href="/TABC/Announcement/AnnouncementList.aspx" id="ctl00_HeaderNavigation_ucAnnBeforeLogin_A2">
+                        <span id="ctl00_HeaderNavigation_ucAnnBeforeLogin_lblAnnounementLink" class="ACA_Body_Text ACA_Body_Text_FontSize">Announcements</span></a></span><span class="ACA_FLeft" id="spanAnnouncementCount" style="display: none"><a href="/TABC/Announcement/AnnouncementList.aspx" id="ctl00_HeaderNavigation_ucAnnBeforeLogin_A3">(<span id="announcementCount"></span>)</a></span>
+                </td>
+                <td valign="top" class="ACA_TabRow_Line">
+                    <div id="divExpandAnnouncement" style="display: block;">
+                        <a id="A4" href="javascript:void(0)" onclick="OpenAnnouncementAuto(); return false;" class="nav_more_arrow NotShowLoading" title="Announcement List">
+                            <img alt="Announcement List" src="/TABC/app_themes/Default/assets/caret_expanded.gif"></a>
+                    </div>
+                </td>
+                <td class="ACA_TabRow_Line">
+                    <span id="ctl00_HeaderNavigation_ucAnnBeforeLogin_lblSplitAnnouncement">&nbsp; | &nbsp;</span>
+                </td>
+            </tr>
+        </tbody></table>
+    </div>
+    <div>
+        <div id="divAnnouncement" class="ACA_Anouncement_Popup_Window ACA_Report_Menu">
+            <div id="announcementId" class="ACA_Hide">
+            </div>
+            <div id="announcementContentFull" class="ACA_Hide">
+            </div>
+            <div id="announcementContentTitle" class="ACA_Hide">
+            </div>
+            <div id="announcementContentPart" class="ACA_Anouncement_Poupu_Window_Part_Height">
+            </div>
+            <div class="ACA_Anouncement_Poupu_Window_MarkAsRead">
+                <div id="closeMarkAsReadOfAnnouncementBtn" class="ACA_FRight">
+                    <a href="javascript:void(0);" onclick="MarkAsReadOfAnnouncement(); return false;" class="ACA_LinkButton NotShowLoading">
+                        Mark as Read</a></div>
+            </div>
+        </div>
+    </div>
+</div>
+                            </div>
+                    </td>
+                </tr>
+            </tbody></table>
+        </div>
+
+        <div class="ACA_BannerAndSearch">
+            <div class="ACA_NavBanner">
+                <span id="ctl00_HeaderNavigation_lblNavBanner" class="ACA_Page_Instruction ACA_Page_Instruction_FontSize"><p><font color="#ff0000" size="3"><strong>&nbsp; </strong></font></p></span>
+            </div>
+            
+<div id="gsContainer" class="gs_container">
+    <table role="presentation" class="gs_top_table" border="0" cellspacing="0" cellpadding="0">
+        <tbody><tr>
+            <td id="tdSpace">
+                &nbsp;
+            </td>
+            <td class="gs_border" style="width:16.5em">
+                <p>
+                    <input class="gs_search_box watermark" type="text" autocomplete="off" id="txtSearchCondition" title="Please enter a key word with more than 2 characters." aria-label="Search..." maxlength="200">
+                    
+                </p>
+            </td>
+            <td style="width:2px">
+            <span>&nbsp;</span>
+            </td>
+            <td class="gs_border gs_nowidth" style="width:18px;text-align:center;vertical-align:middle;">
+                <a id="btnSearch" class="gs_go NotShowLoading ButtonDisabled" title="Search" href_disabled="#" disabled="disabled">
+                    <img class="gs_go_img" alt="Search" src="/TABC/app_themes/Default/assets/gsearch_disabled.png" style="cursor: default; background: url(&quot;/TABC/app_themes/Default/assets/gsearch_disabled.png&quot;) no-repeat;">
+                </a>
+            </td>
+            <td class="gs_border_right gs_nowidth" style="width: 12px;height: 16px; text-align:center;vertical-align:middle;" id="tdSearchHistory">
+                <a id="btnSearchHistory" class="gs_history NotShowLoading" title="Search History" href="#">
+                    <img class="gs_history_img" alt="Search History" src="/TABC/app_themes/Default/assets/Caret_down_sml.gif">
+                </a>
+            </td>
+        </tr>
+    </tbody></table>
+</div>
+<div id="divHistoryList" class="gs_border gs_history_list" style="display: none; position: absolute; z-index: auto;"><div class="Header_h4" style="width:100%">Recent Searches:</div><div>

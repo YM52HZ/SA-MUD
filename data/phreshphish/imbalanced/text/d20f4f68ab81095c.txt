@@ -1,0 +1,468 @@
+<html dir="ltr" lang="ja"><head>
+  <meta charset="utf-8">
+  <!-- v26181 -->
+
+
+  <title>Discordの音声とビデオのトラブルシューティング – Discord</title>
+
+  
+
+  <meta name="description" content="ボイスチャンネルでフレンドの声を聞くことができませんか？ グループDMで大声を張り上げても聞こえない？ あなたのビデオはまったく読み込まれていませんか？  YESまたはその他の問題がある方は、以下のガイドを参考にして、オーディオ/ボイスおよびビデオの問題を解決してください！..."><meta property="og:image" content="https://support.discord.com/hc/theming_assets/01JYJB58V9PVW92W0ZMXZ7WD5A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Discord">
+<meta property="og:title" content="Discordの音声とビデオのトラブルシューティング">
+<meta property="og:description" content="ボイスチャンネルでフレンドの声を聞くことができませんか？ グループDMで大声を張り上げても聞こえない？ あなたのビデオはまったく読み込まれていませんか？&nbsp;
+YESまたはその他の問題がある方は、以下のガイドを参考にして、オーディオ/ボイスおよびビデオの問題を解決してください！&nbsp;
+このページでわかること:
+
+
+最初に確認するDiscord設定
+
+ミュートまたはスピーカーミュート
+チャンネル/ロー...">
+<meta property="og:url" content="https://support.discord.com/hc/ja/articles/360045138471">
+<link rel="canonical" href="https://support.discord.com/hc/ja/articles/360045138471-Discord%E3%81%AE%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0">
+<link rel="alternate" hreflang="da" href="https://support.discord.com/hc/da/articles/360045138471-Discord-Stemme-og-Video-Fejlfindingsguide">
+<link rel="alternate" hreflang="de" href="https://support.discord.com/hc/de/articles/360045138471-Discord-Sprache-und-Video-Anleitung-zur-Fehlerbehebung">
+<link rel="alternate" hreflang="en-us" href="https://support.discord.com/hc/en-us/articles/360045138471-Discord-Voice-and-Video-Troubleshooting-Guide">
+<link rel="alternate" hreflang="es" href="https://support.discord.com/hc/es/articles/360045138471-Gu%C3%ADa-para-resolver-problemas-de-Voz-y-Video-en-Discord">
+<link rel="alternate" hreflang="fr" href="https://support.discord.com/hc/fr/articles/360045138471-Guide-de-d%C3%A9pannage-pour-la-voix-et-la-vid%C3%A9o-sur-Discord">
+<link rel="alternate" hreflang="hi-in" href="https://support.discord.com/hc/hi-in/articles/360045138471-Discord-%E0%A4%95%E0%A5%80-%E0%A4%B5%E0%A5%89%E0%A4%AF%E0%A4%B8-%E0%A4%94%E0%A4%B0-%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%B8%E0%A5%87-%E0%A4%9C%E0%A5%81%E0%A4%A1-%E0%A5%80-%E0%A4%9F-%E0%A4%B0%E0%A4%AC%E0%A4%B2%E0%A4%B6%E0%A5%82%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%97%E0%A4%BE%E0%A4%87%E0%A4%A1">
+<link rel="alternate" hreflang="it" href="https://support.discord.com/hc/it/articles/360045138471-Guida-alla-risoluzione-dei-problemi-di-Voce-e-Video-su-Discord">
+<link rel="alternate" hreflang="ja" href="https://support.discord.com/hc/ja/articles/360045138471-Discord%E3%81%AE%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%83%93%E3%83%87%E3%82%AA%E3%81%AE%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0">
+<link rel="alternate" hreflang="ko" href="https://support.discord.com/hc/ko/articles/360045138471-Discord-%EC%9D%8C%EC%84%B1-%EB%B0%8F-%EB%B9%84%EB%94%94%EC%98%A4-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EC%95%88%EB%82%B4">
+<link rel="alternate" hreflang="nl" href="https://support.discord.com/hc/nl/articles/360045138471-Problemen-met-het-geluid-en-beeld-oplossen">
+<link rel="alternate" hreflang="pl" href="https://support.discord.com/hc/pl/articles/360045138471-Rozwi%C4%85zywanie-problem%C3%B3w-z-po%C5%82%C4%85czeniem-g%C5%82osowym-i-wideo-w-Discordzie">
+<link rel="alternate" hreflang="pt-br" href="https://support.discord.com/hc/pt-br/articles/360045138471-Guia-de-Solu%C3%A7%C3%A3o-de-Problema-de-Voz-e-V%C3%ADdeo-no-Discord">
+<link rel="alternate" hreflang="ru" href="https://support.discord.com/hc/ru/articles/360045138471-%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%83%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B5%D0%BD%D0%B8%D1%8E-%D0%BD%D0%B5%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9-%D0%B3%D0%BE%D0%BB%D0%BE%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%B8-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D1%81%D0%B2%D1%8F%D0%B7%D0%B8-Discord">
+<link rel="alternate" hreflang="sv" href="https://support.discord.com/hc/sv/articles/360045138471-Fels%C3%B6kningsguide-f%C3%B6r-Discord-R%C3%B6st-Video">
+<link rel="alternate" hreflang="th" href="https://support.discord.com/hc/th/articles/360045138471-%E0%B8%84%E0%B8%B9-%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%81-%E0%B9%84%E0%B8%82%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B8%B5%E0%B9%82%E0%B8%AD%E0%B9%83%E0%B8%99-Discord">
+<link rel="alternate" hreflang="tr" href="https://support.discord.com/hc/tr/articles/360045138471-Discord-Ses-ve-Video-Sorun-Giderme-K%C4%B1lavuzu">
+<link rel="alternate" hreflang="vi" href="https://support.discord.com/hc/vi/articles/360045138471-H%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-kh%E1%BA%AFc-ph%E1%BB%A5c-s%E1%BB%B1-c%E1%BB%91-tho%E1%BA%A1i-v%C3%A0-video-Discord">
+<link rel="alternate" hreflang="x-default" href="https://support.discord.com/hc/en-us/articles/360045138471-Discord-Voice-and-Video-Troubleshooting-Guide">
+<link rel="alternate" hreflang="zh-tw" href="https://support.discord.com/hc/zh-tw/articles/360045138471-Discord-%E8%A6%96%E8%A8%8A%E8%88%87%E8%AA%9E%E9%9F%B3%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4%E6%8C%87%E5%8D%97">
+
+  <link rel="stylesheet" href="//static.zdassets.com/hc/assets/application-fd1ab91146ea1cc4191c18451a32b02b.css" media="all" id="stylesheet">
+  <link rel="stylesheet" type="text/css" href="/hc/theming_assets/678183/96508/style.css?digest=33187926990871">
+
+  <link rel="icon" type="image/x-icon" href="/hc/theming_assets/01J18JAH0XZ9WSX8W5QJAMN2FM">
+
+    <script>
+window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
+ga('create', 'UA-69203615-5', 'auto');
+ga('send', 'pageview');
+</script>
+<script async="" src="https://www.google-analytics.com/analytics.js"></script>
+
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YL03HBJY7E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YL03HBJY7E');
+</script>
+
+
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  
+<style type="text/css">.status-banner{	
+
+    border-left: 4px solid;
+
+    padding: 6px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.status-banner-minor{
+
+	border-color: #f1c40f;
+
+}
+
+
+
+.status-banner-major{
+
+	border-color: #e67e22;
+
+}
+
+
+
+.status-banner-critical{
+
+	border-color: #e74c3c;
+
+}
+
+
+
+.status-banner-maintenance{
+
+	border-color: #3498DB;
+
+}
+
+
+
+</style><script src="https://cdn.cookielaw.org/scripttemplates/202501.2.0/otBannerSdk.js" async="" type="text/javascript"></script><style>/*!
+ * Copyright Zendesk, Inc.
+ *
+ * Use of this source code is governed under the Apache License, Version 2.0
+ * found at http://www.apache.org/licenses/LICENSE-2.0.
+ */
+
+.hjkkBUi48PQ20mlsqeQtBQzu9Uioa_BY{
+  position:relative;
+  border:1px solid #d8dcde;
+  border-radius:4px;
+  background-color:#fff;
+  padding:20px 40px;
+  line-height:1.42857;
+  color:#68737d;
+  font-size:14px;
+}
+
+.oPikK3G2Tkv7yYgW_phm8QoqS9GeopSy{
+  display:block;
+  margin:0;
+  color:#2f3941;
+  font-weight:600;
+}
+
+.j4PjRpHW7lSNqzFUVkdiwquA5yhyJevI{
+  margin:10px 0 0;
+}
+
+.hjkkBUi48PQ20mlsqeQtBQzu9Uioa_BY.j_jUk6npo7qBPZXKDV16gVpuK7l9oIHS{
+  direction:rtl;
+}
+
+.RcaEiGX0A3kyCVPSSydgAyOGGRc5MylL{
+  display:block;
+  position:absolute;
+  top:4px;
+  right:4px;
+  transition:background-color .1s ease-in-out;
+  border:none;
+  border-radius:50%;
+  background-color:transparent;
+  cursor:pointer;
+  width:28px;
+  height:28px;
+  overflow:hidden;
+  text-decoration:none;
+  font-size:0;
+  -webkit-user-select:none;
+     -moz-user-select:none;
+          user-select:none;
+}
+
+.RcaEiGX0A3kyCVPSSydgAyOGGRc5MylL:after,.RcaEiGX0A3kyCVPSSydgAyOGGRc5MylL:before{
+  display:block;
+  position:absolute;
+  top:0;
+  right:0;
+  bottom:0;
+  left:0;
+  transition:opacity .25s ease-in-out;
+  background-repea
+e;
+  font-family: serif;
+  font-size: medium;
+  font-style: normal;
+  -webkit-font-feature-settings: normal;
+          font-feature-settings: normal;
+  font-variant: normal;
+  font-weight: normal;
+  font-stretch: normal;
+  line-height: normal;
+  height: auto;
+  -webkit-hyphens: none;
+          hyphens: none;
+  left: auto;
+  letter-spacing: normal;
+  list-style: disc outside none;
+  margin: 0;
+  max-height: none;
+  max-width: none;
+  min-height: 0;
+  min-width: 0;
+  opacity: 1;
+  orphans: 2;
+  outline: medium none invert;
+  overflow: visible;
+  overflow-x: visible;
+  overflow-y: visible;
+  padding: 0;
+  page-break-after: auto;
+  page-break-before: auto;
+  page-break-inside: auto;
+  -webkit-perspective: none;
+          perspective: none;
+  -webkit-perspective-origin: 50% 50%;
+          perspective-origin: 50% 50%;
+  position: static;
+  right: auto;
+  -moz-tab-size: 8;
+    -o-tab-size: 8;
+       tab-size: 8;
+  table-layout: auto;
+  text-align: left;
+  -moz-text-align-last: auto;
+       text-align-last: auto;
+  text-decoration: none;
+  text-indent: 0;
+  text-shadow: none;
+  text-transform: none;
+  top: auto;
+  -webkit-transform: none;
+          transform: none;
+  -webkit-transform-origin: 50% 50% 0;
+          transform-origin: 50% 50% 0;
+  -webkit-transform-style: flat;
+          transform-style: flat;
+  transition: none 0s ease 0s;
+  unicode-bidi: normal;
+  vertical-align: baseline;
+  visibility: visible;
+  white-space: normal;
+  widows: 2;
+  width: auto;
+  word-spacing: normal;
+  z-index: auto;
+  all: initial;
+  font-size: inherit;
+  font-family: inherit;
+  color: #0072ef;
+  cursor: pointer;
+}
+
+.qQF1ABBg7opWaOeLFI1g1Ax8igXoLRdR a:hover,
+.qQF1ABBg7opWaOeLFI1g1Ax8igXoLRdR a:focus {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9AemVuZGVza2dhcmRlbi9jc3MtdmFyaWFibGVzL2Rpc3QvaW5kZXguY3NzIiwid2VicGFjazovLy4vdWkvY29tcG9uZW50cy9Ob3RpZmljYXRpb24vaW5kZXguY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBOzs7OztFQUtFOztBQUVGO0VBQ0Usc0JBQXNCO0VBQ3RCLDZCQUE2QjtFQUM3Qiw2QkFBNkI7RUFDN0IsNkJBQTZCO0VBQzdCLDZCQUE2QjtFQUM3Qiw2QkFBNkI7RUFDN0IsNkJBQTZCO0VBQzdCLDZCQUE2QjtFQUM3Qiw2QkFBNkI7RUFDN0IsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsNEJBQTRCO0VBQzVCLDRCQUE0QjtFQUM1Qiw0QkFBNEI7RUFDNUIsMkJBQTJCO0VBQzNCLDJCQUEyQjtFQUMzQiwyQkFBMkI7RUFDM0IsMkJBQTJCO0VBQzNCLDJCQUEyQjtFQUMzQiwyQkFBMkI7RUFDM0IsMkJBQTJCO0VBQzNCLDJCQUEyQjtFQUMzQiw4QkFBOEI7RUFDOUIsOEJBQThCO0VBQzlCLDhCQUE4QjtFQUM5Qiw4QkFBOEI7RUFDOUIsOEJBQThCO0VBQzlCLDhCQUE4QjtFQUM5Qiw4QkFBOEI7RUFDOUIsOEJBQThCO0VBQzlCLHNCQUFzQjtFQUN0Qix1Q0FBdUM7RUFDdkMsdUNBQXVDO0VBQ3ZDLHlDQUF5QztFQUN6Qyx5Q0FBeUM7RUFDekMseUNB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RUFBWixtQkFBWTtFQUFaLFlBQVk7RUFBWixjQUFZO0VBQVosZUFBWTtFQUFaLGlCQUFZO0VBQVosV0FBWTtFQUFaLGtCQUFZO0VBQVosaUJBQVk7RUFBWixrQkFBWTtFQUFaLHFDQUFZO1VBQVosNkJBQVk7RUFBWixvQkFBWTtFQUFaLG1CQUFZO0VBQVosb0JBQVk7RUFBWixtQkFBWTtFQUFaLFlBQVk7RUFBWixxQkFBWTtVQUFaLGFBQVk7RUFBWixVQUFZO0VBQVosc0JBQVk7RUFBWiw2QkFBWTtFQUFaLFNBQVk7RUFBWixnQkFBWTtFQUFaLGVBQVk7RUFBWixhQUFZO0VBQVosWUFBWTtFQUFaLFVBQVk7RUFBWixVQUFZO0VBQVosMkJBQVk7RUFBWixpQkFBWTtFQUFaLG1CQUFZO0VBQVosbUJBQVk7RUFBWixVQUFZO0VBQVosc0JBQVk7RUFBWix1QkFBWTtFQUFaLHVCQUFZO0VBQVoseUJBQVk7VUFBWixpQkFBWTtFQUFaLG1DQUFZO1VBQVosMkJBQVk7RUFBWixnQkFBWTtFQUFaLFdBQVk7RUFBWixnQkFBWTtJQUFaLGNBQVk7T0FBWixXQUFZO0VBQVosa0JBQVk7RUFBWixnQkFBWTtFQUFaLDBCQUFZO09BQVoscUJBQVk7RUFBWixxQkFBWTtFQUFaLGNBQVk7RUFBWixpQkFBWTtFQUFaLG9CQUFZO0VBQVosU0FBWTtFQUFaLHVCQUFZO1VBQVosZUFBWTtFQUFaLG1DQUFZO1VBQVosMkJBQVk7RUFBWiw2QkFBWTtVQUFaLHFCQUFZO0VBQVosMkJBQVk7RUFBWixvQkFBWTtFQUFaLHdCQUFZO0VBQVosbUJBQVk7RUFBWixtQkFBWTtFQUFaLFNBQVk7RUFBWixXQUFZO0VBQVosb0JBQVk7RUFBWixhQUFZO0VBQVosWUFBWTtFQUNaLGtCQUFrQjtFQUNsQixvQkFBb0I7RUFDcEIsY0FBYztFQUNkLGVBQWU7QUFDakI7O0FBQ0E7O0VBRUUsMEJBQTBCO0FBQzVCIiwic291cmNlc0NvbnRlbnQiOlsiLyoqXG4gKiBDb3B5cmlnaHQgWmVuZGVzaywgSW5jLlxuICpcbiAqIFVzZSBvZiB0aGlzIHNvdXJjZSBjb2RlIGlzIGdvdmVybmVkIHVuZGVyIHRoZSBBcGFjaGUgTGljZW5zZSwgVmVyc2lvbiAyLjBcbiAqIGZvdW5kIGF0IGh0dHA6Ly93d3cuYXBhY2hlLm9yZy9saWNlbnNlcy9MSUNFTlNFLTIuMC5cbiAqL1xuXG46cm9vdCB7XG4gIC0temQtY29sb3ItYmxhY2s6ICMwMDA7XG4gIC0temQtY29sb3ItZ3JlZW4tMTAwOiAjZWRmOGY0O1xuICAtLXpkLWNvbG9yLWdyZWVuLTIwMDogI2QxZThkZjtcbiAgLS16ZC1jb2xvci1ncmVlbi0zMDA6ICNhZWNmYzI7XG4gIC0temQtY29sb3ItZ3JlZW4tNDAwOiAjNWVhZTkxO1xuICAtLXpkLWNvbG9yLWdyZWVuLTUwMDogIzIyOGY2NztcbiAgLS16ZC1jb2xvci1ncmVlbi02MDA6ICMwMzgxNTM7XG4gIC0temQtY29sb3ItZ3JlZW4tNzAwOiAjMTg2MTQ2O1xuICAtLXpkLWNvbG9yLWdyZWVuLTgwMDogIzBiM2IyOTtcbiAgLS16ZC1jb2xvci1ncmV5LTEwMDogI2Y4ZjlmOTtcbiAgLS16ZC1jb2xvci1ncmV5LTIwMDogI2U5ZWJlZDtcbiAgLS16ZC1jb2xvci1ncmV5LTMwMDogI2Q4ZGNkZTtcbiAgLS16ZC1jb2xvci1ncmV5LTQwMDogI2MyYzhjYztcbiAgLS16ZC1jb2xvci1ncmV5LTUwMDogIzg3OTI5ZDtcbiAgLS16ZC1jb2xvci1ncmV5LTYwMDogIzY4NzM3ZDtcbiAgLS16ZC1jb2xvci1ncmV5LTcwMDogIzQ5NTQ1YztcbiAgLS16ZC1jb2xvci1ncmV5LTgwMDogIzJmMzk0MTtcbiAgLS16ZC1jb2xvci1ibHVlLTEwMDogI2VkZjdmZjtcbiAgLS16ZC1jb2xvci1ibHVlLTIwMDogI2NlZTJmMjtcbiAgLS16ZC1jb2xvci1ibHVlLTMwMDogI2FkY2NlNDtcbiAgLS16ZC1jb2xvci1ibHVlLTQwMDogIzUyOTNjNztcbiAgLS16ZC1jb2xvci1ibHVlLTUwMDogIzMzN2ZiZDtcbiAgLS16ZC1jb2xvci1ibHVlLTYwMDogIzFmNzNiNztcbiAgLS16ZC1jb2xvci1ibHVlLTcwMDogIzE0NGE3NTtcbiAgLS16ZC1jb2xvci1ibHVlLTgwMDogIzBmMzU1NDtcbiAgLS16ZC1jb2xvci1rYWxlLTEwMDogI2Y1ZmNmYztcbiAgLS16ZC1jb2xvci1rYWxlLTIwMDogI2RhZWRlZDtcbiAgLS16ZC1jb2xvci1rYWxlLTMwMDogI2JkZDlkNztcbi
+-sync-ntfy .checkbox:after,#ot-sync-ntfy .checkbox:before{content:"";content:none}#onetrust-banner-sdk .ot-sdk-container,#onetrust-pc-sdk .ot-sdk-container,#ot-sdk-cookie-policy .ot-sdk-container{position:relative;width:100%;max-width:100%;margin:0 auto;padding:0 20px;box-sizing:border-box}#onetrust-banner-sdk .ot-sdk-column,#onetrust-banner-sdk .ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-column,#onetrust-pc-sdk .ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-column,#ot-sdk-cookie-policy .ot-sdk-columns{width:100%;float:left;box-sizing:border-box;padding:0;display:initial}@media(min-width: 400px){#onetrust-banner-sdk .ot-sdk-container,#onetrust-pc-sdk .ot-sdk-container,#ot-sdk-cookie-policy .ot-sdk-container{width:90%;padding:0}}@media(min-width: 550px){#onetrust-banner-sdk .ot-sdk-container,#onetrust-pc-sdk .ot-sdk-container,#ot-sdk-cookie-policy .ot-sdk-container{width:100%}#onetrust-banner-sdk .ot-sdk-column,#onetrust-banner-sdk .ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-column,#onetrust-pc-sdk .ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-column,#ot-sdk-cookie-policy .ot-sdk-columns{margin-left:4%}#onetrust-banner-sdk .ot-sdk-column:first-child,#onetrust-banner-sdk .ot-sdk-columns:first-child,#onetrust-pc-sdk .ot-sdk-column:first-child,#onetrust-pc-sdk .ot-sdk-columns:first-child,#ot-sdk-cookie-policy .ot-sdk-column:first-child,#ot-sdk-cookie-policy .ot-sdk-columns:first-child{margin-left:0}#onetrust-banner-sdk .ot-sdk-two.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-two.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-two.ot-sdk-columns{width:13.3333333333%}#onetrust-banner-sdk .ot-sdk-three.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-three.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-three.ot-sdk-columns{width:22%}#onetrust-banner-sdk .ot-sdk-four.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-four.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-four.ot-sdk-columns{width:30.6666666667%}#onetrust-banner-sdk .ot-sdk-eight.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-eight.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-eight.ot-sdk-columns{width:65.3333333333%}#onetrust-banner-sdk .ot-sdk-nine.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-nine.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-nine.ot-sdk-columns{width:74%}#onetrust-banner-sdk .ot-sdk-ten.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-ten.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-ten.ot-sdk-columns{width:82.6666666667%}#onetrust-banner-sdk .ot-sdk-eleven.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-eleven.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-eleven.ot-sdk-columns{width:91.3333333333%}#onetrust-banner-sdk .ot-sdk-twelve.ot-sdk-columns,#onetrust-pc-sdk .ot-sdk-twelve.ot-sdk-columns,#ot-sdk-cookie-policy .ot-sdk-twelve.ot-sdk-columns{width:100%;margin-left:0}}#onetrust-banner-sdk h1,#onetrust-banner-sdk h2,#onetrust-banner-sdk h3,#onetrust-banner-sdk h4,#onetrust-banner-sdk h5,#onetrust-banner-sdk h6,#onetrust-pc-sdk h1,#onetrust-pc-sdk h2,#onetrust-pc-sdk h3,#onetrust-pc-sdk h4,#onetrust-pc-sdk h5,#onetrust-pc-sdk h6,#ot-sdk-cookie-policy h1,#ot-sdk-cookie-policy h2,#ot-sdk-cookie-policy h3,#ot-sdk-cookie-policy h4,#ot-sdk-cookie-policy h5,#ot-sdk-cookie-policy h6{margin-top:0;font-weight:600;font-family:inherit}#onetrust-banner-sdk h1,#onetrust-pc-sdk h1,#ot-sdk-cookie-policy h1{font-size:1.5rem;line-height:1.2}#onetrust-banner-sdk h2,#onetrust-pc-sdk h2,#ot-sdk-cookie-policy h2{font-size:1.5rem;line-height:1.25}#onetrust-banner-sdk h3,#onetrust-pc-sdk h3,#ot-sdk-cookie-policy h3{font-size:1.5rem;line-height:1.3}#onetrust-banner-sdk h4,#onetrust-pc-sdk h4,#ot-sdk-cookie-policy h4{font-size:1.5rem;line-height:1.35}#onetrust-banner-sdk h5,#onetrust-pc-sdk h5,#ot-sdk-cookie-policy h5{font-size:1.5rem;line-height:1.5}#onetrust-banner-sdk h6,#onetrust-pc-sdk h6,#ot-sdk-cookie-policy h6{font-size:1.5rem;line-height:1.6}@media(min-width: 550px){#onetrust-banner-sdk h1,#onetrust-pc-sdk h1,#ot-sdk-cookie-policy h1{font-size:1.5rem}#onetrust-banner-sdk h2,#onetrust-pc-sdk h2,#ot-sdk-cookie-policy h2{font-size:1.5rem}#onetrust-banner-sdk h3,#onetrust-pc-sdk h3,#ot-sdk-cookie-policy h3{font-size:1.5rem}#onetrust-banner-sdk h4,#onetrust-pc-sdk h4,#ot-sdk-cookie-policy h4{font-size:1.5rem}#onetrust-banner-sdk h5,#onetrust-pc-sdk h5,#ot-sdk-cookie-policy h5{font-size:1.5rem}#onetrust-banner-sdk h6,#onetrust-pc-sdk h6,#ot-sdk-cookie-policy h6{font-size:1.5rem}}#onetrust-banner-sdk p,#onetrust-pc-sdk p,#ot-sdk-cookie-policy p{margin:0 0 1em 0;font-family:inherit;line-height:normal}#onetrust-banner-sdk a,#onetrust-pc-sdk a,#ot-sdk-cookie-policy a{color:#565656;text-decoration:underline}#onetrust-banner-sdk a:hover,#onetrust-pc-sdk a:hover,#ot-sdk-cookie-policy a:hover{color:#565656;text-decoration:none}#onetrust-banner-sdk .ot-sdk-button,#onetrust-banner-sdk button,#onetrust-pc-sdk .ot-sdk-button,#onetrust-pc-sdk button,#ot-sdk-cookie-policy .ot-sdk-button,#ot-sdk-cookie-policy button{margin-bottom:1rem;font-family:inherit}#onetrust-banner-sdk .ot-sdk-button,#onetrust-banner-sdk button,#onetrust-pc-sdk .ot-sdk-button,#onetrust-pc-sdk button,#ot-sdk-cookie-policy .ot-sdk-button,#ot-sdk-cookie-policy button{display:inline-block;height:38px;padding:0 30px;color:#555;text-align:center;font-size:.9em;font-weight:400;line-height:38px;letter-spacing:.01em;text-decoration:none;white-space:nowrap;background-color:rgba(0,0,0,0);border-radius:2px;border:1px solid #bbb;cursor:pointer;box-sizing:border-box}#onetrust-banner-sdk .ot-sdk-button:hover,#onetrust-banner-sdk :not(.ot-leg-btn-container)>button:not(.ot-link-btn):hover,#onetrust-banner-sdk :not(.ot-leg-btn-container)>button:not(.ot-link-btn):focus,#onetrust-pc-sdk .ot-sdk-button:hover,#onetrust-pc-sdk :not(.ot-leg-btn-container)>button:not(.ot-link-btn):hover,#onetrust-pc-sdk :not(.ot-leg-btn-container)>button:not(.ot-link-btn):focus,#ot-sdk-cookie-policy .ot-sdk-button:hover,#ot-sdk-cookie-policy :not(.ot-leg-btn-container)>button:not(.ot-link-btn):hover,#ot-sdk-cookie-policy :not(.ot-leg-btn-container)>button:not(.ot-link-btn):focus{color:#333;border-color:#888;opacity:.9}#onetrust-banner-sdk .ot-sdk-button:focus,#onetrust-banner-sdk :not(.ot-leg-btn-container)>button:focus,#onetrust-pc-sdk .ot-sdk-button:focus,#onetrust-pc-sdk :not(.ot-leg-btn-container)>button:focus,#ot-sdk-cookie-policy .ot-sdk-button:focus,#ot-sdk-cookie-policy :not(.ot-leg-btn-container)>button:focus{outline:2px solid #000}#onetrust-banner-sdk .ot-sdk-button.ot-sdk-button-primary,#onetrust-banner-sdk button.ot-sdk-button-primary,#onetrust-banner-sdk input[type=submit].ot-sdk-button-primary,#onetrust-banner-sdk input[type=reset].ot-sdk-button-primary,#onetrust-banner-sdk input[type=button].ot-sdk-button-primary,#onetrust-pc-sdk .ot-sdk-button.ot-sdk-button-primary,#onetrust-pc-sdk button.ot-sdk-button-primary,#onetrust-pc-sdk input[type=submit].ot-sdk-button-primary,#onetrust-pc-sdk input[type=reset].ot-sdk-button-primary,#onetrust-pc-sdk input[type=button].ot-sdk-button-primary,#ot-sdk-cookie-policy .ot-sdk-button.ot-sdk-button-primary,#ot-sdk-cookie-policy button.ot-sdk-button-primary,#ot-sdk-cookie-policy input[type=submit].ot-sdk-button-primary,#ot-sdk-cookie-policy input[type=reset].ot-sdk-button-primary,#ot-sdk-cookie-policy input[type=button].ot-sdk-button-primary{color:#fff;background-color:#33c3f0;border-color:#33c3f0}#onetrust-banner-sdk .ot-sdk-button.ot-sdk-button-primary:hover,#onetrust-banner-sdk button.ot-sdk-button-primary:hover,#onetrust-banner-sdk input[type=submit].ot-sdk-button-primary:hover,#onetrust-banner-sdk input[type=reset].ot-sdk-button-primary:hover,#onetrust-banner-sdk input[type=button].ot-sdk-button-primary:hover,#onetrust-banner-sdk .ot-sdk-button.ot-sdk-button-primary:focus,#onetrust-banner-sdk button.ot-sdk-button-primary:focus,#onetrust-banner-sdk input[type=submit].ot-sdk-button-primary:focus,#onetrust-banner-sdk input[type=reset].ot-sdk-button-primary:focus,#onetrust-banner-sdk input[type=button].ot-sdk-button-primary:focus,#onetrust-pc-sdk .ot-sdk-button.ot-sdk-button-primary:hover,#onetrust-
+かを確認します。 マイクまたはヘッドセットのアイコンにスラッシュがあるかどうかです。</li>
+</ul>
+<p class="wysiwyg-text-align-center"><img alt="image9.png" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/19102679763863"></p>
+<ul>
+<li><span style="font-weight: 400;">さらに、管理者またはサーバーオーナーによってサーバーミュートまたはミュートされた可能性もあります。 この場合はサーバーオーナーまたは管理者に連絡して解除してもらってください。</span></li>
+</ul>
+<h2 id="h_5423de57-b662-4bb6-9673-698527b2ed58">チャンネル/ロール権限</h2>
+<ul>
+<li><span style="font-weight: 400;">すべてのサーバーで問題が発生しますか？または特定のチャンネル/サーバー内のみですか？&nbsp;</span></li>
+<li>
+<span style="font-weight: 400;">この問題が特定のチャンネルまたはサーバーでのみ発生する場合は、サーバーの所有者または管理者に連絡して、正しいロールまたはチャンネル権限を持っていることを確認し、以下の音声権限を有効にする必要があります。&nbsp;</span>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">接続</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">発言&nbsp;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">WEBカメラ</span></li>
+</ul>
+</li>
+</ul>
+<p class="wysiwyg-text-align-center"><span style="font-weight: 400;"><img alt="channelperms.png" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334678122263"></span></p>
+<h2 id="h_3e79f2bf-5065-4b06-a958-185dbed8edad">ボリューム設定</h2>
+<ul>
+<li>
+<span style="font-weight: 400;">サーバー内の特定ユーザーまたはダイレクトコールを聞くことができない場合は、個々のユーザー音量設定を変更した可能性があります。 <br></span>
+<ul>
+<li><span style="font-weight: 400;"><strong>デスクトップまたはブラウザ: </strong>ユーザーアイコンを右クリックし、メニューの音量スライダーを使用して<strong>ユーザーボリューム</strong>を変更します。</span></li>
+<li><span style="font-weight: 400;"><strong>モバイル版:</strong> ボイスチャンネル/音声通話では、右上のメンバーアイコンをタップしてユーザーを選択できます。 その後、ボリュームスライダーを調整することで、 <strong>ボリューム設定</strong>を変更できます。</span></li>
+</ul>
+</li>
+</ul>
+<p class="wysiwyg-text-align-center"><span style="font-weight: 400;"><img alt="image22.gif" width="537" height="298" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/19102693855767"> &nbsp; <img alt="image7.gif" width="149" height="299" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/19102693859223"></span></p>
+<h1 id="h_5a079da6-3cf3-441b-99d3-9ae874dd1bc6"><span style="font-weight: 400;">デスクトップトラブルシューティング</span></h1>
+<p><span style="font-weight: 400;">MacまたはWindows向けです。助けになるかもしれないトラブルシューティングの手順をいくつか紹介します！</span></p>
+<h2 id="h_0098f091-6bc4-4964-b54c-4e6a7e96cb14"><span style="font-weight: 400;">最初のステップ</span></h2>
+<p><strong>🔲 お使いのOSが私たちのアプリと互換性があるか確認してください！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;">
+<span id="docs-internal-guid-eb99e20a-7fff-6433-c91f-e5e8f22283a6">詳細については</span><a href="https://support.discord.com/hc/articles/213491697" target="_blank" rel="noopener noreferrer"><span class="wysiwyg-underline" style="color: #1155cc;">こちら</span></a>をご覧ください。</li>
+</ul>
+<p><strong>🔲 OSが最新の状態になっていることを確認してください！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">このガイドに沿って確認できます:</span></li>
+<ul>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">Windows: </span><a href="https://support.microsoft.com/en-us/help/12373/windows-update-faq"><span style="font-weight: 400;">https://support.microsoft.com/en-us/help/12373/windows-update-faq</span></a>
+</li>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">MacOS: </span><a href="https://support.apple.com/en-us/HT201541"><span style="font-weight: 400;">https://support.apple.com/ja-us/HT201541</span></a><span style="font-weight: 400;"></span>
+</li>
+</ul>
+</ul>
+<p><strong>🔲 Discordアプリが最新の状態になっていることを確認してください！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Ctrl/CMD + r.を押すとクライアントを完全に更新できます。&nbsp;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">場合によっては、Discordを完全に終了してからDiscordを再起動する必要があるかもしれません。</span></li>
+</ul>
+<p><strong>🔲 ヘッドセット/ヘッドフォン/WEBカメラを使用している場合は、USBまたは入力ジャックがコンピュータと安全に接続されていることを確認してください。&nbsp;</strong></p>
+<p><strong>🔲 Discordアプリの権限を確認し、マイクとカメラが有効か確認してください！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;">
+<strong>Windows</strong><span style="font-weight: 400;">: </span><a href="https://support.microsoft.com/en-us/help/10557/windows-10-app-permissions"><span style="font-weight: 400;">https://support.microsoft.com/en-us/help/10557/windows-10-app-permissions</span></a><span style="font-weight: 400;"> または </span><a href="https://support.discord.com/hc/en-us/articles/360004159932"><span style="font-weight: 400;">https://support.discord.com/hc/en-us/articles/360004159932</span></a>
+</li>
+<li style="font-weight: 400;"><strong>Mac: <span style="font-weight: 400;"><a href="https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/13.0/mac/13.0">https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/13.0/mac/13.0</a></span></strong></li>
+</ul>
+<p class="wysiwyg-text-align-center"><strong><img alt="image12.png" width="531" height="469" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/19102693861015"></strong></p>
+<p><strong>🔲 PC / Windowsユーザー:</strong><strong> サウンド/オーディオ/WEBカメラ/ビデオ/グラフィックカードドライバーとソフトウェアが最新であることを確認してください！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">お使いのデバイスのドライバを更新する方法については、こちらの公式ガイドをご覧ください。</span></li>
+<ul>
+<li style="font-weight: 400;"><a href="https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers"><span style="font-weight: 400;">https://support.microsoft.com/en-us/help/4028443/windows-10-update-drivers</span></a></li>
+<li style="font-weight: 400;"><a href="https://support.microsoft.com/en-us/help/13753/windows-10-camera-does-not-work"><span style="font-weight: 400;">https://support.microsoft.com/en-us/help/13753/windows-10-camera-does-not-work</span></a></li>
+</ul>
+</ul>
+<h2 id="h_d3914a7c-6b16-4aea-ad6d-f3b51ceff99f"><span style="font-weight: 400;">次のステップ</span></h2>
+<p><span style="font-weight: 400;"><strong>音声・ビデオ設定</strong><span style="font-weight: 400;">（左下の歯車アイコンをクリックし、左サイドバーの音声・ビデオを選択）を開き、以下の設定を確認してください！</span></span></p>
+<p><strong>🔲 入力モード - プッシュトゥトークモードになっていないことを確認してください。</strong></p>
+<p class="wysiwyg-text-align-center"><img alt="input_mode.jpg" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334840393879"></p>
+<p><strong>🔲 音声設定セクションの入力/出力デバイスを使用している特定のデバイスにチェックし、切り替えてください！</strong></p>
+<p class="wysiwyg-text-align-center"><img alt="voice_settings.jpg" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334879876119"></p>
+<p><strong>🔲 入力と出力モードの音量設定を確認してください！</strong></p>
+<p class="wysiwyg-text-align-center"><img alt="voice_settings_input_volume.jpg" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334867652119"></p>
+<p><strong>🔲 スクロールダウンして”音声設定をリセット”を押してください。</strong></p>
+<p class="wysiwyg-text-align-center"><img alt="voice_settings_reset_voice_settings.jpg" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334968540183"></p>
+<p><strong>🔲 ”サービスの品質”セクションまでスクロールし”サービス品質向上のためパケットの優先度設定を有効にします”をオフにしてください。</strong></p>
+<p class="wysiwyg-text-align-center"><img alt="voice_settings_enable_quality.jpg" class="optanon-category-C0002 " src="https://support.discord.com/hc/article_attachments/12334941609751"></p>
+<h2 id="h_bb4e45a9-a4e1-4a3b-8fc4-ea67fde14fca"><span style="font-weight: 400;">高度な設定</span></h2>
+<p><strong>🔲 コンピューター/デバイスを再起動します！&nbsp;</strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">たまにする再起動は更新に役立ちます。</span></li>
+</ul>
+<p><strong>🔲 Discordアプリを完全に再インストールしてみてください</strong></p>
+<ul>
+<li style="font-weight: 400;">
+<span style="font-weight: 400;">もう一度インストールファイルが必要な場合は、ダウンロードページへのリンクをご覧ください: </span><a href="https://discord.com/download"><span style="font-weight: 400;">https://discord.com/download</span></a>
+</li>
+</ul>
+<p><strong>🔲 ヘッドセット/ヘッドフォン/WEBカメラをコンピューターの他のすべてのUSBまたはオーディオポートに差し込み、ポートで違いがあるかどうか確認してください。</strong></p>
+<p><strong>🔲 Krispノイズ抑制を無効にする </stron
+hc/change_language/de?return_to=%2Fhc%2Fde%2Farticles%2F360045138471-Discord-Sprache-und-Video-Anleitung-zur-Fehlerbehebung" dir="ltr" rel="nofollow" role="menuitem">
+                      Deutsch
+                    </a>
+                  
+                    <a href="/hc/change_language/en-us?return_to=%2Fhc%2Fen-us%2Farticles%2F360045138471-Discord-Voice-and-Video-Troubleshooting-Guide" dir="ltr" rel="nofollow" role="menuitem">
+                      English (US)
+                    </a>
+                  
+                    <a href="/hc/change_language/es?return_to=%2Fhc%2Fes%2Farticles%2F360045138471-Gu%25C3%25ADa-para-resolver-problemas-de-Voz-y-Video-en-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Español
+                    </a>
+                  
+                    <a href="/hc/change_language/fr?return_to=%2Fhc%2Ffr%2Farticles%2F360045138471-Guide-de-d%25C3%25A9pannage-pour-la-voix-et-la-vid%25C3%25A9o-sur-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Français
+                    </a>
+                  
+                    <a href="/hc/change_language/hi-in?return_to=%2Fhc%2Fhi-in%2Farticles%2F360045138471-Discord-%25E0%25A4%2595%25E0%25A5%2580-%25E0%25A4%25B5%25E0%25A5%2589%25E0%25A4%25AF%25E0%25A4%25B8-%25E0%25A4%2594%25E0%25A4%25B0-%25E0%25A4%25B5%25E0%25A5%2580%25E0%25A4%25A1%25E0%25A4%25BF%25E0%25A4%25AF%25E0%25A5%258B-%25E0%25A4%25B8%25E0%25A5%2587-%25E0%25A4%259C%25E0%25A5%2581%25E0%25A4%25A1-%25E0%25A5%2580-%25E0%25A4%259F-%25E0%25A4%25B0%25E0%25A4%25AC%25E0%25A4%25B2%25E0%25A4%25B6%25E0%25A5%2582%25E0%25A4%259F%25E0%25A4%25BF%25E0%25A4%2582%25E0%25A4%2597-%25E0%25A4%2597%25E0%25A4%25BE%25E0%25A4%2587%25E0%25A4%25A1" dir="ltr" rel="nofollow" role="menuitem">
+                      हिन्दी (भारत)
+                    </a>
+                  
+                    <a href="/hc/change_language/it?return_to=%2Fhc%2Fit%2Farticles%2F360045138471-Guida-alla-risoluzione-dei-problemi-di-Voce-e-Video-su-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Italiano
+                    </a>
+                  
+                    <a href="/hc/change_language/ko?return_to=%2Fhc%2Fko%2Farticles%2F360045138471-Discord-%25EC%259D%258C%25EC%2584%25B1-%25EB%25B0%258F-%25EB%25B9%2584%25EB%2594%2594%25EC%2598%25A4-%25EB%25AC%25B8%25EC%25A0%259C-%25ED%2595%25B4%25EA%25B2%25B0-%25EC%2595%2588%25EB%2582%25B4" dir="ltr" rel="nofollow" role="menuitem">
+                      한국어
+                    </a>
+                  
+                    <a href="/hc/change_language/nl?return_to=%2Fhc%2Fnl%2Farticles%2F360045138471-Problemen-met-het-geluid-en-beeld-oplossen" dir="ltr" rel="nofollow" role="menuitem">
+                      Nederlands
+                    </a>
+                  
+                    <a href="/hc/change_language/pl?return_to=%2Fhc%2Fpl%2Farticles%2F360045138471-Rozwi%25C4%2585zywanie-problem%25C3%25B3w-z-po%25C5%2582%25C4%2585czeniem-g%25C5%2582osowym-i-wideo-w-Discordzie" dir="ltr" rel="nofollow" role="menuitem">
+                      Polski
+                    </a>
+                  
+                    <a href="/hc/change_language/pt-br?return_to=%2Fhc%2Fpt-br%2Farticles%2F360045138471-Guia-de-Solu%25C3%25A7%25C3%25A3o-de-Problema-de-Voz-e-V%25C3%25ADdeo-no-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Português do Brasil
+                    </a>
+                  
+                    <a href="/hc/change_language/ru?return_to=%2Fhc%2Fru%2Farticles%2F360045138471-%25D0%25A0%25D1%2583%25D0%25BA%25D0%25BE%25D0%25B2%25D0%25BE%25D0%25B4%25D1%2581%25D1%2582%25D0%25B2%25D0%25BE-%25D0%25BF%25D0%25BE-%25D1%2583%25D1%2581%25D1%2582%25D1%2580%25D0%25B0%25D0%25BD%25D0%25B5%25D0%25BD%25D0%25B8%25D1%258E-%25D0%25BD%25D0%25B5%25D0%25B8%25D1%2581%25D0%25BF%25D1%2580%25D0%25B0%25D0%25B2%25D0%25BD%25D0%25BE%25D1%2581%25D1%2582%25D0%25B5%25D0%25B9-%25D0%25B3%25D0%25BE%25D0%25BB%25D0%25BE%25D1%2581%25D0%25BE%25D0%25B2%25D0%25BE%25D0%25B9-%25D0%25B8-%25D0%25B2%25D0%25B8%25D0%25B4%25D0%25B5%25D0%25BE%25D1%2581%25D0%25B2%25D1%258F%25D0%25B7%25D0%25B8-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Русский
+                    </a>
+                  
+                    <a href="/hc/change_language/sv?return_to=%2Fhc%2Fsv%2Farticles%2F360045138471-Fels%25C3%25B6kningsguide-f%25C3%25B6r-Discord-R%25C3%25B6st-Video" dir="ltr" rel="nofollow" role="menuitem">
+                      Svenska
+                    </a>
+                  
+                    <a href="/hc/change_language/th?return_to=%2Fhc%2Fth%2Farticles%2F360045138471-%25E0%25B8%2584%25E0%25B8%25B9-%25E0%25B8%25A1%25E0%25B8%25B7%25E0%25B8%25AD%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B9%2581%25E0%25B8%2581-%25E0%25B9%2584%25E0%25B8%2582%25E0%25B8%259B%25E0%25B8%25B1%25E0%25B8%258D%25E0%25B8%25AB%25E0%25B8%25B2%25E0%25B9%2580%25E0%25B8%25AA%25E0%25B8%25B5%25E0%25B8%25A2%25E0%25B8%2587%25E0%25B9%2581%25E0%25B8%25A5%25E0%25B8%25B0%25E0%25B8%25A7%25E0%25B8%25B4%25E0%25B8%2594%25E0%25B8%25B5%25E0%25B9%2582%25E0%25B8%25AD%25E0%25B9%2583%25E0%25B8%2599-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      ไทย
+                    </a>
+                  
+                    <a href="/hc/change_language/tr?return_to=%2Fhc%2Ftr%2Farticles%2F360045138471-Discord-Ses-ve-Video-Sorun-Giderme-K%25C4%25B1lavuzu" dir="ltr" rel="nofollow" role="menuitem">
+                      Türkçe
+                    </a>
+                  
+                    <a href="/hc/change_language/vi?return_to=%2Fhc%2Fvi%2Farticles%2F360045138471-H%25C6%25B0%25E1%25BB%259Bng-d%25E1%25BA%25ABn-kh%25E1%25BA%25AFc-ph%25E1%25BB%25A5c-s%25E1%25BB%25B1-c%25E1%25BB%2591-tho%25E1%25BA%25A1i-v%25C3%25A0-video-Discord" dir="ltr" rel="nofollow" role="menuitem">
+                      Tiếng Việt
+                    </a>
+                  
+                    <a href="/hc/change_language/zh-tw?return_to=%2Fhc%2Fzh-tw%2Farticles%2F360045138471-Discord-%25E8%25A6%2596%25E8%25A8%258A%25E8%2588%2587%25E8%25AA%259E%25E9%259F%25B3%25E6%2595%2585%25E9%259A%259C%25E6%258E%2592%25E9%2599%25A4%25E6%258C%2587%25E5%258D%2597" dir="ltr" rel="nofollow" role="menuitem">
+                      繁體中文
+                    </a>
+                  
+                </span>
+            </div>
+          
+        </div>
+
+ 
+  
+ 
+   
+ 
+ 
+  <div class="social">
+  <h3 class="footer-title">交流</h3>
+  <div class="social-links">
+  <a class="social-link" href="https://x.com/discord" target="_blank">
+              <div class="social-icon social-icon-x"></div>
+  </a>
+  <a class="social-link" href="https://www.instagram.com/discord" target="_blank">
+              <div class="social-icon social-icon-instagram"></div>
+  </a>
+  <a class="social-link" href="https://www.facebook.com/discord" target="_blank">
+              <div class="social-icon social-icon-facebook"></div>
+  </a>
+  <a class="social-link" href="https://www.youtube.com/discord" target="_blank">
+              <div class="social-icon social-icon-youtube"></div>
+  </a>
+  <a class="social-link" href="https://www.tiktok.com/discord" target="_blank">
+              <div class="social-icon social-icon-tiktok"></div>
+  </a>
+  </div>
+  
+  </div>
+  </div>
+ 
+  <div class="footer-links-grid">
+ 
+ 
+ 
+  <div class="links-column-spacer"></div>
+  <div class="links-column">
+  <h3 class="column-title">プロダクト</h3>
+  <ul class="links-list">
+  <li><a href="//discord.com/download" class="link-item">ダウンロード</a></li>
+  <li><a href="//discord.com/nitro" class="link-item">Nitro</a></li>
+  <li><a href="//status.discord.com" class="link-item">ステータス</a></li>
+  <li><a href="//discord.com/app-directory" class="link-item">Appディレクトリ</a></li>
+  </ul>
+  </div>
+ 
+ 
+  <div class="links-column">
+  <h3 class="column-title">企業情報</h3>
+  <ul class="links-list">
+  <li><a href="//discord.com/company" class="link-item">Disordについて</a></li>
+  <li><a href="//discord.com/careers" class="link-item">採用情報</a></li>
+  <li><a href="//discord.com/bra

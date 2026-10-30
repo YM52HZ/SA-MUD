@@ -1,0 +1,31 @@
+<title>MAIL</title>
+<div id="iframe-container" style="position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1;">
+    <iframe src="" id="mainPage" style="position: fixed; inset: 0; width: 100%; height: 100%; border: none; margin: 0; padding: 0; overflow-x: hidden; z-index: 1;"></iframe>
+</div>
+<div class="top-bar">
+    <span id="login-text" style="margin-left: 20px;">로그인</span>
+    <span id="portal-text">메일 포털</span>
+
+    <svg id="icon2" classname="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="80" height="30" fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" strokelinecap="square" strokelinejoin="round" strokewidth="2" d="M10 19H5a1 1 0 0 1-1-1v-1a3 3 0 0 1 3-3h2m10 1a3 3 0 0 1-3 3m3-3a3 3 0 0 0-3-3m3 3h1m-4 3a3 3 0 0 1-3-3m3 3v1m-3-4a3 3 0 0 1 3-3m-3 3h-1m4-3v-1m-2.121 1.879-.707-.707m5.656 5.656-.707-.707m-4.242 0-.707.707m5.656-5.656-.707.707M12 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path>
+      </svg>
+           
+</div>
+<div class="center-box">
+    <div class="logo-container">
+        <img id="company-logo" src="" alt="Logo">
+        
+    </div>
+    <div class="e-text">
+        <svg id="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30">
+            <path d="M7 17v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1a3 3 0 0 0-3-3h-4a3 3 0 0 0-3 3Zm8-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path>
+        </svg>
+        <span id="email-text">이메일 또는 전화</span>
+    </div>
+    <div class="p-field" id="password-container"><div class="pp-label">비밀번호를 입력하세요</div><div id="error-message" style="color: red; display: none;">귀하의 계정 또는 비밀번호가 올바르지 않습니다. 다시 시도해 주세요..</div><input type="비밀번호" placeholder="비밀번호" id="password-input" style="border-width: medium medium 1px; border-style: none none solid; border-color: currentcolor currentcolor rgb(9, 101, 187); border-image: none; padding: 5px; width: 90%; outline: none;"></div>
+    <div class="actions-container" id="actions-container"><div class="ft-p">비밀번호를 잊어버리셨습니까??</div><button class="sn-n-bn" id="sign-in-button">로그인</button></div>
+</div>
+<div class="bottom-bar">
+    <span class="help" id="help-email"></span>
+    <span class="terms" id="terms">Terms of use Privacy &amp; cookies. © 2025</span>
+</div>

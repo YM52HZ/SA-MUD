@@ -1,0 +1,13 @@
+<title>Sign into ACCAP IT Ticketing System by - SolarWinds Service Desk</title>
+<script src="https://assets.samanage.com/720f07a43b8e043efe06e84c48bf5c51c8a43453/assets/jquery_lib/index-542ca3da28ce0f4773794ccc1782624b6773a7f823974a4678c82fdab623a2ef.js" nonce=""></script>
+<script src="https://assets.samanage.com/720f07a43b8e043efe06e84c48bf5c51c8a43453/assets/i18n/locale_indexes/en/index-20070fdd236788f982fd2396a2adbefe5a68455be5c7b9afdf2a096f1cb77065.js" nonce=""></script>
+<form id="login_form" action="/login" accept-charset="UTF-8" method="post">
+<input type="hidden" name="authenticity_token" value="h8sRJcyUNfsckc6ZDmgGCCcYYpEN+NjYP2FuuIcLeeK2M3fnNNK+5wjLHQ15yJZ3Pu2US+xmQP6/Ngzer1/ONg==" autocomplete="off">
+<input type="text" name="login" id="login" value="" class="text select-first-element line_color" placeholder="Email">
+<input type="password" name="password" id="password" class="text line_color" autocomplete="off" placeholder="Password">
+<input type="hidden" name="last_visited_url" id="last_visited_url" autocomplete="off">
+<input type="submit" name="commit" value="Sign in" class="new_button_transparent fillin_form_button" style="background-color: #F99D1D; color: #FFF;" id="form_button" data-disable-with="Logging in...">
+<a class="new_password" href="/password/new">Forgot your password</a>
+<a target="_self" href="/portal_signup/new">Sign up to submit and track your service requests</a>
+<a target="blank" href="https://www.solarwinds.com/legal/legal-documents">Terms of Service</a>
+<img alt="SaaS IT Service Desk | IT Asset Management | SolarWinds" src="https://assets.samanage.com/720f07a43b8e043efe06e84c48bf5c51c8a43453/assets/embed/layout/SolarWinds_ServiceDesk-d0184f2a87868437aa514cb5fda73d72f2e4b2e94986da88aabce7fefe3d0074.png">

@@ -1,0 +1,19 @@
+<title>Box | Login</title>
+<form id="login-form" name="login-form" method="POST" action="/login?redirect_url=%2Ffolder%2F0">
+<input type="hidden" name="g-recaptcha-response" value="">
+<label class="form-field">
+<span>Email Address</span>
+<input id="login-email" type="text" name="login" class="inp-full-width" pattern="^([^@]+@.+\.\w+|[\w_]+)$" value="" required="" placeholder="Enter Your Email" title="Enter Your Email" autocomplete="username" autofocus="">
+</label>
+<div class="form-buttons">
+<button id="login-submit" type="submit" class="btn btn-primary btn-full-width"> Next</button>
+</div>
+<input type="hidden" name="request_token" value="7e9dbabf4dda6a470a9a955cf59072744a657d341c8a4882289ee0c66360a646">
+<input type="hidden" name="redirect_url" value="/folder/0">
+<input type="hidden" name="login_page_source" value="email-login">
+<div class="login-other-choices">
+<a id="reset-password-login" href="/login/reset?redirect_url=%2Ffolder%2F0">Reset Password</a>
+</div>
+</form>
+<a href="/legal_text/privacy_policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+<a href="/legal_text/tos" target="_blank" rel="noopener noreferrer">Terms</a>

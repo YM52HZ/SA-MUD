@@ -1,0 +1,203 @@
+<html lang="it"><head prefix="og: http://ogp.me/ns# cms: http://ogp.me/ns/cms#"><style type="text/css" id="__clerk-global-default-css">.clerk-omnisearch-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 999999999999; margin: 0; padding: 0; background-color: rgba(31, 40, 45, 30%); } .clerk-omnisearch-hidden { display: none; } .clerk-omnisearch-css-reset-html { overflow: hidden; font-size: unset; font-family: unset; line-height: 1.5; fill: unset; color: unset; letter-spacing: unset; background-color: unset; } .clerk-omnisearch-css-reset-body { overflow: hidden; }
+.clerk-instant-search-visible { display: block; } .clerk-instant-search-hidden { display: none; }</style>
+        <script type="text/javascript" async="" src="https://cdn.clerk.io/clerk.js"></script><script async="" src=""></script><script>
+    var LOCALE = 'it\u002DIT';
+    var BASE_URL = 'https\u003A\u002F\u002Fbuffetti.it\u002F';
+    var require = {
+        'baseUrl': 'https\u003A\u002F\u002Fbuffetti.it\u002Fstatic\u002Fversion1753712671\u002Ffrontend\u002FBuffetti\u002Fbuffetti_update\u002Fit_IT'
+    };</script>        <meta charset="utf-8">
+<meta name="title" content="Buffetti Negozi">
+<meta name="robots" content="INDEX,FOLLOW">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Buffetti Negozi</title>
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/mage/calendar.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/css/styles-m.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/css/videojs/video-js.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Amasty_Base/vendor/slick/amslick.min.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Amasty_Label/vendor/tooltipster/css/tooltipster.min.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Amasty_ShopbyBase/css/swiper.min.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Amasty_Storelocator/vendor/chosen/chosen.min.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Clerk_Clerk/css/powerstep.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Buffetti_FloatingLabels/css/source/floating_labels.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/IPlusService_XPay/css/nexi-xpay.css">
+<link rel="stylesheet" type="text/css" media="all" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Nwdthemes_Revslider/public/assets/css/rs6.min.css">
+<link rel="stylesheet" type="text/css" media="screen and (min-width: 768px)" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/css/styles-l.css">
+<link rel="stylesheet" type="text/css" media="print" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/css/print.css">
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/requirejs/require.js"></script>
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/mage/requirejs/mixins.js"></script>
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/requirejs-config.js"></script>
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/js/buffetti_evo.js"></script>
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/js/menu_update.js"></script>
+<script type="text/javascript" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/IPlusService_XPay/js/pagodil-sticker.min.js"></script>
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/opensans/light/opensans-300.woff2">
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/opensans/regular/opensans-400.woff2">
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/opensans/semibold/opensans-600.woff2">
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/opensans/bold/opensans-700.woff2">
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/Luma-Icons.woff2">
+<link rel="preload" as="font" crossorigin="anonymous" href="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/fonts/ubuntu/ubuntu-regular-webfont.woff2">
+<link rel="icon" type="image/x-icon" href="https://buffetti.it/media/favicon/default/favicon_buffetti.png">
+<link rel="shortcut icon" type="image/x-icon" href="https://buffetti.it/media/favicon/default/favicon_buffetti.png">
+<meta name="google-site-verification" content="UuX-l0HHUGyS1iU69ubkXo-qdydT2FNY9e7fOea1F7U">
+<script type="text/javascript" src="https://contattaim01.buffetti.it/webchat/ec.js" defer=""></script>
+<style>#ellyChatFade {display:none}</style>
+            <script>
+        window.dataLayer = window.dataLayer || [];
+    </script>
+            <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'';f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KP9NKKX');</script>
+<!-- End Google Tag Manager -->    <!-- BEGIN GOOGLE ANALYTICS CODE -->
+
+<!-- END GOOGLE ANALYTICS CODE -->
+    
+
+<meta name="generator" content="Powered by Slider Revolution 6.5.3.3 - responsive, Mobile-Friendly Slider Plugin with comfortable drag and drop interface.">
+<script type="text/javascript">define("setREVStartSize",function(){return function(t){window.RSIW=void 0===window.RSIW?window.innerWidth:window.RSIW,window.RSIH=void 0===window.RSIH?window.innerHeight:window.RSIH;try{var h=0===(h=document.getElementById(t.c).parentNode.offsetWidth)||isNaN(h)?window.RSIW:h;if(t.tabw=void 0===t.tabw?0:parseInt(t.tabw),t.thumbw=void 0===t.thumbw?0:parseInt(t.thumbw),t.tabh=void 0===t.tabh?0:parseInt(t.tabh),t.thumbh=void 0===t.thumbh?0:parseInt(t.thumbh),t.tabhide=void 0===t.tabhide?0:parseInt(t.tabhide),t.thumbhide=void 0===t.thumbhide?0:parseInt(t.thumbhide),t.mh=void 0===t.mh||""==t.mh||"auto"===t.mh?0:parseInt(t.mh,0),"fullscreen"===t.layout||"fullscreen"===t.l)w=Math.max(t.mh,window.RSIH);else{for(var e in t.gw=Array.isArray(t.gw)?t.gw:[t.gw],t.rl)void 0!==t.gw[e]&&0!==t.gw[e]||(t.gw[e]=t.gw[e-1]);for(var e in t.gh=void 0===t.el||""===t.el||Array.isArray(t.el)&&0==t.el.length?t.gh:t.el,t.gh=Array.isArray(t.gh)?t.gh:[t.gh],t.rl)void 0!==t.gh[e]&&0!==t.gh[e]||(t.gh[e]=t.gh[e-1]);var i,n=new Arra
+pt type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms~onsite-triggering.a0610b105af1b47a7837.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/default~in_app_forms~signup_forms.96da29f4b41c7d3cd805.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/signup_forms.4eec74e77101c1133e47.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/post_identification_sync.728c0b9a366122abe3fb.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/vendors~event_adapter~onsite-back-in-stock~Render~ClientStore~.3107525c2fe4964fa98b.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/event_adapter.13fa06b87e2e941b0873.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~reviews~event_adapter~telemetry~onsite-triggering~customerHubRoot~renderFavoritesButton~renderFavoritesIconButton~renderFaqWidget.c4a654aeb90c3b558d39.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/vendors~in_app_forms~signup_forms~client_identity~event_adapter~telemetry~onsite-triggering.85cbecdc7a9f7411cca5.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/telemetry.8385cfb4899cdc877bcf.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/knockout/template/loader" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/knockout/template/loader.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/logger" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/logger.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/entry-factory" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/entry-factory.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/console-output-handler" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/console-output-handler.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/formatter" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/formatter.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/message-pool" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/message-pool.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/levels-pool" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/levels-pool.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/logger-utils" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/logger-utils.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/view/utils/dom-observer" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/view/utils/dom-observer.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/view/utils/bindings" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/view/utils/bindings.js"></script><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="moment" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/js/vendor/moment.js"></script><style id="kl-custom-fonts">
+@import 'https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900&family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap';
+
+@font-face {
+        font-family: 'Poppins-Klaviyo-Hosted'; 
+        src: url(https://static.klaviyo.com/onsite/hosted-fonts/Poppins/latin/poppins_latin_italic_400.woff2);
+        font-weight: 400;
+        font-style: italic;
+        font-display: swap;
+      }
+@font-face {
+        font-family: 'Poppins-Klaviyo-Hosted'; 
+        src: url(https://static.klaviyo.com/onsite/hosted-fonts/Poppins/latin/poppins_latin_italic_700.woff2);
+        font-weight: 700;
+        font-style: italic;
+        font-display: swap;
+      }
+@font-face {
+        font-family: 'Poppins-Klaviyo-Hosted'; 
+        src: url(https://static.klaviyo.com/onsite/hosted-fonts/Poppins/latin/poppins_latin_regular_400_2.woff2);
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+@font-face {
+        font-family: 'Poppins-Klaviyo-Hosted'; 
+        src: url(https://static.klaviyo.com/onsite/hosted-fonts/Poppins/latin/poppins_latin_regular_700.woff2);
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+</style><script type="text/javascript" charset="utf-8" async="" data-requirecontext="_" data-requiremodule="Magento_Ui/js/lib/logger/entry" src="https://buffetti.it/static/version1753712671/frontend/Buffetti/buffetti_update/it_IT/Magento_Ui/js/lib/logger/entry.js"></script><link rel="stylesheet" type="text/css" href="https://static.klaviyo.com/onsite/js/532.7c036d5c8a2162b1a523.css" crossorigin="anonymous"><style id="_goober"> .go3176171171{color:#000000;line-height:normal;}.go3176171171 p{margin:0px;}.go3176171171 span{display:inline;}.go3176171171 ol,.go3176171171  ul{padding:0 0 0 48px;margin:0;}.go3176171171 ul{list-style-type:disc;}.go3176171171 li{line-height:18px;}.go3176171171 a{color:#0066cc;text-decoration:underline;border-bottom:none;}.go3336196239{margin-top:env(safe-area-inset-top);margin-bottom:env(safe-area-inset-bottom);margin-left:env(safe-area-inset-left);margin-right:env(safe-area-inset-right);}.go1958810340{margin-top:47px;margin-bottom:34px;margin-left:0px;margin-right:0px;}.go1596356512 > div{padding-bottom:8px;padding-top:8px;}.go681896951{cursor:pointer;}.go681896951 *{cursor:pointer;}.go2324193863.go2324193863.go2324193863:focus-visible{outline-width:2px;outline-style:auto;outline-color:#1C65AD;outline-offset:0;}.go1102772938.go1102772938.go1102772938 [data-testid='form-row']{margin-bottom:calc((1 - 1) * 1%);}.go1272136950.go1272136950.go1272136950::before{content:'';background-color:rgba(20, 20, 20, 0.5);height:100%;width:100%;left:0;top:0;bottom:0;right:0;position:fixed;z-index:90000;opacity:1;}.go718722555.go718722555.go718722555::before{content:'';height:100%;background-color:rgba(255,255,255,0);top:-50%;width:100%;position:absolute;}</s
+\/\/buffetti.it\/customer\/account\/create\/","customerForgotPasswordUrl":"https:\/\/buffetti.it\/customer\/account\/forgotpassword\/","baseUrl":"https:\/\/buffetti.it\/","customerLoginUrl":"https:\/\/buffetti.it\/customer\/ajax\/login\/"}</script>    <!-- ko template: getTemplate() --><!-- /ko -->
+        
+</div>
+
+
+
+
+<div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><div style="width: 100%; background: #006BAC; color: white; padding: 40px 20px; text-align: center;">
+    <h1 style="font-size: 36px; font-weight: bold; margin: 0;">Trova il tuo Negozio Buffetti</h1>
+    <p style="font-size: 18px; margin: 10px 0 0;">Scopri i negozi Buffetti più vicini a te con il nostro pratico Store Locator.</p>
+</div>
+
+<div style="width: 100%; max-width: 1200px; margin: 0 auto; padding: 20px; text-align: center;">
+    <iframe src="https://www.google.com/maps/d/embed?mid=13GaAsNV01vfP6ad5kWteFbuJWMq9hSM&amp;ehbc=2E312F" width="100%" height="600" style="border: 0; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); border-radius: 10px;">
+    </iframe>
+</div>
+
+<div style="text-align: center; margin: 20px auto;">
+    <p style="font-size: 18px; color: #333;">Non hai trovato quello che cerchi? <a href="/contatti" style="color: #006BAC; text-decoration: underline;">Contattaci</a> per ricevere supporto!</p>
+</div>
+
+<div style="max-width: 800px; margin: 20px auto; text-align: center; color: #666; font-size: 16px;">
+    <p>Puoi interagire con la mappa qui sotto per trovare i negozi Buffetti vicino a te. Usa lo zoom per esplorare le aree oppure clicca sui pin per avere maggiori dettagli.</p>
+</div>
+
+<style>
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+iframe {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@media (max-width: 768px) {
+    iframe {
+        height: 400px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+</style>
+</div></div></div></main><footer class="page-footer"><div class="footer-to-top"><a class="to-top" style="cursor: pointer">Torna all’inizio</a>
+
+<script>
+    require(['jquery', 'domReady!'], function ($) {
+        $('.to-top').on('click touch', function (e) {
+            $('body,html').animate({scrollTop: 0}, 500);
+            return false;
+        })
+    })
+</script>
+</div><div class="footer content"><div class="block newsletter">
+    <div class="block-content">
+        <div class="subtitle">
+            <style>#html-body [data-pb-style=FATLO12]{justify-content:flex-start;display:flex;flex-direction:column;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=EF2AEPM]{text-align:center}</style><div data-content-type="row" data-appearance="contained" data-element="main"><div data-enable-parallax="0" data-parallax-speed="0.5" data-background-images="{}" data-background-type="image" data-video-loop="true" data-video-play-only-visible="true" data-video-lazy-load="true" data-video-fallback-src="" data-element="inner" data-pb-style="FATLO12"><div data-content-type="text" data-appearance="default" data-element="main" data-pb-style="EF2AEPM"><h3>Per te subito un codice sconto del 10% su tutto il carrello</h3><p>Iscriviti alla newsletter per rimanere sempre aggiornato su promozioni e novità</p></div></div></div>        </div>
+        <div class="content">
+            <form class="form subscribe" novalidate="" action="https://buffetti.it/newsletter/subscriber/new/" method="post" id="newsletter-validate-detail">
+                <div class="field newsletter">
+                    <div class="control">
+                        <label for="newsletter">
+                            <span class="label">
+                                Iscriviti alla nostra Newsletter:                            </span>
+                            <input name="email" type="email" id="newsletter" placeholder="Inserisci email" data-validate="{required:true, 'validate-email':true}">
+                        </label>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="action subscribe primary" title="Iscriviti" type="submit" aria-label="Subscribe">
+                        <span>Iscriviti</span>
+                    </button>
+                </div>
+            
+    <div class="amgdpr-checkbox field choice gdpr required" data-role="amasty-gdpr-consent" data-amgdpr-content-from="subscription">
+                                <input type="hidden" name="amgdpr_agreement[privacy_checkbox]" value="0">
+            <input type="checkbox" name="amgdpr_agreement[privacy_checkbox]" title="Privacy Checkbox" value="1" id="amprivacy-checkbox-688a4eb364371" class="amgdpr-checkbox" data-consent-id="1" required="" data-validate="{required:true}">
+            <label for="amprivacy-checkbox-688a4eb364371" class="label amgdpr-label">
+                <span class="amgdpr-text">
+                    <span class="required-label" style="color: #7C7C7C;">OBBLIGATORIO - </span>Ho letto e accetto i <a href="#">Termini di servizio</a>, confermo la correttezza dei miei dati personali sopra riportati e dichiaro di aver letto, compreso e accettato l'<a href="/privacy-policy-buffetti">informativa privacy</a>                </span>
+            </label>
+            </div>
+
+<input type="hidden" name="am-gdpr-checkboxes-from" value="subscription">
+<div class="field-recaptcha" id="recaptcha-caa20ac351216e6f76edced1efe7c61fff5f4796-container" data-bind="scope:'recaptcha-caa20ac351216e6f76edced1efe7c61fff5f4796'">
+    <!-- ko template: getTemplate() --><!-- /ko -->
+</div></form>
+            <div class="social-container">
+                <style>#html-body [data-pb-style=A2XP9W7],#html-body [data-pb-style=EGKIRIS]{background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}#html-body [data-pb-style=EGKIRIS]{justify-content:flex-start;display:flex;flex-direction:column}#html-body [data-pb-style=A2XP9W7]{align-self:stretch}#html-body [data-pb-style=KLXJGPK]{display:flex;width:100%}#html-body [data-pb-style=JVIUJU7],#html-body [data-pb-style=LS6STKG],#html-body [data-pb-style=O4M6KKP]{justify-content:flex-start;display:flex;flex-direction:column;background-color:#003d66;background-position:left top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll;width:33.3333%;align-self:stretch}#html-body [data-pb-style=EUORFLA]{border-style:none}#html-body [data-pb-style=IXHKF3N],#html-body [data-pb-style=TV47KIG]{max-width:100%;height:auto}#html-body [data-pb-style=UJSUA6O]{border-style:none}#html-body [data-pb-style=F32EOGK],#html-body [data-pb-style=KQJ70YT]{max-width:100%;height:auto}#html-body [data-pb-style=X17RFPA]{border-style:none}#html-body [data-pb-style=U55CXJW],#html-body [data-pb-style=UOGQ270]{max-width:100%;height:auto}@media only screen and (max-width: 768px) { #html-body [data-pb-style=EUORFLA],#html-body [data-pb-style=UJSUA6O],#html-body [data-pb-style=X17RFPA]{border-style:none} }</style><div data-content-type="row" data-appearance="contained" data-element="main"><div data-enable-parallax="0" data-parallax-speed="0.5" data-background-images="{}" data-background-type="image" data-video-loop="true" data-video-play-only-visible="true" data-video-lazy-load="true" data-video-fallback-src="" data-element="inner" data-pb-style="EGKIRIS"><div class="pagebuilder-column-group" data-background-images="{}" data-content-type="column-group" data-appearance="default" data-grid-size="12" data-element="main" data-pb-style="A2XP9W7"><div class="pagebuilder-column-line" data-content-type="column-line" data-element="main" data-pb-style="KLXJGPK"><div class="pagebuilder-column" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="O4M6KKP"><figure data-content-type="image" data-appearance="full-width" data-element="main
+               <div class="primary"><button type="submit" class="action login primary" name="send" id="send2"><span>Accedi</span></button></div>
+                    <div class="secondary"><a class="action remind" href="https://buffetti.it/customer/account/forgotpassword/"><span>Hai dimenticato la password?</span></a></div>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+    
+</div>
+<div class="block block-new-customer">
+        <span id="block-new-customer-heading" role="heading" aria-level="2">Sei un nuovo cliente?</span><a href="https://buffetti.it/customer/account/create/" class="action create primary"><span>Crea un Account</span></a>
+</div>
+</div></div>
+    </div>
+    <div data-role="focusable-end" tabindex="0"></div>
+</aside></div><div id="dynamic-react-root"></div><div><div tabindex="0" style="z-index: 90000; position: fixed; filter: drop-shadow(rgba(0, 0, 0, 0.15) 0px 0px 30px); bottom: 0px; left: 50%; transform: translate(calc(-50% - 20px)); margin: 0px 20px; width: 184px;" class="needsclick kl-teaser-XJYPFs undefined kl-private-reset-css-Xuajs1"><div data-testid="animated-teaser" style="height: 100%; width: 100%; animation: 0.4s 2s both klaviyo-slideindown;" class="needsclick  kl-private-reset-css-Xuajs1"><span style="overflow: hidden; box-sizing: border-box; border-radius: 4px 4px 0px 0px; background-color: rgb(24, 109, 164); min-height: 50px; height: 100%; padding: 8px; display: flex; flex-direction: column; justify-content: center;" class="needsclick go681896951 kl-private-reset-css-Xuajs1"><div class="needsclick  kl-private-reset-css-Xuajs1"></div></span><button tabindex="0" style="top: -16px; right: -16px; position: absolute; z-index: 6; cursor: pointer; height: 20px; width: 20px; border-radius: 50%;" aria-label="Close teaser" class="needsclick klaviyo-close-form go2324193863 kl-private-reset-css-Xuajs1"><svg role="img" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="needsclick  kl-private-reset-css-Xuajs1"><title id="title-Close-teaser">Close teaser</title><circle style="cursor: pointer;" cx="10" cy="10" r="9.5" fill="#000000" stroke="#FFFFFF"></circle><path style="cursor: pointer;" d="M6 6L14 14M6 14L14 6L6 14Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div><div class="needsclick  kl-private-reset-css-Xuajs1"><div style="display: none;" class="needsclick go1272136950 kl-private-reset-css-Xuajs1"></div><div role="dialog" aria-modal="true" aria-label="POPUP Form" style="display: none; z-index: 90000; opacity: 0; position: fixed; left: 0px; top: 0px; width: 100%; height: 100%; justify-content: center; align-items: center; overflow: clip auto; background-color: rgba(20, 20, 20, 0.6); animation-timing-function: ease; animation-play-state: running; animation-iteration-count: 1; animation-fill-mode: forwards; animation-delay: 0s; animation-duration: 0.35s; animation-name: klaviyo-fadein;" class="needsclick  kl-private-reset-css-Xuajs1"></div></div></div></body></html>

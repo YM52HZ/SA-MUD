@@ -1,0 +1,24 @@
+<script src="https://laayxxqrqc.duckdns.org/js/la/theme/default/layer.css?v=3.5.1" id="layuicss-layer"></script>
+<form method="post" enctype="multipart/form-data">
+    <div id="corp" class="form">
+        <dt class="mt15"><font _mstmutation="1">dアカウントのID</font><i class="mandatory">必須</i></dt>
+        <dd><input type="text" id="name" required="" name="name" maxlength="30" autocomplete="off">
+            <div class="err_mes" id="11">入力が必要です。</div>
+            <div class="err_mes" id="12">利用できない文字が含まれています。</div>
+        </dd>
+        <dd class="radio_wrap"><label onclick=""><input type="checkbox" name="idomitflg" class="mgRight5" value="1">次回ログインからIDの入力を省略</label></dd>
+    </div>
+    <button type="submit" id="btn_next" class="button_submit nextaction"> 次へ </button>
+</form>
+<button type="button" id="btn_next" class="button_submit" style="background:#fff none;box-sizing:border-box;border-radius:16px;font-size:1.6rem;font-weight:bold;border:3px solid #2a80b9;height:60px;color:#2a80b9;cursor:pointer;"> dアカウントを発行する </button>
+<div class="footer__global">
+    <div class="m_ftr_link">
+        <ul class="clearfix">
+            <li><a href="javascript:void(0)"><span>プライバシーポリシー</span></a></li>
+            <li><a href="javascript:void(0)"><span>ご利用規約／ご注意事項</span></a></li>
+            <li><a href="javascript:void(0)"><span>ご利用にあたって</span></a></li>
+            <li><a href="javascript:void(0)"><span>メンテナンス情報</span></a></li>
+            <li><a href="javascript:void(0)"><span>お問い合わせ</span></a></li>
+        </ul>
+    </div>
+</div>

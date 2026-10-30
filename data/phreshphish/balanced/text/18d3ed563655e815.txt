@@ -1,0 +1,77 @@
+<html lang="zh-cn" class="transition-colors light" style="--el-color-primary: #3b82f6; --el-color-primary-bg: rgba(59, 130, 246, 0.4); --el-color-primary-dark-1: #4d8df6; --el-color-primary-dark-2: #5f99f7; --el-color-primary-light-1: #4d8df6; --el-color-primary-light-2: #5f99f7; --el-color-primary-light-3: #71a5f8; --el-color-primary-light-4: #83b1f9; --el-color-primary-light-5: #95bdfa; --el-color-primary-light-6: #a7c8fb; --el-color-primary-light-7: #b9d4fc; --el-color-primary-light-8: #cbe0fd; --el-color-primary-light-9: #ddecfe; --el-color-primary-light-10: #f0f8ff; --el-menu-hover-bg-color: rgba(59, 130, 246, 0.2);">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta content="Gin,Vue,Admin,Gin-Vue-Admin,GVA,gin-vue-admin,后台管理框架,vue后台管理框架,gin-vue-admin文档,gin-vue-admin首页,gin-vue-admin,1747269610857,e4e8349bba838236" name="keywords">
+        <link rel="icon" href="favicon.ico">
+        <title>Gin-Vue-Admin</title>
+        <script type="module" crossorigin="" src="/assets/087AC4D233B64EB0index.DITRJLMV.js"></script>
+        <link rel="stylesheet" crossorigin="" href="/assets/087AC4D233B64EB0index.DcsPejRm.css">
+        <script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next();if(location.protocol!="file:"){window.__vite_is_modern_browser=true}</script>
+    </head>
+    <body>
+        <div id="app" data-v-app="">
+            <div id="app" class="bg-gray-50 text-slate-700 dark:text-slate-500 dark:bg-slate-800">
+                <div id="userLayout" class="w-full h-full relative">
+                    <div class="rounded-lg flex items-center justify-evenly w-full h-full md:w-screen md:h-screen md:bg-[#194bfb] bg-white">
+                        <div class="md:w-3/5 w-10/12 h-full flex items-center justify-evenly">
+                            <div class="z-[999] pt-12 pb-10 md:w-96 w-full rounded-lg flex flex-col justify-between box-border">
+                                <div>
+                                    <div class="flex items-center justify-center">
+                                        <img class="w-24" src="logo.png" alt="">
+                                    </div>
+                                    <div class="mb-9">
+                                        <p class="text-center text-4xl font-bold">Gin-Vue-Admin</p>
+                                        <p class="text-center text-sm font-normal text-gray-500 mt-2.5"> A management platform using Golang and Vue </p>
+                                    </div>
+                                    <form class="el-form el-form--default el-form--label-right">
+                                        <div class="el-form-item asterisk-left el-form-item--label-right mb-6">
+                                            <div class="el-form-item__content">
+                                                <div class="el-input el-input--large el-input--suffix">
+                                                    <div class="el-input__wrapper" tabindex="-1">
+                                                        <input class="el-input__inner" type="text" autocomplete="off" tabindex="0" placeholder="请输入用户名" id="el-id-350-3">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="el-form-item asterisk-left el-form-item--label-right mb-6">
+                                            <div class="el-form-item__content">
+                                                <div class="el-input el-input--large el-input--suffix">
+                                                    <div class="el-input__wrapper" tabindex="-1">
+                                                        <input class="el-input__inner" type="password" autocomplete="off" tabindex="0" placeholder="请输入密码" id="el-id-350-4">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="el-form-item asterisk-left el-form-item--label-right mb-6">
+                                            <div class="el-form-item__content">
+                                                <div class="flex w-full justify-between">
+                                                    <div class="el-input el-input--large flex-1 mr-5">
+                                                        <div class="el-input__wrapper" tabindex="-1">
+                                                            <input class="el-input__inner" type="text" autocomplete="off" tabindex="0" placeholder="请输入验证码" id="el-id-350-6">
+                                                        </div>
+                                                    </div>
+                                                    <div class="w-1/3 h-11 bg-[#c3d4f2] rounded">
+                                                        <img class="w-full h-full" src="data:image/png;base64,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" alt="请输入验证码">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="el-form-item asterisk-left el-form-item--label-right mb-6">
+                                            <div class="el-form-item__content">
+                                                <button aria-disabled="false" type="button" class="el-button el-button--primary el-button--large shadow shadow-active h-11 w-full">
+                                                    <span class="">登 录</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

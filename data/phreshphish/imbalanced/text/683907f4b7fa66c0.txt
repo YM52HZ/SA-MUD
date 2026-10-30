@@ -1,0 +1,62 @@
+<title>CaptivateIQ</title>
+<img src="https://app-cdn.captivateiq.com/34c08422cd42a0f9bc0b580502d3f0590ef9a9f1/images/wordmark-logo-light.svg" class="chakra-image css-sfajb0">
+<form>
+    <div role="group" class="chakra-form-control css-1kxonj9">
+        <label id="username-label" for="username" class="chakra-form__label css-vpgzt9">Email or Username</label>
+        <div class="chakra-input__group css-1isnehq">
+            <input data-testid="inputUsername" type="text" id="username" class="chakra-input css-18yxww0" value="">
+        </div>
+    </div>
+    <div role="group" class="chakra-form-control css-1kxonj9">
+        <label id="password-label" for="password" class="chakra-form__label css-vpgzt9">Password</label>
+        <div class="chakra-input__group css-1isnehq">
+            <input data-testid="inputPassword" type="password" id="password" class="chakra-input css-18yxww0" value="">
+        </div>
+    </div>
+    <a data-text="Forgot your password?" class="chakra-button css-1lf22dj" data-testid=",[object Object],-href" href="/password_reset">Forgot your password?</a>
+    <button disabled="" type="submit" class="chakra-button css-1loh9wg" data-text="Sign in">Sign in</button>
+</form>
+<button type="button" class="chakra-button css-1lelo8p" data-text="SSO">
+    <span class="chakra-button__icon css-17y1tdh">
+        <div aria-hidden="true" focusable="false" class="css-57cpns">
+            <svg aria-hidden="true" focusable="false" data-prefix="far" data-icon="key" class="svg-inline--fa fa-key fa-1x " role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                <path fill="currentColor" d="M208 176c0-70.7 57.3-128 128-128s128 57.3 128 128s-57.3 128-128 128c-10.4 0-20.5-1.2-30.1-3.6c-8.1-2-16.7 .4-22.6 6.4L254.1 336H200c-13.3 0-24 10.7-24 24v40H136c-13.3 0-24 10.7-24 24v40H48V385.9L205.2 228.7c5.9-5.9 8.3-14.5 6.4-22.6c-2.3-9.6-3.6-19.7-3.6-30.1zM336 0C238.8 0 160 78.8 160 176c0 9.5 .7 18.8 2.2 27.9L7 359c-4.5 4.5-7 10.6-7 17V488c0 13.3 10.7 24 24 24H136c13.3 0 24-10.7 24-24V448h40c13.3 0 24-10.7 24-24V384h40c6.4 0 12.5-2.5 17-7l27.2-27.2c9.1 1.4 18.4 2.2 27.9 2.2c97.2 0 176-78.8 176-176S433.2 0 336 0zm32 176a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"></path>
+            </svg>
+        </div>
+    </span>SSO
+</button>
+<button type="button" class="chakra-button css-1lelo8p" data-text="Google">
+    <span class="chakra-button__icon css-17y1tdh">
+        <div aria-hidden="true" focusable="false" class="css-57cpns">
+            <svg aria-hidden="true" focusable="false" data-prefix="fab" data-icon="google" class="svg-inline--fa fa-google fa-1x " role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 512">
+                <path fill="currentColor" d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"></path>
+            </svg>
+        </div>
+    </span>Google
+</button>
+<script nonce="">
+    window.ciq = {
+        csrfToken: 's58uKm8lh9dcOs2k3GA3qI8R9N2b5cTBWiyoqOAMKprB9aLQN7pQ25hyf9i9SVMY',
+        context: {},
+        errors: [],
+        permissions: JSON.parse('\u0022\u0022'),
+        zendeskURL: '',
+        payeeAppURL: '',
+        enabledFeatureFlags: JSON.parse('\u0022\u0022'),
+        currentUser: {
+            id: '',
+            email: '',
+            fullName: '',
+            isImpersonated: false,
+            organization: JSON.parse('\u0022\u0022'),
+            isAdmin: false,
+            isSuperuser: false,
+            timezone: '',
+            locale: '',
+        },
+        supportedLocales: JSON.parse('\u0022\u0022'),
+    }
+</script>
+<script src="https://app-cdn.captivateiq.com/34c08422cd42a0f9bc0b580502d3f0590ef9a9f1/build/runtime.07d91d068f438423cfa8.js" nonce="" crossorigin=""></script>
+<script src="https://app-cdn.captivateiq.com/34c08422cd42a0f9bc0b580502d3f0590ef9a9f1/build/vendors.1d77a408ff9859bb2d42.js" nonce="" crossorigin=""></script>
+<script src="https://app-cdn.captivateiq.com/34c08422cd42a0f9bc0b580502d3f0590ef9a9f1/build/login.2bbb32fcec743d25355e.js" nonce="" crossorigin=""></script>

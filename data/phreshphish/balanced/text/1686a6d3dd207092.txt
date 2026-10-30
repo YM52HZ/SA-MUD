@@ -1,0 +1,106 @@
+<title>AussieDreamJackpots</title>
+<a href="login.php" class="side-nav-open side-nav-opener" aria-label="Login">
+<a href="register.php" class="wishlist" aria-label="Register">
+<form action="login.php" method="get" class="reserve-form">
+<button type="submit" class="theme-btn-one"><span class="icon-57"></span></button>
+<p>Winning Numbers: <br> 7 – 13 – 21 – 26 – 30 – 34 – 35 <br> Powerball: 5<br>
+Jackpot: $40 Million<br>
+1 Division 1 winner in NSW</p>
+<p>Winning Numbers: <br> 4 – 9 – 15 – 28 – 32 – 37 – 43 <br> Supps: 12, 24<br>
+Jackpot: $10 Million<br>
+Winners: 3 Division 2 winners across VIC and WA</p>
+<p>Winning Numbers: <br> 2 – 11 – 19 – 23 – 27 – 33 <br> Supps: 7, 38<br>
+Jackpot: $5 Million<br>
+Winners: Multiple Division 1 winners in QLD and TAS</p>
+<footer class="bg-dark text-white pt-5 pb-4">
+            <div class="container text-center">
+                <p class="mb-1">
+                    Think before you play! <strong>Gamble responsibly.</strong> Need support? Call Gambling Help at
+                    <a href="tel:1800858858" class="text-danger">1800 858 858</a>.
+                    For more information, visit
+                    <a href="https://www.gambleaware.nsw.gov.au" class="text-danger">GambleAware</a>.
+                </p>
+                <p class="mb-1">
+                    BetStop is Australia's National Self-Exclusion Register. This free service allows individuals to
+                    exclude
+                    themselves from all online wagering providers. Learn more at
+                    <a href="https://www.betstop.gov.au" class="text-danger">betstop.gov.au</a>.
+                </p>
+                <p class="mb-1">
+                    AussieDreamJackpots Hub.com operates under a licence issued by the
+                    <strong>New South Wales Government Department</strong> and is regulated by
+                    <strong>The New South Wales Independent Liquor &amp; Gaming NSW</strong>.
+                </p>
+                <p class="mb-1">
+                    We are dedicated to responsible gambling.
+                </p>
+                <p class="mb-1">
+                    Managed by
+                    <strong>The Lottery Corporation Limited (ABN 21 081 925 706)</strong>.
+                    The AussieDreamJackpots Hub.com logo is a registered trademark of The Lottery Corporation Limited.
+                    All
+                    rights
+                    reserved.
+                </p>
+                <p class="mb-3" style="color: red !important">
+                    Gambling is strictly prohibited for individuals under the age of 18.
+                </p>
+                <div class="d-flex justify-content-center mb-3">
+                    <a href="cookies.php" class="me-3 text-decoration-underline text-light" style="margin: 0 10px;">Cookies</a>
+                    <a href="privacy.php" class="text-decoration-underline text-light" style="margin: 0 10px;">Privacy
+                        Policy</a> <a href="resp.php" class="text-decoration-underline text-light" style="margin: 0 10px;">Responsible Gambling</a>
+                </div>
+
+                <div class="footer-logos d-flex flex-wrap justify-content-center align-items-center gap-3 mb-3">
+                    <a href="https://www.gambleaware.org/">
+                        <img src="assets/images/footer/logo-gamble-aware.svg" alt="Gamble Aware" class="footer-logo img-fluid">
+                    </a>
+                    <a href="https://gamblershelp.com.au/get-help/help-yourself/reset-app/">
+                        <img src="assets/images/footer/logo-reset-app.svg" alt="Reset" class="footer-logo img-fluid">
+                    </a>
+                    <a href="https://www.vic.gov.au/">
+                        <img src="assets/images/footer/logo-victoria-gov.svg" alt="Victoria Government" class="footer-logo img-fluid">
+                    </a>
+                    <a href="https://gamblershelp.com.au/">
+                        <img src="assets/images/footer/logo-gamblers-help.svg" alt="Gambler's Help" class="footer-logo img-fluid">
+                    </a>
+                    <a>
+                        <img src="assets/images/footer/age.png" alt="18+" class="footer-logo img-fluid">
+                    </a>
+                </div>
+
+
+                <p class="text-muted small mb-0">
+                    © 2025 AussieDreamJackpots Hub.com | All Rights Reserved | Proudly Serving Australian Lottery
+                    Enthusiasts
+                </p>
+            </div>
+        </footer>
+
+    <div id="ageGate" class="age-overlay" style="display: flex;">
+        <div class="age-box">
+            <h2>Are you 18 or older?</h2>
+            <div class="age-buttons">
+                <button id="yesBtn">YES</button>
+                <button id="noBtn">NO</button>
+            </div>
+        </div>
+    </div>
+
+    <script> 
+        window.addEventListener("DOMContentLoaded", function () {
+            const isConfirmed = localStorage.getItem("ageConfirmed");
+            if (isConfirmed !== "true") {
+                document.getElementById("ageGate").style.display = "flex";
+            }
+        });
+
+        document.getElementById("yesBtn").addEventListener("click", function () {
+            localStorage.setItem("ageConfirmed", "true");
+            document.getElementById("ageGate").style.display = "none";
+        });
+
+        document.getElementById("noBtn").addEventListener("click", function () {
+            window.location.href = "https://www.google.com";
+        });
+    </script>

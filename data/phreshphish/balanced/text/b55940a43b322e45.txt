@@ -1,0 +1,17 @@
+<title>
+      StreamEast - Stream Live NFL, MLB, NBA, NCAAB, NHL, MMA, BOXING.
+</title>
+<div class="cell" data-href="https://live.buzzstreams.lol/">
+<div class="cell" data-href="https://live.buzzstreams.lol/category/nfl">
+<div class="cell" data-href="https://live.buzzstreams.lol/category/nfl">
+<div class="cell" data-href="https://live.buzzstreams.lol/category/nba">
+<div class="cell" data-href="https://live.buzzstreams.lol/category/nhl">
+<script>
+      document.querySelectorAll(".cell").forEach((element) => {
+        element.addEventListener("click", () => {
+          const href = element.getAttribute("data-href");
+
+          window.location.href = href;
+        });
+      });
+    </script>

@@ -1,0 +1,910 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <title>What is RFID Inventory Management? | GS1 US</title>
+    <meta name="keywords" content="Foodservice,Retail Grocery,EPC Enabled RFID,Apparel and General Merchandise,Healthcare">
+    <meta name="description" content="While there are many technologies aimed at improving inventory management, interest in radio frequency identification (RFID) has been growing across industries. Learn how, by using radio waves, RFID technology can track and manage inventory throughout the supply chain.">
+    <meta name="template" content="supplychain-template">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0">
+    
+    
+    
+     <script async="" src="https://tags.srv.stackadapt.com/events.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=AW-991758492&amp;cx=c&amp;gtm=45He5791v6603195za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104908318~104908320~104909302~104909304~104935091~104935093"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-XFFEM4HHZZ&amp;cx=c&amp;gtm=45He5791v6603195za200&amp;tag_exp=101509157~103116026~103200004~103233427~103351869~103351871~104684208~104684211~104908318~104908320~104909302~104909304~104935091~104935093"></script><script type="text/javascript" id="www-widgetapi-script" src="https://www.youtube.com/s/player/6e20d3a8/www-widgetapi.vflset/www-widgetapi.js" async=""></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-P2JJVS"></script><script type="text/javascript" async="" src="https://d1igp3oop3iho5.cloudfront.net/v2/9_xQPnjXEE7Gp9K4YcNVJQ/zaius-min.js"></script><script defer="" type="text/javascript" src="/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js"></script>
+<script src="https://cdn.optimizely.com/js/29793560205.js"></script>
+
+     <script type="text/javascript">
+      var zaius = window['zaius'] || (window['zaius'] = []);
+      zaius.methods = ["initialize", "onload", "customer", "entity", "event", "subscribe", "unsubscribe", "consent", "identify", "anonymize", "dispatch"];
+      zaius.factory = function(e) {
+      return function() {
+          var t = Array.prototype.slice.call(arguments);
+          t.unshift(e);
+          zaius.push(t);
+          return zaius
+      }
+      };
+      (function() {
+          for (var i = 0; i < zaius.methods.length; i++) {
+              var method = zaius.methods[i];
+              zaius[method] = zaius.factory(method)
+          }
+          var e = document.createElement("script");
+          e.type = "text/javascript";
+          e.async = true;
+          e.src = ("https:" === document.location.protocol ? "https://" : "http://") + "d1igp3oop3iho5.cloudfront.net/v2/9_xQPnjXEE7Gp9K4YcNVJQ/zaius-min.js";
+          var t = document.getElementsByTagName("script")[0];
+          t.parentNode.insertBefore(e, t)
+      })();
+      
+      // Edits to this script should only be made below this line.
+      zaius.event('pageview');
+
+      </script>
+
+    
+    
+<link rel="canonical" href="https://www.supplychain.gs1us.org/rfid/what-is-rfid-inventory-management">
+
+
+    
+
+
+    <meta name="og:title" content="What is RFID Inventory Management? | GS1 US">
+    <meta name="og:description" content="While there are many technologies aimed at improving inventory management, interest in radio frequency identification (RFID) has been growing across industries. Learn how, by using radio waves, RFID technology can track and manage inventory throughout the supply chain.">
+    <meta name="og:image">
+    <meta name="og:keywords" content="Foodservice,Retail Grocery,EPC Enabled RFID,Apparel and General Merchandise,Healthcare">
+    <meta name="og:tags" content="Foodservice,Retail Grocery,EPC Enabled RFID,Apparel and General Merchandise,Healthcare,Industries &amp; Insights">
+    <meta name="og:locale" content="en">
+    <meta name="og:url" content="https://www.supplychain.gs1us.org/rfid/what-is-rfid-inventory-management">
+    <meta name="og:site_name" content="SUPPLYCHAIN">
+    <meta name="google-site-verification">
+	<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
+
+
+
+
+<link rel="SHORTCUT ICON" type="image/x-icon" href="/etc.clientlibs/gs1us-aem/clientlibs/clientlib-site/resources/favicons/favicon.ico">
+
+
+
+
+
+
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/gs1us-aem/clientlibs/clientlib-base.lc-b72fd4bed890c607fcab0dc95c19b899-lc.min.css" type="text/css">
+
+
+
+
+<script type="text/javascript">
+
+
+;(function(win, doc, style, timeout) {
+
+    var STYLE_ID = 'at-body-style';
+
+    function getParent() {
+
+      return doc.getElementsByTagName('head')[0];
+
+    }
+
+    function addStyle(parent, id, def) {
+
+      if (!parent) {
+
+        return;
+
+      }
+
+      var style = doc.createElement('style');
+
+      style.id = id;
+
+      style.innerHTML = def;
+
+      parent.appendChild(style);
+
+    }
+
+    function removeStyle(parent, id) {
+
+      if (!parent) {
+
+        return;
+
+      }
+
+      var style = doc.getElementById(id);
+
+      if (!style) {
+
+        return;
+
+      }
+
+      parent.removeChild(style);
+
+    }
+
+    addStyle(getParent(), STYLE_ID, style);
+
+    setTimeout(function() {
+
+      removeStyle(getParent(), STYLE_ID);
+
+    }, timeout);
+
+  }(window, document, "body {opacity: 0 !important}", 500));
+
+
+</script>
+
+
+<meta id="BackendData" style="display: none;" data-page-url="https://www.supplychain.gs1us.org/rfid/what-is-rfid-inventory-management" data-page-depth="3" data-page-name="RFID Technology for Inventory Management" data-page-primarycategory="rfid" data-page-one="what-is-rfid-inventory-management" data-location-key="d95b847cf9564c248a98f9b5ac388d07" data-breadcrumb-arr="Supply Chain---RFID---RFID Inventory Management" data-page-environment="prod">
+
+<script type="text/javascript">
+
+const BackendData = document.getElementById("BackendData");
+const modelPageName = BackendData.dataset.pageName;
+const modelPageUrl = BackendData.dataset.pageUrl;
+const ModelPageLevel = BackendData.dataset.pageDepth;
+const modelPrimaryCat = BackendData.dataset.pagePrimarycategory;
+const modelSubCat1 = BackendData.dataset.pageOne;
+const modelSubCat2 = BackendData.dataset.pageTwo;
+const modelSubCat3 = BackendData.dataset.pageThree;
+const modelSubCat4 = BackendData.dataset.pageFour;
+const modelSubCat5 = BackendData.dataset.pageFive;
+const modelbreadcrumbArr = BackendData.dataset.breadcrumbArr;
+const modelEnvironment = BackendData.dataset.pageEnvironment;
+const breadCrumb = modelbreadcrumbArr.split("---");
+const locationAPIKey = BackendData.dataset.locationKey;
+var defaultCountry = "United States";//This will be a fallback value when user denied to access the browser geo location
+const getDeviceType = () => {
+	const ua = navigator.userAgent;
+	if (/(tablet|ipad|playbook|silk)|(android(?!.*mobi))/i.test(ua)) {
+		return "tablet";
+	}
+	if (
+		/Mobile|iP(hone|od)|Android|BlackBerry|IEMobile|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/.test(
+			ua
+		)
+	) {
+		return "mobile";
+	}
+	return "desktop";
+};
+
+var device = getDeviceType();
+var lastPage = document.referrer;
+
+var country;
+var options = {
+	enableHighAccuracy: true,
+	timeout: 5000,
+	maximumAge: 0
+};
+
+
+var today = new Date();
+var currentDate = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+var currentTime = today.getHours() + ":" + today.getMinutes() + ":" + today.getSeconds();
+
+
+function success(position) {
+	var crd = position.coords;
+	lattitude = crd.latitude;
+	longitude = crd.longitude;
+
+	fetch('https://api.opencagedata.com/geocode/v1/json?q=' + lattitude + '+' + longitude + '&key=' + locationAPIKey)
+		.then(res => res.json())
+		.then(response => {
+
+
+			country = response.results[0].components.country;
+			dataLayer[0].page.attributes.country = country;
+			sessionStorage.setItem("country", country);
+
+		})
+		.catch((data, status) => {
+			console.log('Request failed');
+		})
+
+
+gs-cta--link">
+        <a role="link" href="#" class="gs-cta__link" aria-label="Tools &amp; Resources" target="_self" data-cta-name="Tools &amp; Resources"> <span class="cmp-button__text">Tools &amp; Resources</span> </a>
+    </div>
+    <div class="gs-mega-menu-item__secondary-menu-container" role="listitem">
+        <div class="gs-secondary-menu">
+		<input type="hidden" class="featureVal" value="false">
+           
+		  <div class="gs-secondary-menu-section">
+            
+            
+                <h3 class="gs-secondary-menu__heading">Tools &amp; Resources</h3>
+            
+            <ul class="gs-secondary-menu__list">
+                
+                    
+
+    
+        <li class="gs-secondary-menu__list-item">
+            <div class="gs-secondary-menu-item">
+
+
+
+
+
+                <h4 class="gs-secondary-menu-item__heading">
+                    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+                        <a role="link" href="https://www.gs1us.org/tools" target="_self" class="gs-cta__link" aria-label="Tools" data-cta-name="Tools"> <span class="cmp-button__text">Tools</span> </a>
+                    </div>
+                </h4>
+                <ul class="gs-secondary-menu-item__subitem-list" aria-expanded="false">
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/gs1-us-data-hub" target="_self" class="gs-cta__link" aria-label="GS1 US Data Hub" data-cta-name="GS1 US Data Hub"> <span class="cmp-button__text">GS1 US Data Hub</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/gs1-company-database-gepir" target="_self" class="gs-cta__link" aria-label="GS1 Database" data-cta-name="GS1 Database"> <span class="cmp-button__text">GS1 Database</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/barcode-estimator" target="_self" class="gs-cta__link" aria-label="Barcode Estimator" data-cta-name="Barcode Estimator"> <span class="cmp-button__text">Barcode Estimator</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/upcs-barcodes-prefixes/create-a-barcode" target="_self" class="gs-cta__link" aria-label="Create a UPC Barcode" data-cta-name="Create a UPC Barcode"> <span class="cmp-button__text">Create a UPC Barcode</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/check-digit-calculator" target="_self" class="gs-cta__link" aria-label="Check Digit Calculator" data-cta-name="Check Digit Calculator"> <span class="cmp-button__text">Check Digit Calculator</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/epc-encoder-and-decoder" target="_self" class="gs-cta__link" aria-label="EPC Encoder / Decoder" data-cta-name="EPC Encoder / Decoder"> <span class="cmp-button__text">EPC Encoder / Decoder</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/tools/user-memory-encoder-and-decoder" target="_self" class="gs-cta__link" aria-label="User Memory Encoder / Decoder" data-cta-name="User Memory Encoder / Decoder"> <span class="cmp-button__text">User Memory Encoder / Decoder</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1.org/1/gtinrules/en/decision-support" target="_blank" class="gs-cta__link" aria-label="GTIN Management Standard Decision Tool" data-cta-name="GTIN Management Standard Decision Tool"> <span class="cmp-button__text">GTIN Management Standard Decision Tool</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://lookup.gs1us.org/location/bygln" target="_blank" class="gs-cta__link" aria-label="Global Location Number Lookup" data-cta-name="Global Location Number Lookup"> <span class="cmp-button__text">Global Location Number Lookup</span> </a>
+                            </div>
+                        </li>
+                    
+                </ul>
+            </div>
+        </li>
+    
+
+                
+                    
+
+    
+        <li class="gs-secondary-menu__list-item">
+            <div class="gs-secondary-menu-item">
+
+
+
+
+
+                <h4 class="gs-secondary-menu-item__heading">
+                    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+                        <a role="link" href="https://www.gs1us.org/services" target="_self" class="gs-cta__link" aria-label="Services" data-cta-name="Services"> <span class="cmp-button__text">Services</span> </a>
+                    </div>
+                </h4>
+                <ul class="gs-secondary-menu-item__subitem-list" aria-expanded="false">
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/services/advisory-services" target="_self" class="gs-cta__link" aria-label="Advisory Services" data-cta-name="Advisory Services"> <span class="cmp-button__text">Advisory Services</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-ct
+
+                            </div>
+                        </li>
+                    
+                </ul>
+            </div>
+        </li>
+    
+
+                
+                    
+
+    
+        <li class="gs-secondary-menu__list-item">
+            <div class="gs-secondary-menu-item">
+
+
+
+
+
+                <h4 class="gs-secondary-menu-item__heading">
+                    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+                        <a role="link" href="https://next-level-supply-chain-with-gs1us.podcastpage.io/" target="_self" class="gs-cta__link" aria-label="Podcasts" data-cta-name="Podcasts"> <span class="cmp-button__text">Podcasts</span> </a>
+                    </div>
+                </h4>
+                
+            </div>
+        </li>
+    
+
+                
+                    
+
+    
+        <li class="gs-secondary-menu__list-item">
+            <div class="gs-secondary-menu-item">
+
+
+
+
+
+                <h4 class="gs-secondary-menu-item__heading">
+                    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+                        <a role="link" href="https://www.gs1us.org/industries-and-insights/media-center" target="_self" class="gs-cta__link" aria-label="Media Center" data-cta-name="Media Center"> <span class="cmp-button__text">Media Center</span> </a>
+                    </div>
+                </h4>
+                
+            </div>
+        </li>
+    
+
+                
+            </ul>
+			</div>
+        </div>
+    </div>
+</div>
+</li>
+
+
+    
+    
+    <li class="gs-mega-menu__item">
+
+
+
+<div class="gs-mega-menu-item" aria-expanded="false" role="list" aria-busy="true">
+    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+        <a role="link" href="#" class="gs-cta__link" aria-label="Education &amp; Events" data-cta-name="Education &amp; Events"> <span class="cmp-button__text">Education &amp; Events</span> </a>
+    </div>
+    <div class="gs-mega-menu-item__secondary-menu-container" role="listitem">
+        <div class="gs-secondary-menu">
+		<input type="hidden" class="featureVal" value="true">
+           
+              
+  <div class="gs-secondary-menu-feature-section" style="background-color:#e5f0fc;">
+    
+      <h4><a title="GS1 Connect" style="	color: rgb(0,44,108);
+" href="https://www.gs1us.org/education-and-events/events/gs1-connect">GS1 Connect</a></h4>
+<hr>
+
+
+    
+      <ul>
+        
+          <li>
+            <div class="gs-cta gs-cta--md gs-cta--no-underline gs-cta--dark gs-cta--link gs-cta--blue-arrow-right">
+              <a role="link" href="https://www.gs1us.org/education-and-events/events/gs1-connect/why-attend" class="gs-cta__link" target="_self" aria-label="Why Attend?" data-cta-name="Why Attend?">
+                <span class="cmp-button__text">Why Attend?</span>
+                <span class="cmp-button__icon" aria-hidden="true"> </span>
+              </a>
+            </div>
+          </li>
+        
+          <li>
+            <div class="gs-cta gs-cta--md gs-cta--no-underline gs-cta--dark gs-cta--link gs-cta--blue-arrow-right">
+              <a role="link" href="https://www.gs1us.org/education-and-events/events/gs1-connect/pricing" class="gs-cta__link" target="_self" aria-label="Pricing" data-cta-name="Pricing">
+                <span class="cmp-button__text">Pricing</span>
+                <span class="cmp-button__icon" aria-hidden="true"> </span>
+              </a>
+            </div>
+          </li>
+        
+          <li>
+            <div class="gs-cta gs-cta--md gs-cta--no-underline gs-cta--dark gs-cta--link gs-cta--blue-arrow-right">
+              <a role="link" href="https://www.gs1us.org/education-and-events/events/gs1-connect/travel-venue" class="gs-cta__link" target="_self" aria-label="Travel &amp; Info" data-cta-name="Travel &amp; Info">
+                <span class="cmp-button__text">Travel &amp; Info</span>
+                <span class="cmp-button__icon" aria-hidden="true"> </span>
+              </a>
+            </div>
+          </li>
+        
+          <li>
+            <div class="gs-cta gs-cta--md gs-cta--no-underline gs-cta--dark gs-cta--link gs-cta--blue-arrow-right">
+              <a role="link" href="https://www.gs1us.org/education-and-events/events/gs1-connect/sponsors-and-exhibitors" class="gs-cta__link" target="_self" aria-label="Sponsors &amp; Exhibitors" data-cta-name="Sponsors &amp; Exhibitors">
+                <span class="cmp-button__text">Sponsors &amp; Exhibitors</span>
+                <span class="cmp-button__icon" aria-hidden="true"> </span>
+              </a>
+            </div>
+          </li>
+        
+          <li>
+            <div class="gs-cta gs-cta--md gs-cta--no-underline gs-cta--dark gs-cta--link gs-cta--blue-arrow-right">
+              <a role="link" href="https://www.gs1us.org/education-and-events/events/gs1-connect/agenda" class="gs-cta__link" target="_self" aria-label="Agenda" data-cta-name="Agenda">
+                <span class="cmp-button__text">Agenda</span>
+                <span class="cmp-button__icon" aria-hidden="true"> </span>
+              </a>
+            </div>
+          </li>
+        
+      </ul>
+  </div>
+
+           
+		  <div class="gs-secondary-menu-section">
+            
+                <a role="link" href="https://www.gs1us.org/education-and-events" aria-label="Education &amp; Events" target="_self" data-cta-name="Education &amp; Events">
+                    <h3 class="gs-secondary-menu__heading">Education &amp; Events</h3>
+                </a>
+            
+            
+            <ul class="gs-secondary-menu__list">
+                
+                    
+
+    
+        <li class="gs-secondary-menu__list-item">
+            <div class="gs-secondary-menu-item">
+
+
+
+
+
+                <h4 class="gs-secondary-menu-item__heading">
+                    <div class="gs-cta gs-cta--lg gs-cta--no-underline gs-cta--dark gs-cta--link">
+                        <a role="link" href="https://www.gs1us.org/education-and-events/gs1-us-university" target="_self" class="gs-cta__link" aria-label="GS1 US University" data-cta-name="GS1 US University"> <span class="cmp-button__text">GS1 US University</span> </a>
+                    </div>
+                </h4>
+                <ul class="gs-secondary-menu-item__subitem-list" aria-expanded="false">
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/education-and-events/gs1-us-university/basic-education" target="_self" class="gs-cta__link" aria-label="GS1 Standards Essentials" data-cta-name="GS1 Standards Essentials"> <span class="cmp-button__text">GS1 Standards Essentials</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/education-and-events/gs1-us-university/certificate-and-workshop-education" target="_self" class="gs-cta__link" aria-label="Certificate Courses" data-cta-name="Certificate Courses"> <span class="cmp-button__text">Certificate Courses</span> </a>
+                            </div>
+                        </li>
+                    
+                
+                    
+                        <li class="gs-secondary-menu-item__list-item">
+                            <div class="gs-cta gs-cta--sm gs-cta--no-underline gs-cta--light gs-cta--link">
+                                <a role="link" href="https://www.gs1us.org/education-and-events/gs1-us-university/enterprise-license" target="_self" class="gs-cta__link" aria-label="Team Learning" data-cta-name="Team Learning"> <span cl
+t;:&quot;2024-01-22T21:55:08Z&quot;,&quot;dc:title&quot;:&quot;Real-Time Visibility&quot;}}" id="title-9f0422fa19" class="cmp-title">
+        <h3 class="cmp-title__text">
+            Real-Time Visibility
+        </h3>
+    </div>
+
+
+    
+</div>
+<div class="text"><div data-cmp-data-layer="{&quot;text-7848531001&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/text&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-22T21:55:04Z&quot;,&quot;xdm:text&quot;:&quot;<p>RFID provides visibility and insight into real-time information about inventory levels and products’ locations. By enhancing cycle-count accuracy, it can significantly reduce out-of-stock/out-of-shelf instances and minimize shrinkage. This helps organizations use multiple channels to fulfill and distribute customer orders, also referred to as omni-channel fulfillment.<br>\r\n</p>\r\n&quot;}}" id="text-7848531001" class="cmp-text">
+    <p>RFID provides visibility and insight into real-time information about inventory levels and products’ locations. By enhancing cycle-count accuracy, it can significantly reduce out-of-stock/out-of-shelf instances and minimize shrinkage. This helps organizations use multiple channels to fulfill and distribute customer orders, also referred to as omni-channel fulfillment.<br>
+</p>
+
+</div>
+
+    
+</div>
+<div class="title intra-space-bottom">
+    <div data-cmp-data-layer="{&quot;title-4e8b79ba0b&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/title&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-22T21:54:54Z&quot;,&quot;dc:title&quot;:&quot;Information Accuracy&quot;}}" id="title-4e8b79ba0b" class="cmp-title">
+        <h3 class="cmp-title__text">
+            Information Accuracy
+        </h3>
+    </div>
+
+
+    
+</div>
+<div class="text"><div data-cmp-data-layer="{&quot;text-311c44b7a6&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/text&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-22T21:54:51Z&quot;,&quot;xdm:text&quot;:&quot;<p>Because it does not require line of sight for scanning, RFID-tagged cases and cartons can be automatically processed for accuracy, allowing trading partners to share more-accurate information along the supply chain. By helping detect and avoid carton pack and carton shipment inaccuracies, RFID tagging can help reduce claims between trading partners and the cost of charge-backs.<br>\r\n</p>\r\n&quot;}}" id="text-311c44b7a6" class="cmp-text">
+    <p>Because it does not require line of sight for scanning, RFID-tagged cases and cartons can be automatically processed for accuracy, allowing trading partners to share more-accurate information along the supply chain. By helping detect and avoid carton pack and carton shipment inaccuracies, RFID tagging can help reduce claims between trading partners and the cost of charge-backs.<br>
+</p>
+
+</div>
+
+    
+</div>
+<div class="title intra-space-bottom">
+    <div data-cmp-data-layer="{&quot;title-0ca463faaa&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/title&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-22T21:54:41Z&quot;,&quot;dc:title&quot;:&quot;Operational Efficiencies&quot;}}" id="title-0ca463faaa" class="cmp-title">
+        <h3 class="cmp-title__text">
+            Operational Efficiencies
+        </h3>
+    </div>
+
+
+    
+</div>
+<div class="text"><div data-cmp-data-layer="{&quot;text-c2f47af4ab&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/text&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-22T21:54:38Z&quot;,&quot;xdm:text&quot;:&quot;<p>RFID technology enables warehouse staff and other individuals to effortlessly locate products and identify if restocking is necessary. Additionally, it helps minimize errors that can arise during manual inventory processes. This means faster, easier, and more-accurate processes.<br>\r\n</p>\r\n&quot;}}" id="text-c2f47af4ab" class="cmp-text">
+    <p>RFID technology enables warehouse staff and other individuals to effortlessly locate products and identify if restocking is necessary. Additionally, it helps minimize errors that can arise during manual inventory processes. This means faster, easier, and more-accurate processes.<br>
+</p>
+
+</div>
+
+    
+</div>
+
+        
+    </div>
+
+</div>
+
+            </div>
+            <div class="col-12 col-sm-4">
+                
+                <div class="gs1-us-container responsivegrid page" itemprop="text">
+
+    
+    
+    
+    <div id="container-2e199e11b7" class="cmp-container">
+        
+        <div class="image inter-space-top">
+<div data-cmp-dmimage="" id="image-c692ee8cf3" data-cmp-data-layer="{&quot;image-c692ee8cf3&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/image&quot;,&quot;repo:modifyDate&quot;:&quot;2024-02-02T18:26:37Z&quot;,&quot;image&quot;:{&quot;repo:id&quot;:&quot;3ddc6dd5-3071-483e-a070-3efdc1dd6f0d&quot;,&quot;repo:modifyDate&quot;:&quot;2024-03-20T08:09:56Z&quot;,&quot;@type&quot;:&quot;image/png&quot;,&quot;repo:path&quot;:&quot;/content/dam/gs1us/images/rfid-experience/v2/gs1-us-rfid-inventory-management-350x422.png&quot;,&quot;xdm:tags&quot;:[&quot;properties:orientation/square&quot;],&quot;xdm:smartTags&quot;:{&quot;product&quot;:0.755,&quot;woman&quot;:1.0,&quot;hardhat&quot;:0.846,&quot;workwear&quot;:0.786,&quot;person&quot;:1.0,&quot;hard hat&quot;:0.875,&quot;commercial photography&quot;:0.914}}}}" class="cmp-image" itemscope="" itemtype="http://schema.org/ImageObject">
+	
+		<img src="https://assets.gs1us.org/is/image/gsoneus/gs1-us-rfid-inventory-management-350x422?ts=1710922196448&amp;$PNG$&amp;dpr=off" loading="lazy" class="cmp-image__image" itemprop="contentUrl" alt="Benefits of Using RFID for Inventory Management">
+	
+	
+	
+</div>
+
+    
+
+
+</div>
+
+        
+    </div>
+
+</div>
+
+            </div>
+        </div>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+
+
+
+
+
+</div>
+
+        
+    </div>
+
+</div>
+<div class="gs1-us-container responsivegrid page inter-space-bottom" itemprop="text">
+
+    
+    
+    
+    <div id="container-b90b270009" class="cmp-container">
+        
+        <div class="gs1-us-container responsivegrid page inter-space-bottom gs-container-wrapper" itemprop="text">
+
+    
+    
+    
+    <div id="container-7f00707033" class="cmp-container" style="background-color:#002c6c;">
+        
+        <div class="columncontrol wrapper">
+
+
+
+
+    
+        <div class="gs-col-control">
+            <div class="col-12 col-sm-6">
+                
+                <div class="gs1-us-container responsivegrid page inter-space-top inter-space-bottom" itemprop="text">
+
+    
+    
+    
+    <div id="container-3409193a3f" class="cmp-container">
+        
+        <div class="image">
+<div data-cmp-dmimage="" id="image-8bf627f0a1" data-cmp-data-layer="{&quot;image-8bf627f0a1&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/image&quot;,&quot;repo:modifyDate&quot;:&quot;2024-02-02T17:28:05Z&quot;,&quot;image&quot;:{&quot;repo:id&quot;:&quot;64ccf557-ff0a-4f2f-b8db-260e4a2c6e67&quot;,&quot;repo:modifyDate&quot;:&quot;2024-03-20T08:10:01Z&quot;,&quot;@type&quot;:&quot;image/png&quot;,&quot;repo:path&quot;:&quot;/content/dam/gs1us/images/rfid-experience/v2/epc-rfid.png&quot;,&quot;xdm:tags&quot;:[&quot;properties:orientation/landscape&quot;],&quot;xdm:smartTags&quot;:{&quot;product&quot;:0.894,&quot;mart&quot;:0.82,&quot;commercial photography&quot;:0.951,&quot;vending&quot;:0.773,&quot;merchant&quot;:0.924,&quot;counter&quot;:0.784,&quot;commerce&quot;:0.882,&quot;retail&quot;:0.777,&quot;convenience store&quot;:0.776,&quot;supermarket&quot;:0.754,&quot;marketing&quot;:0.839,&quot;sale&quot;:0.796,&quot;trade&quot;:0.774,&quot;person&quot;:1.0,&quot;man&quot;:1.0,&quot;stock&quot;:0.812,&quot;consumer goods&quot;:0.898,&quot;transaction&quot;:0.797,&quot;card&quot;:0.765,&quot;shopping&quot;:0.879}}}}" class="cmp-image" itemscope="" itemtype="http://schema.org/ImageObject">
+	
+		<img src="https://assets.gs1us.org/is/image/gsoneus/epc-rfid?ts=1710922201359&amp;$PNG$&amp;dpr=off" loading="lazy" class="cmp-image__image" itemprop="contentUrl" alt="Get a GS1 Company Prefix">
+	
+	
+	
+</div>
+
+    
+
+
+</div>
+
+        
+ 
+ aria-label="Who We Are" target="_self">
+                <span class="cmp-list__item-title">Who We Are</span>
+            </a>
+        </li>
+<li class="footer-headings__heading">
+            <a href="https://www.gs1us.org/education-and-events/events/gs1-connect" class="footer-headings__heading-item" role="link" aria-label="GS1 Connect Conference" target="_self">
+                <span class="cmp-list__item-title">GS1 Connect Conference</span>
+            </a>
+        </li>
+<li class="footer-headings__heading">
+            <a href="https://www.gs1us.org/who-we-are/careers" class="footer-headings__heading-item" role="link" aria-label="Careers" target="_self">
+                <span class="cmp-list__item-title">Careers</span>
+            </a>
+        </li>
+<li class="footer-headings__heading">
+            <a href="https://www.gs1us.org/who-we-are/contact-us" class="footer-headings__heading-item" role="link" aria-label="Contact Us" target="_self">
+                <span class="cmp-list__item-title">Contact Us</span>
+            </a>
+        </li>
+
+    </ul>
+</div>
+</div>
+    <div>
+
+<div id="separator-9e5f12ba34">
+    <hr>
+</div>
+</div>
+   <div class="footer-body-wrapper">
+       <div>
+
+
+
+    <ul class="footerIcon-links">
+        
+            <li>
+                <a href="https://www.linkedin.com/company/gs1-us" target="_blank" class="footerIcon-links__link-item linkedin-icon" role="link" aria-label="Linkedin"></a>
+            </li>
+        
+            <li>
+                <a href="https://twitter.com/gs1_us" target="_blank" class="footerIcon-links__link-item twitter-icon" role="link" aria-label="Twitter"></a>
+            </li>
+        
+            <li>
+                <a href="https://www.facebook.com/GS1US" target="_blank" class="footerIcon-links__link-item facebook-icon" role="link" aria-label="Facebook"></a>
+            </li>
+        
+            <li>
+                <a href="https://www.youtube.com/user/GS1US" target="_blank" class="footerIcon-links__link-item youtube-icon" role="link" aria-label="Youtube"></a>
+            </li>
+        
+    </ul>
+</div>
+       <div class="footer-link-text">
+           <div>
+
+
+
+<div>
+    <ul class="footer-link-text__links">
+        <li>
+            <a href="https://www.gs1us.org/terms-of-use" target="_self" class="footer-links__link-item" role="link" aria-label="Terms of Use">
+                <span class="cmp-list__item-title">Terms of Use</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1us.org/privacy-policy" target="_self" class="footer-links__link-item" role="link" aria-label="Privacy">
+                <span class="cmp-list__item-title">Privacy</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1us.org/antitrust-policy" target="_self" class="footer-links__link-item" role="link" aria-label="Antitrust Policy">
+                <span class="cmp-list__item-title">Antitrust Policy</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1us.org/ip-policy" target="_self" class="footer-links__link-item" role="link" aria-label="IP Policy">
+                <span class="cmp-list__item-title">IP Policy</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1.org/" target="_self" class="footer-links__link-item" role="link" aria-label="GS1 Global">
+                <span class="cmp-list__item-title">GS1 Global</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1us.org/education-and-events/events/gs1-connect" target="_self" class="footer-links__link-item" role="link" aria-label="GS1 Connect">
+                <span class="cmp-list__item-title">GS1 Connect</span>
+            </a>
+        </li>
+<li>
+            <a href="https://www.gs1us.org/sitemap.xml" target="_self" class="footer-links__link-item" role="link" aria-label="Sitemap">
+                <span class="cmp-list__item-title">Sitemap</span>
+            </a>
+        </li>
+
+    </ul>
+</div>
+<div class="text">
+    <div class="cmp-text footer-link-text__text"><div data-cmp-data-layer="{&quot;text-159dcd850d&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/text&quot;,&quot;repo:modifyDate&quot;:&quot;2024-01-17T18:10:24Z&quot;,&quot;xdm:text&quot;:&quot;<p><b>© 2024 GS1 US. All Rights Reserved</b></p>\r\n<p>GS1 US<sup>®</sup> and design is a registered trademark of GS1 US, Inc. Trademarks appearing on this site are owned by GS1 US, Inc. unless otherwise noted, and may not be used without the permission of <a href=\&quot;/content/gs1us/us/en.html\&quot; target=\&quot;_self\&quot; title=\&quot;GS1\&quot; rel=\&quot;noopener noreferrer\&quot;>GS1</a> US, Inc.</p>\r\n&quot;}}" id="text-159dcd850d" class="cmp-text">
+    <p><b>© 2024 GS1 US. All Rights Reserved</b></p>
+<p>GS1 US<sup>®</sup> and design is a registered trademark of GS1 US, Inc. Trademarks appearing on this site are owned by GS1 US, Inc. unless otherwise noted, and may not be used without the permission of <a href="https://www.gs1us.org/" target="_self" title="GS1" rel="noopener noreferrer">GS1</a> US, Inc.</p>
+
+</div>
+
+    
+</div>
+</div></div>
+       </div>
+       <div>
+
+    
+    
+    
+    <div id="container-89ac49758a" class="cmp-container">
+        
+        <div class="image intra-space-top gs-align-right gs1-image--width-sm">
+<div data-cmp-dmimage="" id="image-1d9ca70164" data-cmp-data-layer="{&quot;image-1d9ca70164&quot;:{&quot;@type&quot;:&quot;gs1us-aem/components/image&quot;,&quot;repo:modifyDate&quot;:&quot;2025-01-02T15:34:40Z&quot;,&quot;image&quot;:{&quot;repo:id&quot;:&quot;87ca5ea4-c736-4d5c-b687-68be90d41ad9&quot;,&quot;repo:modifyDate&quot;:&quot;2025-01-02T15:29:14Z&quot;,&quot;@type&quot;:&quot;image/png&quot;,&quot;repo:path&quot;:&quot;/content/dam/gs1us/images/bbb-footer-badge.png&quot;,&quot;xdm:tags&quot;:[&quot;properties:orientation/landscape&quot;]}}}" class="cmp-image" itemscope="" itemtype="http://schema.org/ImageObject">
+	
+		<img src="https://assets.gs1us.org/is/image/gsoneus/bbb-footer-badge?ts=1735832080421&amp;dpr=off" loading="lazy" class="cmp-image__image" itemprop="contentUrl" alt="">
+	
+	
+	
+</div>
+
+    
+
+
+</div>
+
+        
+    </div>
+
+</div>
+    </div>
+   
+   </div></div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+
+    
+</div>
+
+    
+</div>
+
+    </div>
+
+    
+</div>
+<div class="cq:featuredimage image">
+
+
+    
+
+</div>
+
+
+            
+    
+    <script src="/etc.clientlibs/gs1us-aem/clientlibs/clientlib-base.lc-e1f34f440cb5dd7619a3c5f7f576b092-lc.min.js"></script>
+<script src="/etc.clientlibs/gs1us-aem/clientlibs/clientlib-site.lc-1750680710703-lc.min.js"></script>
+<script src="/etc.clientlibs/gs1us-aem/clientlibs/clientlib-scripts.lc-d1cb73bf066ad3c3b662277db1bc1fc9-lc.min.js"></script>
+
+
+    
+
+    
+    
+<script src="/etc.clientlibs/core/wcm/components/commons/site/clientlibs/container.lc-0a6aff292f5cc42142779cde92054524-lc.min.js"></script>
+
+
+
+
+
+
+    
+
+    
+
+    
+
+
+
+    
+    
+
+        
+        <script type="text/javascript" src="//www.youtube.com/iframe_api"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var hideLinkHeader = "&enablejsapi=1";
+    var iframesDiv = document.querySelectorAll("iframe");
+    for (var i = 0; i < iframesDiv.length; i++) {
+      if (iframesDiv[i].src.indexOf("//www.youtube.com/") >= 0) {
+        var url = iframesDiv[i].getAttribute("src");
+        iframesDiv[i].setAttribute("src", url + hideLinkHeader);
+      }
+    }
+  });
+</script>
+<script>
+    window.onYouTubeIframeAPIReady = function() {
+        var players = [];
+        var iframeElems = document.querySelectorAll('iframe');
+        for (let i = 0; i < iframeElems.length; i++) {
+            let iframeElem = iframeElems[i];
+            if (iframeElem.src && iframeElem.src.indexOf('//www.youtube.com/') >= 0) {
+                if (!iframeElem.id) {
+                    iframeElem.id = 'embeddedvideoiframe' + i;
+                }
+                players.push(new YT.Player(iframeElem.id, {
+                    events: {
+                        'onStateChange':

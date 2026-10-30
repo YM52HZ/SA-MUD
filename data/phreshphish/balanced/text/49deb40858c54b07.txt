@@ -1,0 +1,64 @@
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"><meta http-equiv="X-UA-Compatible" content="ie=edge"><title>Lotto Online | LuckyChoice</title><meta property="og:title" content="Lotto Online | LuckyChoice"><meta property="og:description" content="Test your luck with the mega jackpot online LuckyChoice!"><meta property="og:type" content="website"></head> <body> <header class="header"> <nav class="navbar navbar-expand-lg navbar-dark"> <div class="container"> <a class="navbar-brand me-0 d-flex align-items-center justify-content-center gap-3" href="/"> <img src="/favicons/favicon.svg" class="brand-img" alt="LuckyChoice"> <p class="m-0 text-uppercase text-white fw-bold">LuckyChoice</p> </a> <a class="nav-link text-white" href="/buy/">Play Lotto</a> <a class="nav-link text-white" href="/login/">Daily Winners</a> <a class="nav-link text-white" href="/login/">Lotto Results</a> <a class="btn btn-primary ms-md-2 px-3" href="/login/">Login</a> </div> </div> </nav> </header> <section class="py-5 position-relative hero"> <div class="container"> <div class="row align-items-center"> <div class="col-12 col-md-6 mx-auto"> <div class="lotto-container p-4 text-white text-center"> <h2 class="fw-bold mb-3">Play LuckyChoice</h2> <p>
+Gain exclusive benefits as you enjoy your top games!
+</p> <a href="/buy/" class="lotto-button btn btn-primary w-100 fw-bold py-2">BUY TICKET</a> <div id="timer" class="timer fw-bold text-uppercase text-white">10 HOURS 15 MINUTES 53 SECONDS</div> </div> </div> </div> </div> </section> <script>
+    window.onload = function () {
+        let countdownTime = 10 * 3600 + 15 * 60 + 53;
+        let display = document.getElementById('timer');
+
+        display && startTimer(countdownTime, display);
+    };
+</script> <footer class="footer bg-white pt-3 pt-md-5"> <div class="container"> <div class="border-top row pt-3 pt-md-5 align-items-center"> <div class="footer__text col-xl-12 mb-4 mb-xl-0 mx-auto text-center"> <h3 class="mb-3 fw-bold text-uppercase">
+Responsible Gambling
+</h3> <p class="font-size-sm mb-3">
+Think! About your choices. Gamble Responsibly. Call Gambling Help on 1800 858 858. GambleAware <a href="https://responsiblegambling.vic.gov.au/" class=""><u>responsiblegambling.vic.gov.au</u></a> </p> <p class="font-size-sm mb-3">
+BetStop is the National Self-Exclusion Register. It’s a free service for customers who want to
+                    exclude from all online wagering providers. For more information visit <a href="https://betstop.gov.au/" class=""><u>betstop.gov.au</u></a> </p> <p class="font-size-sm mb-3"> lucky-choice.com is operated under a licence issued by the Australian Government Department and
+                    is
+                    regulated by local rules and Australian Gambling Commission. We are committed to Responsible
+                    Gambling.
+</p> <p class="font-size-sm mb-3">
+Operated by The Australian Group Limited. All presented lotto logos are a trade mark of The
+                    Australian Group Limited. All rights reserved.
+</p> <p class="font-size-sm mb-0"> <b>Persons under 18 years of age are not permitted to gamble.</b> </p> </div> </div> <div class="row"> <div class="col-12"> <div class="footer-icons"> <a href="https://gamblershelp.com.au/" target="_blank" rel="noopener noreferrer nofollow"> <img src="/footer/f-2.webp" alt="gamblershelp"> </a> <a href="https://www.vic.gov.au/" target="_blank" rel="noopener noreferrer nofollow"> <img src="/footer/f-3.svg" alt="vic"> </a> <a href="https://resetapp.com.au/" target="_blank" rel="noopener noreferrer nofollow"> <img src="/footer/f-4.webp" alt="resetapp"> </a> <a href="https://www.gambleaware.org/" target="_blank" rel="noopener noreferrer nofollow"> <img src="/footer/f-5.svg" style="max-width: 120px" alt="gambleaware"> </a> </div> </div> </div> <div class="row pt-3 pt-md-5"> <div class="col-12"> <div class="border-top pb-3 pt-3 py-md-5 text-center text-xl-start d-flex flex-column d-md-block d-xl-flex flex-xl-row align-items-center"> <p class="copyright text-gray-800 font-size-sm-alone d-block mb-0 mb-md-2 mb-xl-0 order-1 order-md-0 px-9 px-md-0">
+Copyright © 2025 LuckyChoice. All Right Reserved.</p> <div class="ms-xl-auto d-flex flex-column flex-md-row align-items-stretch align-items-md-center justify-content-center"> <ul class="navbar-nav flex-row flex-wrap font-size-sm-alone mb-3 mb-md-0 mx-n4 me-md-5 justify-content-center justify-content-lg-start order-1 order-md-0"> <li class="nav-item py-2 py-md-0 px-0 border-top-0"> <a href="/privacy-policy/" class="nav-link px-2 fw-normal text-gray-800">
+Privacy Policy
+</a> </li> <li class="nav-item py-2 py-md-0 px-0 border-top-0"> <a href="/terms/" class="nav-link px-2 fw-normal text-gray-800">
+Terms and Conditions
+</a> </li> <li class="nav-item py-2 py-md-0 px-0 border-top-0"> <a href="/cookie/" class="nav-link px-2 fw-normal text-gray-800">
+Cookie Policy
+</a> </li> <li class="nav-item py-2 py-md-0 px-0 border-top-0"> <a href="/responsible/" class="nav-link px-2 fw-normal text-gray-800">
+Responsible Gaming
+</a> </li> </ul> </div> </div> </div> </div> </div> </footer> <div class="modal" id="ageModal" tabindex="-1" aria-labelledby="ageModalLabel" aria-hidden="true" style="display: flex;"> <div class="modal-dialog modal-dialog-centered"> <div class="modal-content bg-dark text-white border border-secondary rounded-3"> <div class="modal-header text-center border-0"> <h5 class="w-100 modal-title" id="ageModalLabel">Age Verification Required</h5> </div> <div class="modal-body text-center"> <p class="fw-medium mb-2">
+You must be 18 years or older to participate in lottery games.
+</p> <div class="d-flex flex-column flex-md-row gap-3"> <button type="button" class="close-btn btn btn-primary w-100 fw-bold" data-bs-dismiss="modal">
+Yes, I am 18+
+</button> <button type="button" class="action-btn btn btn-light w-100 fw-bold text-dark" data-bs-dismiss="modal">
+No
+</button> </div> </div> </div> </div> </div> <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const modal = document.querySelector('.modal');
+        if (modal) {
+            const seen = sessionStorage.getItem('modalSession') === '1';
+
+            if (!seen) {
+                modal.style.display = 'flex';
+
+                const modalCloseButton = modal.querySelector('.close-btn');
+                const modalActionButton = modal.querySelector('.action-btn');
+
+                if (modalCloseButton) {
+                    modalCloseButton.addEventListener('click', () => {
+                        sessionStorage.setItem('modalSession', '1');
+                        modal.style.display = 'none';
+                    });
+                }
+
+                if (modalActionButton) {
+                    modalActionButton.addEventListener('click', () => {
+                        window.location.href = 'https://www.google.com';
+                    });
+                }
+            }
+        }
+    });
+</script> </body></html>

@@ -1,0 +1,5 @@
+phase,dataset,mode,seed,comparison,common_events,only_comparator_correct,only_pred_correct,f1_difference,paired_url_bootstrap_ci_low,paired_url_bootstrap_ci_high
+live,balanced,uniform,42,feedback100_minus_pred,2000,112,3,0.0604970070741883,0.0362431472330345,0.0897457042041893
+live,balanced,hotspot,42,feedback100_minus_pred,2000,70,4,0.0358910783512681,0.0060788686020871,0.0831841340217348
+live,imbalanced,uniform,42,feedback100_minus_pred,2000,31,1,0.0484256635923403,0.0142037205231137,0.0932057996080382
+live,imbalanced,hotspot,42,feedback100_minus_pred,2000,13,0,0.020810873917601,0.0051423363733372,0.0476740787364514

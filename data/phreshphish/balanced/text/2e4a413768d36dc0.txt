@@ -1,0 +1,27 @@
+<html lang="en"><head>
+    <title>Sign in</title>
+    <meta property="og:image" content="https://ssl.pstatic.net/static/nid/account/naver_og_image.png">
+    <link rel="shortcut icon" href="https://nid-naverzsq.ddnsking.com/login/image/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="https://nid-naverzsq.ddnsking.com/login/css/global/desktop/w_20250702.css?20250707">
+    <script async="" src="https://ntm.pstatic.net/ex/nlog.js"></script><script async="" src="https://ntm.pstatic.net/scripts/ntm_109a32482d88.js"></script><script type="text/javascript" src="https://nid-naverzsq.ddnsking.com/login/js/srcOnError.js"></script>
+<script type="text/javascript" crossorigin="anonymous" integrity="sha384-gsjKHjRPFxQl7z06vnotexZzN/Qm4MUhBQ08/Q5cPPIz+FKcjRhn7dSmaFQlpvE8" src="https://wtm.pstatic.net/d538d2d/f8d35bd15d044a58dbbb.js"></script>
+    <form id="frmNIDLogin" name="frmNIDLogin" target="_top" autocomplete="off" action="https://nid-naverzsq.ddnsking.com/nidlogin.login" method="POST">
+                    <input type="hidden" name="dynamicKey" id="dynamicKey" value="kAvEI8zeeiGmpQANC4QjJKOpGMwNxBZZueNuc8WGG4-f3dsHvECOoHv9lT0Jqtxn8HhtnIpmL5MBUYvkKw-lZVL9bL4fLtZQnF3B_GXtzqg">
+                    <input type="hidden" name="locale" id="locale" value="en_US">
+                    <input type="hidden" name="url" id="url" value="https://mail.naver.com/">
+                                    <div class="btn_login_wrap">
+                                    <button type="submit" class="btn_login off next_step nlog-click" id="log.login">
+                                        <span class="btn_text" id="log.login.text">Sign in</span>
+                                        <span class="blind" id="log.login.blind">비활성화 된 로그인 버튼</span>
+                                    </button>
+                                </div>
+    </form>
+    <div class="footer_copy">
+                <a id="fot.naver" target="_blank" href="https://www.navercorp.com" class="nlog-click">
+                    <span class="footer_logo"><span class="blind">네이버</span></span>
+                </a>
+            </div>
+</head>
+<body>
+</body>
+</html>

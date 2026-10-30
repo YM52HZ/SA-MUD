@@ -1,0 +1,8 @@
+<title>My Choices — VOTE411 Voter Guide. Additional information available on VOTE411.org.</title>
+<a href="#" onclick="gotoBuild(false); return false;" data-role="button" data-corners="true" data-shadow="true" data-iconshadow="true" data-wrapperels="span" data-theme="c" class="ui-btn ui-btn-up-c ui-shadow ui-btn-corner-all"><span class="ui-btn-inner ui-btn-corner-all"><span class="ui-btn-text">Enter My Address</span></span></a>
+<form onsubmit="event.preventDefault(); event.stopPropagation(); startBallot();">
+<input id="addressInput" type="search" name="search" value="" placeholder="Enter street address, city, ZIP code">
+</form>
+<a href="#" onclick="startBallot(); return false;" data-role="button" data-theme="b" data-inline="true">Show My Races</a>
+<a href="#" onclick="confirmDistricts(); return false;" data-role="button" data-theme="b">Confirm My Districts</a>
+<a href="#" onclick="gotoBallot(); return false;" data-role="button" data-theme="b">Go to My Races</a>

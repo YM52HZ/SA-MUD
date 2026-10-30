@@ -1,0 +1,14 @@
+<title>東京ディズニーリゾート・オンライン予約購入サイト</title>
+<script type="text/javascript" src="//assets.queue-it.net/static/QueueFront/Script/combined/common_fc38bfd99f6d47c5721bd43f774e5afc.js" integrity="sha384-k3dNUK0faq9Uo66QRt2DEOUEEPRXDSKiepvfgblfYZ4uodcON+nEsgMI5hcnYtmk" crossorigin="anonymous"></script>
+<script type="text/javascript" src="//assets.queue-it.net/static/QueueFront/Script/combined/queueit_772bb4b1468cabd8708752ac8e9c0963.js" integrity="sha384-sBqB3DuI1HMnedqQGEDS4yyby/NMUJo4vrAuoKHCU2EFXpUyXNvdidtzA5eEIhcM" crossorigin="anonymous"></script>
+<script type="text/javascript" id="queueit-perftiming-script" src="//assets.queue-it.net/script/statistics-1.0.317.min.js" integrity="sha384-f5hjbSeb9WBd9AAymf5fnugW6mTsfRrM2H73Hpia4FA6V6bapwk39K8MTGwxZgw6" crossorigin="anonymous" data-queueit-c="tokyodisneyresort" data-queueit-host="eu-west-1-perf-api.queue-it.net" data-queueit-tag-eventid="tvc" data-queueit-tag-queueid="00000000-0000-0000-0000-000000000000" data-queueit-tag-queueit="queue" data-queueit-disableajax="true"></script>
+<input type="hidden" id="MainPart_inpEmailAddress" name="notificationEmailAddress" title="Enter email address" class="item-input" placeholder="example@email.com" data-bind="value: emailAddress" autocomplete="on" aria-labelledby="MainPart_lblEmailAddress">
+<button id="buttonConfirmRedirect" type="button" class="btn" data-bind="click: setActiveClient"><span class="l">Proceed</span><span class="r">&nbsp;</span></button>
+<a id="hlThisIsQueueIt" aria-label="What is this? Learn what a waiting room is and how it works. Opens in a new tab." href="https://queue-it.com/what-is-this.html?customerId=tokyodisneyresort&amp;eventId=tvc&amp;queueId=00000000-0000-0000-0000-000000000000&amp;language=en-US" target="_blank" data-bind="attr: { href: texts.whatIsThisUrl }" rel="noopener noreferrer">What is this?</a>
+<a href="https://plan.tokyodisneyresort.jp/2/4/?lang=en" target="_blank" rel="noopener noreferrer">Go to the purchase page</a>
+<span id="MainPart_lbExpectedServiceTime" data-bind="visible: layout.expectedServiceTimeVisible, text: ticket.expectedServiceTime">7:51 PM</span>
+<span id="MainPart_lbWhichIsIn" data-bind="visible: layout.whichIsInVisible, text: ticket.whichIsIn">less than a minute</span>
+<span id="MainPart_lbUsersInQueueCount" data-bind="text: ticket.usersInQueue">0</span>
+<span id="MainPart_lbQueueNumber" data-bind="text: ticket.queueNumber"></span>
+<span id="MainPart_lbLastUpdateTimeText" data-bind="text: ticket.lastUpdated">7:50:41 PM</span>
+<span id="queueIdLinkURL" data-bind="text: initialWindowLocation()">https://reserve-q.tokyodisneyresort.jp/?c=tokyodisneyresort&amp;e=tvc&amp;ver=v3-javascript-3.7.8&amp;cver=90&amp;man=TVC&amp;l=tvc&amp;t=https%3A%2F%2Freserve.tokyodisneyresort.jp%2Frestaurant%2Fsearch%2F&amp;kupver=akamai-3.0.6</span>

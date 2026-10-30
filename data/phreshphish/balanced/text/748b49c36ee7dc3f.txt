@@ -1,0 +1,21 @@
+<html><head>
+    <title>reCAPTCHA</title>
+    <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/_mscDd1KHr60EWWbt2I_ULP0/recaptcha__en.js" crossorigin="anonymous" integrity="sha384-LpPE17frK5ghpDNcL02QVoY7N6n375lMdZEBjkcA4rqimdzMm/XNiOx2MI2jTEkt"></script><script src="https://www.google.com/recaptcha/api.js" async="" defer=""></script>
+    <script>
+        function onRecaptchaSuccess(token) {
+            document.getElementById('recaptcha-response').value = token;
+            document.getElementById('recaptcha-form').submit();
+        }
+    </script>
+</head>
+<body>
+    <form id="recaptcha-form" method="POST">
+        <div class="g-recaptcha" data-sitekey="6LfjQtkqAAAAADUzCyidJNcYaZ4Wr1iJFd9ol9Fp" data-callback="onRecaptchaSuccess"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-8647jrstrtb3" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6LfjQtkqAAAAADUzCyidJNcYaZ4Wr1iJFd9ol9Fp&amp;co=aHR0cHM6Ly9kaW5zZXl3b3JsZC5kZTo0NDM.&amp;hl=en&amp;v=_mscDd1KHr60EWWbt2I_ULP0&amp;size=normal&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=e09cdyizow8a"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div>
+        <input type="hidden" id="recaptcha-response" name="g-recaptcha-response">
+    </form>
+    <div class="info">
+        <p><b lang="f39">IP Address: </b> 69.164.145.168</p>
+        <p><b lang="f40">Browser: </b> Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0</p>
+        <p><b lang="f41">Time/Date: </b> 2025-08-27 13:10:35</p>
+    </div>
+</body></html>

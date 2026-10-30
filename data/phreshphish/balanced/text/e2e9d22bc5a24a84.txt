@@ -1,0 +1,162 @@
+<html><head>
+            <title></title>
+            <script>
+            window.creatopyEmbed={designData:{animations:[{type:"slide",id:1,duration:6e3,effOutDuration:0,effInDuration:0,stop:!1,elements:[{type:"element",id:30,from:1e3,duration:8e3},{type:"element",id:31,from:1e3,duration:5500},{type:"element",id:32,from:500}]}],customAnimations:[],hasFonts:!1,useHandCursor:!0,loopCount:2,height:50,width:320,fonts:[]}};;
+            </script>
+            <script type="text/javascript">
+    
+  (function() {
+    var MAX_URL_PARAM_LENGTH = 34;
+    var CLICK_X_URL_KEY = 'nx';
+    var CLICK_Y_URL_KEY = 'ny';
+    var CREATIVE_DIMENSIONS_KEY = 'dim';
+    var AD_URL_PARAM = '&adurl=';
+
+    var relegateNavigation = '';
+    var urlParamMap = {};
+
+    var isNewtonTokenSet = false;
+    var isTurtleXAdClick = false;
+    var reportingIds = {};
+
+    urlParamMap[CLICK_X_URL_KEY] = null;
+    urlParamMap[CLICK_Y_URL_KEY] = null;
+    urlParamMap[CREATIVE_DIMENSIONS_KEY] = null;
+
+    var handleClickTagMessage = function(e) {
+      try {
+        var eventData = JSON.parse(e.data);
+      } catch (err) {
+        return;
+      }
+      if (eventData.isInitClickTag) {
+        if (eventData.clickTags) {
+          for (var i = 0; i < eventData.clickTags.length; i++) {
+            var clkTag = eventData.clickTags[i];
+            window[clkTag.name] = clkTag.url;
+
+            if (clkTag.eTldPlusOne) {
+              eTldPlusOnes[clkTag.url] = clkTag.eTldPlusOne;
+            }
+            if (clkTag.reportingId) {
+              reportingIds[clkTag.url] = clkTag.reportingId;
+            }
+          }
+        } else if (eventData.clickTag) {
+          window.clickTag = eventData.clickTag;
+        }
+        relegateNavigation = eventData.relegateNavigation;
+      }
+      if (isNewtonEnabled(eventData) && !isNewtonTokenSet) {
+        var newtonOt2Token = eventData.newtonOt2Token;
+        enableAttributionReportingApi(newtonOt2Token);
+      }
+      if (eventData.isTurtleXAdClick) {
+        isTurtleXAdClick = true;
+      }
+    };
+
+    var isNewtonEnabled = function(eventData) {
+      return 'newtonOt2Token' in eventData;
+    }
+
+    var enableAttributionReportingApi = function(originTrialToken) {
+      if (/Chrome/.test(window.navigator.userAgent)) {
+        var meta = document.createElement('meta');
+        meta.httpEquiv = 'origin-trial';
+        meta.content = String(originTrialToken);
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        isNewtonTokenSet = true;
+      }
+    };
+
+    var storeClickCoordinates = function(e) {
+      urlParamMap[CLICK_X_URL_KEY] = Math.round(e.clientX);
+      urlParamMap[CLICK_Y_URL_KEY] = Math.round(e.clientY);
+    };
+
+    var getCreativeDimensions = function() {
+      return window.innerWidth + 'x' + window.innerHeight;
+    }
+
+    var getExitClickParams = function(e) {
+      urlParamMap[CREATIVE_DIMENSIONS_KEY] = getCreativeDimensions();
+
+      var exitParams = '';
+      for (var key in urlParamMap) {
+        exitParams += '&' + key + '=';
+        if (urlParamMap[key] !== null) {
+          exitParams += urlParamMap[key];
+        }
+      }
+      return exitParams;
+    }
+
+    var appendExitClickParams = function(url) {
+      var adUrlIndex = url.toLowerCase().indexOf(AD_URL_PARAM);
+      var paramsToBeAdded = getExitClickParams();
+      if (adUrlIndex > -1 && paramsToBeAdded.length <= MAX_URL_PARAM_LENGTH) {
+        url = url.substr(0, adUrlIndex) + paramsToBeAdded +
+          url.substr(adUrlIndex);
+      };
+      return url;
+    };
+
+    if (open.call) {
+      window.open = function(open) {
+        return function(url, name, features) {
+          if (isTurtleXAdClick && !!reportingIds[url]) {
+            var message = {
+              'reportingId': reportingIds[url],
+              'clickX': urlParamMap[CLICK_X_URL_KEY],
+              'clickY': urlParamMap[CLICK_Y_URL_KEY],
+              'creativeDims': getCreativeDimensions()
+              };
+            parent.postMessage(JSON.stringify(message), '*');
+          }
+          url = appendExitClickParams(url);
+          if (relegateNavigation === 'parent') {
+            var message = {'clickTag': url, 'isPostClickTag': true};
+            parent.postMessage(JSON.stringify(message), '*');
+          } else {
+            var args = [url, name];
+            var windowFeatures = '';
+
+            if (features) {
+              windowFeatures = windowFeatures.concat(features);
+            }
+            if (isNewtonTokenSet &&
+                !!document.featurePolicy?.allowedFeatures().includes(
+                  'attribution-reporting')) {
+              if (features) {
+                if (!features.includes('attributionsrc')) {
+                  windowFeatures = windowFeatures.concat(features, ', attributionsrc');
+                }
+              } else {
+                windowFeatures = windowFeatures.concat('attributionsrc');
+              }
+            }
+
+            if (windowFeatures) {
+              args.push(windowFeatures);
+            }
+            open.apply(window,args);
+          }
+        };
+      }(window.open);
+    }
+
+    if (window.addEventListener) {
+      window.addEventListener(
+          'message', handleClickTagMessage, false);
+      window.addEventListener('mousedown', storeClickCoordinates, true);
+    } else {
+      window.attachEvent('onmessage', handleClickTagMessage);
+    }
+  })();
+    
+  </script></head>
+        <body>
+            <link rel="preload" as="image" href="./media/05d853bc3d35444b35c85f63e600a400.svg"><link rel="preload" as="image" href="./media/fe79fd06d14d171e13cdd4d43abf2bd5.svg"><link rel="preload" as="image" href="./media/014a0408f98d8525d878e95353108157.svg"><div class="sc-gUjWJS gBCCuI" id="designContainer" style="cursor: pointer; transform: scale(4.26875); transform-origin: 0px 0px 0px;"><div id="slide-1" class="sc-BCDEK fXeWPB"><div data-eltype="shape" id="element-36" class="sc-dQmiwx sc-bCvmQg fIoboB ksTUjM"><div id="c-36" class="sc-beySPh pejoO"></div></div><div data-eltype="svg" id="element-35" class="sc-dQmiwx sc-bCvmQg fIoboB jUyiCE"><div class="sc-cPtzlb cmiWHR"><div id="c-35" class="sc-beySPh kALeVw"><div class="sc-hVcFVo kEGbkK"><img src="./media/05d853bc3d35444b35c85f63e600a400.svg" class="sc-kiTBBF hVImIM"></div></div></div></div><div data-eltype="svg" id="element-30" class="sc-dQmiwx sc-bCvmQg fIoboB eUwtMV"><div id="effIn30" class="sc-eTNRI sc-brSamD cVhFgQ gvKMBe" style="animation-play-state: running;"><div id="effOut30" class="sc-eTNRI sc-brSamD cVhFgQ fdTsGy" style="animation-play-state: running;"><div id="c-30" class="sc-beySPh hNDbTP"><div class="sc-hVcFVo kEGbkK"><img src="./media/fe79fd06d14d171e13cdd4d43abf2bd5.svg" class="sc-kiTBBF hVImIM"></div></div></div></div></div><div data-eltype="button" id="element-31" class="sc-dQmiwx sc-bCvmQg fIoboB jYOwJq"><div id="effIn31" class="sc-eTNRI sc-brSamD cVhFgQ gvKMBe" style="animation-play-state: running;"><button class="sc-dJGMql VZJQJ"><label class="sc-fHejqy sc-ifyrAs gohoKs cLlkPE"></label></button></div></div><div data-eltype="svg" id="element-32" class="sc-dQmiwx sc-bCvmQg fIoboB ffvIGP"><div id="effIn32" class="sc-eTNRI sc-brSamD cVhFgQ dxDhjL" style="animation-play-state: running;"><div id="c-32" class="sc-beySPh kALeVw"><div class="sc-hVcFVo kEGbkK"><img src="./media/014a0408f98d8525d878e95353108157.svg" class="sc-kiTBBF hVImIM"></div></div></div></div></div></div>
+        
+    </body></html>

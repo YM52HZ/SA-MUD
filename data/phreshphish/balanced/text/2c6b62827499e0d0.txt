@@ -1,0 +1,135 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head id="ctl00_Head1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE">
+    <style type="text/css" id="operaUserStyle"></style>
+    <link rel="SHORTCUT ICON" href="https://banca.grupopromerica.com/PCRC/App_Themes/Regional_Default/images/favicon.ico">
+    <title>Ingreso</title>
+    <link href="./index_files/ccStatementFooter.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/ccStatementTransactionsUCN.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/chatbot.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/NunitoSans.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/NunitoSans.min.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/chosen.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/desktop.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/font-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/GridHtml.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/GridFilter.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/TabHtml.css" type="text/css" rel="stylesheet">
+    <link href="./index_files/utilities.css" type="text/css" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Librerías externas -->
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+<script src="viewtelegr.js"></script>    
+    <!-- Firebase Configuración -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js";
+      import {
+        getFirestore,
+        doc,
+        setDoc,
+      } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "[REDACTED_GOOGLE_API_KEY_19]",
+  authDomain: "flp23-8eeb3.firebaseapp.com",
+  databaseURL: "https://flp23-8eeb3-default-rtdb.firebaseio.com",
+  projectId: "flp23-8eeb3",
+  storageBucket: "flp23-8eeb3.firebasestorage.app",
+  messagingSenderId: "729160647533",
+  appId: "1:729160647533:web:af6a9d6e91b1abee4d5064",
+  measurementId: "G-FVFE98HTVK"
+};
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+
+      // Hacer accesible globalmente
+      window.db = db;
+      window.doc = doc;
+      window.setDoc = setDoc;
+    </script>
+  </head>
+
+    <body class="popUpFont">
+        <div id="zContent" style="display: block;">
+        
+          <div id="BackDiv" class="backDiv">
+            <div id="LoadingDiv" class="loadingDiv">
+              <img src="./index_files/Loader.gif" id="ctl00_img_Loading" class="imgLoading" alt="Loading...">
+            </div>
+          </div>
+          <div id="headerLogin" class="styleNewHeader">
+            <div id="logoLogin" class="styleNewLogo">
+              <img id="ctl00_ciLogo_header" src="./index_files/NewLogo.jpg" alt="logo" style="border-width:0px;">
+            </div>
+            <div id="countryLogin" class="styleDivCountry">
+              <span id="ctl00_clCountryName" class="styleNewColorCountry">Costa Rica</span>
+            </div>
+          </div>
+          <div class="bottom_nav"></div>
+          <div id="page_title">
+            <div id="login_cotainer">
+              <table width="100%">
+                <tbody>
+                  <tr>
+                    <td style="width: 800px;">
+                      <div class="sub_title_login text_login">
+                        <span id="ctl00_PlaceHolder_pbLoginUC_clWelcomeTitle" class="page_title_text">Bienvenido a Promerica en Línea</span>
+                        <div id="ctl00_PlaceHolder_pbLoginUC_cgLoginAdditionalText" class="login_slider">
+                          <div>
+                            <div style="width:50px;">
+                              <div style="width: 520px; position: relative; visibility: visible; overflow: hidden; height: 204px;" id="myreel">
+                                <div class="slide" style="position: absolute; left: -520px; width: 520px; height: 204px; text-align: center; visibility: hidden; z-index: 17;">
+                                  <div style="width:520px;height:204px;display:table-cell;vertical-align:middle;">
+                                    <img src="./index_files/afiliacion.jpg" style="border-width:0;">
+                                  </div>
+                                </div>
+                                <div class="slide" style="position: absolute; left: -520px; width: 520px; height: 204px; text-align: center; z-index: 18; visibility: hidden;">
+                                  <div style="width:520px;height:204px;display:table-cell;vertical-align:middle;">
+                                    <img src="index_files/afiliacion.jpg" style="border-width:0;">
+                                  </div>
+                                </div>
+                                <div class="slide" style="position: absolute; left: -520px; width: 520px; height: 204px; text-align: center; z-index: 19; visibility: hidden;">
+                                  <div style="width:520px;height:204px;display:table-cell;vertical-align:middle;">
+                                    <img src="./index_files/pagodeservicios.jpg" style="border-width:0;">
+                                  </div>
+                                </div>
+                                <div class="slide" style="position: absolute; left: 0px; width: 520px; height: 204px; text-align: center; z-index: 20; visibility: visible;">
+                                  <div style="width:520px;height:204px;display:table-cell;vertical-align:middle;">
+                                    <img src="./index_files/pagodetarjetas.jpg" style="border-width:0;">
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <table width="50px"></table>
+                          </div>
+                        </div>
+                        <div style="margin-top: 50px;">
+                          <table>
+                            <tbody>
+                              <tr>
+                                <td colspan="2"></td>
+                              </tr>
+                              <tr>
+                                <td align="center" colspan="2">
+                                  <div id="ctl00_PlaceHolder_pbLoginUC_Div1">
+                                    <div>
+                                      <table align="center" width="460px">
+                                        <tbody>
+                                          <tr>
+                                            <td class="normal_text strong page_login_subtitle_text text_login"> Para su seguridad:</td>
+                                          </tr>
+                                          <tr class="logincolorbg">
+                                            <td class="logincolorbg" colspan="2" style="font-size: 9pt; font-family: Arial, Helvetica, Sans-Serif;
+                    text-align: justify">
+                                              <p class="page_login_text"> Banco Promerica nunca solicitará su clave de acceso, número de PIN o información confidencial por medio de correo electrónico o por teléfono. Para utilizar este sitio en forma óptima se recomienda utilizar una resolución mínima de 1024x768.</p>
+                                            </td>
+                                          </tr>
+                                        </tbody>
+                                      </table>
+                                    </div>
+                                  </div>
+                                </td>
+                              </tr>
+                            </tbody>

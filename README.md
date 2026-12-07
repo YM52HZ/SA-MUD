@@ -41,4 +41,8 @@ The data cover the selected experiment inputs, not the complete original public 
 
 Final-manuscript results and their required recorded inputs are included under `experiment_records/`. Unrelated historical experiments and administrative records are excluded. New runs may generate their own outputs.
 
+## License
+
+Released under the MIT License; see `LICENSE`. The retained predictions, figures, and numerical results are provided for verification of the published study. The MIT License covers this package's own code and documentation only: the PhreshPhish and CompPhish corpora, and the baseline implementations they derive from, remain subject to their original terms and are redistributed here only as the processed inputs needed to reproduce the reported results.
+
 Repository: https://github.com/YM52HZ/SA-MUD

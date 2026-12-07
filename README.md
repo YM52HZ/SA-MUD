@@ -14,7 +14,7 @@ This package provides the current method implementations, selected PhreshPhish a
 - `code/counting_bloom_cache.py`: counting Bloom filter and decision-cache operations.
 - `prompt_examples/`: English reference examples of LLM-A non-example instructions.
 - `experiment_records/`: final-manuscript selection, classification, transfer, statistical, cache, feedback, and resource records, organized by experiment. Each experiment has its own file guide.
-- `figures/`: publication-ready figures of the revised manuscript (13 figures) and the response letter, with a file-to-figure mapping in `figures/README.md`. Figures belonging to the superseded MWA and Kaggle datasets are excluded.
+- `figures/`: experiment-result figures of the revised manuscript (8 figures) and the response letter (1 figure), with a file-to-figure mapping in `figures/README.md`. Method schematics, figures of the superseded MWA and Kaggle datasets, and figures referenced by neither document are excluded.
 - `verify_records.py`: offline checks of retained results without new model calls or training.
 - `verify_inputs.py`: checks input coverage, partition separation, training-example membership, and source/target exact-URL exclusion. It does not evaluate model performance or call a model.
 
